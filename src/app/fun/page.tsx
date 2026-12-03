@@ -2,6 +2,30 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { funQuizzes } from "@/data/fun-quizzes";
 import HeroImage from "@/components/HeroImage";
+import RandomQuizButton from "@/components/RandomQuizButton";
+
+const faqs = [
+  {
+    q: "Are these fun quizzes really free?",
+    a: "Yes. Every quiz is completely free to play, with no sign-up, no email and no app to install. Just pick a quiz and start.",
+  },
+  {
+    q: "How long does a fun quiz take?",
+    a: "Each quiz has 15 multiple-choice questions and takes about 5 minutes. You see whether you got each answer right as you go, and your score at the end.",
+  },
+  {
+    q: "Who are these quizzes for?",
+    a: "Anyone who enjoys a quick test for fun: students, parents, teachers and quiz lovers of all ages. They also work well as a classroom warm-up or a family quiz night.",
+  },
+  {
+    q: "What topics can I take a quiz on?",
+    a: "Geography, space, animals, the human body, ancient history, inventions, sports, food, idioms, word origins, books and authors, number puzzles and brain teasers.",
+  },
+  {
+    q: "Can I take a random quiz?",
+    a: "Yes. Press the \"Take a random quiz\" button and we will pick one of the quizzes for you.",
+  },
+];
 
 export const metadata: Metadata = {
   title: "Fun Quizzes: 15 Free Online Quizzes, No Sign-Up",
@@ -42,11 +66,25 @@ export default function FunQuizzesPage() {
     })),
   };
 
+  const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
       />
 
       {/* Hero */}
@@ -59,14 +97,15 @@ export default function FunQuizzesPage() {
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6">
           <div className="text-5xl sm:text-6xl mb-4">🎯</div>
           <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-            Fun Quizzes
+            Fun Quizzes &amp; Tests to Take for Free
           </h1>
           <p className="text-lg sm:text-xl text-white/90 mb-3 max-w-2xl mx-auto">
             Test your knowledge beyond the classroom. Quick, fun, and completely free!
           </p>
-          <p className="text-white/70">
-            {funQuizzes.length} quizzes &middot; {funQuizzes.length * 15} questions &middot; No sign-up needed
+          <p className="text-white/70 mb-6">
+            {funQuizzes.length} quizzes &middot; {funQuizzes.reduce((n, q) => n + q.questions.length, 0)} questions &middot; No sign-up needed
           </p>
+          <RandomQuizButton slugs={funQuizzes.map((q) => q.slug)} />
         </div>
       </section>
 
@@ -100,6 +139,40 @@ export default function FunQuizzesPage() {
               </Link>
             );
           })}
+        </div>
+      </section>
+
+      {/* About + FAQ */}
+      <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <h2 className="text-2xl font-bold text-brand-navy mb-4">Quizzes for fun, not for marks</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Looking for a quiz to take just for fun? These quick online quizzes and tests cover
+          everything from world capitals and flags to space, animals, inventions, idioms and
+          brain teasers. There are no marks, no timers and no sign-up. Pick a topic you love, or
+          try a random quiz and see how much you really know.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-10">
+          Want a guide to every quiz before you start? Read{" "}
+          <Link
+            href="/blog/fun-quizzes-for-students-general-knowledge"
+            className="text-brand-orange font-semibold hover:underline"
+          >
+            our walkthrough of all {funQuizzes.length} fun quizzes for students
+          </Link>
+          .
+        </p>
+
+        <h2 className="text-2xl font-bold text-brand-navy mb-4">Frequently asked questions</h2>
+        <div className="space-y-3">
+          {faqs.map((faq) => (
+            <details key={faq.q} className="group rounded-xl border border-gray-200 bg-white p-4">
+              <summary className="cursor-pointer font-semibold text-brand-navy list-none flex justify-between items-center">
+                {faq.q}
+                <span className="text-gray-400 group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
+              </summary>
+              <p className="text-gray-700 mt-3 leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
         </div>
       </section>
 

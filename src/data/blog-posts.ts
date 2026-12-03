@@ -12079,7 +12079,7 @@ A: Yes. The quizzes cover core concepts common to all major Indian and internati
     featuredImageAlt: "Fun Quizzes infographic showing 15 general knowledge categories on dark navy background",
     content: `# 15 Free Fun Quizzes for Students: Test Your General Knowledge
 
-Not everything has to be about exams. Sometimes, the best way to learn is to explore questions that make you curious, surprised, or even a little competitive. That is exactly what our Fun Quizzes section is about.
+Not everything has to be about exams. Sometimes, the best way to learn is to explore questions that make you curious, surprised, or even a little competitive. That is exactly what our [Fun Quizzes section](/fun) is about.
 
 We have put together 15 quizzes across six categories — geography, science, history, general knowledge, language, and yes, even maths (but the fun kind). Each quiz has 15 questions, you get instant results, and there is nothing to sign up for. Just pick a topic and go.
 

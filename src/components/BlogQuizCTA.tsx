@@ -17,12 +17,18 @@ export function resolveQuizLink(category: string, grade: string) {
   const isChemistry = category === "Chemistry";
   const isBiology = category === "Biology";
   const isScience = ["Science", "Science Concepts"].includes(category) || isPhysics || isChemistry || isBiology;
+  // "Fun & Learning" posts with no grade (e.g. "All Ages") belong with the fun quizzes, not a graded subject quiz.
+  const isFun = category === "Fun & Learning" && !gradeMatch;
 
   let subject: string;
   let emoji: string;
   let href: string;
 
-  if (isPhysics) {
+  if (isFun) {
+    subject = "Fun";
+    emoji = "🎯";
+    href = "/fun";
+  } else if (isPhysics) {
     subject = "Physics";
     emoji = "⚡";
     href = `/quiz/physics/${primaryGrade}`;
@@ -49,19 +55,20 @@ export function resolveQuizLink(category: string, grade: string) {
     href = `/quiz/${primaryGrade}`;
   }
 
-  return { subject, emoji, href, primaryGrade };
+  return { subject, emoji, href, primaryGrade, isFun };
 }
 
 export default function BlogQuizCTA({ category, grade, variant = "inline" }: BlogQuizCTAProps) {
-  const { subject, emoji, href, primaryGrade } = resolveQuizLink(category, grade);
+  const { subject, emoji, href, primaryGrade, isFun } = resolveQuizLink(category, grade);
 
   const headlineText =
     variant === "mid"
       ? "Taking a quick break? Test yourself!"
       : "Want to test what you know?";
 
-  const bodyText =
-    variant === "mid"
+  const bodyText = isFun
+    ? "Try our free fun quizzes — 15 questions each, instant results, no sign-up."
+    : variant === "mid"
       ? `Pause and try a quick Grade ${primaryGrade} ${subject} quiz — see how much you've picked up so far.`
       : `Try our free Grade ${primaryGrade} ${subject} quiz — 25 questions, instant results, no sign-up.`;
 
