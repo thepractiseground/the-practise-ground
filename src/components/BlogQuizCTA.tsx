@@ -13,8 +13,8 @@ interface QuizLinkOverride {
   subject: string;
   emoji: string;
   href: string;
-  /** Replaces the default "Grade N Subject quiz" body text. */
-  body: string;
+  /** Replaces the default "Grade N Subject quiz" body text; omit to keep it. */
+  body?: string;
 }
 
 /** Posts whose best quiz destination can't be derived from category & grade. */
@@ -24,6 +24,12 @@ const POST_QUIZ_OVERRIDES: Record<string, QuizLinkOverride> = {
     emoji: "🗣️",
     href: "/third-language",
     body: "Try our free Hindi and Kannada grammar quizzes — instant results, no sign-up.",
+  },
+  // "Fun & Learning" + "Grade 5-8" would otherwise fall through to the English quiz.
+  "science-experiments-home-grade-5-8": {
+    subject: "Science",
+    emoji: "🔬",
+    href: "/quiz/science/5",
   },
 };
 
@@ -35,7 +41,7 @@ export function resolveQuizLink(category: string, grade: string, slug?: string) 
   const override = slug ? POST_QUIZ_OVERRIDES[slug] : undefined;
   if (override) {
     const { body, ...rest } = override;
-    return { ...rest, primaryGrade, customBody: body as string | undefined };
+    return { ...rest, primaryGrade, customBody: body };
   }
 
   const isMaths = ["Maths Concepts", "Maths Tips", "Problem Solving"].includes(category);
