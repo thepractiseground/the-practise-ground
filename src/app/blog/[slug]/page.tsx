@@ -253,7 +253,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           )}
 
           {/* Inline Quiz CTA — shown early so bounce visitors see it */}
-          <BlogQuizCTA category={post.category} grade={post.grade} variant="inline" />
+          <BlogQuizCTA category={post.category} grade={post.grade} slug={post.slug} variant="inline" />
 
           <div
             className="prose-content"
@@ -263,7 +263,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           {/* Topic quiz for top guides, otherwise the generic mid-article CTA */}
           {GUIDE_QUIZZES[post.slug] ? (
             (() => {
-              const link = resolveQuizLink(post.category, post.grade);
+              const link = resolveQuizLink(post.category, post.grade, post.slug);
               return (
                 <GuideMiniQuiz
                   slug={post.slug}
@@ -274,7 +274,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               );
             })()
           ) : (
-            <BlogQuizCTA category={post.category} grade={post.grade} variant="mid" />
+            <BlogQuizCTA category={post.category} grade={post.grade} slug={post.slug} variant="mid" />
           )}
         </article>
 

@@ -5,12 +5,38 @@ interface BlogQuizCTAProps {
   grade: string;
   /** "inline" = compact card after TOC, "mid" = slightly different copy for mid-article */
   variant?: "inline" | "mid";
+  /** Post slug, for per-post overrides in POST_QUIZ_OVERRIDES. */
+  slug?: string;
 }
 
-/** Determine subject, emoji, and quiz href from a blog post's category & grade. */
-export function resolveQuizLink(category: string, grade: string) {
+interface QuizLinkOverride {
+  subject: string;
+  emoji: string;
+  href: string;
+  /** Replaces the default "Grade N Subject quiz" body text. */
+  body: string;
+}
+
+/** Posts whose best quiz destination can't be derived from category & grade. */
+const POST_QUIZ_OVERRIDES: Record<string, QuizLinkOverride> = {
+  "why-learn-a-second-language-benefits-students": {
+    subject: "Third Language",
+    emoji: "🗣️",
+    href: "/third-language",
+    body: "Try our free Hindi and Kannada grammar quizzes — instant results, no sign-up.",
+  },
+};
+
+/** Determine subject, emoji, and quiz href from a blog post's category & grade (and optional slug). */
+export function resolveQuizLink(category: string, grade: string, slug?: string) {
   const gradeMatch = grade.match(/\d+/g);
   const primaryGrade = gradeMatch ? Number(gradeMatch[0]) : 8;
+
+  const override = slug ? POST_QUIZ_OVERRIDES[slug] : undefined;
+  if (override) {
+    const { body, ...rest } = override;
+    return { ...rest, primaryGrade, customBody: body as string | undefined };
+  }
 
   const isMaths = ["Maths Concepts", "Maths Tips", "Problem Solving"].includes(category);
   const isPhysics = category === "Physics";
@@ -55,19 +81,23 @@ export function resolveQuizLink(category: string, grade: string) {
     href = `/quiz/${primaryGrade}`;
   }
 
-  return { subject, emoji, href, primaryGrade, isFun };
+  const customBody = isFun
+    ? "Try our free fun quizzes — 15 questions each, instant results, no sign-up."
+    : undefined;
+
+  return { subject, emoji, href, primaryGrade, customBody };
 }
 
-export default function BlogQuizCTA({ category, grade, variant = "inline" }: BlogQuizCTAProps) {
-  const { subject, emoji, href, primaryGrade, isFun } = resolveQuizLink(category, grade);
+export default function BlogQuizCTA({ category, grade, variant = "inline", slug }: BlogQuizCTAProps) {
+  const { subject, emoji, href, primaryGrade, customBody } = resolveQuizLink(category, grade, slug);
 
   const headlineText =
     variant === "mid"
       ? "Taking a quick break? Test yourself!"
       : "Want to test what you know?";
 
-  const bodyText = isFun
-    ? "Try our free fun quizzes — 15 questions each, instant results, no sign-up."
+  const bodyText = customBody
+    ? customBody
     : variant === "mid"
       ? `Pause and try a quick Grade ${primaryGrade} ${subject} quiz — see how much you've picked up so far.`
       : `Try our free Grade ${primaryGrade} ${subject} quiz — 25 questions, instant results, no sign-up.`;
