@@ -115,12 +115,12 @@
           "answer": "C"
         },
         {
-          "question": "Ratio of gravitational to EM force between electrons:",
+          "question": "The ratio of gravitational to electrostatic force between two electrons is of the order of:",
           "options": [
-            "10^40",
-            "10^20",
+            "10⁴³",
+            "10⁻³",
             "1",
-            "10^-40"
+            "10⁻⁴³"
           ],
           "answer": "D"
         },
@@ -155,12 +155,12 @@
           "answer": "C"
         },
         {
-          "question": "Unified forces:",
+          "question": "At the atomic level, friction and the normal reaction arise from which fundamental force?",
           "options": [
-            "Gravity and EM",
-            "EM and weak nuclear",
-            "Strong and weak",
-            "All four"
+            "Gravitational",
+            "Electromagnetic",
+            "Strong nuclear",
+            "Weak nuclear"
           ],
           "answer": "B"
         },
@@ -175,7 +175,7 @@
           "answer": "D"
         },
         {
-          "question": "NOT mediated by particles:",
+          "question": "Which fundamental force has no experimentally confirmed mediating particle?",
           "options": [
             "Electromagnetic",
             "Strong nuclear",
@@ -195,12 +195,12 @@
           "answer": "C"
         },
         {
-          "question": "Strength of strong nuclear force:",
+          "question": "Compared with the electromagnetic force, the strong nuclear force is roughly:",
           "options": [
-            "10^-2",
-            "10^138 times EM",
-            "10^2",
-            "Similar"
+            "About 100 times weaker",
+            "About 100 times stronger",
+            "About 10³⁸ times stronger",
+            "Equal in strength"
           ],
           "answer": "B"
         },
@@ -230,7 +230,7 @@
             "Changeable",
             "Non-mathematical",
             "Locally applicable",
-            "Universal and deterministic"
+            "Universal (hold everywhere)"
           ],
           "answer": "D"
         },
@@ -245,12 +245,12 @@
           "answer": "A"
         },
         {
-          "question": "Electroweak theory unified:",
+          "question": "Which fundamental force binds electrons to the nucleus in an atom?",
           "options": [
-            "Gravity and EM",
-            "EM and weak",
-            "Strong and weak",
-            "All four"
+            "Strong nuclear",
+            "Electromagnetic",
+            "Weak nuclear",
+            "Gravitational"
           ],
           "answer": "B"
         }
@@ -341,12 +341,12 @@
           "answer": "A"
         },
         {
-          "question": "Same dimensions:",
+          "question": "Which pair of quantities has the same dimensions?",
           "options": [
-            "Work and Power",
-            "Energy and Power",
-            "Force and Pressure",
-            "Momentum and Force"
+            "Energy and power",
+            "Work and energy",
+            "Force and pressure",
+            "Momentum and force"
           ],
           "answer": "B"
         },
@@ -473,10 +473,10 @@
         {
           "question": "Not dimensionally homogeneous equation:",
           "options": [
-            "Always wrong",
-            "May be wrong",
+            "Always correct",
+            "May be correct",
             "Definitely wrong",
-            "SI units only"
+            "Correct in SI units only"
           ],
           "answer": "C"
         },
@@ -547,12 +547,12 @@
           "answer": "D"
         },
         {
-          "question": "Result of 5.0 × 2.5:",
+          "question": "The product 2.0 × 3.15, to the correct significant figures, is:",
           "options": [
-            "12.50",
-            "12.5",
-            "12",
-            "13"
+            "6.30",
+            "6.300",
+            "6.3",
+            "6"
           ],
           "answer": "C"
         },
@@ -700,7 +700,7 @@
           "question": "Mean absolute error:",
           "options": [
             "|Mean - Measurement| / n",
-            "Sum / n",
+            "Sum of absolute errors / n",
             "√(Sum²)",
             "Maximum only"
           ],
@@ -737,7 +737,7 @@
           "answer": "B"
         },
         {
-          "question": "Rounding 8.765 to 3 sig figs:",
+          "question": "Rounding 8.767 to 3 significant figures gives:",
           "options": [
             "8.77",
             "8.76",
@@ -747,12 +747,12 @@
           "answer": "A"
         },
         {
-          "question": "Scale uncertainty:",
+          "question": "A length read on a metre scale (least count 1 mm) as 25.3 cm has an uncertainty of:",
           "options": [
-            "Temperature",
-            "Width",
-            "Length",
-            "Height"
+            "±1 cm",
+            "±0.01 cm",
+            "±0.1 cm",
+            "±1 m"
           ],
           "answer": "C"
         },
@@ -863,12 +863,12 @@
           "answer": "D"
         },
         {
-          "question": "Different path, same distance:",
+          "question": "A particle moves along a semicircle of radius r. The ratio of its displacement to distance is:",
           "options": [
-            "1:1",
-            "1:4",
-            "2:1",
-            "1:2"
+            "1 : 1",
+            "π : 2",
+            "1 : 2",
+            "2 : π"
           ],
           "answer": "D"
         },
@@ -913,17 +913,17 @@
           "answer": "D"
         },
         {
-          "question": "Zero velocity means:",
+          "question": "If the average velocity over a time interval is zero, then:",
           "options": [
-            "Not moving",
-            "Displacement zero",
-            "Distance zero",
-            "Speed infinite"
+            "The body never moved",
+            "Net displacement is zero",
+            "Distance travelled is zero",
+            "Speed was infinite"
           ],
           "answer": "B"
         },
         {
-          "question": "s-t graph slope:",
+          "question": "The slope of a distance–time graph gives:",
           "options": [
             "Speed",
             "Velocity",
@@ -963,7 +963,7 @@
           "answer": "D"
         },
         {
-          "question": "Velocity vs speed relation:",
+          "question": "Relation between the magnitude of average velocity |v| and average speed s:",
           "options": [
             "v > s",
             "|v| ≤ s",
@@ -1129,7 +1129,7 @@
           "answer": "B"
         },
         {
-          "question": "Constant acceleration, 1st sec 10 m:",
+          "question": "Starting from rest with uniform acceleration, a body covers 10 m in the 1st second. Distance covered in the 2nd second:",
           "options": [
             "10 m",
             "20 m",
@@ -1162,9 +1162,9 @@
           "question": "Negative acceleration means:",
           "options": [
             "No acceleration",
-            "Moving backward",
-            "Decreasing velocity",
-            "At rest"
+            "Body must be moving backward",
+            "Acceleration in the negative direction",
+            "Body is at rest"
           ],
           "answer": "C"
         },
@@ -1199,7 +1199,7 @@
           "answer": "B"
         },
         {
-          "question": "Thrown up same height, g=10, u=20:",
+          "question": "A ball thrown up at 20 m/s returns to the same point. Time of flight (g = 10 m/s²):",
           "options": [
             "2 s",
             "4 s",
@@ -1229,7 +1229,7 @@
           "answer": "D"
         },
         {
-          "question": "Rest, 10 m in 1st sec:",
+          "question": "Starting from rest with uniform acceleration, a body covers 10 m in the 1st second. Total distance in the first 2 seconds:",
           "options": [
             "20 m",
             "30 m",
@@ -1415,12 +1415,12 @@
           "answer": "C"
         },
         {
-          "question": "Ball in moving train:",
+          "question": "A ball is dropped inside a train moving with uniform velocity. To a passenger, the ball falls:",
           "options": [
-            "20 m/s horizontal",
-            "Downward",
-            "At angle",
-            "No motion"
+            "Backward at an angle",
+            "Vertically downward",
+            "Forward in a parabola",
+            "Horizontally"
           ],
           "answer": "B"
         },
@@ -1455,12 +1455,12 @@
           "answer": "D"
         },
         {
-          "question": "Person on escalator:",
+          "question": "A person walks up a moving escalator in its direction of motion. The person's speed relative to the ground is the:",
           "options": [
-            "Escalator only",
-            "Product",
-            "Difference",
-            "Sum of both"
+            "Escalator speed only",
+            "Product of the speeds",
+            "Difference of the speeds",
+            "Sum of both speeds"
           ],
           "answer": "D"
         },
@@ -1515,7 +1515,7 @@
           "answer": "A"
         },
         {
-          "question": "If vAB = velocity A wrt B:",
+          "question": "If v_AB is the velocity of A with respect to B, the velocity of B with respect to A is:",
           "options": [
             "vAB",
             "2vAB",
@@ -1527,10 +1527,10 @@
         {
           "question": "Parabolic d-t graph:",
           "options": [
-            "Uniform",
-            "Uniform deceleration",
+            "Uniform velocity",
+            "Zero acceleration",
             "Uniformly accelerated",
-            "Variable motion"
+            "Variable acceleration"
           ],
           "answer": "C"
         }
@@ -1761,12 +1761,12 @@
           "answer": "A"
         },
         {
-          "question": "If the resultant of two equal forces is equal to either one, the angle between them is:",
+          "question": "Forces of 3 N and 4 N act at right angles. The angle the resultant makes with the 3 N force is about:",
           "options": [
+            "37°",
+            "45°",
             "90°",
-            "180°",
-            "60°",
-            "120°"
+            "53° (tan⁻¹ 4/3)"
           ],
           "answer": "D"
         },
@@ -3251,7 +3251,7 @@
           "options": [
             "0.5",
             "Larger than 0.5",
-            "0.1 to 0.01",
+            "Much smaller than sliding friction (about 0.001–0.01)",
             "1"
           ],
           "answer": "C"
@@ -3307,20 +3307,20 @@
           "answer": "B"
         },
         {
-          "question": "The friction on a freely rolling wheel is:",
+          "question": "For a wheel rolling without slipping, any friction at the point of contact is:",
           "options": [
-            "Static friction at point of contact",
-            "Kinetic friction always",
-            "Rolling friction equal to static max",
-            "Zero always"
+            "Static friction (the contact point is momentarily at rest)",
+            "Kinetic friction",
+            "Fluid friction",
+            "Always equal to μ_k·N"
           ],
           "answer": "A"
         },
         {
           "question": "A 5 kg block is pushed horizontally on a rough surface with μ_s=0.3, μ_k=0.2 (g=10). A force of 12 N:",
           "options": [
+            "Does not move the block (static friction of 12 N balances it)",
             "Moves the block with 0.4 m/s² acceleration",
-            "Does not move the block",
             "Moves with 1 m/s²",
             "Moves with 2 m/s²"
           ],
@@ -3506,7 +3506,7 @@
           "question": "Maximum speed on a level road of μ=0.5, r=20 m (g=10):",
           "options": [
             "5 m/s",
-            "√100 m/s",
+            "√50 m/s",
             "20 m/s",
             "10 m/s"
           ],
@@ -3679,12 +3679,12 @@
           "answer": "A"
         },
         {
-          "question": "Work done by friction is always:",
+          "question": "The work done by friction on a body:",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Depends on direction"
+            "Is always negative",
+            "Can be negative, positive or zero depending on the situation",
+            "Is always positive",
+            "Is always zero"
           ],
           "answer": "B"
         },
@@ -3783,7 +3783,7 @@
           "options": [
             "Work",
             "Power",
-            "Energy",
+            "Impulse",
             "Momentum"
           ],
           "answer": "A"
@@ -4203,10 +4203,10 @@
         {
           "question": "Perfectly inelastic collision means:",
           "options": [
-            "Bodies separate with same speed",
-            "No force acts",
+            "Bodies separate with the same speed",
+            "No force acts during impact",
             "Bodies stick together after collision",
-            "Maximum KE loss with bodies sticking"
+            "Kinetic energy is fully conserved"
           ],
           "answer": "C"
         },
@@ -4490,9 +4490,9 @@
           "question": "COM of a uniform hemispherical shell is at:",
           "options": [
             "R/2 from flat face",
-            "Radius/2",
+            "R/3 from flat face",
             "3R/8 from flat face",
-            "Centre"
+            "At the centre of curvature"
           ],
           "answer": "A"
         },
@@ -4511,7 +4511,7 @@
           "options": [
             "M·v_cm",
             "Σmᵢvᵢ",
-            "Both a and b",
+            "Both M·v_cm and Σmᵢvᵢ",
             "m/v"
           ],
           "answer": "C"
@@ -4597,12 +4597,12 @@
           "answer": "A"
         },
         {
-          "question": "Total linear momentum P equals:",
+          "question": "If the total momentum of an isolated system is zero, its centre of mass:",
           "options": [
-            "Mv_cm",
-            "Σpᵢ",
-            "Both",
-            "None"
+            "Moves with constant acceleration",
+            "Moves in a circle",
+            "Stays at rest",
+            "Must be at the origin"
           ],
           "answer": "C"
         }
@@ -4735,10 +4735,10 @@
         {
           "question": "SI unit of angular momentum:",
           "options": [
-            "kg·m²/s",
             "kg·m/s",
-            "J·s",
-            "Both a and c"
+            "N·m",
+            "kg·m²",
+            "kg·m²/s (equivalently J·s)"
           ],
           "answer": "D"
         },
@@ -5049,7 +5049,7 @@
           "answer": "D"
         },
         {
-          "question": "Rolling KE of ring = Translational KE × :",
+          "question": "For a rolling ring, rotational KE = translational KE ×",
           "options": [
             "1",
             "2",
@@ -5928,7 +5928,7 @@
             "Newton",
             "Pascal",
             "None (dimensionless)",
-            "m/m"
+            "Metre"
           ],
           "answer": "C"
         },
@@ -6972,7 +6972,7 @@
             "~336 J/g",
             "~2260 J/g",
             "~1 J/g",
-            "~2260 kJ/kg"
+            "~22.6 J/g"
           ],
           "answer": "B"
         },
@@ -7079,10 +7079,10 @@
         {
           "question": "Freezing point of water at 1 atm:",
           "options": [
-            "0°C",
             "100°C",
-            "273 K (same as 0°C)",
-            "Both a and c"
+            "4°C",
+            "−4°C",
+            "0°C (273.15 K)"
           ],
           "answer": "D"
         },
@@ -7521,10 +7521,10 @@
         {
           "question": "First law for adiabatic process:",
           "options": [
-            "ΔU = -W",
+            "ΔU = 0",
             "ΔU = Q",
             "Q=0 and ΔU=-W",
-            "W=0"
+            "W = 0"
           ],
           "answer": "C"
         },
@@ -7943,10 +7943,10 @@
         {
           "question": "Second law of thermodynamics (Kelvin-Planck):",
           "options": [
-            "No engine converts 100% heat into work",
-            "Heat flows from hot to cold",
-            "Both a and b",
-            "Energy is conserved"
+            "Heat flows spontaneously from cold to hot",
+            "Energy is always conserved",
+            "No engine working in a cycle can convert all the heat absorbed into work",
+            "Entropy of the universe decreases"
           ],
           "answer": "C"
         },
@@ -12420,10 +12420,10 @@
           "id": "p11-w48-q6",
           "question": "RMS speed of gas molecules = :",
           "options": [
-            "√(3RT/M)",
-            "√(3kT/m)",
-            "Both A and B",
-            "kT/m"
+            "√(2RT/M)",
+            "kT/m",
+            "√(3RT/M), which equals √(3kT/m)",
+            "√(RT/M)"
           ],
           "answer": "C"
         },
@@ -12486,10 +12486,10 @@
           "id": "p11-w48-q12",
           "question": "Mean free path λ = :",
           "options": [
-            "1/(√2 n π d²)",
-            "Both expressions (equivalent)",
             "kT/P",
-            "v/t"
+            "1/(√2 π d² n)",
+            "v/t",
+            "π d² n"
           ],
           "answer": "B"
         },
@@ -13272,7 +13272,7 @@
         },
         {
           "id": "p11-w51-q7",
-          "question": "Isothermal compression halves V. Work done on gas (nRT ln2):",
+          "question": "One mole of ideal gas at temperature T is compressed isothermally to half its volume. Work done on the gas is:",
           "options": [
             "nR/T",
             "-nRT",
@@ -13859,12 +13859,12 @@
           "answer": "A"
         },
         {
-          "question": "+q,-q at 2d, force on +Q at center",
+          "question": "Charges +q and −q are 2d apart. The force on a charge +Q placed at the midpoint is:",
           "options": [
-            "4kqQ/d²",
             "Zero",
+            "2kqQ/d², towards −q",
             "kqQ/d²",
-            "2kqQ/d²"
+            "4kqQ/d²"
           ],
           "answer": "B"
         },
@@ -13939,12 +13939,12 @@
           "answer": "C"
         },
         {
-          "question": "+q,-q,+q,-q at square corners",
+          "question": "Charges +q, −q, +q, −q sit at the corners of a square, alternating. The net force on any one charge is directed:",
           "options": [
-            "Zero",
-            "Diagonal",
-            "Away",
-            "Towards center"
+            "Zero (no net force)",
+            "Along a side",
+            "Away from the centre",
+            "Towards the centre"
           ],
           "answer": "D"
         },
@@ -13979,12 +13979,12 @@
           "answer": "B"
         },
         {
-          "question": "+2C and +3C at 1m repel",
+          "question": "Two charges of +2 C and +3 C are 1 m apart. The force between them is (k = 9×10⁹):",
           "options": [
             "6×10⁹ N",
-            "6×10⁸ N",
+            "5.4×10⁹ N",
             "5.4×10⁸ N",
-            "5.4×10⁹ N"
+            "5.4×10¹⁰ N"
           ],
           "answer": "D"
         },
@@ -14127,10 +14127,10 @@
         {
           "question": "Torque on dipole τ =",
           "options": [
-            "p×E",
-            "pE sinθ",
             "pE cosθ",
-            "p+E"
+            "pE sinθ",
+            "pE tanθ",
+            "p + E"
           ],
           "answer": "B"
         },
@@ -14165,12 +14165,12 @@
           "answer": "B"
         },
         {
-          "question": "Perpendicular bisector dipole field",
+          "question": "The electric field at a point on the perpendicular bisector (equatorial line) of a dipole is:",
           "options": [
-            "Along dipole",
-            "Parallel to axis",
+            "Antiparallel to the dipole moment p",
+            "Parallel to the dipole moment p",
             "Zero",
-            "Perpendicular"
+            "Perpendicular to the dipole axis"
           ],
           "answer": "A"
         },
@@ -14185,12 +14185,12 @@
           "answer": "C"
         },
         {
-          "question": "Dimension of electric field",
+          "question": "Dimensional formula of electric field:",
           "options": [
+            "[MLT⁻²A⁻¹]",
             "[LT⁻²A⁻¹]",
-            "[MLT⁻³A⁻¹]",
             "[ML²T⁻²A⁻¹]",
-            "[MLT⁻²A⁻¹]"
+            "[MLT⁻³A⁻¹]"
           ],
           "answer": "D"
         },
@@ -14783,12 +14783,12 @@
         },
         {
           "id": "p12-w4-q21",
-          "question": "Potential gradient has units:",
+          "question": "Potential gradient has the SI unit:",
           "options": [
-            "V/m",
-            "Both V/m and N/C are equivalent",
-            "N/C (same as E)",
-            "V·m"
+            "V·m",
+            "V/m (equivalently N/C)",
+            "V/m²",
+            "J/m"
           ],
           "answer": "B"
         },
