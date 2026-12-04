@@ -48,6 +48,14 @@ h1, h2, h3, h4, h5, h6 {
   @apply text-gray-700 leading-relaxed mb-4;
 }
 
+/* Indented blocks (sample letters): keep consecutive paragraphs visually joined */
+.markdown-indented {
+  @apply border-l-4 border-gray-200 pl-4 py-2 mb-0;
+}
+.markdown-indented + :not(.markdown-indented) {
+  @apply mt-4;
+}
+
 .markdown-link {
   @apply text-brand-orange hover:underline font-medium;
 }

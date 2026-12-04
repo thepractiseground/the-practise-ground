@@ -3624,20 +3624,23 @@ A: It's helpful for calculations, but geometry is about understanding relationsh
   },
   {
     slug: "letter-writing-format-guide",
-    title: "Letter Writing Format (2026): Formal & Informal Letters + Free PDF",
-    metaDescription: "Formal and informal letter format with sample letters, a scoring checklist and a free printable PDF pack for Class 8, 9 & 10 (CBSE, ICSE, Cambridge).",
-    keywords: ["formal letter format", "informal letter format", "letter writing english exam", "how to write a letter", "letter writing for students", "format of formal letter", "formal and informal letter format"],
-    excerpt: "Letter writing is a regular question in English exams worldwide. This guide teaches you the exact format for formal and informal letters with real examples.",
+    title: "Formal & Informal Letter Format 2026 (CBSE Class 10, 12) + PDF",
+    metaDescription: "Formal and informal letter format with examples, the CBSE 2026-27 pattern for Class 10 and 12 (word limits, marks, letter to the Editor, bio-data) and a free PDF.",
+    keywords: ["formal and informal letter format", "letter writing format", "formal letter format class 10 cbse 2026", "letter writing format class 12", "letter to the editor format", "job application with bio data", "formal letter format 2026", "informal letter format", "format of formal letter", "letter writing for students"],
+    excerpt: "Formal and informal letter format with full examples, plus exactly what CBSE asks in Class 10 and Class 12 for 2026-27: letter types, word limits, marks, letters to the Editor and job applications with bio-data.",
     author: "The Practise Ground Team",
     publishDate: "2026-02-15",
-    readTime: "8 min read",
+    lastModified: "2026-12-03",
+    readTime: "11 min read",
     category: "Exam Prep",
-    grade: "Grade 8-10",
+    grade: "Grade 8-12",
     featuredImage: "letter-writing-format-diagram.png",
     featuredImageAlt: "Letter Writing Format infographic showing formal and informal templates on dark navy background",
     content: `# Letter Writing Format: Formal and Informal Guide for Students
 
 Letter writing appears regularly in English exams worldwide—from CBSE and ICSE in India to Cambridge internationally. Whether you're writing a formal letter to the Principal or an informal letter to a friend, knowing the correct format is essential to score full marks. Let's learn both formats with examples!
+
+**CBSE Class 10 or 12?** Jump to the [CBSE letter writing pattern for 2026-27](#cbse-letter-writing-pattern-2026-27-class-10-and-class-12) for word limits, marks and the letter types your board asks for.
 
 ## Letter Writing Format at a Glance
 
@@ -3664,6 +3667,28 @@ Short on time? Use this quick-reference template, then read on for full worked e
 6. Signature — your first name
 
 **Free download:** [Letter Writing Pack (PDF) — blank templates, a scoring checklist and 6 sample letters](/posters/letter-writing-format-pack.pdf). Print it and practise offline.
+
+## CBSE Letter Writing Pattern 2026-27 (Class 10 and Class 12)
+
+If you are a CBSE student, this is what the board asks, taken from CBSE's official 2026-27 sample question papers and marking schemes.
+
+| CBSE 2026-27 | Class 10 | Class 12 |
+|---|---|---|
+| **Question** | Q4, Writing Skills | Q5, Creative Writing Skills |
+| **Letter type** | Formal only: a letter to an official (e.g. the Secretary of your Resident Welfare Association) or a letter to the Editor | A letter to the Editor or a job application with bio-data |
+| **Choice** | Attempt one of two (4A or 4B) | Attempt one of two (5A or 5B) |
+| **Word limit** | About 120 words | 120-150 words |
+| **Marks** | 5 | 5 |
+| **Marks split** | Format 1, Content 2, Organisation of ideas 1, Accuracy 1 | Format 1, Content 2, Organisation of ideas 1, Accuracy 1 |
+
+Four things to know:
+
+- **No informal letter.** Neither board paper includes one. The informal format below is still worth learning for school tests and other boards.
+- **Class 12 closings.** CBSE's marking scheme asks for *Yours truly,* in a letter to the Editor and *Yours sincerely,* in a job application.
+- **Format is only 1 mark out of 5.** Content, organisation and accuracy carry the other 4.
+- **No change for 2026-27.** CBSE says the question paper design is the same as last session.
+
+Jump to the [letter to the Editor format](#letter-to-the-editor-format) or the [job application with bio-data](#job-application-with-bio-data-class-12).
 
 ## Two Types of Letters
 
@@ -3721,6 +3746,8 @@ End with a formal closing:
 - **Respectfully yours,**
 
 Then add your name and signature.
+
+**CBSE Class 12 note:** the board's marking scheme asks for *Yours truly,* in a letter to the Editor and *Yours sincerely,* in a job application. Follow that in the board exam.
 
 ### Complete Formal Letter Example
 
@@ -3861,23 +3888,134 @@ Sign your name (first name is fine).
 
     I am writing to express my sincere gratitude for awarding me the merit scholarship...
 
+## Letter to the Editor Format
+
+A letter to the Editor raises a public issue through a newspaper. It is one of the choices in both the CBSE Class 10 and Class 12 papers.
+
+1. Sender's address
+2. Date
+3. The Editor, name of the newspaper, city
+4. Subject line
+5. Salutation: *Sir/Madam,*
+6. Body: introduce the issue, explain its effects, suggest solutions
+7. Complimentary close: *Yours truly,* (the closing CBSE's Class 12 marking scheme asks for)
+8. Your name
+
+### Letter to the Editor Example
+
+    B-14, Shanti Nagar
+    Pune - 411014
+    3 December 2026
+
+    The Editor
+    [Name of Newspaper]
+    Pune
+
+    Subject: Waterlogging on Roads After Every Rain
+
+    Sir,
+
+    Through the columns of your esteemed newspaper, I wish to draw the attention of the civic authorities to the severe waterlogging in Shanti Nagar after every spell of rain.
+
+    Blocked drains turn our main road into a pool within minutes. Schoolchildren wade through dirty water, two-wheelers skid, and stagnant water becomes a breeding ground for mosquitoes, raising the risk of dengue and malaria.
+
+    I request the Municipal Corporation to clean the drains before the monsoon, repair broken manhole covers and set up a helpline for residents to report blockages. Residents, too, must stop throwing plastic into drains.
+
+    I hope the authorities will act before the next monsoon.
+
+    Yours truly,
+    Rohan Mehta
+
+## Job Application with Bio-Data (Class 12)
+
+In CBSE Class 12 you may be asked to apply for a job advertised in a newspaper. You write two things: a **covering letter** and a **bio-data** attached as a separate enclosure.
+
+According to CBSE's marking scheme, the covering letter must:
+
+- Refer to the advertisement (newspaper and date)
+- Show why you are suitable for the post
+- Submit your application and mention the enclosed bio-data
+
+Close the covering letter with *Yours sincerely,*. CBSE's marking scheme asks for this closing even though the letter opens with "Dear Sir/Madam,".
+
+### Covering Letter Example
+
+    22, Civil Lines
+    Jaipur - 302006
+    3 December 2026
+
+    The HR Manager
+    [Name of Company]
+    Jaipur
+
+    Subject: Application for the Post of Content Writer
+
+    Dear Sir/Madam,
+
+    With reference to your advertisement in [Name of Newspaper] dated 1 December 2026, I wish to apply for the post of Content Writer in your organisation.
+
+    I have completed Class 12 with English as a core subject. I edited my school magazine for three years and won the inter-school essay competition. I believe my writing skills and eye for detail make me suitable for this role.
+
+    I am enclosing my bio-data for your consideration and would be grateful for an opportunity to attend an interview.
+
+    Yours sincerely,
+    Ananya Sharma
+
+    Enclosure: Bio-data
+
+### Bio-Data Example
+
+CBSE expects personal details, educational qualifications, work experience (if relevant) and references.
+
+    BIO-DATA
+
+    Name: Ananya Sharma
+    Address: 22, Civil Lines, Jaipur - 302006
+    Contact: [phone number], [email address]
+    Date of Birth: 14 June 2008
+
+    Educational Qualifications:
+    - Class 12 (CBSE), 2026
+    - Class 10 (CBSE), 2024
+
+    Experience:
+    - Editor, school magazine (2023-2026)
+
+    Skills and Achievements:
+    - Creative writing and editing
+    - First prize, inter-school essay competition
+
+    References:
+    1. [Name], Principal, [School Name], Jaipur
+    2. [Name], English Teacher, [School Name], Jaipur
+
 ## Tips for Scoring Full Marks in Letter Writing
 
-### Content (5-6 marks)
-- Include all necessary information
-- Answer all questions posed in the prompt
-- Use appropriate paragraphs
-- Keep the letter logically organized
+In CBSE board exams a letter is worth 5 marks. This is how CBSE's official 2026-27 marking scheme splits them:
 
-### Language (3-4 marks)
+| Part | Marks | What examiners look for |
+|------|-------|-------------------------|
+| Format | 1 | Every part in the right order: addresses, date, subject, salutation, close |
+| Content | 2 | Every point the question asks for, plus your own relevant ideas |
+| Organisation of ideas | 1 | Clear paragraphs that follow logically |
+| Accuracy | 1 | Correct spelling and grammar |
+
+Other boards and school tests may weigh these differently, but the same four things earn marks everywhere. Notice that format is only 1 mark: most marks come from what you write and how well you write it.
+
+### Content
+- Include all necessary information
+- Answer every part of the question
+- Add your own relevant ideas, not just the cues given
+
+### Organisation and Language
+- Use clear paragraphs: purpose, details, request or conclusion
 - Use correct grammar and spelling
 - Use appropriate vocabulary for the letter type
-- Avoid repetition
-- Use varied sentence structures
+- Avoid repetition and vary your sentences
 
 Brush up the grammar examiners reward: [subject–verb agreement](/blog/subject-verb-agreement-rules), [English tenses](/blog/english-tenses-explained-simply), and the [common mistakes students make](/blog/common-english-mistakes-students). A stronger [vocabulary](/blog/improve-english-vocabulary) lifts your Language score too.
 
-### Format (1-2 marks)
+### Format
 - Follow the correct format for formal or informal letters
 - Use proper salutation and closing
 - Include all required elements (date, address, subject)
@@ -3917,7 +4055,7 @@ Write an informal letter to your cousin congratulating them on their success in 
 
 Letter writing is a guaranteed question in your exam, and clean grammar is what turns a good letter into a full-marks one. Practise free, with no sign-up:
 
-- **English by grade:** [Class 8](/quiz/8), [Class 9](/quiz/9), [Class 10](/quiz/10)
+- **English by grade:** [Class 8](/quiz/8), [Class 9](/quiz/9), [Class 10](/quiz/10), [Class 11](/quiz/11), [Class 12](/quiz/12)
 - **Grammar drills:** [English grammar practice quizzes](/blog/english-grammar-practice-quizzes)
 - **Exam technique:** [How to score high in English board exams](/blog/score-high-english-board-exams)
 
@@ -3933,7 +4071,16 @@ A: A formal letter is for official or professional matters — it needs a subjec
 A: Start with "Dear Sir/Madam," (or "Dear Mr./Ms. [Name]," if you know them) and end with "Yours faithfully," when you opened with Sir/Madam, or "Yours sincerely," when you used the person's name.
 
 **Q: What is the letter writing format for Class 10?**
-A: Class 10 (CBSE/ICSE) uses the standard formal format above. Keep the body to three focused paragraphs — purpose, details, and a closing request — because marks are split across format, content, and language.
+A: In CBSE Class 10 (2026-27) the letter is a formal letter of about 120 words for 5 marks: either a letter to an official or a letter to the Editor. Use the formal format above. CBSE awards 1 mark for format, 2 for content, 1 for organisation of ideas and 1 for accuracy.
+
+**Q: What is the letter writing format for Class 12?**
+A: In CBSE Class 12 (2026-27) you choose between a letter to the Editor and a job application with bio-data, in 120-150 words for 5 marks. CBSE's marking scheme asks you to close a letter to the Editor with "Yours truly," and a job application with "Yours sincerely,".
+
+**Q: Is there an informal letter in CBSE Class 10?**
+A: No. CBSE's 2026-27 Class 10 sample paper has only formal letters. Informal letters can still appear in school tests and other boards, so check your own syllabus.
+
+**Q: Has the letter writing format changed in 2026?**
+A: CBSE says there is no change in the question paper design for 2026-27, and the parts of a formal letter are the same. What Class 12 students must remember is the closing CBSE asks for: "Yours truly," for a letter to the Editor and "Yours sincerely," for a job application.
 
 **Q: Do I need to include my address if writing informally?**
 A: It's optional. If your address helps in context (like writing from a holiday), include it. Otherwise, skip it.

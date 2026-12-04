@@ -124,6 +124,12 @@ export function markdownToHtml(markdown: string): ParsedMarkdown {
 
   // Paragraphs (double newline = paragraph break)
   const paragraphs = html.split("\n\n").map((para) => {
+    // A block whose every line is indented 4 spaces (sample letters, vocabulary cards)
+    // keeps its line breaks instead of collapsing into one line.
+    const lines = para.split("\n").filter((l) => l.trim() !== "");
+    if (lines.length > 0 && lines.every((l) => /^ {4}\S/.test(l))) {
+      return `<p class="markdown-p markdown-indented">${lines.map((l) => l.trim()).join("<br />")}</p>`;
+    }
     para = para.trim();
     if (
       !para.startsWith("<") ||
