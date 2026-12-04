@@ -8,6 +8,14 @@ import HeroImage from "@/components/HeroImage";
 import RelatedGuides from "@/components/RelatedGuides";
 import type { Metadata } from "next";
 
+/**
+ * Title test (started 4 Dec 2026): Indian searchers type "class 9 ... with answers",
+ * our titles say "Grade 9 English Practice". Grade 9 gets the "Class N ... with Answers"
+ * title; Grade 8 is the control (similar pages, CTR and position). Compare GSC CTR and
+ * clicks for /quiz/9/* vs /quiz/8/* around 1 Jan 2027, then roll out or revert.
+ */
+const CLASS_TITLE_TEST_GRADES: readonly number[] = [9];
+
 interface Props {
   params: Promise<{ grade: string; week: string }>;
 }
@@ -33,7 +41,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? `${enrichment.introduction.split('.').slice(0, 2).join('.')}. ${weekData.questions.length} free practice questions with instant scoring.`
     : `Take this free Grade ${grade} English quiz on ${topic}. ${weekData.questions.length} multiple-choice questions with instant scoring and explanations. Perfect for students aged ${GRADE_INFO[grade]?.ageRange}.`;
   return {
-    title: `${topic} Quiz – Grade ${grade} English Practice`,
+    title: CLASS_TITLE_TEST_GRADES.includes(grade)
+      ? `${topic} Quiz for Class ${grade} with Answers`
+      : `${topic} Quiz – Grade ${grade} English Practice`,
     description: metaDesc,
     keywords: [
       `grade ${grade} english quiz week ${weekNum}`,
