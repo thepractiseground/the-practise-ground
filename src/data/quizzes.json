@@ -46859,254 +46859,254 @@
       "topic": "Sentence Analysis (Subject, Predicate, Object, Complement, etc.)",
       "questions": [
         {
-          "question": "In \"The boy kicked the ball,\" the subject is:",
+          "question": "In 'The boy kicked the ball', the object is:",
           "options": [
+            "the ball",
             "The boy",
             "kicked",
-            "the ball",
             "kicked the ball"
           ],
           "answer": "A"
         },
         {
-          "question": "In \"The boy kicked the ball,\" the predicate is:",
+          "question": "In 'My brother is a pilot', the complement is:",
           "options": [
-            "The boy",
-            "kicked the ball",
-            "the ball",
-            "kicked"
+            "My brother",
+            "a pilot",
+            "is",
+            "brother"
           ],
           "answer": "B"
         },
         {
-          "question": "In \"The boy kicked the ball,\" the object is:",
+          "question": "In 'The teacher gave Riya a prize', the indirect object is:",
           "options": [
-            "The boy",
-            "kicked",
-            "the ball",
-            "kicked the ball"
+            "a prize",
+            "The teacher",
+            "gave",
+            "Riya"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'The teacher gave Riya a prize', the direct object is:",
+          "options": [
+            "Riya",
+            "The teacher",
+            "gave",
+            "a prize"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'The soup tastes delicious', the complement is:",
+          "options": [
+            "The soup",
+            "tastes",
+            "delicious",
+            "soup tastes"
           ],
           "answer": "C"
         },
         {
-          "question": "In \"She is a doctor,\" the complement is:",
+          "question": "In 'The children became very quiet', the complement is:",
           "options": [
-            "a doctor",
-            "she",
-            "is",
-            "doctor"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"They are playing cricket,\" the object is:",
-          "options": [
-            "cricket",
-            "playing",
-            "are",
-            "they"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"My brother is tall,\" the subject is:",
-          "options": [
-            "My brother",
-            "tall",
-            "is",
-            "brother"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"My brother is tall,\" the complement is:",
-          "options": [
-            "tall",
-            "is",
-            "brother",
-            "my"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The cat caught a mouse,\" the object is:",
-          "options": [
-            "a mouse",
-            "cat",
-            "caught",
-            "the cat"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The sun rises,\" the predicate is:",
-          "options": [
-            "rises",
-            "the sun",
-            "sun",
-            "rises the sun"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He gave me a gift,\" the indirect object is:",
-          "options": [
-            "me",
-            "gift",
-            "he",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He gave me a gift,\" the direct object is:",
-          "options": [
-            "gift",
-            "me",
-            "he",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The teacher praised the boy,\" the object is:",
-          "options": [
-            "the boy",
-            "teacher",
-            "praised",
-            "the teacher"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The dog barked loudly,\" the predicate is:",
-          "options": [
-            "barked loudly",
-            "dog",
-            "loudly",
-            "barked"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"She sings well,\" the complement is:",
-          "options": [
-            "well",
-            "sings",
-            "she",
-            "sing"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"We are friends,\" the complement is:",
-          "options": [
-            "friends",
-            "are",
-            "we",
-            "are friends"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The flowers are blooming,\" the predicate is:",
-          "options": [
-            "are blooming",
-            "flowers",
-            "blooming",
-            "are"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The children played outside,\" the object is:",
-          "options": [
-            "outside",
-            "children",
-            "played",
-            "the children"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He is a good boy,\" the complement is:",
-          "options": [
-            "a good boy",
-            "is",
-            "he",
-            "boy"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The birds are singing,\" the predicate is:",
-          "options": [
-            "are singing",
-            "birds",
-            "singing",
-            "are"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"She gave her friend a gift,\" the indirect object is:",
-          "options": [
-            "her friend",
-            "gift",
-            "she",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"She gave her friend a gift,\" the direct object is:",
-          "options": [
-            "gift",
-            "her friend",
-            "she",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The cat is sleeping,\" the predicate is:",
-          "options": [
-            "is sleeping",
-            "cat",
-            "sleeping",
-            "is"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The baby is crying,\" the complement is:",
-          "options": [
-            "crying",
-            "is",
-            "baby",
-            "is crying"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He became a doctor,\" the complement is:",
-          "options": [
-            "a doctor",
-            "he",
+            "The children",
             "became",
-            "doctor"
+            "children",
+            "very quiet"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'The dog barked loudly', the word 'loudly' is:",
+          "options": [
+            "the object",
+            "an adverb telling how the dog barked",
+            "the complement",
+            "the subject"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'We play cricket in the evening', the phrase 'in the evening' tells us:",
+          "options": [
+            "what we play",
+            "who plays",
+            "when the action happens",
+            "what we are"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Which sentence has no object?",
+          "options": [
+            "She wrote a letter.",
+            "He bought a car.",
+            "The baby slept.",
+            "They built a house."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Which sentence has a subject complement?",
+          "options": [
+            "My uncle bought a car.",
+            "My uncle is a lawyer.",
+            "My uncle drove slowly.",
+            "My uncle gave me a pen."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'They elected Arjun captain', the word 'captain' is:",
+          "options": [
+            "an object complement",
+            "the subject",
+            "the indirect object",
+            "the verb"
           ],
           "answer": "A"
         },
         {
-          "question": "In \"The sun shines,\" the predicate is:",
+          "question": "In 'She made her parents proud', the word 'proud' is:",
           "options": [
-            "shines",
-            "sun",
-            "the sun",
-            "shine"
+            "an object complement",
+            "the subject",
+            "the direct object",
+            "an adverb"
           ],
           "answer": "A"
+        },
+        {
+          "question": "In 'Rahul sent his friend an email', the direct object is:",
+          "options": [
+            "his friend",
+            "an email",
+            "Rahul",
+            "sent"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'The flowers in the vase smell sweet', the subject is:",
+          "options": [
+            "The flowers in the vase",
+            "the vase",
+            "smell sweet",
+            "sweet"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "In 'The flowers in the vase smell sweet', the predicate is:",
+          "options": [
+            "The flowers",
+            "smell sweet",
+            "in the vase",
+            "The flowers in the vase"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'Mother cooked a delicious meal for us', the object of 'cooked' is:",
+          "options": [
+            "a delicious meal",
+            "Mother",
+            "cooked",
+            "us"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "In 'The match was cancelled', the subject is:",
+          "options": [
+            "The match",
+            "was cancelled",
+            "cancelled",
+            "was"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A subject complement usually follows verbs such as:",
+          "options": [
+            "run, jump and swim",
+            "eat, write and read",
+            "give, send and lend",
+            "is, become and seem"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "The indirect object of a sentence usually tells us:",
+          "options": [
+            "what is done",
+            "to whom or for whom something is done",
+            "where the action happens",
+            "who does the action"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "'Sita reads every night.' This sentence has:",
+          "options": [
+            "a direct object",
+            "a subject complement",
+            "an indirect object",
+            "a subject and a verb but no object"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'The puppy looks hungry', the verb 'looks' is:",
+          "options": [
+            "a linking verb",
+            "a verb that takes an object",
+            "an adverb",
+            "a noun"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Which pattern does 'Grandpa told us a story' follow?",
+          "options": [
+            "Subject + Verb + Complement",
+            "Subject + Verb only",
+            "Subject + Verb + Object + Complement",
+            "Subject + Verb + Indirect Object + Direct Object"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Which pattern does 'The students painted the wall blue' follow?",
+          "options": [
+            "Subject + Verb + Indirect Object + Direct Object",
+            "Subject + Verb + Complement",
+            "Subject + Verb + Object + Complement",
+            "Subject + Verb only"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'The sun rises in the east', the phrase 'in the east' tells us:",
+          "options": [
+            "what the sun is",
+            "who rises",
+            "where the action happens",
+            "what rises"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'Who broke the vase?', the subject is:",
+          "options": [
+            "the vase",
+            "broke",
+            "Who",
+            "broke the vase"
+          ],
+          "answer": "C"
         }
       ]
     },
@@ -58893,252 +58893,252 @@
       "topic": "Sentence Analysis (Subject, Predicate, Object, Complement, etc.)",
       "questions": [
         {
-          "question": "In \"The boy kicked the ball,\" the subject is:",
+          "question": "In 'The man who lives next door is a famous author', the subject is:",
           "options": [
-            "The boy",
-            "kicked",
-            "the ball",
-            "kicked the ball"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The boy kicked the ball,\" the predicate is:",
-          "options": [
-            "The boy",
-            "kicked the ball",
-            "the ball",
-            "kicked"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In \"The boy kicked the ball,\" the object is:",
-          "options": [
-            "The boy",
-            "kicked",
-            "the ball",
-            "kicked the ball"
+            "The man",
+            "next door",
+            "The man who lives next door",
+            "a famous author"
           ],
           "answer": "C"
         },
         {
-          "question": "In \"She is a doctor,\" the complement is:",
+          "question": "In 'The man who lives next door is a famous author', the subject complement is:",
           "options": [
+            "is",
+            "The man",
+            "next door",
+            "a famous author"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'What he said surprised everyone', the subject is:",
+          "options": [
+            "he",
+            "What he said",
+            "everyone",
+            "surprised"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'I know that she is honest', the object of 'know' is:",
+          "options": [
+            "I",
+            "that she is honest",
+            "she",
+            "honest"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'The jury found him guilty', the word 'guilty' is:",
+          "options": [
+            "a subject complement",
+            "the direct object",
+            "an object complement",
+            "an adverb"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'The committee appointed her secretary', the direct object is:",
+          "options": [
+            "secretary",
+            "The committee",
+            "appointed",
+            "her"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'She seems tired today', the verb 'seems' is:",
+          "options": [
+            "a verb that takes an object",
+            "a linking verb",
+            "an auxiliary verb",
+            "a modal verb"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'The old lady gave the beggar some food', the indirect object is:",
+          "options": [
+            "some food",
+            "the beggar",
+            "The old lady",
+            "gave"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'Although it was raining, the match continued', the main clause is:",
+          "options": [
+            "Although it was raining",
+            "it was raining",
+            "the match continued",
+            "Although"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'He ran to the station because he was late', the clause 'because he was late' is:",
+          "options": [
+            "a noun clause",
+            "an adjective clause",
+            "an adverb clause of reason",
+            "the main clause"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'This is the house where my grandfather was born', the clause 'where my grandfather was born' is:",
+          "options": [
+            "a noun clause",
+            "an adverb clause of time",
+            "the main clause",
+            "an adjective clause describing 'house'"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'Go wherever you like', the clause 'wherever you like' is:",
+          "options": [
+            "an adverb clause of place",
+            "a noun clause",
+            "an adjective clause",
+            "the main clause"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "In 'To err is human', the subject is:",
+          "options": [
+            "human",
+            "is",
+            "is human",
+            "To err"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "In 'Swimming keeps you fit', the subject 'Swimming' is a:",
+          "options": [
+            "infinitive",
+            "participle used as an adjective",
+            "gerund",
+            "finite verb"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'Swimming keeps you fit', the word 'fit' is:",
+          "options": [
+            "an object complement",
+            "the subject",
+            "the indirect object",
+            "the verb"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "In 'The news that he had won delighted us', the clause 'that he had won' is:",
+          "options": [
+            "an adjective clause",
+            "a noun clause explaining 'news'",
+            "an adverb clause",
+            "the main clause"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In 'Seldom have I seen such courage', the subject is:",
+          "options": [
+            "I",
+            "Seldom",
+            "such courage",
+            "have"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "In 'Tired of waiting, the passengers left', the phrase 'Tired of waiting' is:",
+          "options": [
+            "the subject",
+            "a participial phrase describing 'the passengers'",
+            "the object",
+            "a noun clause"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Which sentence contains an object complement?",
+          "options": [
+            "Meera is the monitor.",
+            "Meera gave the class a speech.",
+            "Meera spoke clearly.",
+            "The class chose Meera monitor."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Which sentence follows the pattern Subject + Verb + Complement?",
+          "options": [
+            "The wind turned the pages.",
+            "She turned the car round.",
+            "They turned the key twice.",
+            "The weather turned cold."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Which sentence follows the pattern Subject + Verb + Indirect Object + Direct Object?",
+          "options": [
+            "She showed the visitors the gallery.",
+            "She showed great courage.",
+            "She is a guide.",
+            "She walked through the gallery."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "In 'The boy whose bicycle was stolen complained to the police', the verb of the main clause is:",
+          "options": [
+            "complained",
+            "was stolen",
+            "whose",
+            "bicycle"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "How many finite verbs are there in 'When the bell rang, the students left and the teacher locked the room'?",
+          "options": [
+            "two",
+            "one",
+            "three",
+            "four"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In 'He wants to become a doctor', the object of 'wants' is:",
+          "options": [
+            "to become a doctor",
             "a doctor",
-            "she",
-            "is",
-            "doctor"
+            "He",
+            "become"
           ],
           "answer": "A"
         },
         {
-          "question": "In \"They are playing cricket,\" the object is:",
+          "question": "In 'Never have I been so embarrassed', the verb phrase is split by the subject because the sentence begins with:",
           "options": [
-            "cricket",
-            "playing",
-            "are",
-            "they"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"My brother is tall,\" the subject is:",
-          "options": [
-            "My brother",
-            "tall",
-            "is",
-            "brother"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"My brother is tall,\" the complement is:",
-          "options": [
-            "tall",
-            "is",
-            "brother",
-            "my"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The cat caught a mouse,\" the object is:",
-          "options": [
-            "a mouse",
-            "cat",
-            "caught",
-            "the cat"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The sun rises,\" the predicate is:",
-          "options": [
-            "rises",
-            "the sun",
-            "sun",
-            "rises the sun"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He gave me a gift,\" the indirect object is:",
-          "options": [
-            "me",
-            "gift",
-            "he",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He gave me a gift,\" the direct object is:",
-          "options": [
-            "gift",
-            "me",
-            "he",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The teacher praised the boy,\" the object is:",
-          "options": [
-            "the boy",
-            "teacher",
-            "praised",
-            "the teacher"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The dog barked loudly,\" the predicate is:",
-          "options": [
-            "barked loudly",
-            "dog",
-            "loudly",
-            "barked"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"She sings well,\" the complement is:",
-          "options": [
-            "well",
-            "sings",
-            "she",
-            "sing"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"We are friends,\" the complement is:",
-          "options": [
-            "friends",
-            "are",
-            "we",
-            "are friends"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The flowers are blooming,\" the predicate is:",
-          "options": [
-            "are blooming",
-            "flowers",
-            "blooming",
-            "are"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The children played outside,\" the object is:",
-          "options": [
-            "outside",
-            "children",
-            "played",
-            "the children"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He is a good boy,\" the complement is:",
-          "options": [
-            "a good boy",
-            "is",
-            "he",
-            "boy"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The birds are singing,\" the predicate is:",
-          "options": [
-            "are singing",
-            "birds",
-            "singing",
-            "are"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"She gave her friend a gift,\" the indirect object is:",
-          "options": [
-            "her friend",
-            "gift",
-            "she",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"She gave her friend a gift,\" the direct object is:",
-          "options": [
-            "gift",
-            "her friend",
-            "she",
-            "gave"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The cat is sleeping,\" the predicate is:",
-          "options": [
-            "is sleeping",
-            "cat",
-            "sleeping",
-            "is"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The baby is crying,\" the complement is:",
-          "options": [
-            "crying",
-            "is",
-            "baby",
-            "is crying"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"He became a doctor,\" the complement is:",
-          "options": [
-            "a doctor",
-            "he",
-            "became",
-            "doctor"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In \"The sun shines,\" the predicate is:",
-          "options": [
-            "shines",
-            "sun",
-            "the sun",
-            "shine"
+            "a negative adverb",
+            "a noun clause",
+            "an object",
+            "a gerund"
           ],
           "answer": "A"
         }
