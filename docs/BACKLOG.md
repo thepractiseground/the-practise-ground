@@ -11,7 +11,11 @@
 
 ## Reviews / reminders
 - Classroom share data ~9 Dec; letter pack GSC 8 Dec; image search 15 Dec; GSC indexing re-check ~17 Dec; retention GA4 ~2 weeks after 18 Nov.
+- **~1 Jan 2027 — GSC review of the 3–4 Dec 2026 SEO batch** (see `SEO_STRATEGY.md` → "Dec 2026 batch"):
+  - **Grade 9 title test:** compare CTR + clicks of `/quiz/9/*` (test) vs `/quiz/8/*` (control) for the 28 days before 4 Dec vs after. Baseline Nov: G9 CTR 3.98% pos 6.7; G8 CTR 3.79% pos 6.6. If G9 CTR rises relative to G8 without losing position → roll "‹Topic› Quiz for Class N with Answers" to all grades (`CLASS_TITLE_TEST_GRADES` in `src/app/quiz/[grade]/[week]/page.tsx`); if worse → revert.
+  - `/fun` average position (baseline 7.2–8.3) and clicks/day (baseline 30–60).
+  - Letter guide class/CBSE queries (baseline ~16k impr at pos 6.5); active/passive and parts-of-speech CTR/position.
 - Ari manual: URL Inspection → "Request indexing" for ~5 new pages; add sidebar "Scheduled" reminders.
 
 ## Later
-Class 6–8 posters; extend in-guide quizzes after data; WhatsApp Channel; short videos (adult-framed English vocab, tpg-reel Remotion project); GA "Unassigned" spike; restrict `pdf_download` to same-origin links; mark `pdf_download` as a key event (Ari); update letter guide examples; Sanskrit pages for new books; Kannada → KSEEB.
+Class 6–8 posters; extend in-guide quizzes after data; WhatsApp Channel; short videos (adult-framed English vocab, tpg-reel Remotion project); GA "Unassigned" spike; restrict `pdf_download` to same-origin links; mark `pdf_download` as a key event (Ari); letter guide examples (done 4 Dec: CBSE 2026-27 section, editor letter, bio-data; the PDF pack may still teach "Yours faithfully" for editor letters — check against CBSE Class 12 marking scheme "Yours truly"); mental maths tricks post (pos 6.2, CTR normal for position — content depth, not snippet); Sanskrit pages for new books; Kannada → KSEEB.

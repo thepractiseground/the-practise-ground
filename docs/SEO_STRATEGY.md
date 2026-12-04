@@ -20,5 +20,14 @@ Free printable PDFs with QR + "print and pin on your classroom noticeboard" line
 - **Blocked by robots.txt (224) / Indexed though blocked (57):** OG/Twitter image routes were disallowed. Fixed: robots.txt now only disallows `/default-funnel-step-*`; OG/Twitter images are crawlable but served with `X-Robots-Tag: noindex` header (`next.config.ts`). Verify on production www, not previews.
 - Re-check GSC ~17 Dec 2026.
 
+## Dec 2026 batch (shipped 3–4 Dec, from Nov GSC export)
+- **Diagnosis:** blog = 62% of impressions but 10% of clicks (CTR 0.26%); quiz pages = 72% of clicks (CTR ~4%, pos 5–8). Pages at **position ~1 with <0.5% CTR** (trig, geometry, generic letter/voice head terms) are answered on the SERP (AI Overview / snippet): don't chase with titles; grow the rankable long tail instead.
+- `/fun`: H1 "Fun Quizzes & Tests to Take for Free", random-quiz button, intro + FAQ (FAQPage JSON-LD), link to the fun-quizzes blog post. Title untouched (11 Nov rewrite lifted CTR ~1.8%→2.6% at flat pos ~7.8).
+- `BlogQuizCTA`: "Fun & Learning" posts without a grade → `/fun`; per-post overrides (`POST_QUIZ_OVERRIDES`): second-language → `/third-language`, science-experiments → `/quiz/science/5`. Previously these fell through to the English Grade 8/5 quiz.
+- Letter guide: CBSE 2026-27 Class 10/12 pattern from official SQPs + marking schemes (Class 10: formal letter, ~120 words, 5 marks; Class 12: editor letter or job application + bio-data, 120–150 words, 5 marks; split Format 1/Content 2/Organisation 1/Accuracy 1; Class 12 closings "Yours truly" (editor) / "Yours sincerely" (job)). Fixed a ~10-mark split that was wrong for CBSE.
+- `markdown.ts`: paragraphs whose every line is 4-space indented keep line breaks (`.markdown-indented`); sample letters had collapsed addresses.
+- Active/passive: 12-tense chart, pronoun/modal/question/imperative/two-object rules, factual fixes, practice answers. Parts of speech: multi-role word table, 10-item practice with answers, CTA links.
+- **Title test:** Grade 9 English week pages "‹Topic› Quiz for Class 9 with Answers", Grade 8 control. Review ~1 Jan 2027 (BACKLOG).
+
 ## Measurement dates
 Letter pack GSC 28-day review 8 Dec; image search 15 Dec; Classroom share-click review ~9 Dec; physics numericals/distance/batch 2 about 4 weeks after ship.
