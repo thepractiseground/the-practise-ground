@@ -93205,10 +93205,10 @@
         {
           "question": "If A = {1, 2, 3} and relation R = {(1,1), (2,2), (3,3)}, then R is:",
           "options": [
-            "Not an equivalence relation",
-            "Symmetric",
-            "Transitive",
-            "Reflexive"
+            "Reflexive only",
+            "Symmetric but not transitive",
+            "Not reflexive",
+            "An equivalence relation (reflexive, symmetric and transitive)"
           ],
           "answer": "D"
         },
@@ -93305,7 +93305,7 @@
         {
           "question": "Which property is NOT satisfied by the relation 'is equal to' on real numbers?",
           "options": [
-            "Not one of the above",
+            "None: it satisfies all three",
             "Reflexive",
             "Symmetric",
             "Transitive"
@@ -93345,10 +93345,10 @@
         {
           "question": "A relation that is reflexive and transitive but not symmetric is called:",
           "options": [
-            "Neither",
             "Partial order",
-            "Both quasi-order and partial order",
-            "Quasi-order"
+            "Equivalence relation",
+            "Total order",
+            "A preorder (quasi-order)"
           ],
           "answer": "D"
         },
@@ -93356,19 +93356,19 @@
           "question": "The relation 'is perpendicular to' on lines is:",
           "options": [
             "Reflexive and transitive",
-            "Not reflexive and not transitive",
-            "Only symmetric",
-            "Equivalence relation"
+            "Symmetric, but neither reflexive nor transitive",
+            "An equivalence relation",
+            "Reflexive only"
           ],
           "answer": "B"
         },
         {
           "question": "If R = {(a,a), (b,b), (c,c), (a,b), (b,a)} on {a, b, c}, then R is:",
           "options": [
-            "Reflexive and symmetric",
-            "Transitive but not symmetric",
             "Symmetric but not transitive",
-            "Equivalence relation"
+            "Reflexive but not symmetric",
+            "An equivalence relation",
+            "Transitive but not reflexive"
           ],
           "answer": "C"
         },
@@ -93415,10 +93415,10 @@
         {
           "question": "A relation that is reflexive, symmetric, and antisymmetric must satisfy:",
           "options": [
-            "All elements are equal",
-            "The relation is empty",
+            "It must be empty",
+            "It must be the universal relation",
             "Every element is related only to itself",
-            "It is the identity relation"
+            "It relates every pair of distinct elements"
           ],
           "answer": "C"
         },
@@ -93481,10 +93481,10 @@
         {
           "question": "A function that is both one-one and onto is called:",
           "options": [
-            "Surjective",
-            "Injective",
+            "Surjective only",
+            "Injective only",
             "Bijective",
-            "Invertible"
+            "Constant"
           ],
           "answer": "C"
         },
@@ -93632,18 +93632,18 @@
           "question": "A function f: {a, b, c} → {1, 2, 3} is onto if and only if:",
           "options": [
             "Every element of {1, 2, 3} is mapped",
-            "f is not one-one",
-            "f is bijective",
-            "f is one-one"
+            "f(a) = 1",
+            "f is constant",
+            "f(a) ≠ f(b) for some a, b"
           ],
           "answer": "A"
         },
         {
           "question": "If f(x) = aˣ where a > 0, a ≠ 1, then f is:",
           "options": [
-            "Not bijective",
             "Not one-one",
-            "Not onto ℝ",
+            "Not onto ℝ⁺",
+            "Neither one-one nor onto",
             "Bijective from ℝ to ℝ⁺"
           ],
           "answer": "D"
@@ -93689,22 +93689,22 @@
           "answer": "B"
         },
         {
-          "question": "If f: A → B and |A| = 5, |B| = 3, then f can be:",
+          "question": "If f: A → B with |A| = 5 and |B| = 3, then f:",
           "options": [
-            "One-one only if |A| ≤ |B|",
-            "One-one and onto simultaneously",
-            "Bijective",
-            "Onto only if |A| ≥ |B|"
+            "Must be one-one",
+            "Cannot be onto",
+            "Must be bijective",
+            "Cannot be one-one"
           ],
           "answer": "D"
         },
         {
           "question": "The function f(x) = |x| on ℝ is:",
           "options": [
-            "Bijective onto ℝ⁺ ∪ {0}",
-            "Not surjective to ℝ",
+            "Bijective on ℝ",
+            "One-one",
             "Not injective",
-            "One-one"
+            "Onto ℝ"
           ],
           "answer": "C"
         }
@@ -93720,7 +93720,7 @@
             "2x + 2",
             "2x + 1",
             "x + 3",
-            "2(x + 1)"
+            "2x + 3"
           ],
           "answer": "A"
         },
@@ -93817,7 +93817,7 @@
         {
           "question": "If f(x) = e^x and g(x) = ln(x), then (f ∘ g)(5) equals:",
           "options": [
-            "e^(ln 5)",
+            "1/5",
             "e^5",
             "ln(5)",
             "5"
@@ -93839,7 +93839,7 @@
           "options": [
             "−1",
             "1",
-            "|1 - 2|",
+            "3",
             "0"
           ],
           "answer": "B"
@@ -93847,10 +93847,10 @@
         {
           "question": "If (f ∘ g)(x) = x for all x in the domain, then g is called:",
           "options": [
-            "The identity of f",
-            "The right inverse of f",
-            "The inverse of f",
-            "The left inverse of f"
+            "A left inverse of f",
+            "The identity function",
+            "The derivative of f",
+            "A right inverse of f"
           ],
           "answer": "D"
         },
@@ -93897,7 +93897,7 @@
         {
           "question": "If f(x) = 2x + 1 and g(x) = 3x - 5, then (f ∘ g)⁻¹(x) equals:",
           "options": [
-            "(x - 1)/(6) + 5/3",
+            "(x + 1)/6",
             "(x - 9)/6",
             "(x + 9)/6",
             "(6x - 1)/9"
@@ -93994,7 +93994,7 @@
           "question": "A matrix with all elements equal to zero is called:",
           "options": [
             "Zero matrix",
-            "Null matrix",
+            "Unit matrix",
             "Identity matrix",
             "Scalar matrix"
           ],
@@ -94003,10 +94003,10 @@
         {
           "question": "The diagonal matrix where all diagonal elements are 1 is called:",
           "options": [
-            "Unit matrix",
             "Zero matrix",
-            "Identity matrix",
-            "Both Identity and Unit"
+            "Null matrix",
+            "Identity (unit) matrix",
+            "Row matrix"
           ],
           "answer": "C"
         },
@@ -94051,12 +94051,12 @@
           "answer": "C"
         },
         {
-          "question": "A matrix in which every element is the same scalar k is called:",
+          "question": "A diagonal matrix whose diagonal elements are all equal to k is called:",
           "options": [
-            "Identity matrix",
+            "Row matrix",
             "Scalar matrix",
             "Zero matrix",
-            "Diagonal matrix"
+            "Column matrix"
           ],
           "answer": "B"
         },
@@ -94103,7 +94103,7 @@
         {
           "question": "The element in the i-th row and j-th column of matrix A is denoted as:",
           "options": [
-            "A[i,j]",
+            "aᵢ₊ⱼ",
             "aⱼᵢ",
             "aᵢⱼ",
             "a[j,i]"
@@ -94270,7 +94270,7 @@
         {
           "question": "The additive identity for matrices is:",
           "options": [
-            "Null matrix",
+            "Diagonal matrix",
             "Identity matrix",
             "Zero matrix",
             "Unit matrix"
@@ -94360,10 +94360,10 @@
         {
           "question": "If A + B = 0 (zero matrix), then B is called:",
           "options": [
-            "The additive inverse of A",
             "The additive identity",
-            "The negative of A",
-            "Both additive inverse and negative"
+            "The transpose of A",
+            "The inverse A⁻¹",
+            "The additive inverse (negative) of A"
           ],
           "answer": "D"
         },
@@ -94373,7 +94373,7 @@
             "kA + kB",
             "kA + B",
             "A + kB",
-            "k(A) + k(B)"
+            "k²A + k²B"
           ],
           "answer": "A"
         },
@@ -94470,12 +94470,12 @@
         },
         {
           "id": "12-w5-q25",
-          "question": "If A = [[1,2],[3,4]], then 2A equals:",
+          "question": "If A = [[1, 2], [3, 4]], then A − 2A equals:",
           "options": [
-            "[[2,4],[6,8]]",
-            "[[1,2],[3,4]]",
-            "[[2,2],[4,4]]",
-            "[[4,8],[12,16]]"
+            "[[−1, −2], [−3, −4]]",
+            "[[1, 2], [3, 4]]",
+            "[[0, 0], [0, 0]]",
+            "[[−2, −4], [−6, −8]]"
           ],
           "answer": "A"
         }
@@ -94686,12 +94686,12 @@
           "answer": "C"
         },
         {
-          "question": "The associative property (AB)C = A(BC) is important for:",
+          "question": "If A is 2 × 3, B is 3 × 3 and C is 3 × 1, then the order of ABC is:",
           "options": [
-            "Computational efficiency",
-            "Correctness of result",
-            "Both efficiency and correctness",
-            "Neither efficiency nor correctness"
+            "2 × 1",
+            "3 × 1",
+            "2 × 3",
+            "1 × 2"
           ],
           "answer": "A"
         },
@@ -94717,23 +94717,23 @@
         },
         {
           "id": "12-w6-q24",
-          "question": "Which property does matrix multiplication always have?",
+          "question": "If A = [[1, 0], [0, 0]], then A² equals:",
           "options": [
-            "Associative",
-            "Always commutative",
-            "Never associative",
-            "Always equal to zero"
+            "[[1, 0], [0, 0]]",
+            "[[0, 0], [0, 0]]",
+            "[[1, 0], [0, 1]]",
+            "[[2, 0], [0, 0]]"
           ],
           "answer": "A"
         },
         {
           "id": "12-w6-q25",
-          "question": "If A is 2×3 and B is 3×4, AB is of order:",
+          "question": "If A = [[0, 1], [0, 0]], then A² equals:",
           "options": [
-            "3×3",
-            "2×4",
-            "4×2",
-            "Not defined"
+            "[[0, 1], [0, 0]]",
+            "[[0, 0], [0, 0]]",
+            "[[1, 0], [0, 1]]",
+            "[[0, 0], [1, 0]]"
           ],
           "answer": "B"
         }
@@ -94746,10 +94746,10 @@
         {
           "question": "The transpose of a matrix A is denoted as:",
           "options": [
-            "A'",
-            "A^T",
-            "Aᵗ",
-            "All of the above"
+            "A⁻¹",
+            "Aᵀ (also written A′)",
+            "adj A",
+            "|A|"
           ],
           "answer": "B"
         },
@@ -94796,7 +94796,7 @@
         {
           "question": "Which of the following is a symmetric matrix?",
           "options": [
-            "[[1, 0], [0, 1]]",
+            "[[0, 1], [−1, 0]]",
             "[[1, 2], [3, 4]]",
             "[[1, 2], [−2, 3]]",
             "[[1, 2], [2, 3]]"
@@ -94888,7 +94888,7 @@
           "options": [
             "Invertible",
             "Symmetric",
-            "Equal to -A",
+            "Equal to A",
             "Also skew-symmetric"
           ],
           "answer": "D"
@@ -94907,9 +94907,9 @@
           "question": "If A is symmetric and B is symmetric, then AB is:",
           "options": [
             "Always symmetric",
-            "Not necessarily symmetric",
-            "Symmetric only if AB = BA",
-            "Skew-symmetric"
+            "Symmetric if and only if AB = BA",
+            "Always skew-symmetric",
+            "Never symmetric"
           ],
           "answer": "B"
         },
@@ -94956,10 +94956,10 @@
         {
           "question": "A matrix that equals its own transpose is called:",
           "options": [
-            "Orthogonal",
+            "Skew-symmetric",
             "Symmetric",
-            "Self-adjoint",
-            "Hermitian"
+            "Orthogonal",
+            "Singular"
           ],
           "answer": "B"
         },
@@ -95234,20 +95234,20 @@
           "question": "For an orthogonal matrix A, det(A) equals:",
           "options": [
             "0",
-            "1",
+            "2",
             "±1",
-            "−1"
+            "Any real number"
           ],
           "answer": "C"
         },
         {
           "id": "12-w8-q25",
-          "question": "Determinant of [[2,3],[1,4]]:",
+          "question": "Determinant of [[3, 1], [5, 2]]:",
           "options": [
-            "5",
+            "1",
             "11",
-            "-5",
-            "8"
+            "−1",
+            "6"
           ],
           "answer": "A"
         }
@@ -95312,8 +95312,8 @@
           "options": [
             "det(A) × det(B)",
             "det(A) + det(B)",
-            "det(BA)",
-            "All of the above"
+            "det(A) − det(B)",
+            "det(A + B)"
           ],
           "answer": "A"
         },
@@ -95490,21 +95490,21 @@
         {
           "question": "The multiplicative property states: det(ABC) equals:",
           "options": [
-            "det(A) × det(BC)",
             "det(A) + det(B) + det(C)",
+            "det(A + B + C)",
             "det(A) × det(B) × det(C)",
-            "All of the above"
+            "det(A) × det(B) + det(C)"
           ],
           "answer": "C"
         },
         {
           "id": "12-w9-q25",
-          "question": "If two rows of a determinant are identical, its value is:",
+          "question": "If A is a 3 × 3 matrix with det(A) = 2, then det(A⁻¹) is:",
           "options": [
-            "Sum of diagonals",
-            "1",
-            "Undefined",
-            "0"
+            "2",
+            "−2",
+            "1/8",
+            "1/2"
           ],
           "answer": "D"
         }
@@ -95608,7 +95608,7 @@
           "question": "For matrices A and B, if AB = I, then B is called:",
           "options": [
             "The adjoint of A",
-            "The left inverse of A",
+            "The transpose of A",
             "The determinant of A",
             "The right inverse of A"
           ],
@@ -95797,7 +95797,7 @@
             "Consistent and dependent",
             "Inconsistent (no solution)",
             "Consistent and independent",
-            "Dependent only"
+            "Consistent with exactly two solutions"
           ],
           "answer": "A"
         },
@@ -96035,7 +96035,7 @@
             "f(a) exists",
             "lim(x→a) f(x) = f(a)",
             "lim(x→a) f(x) exists",
-            "All of the above"
+            "f(a) = 0"
           ],
           "answer": "B"
         },
@@ -96104,7 +96104,7 @@
           "options": [
             "Continuous at x = a",
             "Discontinuous at x = a",
-            "May be continuous",
+            "Undefined at x = a",
             "Never continuous"
           ],
           "answer": "A"
@@ -96132,10 +96132,10 @@
         {
           "question": "A removable discontinuity at x = a means:",
           "options": [
-            "The function has a jump",
+            "The left and right limits differ",
             "lim(x→a) f(x) does not exist",
-            "f(a) is not defined",
-            "lim(x→a) f(x) exists but ≠ f(a)"
+            "f is unbounded near a",
+            "lim(x→a) f(x) exists but f(a) is undefined or differs from it"
           ],
           "answer": "D"
         },
@@ -96202,8 +96202,8 @@
         {
           "question": "The function f(x) = (x² − 1)/(x − 1) for x ≠ 1 and f(1) = 2 is:",
           "options": [
-            "Discontinuous at x = 1",
             "Continuous at x = 1",
+            "Discontinuous at x = 1",
             "Has a jump discontinuity",
             "Unbounded at x = 1"
           ],
@@ -96222,10 +96222,10 @@
         {
           "question": "For the piecewise function f(x) = {x if x ≤ 1, 3 − x if x > 1} at x = 1:",
           "options": [
-            "Discontinuous",
             "Continuous",
-            "Has jump",
-            "Unbounded"
+            "Discontinuous (left limit 1, right limit 2)",
+            "Continuous and differentiable",
+            "A removable discontinuity"
           ],
           "answer": "B"
         },
@@ -96242,7 +96242,7 @@
         {
           "question": "The logarithmic function ln(x) is continuous on:",
           "options": [
-            "[0, 0]",
+            "[1, ∞)",
             "[0, ∞)",
             "(−∞, ∞)",
             "(0, ∞)"
@@ -96351,8 +96351,8 @@
           "question": "The function f(x) = x^(1/3) at x = 0:",
           "options": [
             "Is continuous but not differentiable",
-            "Is differentiable",
-            "Has a vertical tangent",
+            "Is differentiable with f'(0) = 0",
+            "Is discontinuous",
             "Both continuous and differentiable"
           ],
           "answer": "A"
@@ -96391,7 +96391,7 @@
           "question": "For a function to be differentiable at x = a, it must first be:",
           "options": [
             "Increasing at x = a",
-            "Defined at x = a",
+            "Zero at x = a",
             "Positive at x = a",
             "Continuous at x = a"
           ],
@@ -96413,7 +96413,7 @@
             "Local maximum",
             "Local minimum",
             "Inflection point",
-            "Critical point"
+            "Point of discontinuity"
           ],
           "answer": "B"
         },
@@ -96422,7 +96422,7 @@
           "options": [
             "f'(a) = ±∞",
             "f'(a) = 0",
-            "f'(a) is undefined",
+            "f'(a) = 1",
             "f'(a) is large"
           ],
           "answer": "A"
@@ -96480,10 +96480,10 @@
         {
           "question": "If a function is differentiable at every point in its domain, it is called:",
           "options": [
-            "Differentiable on its domain",
-            "Smooth",
-            "Regular",
-            "All of the above"
+            "Piecewise continuous",
+            "Bounded",
+            "Periodic",
+            "Differentiable on its domain"
           ],
           "answer": "D"
         },
@@ -96530,12 +96530,12 @@
         },
         {
           "id": "12-w13-q25",
-          "question": "f(x) = |x| at x = 0 is:",
+          "question": "f(x) = x|x| at x = 0 is:",
           "options": [
+            "Differentiable, with f'(0) = 0",
             "Continuous but not differentiable",
-            "Differentiable",
-            "Neither",
-            "Constant"
+            "Discontinuous",
+            "Differentiable, with f'(0) = 1"
           ],
           "answer": "A"
         }
@@ -96777,23 +96777,23 @@
         },
         {
           "id": "12-w14-q24",
-          "question": "d/dx(eˣ) equals:",
+          "question": "d/dx(x·eˣ) equals:",
           "options": [
+            "eˣ(x + 1)",
+            "xeˣ",
             "eˣ",
-            "xeˣ⁻¹",
-            "1",
-            "ln x"
+            "eˣ(x − 1)"
           ],
           "answer": "A"
         },
         {
           "id": "12-w14-q25",
-          "question": "d/dx(ln x) equals:",
+          "question": "d/dx(x ln x) equals:",
           "options": [
-            "-1/x",
             "ln x",
-            "x",
-            "1/x"
+            "1/x",
+            "x/ln x",
+            "ln x + 1"
           ],
           "answer": "D"
         }
@@ -96819,7 +96819,7 @@
             "5(3x²)⁴ × 6x",
             "5(3x² + 1)⁴",
             "5(3x² + 1)⁴ × 6x",
-            "30x(3x² + 1)⁴"
+            "6x(3x² + 1)⁵"
           ],
           "answer": "C"
         },
@@ -96876,7 +96876,7 @@
         {
           "question": "For the equation x³ + y³ = 6xy, using implicit differentiation gives dy/dx as:",
           "options": [
-            "(x² − 2y)/(2x − y²)",
+            "(x² − 2y)/(y² − 2x)",
             "(2y − x²)/(y² − 2x)",
             "(2y − x²)/(2x − y²)",
             "1"
@@ -96904,12 +96904,12 @@
           "answer": "D"
         },
         {
-          "question": "If y = (x² + 1)³(x³ + 2)², then by chain rule and product rule, dy/dx involves:",
+          "question": "If y = (x² + 1)³, then dy/dx equals:",
           "options": [
-            "Product of derivatives times derivatives of inside functions",
-            "Sum of derivatives",
-            "Only chain rule",
-            "No chain rule needed"
+            "6x(x² + 1)²",
+            "3(x² + 1)²",
+            "6x(x² + 1)³",
+            "2x(x² + 1)²"
           ],
           "answer": "A"
         },
@@ -96926,10 +96926,10 @@
         {
           "question": "Differentiating x² + 2xy + y² = 5 implicitly gives dy/dx as:",
           "options": [
-            "−(x + y)/(y + x)",
-            "−(2x + 2y)/(2x + 2y)",
-            "−(x + y)/(x + y)",
-            "0"
+            "1",
+            "0",
+            "−1",
+            "−x/y"
           ],
           "answer": "C"
         },
@@ -97036,12 +97036,12 @@
         },
         {
           "id": "12-w15-q24",
-          "question": "If x² + y² = 25, dy/dx equals:",
+          "question": "If xy = 4, then dy/dx equals:",
           "options": [
-            "x/y",
-            "-x/y",
-            "-y/x",
-            "y/x"
+            "y/x",
+            "−y/x",
+            "−x/y",
+            "4/x"
           ],
           "answer": "B"
         },
@@ -97205,10 +97205,10 @@
         {
           "question": "The rate of change of population P(t) at time t is:",
           "options": [
-            "Both dP/dt and P'(t)",
-            "P'(t)",
             "dP/dt",
-            "ΔP/Δt"
+            "P(t)/t",
+            "ΔP",
+            "∫P dt"
           ],
           "answer": "A"
         },
@@ -97225,10 +97225,10 @@
         {
           "question": "The profit function is P(x) = R(x) − C(x). The marginal profit is:",
           "options": [
-            "P'(x)",
-            "R'(x) − C'(x)",
-            "Both P'(x) and R'(x) − C'(x)",
-            "Revenue − Cost"
+            "R(x) − C(x)",
+            "R'(x) + C'(x)",
+            "P'(x) = R'(x) − C'(x)",
+            "P(x)/x"
           ],
           "answer": "C"
         },
@@ -97305,12 +97305,12 @@
         },
         {
           "id": "12-w16-q25",
-          "question": "Radius of circle grows at 2 cm/s. Rate of area growth at r = 5:",
+          "question": "The side of a square increases at 3 cm/s. The rate of increase of its area when the side is 10 cm is:",
           "options": [
-            "4π cm²/s",
-            "10π cm²/s",
-            "25π cm²/s",
-            "20π cm²/s"
+            "30 cm²/s",
+            "100 cm²/s",
+            "6 cm²/s",
+            "60 cm²/s"
           ],
           "answer": "D"
         }
@@ -97386,14 +97386,14 @@
             "Local minimum",
             "Local maximum",
             "Inflection point",
-            "Critical point"
+            "Point of discontinuity"
           ],
           "answer": "B"
         },
         {
           "question": "If f'(x) changes from negative to positive at x = c, then x = c is a:",
           "options": [
-            "Critical point",
+            "Point of discontinuity",
             "Local maximum",
             "Inflection point",
             "Local minimum"
@@ -97523,10 +97523,10 @@
         {
           "question": "If f'(x) = 3x²(x − 2), then f is decreasing on:",
           "options": [
-            "(−∞, 0) ∪ (2, ∞)",
-            "(0, 2)",
+            "(0, 2) only",
+            "(−∞, 2)",
             "(2, ∞)",
-            "Nowhere"
+            "(−∞, 0) ∪ (2, ∞)"
           ],
           "answer": "B"
         },
@@ -97591,7 +97591,7 @@
         {
           "question": "The Second Derivative Test states: If f'(c) = 0 and f''(c) > 0, then x = c is a:",
           "options": [
-            "Critical point",
+            "Point of discontinuity",
             "Local maximum",
             "Inflection point",
             "Local minimum"
@@ -97731,7 +97731,7 @@
         {
           "question": "The critical numbers of f(x) = x³ − 12x are:",
           "options": [
-            "x = ±√4",
+            "x = ±4",
             "x = 0 only",
             "x = −2, 2",
             "x = 1, 3"
@@ -97759,12 +97759,12 @@
           "answer": "C"
         },
         {
-          "question": "If f''(x) doesn't change sign at a point where f'(x) = 0, then it's a:",
+          "question": "If f'(c) = 0 and f''(x) does not change sign at x = c, then x = c is:",
           "options": [
-            "Inflection point",
+            "Always an inflection point",
             "Not an inflection point",
-            "Local extremum",
-            "Saddle point"
+            "Always a local maximum",
+            "A point of discontinuity"
           ],
           "answer": "B"
         },
@@ -98068,23 +98068,23 @@
         },
         {
           "id": "12-w19-q24",
-          "question": "∫ xⁿ dx (n ≠ -1):",
+          "question": "∫ (2x + 3) dx equals:",
           "options": [
-            "nxⁿ⁻¹ + C",
-            "xⁿ⁺¹/(n+1) + C",
-            "xⁿ⁻¹/(n-1) + C",
-            "xⁿ/n + C"
+            "2x² + 3x + C",
+            "x² + 3x + C",
+            "x² + C",
+            "2 + C"
           ],
           "answer": "B"
         },
         {
           "id": "12-w19-q25",
-          "question": "∫ (1/x) dx:",
+          "question": "∫ 4 cos(x) dx equals:",
           "options": [
-            "x ln x + C",
-            "1/x + C",
-            "-1/x² + C",
-            "ln|x| + C"
+            "−4 sin(x) + C",
+            "4 cos(x) + C",
+            "sin(4x) + C",
+            "4 sin(x) + C"
           ],
           "answer": "D"
         }
@@ -98199,7 +98199,7 @@
           "options": [
             "−e^(x) + C",
             "e^(−x) + C",
-            "e^(−x)/−1 + C",
+            "−e^(−x)/2 + C",
             "−e^(−x) + C"
           ],
           "answer": "D"
@@ -98240,7 +98240,7 @@
             "e^(3x) + C",
             "3e^(3x) + C",
             "e^(3x)/3 + C",
-            "3e^(3x)/3 + C"
+            "e^(3x)/9 + C"
           ],
           "answer": "A"
         },
@@ -98289,7 +98289,7 @@
           "options": [
             "tan(x) + C",
             "(tan(x))²/2 + C",
-            "(sec(x))²/2 + C",
+            "sec(x) + C",
             "(tan(x))²+ C"
           ],
           "answer": "B"
@@ -98584,12 +98584,12 @@
         },
         {
           "id": "12-w21-q24",
-          "question": "∫ x·eˣ dx:",
+          "question": "∫ x·e⁻ˣ dx equals:",
           "options": [
-            "eˣ + C",
-            "xeˣ + C",
-            "(x+1)eˣ + C",
-            "(x-1)eˣ + C"
+            "(x − 1)e⁻ˣ + C",
+            "−xe⁻ˣ + C",
+            "(x + 1)e⁻ˣ + C",
+            "−(x + 1)e⁻ˣ + C"
           ],
           "answer": "D"
         },
@@ -98646,7 +98646,7 @@
             "1",
             "0",
             "e − 1",
-            "ln(e) − ln(1)"
+            "1/e"
           ],
           "answer": "A"
         },
@@ -98743,10 +98743,10 @@
         {
           "question": "∫[0,1] (1 + 2x + 3x²) dx equals:",
           "options": [
-            "3",
             "2",
+            "3",
             "1",
-            "4"
+            "6"
           ],
           "answer": "B"
         },
@@ -98832,12 +98832,12 @@
         },
         {
           "id": "12-w22-q23",
-          "question": "∫₀¹ x² dx:",
+          "question": "∫₀¹ x³ dx equals:",
           "options": [
+            "1/4",
             "1/3",
-            "1/2",
             "1",
-            "2/3"
+            "3/4"
           ],
           "answer": "A"
         },
@@ -98950,12 +98950,12 @@
           "answer": "A"
         },
         {
-          "question": "The area between y = x and y = x² from x = 0 to x = 1 is:",
+          "question": "The area bounded by y = x² and the line y = 1 is:",
           "options": [
+            "2/3",
+            "4/3",
             "1/3",
-            "1/6",
-            "1/2",
-            "1"
+            "2"
           ],
           "answer": "B"
         },
@@ -98990,11 +98990,11 @@
           "answer": "C"
         },
         {
-          "question": "The area bounded by x = y² and x = 4 is:",
+          "question": "The area bounded by y² = 4x and the line x = 1 is:",
           "options": [
-            "8",
-            "32/3",
-            "16",
+            "4/3",
+            "8/3",
+            "4",
             "16/3"
           ],
           "answer": "B"
@@ -99020,12 +99020,12 @@
           "answer": "A"
         },
         {
-          "question": "The area under one arch of y = sin(x) from 0 to π is:",
+          "question": "The area bounded by y = cos x and the x-axis from x = 0 to x = π/2 is:",
           "options": [
             "0",
-            "1",
-            "π",
-            "2"
+            "2",
+            "π/2",
+            "1"
           ],
           "answer": "D"
         },
@@ -99113,12 +99113,12 @@
         },
         {
           "id": "12-w23-q25",
-          "question": "Area under y = sin x from 0 to π:",
+          "question": "Area bounded by y = x³ and the x-axis from x = −1 to x = 1:",
           "options": [
-            "π",
-            "1",
             "0",
-            "2"
+            "1/4",
+            "1",
+            "1/2"
           ],
           "answer": "D"
         }
@@ -99283,7 +99283,7 @@
           "options": [
             "Homogeneous",
             "Linear",
-            "Separable",
+            "Second-order",
             "Exact"
           ],
           "answer": "A"
@@ -99350,12 +99350,12 @@
         },
         {
           "id": "12-w24-q23",
-          "question": "Order of d²y/dx² + y = 0:",
+          "question": "Order and degree of (d²y/dx²)² + dy/dx = 0:",
           "options": [
-            "1",
-            "2",
-            "0",
-            "3"
+            "Order 2, degree 1",
+            "Order 2, degree 2",
+            "Order 1, degree 2",
+            "Order 4, degree 1"
           ],
           "answer": "B"
         },
@@ -99372,12 +99372,12 @@
         },
         {
           "id": "12-w24-q25",
-          "question": "Order of a DE is the order of:",
+          "question": "The differential equation of the family of lines y = mx (m arbitrary) is:",
           "options": [
-            "The independent variable",
-            "The lowest derivative",
-            "The function",
-            "The highest derivative"
+            "dy/dx = m",
+            "dy/dx = x",
+            "y(dy/dx) = x",
+            "x(dy/dx) = y"
           ],
           "answer": "D"
         }
@@ -99403,7 +99403,7 @@
             "y³ = 3x² + C",
             "y = x³ + C",
             "y² = 2x³ + C",
-            "y = √(2x³ + C)"
+            "y = 2x³ + C"
           ],
           "answer": "C"
         },
@@ -99412,7 +99412,7 @@
           "options": [
             "e^(−y) dy = e^x dx",
             "e^y dy = e^x dx",
-            "dy/e^y = e^x dx",
+            "e^y dy = e^(−x) dx",
             "e^(−y) dy = e^(−x) dx"
           ],
           "answer": "A"
@@ -99421,7 +99421,7 @@
           "question": "For dy/dx = y²/x, the general solution is:",
           "options": [
             "y = x ln|x| + C",
-            "y = −1/(ln|x| + C)",
+            "1/y = ln|x| + C",
             "y² = x + C",
             "−1/y = ln|x| + C"
           ],
@@ -99473,7 +99473,7 @@
             "dv/dx = 1",
             "x(dv/dx) = 1",
             "dv/dx = v",
-            "v + x(dv/dx) = v + 1"
+            "x(dv/dx) = v"
           ],
           "answer": "B"
         },
@@ -99543,7 +99543,7 @@
             "y = sin(x) + C",
             "y = tan(x + C)",
             "y = e^x + C",
-            "tan⁻¹(y) = x + C"
+            "y = x + C"
           ],
           "answer": "B"
         },
@@ -99620,12 +99620,12 @@
         },
         {
           "id": "12-w25-q24",
-          "question": "Solution of dy/dx = y is:",
+          "question": "Solution of dy/dx = 2y is:",
           "options": [
-            "y = C·eˣ",
-            "y = Cx",
-            "y = x + C",
-            "y² = x + C"
+            "y = Ce^(2x)",
+            "y = 2e^x + C",
+            "y = Cx²",
+            "y = x² + C"
           ],
           "answer": "A"
         },
@@ -99633,10 +99633,10 @@
           "id": "12-w25-q25",
           "question": "dy/dx = y/x is a:",
           "options": [
-            "Linear DE",
-            "Homogeneous DE",
-            "Exact DE",
-            "Non-DE"
+            "Second-order DE",
+            "Homogeneous DE (it is also variable separable)",
+            "Non-linear DE of degree 2",
+            "Not a differential equation"
           ],
           "answer": "B"
         }
@@ -99779,10 +99779,10 @@
         {
           "question": "For maximize Z = x + y subject to x + 2y ≤ 6, 2x + y ≤ 6, x, y ≥ 0:",
           "options": [
-            "Cannot be determined",
             "Maximum is 6 at (6, 0)",
             "Maximum is 3 at (0, 3)",
-            "Maximum is 4.5 at (1.5, 2.25) or (2.25, 1.5) or other point"
+            "Maximum is 4.5 at (1.5, 3)",
+            "Maximum is 4 at (2, 2)"
           ],
           "answer": "D"
         },
@@ -99792,7 +99792,7 @@
             "(0, 0), (2, 3), (10, 0)",
             "(2, 3), (2, 8), (7, 3)",
             "(2, 3), (10, 0), (0, 10)",
-            "(2, 8), (7, 3), (2, 3)"
+            "(2, 3), (2, 10), (10, 3)"
           ],
           "answer": "B"
         },
@@ -99817,12 +99817,12 @@
           "answer": "C"
         },
         {
-          "question": "If the objective function is Z = 2x + 2y and constraints give a feasible region that is a line segment, then:",
+          "question": "If the objective line Z = 2x + 2y is parallel to the edge of the feasible region on which the optimum occurs, then:",
           "options": [
-            "No solution exists",
-            "Only one solution exists",
-            "The optimal solution may occur anywhere on the line segment",
-            "Infinite solutions guaranteed"
+            "No optimal solution exists",
+            "The optimum is only at the origin",
+            "Every point on that edge gives the same optimal value",
+            "The problem is infeasible"
           ],
           "answer": "C"
         },
@@ -99850,9 +99850,9 @@
           "question": "Minimize Z = 2x + 3y subject to x + y ≥ 4, 2x + y ≥ 6, x, y ≥ 0:",
           "options": [
             "Minimum is 0 at (0, 0)",
-            "Minimum is 8 at (4, 0)",
-            "Minimum is 12 at (0, 4)",
-            "Minimum is 12 at (3, 1)"
+            "Minimum is 10 at (2, 2)",
+            "Minimum is 18 at (0, 6)",
+            "Minimum is 8 at (4, 0)"
           ],
           "answer": "D"
         },
@@ -99862,7 +99862,7 @@
             "Quadratic",
             "Linear",
             "Exponential",
-            "Polynomial"
+            "Trigonometric"
           ],
           "answer": "B"
         },
@@ -99948,10 +99948,10 @@
         {
           "question": "The constraint '12 workers available with 8 hours each' in a workforce problem is written as:",
           "options": [
-            "Total worker-hours = 96 (available capacity)",
+            "Total labour used ≤ 96 worker-hours",
             "Workers = 12",
             "Hours = 8",
-            "Workers × Hours = 96"
+            "Total labour used ≥ 96 worker-hours"
           ],
           "answer": "A"
         },
@@ -100076,12 +100076,12 @@
           "answer": "A"
         },
         {
-          "question": "A business problem with setup costs is typically:",
+          "question": "In an LPP, the decision variables (such as units produced) are usually required to be:",
           "options": [
-            "Impossible to solve",
-            "Linear if setup is constant",
-            "Always linear",
-            "Non-linear (cannot use basic linear programming)"
+            "Negative",
+            "Equal to each other",
+            "Greater than 100",
+            "Non-negative (x ≥ 0, y ≥ 0)"
           ],
           "answer": "D"
         },
@@ -100257,10 +100257,10 @@
         {
           "question": "If P(rain) = 0.3 and P(accident|rain) = 0.8, P(accident|no rain) = 0.1, then P(accident) equals:",
           "options": [
-            "0.4",
             "0.29",
+            "0.31",
             "0.24",
-            "0.1"
+            "0.9"
           ],
           "answer": "B"
         },
@@ -100357,10 +100357,10 @@
         {
           "question": "The events A = {even} and B = {multiple of 3} on die roll are:",
           "options": [
-            "Independent",
             "Dependent",
+            "Independent",
             "Mutually exclusive",
-            "Cannot determine"
+            "Exhaustive"
           ],
           "answer": "B"
         },
@@ -100386,12 +100386,12 @@
         },
         {
           "id": "12-w28-q23",
-          "question": "Conditional probability P(A|B) = ",
+          "question": "A die is rolled. Given that the number is odd, the probability that it is prime is:",
           "options": [
-            "P(A)·P(B)",
-            "P(A ∩ B)/P(B), P(B) > 0",
-            "P(A) + P(B)",
-            "P(A) - P(B)"
+            "1/2",
+            "2/3",
+            "1/3",
+            "1/6"
           ],
           "answer": "B"
         },
@@ -100426,15 +100426,15 @@
         {
           "question": "The multiplication theorem states P(A ∩ B) equals:",
           "options": [
-            "P(A) × P(B|A)",
-            "P(B) × P(A|B)",
-            "Both of the above",
-            "P(A) + P(B)"
+            "P(A) + P(B)",
+            "P(A|B) × P(B|A)",
+            "P(A) × P(B|A), which also equals P(B) × P(A|B)",
+            "P(A) − P(B)"
           ],
           "answer": "C"
         },
         {
-          "question": "For independent events A and B, P(A ∩ B ∩ C) equals:",
+          "question": "For mutually independent events A, B and C, P(A ∩ B ∩ C) equals:",
           "options": [
             "P(A) + P(B) + P(C)",
             "P(A) × P(B) × P(C)",
@@ -100494,12 +100494,12 @@
           "answer": "B"
         },
         {
-          "question": "For the same experiment, P(no tails) equals:",
+          "question": "A coin is tossed 3 times. P(at least one head) equals:",
           "options": [
-            "1/2",
-            "5/32",
-            "1/32",
-            "1/5"
+            "1/8",
+            "3/8",
+            "7/8",
+            "1/2"
           ],
           "answer": "C"
         },
@@ -100598,7 +100598,7 @@
           "options": [
             "2/4 = 1/2",
             "(1/2)⁴ = 1/16",
-            "C(4,2) × (1/2)⁴ = 6/16",
+            "C(4,2) × (1/2)⁴ = 3/8",
             "C(4,2) = 6"
           ],
           "answer": "C"
@@ -100626,7 +100626,7 @@
         {
           "question": "If rolling a die twice independently, P(both ≥ 4) = :",
           "options": [
-            "(3/6) × (3/6) = 1/4",
+            "(4/6) × (4/6) = 4/9",
             "(1/2) × (1/2) = 1/4",
             "(1/6)² = 1/36",
             "1/3"
@@ -100634,12 +100634,12 @@
           "answer": "B"
         },
         {
-          "question": "For independent exponential events with rates λ₁ and λ₂, the combined rate is:",
+          "question": "A and B independently try a problem with probabilities 1/2 and 1/3 of solving it. P(the problem is solved) is:",
           "options": [
-            "λ₁ × λ₂",
-            "λ₁ + λ₂",
-            "λ₁/λ₂",
-            "max(λ₁, λ₂)"
+            "5/6",
+            "2/3",
+            "1/6",
+            "1/2"
           ],
           "answer": "B"
         },
@@ -100695,10 +100695,10 @@
         {
           "question": "For a partition {A₁, A₂, ...}, P(B) = :",
           "options": [
-            "Σ P(B ∩ Aᵢ)",
+            "Σ P(Aᵢ)",
             "P(B|A₁)",
             "Σ P(B|Aᵢ) × P(Aᵢ)",
-            "P(B)"
+            "P(B)²"
           ],
           "answer": "C"
         },
@@ -100763,12 +100763,12 @@
           "answer": "B"
         },
         {
-          "question": "A factory produces items; 2% are defective. A test correctly identifies defects 98% of the time. If an item tests positive, P(actually defective) = :",
+          "question": "2% of items are defective. A test flags 98% of defective items and wrongly flags 2% of good items. If an item is flagged, P(actually defective) ≈",
           "options": [
             "2%",
             "98%",
-            "≈ 0.50 (about 50%)",
-            "≈ 0.49 (about 49%)"
+            "0.5 (50%)",
+            "4%"
           ],
           "answer": "C"
         },
@@ -100787,7 +100787,7 @@
           "options": [
             "3/5",
             "1/3",
-            "≈ 0.545",
+            "5/9 ≈ 0.556",
             "0.5"
           ],
           "answer": "C"
@@ -100803,12 +100803,12 @@
           "answer": "B"
         },
         {
-          "question": "For Bayes' Theorem to apply, the events must form:",
+          "question": "In Bayes' theorem, the events E₁, E₂, …, Eₙ must be:",
           "options": [
-            "Cannot apply to all events",
-            "A union",
-            "Mutually inclusive events",
-            "A partition of the sample space (or condition on evidence B)"
+            "Independent of each other",
+            "All equally likely",
+            "Of zero probability",
+            "Mutually exclusive and exhaustive (a partition)"
           ],
           "answer": "D"
         },
@@ -100835,9 +100835,9 @@
         {
           "question": "Applying Bayes' multiple times (sequential updates) requires:",
           "options": [
-            "Prior of step i becomes prior of step i+1",
-            "Reset to original prior each time",
-            "Use likelihood only",
+            "The posterior of one step becomes the prior for the next",
+            "Reset to the original prior each time",
+            "Use the likelihood only",
             "Average all probabilities"
           ],
           "answer": "A"
@@ -101184,12 +101184,12 @@
         },
         {
           "id": "12-w31-q25",
-          "question": "For a discrete RV, Σ P(xᵢ) equals:",
+          "question": "If X takes values 0, 1, 2 with probabilities 1/4, 1/2, 1/4, then E(X) is:",
           "options": [
             "1",
-            "0",
-            "Mean of X",
-            "Variance of X"
+            "1/2",
+            "3/2",
+            "2"
           ],
           "answer": "A"
         }
@@ -101374,7 +101374,7 @@
           "options": [
             "μ = 0.1, σ = 100",
             "μ = 100, σ = 0.1",
-            "μ = 10, σ² = 9",
+            "μ = 10, σ = 9",
             "μ = 10, σ = 3"
           ],
           "answer": "D"
@@ -101421,23 +101421,23 @@
         },
         {
           "id": "12-w32-q23",
-          "question": "For Binomial B(n, p), mean = ",
+          "question": "If X ~ B(n, p) has mean 4 and variance 3, then p is:",
           "options": [
-            "np",
-            "np(1-p)",
-            "p",
-            "n+p"
+            "1/4",
+            "3/4",
+            "1/3",
+            "1/2"
           ],
           "answer": "A"
         },
         {
           "id": "12-w32-q24",
-          "question": "For Binomial B(n, p), variance = ",
+          "question": "If X ~ B(n, p) has mean 4 and variance 3, then n is:",
           "options": [
-            "p(1-p)",
-            "np",
-            "np(1-p)",
-            "n²p"
+            "12",
+            "4",
+            "16",
+            "7"
           ],
           "answer": "C"
         },
@@ -101463,16 +101463,16 @@
           "options": [
             "a > b",
             "a = b",
-            "a and b have the same remainder when divided by m",
+            "a divides b",
             "m divides (a − b)"
           ],
           "answer": "D"
         },
         {
-          "question": "15 ≡ ? (mod 7)",
+          "question": "The least non-negative residue of 15 modulo 7 is:",
           "options": [
             "7",
-            "15",
+            "2",
             "1",
             "8"
           ],
@@ -101503,7 +101503,7 @@
           "options": [
             "bc (mod m)",
             "b (mod m)",
-            "ac (mod m)",
+            "a + c (mod m)",
             "c (mod m)"
           ],
           "answer": "A"
@@ -101529,20 +101529,20 @@
           "answer": "D"
         },
         {
-          "question": "17 + 19 ≡ ? (mod 12)",
+          "question": "17 + 19, reduced to the least non-negative residue modulo 12, is:",
           "options": [
             "12",
-            "36",
+            "6",
             "0",
             "1"
           ],
           "answer": "C"
         },
         {
-          "question": "5 × 8 ≡ ? (mod 7)",
+          "question": "5 × 8, reduced to the least non-negative residue modulo 7, is:",
           "options": [
             "5",
-            "40",
+            "6",
             "2",
             "3"
           ],
@@ -101569,10 +101569,10 @@
           "answer": "A"
         },
         {
-          "question": "3^4 ≡ ? (mod 5)",
+          "question": "3⁴, reduced to the least non-negative residue modulo 5, is:",
           "options": [
             "3",
-            "81",
+            "2",
             "1",
             "4"
           ],
@@ -101599,10 +101599,10 @@
           "answer": "D"
         },
         {
-          "question": "2^10 ≡ ? (mod 11)",
+          "question": "2¹⁰, reduced to the least non-negative residue modulo 11, is:",
           "options": [
             "10",
-            "1024",
+            "3",
             "1",
             "2"
           ],
@@ -101639,7 +101639,7 @@
           "answer": "B"
         },
         {
-          "question": "gcd(12, 18) ≡ ?",
+          "question": "gcd(12, 18) equals:",
           "options": [
             "18",
             "12",
@@ -101797,12 +101797,12 @@
           "answer": "A"
         },
         {
-          "question": "The complete residue system modulo 6 is:",
+          "question": "The least non-negative complete residue system modulo 6 is:",
           "options": [
             "{0, 1, 2, 3}",
             "{0, 1, 2, 3, 4, 5}",
-            "{1, 2, 3, 4, 5, 6}",
-            "{−3, −2, −1, 0, 1, 2}"
+            "{1, 2, 3, 4, 5}",
+            "{0, 2, 4}"
           ],
           "answer": "B"
         },
@@ -101917,22 +101917,22 @@
           "answer": "B"
         },
         {
-          "question": "For prime p, the group (ℤ_p, ×) is:",
+          "question": "The remainder when 2¹⁰⁰ is divided by 3 is:",
           "options": [
-            "Non-cyclic",
-            "Cyclic of order p",
-            "Cyclic of order p − 1",
-            "Has no generator"
+            "2",
+            "0",
+            "1",
+            "3"
           ],
           "answer": "C"
         },
         {
-          "question": "The structure of ℤ_p* (multiplicative group) with p prime is:",
+          "question": "The remainder when 7⁵⁰ is divided by 6 is:",
           "options": [
-            "Infinite",
-            "Direct product of smaller groups",
-            "Non-abelian",
-            "Cyclic group of order p − 1"
+            "5",
+            "0",
+            "7",
+            "1"
           ],
           "answer": "D"
         },
@@ -101954,7 +101954,7 @@
             "5",
             "1",
             "3",
-            "11"
+            "2"
           ],
           "answer": "A"
         },
@@ -101998,9 +101998,9 @@
         {
           "question": "At what ratio must rice costing Rs. 5/kg and Rs. 7/kg be mixed to get rice costing Rs. 5.6/kg?",
           "options": [
+            "7:3",
+            "3:7",
             "2:3",
-            "5:7",
-            "3:2",
             "1:1"
           ],
           "answer": "A"
@@ -102008,9 +102008,9 @@
         {
           "question": "Two liquids with 30% and 60% concentrations are mixed. To get 50% concentration, the ratio is:",
           "options": [
-            "1:1",
-            "1:2",
             "2:1",
+            "1:1",
+            "1:2 (30% : 60%)",
             "3:2"
           ],
           "answer": "C"
@@ -102019,9 +102019,9 @@
           "question": "If 10 kg of water is added to a 20% salt solution of 50 kg, the new concentration is:",
           "options": [
             "20%",
-            "10/3 % or ≈ 3.33%",
+            "16⅔% (10 kg salt in 60 kg)",
             "10%",
-            "30%"
+            "3⅓%"
           ],
           "answer": "B"
         },
@@ -102068,10 +102068,10 @@
         {
           "question": "A mixture has 4 parts sugar and 1 part salt. To reduce salt to 10%, add sugar:",
           "options": [
-            "In ratio 4:9 of sugar:original mixture",
-            "Equal to original",
-            "Half the original",
-            "Double the original"
+            "An amount equal to the original mixture",
+            "Half the original mixture",
+            "Double the original mixture",
+            "One-quarter of the original mixture"
           ],
           "answer": "A"
         },
@@ -102108,10 +102108,10 @@
         {
           "question": "A chemist has 10 liters of 25% acid. To make it 50%, pure acid needed is:",
           "options": [
-            "10 liters",
             "5 liters",
-            "15 liters",
-            "20 liters"
+            "10 liters",
+            "2.5 liters",
+            "15 liters"
           ],
           "answer": "A"
         },
@@ -102267,10 +102267,10 @@
         {
           "question": "A boat travels 60 km downstream in 3 hours and 60 km upstream in 5 hours. Current speed is:",
           "options": [
-            "5 km/h",
-            "20 km/h",
-            "10 km/h",
-            "2 km/h"
+            "2 km/h",
+            "8 km/h",
+            "16 km/h",
+            "4 km/h"
           ],
           "answer": "D"
         },
@@ -102290,7 +102290,7 @@
             "1/18 per hour",
             "1/15 per hour",
             "5/54 per hour",
-            "1/6 − 1/9"
+            "1/3 per hour"
           ],
           "answer": "A"
         },
@@ -102299,7 +102299,7 @@
           "options": [
             "6/2 of tank",
             "1/6 of tank",
-            "2/6 of tank",
+            "1/2 of tank",
             "1/3 of tank"
           ],
           "answer": "D"
@@ -102310,7 +102310,7 @@
             "1/5 per hour",
             "1/10 per hour",
             "5/12 per hour",
-            "1/4 + 1/6"
+            "1/12 per hour"
           ],
           "answer": "C"
         },
@@ -102385,12 +102385,12 @@
           "answer": "A"
         },
         {
-          "question": "A and B work together for 2 days, then A leaves. B completes remaining in 4 days. A alone finishes in:",
+          "question": "B alone can do a job in 12 days. A and B work together for 2 days, then A leaves and B finishes the rest in 6 days. A alone would finish the job in:",
           "options": [
+            "4 days",
             "3 days",
-            "2 days",
-            "6 days",
-            "4 days"
+            "8 days",
+            "6 days"
           ],
           "answer": "D"
         },
@@ -102494,12 +102494,12 @@
       "topic": "Applied Maths - GST (Goods and Services Tax)",
       "questions": [
         {
-          "question": "GST is a value-added tax applied at the rate of:",
+          "question": "Under GST in India, goods and services are taxed at:",
           "options": [
-            "Variable by state",
-            "Single rate only",
-            "No fixed rate",
-            "Multiple rates (5%, 12%, 18%, 28% in India)"
+            "A single rate for all goods",
+            "A rate chosen by each shop",
+            "No fixed rate at all",
+            "Different slab rates for different goods and services"
           ],
           "answer": "D"
         },
@@ -102684,12 +102684,12 @@
           "answer": "D"
         },
         {
-          "question": "GST filing includes:",
+          "question": "Regular GST returns filed by a business include:",
           "options": [
-            "Only sales",
-            "GSTR-1 (sales), GSTR-2 (purchases), GSTR-3 (summary)",
+            "Only an annual sales report",
+            "GSTR-1 (outward supplies) and GSTR-3B (summary return with tax payment)",
             "No regular filing",
-            "Annual only"
+            "GSTR-1 only, once every five years"
           ],
           "answer": "B"
         },
@@ -102715,23 +102715,23 @@
         },
         {
           "id": "12-w37-q23",
-          "question": "GST of 18% on ₹1000 =",
+          "question": "A bill of ₹590 includes 18% GST. The GST amount is:",
           "options": [
-            "₹118",
-            "₹180",
-            "₹18",
-            "₹1180"
+            "₹106.20",
+            "₹90",
+            "₹500",
+            "₹59"
           ],
           "answer": "B"
         },
         {
           "id": "12-w37-q24",
-          "question": "CGST and SGST components for 18% intra-state GST:",
+          "question": "For an intra-state sale of ₹2,000 at 18% GST, the CGST amount is:",
           "options": [
-            "9% + 9%",
-            "18% + 0%",
-            "12% + 6%",
-            "6% + 12%"
+            "₹180",
+            "₹360",
+            "₹90",
+            "₹2,180"
           ],
           "answer": "A"
         },
@@ -102805,30 +102805,30 @@
         {
           "question": "EMI = [100000 × 0.01 × (1.01)^60] / [(1.01)^60 − 1] ≈ :",
           "options": [
-            "Rs. 2,000",
-            "Rs. 1,666.67",
             "Rs. 1,943.56",
+            "Rs. 1,666.67",
+            "Rs. 2,224.44",
             "Rs. 1,000"
           ],
           "answer": "C"
         },
         {
-          "question": "Total amount paid in 60 EMIs = 60 × Rs. 1943.56 ≈ :",
+          "question": "Total amount paid in 60 EMIs = 60 × Rs. 2,224.44 ≈ :",
           "options": [
-            "Rs. 2,00,000",
+            "Rs. 1,16,613.60",
             "Rs. 1,00,000",
-            "Rs. 1,50,000",
-            "Rs. 1,16,613.60"
+            "Rs. 2,00,000",
+            "Rs. 1,33,466.40"
           ],
           "answer": "D"
         },
         {
           "question": "Total interest paid = Total amount − Principal = :",
           "options": [
-            "Rs. 1,00,000",
             "Rs. 16,613.60",
-            "Rs. 50,000",
-            "Rs. 20,000"
+            "Rs. 33,466.40",
+            "Rs. 1,00,000",
+            "Rs. 50,000"
           ],
           "answer": "B"
         },
@@ -102873,12 +102873,12 @@
           "answer": "A"
         },
         {
-          "question": "Rate of interest (annual % rate) for a loan is typically:",
+          "question": "If the annual interest rate is 9%, the monthly rate used in the EMI formula is:",
           "options": [
-            "No fixed rate",
-            "Fixed at 10%",
-            "8% − 15% for personal loans, 5% − 8% for mortgages (varies)",
-            "Always negative"
+            "9%",
+            "0.9%",
+            "0.75%",
+            "0.075%"
           ],
           "answer": "C"
         },
@@ -102895,10 +102895,10 @@
         {
           "question": "For same loan and rate, doubling the tenure (from 5 to 10 years) affects EMI by:",
           "options": [
-            "Decreases to ~63% of original",
-            "Increases by 100%",
-            "Remains same",
-            "Becomes zero"
+            "Decreases, but by less than half",
+            "Halves exactly",
+            "Doubles",
+            "Remains the same"
           ],
           "answer": "A"
         },
@@ -102963,12 +102963,12 @@
           "answer": "C"
         },
         {
-          "question": "Processing fee for a loan is typically:",
+          "question": "A loan of ₹1,00,000 is repaid by 24 EMIs of ₹5,000. The total interest paid is:",
           "options": [
-            "1% − 2% of loan amount charged upfront",
-            "No charge",
-            "Same as interest",
-            "Variable payment"
+            "₹20,000",
+            "₹1,20,000",
+            "₹5,000",
+            "₹24,000"
           ],
           "answer": "A"
         },
@@ -103343,20 +103343,20 @@
         {
           "question": "Items and base year quantities: A (1 unit, Rs. 10), B (2 units, Rs. 20). Current prices: A (Rs. 12), B (Rs. 22). Laspeyre's index ≈ :",
           "options": [
-            "110",
+            "112",
             "120",
             "100",
-            "105"
+            "110"
           ],
           "answer": "A"
         },
         {
-          "question": "Calculation: Weighted sum of base = (10×1) + (20×2) = Rs. 50. Weighted sum of current prices at base quantities = (12×1) + (22×2) = Rs. 56. Index = (56/50)×100 = :",
+          "question": "Base prices A ₹10, B ₹20; current prices A ₹12, B ₹22; current quantities A 2, B 1. Paasche's price index is:",
           "options": [
-            "100",
-            "110",
             "112",
-            "50"
+            "110",
+            "115",
+            "120"
           ],
           "answer": "C"
         },
@@ -103492,34 +103492,34 @@
         },
         {
           "id": "12-w40-q23",
-          "question": "Laspeyres index uses:",
+          "question": "If a price index rises from 150 to 180, the percentage rise in prices is:",
           "options": [
-            "Geometric mean of weights",
-            "Current year weights",
-            "Simple averages",
-            "Base year weights"
+            "30%",
+            "18%",
+            "25%",
+            "20%"
           ],
           "answer": "D"
         },
         {
           "id": "12-w40-q24",
-          "question": "Paasche index uses:",
+          "question": "If Laspeyres' index is 120 and Paasche's index is 130, Fisher's ideal index is:",
           "options": [
-            "Base year weights",
-            "Current year weights",
-            "Medians",
-            "Random weights"
+            "(120 + 130)/2 = 125",
+            "√(120 × 130) ≈ 124.9",
+            "130 − 120 = 10",
+            "120 × 130 = 15600"
           ],
           "answer": "B"
         },
         {
           "id": "12-w40-q25",
-          "question": "Fisher's ideal index is:",
+          "question": "The price relatives of two items are 110 and 130. The simple average of price relatives index is:",
           "options": [
-            "Geometric mean of Laspeyres and Paasche",
-            "Arithmetic mean of Laspeyres and Paasche",
-            "Laspeyres minus Paasche",
-            "Laspeyres divided by Paasche"
+            "120",
+            "240",
+            "110",
+            "130"
           ],
           "answer": "A"
         }
