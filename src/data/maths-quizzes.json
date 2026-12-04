@@ -80069,7 +80069,7 @@
           "answer": "C"
         },
         {
-          "question": "Which set is equivalent to {vowels in English alphabet}?",
+          "question": "Which is the roster form of the set of vowels in the English alphabet?",
           "options": [
             "{a, e, i, o, u, y}",
             "{a, e, i, o, u}",
@@ -80347,8 +80347,8 @@
         {
           "question": "If A = {1, 2, 3}, then A - ∅ equals:",
           "options": [
-            "∅",
             "A",
+            "∅",
             "Undefined",
             "Universal set"
           ],
@@ -80660,9 +80660,9 @@
           "question": "A function f: A → B is one-one (injective) if:",
           "options": [
             "f(a₁) = f(a₂) implies a₁ = a₂",
-            "f(a₁) ≠ f(a₂) for all a₁ ≠ a₂",
+            "f(a₁) = f(a₂) for some a₁ ≠ a₂",
             "Every element in B has a pre-image",
-            "Both A and B"
+            "f(a) = a for every a in A"
           ],
           "answer": "A"
         },
@@ -81117,7 +81117,7 @@
           "options": [
             "90°",
             "π/2 radians",
-            "π/2 and 180° are different",
+            "360°",
             "180°"
           ],
           "answer": "D"
@@ -81527,10 +81527,10 @@
         {
           "question": "sin(2θ) can also be written as:",
           "options": [
-            "2sinθ cosθ",
-            "sin²(θ) + cos²(θ)",
-            "2tan(θ)/(1+tan²(θ))",
-            "Both A and C"
+            "sin²θ + cos²θ",
+            "2cos²θ",
+            "2tanθ/(1 - tan²θ)",
+            "Both 2sinθ cosθ and 2tanθ/(1 + tan²θ)"
           ],
           "answer": "D"
         },
@@ -82007,12 +82007,12 @@
           "answer": "C"
         },
         {
-          "question": "Subtract (5 + 2i) - (3 + 1i):",
+          "question": "Subtract (5 + 2i) - (3 + i):",
           "options": [
             "2 - i",
             "2 + 3i",
             "8 + 3i",
-            "2 + 1i"
+            "2 + i"
           ],
           "answer": "D"
         },
@@ -82089,7 +82089,7 @@
         {
           "question": "Multiply (3 + 2i)(3 - 2i):",
           "options": [
-            "9 - 4",
+            "13i",
             "6",
             "5",
             "13"
@@ -82323,7 +82323,7 @@
           "answer": "A"
         },
         {
-          "question": "The argument of z = -3i is:",
+          "question": "The argument of z = -3i (taking 0 ≤ arg z < 2π) is:",
           "options": [
             "0",
             "π/2",
@@ -82336,9 +82336,9 @@
           "question": "For any complex number z, |z|² equals:",
           "options": [
             "z²",
-            "z·z̄",
             "|z̄|",
-            "Both B and C"
+            "2·Re(z)",
+            "z·z̄"
           ],
           "answer": "D"
         },
@@ -82433,7 +82433,7 @@
           "answer": "B"
         },
         {
-          "question": "The argument of z = -1 - i is:",
+          "question": "The argument of z = -1 - i (taking 0 ≤ arg z < 2π) is:",
           "options": [
             "π/4",
             "3π/4",
@@ -82509,7 +82509,7 @@
           "answer": "A"
         },
         {
-          "question": "The solution of (x - 3)/(x + 2) > 0 includes which region?",
+          "question": "The solution set of (x - 3)/(x + 2) > 0 is:",
           "options": [
             "x > 3",
             "x < -2 or x > 3",
@@ -82521,10 +82521,10 @@
         {
           "question": "Solve 2(x + 1) - 3(x - 1) < 5:",
           "options": [
-            "x > 0",
+            "x < 4",
             "x < 0",
             "x > -4",
-            "x < 4"
+            "x > 0"
           ],
           "answer": "D"
         },
@@ -82837,10 +82837,10 @@
         {
           "question": "Minimize z = x + y subject to x ≥ 1, y ≥ 1, 2x + y ≥ 4. Minimum value is:",
           "options": [
-            "2",
             "3",
-            "4",
-            "1"
+            "2.5",
+            "2",
+            "4"
           ],
           "answer": "B"
         },
@@ -82849,7 +82849,7 @@
           "options": [
             "(0,0), (2,0), (0,4), (1,2)",
             "(0,0), (2,0), (0,3), (1,2)",
-            "(0,0), (1,2), (2,0), (0,3)",
+            "(0,0), (3,0), (0,3), (1,2)",
             "Only (0,0)"
           ],
           "answer": "B"
@@ -82887,9 +82887,9 @@
         {
           "question": "The system {x ≤ 2, y ≤ 3} represents:",
           "options": [
-            "Entire plane",
             "A rectangle",
-            "A square",
+            "An unbounded region (left of x = 2 and below y = 3)",
+            "Entire plane",
             "A triangle"
           ],
           "answer": "B"
@@ -82937,8 +82937,8 @@
         {
           "question": "For 2x - y ≤ 4, the point (3, 0) satisfies the inequality: ",
           "options": [
-            "Yes",
             "No",
+            "Yes",
             "Maybe",
             "Always"
           ],
@@ -83001,7 +83001,7 @@
           "answer": "B"
         },
         {
-          "question": "How many 2-digit numbers can be formed from digits {1, 2, 3, 4}?",
+          "question": "How many 2-digit numbers can be formed from the digits {1, 2, 3, 4} if no digit is repeated?",
           "options": [
             "4",
             "8",
@@ -83357,10 +83357,10 @@
           "answer": "D"
         },
         {
-          "question": "In how many ways can 6 people sit around a table (all arrangements are different)?",
+          "question": "In how many ways can 6 people sit around a round table, if rotations of the same seating count as one arrangement?",
           "options": [
-            "6!",
             "5!",
+            "6!",
             "7!",
             "4!"
           ],
@@ -83397,7 +83397,7 @@
           "answer": "D"
         },
         {
-          "question": "Number of ways to arrange 3 red and 2 blue balls in a row is:",
+          "question": "Number of ways to arrange 3 identical red and 2 identical blue balls in a row is:",
           "options": [
             "120",
             "60",
@@ -83769,22 +83769,22 @@
           "answer": "B"
         },
         {
-          "question": "If P(n, r) / C(n, r) = 24, then r! equals:",
+          "question": "If P(n, r) / C(n, r) = 24, then r equals:",
           "options": [
-            "1",
+            "3",
             "24",
-            "4!",
-            "2!"
+            "4",
+            "6"
           ],
           "answer": "C"
         },
         {
           "question": "Number of ways to seat 5 men and 4 women in a row such that no two women sit together:",
           "options": [
-            "4! × 5!",
             "5! × C(6, 4)",
-            "5! × 4!",
-            "C(5, 4) × 4!"
+            "5! × P(6, 4)",
+            "4! × 5!",
+            "9!"
           ],
           "answer": "B"
         },
@@ -83834,7 +83834,7 @@
             "C(52, 3)",
             "52^3",
             "P(52, 3)",
-            "C(52, 3) × 3!"
+            "C(52, 3) × 2"
           ],
           "answer": "C"
         },
@@ -83874,7 +83874,7 @@
             "P(10, 3)",
             "C(10, 3)",
             "10^3",
-            "C(10, 1) × C(10, 1) × C(10, 1)"
+            "10 + 9 + 8"
           ],
           "answer": "A"
         },
@@ -83924,7 +83924,7 @@
             "C(52, 5)",
             "P(52, 5)",
             "52 × 5",
-            "C(52, 5) × 5!"
+            "C(52, 5) × 5"
           ],
           "answer": "B"
         },
@@ -83933,7 +83933,7 @@
           "options": [
             "C(5, 2)",
             "5!",
-            "5! / (2! × 3!)",
+            "5! / 2!",
             "P(5, 2)"
           ],
           "answer": "A"
@@ -83944,7 +83944,7 @@
             "C(6, 3)",
             "P(6, 3)",
             "6^3",
-            "C(6, 3) × 3!"
+            "C(6, 3) × 2"
           ],
           "answer": "B"
         },
@@ -83995,12 +83995,12 @@
           "answer": "D"
         },
         {
-          "question": "The general term in the expansion of (a + b)^n is:",
+          "question": "The general term, i.e. the (r+1)th term, in the expansion of (a + b)^n is:",
           "options": [
-            "T_r = P(n, r) a^(n-r) b^r",
-            "T_r = C(n, r) a^r b^(n-r)",
-            "T_r = C(n, r) a^(n-r) b^r",
-            "T_r = n! a^r b^(n-r)"
+            "T_(r+1) = P(n, r) a^(n-r) b^r",
+            "T_(r+1) = C(n, r) a^r b^(n-r)",
+            "T_(r+1) = C(n, r) a^(n-r) b^r",
+            "T_(r+1) = n! a^r b^(n-r)"
           ],
           "answer": "C"
         },
@@ -84050,7 +84050,7 @@
             "C(n, r-1) a^(n-r) b^r",
             "C(n, r) a^(n-r) b^r",
             "C(n, r) a^r b^(n-r)",
-            "T_r"
+            "C(n, r+1) a^(n-r) b^r"
           ],
           "answer": "B"
         },
@@ -84135,7 +84135,7 @@
           "answer": "A"
         },
         {
-          "question": "If the 4th term of (x + a)^5 contains x^2, then the power of x in that term is:",
+          "question": "The power of x in the 4th term of (x + a)^5 is:",
           "options": [
             "1",
             "4",
@@ -84160,7 +84160,7 @@
             "Permutation",
             "Combination",
             "Factorial",
-            "Both A and B"
+            "Logarithms"
           ],
           "answer": "B"
         },
@@ -84209,7 +84209,7 @@
           "options": [
             "1",
             "4",
-            "C(4, 2)",
+            "C(4, 1)",
             "6"
           ],
           "answer": "D"
@@ -84218,9 +84218,9 @@
           "question": "If (1 + x)^n = 1 + nx + ... , the second term coefficient is:",
           "options": [
             "1",
-            "n",
-            "C(n, 1)",
-            "Both B and C"
+            "n²",
+            "n!",
+            "n"
           ],
           "answer": "D"
         },
@@ -84243,10 +84243,10 @@
         {
           "question": "The middle term(s) of (a + b)^5 is/are:",
           "options": [
-            "2nd and 3rd",
+            "3rd",
             "2nd and 4th",
-            "3rd and 4th",
-            "3rd"
+            "2nd and 3rd",
+            "3rd and 4th"
           ],
           "answer": "D"
         },
@@ -84303,10 +84303,10 @@
         {
           "question": "Using binomial theorem, (1.01)^4 approximately equals:",
           "options": [
-            "1.0404",
+            "1.0406",
             "1.04",
             "1.0006",
-            "1.02"
+            "1.0404"
           ],
           "answer": "A"
         },
@@ -84314,9 +84314,9 @@
           "question": "The approximation of (1 + x)^n ≈ 1 + nx for small x is based on:",
           "options": [
             "First two terms of binomial expansion",
-            "Taylor series",
-            "Binomial theorem",
-            "All of the above"
+            "Last two terms of the expansion",
+            "The middle term only",
+            "The sum of all coefficients"
           ],
           "answer": "A"
         },
@@ -84364,8 +84364,8 @@
           "question": "The term independent of x in (x^2 + 1/x)^6 is:",
           "options": [
             "10",
-            "15",
             "20",
+            "15",
             "5"
           ],
           "answer": "C"
@@ -84436,7 +84436,7 @@
             "2^(n-1)",
             "2^n",
             "n!",
-            "C(n, 0) + C(n, 2) + ..."
+            "2^(n+1)"
           ],
           "answer": "A"
         },
@@ -84445,18 +84445,18 @@
           "options": [
             "36",
             "96",
-            "72",
-            "54"
+            "54",
+            "216"
           ],
           "answer": "D"
         },
         {
-          "question": "If the middle term of (x + a)^4 is 6x^2, then a equals:",
+          "question": "If a > 0 and the middle term of (x + a)^4 is 6x^2, then a equals:",
           "options": [
-            "1",
             "2",
+            "1",
             "3",
-            "-1"
+            "6"
           ],
           "answer": "B"
         },
@@ -84465,8 +84465,8 @@
           "options": [
             "1",
             "3",
-            "9",
-            "6"
+            "6",
+            "7"
           ],
           "answer": "D"
         },
@@ -84567,12 +84567,12 @@
           "answer": "A"
         },
         {
-          "question": "The sum of first n terms of AP is:",
+          "question": "The sum of the first n terms of an AP with first term a and common difference d is:",
           "options": [
-            "S_n = n/2 (a + l)",
+            "S_n = n/2 (2a + nd)",
+            "S_n = n(a + d)",
             "S_n = n/2 (2a + (n-1)d)",
-            "Both A and B",
-            "S_n = n(a + d)"
+            "S_n = n/2 (a + (n-1)d)"
           ],
           "answer": "C"
         },
@@ -84599,9 +84599,9 @@
         {
           "question": "If a = 5, d = 2, find sum of first 15 terms:",
           "options": [
-            "285",
-            "300",
             "315",
+            "300",
+            "285",
             "330"
           ],
           "answer": "C"
@@ -84815,10 +84815,10 @@
         {
           "question": "The sum of first n terms of GP (r ≠ 1) is:",
           "options": [
+            "S_n = a(r^n + 1)/(r - 1)",
+            "S_n = na",
             "S_n = a(r^n - 1)/(r - 1)",
-            "S_n = a(1 - r^n)/(1 - r)",
-            "Both A and B",
-            "S_n = na"
+            "S_n = ar^n/(r - 1)"
           ],
           "answer": "C"
         },
@@ -85310,7 +85310,7 @@
             "a/(1-r)",
             "a/(1-r) + dr/(1-r)²",
             "a(1-r)/(1-r)²",
-            "[a + dr/(1-r)]/(1-r)"
+            "a/(1-r) + d/(1-r)²"
           ],
           "answer": "B"
         },
@@ -85339,8 +85339,8 @@
           "options": [
             "a only",
             "r only",
-            "Neither",
-            "Both a and r"
+            "a and r only",
+            "a, d, r and n"
           ],
           "answer": "D"
         },
@@ -85385,12 +85385,12 @@
           "answer": "B"
         },
         {
-          "question": "The terms of an AGP are coefficients of which expansion?",
+          "question": "The sum 1 + 2x + 3x² + … (|x| < 1) is the derivative of:",
           "options": [
-            "(1-x)^n",
-            "1/(1-x)",
-            "xd/dx[1/(1-x)]",
-            "Both B and C"
+            "1/(1 + x)",
+            "(1 - x)²",
+            "log(1 + x)",
+            "1/(1 - x)"
           ],
           "answer": "D"
         },
@@ -85398,7 +85398,7 @@
           "question": "For AGP with first term a=2, common difference d=1, common ratio r=1/2, first three terms are:",
           "options": [
             "2, 3/2, 2",
-            "2, 1.5, 2",
+            "2, 3, 4",
             "2, 2, 2",
             "2, 3/2, 1"
           ],
@@ -85457,10 +85457,10 @@
         {
           "question": "A mixed series means:",
           "options": [
-            "All can apply",
-            "Irregular series",
-            "Series with multiple operations",
-            "Series with AP and GP properties"
+            "A series combining features of different progressions",
+            "A series with only AP terms",
+            "A series with only GP terms",
+            "A series whose terms are all equal"
           ],
           "answer": "A"
         },
@@ -85653,10 +85653,10 @@
         {
           "question": "Two lines are parallel if:",
           "options": [
-            "m₁ = m₂",
             "m₁ × m₂ = -1",
-            "m₁ - m₂ = 0",
-            "Both A and C"
+            "m₁ + m₂ = 0",
+            "m₁ × m₂ = 1",
+            "m₁ = m₂"
           ],
           "answer": "D"
         },
@@ -85696,7 +85696,7 @@
             "x/3 + y/4 = 1",
             "x/4 + y/3 = 1",
             "3x + 4y = 12",
-            "4x + 3y = 12"
+            "4x + 3y = 7"
           ],
           "answer": "A"
         },
@@ -85751,7 +85751,7 @@
           "answer": "A"
         },
         {
-          "question": "If a line passes through (2, -1) and is parallel to 3x + y = 5, its equation is:",
+          "question": "If a line passes through (2, 1) and is parallel to 3x + y = 5, its equation is:",
           "options": [
             "3x + y = 5",
             "3x + y = 7",
@@ -85819,8 +85819,8 @@
         {
           "question": "Distance from point (1, 2) to line 3x + 4y - 5 = 0 is:",
           "options": [
-            "0",
             "2",
+            "6/5",
             "1",
             "2/5"
           ],
@@ -85951,8 +85951,8 @@
           "options": [
             "(1, 3)",
             "(2, 3)",
-            "(3, 2.33)",
-            "(0, 0)"
+            "(17/13, 45/13)",
+            "(3, 7/3)"
           ],
           "answer": "C"
         },
@@ -85962,7 +85962,7 @@
             "Parallel",
             "Perpendicular",
             "At 45°",
-            "Intersecting at origin"
+            "Coincident"
           ],
           "answer": "B"
         },
@@ -85999,10 +85999,10 @@
         {
           "question": "Distance from (2, 3) to line 4x + 3y - 9 = 0 is:",
           "options": [
+            "8/5",
             "2",
             "1",
-            "2/5",
-            "0"
+            "2/5"
           ],
           "answer": "A"
         },
@@ -86075,7 +86075,7 @@
         {
           "question": "The center and radius of x² + y² - 4x + 6y - 3 = 0 are:",
           "options": [
-            "(2, -3), √16",
+            "(2, -3), 16",
             "(2, -3), 4",
             "(-2, 3), 4",
             "(4, -6), √3"
@@ -86128,7 +86128,7 @@
             "(x - 2)² + (y - 3)² = 2",
             "(x - 2)² + (y - 3)² = 4",
             "x² + y² = 5",
-            "(x - 1)(x - 3) + (y - 2)(y - 4) = 0"
+            "(x - 1)(x - 3) + (y - 2)(y - 4) = 2"
           ],
           "answer": "A"
         },
@@ -86225,8 +86225,8 @@
         {
           "question": "The circle (x - 1)² + (y + 2)² = 9 intersects the y-axis at:",
           "options": [
-            "2 points",
             "1 point",
+            "2 points",
             "0 points",
             "3 points"
           ],
@@ -86237,7 +86237,7 @@
           "options": [
             "x² + y² - 4 + λ(x + 1) = 0",
             "x² + y² + λx = 0",
-            "x² + y² - 4 + λ(2x + 1) = 0",
+            "x² + y² - 4 + λ(2x - 1) = 0",
             "Only one circle"
           ],
           "answer": "C"
@@ -86265,8 +86265,8 @@
         {
           "question": "The circles x² + y² = 1 and x² + y² - 2x = 0 intersect at:",
           "options": [
-            "2 points",
             "1 point (tangent)",
+            "2 points",
             "0 points",
             "Cannot determine"
           ],
@@ -86277,8 +86277,8 @@
           "options": [
             "(x - 0)² + y² = 13",
             "(x - 2)² + y² = 9",
-            "(x - 3)² + y² = 25",
-            "x² + (y - 1)² = 20"
+            "(x + 2)² + y² = 25",
+            "(x - 3)² + y² = 25"
           ],
           "answer": "C"
         }
@@ -86471,9 +86471,9 @@
         {
           "question": "If parabola passes through (2, 4) and has axis along y-axis, it is:",
           "options": [
-            "x² = y",
-            "x² = 4y",
             "x² = 2y",
+            "x² = 4y",
+            "x² = y",
             "y² = 4x"
           ],
           "answer": "C"
@@ -86668,14 +86668,14 @@
           "question": "The distance between the two directrices of the ellipse x²/25 + y²/9 = 1 is:",
           "options": [
             "25/4",
-            "50/3",
+            "25/2",
             "25/3",
-            "50/4"
+            "50/3"
           ],
           "answer": "B"
         },
         {
-          "question": "If a point (3, 2) lies on the ellipse and the eccentricity is 1/2, which is the ellipse equation?",
+          "question": "If a point (2, 3) lies on the ellipse and the eccentricity is 1/2, which is the ellipse equation?",
           "options": [
             "x²/12 + y²/9 = 1",
             "x²/16 + y²/12 = 1",
@@ -86785,12 +86785,12 @@
           "answer": "B"
         },
         {
-          "question": "The vertices of x²/16 + y²/9 = 1 are:",
+          "question": "The vertices (ends of the major axis) of x²/16 + y²/9 = 1 are:",
           "options": [
-            "(4, 0) only",
+            "(0, ±3)",
             "(±3, 0) and (0, ±4)",
             "(±4, ±3)",
-            "(±4, 0) and (0, ±3)"
+            "(±4, 0)"
           ],
           "answer": "D"
         }
@@ -86933,7 +86933,7 @@
         {
           "question": "The conjugate hyperbola of x²/a² - y²/b² = 1 is:",
           "options": [
-            "-x²/a² + y²/b² = 1",
+            "x²/b² - y²/a² = 1",
             "x²/a² + y²/b² = 1",
             "y²/a² - x²/b² = 1",
             "y²/b² - x²/a² = 1"
@@ -87004,7 +87004,7 @@
           "question": "For the hyperbola x²/4 - y²/5 = 1, the eccentricity is:",
           "options": [
             "√3",
-            "√(9/4)",
+            "√(5/4)",
             "3",
             "3/2"
           ],
@@ -87013,10 +87013,10 @@
         {
           "question": "The product of slopes of asymptotes of x²/a² - y²/b² = 1 is:",
           "options": [
+            "-1",
             "b²/a²",
             "1",
-            "-(b²/a²)",
-            "-1"
+            "-(b²/a²)"
           ],
           "answer": "D"
         },
@@ -87077,7 +87077,7 @@
           "answer": "A"
         },
         {
-          "question": "The point (2, -3, 5) lies in which octant?",
+          "question": "The point (2, -3, 5) lies in which octant (NCERT numbering of octants)?",
           "options": [
             "First",
             "Second",
@@ -87107,12 +87107,12 @@
           "answer": "C"
         },
         {
-          "question": "The point (-1, -2, -3) lies in which octant?",
+          "question": "The point (-1, -2, -3) lies in which octant (NCERT numbering of octants)?",
           "options": [
+            "Eighth",
             "First",
-            "Second",
             "Third",
-            "Eighth"
+            "Seventh"
           ],
           "answer": "D"
         },
@@ -87137,7 +87137,7 @@
           "answer": "C"
         },
         {
-          "question": "Points in the second octant have the form:",
+          "question": "Points in the second octant (NCERT numbering of octants) have the form:",
           "options": [
             "x > 0, y > 0, z > 0",
             "x < 0, y > 0, z > 0",
@@ -87147,7 +87147,7 @@
           "answer": "B"
         },
         {
-          "question": "A plane perpendicular to the z-axis passes through:",
+          "question": "Every point on a plane perpendicular to the z-axis (at height c) has the form:",
           "options": [
             "(x, y, 0)",
             "(x, 0, c)",
@@ -87187,10 +87187,10 @@
           "answer": "A"
         },
         {
-          "question": "If a point (a, b, c) is in the fifth octant, then:",
+          "question": "If a point (a, b, c) is in the fifth octant (NCERT numbering of octants), then:",
           "options": [
-            "a > 0, b > 0, c > 0",
             "a > 0, b < 0, c < 0",
+            "a > 0, b > 0, c < 0",
             "a < 0, b > 0, c < 0",
             "a < 0, b < 0, c > 0"
           ],
@@ -87199,7 +87199,7 @@
         {
           "question": "The z-axis is defined by:",
           "options": [
-            "x = 0, y = 0",
+            "x = 0 only",
             "x = y = 0",
             "y = 0, z = 0",
             "x = z = 0"
@@ -87227,11 +87227,11 @@
           "answer": "A"
         },
         {
-          "question": "A point in the third octant has coordinates:",
+          "question": "A point in the third octant (NCERT numbering of octants) has coordinates:",
           "options": [
+            "(-2, -3, -4)",
             "(-2, 3, 4)",
             "(-2, -3, 4)",
-            "(-2, -3, -4)",
             "(2, -3, 4)"
           ],
           "answer": "C"
@@ -87267,17 +87267,17 @@
           "answer": "B"
         },
         {
-          "question": "The sixth octant is characterized by:",
+          "question": "The sixth octant (NCERT numbering of octants) is characterized by:",
           "options": [
             "x > 0, y > 0, z < 0",
-            "x > 0, y < 0, z < 0",
             "x < 0, y > 0, z < 0",
+            "x > 0, y < 0, z < 0",
             "x < 0, y < 0, z < 0"
           ],
           "answer": "B"
         },
         {
-          "question": "A point lies in the seventh octant if:",
+          "question": "A point lies in the seventh octant (NCERT numbering of octants) if:",
           "options": [
             "x > 0, y > 0, z > 0",
             "x < 0, y > 0, z < 0",
@@ -87297,12 +87297,12 @@
           "answer": "C"
         },
         {
-          "question": "If a point P(a, b, c) is in octant VI, then a, b, c satisfy:",
+          "question": "If a point P(a, b, c) is in octant VI (NCERT numbering of octants), then a, b, c satisfy:",
           "options": [
+            "a < 0, b > 0, c < 0",
             "a > 0, b < 0, c < 0",
             "a > 0, b > 0, c < 0",
-            "a < 0, b < 0, c > 0",
-            "a > 0, b < 0, c > 0"
+            "a < 0, b < 0, c > 0"
           ],
           "answer": "A"
         }
@@ -87907,10 +87907,10 @@
         {
           "question": "lim(x→0) (sin x)/x² equals:",
           "options": [
+            "∞",
             "0",
             "1",
-            "undefined",
-            "∞"
+            "Does not exist"
           ],
           "answer": "D"
         },
@@ -87987,10 +87987,10 @@
         {
           "question": "lim(x→0) sin(x)/x² is:",
           "options": [
+            "∞",
             "0",
             "1",
-            "undefined",
-            "∞"
+            "Does not exist"
           ],
           "answer": "D"
         },
@@ -88226,7 +88226,7 @@
             "cosec² x",
             "cot x",
             "sec² x",
-            "1/cos² x"
+            "1/sin² x"
           ],
           "answer": "C"
         },
@@ -88370,7 +88370,7 @@
           "question": "d/dx[x²/(x+1)] equals:",
           "options": [
             "(x(x+2))/(x+1)²",
-            "(2x(x+1) - x²)/(x+1)²",
+            "(2x(x+1) + x²)/(x+1)²",
             "(x² + 2x)/(x+1)",
             "2x"
           ],
@@ -88442,7 +88442,7 @@
             "2cos x",
             "2sin x cos x",
             "2sin x",
-            "sin 2x"
+            "2cos²x"
           ],
           "answer": "B"
         },
@@ -88469,7 +88469,7 @@
         {
           "question": "d/dx[sin x · cos x] equals:",
           "options": [
-            "cos² x - sin² x",
+            "cos² x + sin² x",
             "sin 2x",
             "cos 2x",
             "sin x + cos x"
@@ -88569,7 +88569,7 @@
         {
           "question": "d/dx[√(x² + 4x)] equals:",
           "options": [
-            "(2x+4)/(2√(x²+4x))",
+            "(2x+4)/√(x²+4x)",
             "1/(2√(x²+4x))",
             "(x+2)/√(x²+4x)",
             "x/(x²+4x)"
@@ -88755,9 +88755,9 @@
         {
           "question": "Mean deviation about mean from data 5, 10, 15 is:",
           "options": [
-            "2.5",
             "5",
-            "0",
+            "10/3",
+            "2.5",
             "10"
           ],
           "answer": "B"
@@ -88803,12 +88803,12 @@
           "answer": "C"
         },
         {
-          "question": "Which measure of dispersion uses all data values with weights?",
+          "question": "Which measure of dispersion depends only on the two extreme values?",
           "options": [
+            "Mean deviation",
             "Variance",
-            "Relative variance",
-            "Coefficient of variation",
-            "Range and Mean Deviation"
+            "Standard deviation",
+            "Range"
           ],
           "answer": "D"
         },
@@ -88816,7 +88816,7 @@
           "question": "Mean deviation is useful because it:",
           "options": [
             "Considers absolute differences",
-            "Uses all data values",
+            "Uses only the two extreme values",
             "Ignores extreme values",
             "Is always an integer"
           ],
@@ -88826,7 +88826,7 @@
           "question": "For a symmetric distribution about mean:",
           "options": [
             "Mean deviation = 0",
-            "Deviation sum = 0",
+            "Mean = Median",
             "Mean deviation = Variance",
             "Mean deviation = Range"
           ],
@@ -88903,7 +88903,7 @@
           "options": [
             "√2",
             "2",
-            "1.41",
+            "1.5",
             "2.24"
           ],
           "answer": "A"
@@ -88991,9 +88991,9 @@
         {
           "question": "Variance of 3, 6, 9, 12, 15 is:",
           "options": [
-            "18",
-            "20",
             "30",
+            "20",
+            "18",
             "36"
           ],
           "answer": "C"
@@ -89001,8 +89001,8 @@
         {
           "question": "Standard deviation of 3, 6, 9, 12, 15 is:",
           "options": [
+            "3√2",
             "√30",
-            "30",
             "6",
             "√20"
           ],
@@ -89031,9 +89031,9 @@
         {
           "question": "The standard deviation of 2, 4, 6, 8, 10 is:",
           "options": [
-            "2.83",
+            "4",
             "√8",
-            "3.16",
+            "√6",
             "2"
           ],
           "answer": "B"
@@ -89091,9 +89091,9 @@
         {
           "question": "For data 5, 10, 15, variance is:",
           "options": [
-            "16.67",
-            "25",
             "33.33",
+            "10",
+            "16.67",
             "50"
           ],
           "answer": "C"
@@ -89147,7 +89147,7 @@
         {
           "question": "For frequency data, the mean is calculated as:",
           "options": [
-            "(Σ xᵢ fᵢ) / n",
+            "Σ fᵢ xᵢ / Σ xᵢ",
             "Σ xᵢ / n",
             "Σ fᵢ / n",
             "Σ fᵢ xᵢ / Σ fᵢ"
@@ -89177,7 +89177,7 @@
         {
           "question": "For frequency data x: 10, 20, 30 with frequencies 2, 3, 5, the mean is:",
           "options": [
-            "24",
+            "23",
             "22",
             "20",
             "25"
@@ -89210,7 +89210,7 @@
             "Class marks",
             "Lower limits",
             "Upper limits",
-            "Mid-values"
+            "Class frequencies"
           ],
           "answer": "A"
         },
@@ -89421,7 +89421,7 @@
           "answer": "B"
         },
         {
-          "question": "The sample space of drawing one card from a deck is:",
+          "question": "The number of outcomes in the sample space when one card is drawn from a deck of 52 is:",
           "options": [
             "13",
             "26",
@@ -89780,9 +89780,9 @@
           "question": "The probability that event A does NOT occur is:",
           "options": [
             "P(A)",
-            "P(A')",
-            "1 - P(A)",
-            "Both b and c"
+            "1 + P(A)",
+            "P(A) - 1",
+            "P(A') = 1 - P(A)"
           ],
           "answer": "D"
         },
@@ -90319,12 +90319,12 @@
           "answer": "A"
         },
         {
-          "question": "If statement p: '5 > 3' is true, then ¬p is:",
+          "question": "If p: '5 > 3' is true, then the truth value of ¬p is:",
           "options": [
             "True",
-            "5 < 3",
+            "Both true and false",
             "False",
-            "5 ≤ 3"
+            "Cannot be determined"
           ],
           "answer": "C"
         },
@@ -90597,7 +90597,7 @@
         {
           "question": "An implication p → q is equivalent to:",
           "options": [
-            "¬p ∨ q",
+            "¬p → ¬q",
             "q → p",
             "p ∧ q",
             "¬q → ¬p"
@@ -90608,7 +90608,7 @@
           "question": "'p unless q' is logically equivalent to:",
           "options": [
             "p → q",
-            "p ∨ q",
+            "q → p",
             "¬q → p",
             "p ∧ q"
           ],
@@ -90618,19 +90618,19 @@
           "question": "If statement: 'If x² = 4, then x = 2', which is true?",
           "options": [
             "The statement",
-            "Its contrapositive",
             "Its converse",
-            "Its inverse"
+            "Its contrapositive",
+            "None of these"
           ],
           "answer": "B"
         },
         {
           "question": "p ↔ q can be written as:",
           "options": [
-            "(p → q) ∧ (q → p)",
             "(p ∨ q) ∧ (¬p ∨ ¬q)",
-            "(p ∧ q) ∨ (¬p ∧ ¬q)",
-            "All of the above"
+            "p ∨ q",
+            "p → q only",
+            "(p → q) ∧ (q → p)"
           ],
           "answer": "D"
         }
@@ -90723,10 +90723,10 @@
         {
           "question": "a^(m/n) = :",
           "options": [
-            "ⁿ√(a^m)",
             "√(a^m)",
-            "(ⁿ√a)^m",
-            "All of the above"
+            "a^(mn)",
+            "m × ⁿ√a",
+            "(ⁿ√a)^m"
           ],
           "answer": "D"
         },
@@ -91049,9 +91049,9 @@
         {
           "question": "Marked Price = :",
           "options": [
-            "CP / (1 - Discount%/100)",
+            "SP × (1 - Discount%/100)",
+            "CP - Discount",
             "CP × (1 + Markup%/100)",
-            "Both a and b",
             "SP - Discount"
           ],
           "answer": "C"
@@ -91067,7 +91067,7 @@
           "answer": "D"
         },
         {
-          "question": "If SP of 10 articles = CP of 12 articles, then Loss% = :",
+          "question": "If SP of 12 articles = CP of 10 articles, then Loss% = :",
           "options": [
             "20%",
             "16.67%",
@@ -91109,10 +91109,10 @@
         {
           "question": "In compound interest, frequency of compounding matters because:",
           "options": [
-            "More frequent = higher interest",
-            "It changes effective rate",
-            "Both a and b",
-            "It has no effect"
+            "It has no effect",
+            "It changes only the principal",
+            "It changes the effective rate of interest",
+            "It always reduces the interest"
           ],
           "answer": "C"
         },
@@ -91233,7 +91233,7 @@
           "answer": "C"
         },
         {
-          "question": "GST on goods = :",
+          "question": "For an intra-state sale of goods, the total price paid by the buyer = :",
           "options": [
             "Base price + CGST + SGST",
             "Base price only",
@@ -91313,7 +91313,7 @@
           "answer": "A"
         },
         {
-          "question": "The current standard deduction on salary is:",
+          "question": "Under the old tax regime, the standard deduction on salary is:",
           "options": [
             "1.5 lakh",
             "75,000",
@@ -91343,12 +91343,12 @@
           "answer": "B"
         },
         {
-          "question": "Rebate under Section 87A is for:",
+          "question": "Under the old tax regime, rebate under Section 87A is available to resident individuals with taxable income up to:",
           "options": [
-            "Individuals with income < 5 lakh",
-            "Senior citizens",
-            "Business owners",
-            "All taxpayers"
+            "5 lakh",
+            "7 lakh",
+            "10 lakh",
+            "2.5 lakh"
           ],
           "answer": "A"
         },
@@ -91383,7 +91383,7 @@
           "answer": "B"
         },
         {
-          "question": "GST registration is mandatory for business if turnover exceeds:",
+          "question": "GST registration is mandatory for a supplier of goods (in most states) if turnover exceeds:",
           "options": [
             "40 lakh",
             "20 lakh",
@@ -91395,10 +91395,10 @@
         {
           "question": "Under GST, a zero-rated supply means:",
           "options": [
-            "No tax charged",
-            "Tax charged at 0%",
-            "Refund of ITC",
-            "Both a and b"
+            "Supply exempt from GST with no input tax credit",
+            "Tax charged at 5%",
+            "Any supply by a small business",
+            "Tax at 0% with refund of input tax credit (e.g. exports)"
           ],
           "answer": "D"
         }
@@ -91511,10 +91511,10 @@
         {
           "question": "Sum Assured means:",
           "options": [
-            "Amount paid by insurer",
+            "Bonus declared each year",
             "Maximum amount covered",
             "Annual premium",
-            "Promised benefit"
+            "Premium paid each month"
           ],
           "answer": "B"
         },
@@ -91543,7 +91543,7 @@
           "options": [
             "Only hospitalization",
             "Both hospitalization and medical",
-            "Medical expenses",
+            "Vehicle damage",
             "Medicines only"
           ],
           "answer": "B"
@@ -91574,7 +91574,7 @@
             "11,000",
             "10,000",
             "10,300",
-            "9,600"
+            "9,666"
           ],
           "answer": "D"
         },
@@ -91584,7 +91584,7 @@
             "Insurance",
             "Annuity",
             "Loan",
-            "Investment"
+            "Tax"
           ],
           "answer": "B"
         },
@@ -91592,7 +91592,7 @@
           "question": "Maturity Benefit in insurance is:",
           "options": [
             "Amount paid on death",
-            "Sum paid at maturity",
+            "Amount paid on surrender",
             "Amount paid if survival",
             "Annual bonus"
           ],
@@ -92289,9 +92289,9 @@
         {
           "question": "Domain of f: A → B is:",
           "options": [
+            "B",
             "A ∪ B",
             "A",
-            "B",
             "A × B"
           ],
           "answer": "C"
@@ -92417,7 +92417,7 @@
           "answer": "B"
         },
         {
-          "question": "Constant function f(x) = c is:",
+          "question": "The constant function f: R → R, f(x) = c, is:",
           "options": [
             "Injective",
             "Surjective",
@@ -92851,7 +92851,7 @@
         {
           "question": "∫ (1/x) dx =:",
           "options": [
-            "log x + C",
+            "-1/x² + C",
             "1/x² + C",
             "-1/x + C",
             "ln|x| + C"
@@ -92902,7 +92902,7 @@
           "question": "d/dx(sin²x) =:",
           "options": [
             "sin 2x",
-            "2sin x cos x",
+            "2cos 2x",
             "2sin x",
             "sin x cos x"
           ],
