@@ -5387,7 +5387,8 @@ A: Absolutely! These tricks are perfect for pen-and-paper exams. They're complet
     excerpt: "All 8 parts of speech explained with clear examples and easy tricks to identify them in any sentence. Perfect for Grades 5-7 students preparing for grammar exams.",
     author: "The Practise Ground Team",
     publishDate: "2026-02-07",
-    readTime: "6 min read",
+    lastModified: "2026-12-04",
+    readTime: "8 min read",
     category: "Grammar",
     grade: "Grade 5-7",
     featuredImage: "parts-of-speech-diagram.png",
@@ -5535,9 +5536,9 @@ An **interjection** is a word or phrase that expresses emotion or surprise. It s
 | Part | Function | Examples |
 |------|----------|----------|
 | Noun | Names things | cat, Priya, school, happiness |
-| Verb | Shows action | run, eat, is, jump |
-| Adjective | Describes | happy, blue, big, smart |
-| Adverb | Modifies verbs | quickly, very, today |
+| Verb | Shows action or state | run, eat, is, jump |
+| Adjective | Describes nouns | happy, blue, big, smart |
+| Adverb | Modifies verbs, adjectives, adverbs | quickly, very, today |
 | Pronoun | Replaces nouns | he, she, mine, this |
 | Preposition | Shows relationship | in, on, beside, after |
 | Conjunction | Connects | and, but, because |
@@ -5573,6 +5574,47 @@ Look at this sentence and identify each word's part of speech:
 - quiet = Adjective
 - library = Noun
 
+## One Word, Different Parts of Speech
+
+A word's part of speech depends on its job in the sentence, not on the word itself. Exams often test this.
+
+| Word | As one part of speech | As another | As a third |
+|------|-----------------------|------------|------------|
+| fast | Adverb: She runs **fast**. | Adjective: This is a **fast** train. | Verb: Many people **fast** on festival days. |
+| light | Noun: Switch on the **light**. | Adjective: My bag is **light**. | Verb: **Light** the lamp. |
+| well | Adverb: She sings **well**. | Adjective: I am **well** now. | Noun: The village has a deep **well**. |
+| before | Preposition: Come **before** noon. | Adverb: I have seen him **before**. | Conjunction: Wash your hands **before** you eat. |
+
+## Practice Exercise with Answers
+
+Name the part of speech of each word in bold.
+
+1. The **cat** slept on the sofa.
+2. Riya **painted** a picture.
+3. We saw a **tall** tower.
+4. He answered **politely**.
+5. **They** are my cousins.
+6. The keys are **under** the mat.
+7. I was tired, **but** I finished my work.
+8. **Hurray!** We won the match.
+9. She runs **fast**.
+10. This is a **fast** train.
+
+### Answers
+
+1. cat = Noun
+2. painted = Verb
+3. tall = Adjective
+4. politely = Adverb
+5. They = Pronoun
+6. under = Preposition
+7. but = Conjunction
+8. Hurray = Interjection
+9. fast = Adverb (it tells how she runs)
+10. fast = Adjective (it describes the train)
+
+For more practice, download the [Parts of Speech Practice Pack (PDF)](/posters/parts-of-speech-practice-pack.pdf): three levels of questions with answers.
+
 ## FAQ: Parts of Speech Questions
 
 **Q: What about the word "the" or "a"? What part of speech are they?**
@@ -5586,13 +5628,13 @@ A: Start with the most common: Noun, Verb, Adjective, Pronoun, Preposition. Mast
 
 ## Master Parts of Speech with Our Quiz
 
-Understanding parts of speech is the foundation for all grammar learning. Practice with our English quizzes to build your confidence. The more you practice, the easier it becomes!
+Understanding parts of speech is the foundation for all grammar learning. Practise with our free English quizzes for [Grade 5](/quiz/5), [Grade 6](/quiz/6) and [Grade 7](/quiz/7) to build your confidence. The more you practise, the easier it becomes!
 
 ## Conclusion
 
 Parts of speech are simple once you learn what each word-type does. Remember: Nouns are things, verbs are actions, adjectives describe, and adverbs modify. With practice, identifying parts of speech becomes automatic. Start with the chart above, practice with simple sentences, and gradually move to more complex ones.
 
-Ready to test your knowledge? Take our English quizzes and see how well you've learned!`,
+Ready to test your knowledge? Take our [English quizzes](/quiz/5) and see how well you've learned!`,
   },
   {
     slug: "direct-indirect-speech-guide",
@@ -5820,13 +5862,14 @@ Start mastering reported speech today and track your improvement!`,
   },
   {
     slug: "active-passive-voice-rules",
-    title: "Active & Passive Voice Rules With Examples — Voice Change Made Easy",
-    metaDescription: "Learn active to passive voice change rules with solved examples. All tenses covered with step-by-step transformation rules, exercises, and practice questions.",
-    keywords: ["active passive voice rules", "voice change rules", "active to passive voice examples", "passive voice exercises", "voice change for class 8", "active passive voice all tenses", "passive voice transformation rules"],
-    excerpt: "Master active to passive voice conversion with clear rules, solved examples for every tense, and free practice exercises. Step-by-step guide for students preparing for board exams.",
+    title: "Active and Passive Voice Rules: All Tenses Chart + Examples",
+    metaDescription: "Active and passive voice rules with a chart of all 12 tenses, pronoun changes, modals, questions and commands, solved examples and practice with answers.",
+    keywords: ["active and passive voice rules", "active to passive voice rules", "passive voice structure", "voice change rules", "active passive voice all tenses chart", "passive voice of modals", "passive voice of imperative sentences", "active and passive voice examples"],
+    excerpt: "Active and passive voice made simple: a chart for all 12 tenses, the rules for pronouns, modals, questions and commands, and practice sentences with answers.",
     author: "The Practise Ground Team",
     publishDate: "2026-02-03",
-    readTime: "7 min read",
+    lastModified: "2026-12-04",
+    readTime: "10 min read",
     category: "Grammar",
     grade: "Grade 8-10",
     featuredImage: "active-passive-voice-diagram.png",
@@ -5872,7 +5915,7 @@ You might wonder: if active voice is simpler, why use passive voice? Here are re
 1. **When the doer is unknown:** "The window was broken." (We don't know who broke it)
 2. **When the doer is unimportant:** "The exam has been postponed." (Who postponed it doesn't matter)
 3. **For formality:** "It is requested that students submit assignments on time." (More formal)
-4. **To shift focus:** "The Taj Mahal was built in 1632" focuses on the monument. "Big Ben was constructed in London" emphasizes the landmark.
+4. **To shift focus:** "The Taj Mahal was built by Shah Jahan" puts the monument first, not the emperor.
 
 ## How to Change Active to Passive
 
@@ -5909,6 +5952,77 @@ You might wonder: if active voice is simpler, why use passive voice? Here are re
 **Simple Future:**
 - Active: We will organize a sports day. → Passive: A sports day will be organized by us.
 
+## Active and Passive Voice Chart: All 12 Tenses
+
+The tense never changes in voice change. Only the helping verb changes, and the main verb always becomes the past participle (V3).
+
+| Tense | Passive structure | Active | Passive |
+|-------|-------------------|--------|---------|
+| Simple present | is/am/are + V3 | She writes a letter. | A letter is written by her. |
+| Present continuous | is/am/are + being + V3 | She is writing a letter. | A letter is being written by her. |
+| Present perfect | has/have + been + V3 | She has written a letter. | A letter has been written by her. |
+| Present perfect continuous | No passive form | She has been writing a letter. | — |
+| Simple past | was/were + V3 | She wrote a letter. | A letter was written by her. |
+| Past continuous | was/were + being + V3 | She was writing a letter. | A letter was being written by her. |
+| Past perfect | had + been + V3 | She had written a letter. | A letter had been written by her. |
+| Past perfect continuous | No passive form | She had been writing a letter. | — |
+| Simple future | will/shall + be + V3 | She will write a letter. | A letter will be written by her. |
+| Future continuous | No passive form | She will be writing a letter. | — |
+| Future perfect | will/shall + have + been + V3 | She will have written a letter. | A letter will have been written by her. |
+| Future perfect continuous | No passive form | She will have been writing a letter. | — |
+
+In school grammar, the perfect continuous tenses and the future continuous tense are not changed into passive voice.
+
+## Special Cases in Voice Change
+
+### Pronoun Changes
+
+When the subject pronoun moves after "by", it changes to its object form. When an object pronoun becomes the new subject, it changes to its subject form.
+
+| Subject form | Object form |
+|--------------|-------------|
+| I | me |
+| we | us |
+| you | you |
+| he | him |
+| she | her |
+| they | them |
+| it | it |
+
+- Active: I invited them. → Passive: They were invited by me.
+- Active: She helped us. → Passive: We were helped by her.
+
+### Modals (can, could, may, might, should, must, would)
+
+Structure: **modal + be + V3**
+
+- Active: You must finish the work. → Passive: The work must be finished by you.
+- Active: She can solve this sum. → Passive: This sum can be solved by her.
+
+### Questions
+
+For yes/no questions, the helping verb comes first. For "wh" questions, keep the question word at the start; "who" becomes "by whom".
+
+- Active: Did she write the letter? → Passive: Was the letter written by her?
+- Active: Have they finished the work? → Passive: Has the work been finished by them?
+- Active: Who broke the vase? → Passive: By whom was the vase broken?
+- Active: Why did he call the police? → Passive: Why were the police called by him?
+
+### Commands and Requests (Imperative Sentences)
+
+Use **Let + object + be + V3**, or "You are requested to..." for polite requests.
+
+- Active: Open the door. → Passive: Let the door be opened.
+- Active: Please help me. → Passive: You are requested to help me.
+
+### Verbs with Two Objects
+
+Verbs like give, show, tell and teach have two objects, so you can make either one the subject.
+
+- Active: The teacher gave us a test.
+- Passive 1: We were given a test by the teacher.
+- Passive 2: A test was given to us by the teacher.
+
 ## When NOT to Change to Passive
 
 Some sentences cannot be converted to passive voice:
@@ -5937,9 +6051,10 @@ The active subject comes after "by" (the agent), or is omitted if unimportant.
 - Wrong: "A book written by Chetan Bhagat."
 - Correct: "A book was written by Chetan Bhagat."
 
-**Mistake 2:** Wrong tense of helping verb
-- Wrong: "The window are broken by him."
-- Correct: "The window was broken by him."
+**Mistake 2:** Helping verb that doesn't agree with the new subject
+- Active: He broke the windows.
+- Wrong: "The windows was broken by him."
+- Correct: "The windows were broken by him." (plural subject, so "were")
 
 **Mistake 3:** Not using past participle
 - Wrong: "The work is do by them."
@@ -5956,8 +6071,14 @@ A: The tense remains the same! If it's past simple in active, it's past simple i
 **Q: Can all verbs be made passive?**
 A: No. Intransitive verbs (verbs that don't take an object) cannot be made passive. Examples: go, come, sit, laugh.
 
-**Q: How is passive voice tested in different curricula?**
-A: CBSE emphasizes transformation, ICSE focuses on recognition and usage, Cambridge assesses practical application, and IB demands nuanced understanding across registers.
+**Q: Which tenses cannot be changed into passive voice?**
+A: In school grammar, four tenses are not changed into passive voice: the three perfect continuous tenses (present, past and future perfect continuous) and the future continuous tense. The other eight tenses all have a passive form; see the tense chart above.
+
+**Q: How do you change a modal sentence into passive voice?**
+A: Keep the modal and add "be" + past participle. Example: "You must finish the work." becomes "The work must be finished by you."
+
+**Q: How do you change a command into passive voice?**
+A: Use "Let + object + be + past participle." Example: "Open the door." becomes "Let the door be opened." For polite requests, use "You are requested to...". Example: "Please help me." becomes "You are requested to help me."
 
 ## Practice Exercises
 
@@ -5968,6 +6089,20 @@ Try converting these sentences from active to passive:
 3. The company has launched a new product.
 4. They will complete the project tomorrow.
 5. The artist painted this beautiful portrait.
+6. You should follow the rules.
+7. Did the boy break the window?
+8. Close the gate.
+
+### Answers
+
+1. A delicious meal was prepared by the chef.
+2. The lesson is being studied by the students.
+3. A new product has been launched by the company.
+4. The project will be completed by them tomorrow.
+5. This beautiful portrait was painted by the artist.
+6. The rules should be followed by you.
+7. Was the window broken by the boy?
+8. Let the gate be closed.
 
 ## Master Voice Change with Practice
 
