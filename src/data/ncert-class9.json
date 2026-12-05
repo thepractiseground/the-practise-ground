@@ -3771,6 +3771,4067 @@
       ]
     }
   ],
-  "maths": [],
+  "maths": [
+    {
+      "week": 1,
+      "topic": "Orienting Yourself: The Use of Coordinates",
+      "intro": "How can two numbers pin down any point on a flat surface? This chapter builds the Cartesian plane, with its x-axis, y-axis, origin and four quadrants, shows how to read and plot coordinates, and uses the Baudhāyana–Pythagoras theorem to find the distance between any two points. Along the way it touches on reflections in the axes and the long history of coordinates in India and beyond.",
+      "keyIdeas": [
+        "The x-axis (horizontal) and y-axis (vertical) meet at the origin O (0, 0).",
+        "A point (x, y) is x units from the y-axis and y units from the x-axis.",
+        "Quadrant signs: I (+, +), II (−, +), III (−, −), IV (+, −).",
+        "Points on the x-axis are (x, 0); points on the y-axis are (0, y).",
+        "Distance between (x₁, y₁) and (x₂, y₂) = √[(x₂ − x₁)² + (y₂ − y₁)²].",
+        "Reflecting a shape in an axis keeps all its side lengths the same."
+      ],
+      "questions": [
+        {
+          "question": "In which quadrant does the point (−4, 7) lie?",
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV"
+          ],
+          "answer": "B",
+          "explanation": "The x-coordinate is negative and the y-coordinate is positive, which is the pattern (−, +) of Quadrant II."
+        },
+        {
+          "question": "Where does the point (0, −3) lie?",
+          "options": [
+            "On the x-axis, left of the origin",
+            "On the y-axis, above the origin",
+            "In Quadrant III",
+            "On the y-axis, below the origin"
+          ],
+          "answer": "D",
+          "explanation": "An x-coordinate of 0 puts the point on the y-axis; a negative y-coordinate puts it below O."
+        },
+        {
+          "question": "In which quadrant are both coordinates of every point negative?",
+          "options": [
+            "Quadrant I",
+            "Quadrant III",
+            "Quadrant II",
+            "Quadrant IV"
+          ],
+          "answer": "B",
+          "explanation": "Quadrant III is (−, −): left of the y-axis and below the x-axis."
+        },
+        {
+          "question": "The point (5, −2) lies in —",
+          "options": [
+            "Quadrant IV",
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III"
+          ],
+          "answer": "A",
+          "explanation": "Positive x and negative y gives the sign pattern (+, −), which is Quadrant IV."
+        },
+        {
+          "question": "What is the x-coordinate of every point on the y-axis?",
+          "options": [
+            "1",
+            "Equal to its y-coordinate",
+            "0",
+            "It can be any number"
+          ],
+          "answer": "C",
+          "explanation": "A point on the y-axis is at zero distance from the y-axis, so its x-coordinate is 0. It has the form (0, y)."
+        },
+        {
+          "question": "What does the x-coordinate of a point tell you?",
+          "options": [
+            "Its distance from the y-axis",
+            "Its distance from the x-axis",
+            "Its distance from the origin",
+            "The quadrant number it is in"
+          ],
+          "answer": "A",
+          "explanation": "x tells how far the point is to the right (+) or left (−) of the y-axis."
+        },
+        {
+          "question": "What is the distance between (2, 3) and (2, −5)?",
+          "options": [
+            "2 units",
+            "5 units",
+            "√68 units",
+            "8 units"
+          ],
+          "answer": "D",
+          "explanation": "The x-coordinates are equal, so the segment is vertical. Distance = |−5 − 3| = 8."
+        },
+        {
+          "question": "What is the distance between (−3, 1) and (4, 1)?",
+          "options": [
+            "1 unit",
+            "7 units",
+            "4 units",
+            "5 units"
+          ],
+          "answer": "B",
+          "explanation": "The y-coordinates are equal, so the segment is horizontal. Distance = |4 − (−3)| = 7."
+        },
+        {
+          "question": "What is the distance between (1, 2) and (7, 10)?",
+          "options": [
+            "14 units",
+            "8 units",
+            "10 units",
+            "6 units"
+          ],
+          "answer": "C",
+          "explanation": "Shifts are 6 along x and 8 along y. Distance = √(6² + 8²) = √100 = 10."
+        },
+        {
+          "question": "How far is the point (−5, 12) from the origin?",
+          "options": [
+            "7 units",
+            "13 units",
+            "17 units",
+            "12 units"
+          ],
+          "answer": "B",
+          "explanation": "Distance = √[(−5)² + 12²] = √(25 + 144) = √169 = 13."
+        },
+        {
+          "question": "What is the distance between (−2, −3) and (1, 1)?",
+          "options": [
+            "5 units",
+            "7 units",
+            "√5 units",
+            "3 units"
+          ],
+          "answer": "A",
+          "explanation": "Shifts are 1 − (−2) = 3 and 1 − (−3) = 4. Distance = √(9 + 16) = 5."
+        },
+        {
+          "question": "Why does the sign of (x₂ − x₁) not matter in the distance formula?",
+          "options": [
+            "Distances are always measured from the origin",
+            "The formula only works in Quadrant I",
+            "x₂ is always bigger than x₁ by rule",
+            "It is squared, so the result is never negative"
+          ],
+          "answer": "D",
+          "explanation": "Squaring a negative shift gives the same value as squaring a positive one, so only the size of the shift counts."
+        },
+        {
+          "question": "The point (3, −4) is reflected in the x-axis. Where is its image?",
+          "options": [
+            "(−3, −4)",
+            "(−3, 4)",
+            "(3, 4)",
+            "(4, −3)"
+          ],
+          "answer": "C",
+          "explanation": "Reflecting in the x-axis keeps x the same and changes the sign of y."
+        },
+        {
+          "question": "The point (−6, 2) is reflected in the y-axis. Where is its image?",
+          "options": [
+            "(6, 2)",
+            "(−6, −2)",
+            "(6, −2)",
+            "(2, −6)"
+          ],
+          "answer": "A",
+          "explanation": "Reflecting in the y-axis keeps y the same and changes the sign of x."
+        },
+        {
+          "question": "A triangle is reflected in the y-axis. What stays the same?",
+          "options": [
+            "The coordinates of all its vertices",
+            "The lengths of all its sides",
+            "The quadrant each vertex is in",
+            "The signs of all x-coordinates"
+          ],
+          "answer": "B",
+          "explanation": "Reflection flips the shape across the axis but preserves every side length (and angle)."
+        },
+        {
+          "question": "What is the midpoint of the segment joining (2, 6) and (8, −4)?",
+          "options": [
+            "(10, 2)",
+            "(3, 5)",
+            "(6, −10)",
+            "(5, 1)"
+          ],
+          "answer": "D",
+          "explanation": "Average the coordinates: ((2 + 8)/2, (6 + (−4))/2) = (5, 1)."
+        },
+        {
+          "question": "M (1, −2) is the midpoint of A (5, 3) and B. What are the coordinates of B?",
+          "options": [
+            "(3, 0.5)",
+            "(6, 1)",
+            "(−3, −7)",
+            "(−4, −5)"
+          ],
+          "answer": "C",
+          "explanation": "B = (2 × 1 − 5, 2 × (−2) − 3) = (−3, −7). Check: the average of 5 and −3 is 1, and of 3 and −7 is −2."
+        },
+        {
+          "question": "Three corners of a rectangle are (2, 1), (6, 1) and (6, 4). Where is the fourth corner?",
+          "options": [
+            "(2, 4)",
+            "(4, 2)",
+            "(6, 2)",
+            "(2, 6)"
+          ],
+          "answer": "A",
+          "explanation": "The sides are parallel to the axes, so the missing corner shares x = 2 with (2, 1) and y = 4 with (6, 4)."
+        },
+        {
+          "question": "Which point lies on the same straight line as O (0, 0) and (2, 3)?",
+          "options": [
+            "(3, 4)",
+            "(4, 6)",
+            "(6, 4)",
+            "(5, 7)"
+          ],
+          "answer": "B",
+          "explanation": "Points on this line have y = 1.5x. For (4, 6), 1.5 × 4 = 6, so it lies on the line; the others do not."
+        },
+        {
+          "question": "When is the point (x, y) the same as the point (y, x)?",
+          "options": [
+            "Always, for any x and y",
+            "Only when x and y are positive",
+            "Never, for any x and y",
+            "Only when x = y"
+          ],
+          "answer": "D",
+          "explanation": "Order matters in coordinates. (x, y) and (y, x) coincide only if both numbers are equal."
+        },
+        {
+          "question": "A circle has its centre at the origin and radius 5. Which point lies on the circle?",
+          "options": [
+            "(3, −4)",
+            "(4, 4)",
+            "(2, 5)",
+            "(5, 1)"
+          ],
+          "answer": "A",
+          "explanation": "Its distance from O is √(9 + 16) = 5. The others give √32, √29 and √26, which are not 5."
+        },
+        {
+          "question": "A circle has its centre at the origin and radius 6. Where is the point (−1, 6)?",
+          "options": [
+            "Inside the circle",
+            "Exactly on the circle",
+            "Outside the circle",
+            "At the centre"
+          ],
+          "answer": "C",
+          "explanation": "Its distance from O is √(1 + 36) = √37, which is more than √36 = 6."
+        },
+        {
+          "question": "What is the perimeter of the triangle with vertices (0, 0), (4, 0) and (0, 3)?",
+          "options": [
+            "7 units",
+            "6 units",
+            "12 units",
+            "10 units"
+          ],
+          "answer": "C",
+          "explanation": "The sides along the axes are 4 and 3. The third side is √(16 + 9) = 5, so the perimeter is 4 + 3 + 5 = 12."
+        },
+        {
+          "question": "A line parallel to the y-axis passes through (−5, 2). Which point also lies on it?",
+          "options": [
+            "(−5, −9)",
+            "(2, −5)",
+            "(5, 2)",
+            "(−9, 2)"
+          ],
+          "answer": "A",
+          "explanation": "Every point on a line parallel to the y-axis has the same x-coordinate, here −5."
+        },
+        {
+          "question": "Which mathematician formalised zero and negative numbers, without which the four-quadrant plane would be impossible?",
+          "options": [
+            "Āryabhaṭa",
+            "Al-Bīrūnī",
+            "Ptolemy",
+            "Brahmagupta"
+          ],
+          "answer": "D",
+          "explanation": "Brahmagupta (c. 628 CE) treated zero and negative numbers as numbers in their own right; the origin and negative axes depend on this."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "topic": "Introduction to Linear Polynomials",
+      "intro": "Taxi fares, phone bills, savings plans and growing tile patterns all follow the same simple rule: they change by a fixed amount each step. This chapter introduces polynomials and their degree, focuses on linear polynomials, uses them to solve word problems and model linear growth and decay, and shows how a linear relationship y = ax + b becomes a straight line with slope a and y-intercept b.",
+      "keyIdeas": [
+        "The degree of a one-variable polynomial is the highest power of its variable.",
+        "A linear polynomial has degree 1, like 2x + 3 or 5 − 4y.",
+        "In a linear pattern, consecutive terms differ by a constant amount.",
+        "Linear growth adds a fixed amount each step; linear decay subtracts one.",
+        "The graph of y = ax + b is a straight line with slope a, crossing the y-axis at (0, b).",
+        "Lines with the same slope but different y-intercepts are parallel."
+      ],
+      "questions": [
+        {
+          "question": "What is the degree of the polynomial 7x³ − 2x + 9?",
+          "options": [
+            "1",
+            "3",
+            "7",
+            "9"
+          ],
+          "answer": "B",
+          "explanation": "The degree is the highest power of the variable. Here the highest power of x is 3."
+        },
+        {
+          "question": "Which of these is a linear polynomial?",
+          "options": [
+            "x² + x",
+            "y³ − 2",
+            "5 − 4y",
+            "7"
+          ],
+          "answer": "C",
+          "explanation": "A linear polynomial has degree 1. x² + x has degree 2, y³ − 2 has degree 3, and the constant 7 has degree 0."
+        },
+        {
+          "question": "What is the coefficient of x² in 4x³ − x² + 6x − 2?",
+          "options": [
+            "1",
+            "−1",
+            "4",
+            "6"
+          ],
+          "answer": "B",
+          "explanation": "The x² term is −x², which is (−1) × x², so its coefficient is −1."
+        },
+        {
+          "question": "What is the constant term of 3x² − 5x − 8?",
+          "options": [
+            "−8",
+            "8",
+            "3",
+            "−5"
+          ],
+          "answer": "A",
+          "explanation": "The constant term has no variable. Keep its sign: it is −8."
+        },
+        {
+          "question": "What is the degree of the constant polynomial 9?",
+          "options": [
+            "1",
+            "9",
+            "It has no degree",
+            "0"
+          ],
+          "answer": "D",
+          "explanation": "9 can be written as 9x⁰, so the power of x is 0."
+        },
+        {
+          "question": "What is the value of 4x − 7 when x = −2?",
+          "options": [
+            "1",
+            "−1",
+            "−15",
+            "15"
+          ],
+          "answer": "C",
+          "explanation": "4 × (−2) − 7 = −8 − 7 = −15."
+        },
+        {
+          "question": "What is the value of 2s² − 3s + 1 when s = 3?",
+          "options": [
+            "10",
+            "16",
+            "28",
+            "4"
+          ],
+          "answer": "A",
+          "explanation": "2 × 9 − 3 × 3 + 1 = 18 − 9 + 1 = 10."
+        },
+        {
+          "question": "The sum of two numbers is 50, and one is 8 more than the other. What are the numbers?",
+          "options": [
+            "25 and 25",
+            "21 and 29",
+            "20 and 28",
+            "17 and 33"
+          ],
+          "answer": "B",
+          "explanation": "Let the smaller be x: x + (x + 8) = 50, so 2x = 42 and x = 21. The other is 29."
+        },
+        {
+          "question": "A sports club charges a ₹300 joining fee plus ₹40 per session. A member paid ₹700 in total. How many sessions did they attend?",
+          "options": [
+            "17",
+            "7",
+            "25",
+            "10"
+          ],
+          "answer": "D",
+          "explanation": "300 + 40s = 700, so 40s = 400 and s = 10."
+        },
+        {
+          "question": "A pattern has 4, 7, 10, 13, … tiles at stages 1, 2, 3, 4, … How many tiles are at stage 20?",
+          "options": [
+            "60",
+            "80",
+            "61",
+            "63"
+          ],
+          "answer": "C",
+          "explanation": "The tiles increase by 3 each stage, so the rule is 3n + 1. At n = 20: 3 × 20 + 1 = 61."
+        },
+        {
+          "question": "A tile pattern follows the rule 2n − 1. At which stage are there 49 tiles?",
+          "options": [
+            "Stage 25",
+            "Stage 24",
+            "Stage 49",
+            "Stage 97"
+          ],
+          "answer": "A",
+          "explanation": "2n − 1 = 49 gives 2n = 50, so n = 25."
+        },
+        {
+          "question": "An auto fare is ₹30 for the first 2 km, then ₹12 for each extra km. What is the fare for 7 km?",
+          "options": [
+            "₹84",
+            "₹90",
+            "₹114",
+            "₹102"
+          ],
+          "answer": "B",
+          "explanation": "After the first 2 km there are 5 more km: 30 + 12 × 5 = 30 + 60 = ₹90."
+        },
+        {
+          "question": "Water in a tank is 4 m deep and falls by 0.25 m each month. How deep is it after 6 months?",
+          "options": [
+            "1.5 m",
+            "3.75 m",
+            "5.5 m",
+            "2.5 m"
+          ],
+          "answer": "D",
+          "explanation": "h = 4 − 0.25 × 6 = 4 − 1.5 = 2.5 m. This is linear decay."
+        },
+        {
+          "question": "Which of these describes linear decay?",
+          "options": [
+            "v = 800 − 25t",
+            "v = 800 + 25t",
+            "v = 25t²",
+            "v = 800"
+          ],
+          "answer": "A",
+          "explanation": "The value drops by a fixed 25 for each step in t. 800 + 25t is linear growth; 25t² is not linear."
+        },
+        {
+          "question": "A phone bill is y = ax + b. Using 8 GB gives ₹300 and using 12 GB gives ₹380. What is the bill rule?",
+          "options": [
+            "y = 25x + 100",
+            "y = 20x + 160",
+            "y = 20x + 140",
+            "y = 38x − 76"
+          ],
+          "answer": "C",
+          "explanation": "4 extra GB cost ₹80, so a = 20. Then 300 = 20 × 8 + b gives b = 140. Check: 20 × 12 + 140 = 380."
+        },
+        {
+          "question": "In the bill y = 20x + 140 (x = GB used), what does the number 140 represent?",
+          "options": [
+            "The cost of each GB",
+            "The total GB allowed",
+            "A fixed monthly fee",
+            "The bill for 20 GB used"
+          ],
+          "answer": "C",
+          "explanation": "When x = 0 the bill is still ₹140, so it is the fixed charge. The 20 is the cost per GB."
+        },
+        {
+          "question": "What is the slope of the line y = −3x + 4?",
+          "options": [
+            "−3",
+            "4",
+            "3",
+            "−4"
+          ],
+          "answer": "A",
+          "explanation": "In y = ax + b, the slope is a. Here a = −3, so the line slopes downward."
+        },
+        {
+          "question": "Where does the line y = 5x − 2 cut the y-axis?",
+          "options": [
+            "(−2, 0)",
+            "(0, 5)",
+            "(5, −2)",
+            "(0, −2)"
+          ],
+          "answer": "D",
+          "explanation": "Any line y = ax + b cuts the y-axis at (0, b). Putting x = 0 gives y = −2."
+        },
+        {
+          "question": "Which of these lines passes through the origin?",
+          "options": [
+            "y = 4x + 1",
+            "y = 4x",
+            "y = x − 4",
+            "y = 4"
+          ],
+          "answer": "B",
+          "explanation": "Lines of the form y = ax have b = 0, so (0, 0) satisfies them."
+        },
+        {
+          "question": "Which line is parallel to y = 2x + 5?",
+          "options": [
+            "y = 5x + 2",
+            "y = −2x + 5",
+            "y = x + 5",
+            "y = 2x − 3"
+          ],
+          "answer": "D",
+          "explanation": "Parallel lines have the same slope. Only y = 2x − 3 also has slope 2."
+        },
+        {
+          "question": "Which point lies on the line y = 3x + 1?",
+          "options": [
+            "(10, 3)",
+            "(3, 10)",
+            "(2, 6)",
+            "(1, 3)"
+          ],
+          "answer": "B",
+          "explanation": "3 × 3 + 1 = 10, so (3, 10) fits. For (2, 6), 3 × 2 + 1 = 7 ≠ 6."
+        },
+        {
+          "question": "The points (−1, 3), (0, 0) and (2, −6) lie on a straight line. What is its equation?",
+          "options": [
+            "y = −3x",
+            "y = 3x",
+            "y = −x + 3",
+            "y = x − 3"
+          ],
+          "answer": "A",
+          "explanation": "Each y-coordinate is −3 times the x-coordinate, and the line passes through the origin."
+        },
+        {
+          "question": "Which line is less steep than y = x?",
+          "options": [
+            "y = 2x",
+            "y = 3x",
+            "y = ½x",
+            "y = −4x"
+          ],
+          "answer": "C",
+          "explanation": "For y = ax with a > 0, the line is less steep than y = x when a < 1. y = −4x is steep, just sloping downwards."
+        },
+        {
+          "question": "Temperature conversion follows F = 1.8C + 32. What is 25 °C in °F?",
+          "options": [
+            "77 °F",
+            "57 °F",
+            "45 °F",
+            "82 °F"
+          ],
+          "answer": "A",
+          "explanation": "F = 1.8 × 25 + 32 = 45 + 32 = 77."
+        },
+        {
+          "question": "Which sequence is a linear pattern?",
+          "options": [
+            "1, 2, 4, 8, …",
+            "1, 4, 9, 16, …",
+            "2, 3, 5, 8, …",
+            "5, 9, 13, 17, …"
+          ],
+          "answer": "D",
+          "explanation": "In a linear pattern the difference between consecutive terms is constant. Here it is always 4."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "topic": "The World of Numbers",
+      "intro": "From tally marks on ancient bones to the decimal expansion of π, this chapter traces how our number system grew: natural numbers for counting, zero and negative numbers as formalised by Brahmagupta, fractions and rational numbers, and then irrational numbers like √2 that no fraction can capture. Together they make the real number line, and decimal expansions tell rational and irrational numbers apart.",
+      "keyIdeas": [
+        "Brahmagupta’s rules: a debt times a fortune is a debt; a debt times a debt is a fortune (− × − = +).",
+        "A rational number can be written as p/q with p, q integers and q ≠ 0.",
+        "Between any two rational numbers there is another, such as their average: the rationals are dense.",
+        "√2 is irrational; the classic proof is by contradiction.",
+        "p/q in lowest terms terminates exactly when q has no prime factors other than 2 and 5.",
+        "Rational decimals terminate or repeat; irrational decimals never end and never repeat."
+      ],
+      "questions": [
+        {
+          "question": "One column on the Ishango bone shows 11, 13, 17 and 19. Which number would come next in this pattern?",
+          "options": [
+            "21",
+            "23",
+            "20",
+            "25"
+          ],
+          "answer": "B",
+          "explanation": "These are the primes between 10 and 20. The next prime after 19 is 23; 21 = 3 × 7 and 25 = 5 × 5 are not prime."
+        },
+        {
+          "question": "Using Brahmagupta’s rule that ‘the product of two debts is a fortune’, what is (−3) × (−4)?",
+          "options": [
+            "−12",
+            "−7",
+            "7",
+            "12"
+          ],
+          "answer": "D",
+          "explanation": "The product of two negative numbers is positive: (−3) × (−4) = 12."
+        },
+        {
+          "question": "The temperature on a mountain is 6 °C in the afternoon and falls by 14 °C overnight. What is the night temperature?",
+          "options": [
+            "8 °C",
+            "−20 °C",
+            "−8 °C",
+            "20 °C"
+          ],
+          "answer": "C",
+          "explanation": "6 − 14 = −8, so it is 8 degrees below zero."
+        },
+        {
+          "question": "A trader takes a loan of ₹600, then makes a profit of ₹900, then a loss of ₹450. What is the final position?",
+          "options": [
+            "A debt of ₹150",
+            "A fortune of ₹150",
+            "A debt of ₹1950",
+            "A fortune of ₹750"
+          ],
+          "answer": "A",
+          "explanation": "−600 + 900 − 450 = −150, which is a debt (ṛiṇa) of ₹150."
+        },
+        {
+          "question": "What is 7 − (−5)?",
+          "options": [
+            "2",
+            "12",
+            "−12",
+            "−2"
+          ],
+          "answer": "B",
+          "explanation": "Taking away a debt of 5 leaves you 5 better off: 7 − (−5) = 7 + 5 = 12."
+        },
+        {
+          "question": "A rational number is written p/q. Why is q never allowed to be 0?",
+          "options": [
+            "Zero is not an integer at all",
+            "Fractions must always be positive",
+            "p would then also have to be 0",
+            "Division by zero is not defined"
+          ],
+          "answer": "D",
+          "explanation": "p/q means p divided by q, and dividing by zero has no meaning."
+        },
+        {
+          "question": "Which fraction is equal to 2/3?",
+          "options": [
+            "14/21",
+            "4/9",
+            "3/2",
+            "12/15"
+          ],
+          "answer": "A",
+          "explanation": "a/b = c/d when ad = bc. Here 2 × 21 = 42 = 3 × 14, so 14/21 = 2/3."
+        },
+        {
+          "question": "What is the absolute value |−7/4|?",
+          "options": [
+            "−7/4",
+            "4/7",
+            "7/4",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "Absolute value is the distance from 0 on the number line, which is never negative."
+        },
+        {
+          "question": "How far apart are −3 and 5 on the number line?",
+          "options": [
+            "2 units",
+            "−8 units",
+            "8 units",
+            "15 units"
+          ],
+          "answer": "C",
+          "explanation": "The distance between a and b is |a − b| = |−3 − 5| = |−8| = 8."
+        },
+        {
+          "question": "Which rational number lies exactly halfway between 1/3 and 1/2?",
+          "options": [
+            "5/12",
+            "2/5",
+            "5/6",
+            "7/12"
+          ],
+          "answer": "A",
+          "explanation": "Their average is (1/3 + 1/2) ÷ 2 = (5/6) ÷ 2 = 5/12."
+        },
+        {
+          "question": "Between which two consecutive integers does 11/4 lie?",
+          "options": [
+            "1 and 2",
+            "3 and 4",
+            "11 and 12",
+            "2 and 3"
+          ],
+          "answer": "D",
+          "explanation": "11/4 = 2¾, so it lies between 2 and 3, three-quarters of the way along."
+        },
+        {
+          "question": "What does it mean to say the rational numbers are ‘dense’?",
+          "options": [
+            "Rational numbers have no gaps between them",
+            "There is always another rational between any two",
+            "All rational numbers are whole numbers",
+            "There are only finitely many rationals"
+          ],
+          "answer": "B",
+          "explanation": "However close two rationals are, their average is a rational between them. But the rationals still leave gaps, such as √2."
+        },
+        {
+          "question": "Which of these numbers is irrational?",
+          "options": [
+            "√9",
+            "0.25",
+            "22/7",
+            "√5"
+          ],
+          "answer": "D",
+          "explanation": "√9 = 3, 0.25 = 1/4 and 22/7 are all ratios of integers. √5 cannot be written as one."
+        },
+        {
+          "question": "The classic proof that √2 is irrational assumes √2 = p/q in lowest terms. What contradiction does it reach?",
+          "options": [
+            "p and q both turn out to be zero",
+            "p and q both turn out to be even",
+            "q turns out to be larger than p",
+            "p² turns out to be a negative number"
+          ],
+          "answer": "B",
+          "explanation": "If p and q are both even they share a factor 2, contradicting ‘lowest terms’. So the assumption was false."
+        },
+        {
+          "question": "To mark √5 on a number line, you draw a right triangle with which two shorter sides?",
+          "options": [
+            "1 and 2",
+            "1 and 1",
+            "2 and 3",
+            "1 and 5"
+          ],
+          "answer": "A",
+          "explanation": "By the Baudhāyana–Pythagoras theorem, the hypotenuse is √(1² + 2²) = √5. An arc of that radius meets the number line at √5."
+        },
+        {
+          "question": "Without dividing, which fraction has a terminating decimal expansion?",
+          "options": [
+            "1/6",
+            "2/15",
+            "7/40",
+            "5/12"
+          ],
+          "answer": "C",
+          "explanation": "40 = 2³ × 5 has only the prime factors 2 and 5. The others have a factor of 3 in the denominator."
+        },
+        {
+          "question": "How many decimal places does 3/16 have?",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "16"
+          ],
+          "answer": "A",
+          "explanation": "16 = 2⁴, so 3/16 = 1875/10 000 = 0.1875, which has four decimal places."
+        },
+        {
+          "question": "What is 0.777… (7 repeating) as a fraction?",
+          "options": [
+            "7/10",
+            "77/100",
+            "7/99",
+            "7/9"
+          ],
+          "answer": "D",
+          "explanation": "Let x = 0.777… Then 10x = 7.777…, so 9x = 7 and x = 7/9."
+        },
+        {
+          "question": "What is 0.2727… (27 repeating) as a fraction in lowest terms?",
+          "options": [
+            "27/100",
+            "3/11",
+            "27/90",
+            "2/7"
+          ],
+          "answer": "B",
+          "explanation": "Let x = 0.2727… Then 100x = 27.2727…, so 99x = 27 and x = 27/99 = 3/11."
+        },
+        {
+          "question": "What is 0.1333… (only the 3 repeating) as a fraction?",
+          "options": [
+            "13/100",
+            "1/3",
+            "2/15",
+            "4/33"
+          ],
+          "answer": "C",
+          "explanation": "10x = 1.333… and 100x = 13.333… Subtracting gives 90x = 12, so x = 12/90 = 2/15."
+        },
+        {
+          "question": "1/7 = 0.142857142857… Which is the decimal expansion of 3/7?",
+          "options": [
+            "0.428428428…",
+            "0.428571428571…",
+            "0.3333…",
+            "0.142857 × 7"
+          ],
+          "answer": "B",
+          "explanation": "3/7 = 3 × 0.142857… = 0.428571…, the same six digits shifted round: 142857 is a cyclic number."
+        },
+        {
+          "question": "What kind of decimal expansion does an irrational number have?",
+          "options": [
+            "Endless, with no repeating block",
+            "Endless, with a repeating block",
+            "One that stops after some digits",
+            "Exactly 100 decimal places"
+          ],
+          "answer": "A",
+          "explanation": "Rational numbers terminate or repeat. Irrational numbers like √2 and π never end and never repeat."
+        },
+        {
+          "question": "What is the exact value of 0.999… (9 repeating)?",
+          "options": [
+            "Just below 1",
+            "0.9",
+            "9/10",
+            "1"
+          ],
+          "answer": "D",
+          "explanation": "Let x = 0.999… Then 10x = 9.999…, so 9x = 9 and x = 1."
+        },
+        {
+          "question": "What did Mādhava of Sangamagrama discover about π?",
+          "options": [
+            "A single fraction exactly equal to π",
+            "That π is exactly equal to 3.1416",
+            "An infinite series that gives π exactly",
+            "That π is a whole number"
+          ],
+          "answer": "C",
+          "explanation": "Mādhava (14th century) expressed π as 4 × (1 − 1/3 + 1/5 − 1/7 + …), an endless sum, since no fraction can equal it."
+        },
+        {
+          "question": "Which statement about sets of numbers is true?",
+          "options": [
+            "Every integer is also a rational number",
+            "Every rational number is an integer",
+            "Every real number is rational",
+            "Some integers are irrational"
+          ],
+          "answer": "A",
+          "explanation": "Any integer n can be written as n/1, so integers are rational. Many rationals (like 1/2) are not integers."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "topic": "Exploring Algebraic Identities",
+      "intro": "Why does (a + b)² always equal a² + 2ab + b², and how can it help you square 43 in your head? This chapter explores algebraic identities, which are equations true for every value of their variables. It pictures them with squares, rectangles, algebra tiles and cubes, uses them to factorise quadratic and cubic expressions, speeds up calculations, and simplifies rational expressions.",
+      "keyIdeas": [
+        "An identity is true for all values of its variables; an equation may be true for only some.",
+        "(a ± b)² = a² ± 2ab + b²; (a + b)(a − b) = a² − b².",
+        "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca.",
+        "x² + (a + b)x + ab = (x + a)(x + b): split the middle term using two numbers with the right sum and product.",
+        "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³; x³ ± y³ = (x ± y)(x² ∓ xy + y²).",
+        "x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)."
+      ],
+      "questions": [
+        {
+          "question": "Which is the correct expansion of (3x + 4y)²?",
+          "options": [
+            "9x² + 16y²",
+            "9x² + 12xy + 16y²",
+            "9x² + 24xy + 16y²",
+            "3x² + 24xy + 4y²"
+          ],
+          "answer": "C",
+          "explanation": "(a + b)² = a² + 2ab + b² with a = 3x, b = 4y gives 9x² + 2(3x)(4y) + 16y²."
+        },
+        {
+          "question": "Using (a + b)², what is 52²?",
+          "options": [
+            "2504",
+            "2604",
+            "2704",
+            "2714"
+          ],
+          "answer": "C",
+          "explanation": "(50 + 2)² = 2500 + 2 × 50 × 2 + 4 = 2500 + 200 + 4 = 2704."
+        },
+        {
+          "question": "Using (a − b)², what is 98²?",
+          "options": [
+            "9604",
+            "9404",
+            "9996",
+            "9614"
+          ],
+          "answer": "A",
+          "explanation": "(100 − 2)² = 10 000 − 400 + 4 = 9604."
+        },
+        {
+          "question": "Which of these is an identity (true for every value of x)?",
+          "options": [
+            "x² − 1 = 24",
+            "2x + 3 = 7",
+            "x² = x",
+            "(x − 1)² = x² − 2x + 1"
+          ],
+          "answer": "D",
+          "explanation": "The others are equations true only for particular values, such as x = ±5, x = 2, or x = 0 and 1."
+        },
+        {
+          "question": "For which numbers a and b is (a + b)² greater than a² + b²?",
+          "options": [
+            "When ab is negative",
+            "When ab is positive",
+            "Whenever a is bigger than b",
+            "For no values of a and b"
+          ],
+          "answer": "B",
+          "explanation": "(a + b)² − (a² + b²) = 2ab, so (a + b)² is larger exactly when ab > 0."
+        },
+        {
+          "question": "Take three consecutive squares, 64, 81 and 100. What is (smallest + largest) − 2 × middle?",
+          "options": [
+            "1",
+            "0",
+            "19",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "(n − 1)² + (n + 1)² − 2n² = 2 for every n. Here 164 − 162 = 2."
+        },
+        {
+          "question": "Factorise x² + 10x + 25.",
+          "options": [
+            "(x + 25)(x + 1)",
+            "(x + 5)²",
+            "(x − 5)²",
+            "(x + 5)(x − 5)"
+          ],
+          "answer": "B",
+          "explanation": "x² + 2(x)(5) + 5² matches a² + 2ab + b² with a = x and b = 5."
+        },
+        {
+          "question": "Factorise 49y² − 28y + 4.",
+          "options": [
+            "(7y − 2)²",
+            "(7y + 2)²",
+            "(7y − 4)(7y − 1)",
+            "(49y − 2)²"
+          ],
+          "answer": "A",
+          "explanation": "49y² = (7y)², 4 = 2², and 28y = 2(7y)(2). With a minus sign this is (a − b)²."
+        },
+        {
+          "question": "Using (a + b + c)² with 111 = 100 + 10 + 1, what is 111²?",
+          "options": [
+            "12221",
+            "11211",
+            "12321",
+            "12111"
+          ],
+          "answer": "C",
+          "explanation": "10 000 + 100 + 1 + 2(1000) + 2(10) + 2(100) = 10 101 + 2000 + 20 + 200 = 12 321."
+        },
+        {
+          "question": "Using (a + b)(a − b) = a² − b², what is 47 × 53?",
+          "options": [
+            "2491",
+            "2500",
+            "2509",
+            "2481"
+          ],
+          "answer": "A",
+          "explanation": "47 × 53 = (50 − 3)(50 + 3) = 2500 − 9 = 2491."
+        },
+        {
+          "question": "What is 102² − 98²?",
+          "options": [
+            "16",
+            "400",
+            "1600",
+            "800"
+          ],
+          "answer": "D",
+          "explanation": "a² − b² = (a + b)(a − b) = 200 × 4 = 800."
+        },
+        {
+          "question": "What is (x + 3)(x + 7)?",
+          "options": [
+            "x² + 21x + 10",
+            "x² + 10x + 21",
+            "x² + 10x + 10",
+            "x² + 21"
+          ],
+          "answer": "B",
+          "explanation": "(x + a)(x + b) = x² + (a + b)x + ab, with a + b = 10 and ab = 21."
+        },
+        {
+          "question": "Factorise x² + 9x + 20.",
+          "options": [
+            "(x + 2)(x + 10)",
+            "(x + 1)(x + 20)",
+            "(x + 4)(x + 5)",
+            "(x + 3)(x + 6)"
+          ],
+          "answer": "C",
+          "explanation": "We need two numbers with sum 9 and product 20: 4 and 5."
+        },
+        {
+          "question": "Factorise x² − 8x + 15.",
+          "options": [
+            "(x + 3)(x + 5)",
+            "(x − 3)(x − 5)",
+            "(x − 1)(x − 15)",
+            "(x + 3)(x − 5)"
+          ],
+          "answer": "B",
+          "explanation": "We need sum −8 and product +15, so both numbers are negative: −3 and −5."
+        },
+        {
+          "question": "Factorise x² + 2x − 24.",
+          "options": [
+            "(x + 6)(x − 4)",
+            "(x − 6)(x + 4)",
+            "(x + 8)(x − 3)",
+            "(x + 12)(x − 2)"
+          ],
+          "answer": "A",
+          "explanation": "We need sum +2 and product −24: 6 and −4. (−6 and 4 give sum −2.)"
+        },
+        {
+          "question": "What is (2x + 3)(3x + 1)?",
+          "options": [
+            "6x² + 9x + 3",
+            "5x² + 11x + 4",
+            "6x² + 3",
+            "6x² + 11x + 3"
+          ],
+          "answer": "D",
+          "explanation": "(px + a)(qx + b) = pq x² + (pb + qa)x + ab = 6x² + (2 + 9)x + 3."
+        },
+        {
+          "question": "A pool’s area is 2x² + 7x + 3 square units and its width is 2x + 1. What is its length?",
+          "options": [
+            "x + 7",
+            "2x + 3",
+            "x + 3",
+            "x + 1"
+          ],
+          "answer": "C",
+          "explanation": "2x² + 7x + 3 = (2x + 1)(x + 3), so length = area ÷ width = x + 3."
+        },
+        {
+          "question": "Expand (x + 2)³.",
+          "options": [
+            "x³ + 6x² + 12x + 8",
+            "x³ + 8",
+            "x³ + 3x² + 3x + 8",
+            "x³ + 6x² + 6x + 8"
+          ],
+          "answer": "A",
+          "explanation": "(a + b)³ = a³ + 3a²b + 3ab² + b³ = x³ + 3(x²)(2) + 3(x)(4) + 8."
+        },
+        {
+          "question": "Using (a + b)³ with 101 = 100 + 1, what is 101³?",
+          "options": [
+            "1 000 301",
+            "1 030 301",
+            "1 030 001",
+            "1 003 001"
+          ],
+          "answer": "B",
+          "explanation": "1 000 000 + 3(10 000)(1) + 3(100)(1) + 1 = 1 000 000 + 30 000 + 300 + 1."
+        },
+        {
+          "question": "A cube has volume 8a³ + 12a²b + 6ab² + b³. What is the length of its edge?",
+          "options": [
+            "8a + b",
+            "2a + 3b",
+            "a + 2b",
+            "2a + b"
+          ],
+          "answer": "D",
+          "explanation": "It matches (A + B)³ with A = 2a and B = b: (2a)³ + 3(2a)²b + 3(2a)b² + b³."
+        },
+        {
+          "question": "Which is a correct factorisation of x³ − y³?",
+          "options": [
+            "(x − y)(x² − xy + y²)",
+            "(x − y)³",
+            "(x − y)(x² + xy + y²)",
+            "(x − y)(x + y)²"
+          ],
+          "answer": "C",
+          "explanation": "Multiplying out (x − y)(x² + xy + y²) gives x³ − y³; the middle terms cancel."
+        },
+        {
+          "question": "Factorise x³ + 27.",
+          "options": [
+            "(x + 3)(x² − 3x + 9)",
+            "(x + 3)(x² + 3x + 9)",
+            "(x + 3)³",
+            "(x + 9)(x² − 3)"
+          ],
+          "answer": "A",
+          "explanation": "x³ + y³ = (x + y)(x² − xy + y²) with y = 3."
+        },
+        {
+          "question": "Without cubing, find (−12)³ + 7³ + 5³.",
+          "options": [
+            "1260",
+            "−1260",
+            "0",
+            "−420"
+          ],
+          "answer": "B",
+          "explanation": "Since −12 + 7 + 5 = 0, the identity gives x³ + y³ + z³ = 3xyz = 3 × (−12) × 7 × 5 = −1260."
+        },
+        {
+          "question": "A rectangle’s length is 3 m more than its breadth, and its area is 40 m². What are its dimensions?",
+          "options": [
+            "10 m by 4 m",
+            "13 m by 10 m",
+            "20 m by 2 m",
+            "8 m by 5 m"
+          ],
+          "answer": "D",
+          "explanation": "x(x + 3) = 40 gives x² + 3x − 40 = (x + 8)(x − 5) = 0. The breadth can’t be negative, so x = 5 and the length is 8."
+        },
+        {
+          "question": "Simplify (x² − 9) ÷ (x² + 5x + 6), assuming the denominator is not 0.",
+          "options": [
+            "(x − 3)/(x + 2)",
+            "(x + 3)/(x + 2)",
+            "(x − 3)/(x + 3)",
+            "−9/(5x + 6)"
+          ],
+          "answer": "A",
+          "explanation": "x² − 9 = (x − 3)(x + 3) and x² + 5x + 6 = (x + 2)(x + 3). Cancel the common factor (x + 3)."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "topic": "I’m Up and Down, and Round and Round",
+      "intro": "Wheels, ripples and sunflowers all show the circle’s perfect symmetry. This chapter defines a circle as a locus, finds how many circles pass through two or three points, and proves key facts about chords: equal chords subtend equal angles and are equally far from the centre, and the perpendicular from the centre bisects a chord. It ends with angles subtended by arcs, the angle in a semicircle, and cyclic quadrilaterals.",
+      "keyIdeas": [
+        "A circle is the locus of points in a plane at a fixed distance (radius) from a fixed point (centre).",
+        "Infinitely many circles pass through two points; exactly one passes through three non-collinear points.",
+        "The perpendicular from the centre bisects a chord; equal chords are equidistant from the centre.",
+        "For a chord at distance d from the centre of a circle of radius r, chord length = 2√(r² − d²).",
+        "The angle an arc subtends at the centre is double the angle it subtends on the rest of the circle; the angle in a semicircle is 90°.",
+        "Opposite angles of a cyclic quadrilateral add up to 180°, and the converse is also true."
+      ],
+      "questions": [
+        {
+          "question": "A circle has radius 6 cm. How long is its longest possible chord?",
+          "options": [
+            "12 cm",
+            "6 cm",
+            "18 cm",
+            "36 cm"
+          ],
+          "answer": "A",
+          "explanation": "The longest chord is a diameter, which is twice the radius."
+        },
+        {
+          "question": "How many lines of reflection symmetry does a circle have?",
+          "options": [
+            "Only one",
+            "Exactly two",
+            "Infinitely many",
+            "Exactly four"
+          ],
+          "answer": "C",
+          "explanation": "Every diameter is a line of reflection symmetry, and a circle has infinitely many diameters."
+        },
+        {
+          "question": "What is the locus of all points equidistant from two fixed points A and B?",
+          "options": [
+            "The perpendicular bisector of AB",
+            "A circle with AB as diameter",
+            "The line through A and B",
+            "The midpoint of AB only"
+          ],
+          "answer": "A",
+          "explanation": "Every point on the perpendicular bisector is equally far from A and B, and every such point lies on it."
+        },
+        {
+          "question": "Two points A and B are marked on paper. How many different circles pass through both?",
+          "options": [
+            "Exactly one",
+            "Only one or two",
+            "None at all",
+            "Infinitely many"
+          ],
+          "answer": "D",
+          "explanation": "Any point on the perpendicular bisector of AB can be a centre, so there are infinitely many such circles."
+        },
+        {
+          "question": "How many circles pass through three points that are not on one straight line?",
+          "options": [
+            "None",
+            "Exactly one",
+            "Exactly two",
+            "Infinitely many"
+          ],
+          "answer": "B",
+          "explanation": "The perpendicular bisectors of AB and AC meet at a single point, which must be the centre."
+        },
+        {
+          "question": "Why can no circle pass through three collinear points?",
+          "options": [
+            "The points are too close together",
+            "A circle can hold only two points",
+            "Their perpendicular bisectors are parallel",
+            "Their midpoints always coincide"
+          ],
+          "answer": "C",
+          "explanation": "For collinear points the perpendicular bisectors never meet, so there is no point equidistant from all three."
+        },
+        {
+          "question": "A right-angled triangle has legs 6 cm and 8 cm. What is the radius of its circumcircle?",
+          "options": [
+            "7 cm",
+            "5 cm",
+            "10 cm",
+            "4 cm"
+          ],
+          "answer": "B",
+          "explanation": "The circumcentre of a right triangle is the midpoint of the hypotenuse. The hypotenuse is √(36 + 64) = 10 cm, so the radius is 5 cm."
+        },
+        {
+          "question": "Where is the circumcentre of an obtuse-angled triangle?",
+          "options": [
+            "Outside the triangle",
+            "Inside the triangle",
+            "On the longest side",
+            "At one vertex"
+          ],
+          "answer": "A",
+          "explanation": "It is inside for an acute triangle, at the midpoint of the hypotenuse for a right triangle, and outside for an obtuse one."
+        },
+        {
+          "question": "Two chords of a circle have equal length. Why do they subtend equal angles at the centre?",
+          "options": [
+            "The two chords are always parallel",
+            "Both chords pass through the centre",
+            "The two triangles are always right-angled",
+            "The two triangles are congruent by SSS"
+          ],
+          "answer": "D",
+          "explanation": "Each chord with the two radii to its ends forms a triangle; two sides are radii and the third sides are equal, so SSS applies."
+        },
+        {
+          "question": "A perpendicular is dropped from a circle’s centre onto a chord. Where does it meet the chord?",
+          "options": [
+            "At one end of the chord",
+            "At a point one-third along",
+            "At the chord’s midpoint",
+            "It depends on the radius"
+          ],
+          "answer": "C",
+          "explanation": "The two right triangles formed are congruent (RHS), so the foot of the perpendicular is the chord’s midpoint."
+        },
+        {
+          "question": "A circle has radius 10 cm. A chord is 6 cm from the centre. How long is the chord?",
+          "options": [
+            "16 cm",
+            "8 cm",
+            "12 cm",
+            "4 cm"
+          ],
+          "answer": "A",
+          "explanation": "Half the chord is √(10² − 6²) = √64 = 8 cm, so the chord is 16 cm."
+        },
+        {
+          "question": "A circle has radius 17 cm. A chord is 8 cm from the centre. How long is the chord?",
+          "options": [
+            "15 cm",
+            "30 cm",
+            "18 cm",
+            "25 cm"
+          ],
+          "answer": "B",
+          "explanation": "Half the chord is √(289 − 64) = √225 = 15 cm, so the chord is 30 cm."
+        },
+        {
+          "question": "A circle has radius 13 cm. How far from the centre is a chord of length 24 cm?",
+          "options": [
+            "12 cm",
+            "11 cm",
+            "7 cm",
+            "5 cm"
+          ],
+          "answer": "D",
+          "explanation": "Half the chord is 12 cm, so the distance is √(13² − 12²) = √25 = 5 cm."
+        },
+        {
+          "question": "A chord of length 18 cm is 12 cm from the centre of a circle. What is the radius?",
+          "options": [
+            "21 cm",
+            "13 cm",
+            "15 cm",
+            "9 cm"
+          ],
+          "answer": "C",
+          "explanation": "Radius = √(9² + 12²) = √(81 + 144) = √225 = 15 cm."
+        },
+        {
+          "question": "Two chords of a circle have lengths 10 cm and 14 cm. Which is closer to the centre?",
+          "options": [
+            "The 14 cm chord",
+            "The 10 cm chord",
+            "They are equally close",
+            "It depends on the radius"
+          ],
+          "answer": "A",
+          "explanation": "A longer chord lies nearer the centre. The diameter is the longest chord and passes through the centre."
+        },
+        {
+          "question": "In a circle of radius 13 cm, parallel chords of 10 cm and 24 cm lie on opposite sides of the centre. How far apart are they?",
+          "options": [
+            "7 cm",
+            "17 cm",
+            "14 cm",
+            "12 cm"
+          ],
+          "answer": "B",
+          "explanation": "Their distances from the centre are √(169 − 25) = 12 cm and √(169 − 144) = 5 cm. On opposite sides, 12 + 5 = 17 cm."
+        },
+        {
+          "question": "In a circle of radius 10 cm, a chord subtends 60° at the centre. How long is the chord?",
+          "options": [
+            "5 cm",
+            "20 cm",
+            "60 cm",
+            "10 cm"
+          ],
+          "answer": "D",
+          "explanation": "The two radii and the chord form an isosceles triangle with a 60° apex, so it is equilateral and the chord equals the radius."
+        },
+        {
+          "question": "An arc subtends 80° at the centre. What angle does it subtend at a point on the remaining part of the circle?",
+          "options": [
+            "40°",
+            "80°",
+            "160°",
+            "100°"
+          ],
+          "answer": "A",
+          "explanation": "The angle at the centre is double the angle at the circle, so the angle at the circle is 80° ÷ 2 = 40°."
+        },
+        {
+          "question": "An arc makes an angle of 35° at a point on the circle that is not on the arc. What angle does it make at the centre?",
+          "options": [
+            "35°",
+            "17.5°",
+            "70°",
+            "145°"
+          ],
+          "answer": "C",
+          "explanation": "The angle at the centre is twice the angle at the circle: 2 × 35° = 70°."
+        },
+        {
+          "question": "AB is a diameter of a circle and C is any other point on the circle. What is ∠ACB?",
+          "options": [
+            "45°",
+            "60°",
+            "90°",
+            "180°"
+          ],
+          "answer": "C",
+          "explanation": "The diameter subtends a straight angle (180°) at the centre, so it subtends half of that, 90°, at the circle."
+        },
+        {
+          "question": "In cyclic quadrilateral ABCD, ∠A = 65°. What is ∠C?",
+          "options": [
+            "115°",
+            "65°",
+            "25°",
+            "295°"
+          ],
+          "answer": "A",
+          "explanation": "Opposite angles of a cyclic quadrilateral add up to 180°, so ∠C = 180° − 65° = 115°."
+        },
+        {
+          "question": "In cyclic quadrilateral PQRS, ∠P = (2x + 20)° and ∠R = (3x + 10)°. What is ∠R?",
+          "options": [
+            "80°",
+            "90°",
+            "110°",
+            "100°"
+          ],
+          "answer": "D",
+          "explanation": "(2x + 20) + (3x + 10) = 180, so 5x = 150 and x = 30. Then ∠R = 3(30) + 10 = 100° (and ∠P = 80°)."
+        },
+        {
+          "question": "Which set of angles (∠A, ∠B, ∠C, ∠D, in order) could belong to a cyclic quadrilateral?",
+          "options": [
+            "90°, 90°, 80°, 100°",
+            "70°, 95°, 110°, 85°",
+            "60°, 120°, 100°, 80°",
+            "85°, 95°, 85°, 95°"
+          ],
+          "answer": "B",
+          "explanation": "Only here are both opposite pairs supplementary: 70° + 110° = 180° and 95° + 85° = 180°."
+        },
+        {
+          "question": "Segment AB subtends equal angles at points C and D on the same side of AB. What can you conclude?",
+          "options": [
+            "C and D must be the same point",
+            "ABCD must be a square",
+            "AB must be a diameter",
+            "A, B, C and D lie on one circle"
+          ],
+          "answer": "D",
+          "explanation": "Equal angles on the same side of a segment mean the four points are concyclic."
+        },
+        {
+          "question": "Which kind of parallelogram can be inscribed in a circle?",
+          "options": [
+            "Any rhombus",
+            "A rectangle",
+            "Any parallelogram",
+            "None at all"
+          ],
+          "answer": "B",
+          "explanation": "Opposite angles of a parallelogram are equal, and in a cyclic quadrilateral they add up to 180°, so each must be 90°."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "topic": "Measuring Space: Perimeter and Area",
+      "intro": "Why do runners in the outer lanes start ahead of the others? Answering that needs the perimeter of a circle. This chapter follows the long search for π, finds arc lengths and the perimeters of sectors, revisits areas of parallelograms and triangles, introduces Heron’s formula and Brahmagupta’s formula for cyclic quadrilaterals, and explains why a circle’s area is πr², including the area of a sector.",
+      "keyIdeas": [
+        "π is the ratio of a circle’s circumference to its diameter; it is irrational (≈ 3.1416 or 22/7).",
+        "Circumference = 2πr; an arc that subtends θ° at the centre has length 2πr × θ/360.",
+        "Parallelogram area = base × height; triangle area = ½ × base × height; a median halves a triangle’s area.",
+        "Heron’s formula: area = √[s(s − a)(s − b)(s − c)], where s is the semi-perimeter.",
+        "Brahmagupta: a cyclic quadrilateral has area √[(s − a)(s − b)(s − c)(s − d)].",
+        "Circle area = πr²; a sector of θ° has area πr² × θ/360."
+      ],
+      "questions": [
+        {
+          "question": "What is the circumference of a circle of radius 14 cm? (Use π ≈ 22/7.)",
+          "options": [
+            "88 cm",
+            "44 cm",
+            "616 cm",
+            "176 cm"
+          ],
+          "answer": "A",
+          "explanation": "C = 2πr = 2 × 22/7 × 14 = 88 cm."
+        },
+        {
+          "question": "A circle’s circumference is 132 cm. What is its radius? (Use π ≈ 22/7.)",
+          "options": [
+            "42 cm",
+            "14 cm",
+            "66 cm",
+            "21 cm"
+          ],
+          "answer": "D",
+          "explanation": "r = C ÷ 2π = 132 × 7 ÷ 44 = 21 cm."
+        },
+        {
+          "question": "An arc of a circle of radius 21 cm subtends 60° at the centre. How long is the arc? (Use π ≈ 22/7.)",
+          "options": [
+            "44 cm",
+            "11 cm",
+            "22 cm",
+            "66 cm"
+          ],
+          "answer": "C",
+          "explanation": "Arc = 2πr × 60/360 = 132 × 1/6 = 22 cm."
+        },
+        {
+          "question": "What is the perimeter of a quarter-circle sector of radius 7 cm, including both straight edges? (Use π ≈ 22/7.)",
+          "options": [
+            "25 cm",
+            "11 cm",
+            "18 cm",
+            "44 cm"
+          ],
+          "answer": "A",
+          "explanation": "The arc is ¼ × 2 × 22/7 × 7 = 11 cm. Add the two radii: 11 + 7 + 7 = 25 cm."
+        },
+        {
+          "question": "A wheel has diameter 70 cm. How many full turns does it make in 1.1 km? (Use π ≈ 22/7.)",
+          "options": [
+            "50",
+            "500",
+            "250",
+            "1000"
+          ],
+          "answer": "B",
+          "explanation": "One turn covers πd = 22/7 × 70 = 220 cm. 1.1 km = 110 000 cm, and 110 000 ÷ 220 = 500."
+        },
+        {
+          "question": "Two circles have circumferences in the ratio 3 : 2. What is the ratio of their areas?",
+          "options": [
+            "3 : 2",
+            "6 : 4",
+            "27 : 8",
+            "9 : 4"
+          ],
+          "answer": "D",
+          "explanation": "The radii are in the ratio 3 : 2, and area depends on r², so the areas are in the ratio 9 : 4."
+        },
+        {
+          "question": "Why do runners in outer lanes of a curved track start ahead of those in inner lanes?",
+          "options": [
+            "Outer runners are usually slower",
+            "Inner lanes have longer straights",
+            "Outer lanes have longer curves",
+            "It is a random choice by officials"
+          ],
+          "answer": "C",
+          "explanation": "On the semicircular bends, a larger radius means a longer path. The stagger makes every lane the same total distance."
+        },
+        {
+          "question": "Āryabhaṭa gave π ≈ 3.1416 but called it āsanna. What did he mean?",
+          "options": [
+            "That it is only an approximation",
+            "That it is the exact value of π",
+            "That π is a whole number",
+            "That π equals exactly 22/7"
+          ],
+          "answer": "A",
+          "explanation": "Āsanna means ‘approaching’. It hints that π cannot be written exactly as a simple fraction, which is now known to be true."
+        },
+        {
+          "question": "A parallelogram has base 12 cm and height 5 cm. What is its area?",
+          "options": [
+            "30 cm²",
+            "60 cm²",
+            "17 cm²",
+            "34 cm²"
+          ],
+          "answer": "B",
+          "explanation": "Area of a parallelogram = base × height = 12 × 5 = 60 cm²."
+        },
+        {
+          "question": "Can you find the area of a rhombus if you only know that each side is 3 cm?",
+          "options": [
+            "Yes; it is always exactly 9 cm²",
+            "Yes; it is always exactly 12 cm²",
+            "Yes; it is half of 3 × 3 = 4.5 cm²",
+            "No; it depends on the angles"
+          ],
+          "answer": "D",
+          "explanation": "Pushing a rhombus flatter keeps the sides the same but shrinks its height, so the sides alone don’t fix the area."
+        },
+        {
+          "question": "AD is a median of triangle ABC. How do the areas of triangles ABD and ACD compare?",
+          "options": [
+            "They are equal",
+            "ABD is always larger",
+            "ACD is always larger",
+            "They are equal only if AB = AC"
+          ],
+          "answer": "A",
+          "explanation": "BD = DC and both triangles share the same height from A, so ½ × base × height is the same for each."
+        },
+        {
+          "question": "Using Heron’s formula, what is the area of a triangle with sides 13 cm, 14 cm and 15 cm?",
+          "options": [
+            "91 cm²",
+            "105 cm²",
+            "84 cm²",
+            "42 cm²"
+          ],
+          "answer": "C",
+          "explanation": "s = 21. Area = √(21 × 8 × 7 × 6) = √7056 = 84 cm²."
+        },
+        {
+          "question": "What is the area of a triangle with sides 5 cm, 5 cm and 6 cm?",
+          "options": [
+            "15 cm²",
+            "16 cm²",
+            "12 cm²",
+            "30 cm²"
+          ],
+          "answer": "C",
+          "explanation": "s = 8. Area = √(8 × 3 × 3 × 2) = √144 = 12 cm². (Check: the height to the base 6 is 4, and ½ × 6 × 4 = 12.)"
+        },
+        {
+          "question": "What is the area of an equilateral triangle with side 6 cm?",
+          "options": [
+            "9√3 cm²",
+            "18 cm²",
+            "36√3 cm²",
+            "6√3 cm²"
+          ],
+          "answer": "A",
+          "explanation": "Area = (√3/4) × a² = (√3/4) × 36 = 9√3 cm²."
+        },
+        {
+          "question": "A triangle has sides 3, 4 and 5 units. Which method confirms its area is 6 square units?",
+          "options": [
+            "Only Heron’s formula works here",
+            "Only ½ × base × height works",
+            "Neither; the area is really 12",
+            "Heron’s formula and ½ × 3 × 4"
+          ],
+          "answer": "D",
+          "explanation": "s = 6 gives √(6 × 3 × 2 × 1) = 6. Since 3² + 4² = 5², it is right-angled, so ½ × 3 × 4 = 6 as well."
+        },
+        {
+          "question": "A cyclic quadrilateral has sides 7, 24, 20 and 15 units. What is its area by Brahmagupta’s formula?",
+          "options": [
+            "198 square units",
+            "234 square units",
+            "300 square units",
+            "117 square units"
+          ],
+          "answer": "B",
+          "explanation": "s = 33, so area = √(26 × 9 × 13 × 18) = √54 756 = 234. (It splits into right triangles of area 84 and 150.)"
+        },
+        {
+          "question": "Heron’s formula is a special case of Brahmagupta’s formula. What do you set to get it?",
+          "options": [
+            "All four sides equal",
+            "Two opposite angles to 90°",
+            "The semi-perimeter to 0",
+            "One side length to 0"
+          ],
+          "answer": "D",
+          "explanation": "With d = 0 the quadrilateral collapses into a triangle, and (s − d) becomes s, giving √[s(s − a)(s − b)(s − c)]."
+        },
+        {
+          "question": "Among all rectangles with perimeter 40 cm, which has the greatest area?",
+          "options": [
+            "A 15 cm by 5 cm rectangle",
+            "A 10 cm by 10 cm square",
+            "A 19 cm by 1 cm rectangle",
+            "They all have the same area"
+          ],
+          "answer": "B",
+          "explanation": "Areas include 100, 75 and 19 cm². For a fixed perimeter, the square gives the most area."
+        },
+        {
+          "question": "For any square, what is the ratio (perimeter)² : area?",
+          "options": [
+            "16 : 1",
+            "4 : 1",
+            "8 : 1",
+            "It depends on the size"
+          ],
+          "answer": "A",
+          "explanation": "(4a)² : a² = 16a² : a² = 16 : 1. The ratio depends only on the shape, not the size."
+        },
+        {
+          "question": "What is the area of a circle of radius 21 cm? (Use π ≈ 22/7.)",
+          "options": [
+            "132 cm²",
+            "462 cm²",
+            "1386 cm²",
+            "2772 cm²"
+          ],
+          "answer": "C",
+          "explanation": "A = πr² = 22/7 × 441 = 22 × 63 = 1386 cm²."
+        },
+        {
+          "question": "A circle has circumference 44 cm. What is its area? (Use π ≈ 22/7.)",
+          "options": [
+            "154 cm²",
+            "44 cm²",
+            "616 cm²",
+            "308 cm²"
+          ],
+          "answer": "A",
+          "explanation": "2πr = 44 gives r = 7 cm. Area = 22/7 × 49 = 154 cm²."
+        },
+        {
+          "question": "What is the area of a sector of radius 14 cm with angle 45°? (Use π ≈ 22/7.)",
+          "options": [
+            "11 cm²",
+            "154 cm²",
+            "308 cm²",
+            "77 cm²"
+          ],
+          "answer": "D",
+          "explanation": "The whole circle is 22/7 × 196 = 616 cm². A 45° sector is 1/8 of it: 616 ÷ 8 = 77 cm²."
+        },
+        {
+          "question": "A clock’s minute hand is 14 cm long. What area does it sweep in 15 minutes? (Use π ≈ 22/7.)",
+          "options": [
+            "616 cm²",
+            "154 cm²",
+            "22 cm²",
+            "308 cm²"
+          ],
+          "answer": "B",
+          "explanation": "In 15 minutes it turns 90°, a quarter of the circle: ¼ × 22/7 × 14² = 154 cm²."
+        },
+        {
+          "question": "A circular lawn of radius 10 m is split into four equal quarters. What is the area of one quarter? (Use π ≈ 3.14.)",
+          "options": [
+            "314 m²",
+            "15.7 m²",
+            "78.5 m²",
+            "157 m²"
+          ],
+          "answer": "C",
+          "explanation": "A quadrant is ¼ of the circle: ¼ × 3.14 × 100 = 78.5 m²."
+        },
+        {
+          "question": "Slicing a circle into thin sectors and rearranging them makes a shape close to a parallelogram. What are its base and height?",
+          "options": [
+            "Base 2πr and height r",
+            "Base πr and height r",
+            "Base r and height r",
+            "Base πr and height 2r"
+          ],
+          "answer": "B",
+          "explanation": "Half the slices form each long side, so the base is half the circumference, πr. The height is the radius, giving area πr²."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "topic": "The Mathematics of Maybe: Introduction to Probability",
+      "intro": "Will it rain today? Will your team win? Probability turns ‘maybe’ into a number between 0 and 1. This chapter explains randomness and the probability scale, then compares two ways of measuring probability: experimental (relative frequency from trials or survey data) and theoretical (counting equally likely outcomes). It covers sample spaces, events, tree diagrams, sampling and the Gambler’s Fallacy.",
+      "keyIdeas": [
+        "Probability runs from 0 (impossible) to 1 (certain); 0.5 is an even chance.",
+        "Experimental probability = number of times the event occurred ÷ total number of trials.",
+        "Theoretical probability = favourable outcomes ÷ total outcomes, when outcomes are equally likely.",
+        "With more and more trials, experimental probability tends towards theoretical probability.",
+        "The sample space S lists every possible outcome once; an event is a subset of S.",
+        "Each toss or roll is independent: past results do not change the next one (the Gambler’s Fallacy)."
+      ],
+      "questions": [
+        {
+          "question": "Which of these values cannot be a probability?",
+          "options": [
+            "1.2",
+            "0",
+            "0.5",
+            "1"
+          ],
+          "answer": "A",
+          "explanation": "Probabilities lie between 0 (impossible) and 1 (certain), inclusive. Nothing can be more than certain."
+        },
+        {
+          "question": "The probability that your team wins a match is 0.75. What does this mean?",
+          "options": [
+            "A win is certain",
+            "A win is more likely than not",
+            "A win and a loss are equally likely",
+            "A win is impossible"
+          ],
+          "answer": "B",
+          "explanation": "0.75 is a 75 % chance, between an even chance (0.5) and certainty (1)."
+        },
+        {
+          "question": "A die is rolled 60 times and shows 5 on 12 of them. What is the experimental probability of rolling a 5?",
+          "options": [
+            "1/6",
+            "1/12",
+            "5/12",
+            "1/5"
+          ],
+          "answer": "D",
+          "explanation": "Relative frequency = 12 ÷ 60 = 1/5. This is based on the actual results, not on equal likelihood."
+        },
+        {
+          "question": "What is the theoretical probability of rolling a 5 on a fair six-sided die?",
+          "options": [
+            "1/6",
+            "1/5",
+            "5/6",
+            "1/2"
+          ],
+          "answer": "A",
+          "explanation": "There is 1 favourable outcome out of 6 equally likely ones."
+        },
+        {
+          "question": "One letter of MISSISSIPPI is chosen without looking. What is the chance that it is an S?",
+          "options": [
+            "1/4",
+            "4/7",
+            "4/11",
+            "1/11"
+          ],
+          "answer": "C",
+          "explanation": "MISSISSIPPI has 11 letters, and 4 of them are S."
+        },
+        {
+          "question": "In a sample of 40 students, 12 chose cricket as their favourite sport. About how many of the school’s 900 students would you expect to choose cricket?",
+          "options": [
+            "120",
+            "300",
+            "270",
+            "360"
+          ],
+          "answer": "C",
+          "explanation": "The sample proportion is 12/40 = 0.3, and 0.3 × 900 = 270."
+        },
+        {
+          "question": "A sample of 25 sweets has 5 yellow ones. Estimate the number of yellow sweets in a bag of 500.",
+          "options": [
+            "100",
+            "5",
+            "25",
+            "125"
+          ],
+          "answer": "A",
+          "explanation": "The estimated probability of yellow is 5/25 = 1/5, and 1/5 × 500 = 100."
+        },
+        {
+          "question": "A fair coin is tossed more and more times. What tends to happen to the experimental probability of heads?",
+          "options": [
+            "It moves away from 1/2",
+            "It becomes exactly 1",
+            "It stays exactly fixed",
+            "It gets closer to 1/2"
+          ],
+          "answer": "D",
+          "explanation": "This is the Law of Large Numbers: with many trials, the relative frequency settles near the theoretical value."
+        },
+        {
+          "question": "A fair coin has landed heads 5 times in a row. What is the probability of tails on the next toss?",
+          "options": [
+            "More than 1/2",
+            "1/2",
+            "Less than 1/2",
+            "Exactly 1"
+          ],
+          "answer": "B",
+          "explanation": "The coin has no memory; each toss is independent. Thinking tails is ‘due’ is the Gambler’s Fallacy."
+        },
+        {
+          "question": "Two coins are tossed together. How many outcomes are in the sample space?",
+          "options": [
+            "2",
+            "3",
+            "6",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "S = {HH, HT, TH, TT}. HT and TH are different outcomes."
+        },
+        {
+          "question": "Two fair coins are tossed. What is the probability of getting exactly one head?",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/3",
+            "3/4"
+          ],
+          "answer": "B",
+          "explanation": "Exactly one head happens for HT and TH: 2 out of 4 outcomes."
+        },
+        {
+          "question": "Three fair coins are tossed. Find the chance of exactly two heads.",
+          "options": [
+            "3/8",
+            "1/4",
+            "2/3",
+            "1/2"
+          ],
+          "answer": "A",
+          "explanation": "Of the 8 outcomes, HHT, HTH and THH have exactly two heads."
+        },
+        {
+          "question": "A fair die is rolled. How likely is a score above 4?",
+          "options": [
+            "1/6",
+            "1/2",
+            "1/3",
+            "2/3"
+          ],
+          "answer": "C",
+          "explanation": "The event is {5, 6}, which is 2 outcomes out of 6."
+        },
+        {
+          "question": "Cards numbered 1 to 20 are shuffled and one is drawn. What is the probability that it is a multiple of 3?",
+          "options": [
+            "3/10",
+            "1/3",
+            "1/4",
+            "7/20"
+          ],
+          "answer": "A",
+          "explanation": "The multiples of 3 are 3, 6, 9, 12, 15 and 18: 6 out of 20 = 3/10."
+        },
+        {
+          "question": "A bag has 4 red, 5 blue and 3 green balls. One ball is taken without looking. What is P(not blue)?",
+          "options": [
+            "5/12",
+            "1/3",
+            "7/5",
+            "7/12"
+          ],
+          "answer": "D",
+          "explanation": "7 of the 12 balls are not blue (4 red + 3 green)."
+        },
+        {
+          "question": "What is an event, in probability?",
+          "options": [
+            "The whole sample space only",
+            "Any subset of the sample space",
+            "The number of trials carried out",
+            "A result that is always certain"
+          ],
+          "answer": "B",
+          "explanation": "An event can be one outcome or a group of them, such as {5, 6} for ‘more than 4’ on a die."
+        },
+        {
+          "question": "A coin is tossed and a die is rolled together. How many outcomes are in the sample space?",
+          "options": [
+            "8",
+            "6",
+            "12",
+            "36"
+          ],
+          "answer": "C",
+          "explanation": "Each of 2 coin results pairs with each of 6 die results: 2 × 6 = 12."
+        },
+        {
+          "question": "A child has 3 shirts and 4 pairs of trousers. How many different outfits of one shirt and one pair of trousers are possible?",
+          "options": [
+            "7",
+            "12",
+            "16",
+            "9"
+          ],
+          "answer": "B",
+          "explanation": "A tree diagram has 3 branches, each splitting into 4: 3 × 4 = 12."
+        },
+        {
+          "question": "Which experiment has equally likely outcomes?",
+          "options": [
+            "Drawing a card from well-shuffled cards 1–10",
+            "Starting a car: it starts or it doesn’t",
+            "A match: our team wins, draws or loses",
+            "Tomorrow: it rains or it doesn’t"
+          ],
+          "answer": "A",
+          "explanation": "Shuffled cards give each number the same chance. In the others there is no reason to expect the outcomes to be equally likely."
+        },
+        {
+          "question": "Two fair dice are thrown. Find the chance of a total of 7.",
+          "options": [
+            "1/12",
+            "7/36",
+            "1/11",
+            "1/6"
+          ],
+          "answer": "D",
+          "explanation": "Six of the 36 outcomes give 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). So 6/36 = 1/6."
+        },
+        {
+          "question": "Two fair dice are thrown. Find the chance of a total of 12.",
+          "options": [
+            "1/12",
+            "1/6",
+            "1/36",
+            "1/11"
+          ],
+          "answer": "C",
+          "explanation": "Only (6, 6) gives 12, which is 1 outcome out of 36."
+        },
+        {
+          "question": "A bag has 3 red and 2 blue balls. Two are drawn one after the other without replacement. What is the probability both are red?",
+          "options": [
+            "3/10",
+            "9/25",
+            "3/5",
+            "1/5"
+          ],
+          "answer": "A",
+          "explanation": "P(red, then red) = 3/5 × 2/4 = 6/20 = 3/10. The second draw has one fewer red ball and one fewer ball in total."
+        },
+        {
+          "question": "Balls numbered 1 to 4 are in a box. One is drawn and NOT replaced, then a second is drawn. How many outcomes are in the sample space?",
+          "options": [
+            "16",
+            "12",
+            "8",
+            "6"
+          ],
+          "answer": "B",
+          "explanation": "4 choices for the first ball and 3 for the second: 4 × 3 = 12. With replacement it would be 16."
+        },
+        {
+          "question": "A quiz has 2 questions, each with 4 options and one correct answer. A student guesses both. What is the probability both are correct?",
+          "options": [
+            "1/8",
+            "1/4",
+            "1/2",
+            "1/16"
+          ],
+          "answer": "D",
+          "explanation": "Each guess is right with probability 1/4, and the guesses are independent: 1/4 × 1/4 = 1/16."
+        },
+        {
+          "question": "A spinner has 8 equal sectors numbered 1 to 8. What is the probability it stops on a number greater than 6?",
+          "options": [
+            "1/8",
+            "3/8",
+            "1/4",
+            "1/3"
+          ],
+          "answer": "C",
+          "explanation": "The favourable outcomes are 7 and 8: 2 out of 8 = 1/4."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "topic": "Predicting What Comes Next: Exploring Sequences and Progressions",
+      "intro": "How many seats will be in the 20th row of a stadium? How high does a ball rise after its fifth bounce? Sequences help us predict what comes next. This chapter introduces explicit and recursive rules, the Virahānka–Fibonacci sequence, arithmetic progressions (APs) with a constant difference, the sum of the first n natural numbers, and geometric progressions (GPs) with a constant ratio, including fractals such as the Sierpiński triangle.",
+      "keyIdeas": [
+        "A sequence is an ordered list of numbers; t₁, t₂, t₃, … name its terms by position.",
+        "An explicit rule gives tₙ from n directly; a recursive rule gives each term from earlier terms.",
+        "Virahānka–Fibonacci: each term is the sum of the previous two (1, 2, 3, 5, 8, 13, …).",
+        "AP: tₙ = a + (n − 1)d, where a is the first term and d the common difference.",
+        "Sum of the first n natural numbers: 1 + 2 + … + n = n(n + 1)/2.",
+        "GP: tₙ = arⁿ⁻¹, where r is the common ratio; plotted terms of a GP do not lie on a straight line."
+      ],
+      "questions": [
+        {
+          "question": "In the sequence 2, 6, 18, 54, …, what is t₃?",
+          "options": [
+            "6",
+            "54",
+            "3",
+            "18"
+          ],
+          "answer": "D",
+          "explanation": "t₃ means the term in the third position. The terms in order are 2, 6, 18, so t₃ = 18."
+        },
+        {
+          "question": "A sequence has the explicit rule tₙ = 4n + 1. What is its 25th term?",
+          "options": [
+            "100",
+            "101",
+            "105",
+            "29"
+          ],
+          "answer": "B",
+          "explanation": "Substitute n = 25: 4 × 25 + 1 = 101. An explicit rule needs no earlier terms."
+        },
+        {
+          "question": "Which number is a term of the sequence tₙ = 4n + 1?",
+          "options": [
+            "82",
+            "83",
+            "84",
+            "81"
+          ],
+          "answer": "D",
+          "explanation": "4n + 1 = 81 gives n = 20, a natural number. For 82, 83 and 84, n is not a whole number."
+        },
+        {
+          "question": "Which term of the sequence tₙ = 6n − 5 is 115?",
+          "options": [
+            "The 19th",
+            "The 20th",
+            "The 21st",
+            "The 110th"
+          ],
+          "answer": "B",
+          "explanation": "6n − 5 = 115 gives 6n = 120, so n = 20."
+        },
+        {
+          "question": "A sequence has t₁ = 2 and tₙ = 3tₙ₋₁ − 1 for n ≥ 2. What is t₄?",
+          "options": [
+            "41",
+            "14",
+            "40",
+            "122"
+          ],
+          "answer": "A",
+          "explanation": "t₂ = 3 × 2 − 1 = 5, t₃ = 3 × 5 − 1 = 14, t₄ = 3 × 14 − 1 = 41."
+        },
+        {
+          "question": "What is the main advantage of an explicit rule over a recursive rule?",
+          "options": [
+            "It always uses the previous term",
+            "It works only for finite sequences",
+            "Any term can be found directly",
+            "It needs the first ten terms"
+          ],
+          "answer": "C",
+          "explanation": "With an explicit rule you substitute n to get, say, the 300th term at once. A recursive rule needs all the terms before it."
+        },
+        {
+          "question": "In the Virahānka–Fibonacci sequence 1, 2, 3, 5, 8, 13, …, which term comes next?",
+          "options": [
+            "21",
+            "18",
+            "26",
+            "20"
+          ],
+          "answer": "A",
+          "explanation": "Each term is the sum of the previous two: 8 + 13 = 21."
+        },
+        {
+          "question": "In which field did Virahānka find the sequence 1, 2, 3, 5, 8, …?",
+          "options": [
+            "The orbits of the planets",
+            "Counting trade profits",
+            "Designing temple floors",
+            "The metres of Prakrit poetry"
+          ],
+          "answer": "D",
+          "explanation": "Virahānka (7th century CE) counted rhythm patterns in poetry. Gopāla and Hemachandra studied it later, before Fibonacci."
+        },
+        {
+          "question": "What is the nth term of the AP 7, 11, 15, 19, …?",
+          "options": [
+            "7n + 4",
+            "4n + 3",
+            "4n + 7",
+            "3n + 4"
+          ],
+          "answer": "B",
+          "explanation": "a = 7 and d = 4, so tₙ = 7 + (n − 1) × 4 = 4n + 3. Check: n = 1 gives 7."
+        },
+        {
+          "question": "What is the 30th term of the AP 5, 2, −1, −4, …?",
+          "options": [
+            "−85",
+            "−87",
+            "−82",
+            "92"
+          ],
+          "answer": "C",
+          "explanation": "a = 5 and d = −3, so t₃₀ = 5 + 29 × (−3) = 5 − 87 = −82."
+        },
+        {
+          "question": "Which of these is an arithmetic progression?",
+          "options": [
+            "1, 2, 4, 8, …",
+            "10, 7, 4, 1, …",
+            "1, 4, 9, 16, …",
+            "1, 1, 2, 3, …"
+          ],
+          "answer": "B",
+          "explanation": "The difference is always −3. The others have differences that change."
+        },
+        {
+          "question": "The points (n, tₙ) for an AP are plotted on a graph. How do they lie?",
+          "options": [
+            "On a straight line",
+            "On a circle",
+            "On a curve that bends upwards",
+            "Scattered at random"
+          ],
+          "answer": "A",
+          "explanation": "Each step right by 1 moves up (or down) by the same d, which is what a straight line does."
+        },
+        {
+          "question": "In an AP, the 4th term is 17 and the 9th term is 37. What is the 20th term?",
+          "options": [
+            "77",
+            "85",
+            "80",
+            "81"
+          ],
+          "answer": "D",
+          "explanation": "Five steps add 20, so d = 4 and a = 17 − 3 × 4 = 5. Then t₂₀ = 5 + 19 × 4 = 81."
+        },
+        {
+          "question": "An auto-rickshaw charges ₹30 to start plus ₹15 for every kilometre. What is the fare for an 8 km ride?",
+          "options": [
+            "₹135",
+            "₹120",
+            "₹150",
+            "₹165"
+          ],
+          "answer": "C",
+          "explanation": "The fares after 1, 2, 3 km are 45, 60, 75, … an AP with nth term 30 + 15n. For n = 8: 30 + 120 = ₹150."
+        },
+        {
+          "question": "What is the sum 1 + 2 + 3 + … + 50?",
+          "options": [
+            "1275",
+            "2550",
+            "1250",
+            "1300"
+          ],
+          "answer": "A",
+          "explanation": "n(n + 1)/2 = 50 × 51 ÷ 2 = 1275. Forgetting to halve gives 2550."
+        },
+        {
+          "question": "What is 31 + 32 + 33 + … + 60?",
+          "options": [
+            "1395",
+            "1365",
+            "1830",
+            "1335"
+          ],
+          "answer": "B",
+          "explanation": "Sum to 60 minus sum to 30: 1830 − 465 = 1365. (Subtracting the sum to 29 instead would wrongly include 30.)"
+        },
+        {
+          "question": "What is the 12th triangular number?",
+          "options": [
+            "66",
+            "144",
+            "91",
+            "78"
+          ],
+          "answer": "D",
+          "explanation": "The nth triangular number is 1 + 2 + … + n = n(n + 1)/2 = 12 × 13 ÷ 2 = 78."
+        },
+        {
+          "question": "What is 1 + 3 + 5 + … + 39, the sum of the odd numbers up to 39?",
+          "options": [
+            "380",
+            "441",
+            "400",
+            "800"
+          ],
+          "answer": "C",
+          "explanation": "There are 20 odd numbers from 1 to 39, and the sum of the first n odd numbers is n² = 400."
+        },
+        {
+          "question": "How many multiples of 6 lie between 20 and 200?",
+          "options": [
+            "30",
+            "29",
+            "31",
+            "33"
+          ],
+          "answer": "A",
+          "explanation": "They form the AP 24, 30, …, 198. Solving 24 + (n − 1) × 6 = 198 gives n = 30."
+        },
+        {
+          "question": "What is the common ratio of the GP 81, 27, 9, 3, …?",
+          "options": [
+            "3",
+            "1/3",
+            "−54",
+            "−1/3"
+          ],
+          "answer": "B",
+          "explanation": "Each term is the previous one divided by 3: 27 ÷ 81 = 1/3. A ratio is found by dividing, not subtracting."
+        },
+        {
+          "question": "What is the 7th term of the GP 3, 6, 12, 24, …?",
+          "options": [
+            "384",
+            "96",
+            "21",
+            "192"
+          ],
+          "answer": "D",
+          "explanation": "a = 3 and r = 2, so t₇ = 3 × 2⁶ = 3 × 64 = 192."
+        },
+        {
+          "question": "Which term of the GP 5, 15, 45, … is 1215?",
+          "options": [
+            "The 6th",
+            "The 5th",
+            "The 7th",
+            "The 243rd"
+          ],
+          "answer": "A",
+          "explanation": "5 × 3ⁿ⁻¹ = 1215 gives 3ⁿ⁻¹ = 243 = 3⁵, so n − 1 = 5 and n = 6."
+        },
+        {
+          "question": "In the Sierpiński triangle, Stage 0 has black area 1 unit². Each stage keeps 3 of every 4 small triangles. What is the black area at Stage 2?",
+          "options": [
+            "1/16",
+            "3/8",
+            "9/16",
+            "3/4"
+          ],
+          "answer": "C",
+          "explanation": "Each stage multiplies the area by 3/4: (3/4)² = 9/16. The areas form a GP that shrinks towards 0."
+        },
+        {
+          "question": "A ball is dropped from 50 m and each bounce reaches 80% of the previous height. How high does it rise after the 3rd bounce?",
+          "options": [
+            "32 m",
+            "20.48 m",
+            "25.6 m",
+            "26 m"
+          ],
+          "answer": "C",
+          "explanation": "The heights form a GP: 50 × 0.8 = 40, then 32, then 25.6 m. 32 m is the 2nd bounce."
+        },
+        {
+          "question": "A culture starts with 40 bacteria, and the number doubles every 30 minutes. How many are there after 3 hours?",
+          "options": [
+            "2560",
+            "320",
+            "1280",
+            "5120"
+          ],
+          "answer": "A",
+          "explanation": "3 hours is 6 doublings: 40 × 2⁶ = 40 × 64 = 2560. (320 assumes doubling only once an hour.)"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "topic": "Propositions and their Converses",
+      "intro": "If it rains, the road gets wet. But if the road is wet, did it really rain? This chapter is about propositions, which are statements that are either true or false, and their converses, made by swapping the ‘if’ and ‘then’ parts. You will see that a true proposition can have a false converse, and that one well-chosen counterexample is enough to show a claim is false. Examples come from geometry and from number theory.",
+      "keyIdeas": [
+        "A proposition is a statement that is either true or false.",
+        "The converse of ‘if X then Y’ is ‘if Y then X’; ‘X implies Y’ and ‘Y when X’ say the same as ‘if X then Y’.",
+        "A proposition can be true while its converse is false; both can be true; both can be false.",
+        "A single counterexample is enough to show that a general claim is false.",
+        "Both the Baudhāyana–Pythagoras theorem and its converse are true.",
+        "A positive integer has an odd number of factors exactly when it is a perfect square."
+      ],
+      "questions": [
+        {
+          "question": "Which of these is a proposition?",
+          "options": [
+            "Please close the door",
+            "Is it raining outside?",
+            "What a lovely day!",
+            "15 is an even number"
+          ],
+          "answer": "D",
+          "explanation": "A proposition must be either true or false. ‘15 is an even number’ is false, but it is still a proposition. Commands, questions and exclamations are not."
+        },
+        {
+          "question": "What is the converse of ‘If a figure is a square, then it has four right angles’?",
+          "options": [
+            "If a figure is not a square, then it has no right angles",
+            "If a figure has four right angles, then it is a square",
+            "If a figure is a square, then it has four equal sides",
+            "A figure is a square only when it has no right angles"
+          ],
+          "answer": "B",
+          "explanation": "The converse swaps the two parts: ‘if X then Y’ becomes ‘if Y then X’."
+        },
+        {
+          "question": "Which shape is a counterexample to ‘If a quadrilateral has four right angles, then it is a square’?",
+          "options": [
+            "A square of side 5 cm",
+            "A rhombus with 60° angles",
+            "A 4 cm by 6 cm rectangle",
+            "A trapezium with no right angles"
+          ],
+          "answer": "C",
+          "explanation": "The rectangle has four right angles but is not a square. The other shapes do not have four right angles, so they cannot test the claim."
+        },
+        {
+          "question": "What is the purpose of a counterexample?",
+          "options": [
+            "To prove that a claim is true",
+            "To show that a claim is false",
+            "To give the converse of a claim",
+            "To restate a claim in new words"
+          ],
+          "answer": "B",
+          "explanation": "A counterexample is one case where the ‘if’ part holds but the ‘then’ part fails, which is enough to show the claim is false."
+        },
+        {
+          "question": "Which number shows that ‘If a number is a multiple of 5, then it is a multiple of 10’ is false?",
+          "options": [
+            "15",
+            "20",
+            "50",
+            "100"
+          ],
+          "answer": "A",
+          "explanation": "15 is a multiple of 5 but not of 10. The other numbers are multiples of both, so they fit the claim."
+        },
+        {
+          "question": "Consider P: ‘If n is a multiple of 4, then n is even.’ Which statement is correct?",
+          "options": [
+            "P and its converse are both true",
+            "P is false, but its converse is true",
+            "P and its converse are both false",
+            "P is true, but its converse is false"
+          ],
+          "answer": "D",
+          "explanation": "Every multiple of 4 is even, so P is true. The converse ‘if n is even, then n is a multiple of 4’ fails for n = 6."
+        },
+        {
+          "question": "Which proposition has a converse that is also true?",
+          "options": [
+            "Every multiple of 6 is an even number",
+            "If a shape is a square, then it is a rectangle",
+            "If a triangle has two equal sides, it has two equal angles",
+            "If it is raining, then there are clouds"
+          ],
+          "answer": "C",
+          "explanation": "In a triangle, equal sides give equal opposite angles, and equal angles give equal opposite sides. The other converses fail: 4 is even but not a multiple of 6."
+        },
+        {
+          "question": "Consider P: ‘If n is even, then n is a multiple of 3.’ Which statement is correct?",
+          "options": [
+            "P and its converse are both false",
+            "P is true and its converse is false",
+            "P is false and its converse is true",
+            "P and its converse are both true"
+          ],
+          "answer": "A",
+          "explanation": "n = 2 is even but not a multiple of 3, so P is false. n = 3 is a multiple of 3 but not even, so the converse is false too."
+        },
+        {
+          "question": "Fermat claimed that every number of the form 2^(2ⁿ) + 1 is prime. How did Euler show this was wrong?",
+          "options": [
+            "He checked every possible value of n",
+            "He found one that is composite",
+            "He proved the converse was false",
+            "He showed none of them are prime"
+          ],
+          "answer": "B",
+          "explanation": "Euler showed that for n = 5 the number 4 294 967 297 equals 641 × 6 700 417. One counterexample was enough."
+        },
+        {
+          "question": "How many counterexamples are needed to show that a general claim is false?",
+          "options": [
+            "At least two",
+            "At least ten",
+            "One for every case",
+            "Just one"
+          ],
+          "answer": "D",
+          "explanation": "A general claim says something holds every time. A single case where it fails is enough to show it is false."
+        },
+        {
+          "question": "How many factors does 36 have?",
+          "options": [
+            "8",
+            "6",
+            "9",
+            "10"
+          ],
+          "answer": "C",
+          "explanation": "1, 2, 3, 4, 6, 9, 12, 18, 36. The pair (6, 6) repeats, so a perfect square has an odd number of factors."
+        },
+        {
+          "question": "Which number has an odd number of factors?",
+          "options": [
+            "49",
+            "48",
+            "50",
+            "18"
+          ],
+          "answer": "A",
+          "explanation": "A number has an odd number of factors exactly when it is a perfect square. 49 = 7², with factors 1, 7 and 49."
+        },
+        {
+          "question": "Which pair of triangles is a counterexample to ‘If two triangles have equal areas, then they are congruent’?",
+          "options": [
+            "Two triangles with sides 3, 4 and 5",
+            "Right triangles with legs 3, 4 and legs 2, 6",
+            "Two equilateral triangles of side 2",
+            "Right triangles with legs 3, 4 and legs 4, 3"
+          ],
+          "answer": "B",
+          "explanation": "Both have area ½ × 3 × 4 = ½ × 2 × 6 = 6, but their sides differ, so they are not congruent. The other pairs are congruent."
+        },
+        {
+          "question": "What is the converse of the Baudhāyana–Pythagoras theorem for a triangle with sides a, b and c?",
+          "options": [
+            "If a triangle is right-angled, a² + b² = c²",
+            "If a² + b² = c², the triangle is equilateral",
+            "If a + b = c, the triangle is right-angled",
+            "If a² + b² = c², the triangle is right-angled"
+          ],
+          "answer": "D",
+          "explanation": "The theorem says ‘if right-angled, then a² + b² = c²’. Its converse swaps the parts, and it is also true."
+        },
+        {
+          "question": "Which triangle must be right-angled?",
+          "options": [
+            "Sides 7, 24 and 25",
+            "Sides 6, 7 and 8",
+            "Sides 5, 6 and 7",
+            "Sides 8, 10 and 13"
+          ],
+          "answer": "A",
+          "explanation": "7² + 24² = 49 + 576 = 625 = 25², so by the converse of the theorem it is right-angled. The others fail the test."
+        },
+        {
+          "question": "Which sentence means the same as ‘If a number ends in 0, then it is divisible by 10’?",
+          "options": [
+            "A number ends in 0 when it is divisible by 10",
+            "A number ends in 0 only when it is odd",
+            "A number is divisible by 10 when it ends in 0",
+            "No number that ends in 0 is divisible by 10"
+          ],
+          "answer": "C",
+          "explanation": "‘Y when X’ means ‘if X then Y’. The first distractor is the converse, which is a different statement (even though it happens to be true here)."
+        },
+        {
+          "question": "Which value of n is a counterexample to ‘Every number of the form 4n + 1 is prime’?",
+          "options": [
+            "n = 1",
+            "n = 3",
+            "n = 2",
+            "n = 4"
+          ],
+          "answer": "C",
+          "explanation": "n = 2 gives 9 = 3 × 3, which is not prime. n = 1, 3 and 4 give 5, 13 and 17, which are all prime."
+        },
+        {
+          "question": "For which n is n² + n + 11 NOT a prime number?",
+          "options": [
+            "n = 10",
+            "n = 3",
+            "n = 5",
+            "n = 7"
+          ],
+          "answer": "A",
+          "explanation": "n = 10 gives 121 = 11 × 11. n = 3, 5 and 7 give 23, 41 and 67, which are prime."
+        },
+        {
+          "question": "Which prime n is a counterexample to ‘If n is prime, then 2ⁿ − 1 is prime’?",
+          "options": [
+            "n = 2",
+            "n = 5",
+            "n = 7",
+            "n = 11"
+          ],
+          "answer": "D",
+          "explanation": "2¹¹ − 1 = 2047 = 23 × 89. For n = 2, 5 and 7 we get 3, 31 and 127, which are prime."
+        },
+        {
+          "question": "Which number shows that ‘If n is divisible by both 4 and 6, then n is divisible by 24’ is false?",
+          "options": [
+            "48",
+            "36",
+            "24",
+            "18"
+          ],
+          "answer": "B",
+          "explanation": "36 is divisible by 4 and by 6 but not by 24. 18 is not divisible by 4, so it does not test the claim."
+        },
+        {
+          "question": "How are ‘a number is divisible by 3’ and ‘its digit sum is a multiple of 3’ related?",
+          "options": [
+            "Only the first implies the second",
+            "Only the second implies the first",
+            "Neither implies the other",
+            "Each implies the other"
+          ],
+          "answer": "D",
+          "explanation": "The divisibility test works both ways, so the proposition and its converse are both true."
+        },
+        {
+          "question": "A number is divisible by 4. Can you conclude that it is divisible by 8?",
+          "options": [
+            "Yes; it is always true",
+            "No; 20 is a counterexample",
+            "Yes; but only if it is even",
+            "No; no number is divisible by both"
+          ],
+          "answer": "B",
+          "explanation": "‘Divisible by 8 implies divisible by 4’ is true, but its converse is not: 20 is divisible by 4 but not by 8."
+        },
+        {
+          "question": "Which number has exactly 3 factors?",
+          "options": [
+            "121",
+            "12",
+            "100",
+            "64"
+          ],
+          "answer": "A",
+          "explanation": "121 = 11², with factors 1, 11 and 121. The square of a prime has exactly 3 factors, and the converse is true as well."
+        },
+        {
+          "question": "How many factors does 77 = 7 × 11 have?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": "C",
+          "explanation": "1, 7, 11 and 77. A product of two different primes always has exactly 4 factors."
+        },
+        {
+          "question": "Which shape disproves ‘Any quadrilateral whose diagonals are equal must be a rectangle’?",
+          "options": [
+            "An isosceles trapezium",
+            "A square",
+            "A rhombus that is not a square",
+            "A parallelogram with unequal diagonals"
+          ],
+          "answer": "A",
+          "explanation": "An isosceles trapezium has equal diagonals but is not a rectangle. A square is a rectangle, and the others do not have equal diagonals."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "topic": "How Quantities Combine: Understanding Data",
+      "intro": "If one class averages 60 marks and another averages 70, is the combined average 65? Only if the classes are the same size. This chapter introduces the weighted mean, used for combining averages, mixing solutions and alloys, calculating final marks and building ratings. Brahmagupta and Śrīdharācārya used it centuries ago. It then looks at stacked bar charts and 100% stacked bar charts, and at what each can and cannot tell you.",
+      "keyIdeas": [
+        "Combined average = (total of all values) ÷ (total number of values), not the average of the group averages.",
+        "Averaging the averages works only when the groups are the same size.",
+        "Weighted mean = (w₁x₁ + w₂x₂ + … + wₙxₙ) ÷ (w₁ + w₂ + … + wₙ).",
+        "When solutions are mixed, the final concentration lies nearer to that of the larger quantity.",
+        "Stacked bar charts show totals and their parts; 100% stacked bar charts show only proportions.",
+        "A stacked bar chart can be turned into a 100% stacked bar chart, but not the other way round."
+      ],
+      "questions": [
+        {
+          "question": "Class A has 20 students with an average of 60 marks. Class B has 30 students with an average of 70. What is the combined average?",
+          "options": [
+            "66",
+            "65",
+            "64",
+            "68"
+          ],
+          "answer": "A",
+          "explanation": "Total marks = 20 × 60 + 30 × 70 = 1200 + 2100 = 3300, over 50 students: 3300 ÷ 50 = 66. 65 wrongly treats both classes as equal in size."
+        },
+        {
+          "question": "When can you find a combined average simply by averaging the group averages?",
+          "options": [
+            "Whenever there are only two groups",
+            "When all the groups are the same size",
+            "When every group average is a whole number",
+            "Always, for any groups"
+          ],
+          "answer": "B",
+          "explanation": "With equal sizes, each group carries the same weight, so the weighted mean reduces to the plain average of averages."
+        },
+        {
+          "question": "Equal amounts of a 10% sugar solution and a 30% sugar solution are mixed. What is the sugar concentration of the mixture?",
+          "options": [
+            "40%",
+            "15%",
+            "25%",
+            "20%"
+          ],
+          "answer": "D",
+          "explanation": "With equal quantities, the concentration is exactly midway: (10% + 30%) ÷ 2 = 20%."
+        },
+        {
+          "question": "600 mL of a 5% salt solution is mixed with 200 mL of a 25% salt solution. What is the salt concentration of the mixture?",
+          "options": [
+            "15%",
+            "20%",
+            "10%",
+            "12.5%"
+          ],
+          "answer": "C",
+          "explanation": "Salt = 30 mL + 50 mL = 80 mL in 800 mL, which is 10%. It is nearer 5% because there is more of that solution."
+        },
+        {
+          "question": "A large jug of 10% juice is mixed with a small glass of 20% juice. Where will the mixture’s concentration lie?",
+          "options": [
+            "Between 10% and 15%",
+            "Exactly at 15%",
+            "Between 15% and 20%",
+            "Above 20%"
+          ],
+          "answer": "A",
+          "explanation": "The mixture lies between the two concentrations, closer to the one with the larger quantity, which is the 10% jug."
+        },
+        {
+          "question": "Which formula gives the weighted mean of values x₁, …, xₙ with weights w₁, …, wₙ?",
+          "options": [
+            "(x₁ + … + xₙ) ÷ n",
+            "(w₁x₁ + … + wₙxₙ) ÷ (w₁ + … + wₙ)",
+            "(w₁x₁ + … + wₙxₙ) ÷ n",
+            "(w₁ + … + wₙ) ÷ (x₁ + … + xₙ)"
+          ],
+          "answer": "B",
+          "explanation": "Each value is multiplied by its weight, and the total is divided by the sum of the weights, not by the number of values."
+        },
+        {
+          "question": "A student scores 70, 80 and 90 in three assessments weighted 2 : 3 : 5. What is the final score?",
+          "options": [
+            "80",
+            "85",
+            "81",
+            "83"
+          ],
+          "answer": "D",
+          "explanation": "(2 × 70 + 3 × 80 + 5 × 90) ÷ 10 = (140 + 240 + 450) ÷ 10 = 83. The plain average, 80, ignores the weights."
+        },
+        {
+          "question": "For what did Brahmagupta use the weighted mean in his Brāhmasphuṭasiddhānta?",
+          "options": [
+            "To find the mean depth of an uneven pit",
+            "To count stars in the night sky",
+            "To predict the weather each year",
+            "To divide land among farmers"
+          ],
+          "answer": "A",
+          "explanation": "Each depth was weighted by the length of the pit it applied to, and the total was divided by the full length."
+        },
+        {
+          "question": "100 kg of brass with 60% copper is mixed with y kg of brass with 40% copper to give 45% copper. What is y?",
+          "options": [
+            "100 kg",
+            "200 kg",
+            "300 kg",
+            "150 kg"
+          ],
+          "answer": "C",
+          "explanation": "60 + 0.4y = 0.45(100 + y) gives 15 = 0.05y, so y = 300 kg. Most of the mix must be the 40% brass for the result to be so close to 40%."
+        },
+        {
+          "question": "In old India, 16 varṇa meant pure gold. A goldsmith melts 3 units of 12-varṇa gold with 1 unit of 16-varṇa gold. What is the purity?",
+          "options": [
+            "14 varṇa",
+            "12 varṇa",
+            "13 varṇa",
+            "28 varṇa"
+          ],
+          "answer": "C",
+          "explanation": "Weighted mean = (3 × 12 + 1 × 16) ÷ 4 = 52 ÷ 4 = 13 varṇa. Śrīdharācārya used this method for gold alloys."
+        },
+        {
+          "question": "Every weight in a weighted mean is doubled. What happens to the weighted mean?",
+          "options": [
+            "It stays the same",
+            "It doubles",
+            "It halves",
+            "It increases by 2"
+          ],
+          "answer": "A",
+          "explanation": "Doubling each weight doubles both the numerator and the denominator, so the ratio does not change."
+        },
+        {
+          "question": "A bird flew an average of 40 km a day for 20 days. On day 21 it flew 61 km. What is its average over 21 days?",
+          "options": [
+            "50.5 km",
+            "40.5 km",
+            "42 km",
+            "41 km"
+          ],
+          "answer": "D",
+          "explanation": "Total = 20 × 40 + 61 = 861 km, and 861 ÷ 21 = 41 km. 50.5 wrongly averages 40 and 61 as if they had equal weight."
+        },
+        {
+          "question": "The average of 10 numbers is 50. One number, 23, is removed. What is the average of the remaining 9?",
+          "options": [
+            "50",
+            "53",
+            "47",
+            "55"
+          ],
+          "answer": "B",
+          "explanation": "The total was 500. Removing 23 leaves 477, and 477 ÷ 9 = 53. Removing a value below the average raises the average."
+        },
+        {
+          "question": "A shop sells ₹6000 of goods at 20% profit and ₹4000 of goods at 45% profit. What is the overall profit percentage?",
+          "options": [
+            "32.5%",
+            "25%",
+            "65%",
+            "30%"
+          ],
+          "answer": "D",
+          "explanation": "Profit = 1200 + 1800 = ₹3000 on ₹10 000 of sales, which is 30%. 32.5% is the simple average of 20% and 45%."
+        },
+        {
+          "question": "10 litres of a drink has 6% spice. How much plain water must be added to bring it down to 4%?",
+          "options": [
+            "2 litres",
+            "5 litres",
+            "15 litres",
+            "20 litres"
+          ],
+          "answer": "B",
+          "explanation": "Spice = 0.6 L. We need 0.6 ÷ (10 + x) = 0.04, so 10 + x = 15 and x = 5 litres."
+        },
+        {
+          "question": "A café is rated food 5, service 3 and ambience 2, with weights 5 : 3 : 2. What is the overall rating?",
+          "options": [
+            "3.8",
+            "3.33",
+            "4.0",
+            "3.5"
+          ],
+          "answer": "A",
+          "explanation": "(5 × 5 + 3 × 3 + 2 × 2) ÷ 10 = (25 + 9 + 4) ÷ 10 = 3.8. The unweighted average would be 10 ÷ 3 ≈ 3.33."
+        },
+        {
+          "question": "A cricket team has a run rate of 7.5 after 4 overs. It scores 15 runs in the 5th over. What is the new run rate?",
+          "options": [
+            "11.25",
+            "8",
+            "9",
+            "22.5"
+          ],
+          "answer": "C",
+          "explanation": "Runs so far = 4 × 7.5 = 30. After 5 overs: (30 + 15) ÷ 5 = 9 runs per over."
+        },
+        {
+          "question": "Ravi owns 20 shares bought at ₹100 each. He buys 30 more at ₹50 each. What is his average price per share now?",
+          "options": [
+            "₹70",
+            "₹75",
+            "₹80",
+            "₹60"
+          ],
+          "answer": "A",
+          "explanation": "Total cost = 2000 + 1500 = ₹3500 for 50 shares, so the average is ₹70. ₹75 wrongly averages 100 and 50."
+        },
+        {
+          "question": "When is a stacked bar chart more useful than a cluster bar chart?",
+          "options": [
+            "When only one category is shown",
+            "When the data has no categories",
+            "When every value is the same",
+            "When totals and their parts both matter"
+          ],
+          "answer": "D",
+          "explanation": "Each full stacked bar shows a total, and its segments show the parts that make it up."
+        },
+        {
+          "question": "Why is reading the middle segments of a stacked bar chart harder than reading a cluster bar chart?",
+          "options": [
+            "They are always drawn in grey",
+            "They do not start from zero",
+            "They are drawn without any scale",
+            "They always show percentages"
+          ],
+          "answer": "B",
+          "explanation": "Only the first segment starts at 0, so you must subtract to find each later segment’s value."
+        },
+        {
+          "question": "What does every bar in a 100% stacked bar chart have in common?",
+          "options": [
+            "Every segment has the same size",
+            "Every bar shows the same counts",
+            "Every bar has the same total length",
+            "Every bar starts at a different place"
+          ],
+          "answer": "C",
+          "explanation": "Each bar stands for 100% of its own total, so all bars are the same length and the segments show proportions."
+        },
+        {
+          "question": "A 100% stacked bar chart shows 50% of Garden A’s flowers and 40% of Garden B’s bloom in summer. What can you conclude?",
+          "options": [
+            "Garden A had more summer flowers than B",
+            "Nothing about which had more summer flowers",
+            "Garden B had more summer flowers than A",
+            "Both gardens had equal summer flowers"
+          ],
+          "answer": "B",
+          "explanation": "The chart gives proportions, not totals. If Garden B has many more flowers in all, 40% of it can exceed 50% of Garden A."
+        },
+        {
+          "question": "Which conversion between chart types is always possible?",
+          "options": [
+            "Stacked bar chart → 100% stacked bar chart",
+            "100% stacked bar chart → stacked bar chart",
+            "Either way, with no extra data",
+            "Neither way, even with extra data"
+          ],
+          "answer": "A",
+          "explanation": "A stacked bar chart has the actual values, so their percentages can be found. A 100% chart has lost the totals."
+        },
+        {
+          "question": "A home uses 400 units of electricity: lighting 100, cooling 180, kitchen 60, other 60. What share does cooling take in a 100% stacked bar?",
+          "options": [
+            "18%",
+            "40%",
+            "55%",
+            "45%"
+          ],
+          "answer": "D",
+          "explanation": "180 ÷ 400 = 0.45 = 45%. In a 100% stacked bar, each segment is its value as a share of the total."
+        },
+        {
+          "question": "You want to compare what share of each family’s spending goes on food. Which chart is best?",
+          "options": [
+            "A stacked bar chart of rupees",
+            "A single bar of all spending",
+            "A 100% stacked bar chart",
+            "A line graph of total spending"
+          ],
+          "answer": "C",
+          "explanation": "A 100% stacked bar chart puts every family on the same scale, so shares can be compared directly."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "topic": "The World of Algorithms",
+      "intro": "Column addition, finding factors and working out a gcd are all algorithms: precise step-by-step procedures built from basic steps we already know. This chapter writes such procedures down carefully, names and tracks intermediate values like lists, explains why each method works, and compares how much effort each needs. It ends with Euclid’s subtraction algorithm, Āryabhaṭa’s faster division method, and how Al-Khwārizmī’s name gave us the word ‘algorithm’.",
+      "keyIdeas": [
+        "An algorithm is a precise, step-by-step procedure built from basic steps we know how to carry out.",
+        "Steps may repeat (for each j from 1 to n …) or depend on a condition (if j divides n …).",
+        "Lists and named values, such as list-of-divisors, keep track of intermediate results.",
+        "gcd(m, n) = gcd(n, m − n), and gcd(m, 0) = m: this is Euclid’s subtraction algorithm.",
+        "Āryabhaṭa’s division method uses gcd(m, n) = gcd(n, m mod n) and needs far fewer steps.",
+        "An efficient algorithm’s work grows with the number of digits, not with the size of the numbers."
+      ],
+      "questions": [
+        {
+          "question": "What is an algorithm?",
+          "options": [
+            "A precise, step-by-step procedure",
+            "Any calculation done on a computer",
+            "A guess that is checked by trial",
+            "A formula with only one step in it"
+          ],
+          "answer": "A",
+          "explanation": "An algorithm lists exact steps, each one something we already know how to do, that lead to the answer."
+        },
+        {
+          "question": "Adding by drawing and counting dots, roughly how much more work do two 5-digit numbers need than two 3-digit numbers?",
+          "options": [
+            "About 2 times as much",
+            "About 10 times as much",
+            "About 100 times as much",
+            "About 1000 times as much"
+          ],
+          "answer": "C",
+          "explanation": "Two more digits make the numbers about 10 × 10 = 100 times larger. Column addition needs only 2 more columns."
+        },
+        {
+          "question": "When adding two numbers column by column, what is the largest a column total (with carry) can be?",
+          "options": [
+            "18",
+            "20",
+            "19",
+            "99"
+          ],
+          "answer": "C",
+          "explanation": "The largest is 9 + 9 + a carry of 1 = 19. So the carry to the next column is never more than 1."
+        },
+        {
+          "question": "If the final step, ‘write any leftover carry on the far left’, were missing, what would column addition give for 652 + 471?",
+          "options": [
+            "123",
+            "1123",
+            "1023",
+            "113"
+          ],
+          "answer": "A",
+          "explanation": "The columns give 3, 2 and 1 with a carry of 1 left over. Without the final step that 1 is lost, giving 123 instead of 1123."
+        },
+        {
+          "question": "The divisor algorithm checks j = 1, 2, 3, …, n and adds each j that divides n to a list. What list does it give for n = 28?",
+          "options": [
+            "[1, 2, 4, 7, 14]",
+            "[2, 4, 7, 14]",
+            "[28, 14, 7, 4, 2, 1]",
+            "[1, 2, 4, 7, 14, 28]"
+          ],
+          "answer": "D",
+          "explanation": "Every divisor from 1 to 28 is included, in the order found. 1 and 28 themselves are divisors too."
+        },
+        {
+          "question": "Why is the list of divisors from that algorithm always in increasing order?",
+          "options": [
+            "Divisors are sorted after being found",
+            "The numbers are checked from 1 upwards",
+            "Larger divisors are always skipped",
+            "Only prime divisors are added"
+          ],
+          "answer": "B",
+          "explanation": "Each new divisor is added at the end of the list, and j only increases, so the list is automatically in order."
+        },
+        {
+          "question": "The common divisors of 24 and 36 are listed in increasing order. What is the rightmost entry?",
+          "options": [
+            "6",
+            "36",
+            "72",
+            "12"
+          ],
+          "answer": "D",
+          "explanation": "The common divisors are [1, 2, 3, 4, 6, 12]. The rightmost, largest one is the gcd, 12."
+        },
+        {
+          "question": "Divisors come in pairs, such as (4, 100) for 400. To find every divisor of 400 by pairs, how far must j go?",
+          "options": [
+            "Up to 200",
+            "Up to 20",
+            "Up to 40",
+            "Up to 400"
+          ],
+          "answer": "B",
+          "explanation": "Each pair has one member at most √400 = 20, so checking j from 1 to 20 finds every pair."
+        },
+        {
+          "question": "When scanning for common divisors of m and n, why can you stop at the smaller of the two numbers?",
+          "options": [
+            "No common divisor can exceed it",
+            "The larger number has no divisors",
+            "Every divisor is less than half of n",
+            "1 is the only common divisor"
+          ],
+          "answer": "A",
+          "explanation": "A divisor of a number cannot exceed that number, so a common divisor cannot exceed min(m, n)."
+        },
+        {
+          "question": "Scanning k = 1 to 8 for m = 8 and n = 20, and updating most-recent-common-divisor whenever k divides both, what is its final value?",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "20"
+          ],
+          "answer": "C",
+          "explanation": "It starts at 1, becomes 2 at k = 2 and 4 at k = 4. k = 8 does not divide 20, so the final value is 4, the gcd."
+        },
+        {
+          "question": "If you scan for common divisors downwards from min(m, n) to 1, when can you stop?",
+          "options": [
+            "At the first common divisor found",
+            "Only after reaching 1",
+            "At the first prime number",
+            "After exactly half the numbers"
+          ],
+          "answer": "A",
+          "explanation": "Scanning downwards, the first common divisor you meet is the largest one, which is the gcd."
+        },
+        {
+          "question": "Which fact is the basis of Euclid’s subtraction algorithm (for m ≥ n)?",
+          "options": [
+            "gcd(m, n) = m − n",
+            "gcd(m, n) = gcd(m + n, n)",
+            "gcd(m, n) = m × n",
+            "gcd(m, n) = gcd(n, m − n)"
+          ],
+          "answer": "D",
+          "explanation": "Any common divisor of m and n also divides m − n, and the reverse holds too, so the two pairs have the same gcd."
+        },
+        {
+          "question": "If d divides both m and n, why must d also divide m − n?",
+          "options": [
+            "Because m − n is always a prime",
+            "m − n = (a − b)d when m = ad and n = bd",
+            "Because d is always equal to 1",
+            "Because m − n is always even"
+          ],
+          "answer": "B",
+          "explanation": "Writing m = ad and n = bd gives m − n = ad − bd = (a − b)d, a multiple of d."
+        },
+        {
+          "question": "When does Euclid’s algorithm stop, and what is the answer?",
+          "options": [
+            "When m is a prime; the answer is 1",
+            "After ten steps; the answer is n",
+            "When it reaches gcd(m, 0); the answer is m",
+            "When m = n + 1; the answer is m"
+          ],
+          "answer": "C",
+          "explanation": "Every number divides 0, so the greatest common divisor of m and 0 is m itself."
+        },
+        {
+          "question": "Using Euclid’s subtraction algorithm, what is gcd(84, 36)?",
+          "options": [
+            "6",
+            "12",
+            "4",
+            "36"
+          ],
+          "answer": "B",
+          "explanation": "84 → (48, 36) → (36, 12) → (24, 12) → (12, 12) → (12, 0). The answer is 12."
+        },
+        {
+          "question": "In Euclid’s subtraction algorithm, gcd(51, 15) is reduced to which problem next?",
+          "options": [
+            "gcd(15, 36)",
+            "gcd(51, 36)",
+            "gcd(15, 3)",
+            "gcd(66, 15)"
+          ],
+          "answer": "A",
+          "explanation": "gcd(m, n) becomes gcd(n, m − n): 51 − 15 = 36, so the next problem is gcd(15, 36). Step 1 then reverses it to gcd(36, 15)."
+        },
+        {
+          "question": "Why is the subtraction method slow for gcd(301, 2)?",
+          "options": [
+            "301 is too large to subtract from",
+            "2 has no divisors other than 1",
+            "It never reaches gcd(m, 0)",
+            "It must subtract 2 about 150 times"
+          ],
+          "answer": "D",
+          "explanation": "301 → 299 → 297 → … takes about 150 steps. The work grows with the size of the number, not its digits."
+        },
+        {
+          "question": "What is 47 mod 6?",
+          "options": [
+            "7",
+            "1",
+            "5",
+            "41"
+          ],
+          "answer": "C",
+          "explanation": "m mod n is the remainder when m is divided by n: 47 = 6 × 7 + 5."
+        },
+        {
+          "question": "Using the division method gcd(m, n) = gcd(n, m mod n), what is gcd(391, 299)?",
+          "options": [
+            "23",
+            "13",
+            "17",
+            "92"
+          ],
+          "answer": "A",
+          "explanation": "391 mod 299 = 92, 299 mod 92 = 23, 92 mod 23 = 0. So the gcd is 23. (391 = 17 × 23 and 299 = 13 × 23.)"
+        },
+        {
+          "question": "How many reduction steps does the division method take for gcd(301, 2)?",
+          "options": [
+            "1",
+            "2",
+            "150",
+            "301"
+          ],
+          "answer": "B",
+          "explanation": "301 mod 2 = 1 gives gcd(2, 1), then 2 mod 1 = 0 gives gcd(1, 0). Two reductions instead of about 150."
+        },
+        {
+          "question": "The number of steps in Āryabhaṭa’s division method grows in proportion to what?",
+          "options": [
+            "The value of the larger number",
+            "The square of the smaller number",
+            "The number of divisors of m",
+            "The number of digits in m and n"
+          ],
+          "answer": "D",
+          "explanation": "This is what makes it efficient: going from 3-digit to 6-digit numbers roughly doubles the work instead of multiplying it by 1000."
+        },
+        {
+          "question": "Which Indian mathematician described the ‘long division’ method for the gcd in a work of 499 CE?",
+          "options": [
+            "Brahmagupta",
+            "Bhāskara II",
+            "Āryabhaṭa",
+            "Mādhava"
+          ],
+          "answer": "C",
+          "explanation": "Āryabhaṭa’s Āryabhaṭīya (499 CE) uses repeated division with remainders in place of repeated subtraction."
+        },
+        {
+          "question": "Where does the word ‘algorithm’ come from?",
+          "options": [
+            "The name of the scholar Al-Khwārizmī",
+            "A Greek word for counting",
+            "A Sanskrit word for division",
+            "The name of Euclid’s book"
+          ],
+          "answer": "A",
+          "explanation": "Al-Khwārizmī wrote on Indian arithmetic around 820 CE. The Latin form of his name, Algoritmi, became ‘algorism’ and then ‘algorithm’."
+        },
+        {
+          "question": "Using the list divisors(n), when is n prime?",
+          "options": [
+            "When the list contains the number 2",
+            "When the list has exactly two entries",
+            "When the list is in increasing order",
+            "When the last entry ends in the digit 1"
+          ],
+          "answer": "B",
+          "explanation": "A prime has exactly two distinct divisors, 1 and itself. (1 has only one divisor, so it is correctly not prime.)"
+        },
+        {
+          "question": "What basic step does the divisor-listing algorithm assume you already know how to do?",
+          "options": [
+            "Find the prime factorisation of n",
+            "Compute the gcd of two numbers",
+            "Sort a list into increasing order",
+            "Check whether one number divides another"
+          ],
+          "answer": "D",
+          "explanation": "Every algorithm is built from basic steps taken as known. Here it is the divisibility check ‘does j divide n?’."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "topic": "Quadrilaterals",
+      "intro": "Can any four-sided shape tile a floor with no gaps? This chapter first gives a precise definition of a quadrilateral, ruling out collinear, non-planar and self-intersecting cases, and separates convex from non-convex ones. It proves the converse tests for parallelograms, the Midpoint Theorem and its converse, the Centroid Theorem, and Varignon’s theorem for quadrilaterals, and then shows that the plane can be tiled with copies of any quadrilateral.",
+      "keyIdeas": [
+        "A quadrilateral ABCD needs four points in a plane, no three collinear, with no side crossing another.",
+        "It is convex when every internal angle is less than 180°; equivalently, its diagonals intersect.",
+        "A quadrilateral is a parallelogram if its opposite sides are equal, OR its opposite angles are equal, OR its diagonals bisect each other, OR one pair of opposite sides is equal and parallel.",
+        "Midpoint Theorem: the segment joining midpoints of two sides is parallel to the third side and half as long.",
+        "The medians meet at the centroid, which divides each median in the ratio 2 : 1 from the vertex.",
+        "The midpoints of any quadrilateral’s sides form a parallelogram (Varignon), and any quadrilateral tiles the plane."
+      ],
+      "questions": [
+        {
+          "question": "In the definition of quadrilateral ABCD, why must no three of the four points be collinear?",
+          "options": [
+            "The diagonals would become equal",
+            "Two sides would lie along one line",
+            "The angles would add up to 180°",
+            "The figure would be non-planar"
+          ],
+          "answer": "B",
+          "explanation": "If A, B and C were collinear, sides AB and BC would lie on one line, giving a triangle or overlapping sides instead of a quadrilateral."
+        },
+        {
+          "question": "Which condition in the definition rules out self-intersecting figures such as a ‘bow-tie’?",
+          "options": [
+            "Every non-vertex point lies on exactly one side",
+            "All four sides have different lengths",
+            "The diagonals are of equal length",
+            "At least one angle is exactly 90°"
+          ],
+          "answer": "A",
+          "explanation": "In a bow-tie, two sides cross, so the crossing point lies on two sides. Requiring exactly one side excludes it."
+        },
+        {
+          "question": "What is a non-planar quadrilateral?",
+          "options": [
+            "It has a reflex angle at a vertex",
+            "Two of its sides cross each other",
+            "Its vertices are not all in one plane",
+            "It has no pair of parallel sides"
+          ],
+          "answer": "C",
+          "explanation": "Bend a paper square along a diagonal and the four corners no longer lie in one flat plane. This chapter mainly studies planar quadrilaterals."
+        },
+        {
+          "question": "A quadrilateral has internal angles of 30°, 40°, 50° and 240°. What kind is it?",
+          "options": [
+            "Non-convex",
+            "Convex",
+            "Self-intersecting",
+            "A parallelogram"
+          ],
+          "answer": "A",
+          "explanation": "The angles add up to 360°, but one angle is more than 180°, so it has a ‘dent’ and is non-convex."
+        },
+        {
+          "question": "Which sequence of vertices names the same quadrilateral as ABCD?",
+          "options": [
+            "ACBD",
+            "ABDC",
+            "BDCA",
+            "CDAB"
+          ],
+          "answer": "D",
+          "explanation": "You may start at any vertex and go either way round: CDAB works. In the others, a diagonal such as AC or BD is used as a side."
+        },
+        {
+          "question": "Which property, on its own, guarantees that a quadrilateral is a parallelogram?",
+          "options": [
+            "Its diagonals are equal",
+            "Its diagonals bisect each other",
+            "One pair of opposite sides is parallel",
+            "Two adjacent sides are equal"
+          ],
+          "answer": "B",
+          "explanation": "The converse of ‘diagonals of a parallelogram bisect each other’ is true. Equal diagonals or one parallel pair also fit a trapezium."
+        },
+        {
+          "question": "In quadrilateral ABCD, ∠A = ∠C = 75° and ∠B = ∠D = 105°. What must ABCD be?",
+          "options": [
+            "A rectangle",
+            "A kite",
+            "A parallelogram",
+            "A non-convex shape"
+          ],
+          "answer": "C",
+          "explanation": "Opposite angles are equal, so it is a parallelogram. (Adjacent angles add up to 180°, which makes the opposite sides parallel.)"
+        },
+        {
+          "question": "In quadrilateral ABCD, AB ∥ DC and AB = DC. What can you conclude?",
+          "options": [
+            "ABCD is a rhombus",
+            "ABCD is a parallelogram",
+            "ABCD is a rectangle",
+            "AD and BC may be unequal"
+          ],
+          "answer": "B",
+          "explanation": "One pair of opposite sides that is both equal and parallel is enough. The diagonals then bisect each other."
+        },
+        {
+          "question": "In ABCD, AB ∥ DC and AD = BC. Must ABCD be a parallelogram?",
+          "options": [
+            "No; an isosceles trapezium fits",
+            "Yes; this is always enough",
+            "Yes; but only if AB = DC too",
+            "No; such a shape cannot exist"
+          ],
+          "answer": "A",
+          "explanation": "An isosceles trapezium has one pair of parallel sides and the other pair equal, but it is not a parallelogram. The equal pair must also be the parallel pair."
+        },
+        {
+          "question": "To prove that a quadrilateral with equal opposite sides is a parallelogram, diagonal AC splits it into two triangles. By which test are they congruent?",
+          "options": [
+            "ASA",
+            "RHS",
+            "AAA",
+            "SSS"
+          ],
+          "answer": "D",
+          "explanation": "AB = CD, BC = DA, and AC is shared, so the triangles are congruent by SSS. Equal alternate angles then show the sides are parallel."
+        },
+        {
+          "question": "A parallelogram has one angle of 90°. What must it be?",
+          "options": [
+            "A rhombus",
+            "A square",
+            "A rectangle",
+            "A kite"
+          ],
+          "answer": "C",
+          "explanation": "Adjacent angles add up to 180° and opposite angles are equal, so all four angles become 90°. Its sides need not be equal."
+        },
+        {
+          "question": "The diagonals of a parallelogram cross at right angles. What must it be?",
+          "options": [
+            "A rhombus",
+            "A rectangle",
+            "A square",
+            "A trapezium"
+          ],
+          "answer": "A",
+          "explanation": "Perpendicular bisecting diagonals make all four sides equal. It need not have right angles, so it need not be a square."
+        },
+        {
+          "question": "In △XYZ, M is the midpoint of XY and N the midpoint of XZ. If YZ = 14 cm, how long is MN?",
+          "options": [
+            "14 cm",
+            "7 cm",
+            "28 cm",
+            "3.5 cm"
+          ],
+          "answer": "B",
+          "explanation": "By the Midpoint Theorem, MN is parallel to YZ and half its length: 14 ÷ 2 = 7 cm."
+        },
+        {
+          "question": "What is special about the ‘hat’ tile discovered in 2023?",
+          "options": [
+            "It cannot tile the plane at all",
+            "It is a regular four-sided shape",
+            "It only tiles with gaps between",
+            "It tiles the plane but never repeats"
+          ],
+          "answer": "D",
+          "explanation": "The hat covers the plane with no gaps or overlaps, yet the pattern never exactly repeats: this is an aperiodic tiling."
+        },
+        {
+          "question": "A triangle has sides 8 cm, 10 cm and 12 cm. What is the perimeter of the triangle formed by joining the midpoints of its sides?",
+          "options": [
+            "30 cm",
+            "60 cm",
+            "15 cm",
+            "10 cm"
+          ],
+          "answer": "C",
+          "explanation": "Each new side is half of a side of the original: 4 + 5 + 6 = 15 cm."
+        },
+        {
+          "question": "Joining the midpoints of a triangle of area 48 cm² splits it into 4 triangles. What is the area of the middle one?",
+          "options": [
+            "12 cm²",
+            "24 cm²",
+            "16 cm²",
+            "6 cm²"
+          ],
+          "answer": "A",
+          "explanation": "The four smaller triangles are congruent, so each has a quarter of the area: 48 ÷ 4 = 12 cm²."
+        },
+        {
+          "question": "In △ABC with AC = 18 cm, a line through the midpoint of AB parallel to BC meets AC at Q. How long is AQ?",
+          "options": [
+            "6 cm",
+            "9 cm",
+            "12 cm",
+            "18 cm"
+          ],
+          "answer": "B",
+          "explanation": "By the converse of the Midpoint Theorem, the line bisects AC, so AQ = 18 ÷ 2 = 9 cm."
+        },
+        {
+          "question": "One proof of the converse of the Midpoint Theorem uses the Midpoint Theorem itself. Which extra fact makes this valid?",
+          "options": [
+            "Every triangle has exactly three medians",
+            "The angles of a triangle add up to 180°",
+            "Opposite sides of a rectangle are equal",
+            "A unique parallel through a given point"
+          ],
+          "answer": "D",
+          "explanation": "PM (to the midpoint M) and PQ are both parallel to BC through P, so they are the same line, and Q must be M."
+        },
+        {
+          "question": "Median AD of a triangle is 12 cm long and G is the centroid. How long is AG?",
+          "options": [
+            "8 cm",
+            "6 cm",
+            "4 cm",
+            "9 cm"
+          ],
+          "answer": "A",
+          "explanation": "The centroid divides each median in the ratio 2 : 1 from the vertex: AG = ⅔ × 12 = 8 cm."
+        },
+        {
+          "question": "G is the centroid of △PQR, and on median PM, GM = 5 cm. How long is the median PM?",
+          "options": [
+            "10 cm",
+            "7.5 cm",
+            "15 cm",
+            "20 cm"
+          ],
+          "answer": "C",
+          "explanation": "PG : GM = 2 : 1, so PG = 10 cm and PM = 10 + 5 = 15 cm."
+        },
+        {
+          "question": "The midpoints of the sides of ANY quadrilateral are joined in order. What shape do they form?",
+          "options": [
+            "Always a rectangle",
+            "Always a square",
+            "A parallelogram",
+            "Always a kite"
+          ],
+          "answer": "C",
+          "explanation": "By the Midpoint Theorem, two opposite sides are parallel to one diagonal and the other two to the other diagonal. This is Varignon’s theorem."
+        },
+        {
+          "question": "A quadrilateral has diagonals of 10 cm and 16 cm. What is the perimeter of its Varignon parallelogram?",
+          "options": [
+            "26 cm",
+            "13 cm",
+            "52 cm",
+            "40 cm"
+          ],
+          "answer": "A",
+          "explanation": "Each side of the Varignon parallelogram is half a diagonal, giving sides 5, 8, 5 and 8 cm. The perimeter equals the sum of the diagonals: 26 cm."
+        },
+        {
+          "question": "A quadrilateral has equal diagonals. What special type is its Varignon parallelogram?",
+          "options": [
+            "A rectangle",
+            "A square",
+            "A trapezium",
+            "A rhombus"
+          ],
+          "answer": "D",
+          "explanation": "Each side is half of a diagonal, so equal diagonals make all four sides equal."
+        },
+        {
+          "question": "Why can four copies of ANY quadrilateral fit together around a single point?",
+          "options": [
+            "All its angles are right angles",
+            "Its four angles add up to 360°",
+            "Its opposite sides are always equal",
+            "Its diagonals always bisect each other"
+          ],
+          "answer": "B",
+          "explanation": "Putting one copy of each angle at the point fills exactly 360°, with no gap and no overlap."
+        },
+        {
+          "question": "Why can regular pentagons not tile the plane?",
+          "options": [
+            "A pentagon has an odd number of sides",
+            "Its angles add up to more than 360°",
+            "Its sides are not all equal",
+            "108° does not divide 360° exactly"
+          ],
+          "answer": "D",
+          "explanation": "Each angle of a regular pentagon is 108°. Three leave a 36° gap and four overlap, so copies cannot meet neatly at a point."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "topic": "Two Variables, One Line",
+      "intro": "Two pens and three notebooks cost ₹115, and three pens and two notebooks cost ₹110. What does one notebook cost? This chapter studies linear equations in two variables: the standard form ax + by + c = 0, solutions as points on a straight line, and slope and the form y = mx + d. It then solves pairs of equations by substitution, by elimination and by graph, and shows when a pair has one solution, none or infinitely many.",
+      "keyIdeas": [
+        "Standard form: ax + by + c = 0, where a and b are not both zero.",
+        "One linear equation in two variables has infinitely many solutions, and its graph is a straight line.",
+        "Slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁); in y = mx + d, m is the slope and d the y-intercept.",
+        "Horizontal lines have slope 0; vertical lines have undefined slope.",
+        "Pairs of equations can be solved by substitution, elimination or graphing.",
+        "a₁/a₂ ≠ b₁/b₂: one solution (lines cross); a₁/a₂ = b₁/b₂ = c₁/c₂: infinitely many (same line); a₁/a₂ = b₁/b₂ ≠ c₁/c₂: none (parallel lines)."
+      ],
+      "questions": [
+        {
+          "question": "Which of these is a linear equation in two variables?",
+          "options": [
+            "x² + y = 4",
+            "3x − 2y = 7",
+            "xy = 6",
+            "1/x + y = 2"
+          ],
+          "answer": "B",
+          "explanation": "In a linear equation each variable appears only to the power 1, with no products or divisions by variables."
+        },
+        {
+          "question": "Which is 2y = 5x − 3 written in standard form ax + by + c = 0?",
+          "options": [
+            "5x − 2y − 3 = 0",
+            "5x + 2y − 3 = 0",
+            "5x − 2y + 3 = 0",
+            "2y + 5x − 3 = 0"
+          ],
+          "answer": "A",
+          "explanation": "Move every term to one side: 0 = 5x − 2y − 3. Check with x = 1, y = 1: 2 = 5 − 3 ✓ and 5 − 2 − 3 = 0 ✓."
+        },
+        {
+          "question": "The equation x = 4 is written in the form ax + by + c = 0. What is b?",
+          "options": [
+            "1",
+            "4",
+            "−4",
+            "0"
+          ],
+          "answer": "D",
+          "explanation": "x = 4 becomes 1·x + 0·y − 4 = 0, so a = 1, b = 0 and c = −4. It still counts as a linear equation in two variables."
+        },
+        {
+          "question": "Which ordered pair is a solution of 4x + 3y = 24?",
+          "options": [
+            "(4, 3)",
+            "(6, 1)",
+            "(3, 4)",
+            "(2, 6)"
+          ],
+          "answer": "C",
+          "explanation": "4 × 3 + 3 × 4 = 12 + 12 = 24 ✓. The order matters: (4, 3) gives 16 + 9 = 25."
+        },
+        {
+          "question": "How many solutions does the single equation 2x + 5y = 9 have?",
+          "options": [
+            "Infinitely many",
+            "Exactly one pair",
+            "Exactly two pairs",
+            "No solution at all"
+          ],
+          "answer": "A",
+          "explanation": "For every value of x there is a matching y. All these points form a straight line."
+        },
+        {
+          "question": "Where does the line 3x + 4y = 24 cross the x-axis?",
+          "options": [
+            "(0, 6)",
+            "(8, 0)",
+            "(6, 0)",
+            "(0, 8)"
+          ],
+          "answer": "B",
+          "explanation": "On the x-axis y = 0, so 3x = 24 and x = 8. (0, 6) is where it crosses the y-axis."
+        },
+        {
+          "question": "Which line passes through the origin?",
+          "options": [
+            "5x − 2y = 1",
+            "x + y = 3",
+            "y = 2x + 4",
+            "5x − 2y = 0"
+          ],
+          "answer": "D",
+          "explanation": "An equation ax + by = 0 is always satisfied by x = 0, y = 0. The others have a non-zero constant term."
+        },
+        {
+          "question": "The point (2, −1) lies on the line 3x + ky = 10. What is k?",
+          "options": [
+            "4",
+            "−2",
+            "−4",
+            "2"
+          ],
+          "answer": "C",
+          "explanation": "3 × 2 + k × (−1) = 10, so 6 − k = 10 and k = −4."
+        },
+        {
+          "question": "What is the slope of the line through (1, 2) and (5, 10)?",
+          "options": [
+            "2",
+            "1/2",
+            "8",
+            "−2"
+          ],
+          "answer": "A",
+          "explanation": "Slope = rise ÷ run = (10 − 2) ÷ (5 − 1) = 8 ÷ 4 = 2."
+        },
+        {
+          "question": "What is the slope of the line through (−2, 7) and (3, −3)?",
+          "options": [
+            "2",
+            "−2",
+            "−1/2",
+            "−10"
+          ],
+          "answer": "B",
+          "explanation": "Slope = (−3 − 7) ÷ (3 − (−2)) = −10 ÷ 5 = −2. The line falls as x increases."
+        },
+        {
+          "question": "What are the slope and y-intercept of 4x + 2y = 6?",
+          "options": [
+            "Slope 4, y-intercept 6",
+            "Slope 2, y-intercept 3",
+            "Slope −2, y-intercept 6",
+            "Slope −2, y-intercept 3"
+          ],
+          "answer": "D",
+          "explanation": "Rewrite as y = −2x + 3. In y = mx + d, m = −2 is the slope and d = 3 is the y-intercept."
+        },
+        {
+          "question": "What is the slope of the line y = 5?",
+          "options": [
+            "0",
+            "5",
+            "1",
+            "Undefined"
+          ],
+          "answer": "A",
+          "explanation": "y stays 5 whatever x is, so the rise is always 0 and the line is horizontal."
+        },
+        {
+          "question": "Why is the slope of the line x = −3 undefined?",
+          "options": [
+            "Its rise is zero",
+            "It passes through the origin",
+            "Its run is zero",
+            "It has negative x-values"
+          ],
+          "answer": "C",
+          "explanation": "On a vertical line x never changes, so slope = rise ÷ 0, and division by zero is undefined."
+        },
+        {
+          "question": "Along a certain line, y decreases as x increases. What can you say about its slope?",
+          "options": [
+            "It is positive",
+            "It is zero",
+            "It is negative",
+            "It is undefined"
+          ],
+          "answer": "C",
+          "explanation": "A line that goes down from left to right has a negative rise for a positive run, so its slope is negative."
+        },
+        {
+          "question": "A ramp must rise 1 cm for every 12 cm of horizontal length. How long must it be to climb 60 cm?",
+          "options": [
+            "7.2 m",
+            "0.72 m",
+            "5 m",
+            "12 m"
+          ],
+          "answer": "A",
+          "explanation": "Horizontal length = 60 × 12 = 720 cm = 7.2 m. Dividing 60 by 12 instead gives 5, which is wrong."
+        },
+        {
+          "question": "Two numbers have a sum of 31 and a difference of 7. What are they?",
+          "options": [
+            "18 and 13",
+            "20 and 11",
+            "24 and 7",
+            "19 and 12"
+          ],
+          "answer": "D",
+          "explanation": "x + y = 31 and x − y = 7. Adding gives 2x = 38, so x = 19 and y = 12."
+        },
+        {
+          "question": "Solve by substitution: x + 2y = 8 and 3x − y = 3.",
+          "options": [
+            "x = 3, y = 2",
+            "x = 2, y = 3",
+            "x = 4, y = 2",
+            "x = 2, y = 4"
+          ],
+          "answer": "B",
+          "explanation": "From the first, x = 8 − 2y. Then 3(8 − 2y) − y = 3 gives 7y = 21, so y = 3 and x = 2."
+        },
+        {
+          "question": "3 pens and 2 notebooks cost ₹110; 2 pens and 3 notebooks cost ₹115. What does one notebook cost?",
+          "options": [
+            "₹20",
+            "₹45",
+            "₹22.50",
+            "₹25"
+          ],
+          "answer": "D",
+          "explanation": "Adding gives 5p + 5n = 225, so p + n = 45. Subtracting gives n − p = 5. So n = 25 and p = 20."
+        },
+        {
+          "question": "In a triangle, one angle is 80° and the other two are x° and y°, where y = 3x. What is y?",
+          "options": [
+            "25°",
+            "75°",
+            "60°",
+            "100°"
+          ],
+          "answer": "B",
+          "explanation": "x + y = 100 and y = 3x, so 4x = 100, x = 25 and y = 75. Check: 25 + 75 + 80 = 180 ✓."
+        },
+        {
+          "question": "A two-digit number’s digits add up to 9. Reversing the digits increases the number by 27. What is the number?",
+          "options": [
+            "36",
+            "63",
+            "45",
+            "27"
+          ],
+          "answer": "A",
+          "explanation": "With digits a and b: a + b = 9 and (10b + a) − (10a + b) = 27, so b − a = 3. Then b = 6, a = 3: the number is 36."
+        },
+        {
+          "question": "How many solutions does the pair 2x + 3y = 5 and 6x + 9y = 15 have?",
+          "options": [
+            "No solution at all",
+            "Exactly one solution",
+            "Infinitely many",
+            "Exactly two solutions"
+          ],
+          "answer": "C",
+          "explanation": "The second equation is 3 times the first: 2/6 = 3/9 = 5/15. Both describe the same line."
+        },
+        {
+          "question": "How do the graphs of 3x − y = 4 and 6x − 2y = 5 look?",
+          "options": [
+            "Two parallel lines",
+            "Two lines crossing once",
+            "The same line twice",
+            "Two perpendicular lines"
+          ],
+          "answer": "A",
+          "explanation": "3/6 = −1/−2 but 4/5 is different. The lines have equal slopes and different intercepts, so they never meet: no solution."
+        },
+        {
+          "question": "Which pair of equations has exactly one solution?",
+          "options": [
+            "x + y = 5 and 3x + 3y = 15",
+            "x + y = 5 and x + y = 7",
+            "2x − y = 1 and 4x − 2y = 3",
+            "x + y = 5 and x − y = 1"
+          ],
+          "answer": "D",
+          "explanation": "Here a₁/a₂ = 1 but b₁/b₂ = −1, so the lines cross at one point, (3, 2). The others are the same line or parallel lines."
+        },
+        {
+          "question": "For which k do kx + 2y = 5 and 3x + y = 1 have no solution?",
+          "options": [
+            "k = 3",
+            "k = 6",
+            "k = 2/3",
+            "k = 5"
+          ],
+          "answer": "B",
+          "explanation": "No solution needs k/3 = 2/1 ≠ 5/1. So k = 6, and then 5 ≠ 2 × 1, so the lines are parallel."
+        },
+        {
+          "question": "Which ancient text solved systems of linear equations by elimination, about 18 centuries before Gauss?",
+          "options": [
+            "Euclid’s Elements",
+            "Fibonacci’s Liber Abaci",
+            "The Chinese Nine Chapters",
+            "Descartes’ La Géométrie"
+          ],
+          "answer": "C",
+          "explanation": "Its fangcheng chapter cancelled variables by combining columns of counting rods. Āryabhaṭa and Brahmagupta in India also used elimination."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "topic": "Math of Space: Surface Area and Volume",
+      "intro": "How much paper covers a box, and how much water fills a tank? This chapter finds surface areas and volumes of cuboids, cubes, cylinders, cones, pyramids, spheres and hemispheres, and explains where the formulas come from using nets, stacked slices and the salt-pouring experiment for cones. It covers Archimedes’ discoveries about the sphere and applies the formulas to scaling, melting and recasting problems.",
+      "keyIdeas": [
+        "Cuboid: TSA = 2(lw + wh + lh), V = lwh. Cube: TSA = 6a², V = a³.",
+        "Cylinder: CSA = 2πrh, TSA = 2πr(h + r), V = πr²h.",
+        "Cone: l² = r² + h², CSA = πrl, V = ⅓πr²h (one-third of the matching cylinder).",
+        "Pyramid: V = ⅓ × base area × height.",
+        "Sphere: SA = 4πr², V = (4/3)πr³; a solid hemisphere has TSA = 3πr².",
+        "Scaling lengths by k scales areas by k² and volumes by k³."
+      ],
+      "questions": [
+        {
+          "question": "What is the total surface area of a cuboid measuring 8 cm × 5 cm × 3 cm?",
+          "options": [
+            "120 cm²",
+            "79 cm²",
+            "158 cm²",
+            "316 cm²"
+          ],
+          "answer": "C",
+          "explanation": "TSA = 2(lw + wh + lh) = 2(40 + 15 + 24) = 2 × 79 = 158 cm². 120 cm³ is its volume."
+        },
+        {
+          "question": "A cube has a volume of 343 cm³. What is its total surface area?",
+          "options": [
+            "294 cm²",
+            "49 cm²",
+            "343 cm²",
+            "196 cm²"
+          ],
+          "answer": "A",
+          "explanation": "The side is the cube root of 343, which is 7 cm. TSA = 6a² = 6 × 49 = 294 cm²."
+        },
+        {
+          "question": "A 4 cm cube and a 16 cm × 2 cm × 2 cm cuboid have the same volume. Which has the larger surface area?",
+          "options": [
+            "The cube",
+            "The cuboid",
+            "They are equal",
+            "It cannot be found"
+          ],
+          "answer": "B",
+          "explanation": "Both hold 64 cm³. The cube’s area is 6 × 16 = 96 cm²; the cuboid’s is 2(32 + 4 + 32) = 136 cm². For a fixed volume, a cube exposes the least surface."
+        },
+        {
+          "question": "Three faces of a cuboid meeting at one corner have areas 12 cm², 15 cm² and 20 cm². What is its volume?",
+          "options": [
+            "47 cm³",
+            "3600 cm³",
+            "120 cm³",
+            "60 cm³"
+          ],
+          "answer": "D",
+          "explanation": "lw × wh × lh = (lwh)², so (lwh)² = 12 × 15 × 20 = 3600 and lwh = 60 cm³. (The edges are 3, 4 and 5 cm.)"
+        },
+        {
+          "question": "A 6 cm cube is cut into 2 cm cubes. What happens to the total surface area?",
+          "options": [
+            "It becomes three times as large",
+            "It stays exactly the same",
+            "It becomes twice as large",
+            "It becomes 27 times as large"
+          ],
+          "answer": "A",
+          "explanation": "Before: 6 × 36 = 216 cm². After: 27 small cubes × 24 cm² = 648 cm², three times as much. The volume does not change."
+        },
+        {
+          "question": "A cylinder has radius 7 cm and height 10 cm. Find its curved surface area. (Use π ≈ 22/7.)",
+          "options": [
+            "220 cm²",
+            "1540 cm²",
+            "440 cm²",
+            "748 cm²"
+          ],
+          "answer": "C",
+          "explanation": "CSA = 2πrh = 2 × 22/7 × 7 × 10 = 440 cm². Adding both ends gives the total, 748 cm²."
+        },
+        {
+          "question": "What is the volume of a cylinder with radius 7 cm and height 10 cm? (Use π ≈ 22/7.)",
+          "options": [
+            "440 cm³",
+            "3080 cm³",
+            "1540 cm³",
+            "154 cm³"
+          ],
+          "answer": "C",
+          "explanation": "V = πr²h = 22/7 × 49 × 10 = 154 × 10 = 1540 cm³."
+        },
+        {
+          "question": "A tin open at the top has radius 7 cm and height 20 cm. How much metal sheet is needed? (Use π ≈ 22/7.)",
+          "options": [
+            "1034 cm²",
+            "880 cm²",
+            "1188 cm²",
+            "958 cm²"
+          ],
+          "answer": "A",
+          "explanation": "Curved part 2πrh = 880 cm², plus one base πr² = 154 cm²: 1034 cm². A closed tin would need 1188 cm²."
+        },
+        {
+          "question": "The radius of a cylinder is tripled while its height stays the same. What happens to its volume?",
+          "options": [
+            "It becomes 3 times as large",
+            "It becomes 6 times as large",
+            "It becomes 27 times as large",
+            "It becomes 9 times as large"
+          ],
+          "answer": "D",
+          "explanation": "V = πr²h, and r² becomes (3r)² = 9r²."
+        },
+        {
+          "question": "What does ‘right’ mean in ‘right circular cylinder’?",
+          "options": [
+            "Its height equals its diameter",
+            "Its axis is perpendicular to its base",
+            "It is open at one of its ends",
+            "Its base is a right-angled shape"
+          ],
+          "answer": "B",
+          "explanation": "In a right cylinder the axis stands at 90° to the circular base. An oblique cylinder leans to one side."
+        },
+        {
+          "question": "A cone has base radius 6 cm and height 8 cm. What is its slant height?",
+          "options": [
+            "14 cm",
+            "7 cm",
+            "48 cm",
+            "10 cm"
+          ],
+          "answer": "D",
+          "explanation": "l² = r² + h² = 36 + 64 = 100, so l = 10 cm."
+        },
+        {
+          "question": "A cone has radius 7 cm and slant height 10 cm. Find its curved surface area. (Use π ≈ 22/7.)",
+          "options": [
+            "154 cm²",
+            "220 cm²",
+            "440 cm²",
+            "374 cm²"
+          ],
+          "answer": "B",
+          "explanation": "CSA = πrl = 22/7 × 7 × 10 = 220 cm². Adding the base (154 cm²) gives the total, 374 cm²."
+        },
+        {
+          "question": "A cone and a cylinder have the same base and height. How many conefuls of salt fill the cylinder?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "π"
+          ],
+          "answer": "A",
+          "explanation": "The cone’s volume is ⅓πr²h, one-third of the cylinder’s πr²h."
+        },
+        {
+          "question": "What is the volume of a cone with radius 3 cm and height 7 cm? (Use π ≈ 22/7.)",
+          "options": [
+            "198 cm³",
+            "22 cm³",
+            "66 cm³",
+            "132 cm³"
+          ],
+          "answer": "C",
+          "explanation": "V = ⅓πr²h = ⅓ × 22/7 × 9 × 7 = 66 cm³. Forgetting the ⅓ gives 198."
+        },
+        {
+          "question": "A right triangle with legs 6 cm and 8 cm is spun about the 8 cm leg. What is the volume of the cone formed?",
+          "options": [
+            "96π cm³",
+            "128π cm³",
+            "288π cm³",
+            "48π cm³"
+          ],
+          "answer": "A",
+          "explanation": "The cone has radius 6 and height 8: ⅓π × 36 × 8 = 96π cm³. Spinning about the 6 cm leg would give 128π."
+        },
+        {
+          "question": "A pyramid has a square base of side 6 m and a height of 10 m. What is its volume?",
+          "options": [
+            "360 m³",
+            "60 m³",
+            "240 m³",
+            "120 m³"
+          ],
+          "answer": "D",
+          "explanation": "V = ⅓ × base area × height = ⅓ × 36 × 10 = 120 m³."
+        },
+        {
+          "question": "Which Greek mathematician found the surface area and volume of a sphere?",
+          "options": [
+            "Euclid",
+            "Archimedes",
+            "Pythagoras",
+            "Thales"
+          ],
+          "answer": "B",
+          "explanation": "Archimedes (3rd century BCE) showed that a sphere has surface area 4πr² and volume (4/3)πr³. He also worked on the volume of the cone."
+        },
+        {
+          "question": "What is the surface area of a sphere of radius 7 cm? (Use π ≈ 22/7.)",
+          "options": [
+            "154 cm²",
+            "1437 cm²",
+            "616 cm²",
+            "308 cm²"
+          ],
+          "answer": "C",
+          "explanation": "SA = 4πr² = 4 × 22/7 × 49 = 616 cm², four times the area of a circle of the same radius."
+        },
+        {
+          "question": "What is the volume of a sphere of radius 3 cm?",
+          "options": [
+            "12π cm³",
+            "36π cm³",
+            "108π cm³",
+            "27π cm³"
+          ],
+          "answer": "B",
+          "explanation": "V = (4/3)πr³ = (4/3) × π × 27 = 36π cm³."
+        },
+        {
+          "question": "Archimedes showed that a sphere’s surface area equals the curved area of which cylinder?",
+          "options": [
+            "One that fits tightly around it",
+            "One with half the sphere’s radius",
+            "One with height equal to r",
+            "One that fits inside the sphere"
+          ],
+          "answer": "A",
+          "explanation": "The tight-fitting cylinder has radius r and height 2r, so its curved area is 2πr × 2r = 4πr², the same as the sphere’s."
+        },
+        {
+          "question": "What is the total surface area of a solid hemisphere of radius 7 cm? (Use π ≈ 22/7.)",
+          "options": [
+            "308 cm²",
+            "154 cm²",
+            "616 cm²",
+            "462 cm²"
+          ],
+          "answer": "D",
+          "explanation": "Curved part 2πr² = 308 cm², plus the flat circle πr² = 154 cm²: 3πr² = 462 cm²."
+        },
+        {
+          "question": "The radius of a ball is doubled. How many times larger does its volume become?",
+          "options": [
+            "2 times",
+            "4 times",
+            "8 times",
+            "6 times"
+          ],
+          "answer": "C",
+          "explanation": "Volume depends on r³, and 2³ = 8. Its surface area becomes 2² = 4 times larger."
+        },
+        {
+          "question": "A sphere just fits inside a cylinder. What fraction of the cylinder’s volume does the sphere fill?",
+          "options": [
+            "2/3",
+            "1/2",
+            "3/4",
+            "1/3"
+          ],
+          "answer": "A",
+          "explanation": "Sphere: (4/3)πr³. Cylinder: πr² × 2r = 2πr³. The ratio is (4/3) ÷ 2 = 2/3."
+        },
+        {
+          "question": "Two spheres have radii in the ratio 2 : 5. What is the ratio of their surface areas?",
+          "options": [
+            "2 : 5",
+            "4 : 25",
+            "8 : 125",
+            "4 : 10"
+          ],
+          "answer": "B",
+          "explanation": "Surface area depends on r², so the ratio is 2² : 5² = 4 : 25."
+        },
+        {
+          "question": "A metal sphere of radius 6 cm is melted and recast into a cylinder of radius 6 cm. How tall is the cylinder?",
+          "options": [
+            "6 cm",
+            "12 cm",
+            "4 cm",
+            "8 cm"
+          ],
+          "answer": "D",
+          "explanation": "The volume is unchanged: (4/3)π × 216 = π × 36 × h, so 288 = 36h and h = 8 cm."
+        }
+      ]
+    }
+  ],
   "english": []
 }
