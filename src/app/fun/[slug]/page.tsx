@@ -90,14 +90,6 @@ export default async function FunQuizPage({ params }: Props) {
         </div>
       </div>
 
-      {/* Server-rendered question list for SEO */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-6">
-        <QuizQuestionList
-          questions={quiz.questions}
-          topic={quiz.title}
-          subject="Fun Quiz"
-        />
-      </div>
 
       <div className="py-8 sm:py-12 px-4 sm:px-6" style={{ background: "linear-gradient(to bottom, #f9fafb, #ffffff)" }}>
         <QuizEngine
@@ -116,6 +108,15 @@ export default async function FunQuizPage({ params }: Props) {
             ],
           }}
         />
+
+        {/* Answer key: after the quiz; server-rendered so it is indexed */}
+        <div className="max-w-4xl mx-auto">
+          <QuizQuestionList
+            questions={quiz.questions}
+            topic={quiz.title}
+            subject="Fun Quiz"
+          />
+        </div>
       </div>
     </>
   );

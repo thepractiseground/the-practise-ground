@@ -113,16 +113,6 @@ export default async function BiologyQuizPage({ params }: Props) {
         </div>
       )}
 
-      {/* Server-rendered question list for SEO */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <QuizQuestionList
-          questions={weekData.questions}
-          topic={topic}
-          subject="Biology"
-          grade={grade}
-        />
-      </div>
-
       {/* Quiz Engine */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
         <QuizEngine
@@ -134,6 +124,14 @@ export default async function BiologyQuizPage({ params }: Props) {
           subjectPath="biology"
           nextQuiz={nextWeek ? { href: `/quiz/biology/${grade}/${nextWeek.week}`, label: `Week ${nextWeek.week}: ${nextWeek.topic}` } : undefined}
           hubHref={`/quiz/biology/${grade}`}
+        />
+
+        {/* Answer key: after the quiz; server-rendered so it is indexed */}
+        <QuizQuestionList
+          questions={weekData.questions}
+          topic={topic}
+          subject="Biology"
+          grade={grade}
         />
 
         {/* Navigation */}

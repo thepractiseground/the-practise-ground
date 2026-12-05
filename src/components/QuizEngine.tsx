@@ -3,7 +3,7 @@ import { useState, useCallback } from "react";
 import type { Question } from "@/lib/quiz-data";
 import Link from "next/link";
 import ClassroomShare from "@/components/ClassroomShare";
-import { saveResult, track } from "@/lib/progress";
+import { saveResult, track, markQuizFinished } from "@/lib/progress";
 import { confetti, cheer, badgeFor } from "@/lib/celebrate";
 import Mascot from "@/components/Mascot";
 
@@ -63,6 +63,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
     } else {
       const pct = Math.round((score / questions.length) * 100);
       const r = saveResult(window.location.pathname, pct);
+      markQuizFinished(window.location.pathname);
       setSaved({ best: r.entry.best, previousBest: r.previousBest, attempts: r.entry.attempts, streak: r.streak });
       track("quiz_complete", {
         subject,

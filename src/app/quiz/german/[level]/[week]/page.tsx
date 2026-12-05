@@ -114,15 +114,6 @@ export default async function GermanCefrQuizPage({ params }: Props) {
         </div>
       )}
 
-      {/* Server-rendered question list for SEO */}
-      <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <QuizQuestionList
-          questions={weekData.questions}
-          topic={topic}
-          subject={`German (${info.label})`}
-        />
-      </div>
-
       {/* Quiz Engine */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
         <QuizEngine
@@ -135,6 +126,13 @@ export default async function GermanCefrQuizPage({ params }: Props) {
           sharePath={`/quiz/german/${level}/${weekNum}`}
           nextQuiz={nextWeek ? { href: `/quiz/german/${level}/${nextWeek.week}`, label: `Week ${nextWeek.week}: ${nextWeek.topic}` } : undefined}
           hubHref={`/quiz/german/${level}`}
+        />
+
+        {/* Answer key: after the quiz; server-rendered so it is indexed */}
+        <QuizQuestionList
+          questions={weekData.questions}
+          topic={topic}
+          subject={`German (${info.label})`}
         />
 
         {/* Navigation */}

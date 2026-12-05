@@ -92,6 +92,18 @@ export function saveResult(path: string, percent: number): SaveResult {
   }
 }
 
+// Path of the quiz finished during this page view (in memory only), so the
+// answer key can report whether it was opened before or after finishing.
+let finishedPath: string | null = null;
+
+export function markQuizFinished(path: string) {
+  finishedPath = normalisePath(path);
+}
+
+export function quizFinishedHere(path: string): boolean {
+  return finishedPath === normalisePath(path);
+}
+
 export function track(name: string, params: Record<string, unknown>) {
   if (typeof window === "undefined") return;
   const w = window as unknown as { gtag?: (...a: unknown[]) => void };
