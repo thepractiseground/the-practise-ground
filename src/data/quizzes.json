@@ -2322,7 +2322,7 @@
           "question": "\"___ apple a day keeps the doctor away.\"",
           "options": [
             "A",
-            "The",
+            "Much",
             "An",
             "None"
           ],
@@ -2372,7 +2372,7 @@
           "question": "\"___ dog is barking.\"",
           "options": [
             "An",
-            "The",
+            "Much",
             "A",
             "None"
           ],
@@ -2462,7 +2462,7 @@
           "question": "\"___ university is nearby.\"",
           "options": [
             "An",
-            "The",
+            "Much",
             "A",
             "None"
           ],
@@ -2472,7 +2472,7 @@
           "question": "\"___ old man sat on the bench.\"",
           "options": [
             "A",
-            "The",
+            "Much",
             "An",
             "None"
           ],
@@ -2493,7 +2493,7 @@
           "options": [
             "An",
             "A",
-            "The",
+            "Much",
             "None"
           ],
           "answer": "A"
@@ -2513,7 +2513,7 @@
           "options": [
             "A",
             "An",
-            "The",
+            "Much",
             "None"
           ],
           "answer": "B"
@@ -2523,7 +2523,7 @@
           "options": [
             "An",
             "A",
-            "The",
+            "Much",
             "None"
           ],
           "answer": "A"
@@ -2543,7 +2543,7 @@
           "options": [
             "A",
             "An",
-            "The",
+            "Much",
             "None"
           ],
           "answer": "B"
@@ -2552,7 +2552,7 @@
           "question": "\"___ car is new.\"",
           "options": [
             "An",
-            "The",
+            "Much",
             "A",
             "None"
           ],
@@ -3928,7 +3928,7 @@
           "question": "She ___ two sisters.",
           "options": [
             "have",
-            "had",
+            "haves",
             "having",
             "has"
           ],
@@ -3938,7 +3938,7 @@
           "question": "They ___ a car.",
           "options": [
             "has",
-            "had",
+            "haves",
             "have",
             "having"
           ],
@@ -3968,7 +3968,7 @@
           "question": "I ___ a book.",
           "options": [
             "has",
-            "had",
+            "haves",
             "having",
             "have"
           ],
@@ -3989,7 +3989,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "B"
@@ -4009,7 +4009,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "B"
@@ -4039,7 +4039,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "A"
@@ -4049,7 +4049,7 @@
           "options": [
             "have",
             "has",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "A"
@@ -4058,7 +4058,7 @@
           "question": "He ___ a pen.",
           "options": [
             "have",
-            "had",
+            "haves",
             "has",
             "having"
           ],
@@ -5847,7 +5847,7 @@
           "answer": "B"
         },
         {
-          "question": "Antonym of \"light\":",
+          "question": "Antonym of \"light\" (as in \"a light bag\"):",
           "options": [
             "dark",
             "bright",
@@ -5896,7 +5896,7 @@
           "question": "Homophone for \"pair\":",
           "options": [
             "pear",
-            "pare",
+            "pain",
             "none",
             "pair"
           ],
@@ -5923,12 +5923,12 @@
           "answer": "D"
         },
         {
-          "question": "Homonym for \"bat\":",
+          "question": "The word \"bat\" is a homonym. Which meanings can it have?",
           "options": [
-            "animal",
-            "stick",
-            "both",
-            "none"
+            "A flying animal only",
+            "A cricket bat only",
+            "Both a flying animal and a cricket bat",
+            "Neither"
           ],
           "answer": "C"
         },
@@ -5993,12 +5993,12 @@
           "answer": "B"
         },
         {
-          "question": "Homonym for \"lead\":",
+          "question": "The word \"bank\" is a homonym. Which meanings can it have?",
           "options": [
-            "to guide",
-            "a metal",
-            "both",
-            "none"
+            "A place for money only",
+            "The side of a river only",
+            "Both a place for money and the side of a river",
+            "Neither"
           ],
           "answer": "C"
         },
@@ -6781,7 +6781,7 @@
           "answer": "D"
         },
         {
-          "question": "Come here___",
+          "question": "Wow___ What a beautiful view!",
           "options": [
             ".",
             ",",
@@ -6811,17 +6811,17 @@
           "answer": "A"
         },
         {
-          "question": "Good morning___",
+          "question": "What time is it___",
           "options": [
+            "?",
             ",",
             ".",
-            "?",
             "!"
           ],
           "answer": "A"
         },
         {
-          "question": "Stop___",
+          "question": "Hurray___ We won the match!",
           "options": [
             ".",
             ",",
@@ -6856,12 +6856,12 @@
             ",",
             ".",
             "?",
-            "!"
+            ";"
           ],
           "answer": "B"
         },
         {
-          "question": "Wait___",
+          "question": "Ouch___ That hurts!",
           "options": [
             ".",
             ",",
@@ -6896,17 +6896,17 @@
             ".",
             ",",
             "?",
-            "!"
+            ";"
           ],
           "answer": "A"
         },
         {
-          "question": "Look___ a rainbow!",
+          "question": "Did you see the rainbow___",
           "options": [
             ".",
             ",",
-            "!",
-            "?"
+            "?",
+            "!"
           ],
           "answer": "C"
         }
@@ -8287,7 +8287,7 @@
           "answer": "C"
         },
         {
-          "question": "___ is your father?",
+          "question": "___ is your father? He is the man in the blue shirt.",
           "options": [
             "What",
             "Where",
@@ -8337,7 +8337,7 @@
           "answer": "A"
         },
         {
-          "question": "___ is your teacher?",
+          "question": "___ is your teacher? Mrs Rao.",
           "options": [
             "What",
             "Who",
@@ -8377,7 +8377,7 @@
           "answer": "C"
         },
         {
-          "question": "___ is your mother?",
+          "question": "___ is your mother? She is the lady in the red saree.",
           "options": [
             "What",
             "Who",
@@ -8397,7 +8397,7 @@
           "answer": "B"
         },
         {
-          "question": "___ do you study?",
+          "question": "___ do you study? In the school library.",
           "options": [
             "What",
             "Who",
@@ -10009,7 +10009,7 @@
           "answer": "C"
         },
         {
-          "question": "Which part of a story shows the main problem?",
+          "question": "In which part of a story do the characters try to solve the main problem?",
           "options": [
             "Middle",
             "Beginning",
@@ -10079,7 +10079,7 @@
           "answer": "A"
         },
         {
-          "question": "The main problem of a story is introduced in the:",
+          "question": "The characters and the setting of a story are usually introduced in the:",
           "options": [
             "Ending",
             "Middle",
@@ -11685,22 +11685,22 @@
           "answer": "C"
         },
         {
-          "question": "Which comes next: \"She finished her homework, ___\"",
+          "question": "Which comes LAST? Wake up, Brush teeth, Eat breakfast, Go to school",
           "options": [
-            "Slept",
-            "Ate",
-            "Watched TV",
-            "Played"
+            "Wake up",
+            "Brush teeth",
+            "Go to school",
+            "Eat breakfast"
           ],
           "answer": "C"
         },
         {
           "question": "Which comes first? Mix flour and water, Bake cake, Eat cake, Buy flour",
           "options": [
-            "Buy flour",
             "Mix flour and water",
             "Bake cake",
-            "Eat cake"
+            "Eat cake",
+            "Buy flour"
           ],
           "answer": "D"
         },
@@ -11755,12 +11755,12 @@
           "answer": "A"
         },
         {
-          "question": "Which sentence can best complete: \"After he finished lunch, ___\"",
+          "question": "Which ending makes sense? \"After he finished lunch, ___\"",
           "options": [
-            "He got up late",
-            "He started with dessert",
-            "He ran outside",
-            "He washed his hands"
+            "he started his lunch.",
+            "he ate his lunch.",
+            "he woke up for the day.",
+            "he washed his hands."
           ],
           "answer": "D"
         },
@@ -15893,7 +15893,7 @@
           "options": [
             "a",
             "an",
-            "the",
+            "much",
             "none"
           ],
           "answer": "B"
@@ -15943,7 +15943,7 @@
           "options": [
             "a",
             "an",
-            "the",
+            "much",
             "none"
           ],
           "answer": "A"
@@ -16033,7 +16033,7 @@
           "options": [
             "a",
             "an",
-            "the",
+            "much",
             "none"
           ],
           "answer": "A"
@@ -16043,7 +16043,7 @@
           "options": [
             "an",
             "a",
-            "the",
+            "much",
             "none"
           ],
           "answer": "A"
@@ -16063,7 +16063,7 @@
           "options": [
             "an",
             "a",
-            "the",
+            "much",
             "none"
           ],
           "answer": "A"
@@ -16857,7 +16857,7 @@
           "answer": "C"
         },
         {
-          "question": "Antonym of \"light\":",
+          "question": "Antonym of \"light\" (as in \"a light bag\"):",
           "options": [
             "dark",
             "bright",
@@ -17676,7 +17676,7 @@
             "Indirect speech",
             "Passive voice",
             "Direct speech",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "C"
         },
@@ -17686,7 +17686,7 @@
             "Direct speech",
             "Indirect speech",
             "Passive voice",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "B"
         },
@@ -17716,7 +17716,7 @@
             "Indirect speech",
             "Direct speech",
             "Passive voice",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "B"
         },
@@ -17725,7 +17725,7 @@
           "options": [
             "Direct speech",
             "Passive voice",
-            "Active voice",
+            "Exclamation",
             "Indirect speech"
           ],
           "answer": "D"
@@ -17756,7 +17756,7 @@
             "Direct speech",
             "Indirect speech",
             "Passive voice",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "A"
         },
@@ -17766,7 +17766,7 @@
             "Indirect speech",
             "Direct speech",
             "Passive voice",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "A"
         },
@@ -17795,7 +17795,7 @@
           "options": [
             "Indirect speech",
             "Passive voice",
-            "Active voice",
+            "Exclamation",
             "Direct speech"
           ],
           "answer": "D"
@@ -17806,7 +17806,7 @@
             "Direct speech",
             "Passive voice",
             "Indirect speech",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "C"
         },
@@ -17836,7 +17836,7 @@
             "Indirect speech",
             "Passive voice",
             "Direct speech",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "C"
         },
@@ -17846,7 +17846,7 @@
             "Indirect speech",
             "Direct speech",
             "Passive voice",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "A"
         },
@@ -17875,7 +17875,7 @@
           "options": [
             "Indirect speech",
             "Passive voice",
-            "Active voice",
+            "Exclamation",
             "Direct speech"
           ],
           "answer": "D"
@@ -17886,7 +17886,7 @@
             "Indirect speech",
             "Direct speech",
             "Passive voice",
-            "Active voice"
+            "Exclamation"
           ],
           "answer": "A"
         },
@@ -17915,7 +17915,7 @@
           "options": [
             "Indirect speech",
             "Passive voice",
-            "Active voice",
+            "Exclamation",
             "Direct speech"
           ],
           "answer": "D"
@@ -19533,7 +19533,7 @@
           "answer": "B"
         },
         {
-          "question": "\"She likes apples and oranges.\" is a:",
+          "question": "\"She likes apples, but her brother likes oranges.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -19563,7 +19563,7 @@
           "answer": "C"
         },
         {
-          "question": "\"He reads books and writes stories.\" is a:",
+          "question": "\"He reads books, and his sister writes stories.\" is a:",
           "options": [
             "Simple",
             "Compound",
@@ -19593,7 +19593,7 @@
           "answer": "A"
         },
         {
-          "question": "\"She is singing and dancing.\" is a:",
+          "question": "\"She is singing, and her friends are dancing.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -19623,7 +19623,7 @@
           "answer": "C"
         },
         {
-          "question": "\"I eat breakfast and go to school.\" is a:",
+          "question": "\"I eat breakfast, and then I go to school.\" is a:",
           "options": [
             "Simple",
             "Compound",
@@ -19653,7 +19653,7 @@
           "answer": "C"
         },
         {
-          "question": "\"She dances and sings.\" is a:",
+          "question": "\"She dances well, but she does not sing.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -19683,7 +19683,7 @@
           "answer": "B"
         },
         {
-          "question": "\"He plays cricket and football.\" is a:",
+          "question": "\"He plays cricket, so he wakes up early.\" is a:",
           "options": [
             "Compound",
             "Simple",
@@ -20215,11 +20215,11 @@
           "answer": "B"
         },
         {
-          "question": "\"The baby is fragile.\" \"Fragile\" means:",
+          "question": "\"The glass vase is fragile, so handle it carefully.\" \"Fragile\" means:",
           "options": [
             "breakable",
             "strong",
-            "weak",
+            "shiny",
             "heavy"
           ],
           "answer": "A"
@@ -23435,7 +23435,7 @@
         {
           "question": "\"Baa baa black sheep\" is:",
           "options": [
-            "Onomatopoeia",
+            "Personification",
             "Alliteration",
             "Hyperbole",
             "Simile"
@@ -23488,7 +23488,7 @@
             "Onomatopoeia",
             "Alliteration",
             "Hyperbole",
-            "Simile"
+            "Personification"
           ],
           "answer": "C"
         },
@@ -23497,7 +23497,7 @@
           "options": [
             "Onomatopoeia",
             "Hyperbole",
-            "Alliteration",
+            "Metaphor",
             "Simile"
           ],
           "answer": "A"
@@ -23679,7 +23679,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Birds can fly.\"",
+          "question": "\"Water boils at 100 °C at sea level.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23779,7 +23779,7 @@
           "answer": "B"
         },
         {
-          "question": "\"The Nile is the longest river.\"",
+          "question": "\"Mount Everest is the highest mountain in the world.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23965,12 +23965,12 @@
           "answer": "B"
         },
         {
-          "question": "If a girl is carrying a bag, you can infer:",
+          "question": "A girl in school uniform is carrying her school bag at 7 a.m. You can infer she is:",
           "options": [
-            "Going to play",
             "Going to sleep",
+            "Coming back from a party",
             "Going to school",
-            "Going to market"
+            "Going swimming"
           ],
           "answer": "C"
         },
@@ -24723,12 +24723,12 @@
           "answer": "B"
         },
         {
-          "question": "Cause: She laughed. Effect:",
+          "question": "Cause: She heard a funny joke. Effect:",
           "options": [
-            "She was happy",
-            "She was sad",
-            "She was angry",
-            "She was tired"
+            "She laughed",
+            "She cried",
+            "She fell asleep",
+            "She felt hungry"
           ],
           "answer": "A"
         },
@@ -24839,12 +24839,12 @@
       "topic": "Compare & Contrast",
       "questions": [
         {
-          "question": "Compare means:",
+          "question": "When we compare and contrast two things, we look for:",
           "options": [
-            "Find similarities",
-            "Find differences",
-            "Both",
-            "None"
+            "Similarities only",
+            "Differences only",
+            "Both similarities and differences",
+            "Neither"
           ],
           "answer": "C"
         },
@@ -25155,12 +25155,12 @@
           "answer": "A"
         },
         {
-          "question": "Problem: The dog is barking. Solution:",
+          "question": "Problem: The dog is hungry. Solution:",
           "options": [
             "Sleep",
-            "Eat",
+            "Run away",
             "Feed the dog",
-            "Run"
+            "Turn on the TV"
           ],
           "answer": "C"
         },
@@ -28194,7 +28194,7 @@
             "well",
             "best",
             "good",
-            "better"
+            "goodness"
           ],
           "answer": "C"
         },
@@ -28372,7 +28372,7 @@
           "question": "\"She has ___ hair.\"",
           "options": [
             "length",
-            "longer",
+            "lengthen",
             "long",
             "longest"
           ],
@@ -28478,7 +28478,7 @@
           "question": "Which is a participle?",
           "options": [
             "break",
-            "breaking",
+            "breakable",
             "breaks",
             "broken"
           ],
@@ -28947,22 +28947,22 @@
           "answer": "D"
         },
         {
-          "question": "\"She ___ swim.\"",
+          "question": "\"She ___ swim very well; she has won a medal.\"",
           "options": [
-            "may",
             "must",
             "might",
+            "ought",
             "can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I come in?\"",
+          "question": "Which word makes this a polite request for permission? \"___ I come in?\"",
           "options": [
-            "Can",
             "May",
             "Must",
-            "Might"
+            "Has",
+            "Am"
           ],
           "answer": "A"
         },
@@ -28987,62 +28987,62 @@
           "answer": "C"
         },
         {
-          "question": "\"He ___ be at home.\"",
+          "question": "\"I'm not sure, but he ___ be at home.\"",
           "options": [
             "might",
             "must",
             "can",
-            "may"
+            "shall"
           ],
           "answer": "A"
         },
         {
-          "question": "\"___ I use your pen?\"",
+          "question": "Which word makes this a polite request for permission? \"___ I use your pen?\"",
           "options": [
-            "Can",
             "May",
             "Must",
-            "Might"
+            "Has",
+            "Am"
           ],
           "answer": "A"
         },
         {
-          "question": "\"You ___ not talk in class.\"",
+          "question": "\"It is a school rule: you ___ not talk during the exam.\"",
           "options": [
-            "can",
+            "would",
             "must",
-            "may",
+            "need",
             "might"
           ],
           "answer": "B"
         },
         {
-          "question": "\"She ___ come to the party.\"",
+          "question": "\"She hasn't decided yet; she ___ come to the party.\"",
           "options": [
             "must",
             "may",
             "can",
-            "might"
+            "ought"
           ],
           "answer": "B"
         },
         {
-          "question": "\"___ I ask a question?\"",
+          "question": "Which word makes this a polite request for permission? \"___ I ask a question?\"",
           "options": [
-            "Can",
             "May",
             "Must",
-            "Might"
+            "Has",
+            "Am"
           ],
           "answer": "A"
         },
         {
-          "question": "\"He ___ run fast.\"",
+          "question": "\"He is a sprinter; he ___ run very fast.\"",
           "options": [
-            "may",
-            "can",
             "must",
-            "might"
+            "can",
+            "might",
+            "ought"
           ],
           "answer": "B"
         },
@@ -29057,19 +29057,19 @@
           "answer": "B"
         },
         {
-          "question": "\"She ___ be sleeping.\"",
+          "question": "\"I'm not sure where she is; she ___ be sleeping.\"",
           "options": [
             "might",
             "must",
             "can",
-            "may"
+            "shall"
           ],
           "answer": "A"
         },
         {
           "question": "\"___ I help you?\"",
           "options": [
-            "May",
+            "Has",
             "Can",
             "Must",
             "Might"
@@ -29077,112 +29077,112 @@
           "answer": "B"
         },
         {
-          "question": "\"You ___ go now.\"",
+          "question": "\"The class is over. You ___ go now if you like.\"",
           "options": [
-            "may",
             "must",
-            "can",
-            "might"
+            "ought",
+            "may",
+            "need"
           ],
           "answer": "C"
         },
         {
-          "question": "\"He ___ be the winner.\"",
+          "question": "\"Nobody knows yet; he ___ be the winner.\"",
           "options": [
             "might",
             "must",
             "can",
-            "may"
+            "shall"
           ],
           "answer": "A"
         },
         {
-          "question": "\"___ I borrow your book?\"",
+          "question": "Which word makes this a polite request for permission? \"___ I borrow your book?\"",
           "options": [
-            "May",
             "Must",
-            "Can",
-            "Might"
+            "Has",
+            "May",
+            "Am"
           ],
           "answer": "C"
         },
         {
-          "question": "\"You ___ not enter.\"",
+          "question": "\"The sign says DANGER: you ___ not enter.\"",
           "options": [
-            "can",
-            "may",
+            "would",
+            "need",
             "might",
             "must"
           ],
           "answer": "D"
         },
         {
-          "question": "\"She ___ be at school.\"",
+          "question": "\"I'm not sure; she ___ be at school today.\"",
           "options": [
             "must",
             "can",
-            "may",
+            "shall",
             "might"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I sit here?\"",
+          "question": "Which word makes this a polite request for permission? \"___ I sit here?\"",
           "options": [
-            "May",
-            "Can",
             "Must",
-            "Might"
+            "May",
+            "Has",
+            "Am"
           ],
           "answer": "B"
         },
         {
-          "question": "\"He ___ play the guitar.\"",
+          "question": "\"He has had lessons for years; he ___ play the guitar well.\"",
           "options": [
-            "may",
             "must",
+            "might",
             "can",
-            "might"
+            "ought"
           ],
           "answer": "C"
         },
         {
-          "question": "\"You ___ not be late.\"",
+          "question": "\"School rule: you ___ not be late for assembly.\"",
           "options": [
             "must",
-            "can",
-            "may",
+            "would",
+            "need",
             "might"
           ],
           "answer": "A"
         },
         {
-          "question": "\"She ___ come tomorrow.\"",
+          "question": "\"She isn't sure yet; she ___ come tomorrow.\"",
           "options": [
             "must",
             "can",
             "may",
-            "might"
+            "ought"
           ],
           "answer": "C"
         },
         {
-          "question": "\"___ I open the window?\"",
+          "question": "Which word makes this a polite request for permission? \"___ I open the window?\"",
           "options": [
-            "May",
             "Must",
-            "Might",
-            "Can"
+            "Has",
+            "Am",
+            "May"
           ],
           "answer": "D"
         },
         {
-          "question": "\"He ___ be tired.\"",
+          "question": "\"I'm not sure, but he ___ be tired.\"",
           "options": [
             "must",
             "can",
             "might",
-            "may"
+            "shall"
           ],
           "answer": "C"
         }
@@ -29277,7 +29277,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "A"
@@ -29287,7 +29287,7 @@
           "options": [
             "have",
             "has",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "A"
@@ -29317,7 +29317,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "B"
@@ -29337,7 +29337,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "B"
@@ -29357,7 +29357,7 @@
           "options": [
             "have",
             "has",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "A"
@@ -29387,7 +29387,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "haves",
             "having"
           ],
           "answer": "A"
@@ -29396,7 +29396,7 @@
           "question": "\"They ___ gone home.\"",
           "options": [
             "has",
-            "had",
+            "haves",
             "having",
             "have"
           ],
@@ -29406,7 +29406,7 @@
           "question": "\"He ___ a pen.\"",
           "options": [
             "have",
-            "had",
+            "haves",
             "having",
             "has"
           ],
@@ -29591,7 +29591,7 @@
         {
           "question": "\"She finished the test ___.\"",
           "options": [
-            "more quickly",
+            "quickness",
             "quickest",
             "quick",
             "quickly"
@@ -29981,10 +29981,10 @@
           "answer": "D"
         },
         {
-          "question": "\"She is tired ___ she finished her work.\"",
+          "question": "\"She was very tired, ___ she still finished her work.\"",
           "options": [
+            "because",
             "but",
-            "and",
             "or",
             "so"
           ],
@@ -30011,11 +30011,11 @@
           "answer": "C"
         },
         {
-          "question": "\"She is happy ___ sad.\"",
+          "question": "\"Is she happy ___ sad?\"",
           "options": [
             "and",
-            "but",
             "or",
+            "but",
             "so"
           ],
           "answer": "B"
@@ -30201,12 +30201,12 @@
           "answer": "D"
         },
         {
-          "question": "\"I will go ___ you stay.\"",
+          "question": "\"I will read a book ___ I wait for the bus.\"",
           "options": [
             "while",
-            "and",
             "but",
-            "or"
+            "or",
+            "so"
           ],
           "answer": "A"
         }
@@ -30543,7 +30543,7 @@
           "answer": "B"
         },
         {
-          "question": "\"She likes apples and oranges.\" is a:",
+          "question": "\"She likes apples, but her brother likes oranges.\" is a:",
           "options": [
             "Simple",
             "Compound",
@@ -30573,7 +30573,7 @@
           "answer": "C"
         },
         {
-          "question": "\"He reads books and writes stories.\" is a:",
+          "question": "\"He reads books, and his sister writes stories.\" is a:",
           "options": [
             "Compound",
             "Simple",
@@ -30603,7 +30603,7 @@
           "answer": "A"
         },
         {
-          "question": "\"She is singing and dancing.\" is a:",
+          "question": "\"She is singing, and her friends are dancing.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -30633,7 +30633,7 @@
           "answer": "B"
         },
         {
-          "question": "\"I eat breakfast and go to school.\" is a:",
+          "question": "\"I eat breakfast, and then I go to school.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -30663,7 +30663,7 @@
           "answer": "B"
         },
         {
-          "question": "\"She dances and sings.\" is a:",
+          "question": "\"She dances well, but she does not sing.\" is a:",
           "options": [
             "Compound",
             "Simple",
@@ -30693,7 +30693,7 @@
           "answer": "C"
         },
         {
-          "question": "\"He plays cricket and football.\" is a:",
+          "question": "\"He plays cricket, so he wakes up early.\" is a:",
           "options": [
             "Simple",
             "Compound",
@@ -31354,7 +31354,7 @@
           "question": "Close the door, ___?",
           "options": [
             "will you",
-            "won't you",
+            "isn't it",
             "do you",
             "don't you"
           ],
@@ -31610,7 +31610,7 @@
           "question": "Antonym of \"young\":",
           "options": [
             "old",
-            "aged",
+            "small",
             "new",
             "ancient"
           ],
@@ -31707,7 +31707,7 @@
           "answer": "C"
         },
         {
-          "question": "Antonym of \"light\":",
+          "question": "Antonym of \"light\" (as in \"a light bag\"):",
           "options": [
             "heavy",
             "dark",
@@ -32601,7 +32601,7 @@
           "answer": "A"
         },
         {
-          "question": "Which is correct?",
+          "question": "Which is correct for the house of one friend?",
           "options": [
             "My friends house",
             "My friend's house",
@@ -32751,7 +32751,7 @@
           "answer": "A"
         },
         {
-          "question": "Which is correct?",
+          "question": "Which is correct for the bone of one dog?",
           "options": [
             "The dogs bone",
             "The dogs' bone",
@@ -37016,7 +37016,7 @@
           "question": "\"The wind whooshed\" is:",
           "options": [
             "Hyperbole",
-            "Alliteration",
+            "Metaphor",
             "Simile",
             "Onomatopoeia"
           ],
@@ -37035,7 +37035,7 @@
         {
           "question": "\"Baa baa black sheep\" is:",
           "options": [
-            "Onomatopoeia",
+            "Personification",
             "Hyperbole",
             "Simile",
             "Alliteration"
@@ -37088,7 +37088,7 @@
             "Hyperbole",
             "Onomatopoeia",
             "Alliteration",
-            "Simile"
+            "Personification"
           ],
           "answer": "A"
         },
@@ -37096,7 +37096,7 @@
           "question": "\"The bees buzzed\" is:",
           "options": [
             "Hyperbole",
-            "Alliteration",
+            "Metaphor",
             "Onomatopoeia",
             "Simile"
           ],
@@ -37349,7 +37349,7 @@
           "answer": "B"
         },
         {
-          "question": "\"The Nile is the longest river.\"",
+          "question": "\"Mount Everest is the highest mountain in the world.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -37465,12 +37465,12 @@
           "answer": "A"
         },
         {
-          "question": "If the lights are off, you can infer:",
+          "question": "It is 2 a.m. and all the lights in the house are off. You can infer:",
           "options": [
-            "It is day",
-            "No one is home",
+            "It is daytime",
+            "Everyone is asleep",
             "It is raining",
-            "It is hot"
+            "A party is going on"
           ],
           "answer": "B"
         },
@@ -38409,12 +38409,12 @@
       "topic": "Compare & Contrast",
       "questions": [
         {
-          "question": "Compare means to find:",
+          "question": "When we compare and contrast two things, we look for:",
           "options": [
-            "Similarities",
-            "Differences",
-            "Both",
-            "None"
+            "Similarities only",
+            "Differences only",
+            "Both similarities and differences",
+            "Neither"
           ],
           "answer": "C"
         },
