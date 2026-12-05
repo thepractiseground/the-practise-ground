@@ -2063,12 +2063,12 @@
           "answer": "B"
         },
         {
-          "question": "Using the standard identity, the value of cos 2A is:",
+          "question": "cos 2A in terms of cos A only is:",
           "options": [
-            "2 cos²A - 1",
-            "1 - 2 sin²A",
-            "cos²A - sin²A",
-            "All of the above"
+            "1 − 2cos²A",
+            "2cos²A + 1",
+            "cos²A − 1",
+            "2cos²A − 1"
           ],
           "answer": "D"
         },
@@ -2103,14 +2103,14 @@
           "answer": "C"
         },
         {
-          "question": "Using the standard identity, the value of tan(A/2) is:",
+          "question": "tan(A/2) equals:",
           "options": [
-            "(1 - cos A)/(sin A)",
-            "sin A/(1 + cos A)",
-            "Both A and B are correct",
-            "Neither is correct"
+            "(1 − cos A)/sin A",
+            "(1 + cos A)/sin A",
+            "sin A/(1 − cos A)",
+            "(1 − cos A)/(1 + sin A)"
           ],
-          "answer": "C"
+          "answer": "A"
         },
         {
           "question": "sin A · sin B =",
@@ -2285,10 +2285,10 @@
         {
           "question": "tan(A/2) in terms of sin A and cos A is:",
           "options": [
-            "sin A/(1 + cos A)",
-            "(1 - cos A)/sin A",
-            "tan A/2",
-            "All of the above"
+            "sin A/(1 − cos A)",
+            "(1 + cos A)/sin A",
+            "cos A/(1 + sin A)",
+            "sin A/(1 + cos A)"
           ],
           "answer": "D"
         },
@@ -2431,10 +2431,10 @@
         {
           "question": "The general solution of cos x = 0 is:",
           "options": [
-            "x = π/2 + nπ, n ∈ ℤ",
+            "x = nπ, n ∈ ℤ",
+            "x = 2nπ, n ∈ ℤ",
             "x = π/2 + 2nπ, n ∈ ℤ",
-            "x = (2n+1)π/2, n ∈ ℤ",
-            "Both A and C"
+            "x = (2n + 1)π/2, n ∈ ℤ"
           ],
           "answer": "D"
         },
@@ -4294,9 +4294,9 @@
           "question": "The relationship nCr + nC(r+1) = (n+1)C(r+1) is:",
           "options": [
             "Always false",
-            "Always true",
-            "Pascal's identity",
-            "Both B and C"
+            "True only for even n",
+            "Fermat's little theorem",
+            "Pascal's identity, true for all valid n and r"
           ],
           "answer": "D"
         },
@@ -4755,10 +4755,10 @@
         {
           "question": "The greatest coefficient in the expansion of (1 + x)¹⁰ is:",
           "options": [
-            "⁰C₅",
-            "¹⁰C₅",
+            "¹⁰C₄",
             "¹⁰C₆",
-            "Both B and C"
+            "¹⁰C₁₀",
+            "¹⁰C₅"
           ],
           "answer": "D"
         },
@@ -5147,10 +5147,10 @@
         {
           "question": "The sum of first n terms of an AP is:",
           "options": [
-            "n/2 [2a + (n-1)d]",
-            "n [a + (n-1)d]",
-            "n/2 [a + l]",
-            "Both A and C"
+            "n [a + (n − 1)d]",
+            "n/2 [a + (n − 1)d]",
+            "n/2 [2a + nd]",
+            "n/2 [2a + (n − 1)d]"
           ],
           "answer": "D"
         },
@@ -5975,10 +5975,10 @@
         {
           "question": "The equation of the line with x-intercept 3 and y-intercept 4 is:",
           "options": [
-            "4x + 3y = 12",
             "3x + 4y = 12",
-            "x/3 + y/4 = 1",
-            "Both A and C"
+            "x/4 + y/3 = 1",
+            "4x + 3y = 7",
+            "4x + 3y = 12"
           ],
           "answer": "D"
         },
@@ -6527,10 +6527,10 @@
         {
           "question": "The equation x² + y² = 0 represents:",
           "options": [
-            "A circle of radius 0",
-            "A point at origin",
-            "No real points",
-            "Both A and B"
+            "A circle of radius 1",
+            "No points at all",
+            "The x-axis",
+            "Only the origin (a point circle)"
           ],
           "answer": "D"
         },
@@ -6567,10 +6567,10 @@
         {
           "question": "The equation of the circle with centre (-1, -2) and radius √5 is:",
           "options": [
-            "(x + 1)² + (y + 2)² = 5",
-            "x² + y² + 2x + 4y = 0",
             "x² + y² + 2x + 4y + 2 = 0",
-            "Both A and C"
+            "x² + y² − 2x − 4y = 0",
+            "x² + y² + 2x + 4y − 5 = 0",
+            "x² + y² + 2x + 4y = 0"
           ],
           "answer": "D"
         },
@@ -6617,10 +6617,10 @@
         {
           "question": "The equation of the circle passing through origin with centre (a, b) is:",
           "options": [
-            "x² + y² - 2ax - 2by = 0",
             "x² + y² + 2ax + 2by = 0",
-            "(x - a)² + (y - b)² = a² + b²",
-            "Both A and C"
+            "x² + y² = a² + b²",
+            "x² + y² − ax − by = 0",
+            "x² + y² − 2ax − 2by = 0"
           ],
           "answer": "D"
         },
@@ -6635,12 +6635,12 @@
           "answer": "D"
         },
         {
-          "question": "The equations of circles with centre on x-axis and passing through origin:",
+          "question": "The circle with centre (a, 0) passing through the origin is:",
           "options": [
-            "x² + y² - 2ax = 0",
             "x² + y² + 2ax = 0",
-            "(x - a)² + y² = a²",
-            "All of the above"
+            "x² + y² = a²",
+            "x² + y² − 2ay = 0",
+            "x² + y² − 2ax = 0"
           ],
           "answer": "D"
         },
@@ -13486,12 +13486,12 @@
         {
           "question": "If R = {(x, y) : y = |x|} on ℝ, then R is:",
           "options": [
+            "Transitive only",
             "Reflexive",
             "Symmetric",
-            "Transitive",
-            "None of these"
+            "An equivalence relation"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "Let R on positive integers be defined by aRb if a² ≡ b² (mod 5). R is an equivalence relation dividing the set into how many equivalence classes?",
@@ -13517,11 +13517,11 @@
           "question": "If R is reflexive and transitive but not symmetric, it could be defined as:",
           "options": [
             "aRb iff a ≤ b on ℝ",
-            "aRb iff a and b have same parity",
-            "aRb iff a divides b on ℕ",
-            "All of the above"
+            "aRb iff a and b have the same parity",
+            "aRb iff a < b on ℝ",
+            "aRb iff a ≠ b on ℝ"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "How many equivalence relations can be defined on a set with 2 elements?",
@@ -13782,10 +13782,10 @@
         {
           "question": "Which of the following functions is one-one on its domain?",
           "options": [
-            "f(x) = sin(x) on [0, 2π]",
-            "f(x) = cos(x) on [0, π]",
-            "f(x) = tan(x) on [0, π/2)",
-            "All of the above"
+            "f(x) = sin x on [0, 2π]",
+            "f(x) = x² on ℝ",
+            "f(x) = |x| on ℝ",
+            "f(x) = cos x on [0, π]"
           ],
           "answer": "D"
         },
@@ -13805,7 +13805,7 @@
             "One-one",
             "Onto",
             "Bijective",
-            "None of these"
+            "Neither one-one nor onto"
           ],
           "answer": "D"
         },
@@ -15018,10 +15018,10 @@
         {
           "question": "For compatible matrices, (kA)B = k(AB) = A(kB) shows that scalar multiplication:",
           "options": [
-            "Commutes with matrix multiplication",
-            "Is distributive",
-            "Is associative with matrix multiplication",
-            "All of the above"
+            "Matrix multiplication is commutative",
+            "AB = BA for all A and B",
+            "Scalar multiplication is not defined for matrices",
+            "Scalars can be moved freely through a matrix product"
           ],
           "answer": "D"
         },
@@ -15146,14 +15146,14 @@
           "answer": "A"
         },
         {
-          "question": "For a diagonal matrix D, DᵏD = D^(k+1) because diagonal matrices:",
+          "question": "For a diagonal matrix D, DᵏD = D^(k+1) because:",
           "options": [
-            "Commute with each other",
-            "Are idempotent",
-            "Are symmetric",
-            "All of the above"
+            "Diagonal matrices are idempotent",
+            "Diagonal matrices are always zero",
+            "Matrix multiplication is associative, so Dᵏ·D = D^(k+1)",
+            "Matrix multiplication is commutative for all matrices"
           ],
-          "answer": "A"
+          "answer": "C"
         },
         {
           "question": "The trace function satisfies tr(AB) = tr(BA) because:",
@@ -15333,12 +15333,12 @@
           "answer": "B"
         },
         {
-          "question": "The rank of a matrix equals:",
+          "question": "The rank of a matrix equals the number of:",
           "options": [
-            "Number of non-zero rows in REF",
-            "Number of pivot positions",
-            "Dimension of row space",
-            "All of the above"
+            "Rows of the matrix",
+            "Zero rows in its row echelon form",
+            "Columns of the matrix",
+            "Non-zero rows in its row echelon form"
           ],
           "answer": "D"
         },
@@ -16223,10 +16223,10 @@
         {
           "question": "A function f is continuous at x = a if:",
           "options": [
-            "f(a) is defined",
-            "lim(x→a) f(x) exists",
-            "lim(x→a) f(x) = f(a)",
-            "All of the above"
+            "f(a) is defined (this alone is enough)",
+            "The left-hand limit exists (this alone is enough)",
+            "f′(a) = 0",
+            "lim(x→a) f(x) exists and equals f(a)"
           ],
           "answer": "D"
         },
@@ -20851,10 +20851,10 @@
         {
           "question": "Vector (cross) product a × b has direction given by:",
           "options": [
-            "Right-hand rule",
-            "Perpendicular to both a and b",
-            "Magnitude |a||b|sin(θ)",
-            "All above"
+            "Along a",
+            "Along a + b",
+            "In the plane of a and b",
+            "Perpendicular to both a and b, by the right-hand rule"
           ],
           "answer": "D"
         },

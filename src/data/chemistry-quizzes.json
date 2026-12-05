@@ -6787,10 +6787,10 @@
           "id": "c11-w25-q11",
           "question": "IUPAC name of CH₃COCH₃:",
           "options": [
-            "Propan-2-one",
-            "Propanone",
-            "Acetone (common)",
-            "Both A and C"
+            "Propan-1-one",
+            "Propanal",
+            "Ethanone",
+            "Propan-2-one"
           ],
           "answer": "D"
         },
@@ -14654,12 +14654,12 @@
           "answer": "C"
         },
         {
-          "question": "The Miller indices (100) represent:",
+          "question": "The Miller indices (100) represent a plane that cuts the x-axis at 1 unit and is:",
           "options": [
-            "Plane perpendicular to x-axis",
-            "Plane parallel to y and z axes",
-            "Plane cutting x-axis at 1 unit",
-            "All of the above"
+            "Parallel to the x-axis",
+            "Perpendicular to the y-axis",
+            "Parallel to the xy-plane",
+            "Parallel to the y- and z-axes"
           ],
           "answer": "D"
         },
@@ -15312,14 +15312,14 @@
       "topic": "Solutions - Colligative Properties (RLVP, Elevation, Depression, Osmotic Pressure)",
       "questions": [
         {
-          "question": "Relative lowering of vapor pressure is:",
+          "question": "Relative lowering of vapour pressure (ΔP/P₀) equals:",
           "options": [
-            "ΔP/P₀ = χₛ",
-            "ΔP = P₀ × χₛ",
-            "Both A and B",
-            "ΔP/P = χₛ"
+            "Mole fraction of the solvent",
+            "Molality of the solution",
+            "Molarity of the solution",
+            "Mole fraction of the solute"
           ],
-          "answer": "C"
+          "answer": "D"
         },
         {
           "question": "Raoult's law applies to:",
@@ -15824,12 +15824,12 @@
       "topic": "Electrochemistry - Electrochemical Cells, EMF",
       "questions": [
         {
-          "question": "An electrochemical cell converts:",
+          "question": "A galvanic (voltaic) cell converts:",
           "options": [
-            "Chemical energy to electrical energy",
             "Electrical energy to chemical energy",
-            "Both A and B depending on type",
-            "Heat energy to electrical energy"
+            "Heat energy to electrical energy",
+            "Chemical energy to electrical energy",
+            "Light energy to chemical energy"
           ],
           "answer": "C"
         },
@@ -15978,7 +15978,7 @@
           "options": [
             "Cell potential",
             "Standard cell potential",
-            "Both A and B",
+            "Ionisation potential",
             "Electrode potential"
           ],
           "answer": "A"
@@ -15986,10 +15986,10 @@
         {
           "question": "When E° is expressed at standard conditions (298 K, 1 M, 1 atm), it is called:",
           "options": [
-            "Standard EMF",
-            "Standard cell potential",
-            "Both A and B",
-            "Maximum EMF"
+            "Maximum EMF",
+            "Electrode potential",
+            "Standard cell potential (E°cell)",
+            "Ionisation potential"
           ],
           "answer": "C"
         },
@@ -16026,10 +16026,10 @@
         {
           "question": "The relationship between cell potential and concentration (Nernst equation) is:",
           "options": [
-            "E = E° − (RT/nF) ln Q",
             "E = E° + (RT/nF) ln Q",
-            "E = E° − (0.059/n) log Q",
-            "Both A and C"
+            "E = E° − (nF/RT) ln Q",
+            "E = E° × (RT/nF) ln Q",
+            "E = E° − (RT/nF) ln Q"
           ],
           "answer": "D"
         },
@@ -16103,9 +16103,9 @@
           "question": "Conductance (G) is measured in:",
           "options": [
             "Ohm",
-            "Siemen",
-            "Mho",
-            "Both B and C"
+            "Ohm metre",
+            "Siemens per metre",
+            "Siemens (S)"
           ],
           "answer": "D"
         },
@@ -16250,12 +16250,12 @@
           "answer": "D"
         },
         {
-          "question": "The conductivity of water is due to:",
+          "question": "The small electrical conductivity of pure water is due to:",
           "options": [
-            "H⁺ and OH⁻ ions",
-            "Dissociation of water",
-            "Presence of salts",
-            "Both A and B"
+            "Dissolved salts",
+            "Free electrons",
+            "Neutral water molecules moving",
+            "H⁺ and OH⁻ ions from its self-ionisation"
           ],
           "answer": "D"
         },
@@ -16498,10 +16498,10 @@
         {
           "question": "Cathodic protection is a method where:",
           "options": [
-            "More reactive metal is used as anode",
-            "Less reactive metal is used as anode",
-            "Current is applied from outside",
-            "Both A and C"
+            "A less reactive metal is connected as the anode",
+            "The metal is coated with paint",
+            "The metal is made the anode of an external cell",
+            "A more reactive metal is connected as a sacrificial anode"
           ],
           "answer": "D"
         },
@@ -16774,12 +16774,12 @@
         {
           "question": "The rate constant is independent of:",
           "options": [
+            "Concentration of reactants",
             "Temperature",
             "Presence of catalyst",
-            "Concentration of reactants",
-            "Both B and C"
+            "Activation energy"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "A catalyst increases the rate of reaction by:",
@@ -16980,10 +16980,10 @@
         {
           "question": "The instantaneous rate is obtained from:",
           "options": [
-            "Average of rates",
-            "Slope of concentration vs time curve",
-            "Derivative d[A]/dt at time t",
-            "Both B and C"
+            "The average of the rates over the reaction",
+            "The total change in concentration divided by total time",
+            "The initial concentration divided by time",
+            "The slope of the tangent to the concentration–time curve at time t"
           ],
           "answer": "D"
         },
@@ -16998,12 +16998,12 @@
           "answer": "B"
         },
         {
-          "question": "The fractional order reaction occurs when:",
+          "question": "A reaction is said to have fractional order when:",
           "options": [
-            "Order = stoichiometric coefficient",
-            "Order ≠ stoichiometric coefficient",
-            "Order is not an integer",
-            "Both B and C"
+            "The order equals the stoichiometric coefficient",
+            "The reaction is elementary",
+            "The rate is independent of concentration",
+            "The experimentally determined order is not a whole number"
           ],
           "answer": "D"
         },
@@ -17106,10 +17106,10 @@
         {
           "question": "The Arrhenius equation is:",
           "options": [
-            "k = A e^(−Ea/RT)",
-            "k = Ae^(Ea/RT)",
-            "Ln k = Ln A − Ea/RT",
-            "Both A and C"
+            "k = A e^(Ea/RT)",
+            "k = A e^(−RT/Ea)",
+            "k = Ea e^(−A/RT)",
+            "k = A e^(−Ea/RT)"
           ],
           "answer": "D"
         },
@@ -17244,12 +17244,12 @@
           "answer": "A"
         },
         {
-          "question": "For first-order reaction, after time t = 3τ, the fraction remaining is:",
+          "question": "For a first-order reaction, after time t = 3τ (τ = mean life), the fraction remaining is:",
           "options": [
             "1/3",
-            "e^(-3)",
-            "1/e³",
-            "Both B and C"
+            "1/8",
+            "1/9",
+            "e^(−3)"
           ],
           "answer": "D"
         },
@@ -17592,12 +17592,12 @@
         {
           "question": "Activated charcoal is used for adsorption because:",
           "options": [
-            "Large surface area",
-            "Porous structure",
-            "Both A and B",
-            "High molecular weight"
+            "Its high molecular weight",
+            "Its high density",
+            "Its electrical conductivity",
+            "Its large surface area due to its porous structure"
           ],
-          "answer": "C"
+          "answer": "D"
         },
         {
           "question": "The rate of adsorption is highest at:",
@@ -17808,12 +17808,12 @@
         {
           "question": "Hardy-Schulze rule states that coagulation depends on:",
           "options": [
-            "Charge of coagulating ion",
-            "Valency of coagulating ion",
-            "Concentration of electrolyte",
-            "Both B and C"
+            "Size of the colloidal particles",
+            "Colour of the sol",
+            "Valency of the oppositely charged coagulating ion",
+            "Temperature only"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "An emulsion is stable due to:",
@@ -17846,12 +17846,12 @@
           "answer": "B"
         },
         {
-          "question": "Emulsifying agents are:",
+          "question": "Which of these is commonly used as an emulsifying agent?",
           "options": [
-            "Surfactants",
-            "Polymers",
-            "Both A and B",
-            "Electrolytes"
+            "Sodium chloride",
+            "Sand",
+            "Soap",
+            "Distilled water"
           ],
           "answer": "C"
         },
@@ -17914,12 +17914,12 @@
         {
           "question": "Concentration of ore refers to:",
           "options": [
-            "Increasing metal content",
-            "Removing gangue",
-            "Increasing density",
-            "Both A and B"
+            "Converting the ore to its oxide",
+            "Reducing the oxide to metal",
+            "Removing gangue to increase the metal content",
+            "Purifying the extracted metal"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Gravity separation is used when:",
@@ -17954,10 +17954,10 @@
         {
           "question": "In froth flotation, collector is:",
           "options": [
-            "Oil-soluble compound",
-            "Water-soluble compound",
-            "Surfactant",
-            "Both A and C"
+            "A substance that stabilises the froth (e.g. cresol)",
+            "A substance that dissolves the gangue",
+            "A substance that reduces the ore to metal",
+            "A substance that makes ore particles non-wettable by water (e.g. pine oil, xanthates)"
           ],
           "answer": "D"
         },
@@ -18396,12 +18396,12 @@
         {
           "question": "Oxygen exists as:",
           "options": [
-            "O₂ primarily",
-            "O₃ (ozone)",
-            "Atomic O",
-            "Both A and B"
+            "Only atomic O",
+            "Only O₃",
+            "Mainly O₂, and also as O₃ (ozone)",
+            "O₄ molecules"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Ozone (O₃) is prepared by:",
@@ -18587,9 +18587,9 @@
           "question": "Permanent hardness can be removed by:",
           "options": [
             "Boiling",
-            "Adding Na₂CO₃",
-            "Zeolite softening",
-            "Both B and C"
+            "Clark's method (adding lime)",
+            "Filtration",
+            "Ion exchange using zeolite (permutit)"
           ],
           "answer": "D"
         },
@@ -19650,12 +19650,12 @@
         {
           "question": "Dichromate is formed from chromate by:",
           "options": [
+            "Adding alkali",
             "Heating",
             "Adding acid",
-            "Increasing concentration",
-            "Both B and C"
+            "Adding water"
           ],
-          "answer": "D"
+          "answer": "C"
         }
       ]
     },
@@ -19756,10 +19756,10 @@
         {
           "question": "The cause of lanthanide contraction is:",
           "options": [
-            "Poor shielding of f-orbitals",
-            "Increasing nuclear charge",
-            "Electron-electron repulsion",
-            "Both A and B"
+            "Increase in the number of shells",
+            "Electron–electron repulsion",
+            "Decrease in nuclear charge",
+            "Imperfect shielding by 4f electrons as nuclear charge increases"
           ],
           "answer": "D"
         },
@@ -20040,12 +20040,12 @@
           "answer": "D"
         },
         {
-          "question": "Oxidation state is determined by:",
+          "question": "The oxidation state of the central metal in a complex is found from:",
           "options": [
-            "Ligand charges",
-            "Metal charge",
-            "Overall charge",
-            "Both A and B"
+            "The number of ligands only",
+            "The colour of the complex",
+            "The coordination number only",
+            "The overall charge of the complex and the charges of the ligands"
           ],
           "answer": "D"
         },
@@ -20082,10 +20082,10 @@
         {
           "question": "In [Cu(NH₃)₄]²⁺, the IUPAC name is:",
           "options": [
-            "Tetraamminecopper(II)",
-            "Tetraamminecupric",
-            "Tetraammine copper(2+)",
-            "Both A and B"
+            "Tetraamminecopper(II) ion",
+            "Tetraamminecuprate(II) ion",
+            "Tetraamminecopper(IV) ion",
+            "Copper tetraammine(II) ion"
           ],
           "answer": "A"
         },
@@ -20236,12 +20236,12 @@
           "answer": "C"
         },
         {
-          "question": "Geometric isomerism (cis-trans) occurs in:",
+          "question": "Geometrical (cis–trans) isomerism is NOT shown by:",
           "options": [
-            "Tetrahedral complexes",
-            "Square planar complexes",
-            "Octahedral complexes",
-            "Both B and C"
+            "Square planar complexes of type MA₂B₂",
+            "Octahedral complexes of type MA₄B₂",
+            "Octahedral complexes of type MA₃B₃",
+            "Tetrahedral complexes"
           ],
           "answer": "D"
         },
@@ -20311,7 +20311,7 @@
             "sp³",
             "sp³d²",
             "d²sp³",
-            "Both B and C"
+            "dsp²"
           ],
           "answer": "C"
         },
@@ -20341,7 +20341,7 @@
             "t₂g and eg",
             "t₁g and eg",
             "t₂ and e",
-            "Both A and C"
+            "Three sets: t₂g, eg and a₁g"
           ],
           "answer": "A"
         },
@@ -20537,7 +20537,7 @@
             "Fe²⁺",
             "Fe³⁺",
             "SCN⁻",
-            "Both A and C"
+            "Cu²⁺"
           ],
           "answer": "B"
         },
@@ -20614,12 +20614,12 @@
         {
           "question": "Chelate complexes are more stable due to:",
           "options": [
-            "Chelate effect",
-            "Entropy",
-            "Enthalpy",
-            "Both A and B"
+            "A decrease in entropy",
+            "The chelate effect (mainly an increase in entropy)",
+            "Weaker metal–ligand bonds",
+            "A larger size of the metal ion"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Coordination compounds catalyze reactions by:",
@@ -20830,12 +20830,12 @@
         {
           "question": "C-X bond strength decreases as:",
           "options": [
-            "Atomic number of X increases",
-            "Electronegativity increases",
-            "X becomes more reactive",
-            "Both A and C"
+            "The size of the halogen atom increases (F → I)",
+            "The electronegativity of X increases",
+            "The size of the halogen atom decreases",
+            "The alkyl group becomes smaller"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "Alkyl halides are classified as:",
@@ -20930,10 +20930,10 @@
         {
           "question": "Aryl halides are less reactive towards nucleophilic substitution because:",
           "options": [
-            "C-X bond is stronger",
             "X is ortho/para directing",
-            "Aromatic ring is stable",
-            "Both A and C"
+            "The C–X bond is weaker than in alkyl halides",
+            "Aryl halides are ionic compounds",
+            "The C–X bond has partial double-bond character due to resonance"
           ],
           "answer": "D"
         }
@@ -20989,7 +20989,7 @@
             "Retention of configuration",
             "Inversion of configuration",
             "Racemization",
-            "Both A and B"
+            "Formation of a carbocation"
           ],
           "answer": "B"
         },
@@ -21501,7 +21501,7 @@
             "Ethyl alcohol",
             "Ethanol",
             "1-ethanol",
-            "Both A and B"
+            "Methanol"
           ],
           "answer": "B"
         },
@@ -21510,8 +21510,8 @@
           "options": [
             "Isopropyl alcohol",
             "Propan-2-ol",
-            "2-propanol",
-            "Both B and C"
+            "Propan-1-ol",
+            "Propanal"
           ],
           "answer": "B"
         },
@@ -21590,8 +21590,8 @@
           "options": [
             "Methyl ethyl ether",
             "Methoxyethane",
-            "1-methoxyethane",
-            "Both B and C"
+            "Ethoxyethane",
+            "Dimethyl ether"
           ],
           "answer": "B"
         },
@@ -21641,7 +21641,7 @@
             "No H attached to O",
             "O is not electronegative",
             "O is saturated",
-            "Both A and C"
+            "O has no lone pairs"
           ],
           "answer": "A"
         },
@@ -21942,12 +21942,12 @@
           "answer": "B"
         },
         {
-          "question": "Kolbe's reaction gives:",
+          "question": "Kolbe's reaction (phenoxide + CO₂, then acid) gives:",
           "options": [
-            "Aromatic acid",
-            "Phenolic acid",
-            "Carboxylic acid",
-            "Both A and B"
+            "Salicylic acid (2-hydroxybenzoic acid)",
+            "Benzoic acid",
+            "Acetic acid",
+            "Phenyl acetate"
           ],
           "answer": "A"
         },
@@ -22180,10 +22180,10 @@
         {
           "question": "Crown ethers are:",
           "options": [
-            "Natural ethers",
-            "Synthetic ethers",
-            "Cyclic polyethers",
-            "Both B and C"
+            "Natural open-chain ethers",
+            "Cyclic alcohols",
+            "Aromatic ketones",
+            "Synthetic cyclic polyethers"
           ],
           "answer": "D"
         },
@@ -22249,7 +22249,7 @@
             "Acetaldehyde",
             "Ethanal",
             "Aldehyde",
-            "Both A and B"
+            "Methanal"
           ],
           "answer": "B"
         },
@@ -22259,7 +22259,7 @@
             "Acetone",
             "Propanone",
             "Methylcarbonyl methane",
-            "Both A and B"
+            "Propanal"
           ],
           "answer": "B"
         },
@@ -22269,7 +22269,7 @@
             "Propanal",
             "Propionaldehyde",
             "1-propanol",
-            "Both A and B"
+            "Propan-1-one"
           ],
           "answer": "A"
         },
@@ -22277,9 +22277,9 @@
           "question": "The IUPAC name of CH₃COCH₂CH₃ is:",
           "options": [
             "Methyl ethyl ketone",
-            "Butanone",
+            "Butanal",
             "2-butanone",
-            "Both B and C"
+            "Butan-2-ol"
           ],
           "answer": "C"
         },
@@ -22397,11 +22397,11 @@
           "question": "Hydroformylation uses:",
           "options": [
             "HCN",
-            "CO + H₂",
-            "H₂ + catalyst",
-            "Both B and C"
+            "H₂ alone",
+            "CO₂ + H₂O",
+            "CO + H₂ with a catalyst"
           ],
-          "answer": "B"
+          "answer": "D"
         },
         {
           "question": "Oxidation of aromatic hydrocarbons gives:",
@@ -22446,10 +22446,10 @@
         {
           "question": "Aldehydes are more reactive than ketones because:",
           "options": [
-            "Less steric hindrance",
-            "Higher carbonyl strain",
-            "Greater polarity",
-            "Both A and B"
+            "Less steric hindrance and fewer electron-donating alkyl groups",
+            "Higher molecular mass",
+            "A stronger C=O bond",
+            "Absence of a carbonyl group"
           ],
           "answer": "A"
         },
@@ -22459,7 +22459,7 @@
             "Oxidation",
             "Aldol condensation",
             "Oxidative cleavage",
-            "Both B and C"
+            "Cannizzaro reaction"
           ],
           "answer": "B"
         },
@@ -22573,9 +22573,9 @@
           "question": "Acetals are stable in:",
           "options": [
             "Acidic medium",
-            "Basic medium",
-            "Neutral medium",
-            "Both A and C"
+            "Dilute aqueous acid",
+            "Strongly acidic aqueous medium",
+            "Basic medium"
           ],
           "answer": "D"
         },
@@ -22600,12 +22600,12 @@
           "answer": "D"
         },
         {
-          "question": "Aldol condensation requires:",
+          "question": "Aldol condensation of ethanal is usually carried out using:",
           "options": [
-            "Acid catalyst",
-            "Base catalyst",
-            "Heat",
-            "Both B and C"
+            "Zn-Hg/HCl",
+            "LiAlH₄",
+            "KMnO₄",
+            "Dilute NaOH"
           ],
           "answer": "D"
         },
@@ -22761,7 +22761,7 @@
             "Formic acid",
             "Methanoic acid",
             "Formaldehyde acid",
-            "Both A and B"
+            "Ethanoic acid"
           ],
           "answer": "B"
         },
@@ -22798,22 +22798,22 @@
         {
           "question": "Hydrolysis of esters in basic medium gives:",
           "options": [
-            "Carboxylic acid",
-            "Carboxylate salt",
-            "Alcohol",
-            "Both B and C"
+            "A carboxylic acid and an alcohol",
+            "An aldehyde and an alcohol",
+            "A carboxylate salt and an alcohol",
+            "Two alcohols"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Hydrolysis of esters in acidic medium gives:",
           "options": [
-            "Carboxylic acid",
-            "Carboxylate salt",
-            "Alcohol",
-            "Both A and C"
+            "A carboxylate salt and an alcohol",
+            "An aldehyde and a ketone",
+            "A carboxylic acid and an alcohol",
+            "An ether and water"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Carboxylic acids are:",
@@ -22848,10 +22848,10 @@
         {
           "question": "The carboxylate anion (RCOO⁻) is stabilized by:",
           "options": [
-            "Resonance",
-            "Inductive effect",
             "Hydrogen bonding",
-            "Both A and B"
+            "+I effect of the alkyl group",
+            "Hyperconjugation alone",
+            "Resonance (two equivalent C–O bonds)"
           ],
           "answer": "D"
         },
@@ -22981,7 +22981,7 @@
             "Dimers",
             "Trimers",
             "Polymers",
-            "Both A and B"
+            "Monomers only"
           ],
           "answer": "A"
         }
@@ -23037,7 +23037,7 @@
             "Ethylamine",
             "Ethanamine",
             "1-amine",
-            "Both A and B"
+            "Methanamine"
           ],
           "answer": "B"
         },
@@ -23164,12 +23164,12 @@
         {
           "question": "Aniline is less basic because:",
           "options": [
-            "Resonance delocalization of lone pair",
-            "Electron withdrawal",
-            "Aromatic ring",
-            "Both A and C"
+            "Aniline has no lone pair on N",
+            "The +I effect of the phenyl ring",
+            "The lone pair on N is delocalised into the benzene ring",
+            "Aniline is a gas"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Amines undergo acylation to form:",
@@ -23268,14 +23268,14 @@
           "answer": "B"
         },
         {
-          "question": "Diazonium salts are:",
+          "question": "Arenediazonium salts are:",
           "options": [
-            "Stable",
-            "Unstable and decompose",
-            "Very reactive",
-            "Both B and C"
+            "Stable at high temperature",
+            "Unreactive",
+            "Unstable at room temperature and very reactive",
+            "Insoluble in water"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Diazonium salts undergo substitution to form:",
@@ -23410,12 +23410,12 @@
         {
           "question": "Phenols from diazonium are obtained by:",
           "options": [
-            "Heating diazonium salt",
-            "With water",
-            "With dilute acid",
-            "Both B and C"
+            "Treating with CuCl/HCl",
+            "Treating with KI",
+            "Warming the diazonium salt solution with water (dilute acid)",
+            "Treating with HBF₄"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Diazonium salts are used in:",
@@ -23453,7 +23453,7 @@
             "Sandmeyer reaction",
             "SN1 directly",
             "Diazonium substitution",
-            "Both B and C"
+            "Electrophilic halogenation of benzene"
           ],
           "answer": "B"
         },
@@ -23470,12 +23470,12 @@
         {
           "question": "The color of azo compound is because of:",
           "options": [
-            "N=N double bond",
-            "Extended conjugation",
-            "Aromatic substitution",
-            "Both A and B"
+            "Presence of a metal ion",
+            "Extended conjugation involving the –N=N– group",
+            "Presence of a halogen",
+            "Hydrogen bonding"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Diazonium salts explode when:",
@@ -23488,14 +23488,14 @@
           "answer": "D"
         },
         {
-          "question": "Diazonium salts are stored in:",
+          "question": "Benzenediazonium chloride is generally used:",
           "options": [
-            "Solution form",
-            "Solid state",
-            "Organic solvent",
-            "Both A and C"
+            "As a dry solid",
+            "After storing for weeks",
+            "Immediately, in cold aqueous solution",
+            "Dissolved in hot water"
           ],
-          "answer": "A"
+          "answer": "C"
         }
       ]
     },
@@ -23516,12 +23516,12 @@
         {
           "question": "General formula of carbohydrates is:",
           "options": [
-            "CnH2nOn",
-            "Cn(H2O)m",
-            "CnHmOp",
-            "Both A and B"
+            "CₙH₂ₙ₊₂",
+            "Cₓ(H₂O)ᵧ",
+            "CₙH₂ₙ₋₂",
+            "CₙH₂ₙO₂ₙ"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Monosaccharides are:",
@@ -24066,14 +24066,14 @@
           "answer": "A"
         },
         {
-          "question": "Which of the following best describes what RNA bases are?",
+          "question": "The four bases found in RNA are:",
           "options": [
-            "A, G, C, T",
-            "A, G, C, U",
-            "A, U, G, C",
-            "Both B and C"
+            "A, G, C and T",
+            "A, G, C and U",
+            "A, T, C and U",
+            "G, C, T and U"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "DNA structure is:",
@@ -24362,24 +24362,24 @@
           "answer": "D"
         },
         {
-          "question": "Which of the following best describes what pet is?",
+          "question": "PET (polyethylene terephthalate, terylene) is a:",
           "options": [
-            "Polyethylene terephthalate",
+            "Condensation polymer (polyester)",
             "Addition polymer",
-            "Condensation polymer",
-            "Both B and C"
+            "Natural polymer",
+            "Polyamide"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
-          "question": "Which of the following best describes nylon as a type of:",
+          "question": "Nylon is a:",
           "options": [
-            "Polyamide",
             "Addition polymer",
-            "Condensation polymer",
-            "Both A and C"
+            "Condensation polymer (polyamide)",
+            "Polyester",
+            "Natural polymer"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Free radical polymerization is used for:",
@@ -24640,22 +24640,22 @@
         {
           "question": "MSG (monosodium glutamate) is a:",
           "options": [
-            "Food enhancer",
-            "Flavor agent",
-            "Sweetener",
-            "Both A and B"
+            "Flavour enhancer",
+            "Artificial sweetener",
+            "Antioxidant",
+            "Preservative"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "Soap is made from:",
           "options": [
-            "Fats and oils + alkali",
             "Detergent + water",
-            "Surfactant + base",
-            "Both A and C"
+            "Fats or oils heated with NaOH (saponification)",
+            "Petroleum + sulfuric acid",
+            "Glycerol + water"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Which of the following best describes what soaps are?",
@@ -25050,12 +25050,12 @@
           "answer": "C"
         },
         {
-          "question": "In galvanic cell, cathode potential is:",
+          "question": "In a galvanic cell, the reduction potential of the cathode is:",
           "options": [
-            "Positive",
-            "Negative",
-            "Higher than anode",
-            "Both A and C"
+            "Lower than the anode potential",
+            "Always negative",
+            "Always zero",
+            "Higher (more positive) than the anode potential"
           ],
           "answer": "D"
         },
@@ -25090,14 +25090,14 @@
           "answer": "A"
         },
         {
-          "question": "Conductivity increases with:",
+          "question": "The conductivity of an electrolytic solution increases with:",
           "options": [
             "Dilution",
-            "Temperature",
             "Pressure",
-            "Both B and C"
+            "Viscosity of the solvent",
+            "Temperature"
           ],
-          "answer": "B"
+          "answer": "D"
         },
         {
           "question": "For second-order reaction, plot of 1/[A] vs t gives:",
@@ -25150,12 +25150,12 @@
           "answer": "B"
         },
         {
-          "question": "Plot of ln k vs 1/T has slope = −Ea/R when R =:",
+          "question": "In the plot of ln k vs 1/T (slope = −Ea/R), to get Ea in J/mol we use R =",
           "options": [
-            "Gas constant",
-            "8.314 J/mol·K",
-            "0.0821 L·atm/mol·K",
-            "Both A and B"
+            "0.0821 J mol⁻¹ K⁻¹",
+            "1.987 J mol⁻¹ K⁻¹",
+            "8.314 L atm mol⁻¹ K⁻¹",
+            "8.314 J mol⁻¹ K⁻¹"
           ],
           "answer": "D"
         },
@@ -25204,7 +25204,7 @@
           "options": [
             "RX concentration",
             "Base concentration",
-            "Both B and C",
+            "Nature of the leaving group",
             "Temperature"
           ],
           "answer": "B"
@@ -25275,7 +25275,7 @@
             "Mechanism",
             "Experiment",
             "Stoichiometry",
-            "Both B and C"
+            "Initial-rate measurements"
           ],
           "answer": "C"
         },
@@ -25682,12 +25682,12 @@
           "answer": "B"
         },
         {
-          "question": "Reactivity of halogens: F₂ > Cl₂ > Br₂ > I₂ is because:",
+          "question": "The reactivity order F₂ > Cl₂ > Br₂ > I₂ is mainly because, down the group:",
           "options": [
-            "Atomic radius",
-            "Electronegativity",
-            "Bond strength",
-            "Both B and C"
+            "Atomic radius decreases",
+            "Bond dissociation energy steadily decreases",
+            "Ionisation enthalpy increases",
+            "Electronegativity and oxidising power decrease"
           ],
           "answer": "D"
         },
@@ -25873,7 +25873,7 @@
             "Aldehydes",
             "Carboxylic acids",
             "Ketones",
-            "Both A and B"
+            "Alkenes"
           ],
           "answer": "B"
         },
@@ -25920,12 +25920,12 @@
         {
           "question": "Crystal field theory is based on:",
           "options": [
-            "Ionic interactions",
-            "Covalent bonding",
-            "Electrostatic effects",
-            "Both B and C"
+            "Covalent bonding only",
+            "Metallic bonding",
+            "Hydrogen bonding",
+            "Purely electrostatic interaction between metal ion and ligands"
           ],
-          "answer": "C"
+          "answer": "D"
         },
         {
           "question": "In octahedral field, d-orbitals split as:",
@@ -26279,7 +26279,7 @@
             "No α-H",
             "C-H bond strong",
             "Stable structure",
-            "Both A and B"
+            "No lone pair on O"
           ],
           "answer": "A"
         },
@@ -26340,14 +26340,14 @@
           "answer": "B"
         },
         {
-          "question": "Aldol condensation requires:",
+          "question": "Aldol condensation of ethanal is usually carried out using:",
           "options": [
-            "Acid catalyst",
-            "Base catalyst",
-            "Heat",
-            "Both B and C"
+            "Zn-Hg/HCl",
+            "LiAlH₄",
+            "Dilute NaOH",
+            "KMnO₄"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
           "question": "Aldol condensation produces:",
@@ -26370,22 +26370,22 @@
           "answer": "C"
         },
         {
-          "question": "Phosphorane (Wittig reagent) from:",
+          "question": "A phosphorus ylide (Wittig reagent) is prepared from:",
           "options": [
-            "RX + PPh₃",
-            "RX + P",
-            "R-PPh₃",
-            "Both A and C"
+            "Alkyl halide + red phosphorus",
+            "Alcohol + PCl₅",
+            "Alkene + PH₃",
+            "Alkyl halide + PPh₃, then a strong base"
           ],
           "answer": "D"
         },
         {
           "question": "Haloform reaction with CH₃CO-R gives:",
           "options": [
-            "Haloform + carboxylic acid",
-            "Carboxylic acid",
-            "Haloform",
-            "Both A and C"
+            "Only a carboxylic acid",
+            "Only an aldehyde",
+            "An alkene and HX",
+            "Haloform (CHX₃) and the salt of a carboxylic acid"
           ],
           "answer": "D"
         },
@@ -26400,12 +26400,12 @@
           "answer": "A"
         },
         {
-          "question": "Carboxylic acids show peak at:",
+          "question": "In IR spectra, carboxylic acids show absorption at:",
           "options": [
-            "1650-1700 cm⁻¹",
-            "1700-1725 cm⁻¹",
-            "3200-3600 cm⁻¹",
-            "Both B and C"
+            "Only a sharp 3200–3600 cm⁻¹ band",
+            "Only 1650 cm⁻¹",
+            "2100–2260 cm⁻¹ (C≡C)",
+            "~1700–1725 cm⁻¹ (C=O) and a broad 2500–3300 cm⁻¹ (O–H)"
           ],
           "answer": "D"
         },
@@ -26766,14 +26766,14 @@
           "answer": "C"
         },
         {
-          "question": "Which of the following best describes nylon as a type of:",
+          "question": "Nylon is a:",
           "options": [
             "Addition polymer",
-            "Condensation polymer",
-            "Polyamide",
-            "Both B and C"
+            "Condensation polymer (polyamide)",
+            "Polyester",
+            "Natural polymer"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Polyester is made from:",
@@ -26796,14 +26796,14 @@
           "answer": "A"
         },
         {
-          "question": "In the context of Revision: Thermosets:",
+          "question": "Thermosetting polymers:",
           "options": [
-            "Soften on heating",
-            "Cannot be melted",
-            "Harden permanently",
-            "Both B and C"
+            "Soften on heating and can be remoulded",
+            "Cannot be remelted once set (they harden permanently)",
+            "Are always addition polymers",
+            "Dissolve easily in water"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
           "question": "Plasticizers make polymers:",
@@ -26852,14 +26852,14 @@
           "answer": "C"
         },
         {
-          "question": "Molarity differs from molality by:",
+          "question": "Molarity differs from molality in that:",
           "options": [
-            "Always constant",
-            "Temperature dependent",
-            "Volume dependent",
-            "Both B and C"
+            "Molarity depends on temperature because it uses volume",
+            "Molality depends on temperature",
+            "They are always equal",
+            "Molarity uses the mass of solvent"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "For a galvanic cell to be spontaneous:",
@@ -26942,14 +26942,14 @@
           "answer": "D"
         },
         {
-          "question": "[Fe(CN)₆]⁴⁻ name is:",
+          "question": "The IUPAC name of [Fe(CN)₆]⁴⁻ is:",
           "options": [
-            "Hexacyanoferrate(II)",
-            "Hexacyanoferrate(III)",
-            "Ferrocyanide",
-            "Both A and C"
+            "Hexacyanoferrate(II) ion",
+            "Hexacyanoferrate(III) ion",
+            "Hexacyanoiron(II) ion",
+            "Hexacyanoferrate(IV) ion"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "For the reaction to proceed, SN2 requires:",
@@ -26974,10 +26974,10 @@
         {
           "question": "Grignard reagent is:",
           "options": [
-            "Nucleophile",
-            "Electrophile",
-            "Carbanion source",
-            "Both A and C"
+            "An electrophile",
+            "A free-radical source",
+            "A Lewis acid catalyst only",
+            "A source of nucleophilic carbon (carbanion-like)"
           ],
           "answer": "D"
         },
@@ -27298,14 +27298,14 @@
           "answer": "B"
         },
         {
-          "question": "SN2 mechanism in one step is called:",
+          "question": "The one-step SN2 mechanism is described as:",
           "options": [
+            "Concerted and bimolecular",
             "Unimolecular",
-            "Bimolecular",
-            "Concerted",
-            "Both B and C"
+            "Stepwise via a carbocation",
+            "Free-radical"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
           "question": "E1 shows stereochemistry as:",
@@ -27474,12 +27474,12 @@
           "answer": "C"
         },
         {
-          "question": "Aryl halides show reactivity towards:",
+          "question": "Aryl halides mainly undergo:",
           "options": [
-            "Nucleophiles easily",
-            "Electrophiles easily",
-            "Radicals",
-            "Both B and C"
+            "Easy nucleophilic substitution",
+            "Free-radical addition",
+            "SN1 reactions",
+            "Electrophilic substitution (ortho/para)"
           ],
           "answer": "D"
         },
