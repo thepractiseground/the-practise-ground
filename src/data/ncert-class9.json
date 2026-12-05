@@ -1,0 +1,3776 @@
+{
+  "science": [
+    {
+      "week": 1,
+      "topic": "Exploration: Entering the World of Secondary Science",
+      "intro": "Secondary science asks not only what we know but how we know it. This chapter introduces the habits scientists use: building simple models, using precise words, symbols and standard units, telling laws from theories, testing predictions against evidence, and making quick estimates to check if an answer is sensible.",
+      "keyIdeas": [
+        "A model is a deliberate simplification that keeps only what matters for the question being asked.",
+        "Scientific words, symbols and SI units have fixed meanings so results can be shared and compared.",
+        "A law describes a pattern; a theory explains why the pattern happens; a principle is a broad guiding idea.",
+        "A scientific theory is a well-tested explanation, not a guess, and it can still be revised by new evidence.",
+        "Good predictions are reasoned from evidence; a failed prediction sends scientists back to check assumptions.",
+        "Rough estimates help you spot answers that are impossible before doing exact calculations."
+      ],
+      "questions": [
+        {
+          "question": "To work out how long a stone takes to fall from a low wall, a student ignores air resistance. What is this an example of?",
+          "options": [
+            "Making a careless mistake in the calculation",
+            "Making a simplifying assumption in a model",
+            "Changing the result to match what was expected",
+            "Measuring the stone more precisely"
+          ],
+          "answer": "B",
+          "explanation": "Leaving out small effects on purpose keeps the model simple while still answering the question. It is a choice, not an error."
+        },
+        {
+          "question": "You want to model whether a hit cricket ball will clear the boundary without bouncing. Which detail matters most?",
+          "options": [
+            "The colour of the ball and of the players’ clothing",
+            "The brand name printed on the back of the bat",
+            "The number of spectators sitting in the stadium",
+            "How fast and at what angle the ball leaves the bat"
+          ],
+          "answer": "D",
+          "explanation": "How far the ball travels depends mainly on its launch speed and angle; colour, brand and crowd make no difference."
+        },
+        {
+          "question": "Why do models in science deliberately leave out some details?",
+          "options": [
+            "Because scientists do not know that those details exist",
+            "To keep the problem simple enough to solve while still answering the question asked",
+            "Because every left-out detail is always unimportant in every situation",
+            "So that the results cannot be checked by others"
+          ],
+          "answer": "B",
+          "explanation": "A model keeps only what matters for a given question. A detail ignored in one model may be essential in another."
+        },
+        {
+          "question": "In a chemistry diagram, atoms are drawn as coloured balls joined by sticks. What does this show about models?",
+          "options": [
+            "Models show real things in a simplified form",
+            "Atoms really are tiny coloured balls of plastic",
+            "Bonds between atoms are actual wooden sticks",
+            "Models are drawings with no real use in science"
+          ],
+          "answer": "A",
+          "explanation": "Ball-and-stick pictures are a model: useful for showing structure and bonding, but not what atoms literally look like."
+        },
+        {
+          "question": "In everyday speech we say we ‘worked hard’ reading a book. Why does science give the word ‘work’ a narrow, exact meaning?",
+          "options": [
+            "To make science deliberately harder for beginners",
+            "Because the everyday meaning of every word is wrong",
+            "So everyone understands exactly the same thing by it",
+            "So the word can mean something different in each lab"
+          ],
+          "answer": "C",
+          "explanation": "Precise scientific terms avoid confusion and let people compare results across the world."
+        },
+        {
+          "question": "A shopkeeper in Kolkata and one in Chennai both sell 1 kg of rice. Why can buyers trust that the amounts are the same?",
+          "options": [
+            "Both use an agreed international standard for the kilogram",
+            "Each shopkeeper decides the size of a kilogram",
+            "Rice grains are always the same size everywhere",
+            "The kilogram is defined by the weight of a local stone"
+          ],
+          "answer": "A",
+          "explanation": "Standard units are based on international agreement, which makes trade fair and lets results be compared anywhere."
+        },
+        {
+          "question": "A crew filled an aircraft using a fuel density in pounds per litre while the calculation needed kilograms per litre. What was the main result?",
+          "options": [
+            "The plane carried far more fuel than it needed",
+            "The mistake made no difference because the units are similar",
+            "The fuel turned into a different substance",
+            "The plane carried far less fuel than it needed"
+          ],
+          "answer": "D",
+          "explanation": "One pound is less than half a kilogram, so using pounds where kilograms were needed loaded much too little fuel. Using SI units throughout avoids such errors."
+        },
+        {
+          "question": "The symbol c for the speed of light comes from the Latin word ‘celeritas’. What does this tell us about scientific symbols?",
+          "options": [
+            "Every symbol is the first letter of its English name",
+            "Many symbols come from history and global agreement",
+            "Each textbook chooses its own new set of symbols",
+            "The letter c was picked because light is colourful"
+          ],
+          "answer": "B",
+          "explanation": "Symbols are agreed internationally and often have historical roots, so they need not match English words."
+        },
+        {
+          "question": "Which statement describes a scientific law?",
+          "options": [
+            "It is a guess about nature that has not yet been tested",
+            "It is a rule passed by a government for scientists to follow",
+            "It describes a pattern that is seen again and again in nature",
+            "It explains every event in the universe without any exception"
+          ],
+          "answer": "C",
+          "explanation": "A law sums up a pattern that keeps being observed, such as how objects respond to forces."
+        },
+        {
+          "question": "How is a scientific theory different from a law?",
+          "options": [
+            "A theory is just a guess, while a law is proven",
+            "A theory explains why a pattern happens, using evidence gathered over time",
+            "A theory only describes what happens, without explaining it",
+            "A theory can never be changed once it is published"
+          ],
+          "answer": "B",
+          "explanation": "Laws describe patterns; theories explain them. Both are backed by evidence and both can be refined."
+        },
+        {
+          "question": "A friend says, “Evolution is only a theory, so it is just a guess.” What is wrong with this?",
+          "options": [
+            "In science, a theory is a well-tested explanation",
+            "Nothing; in science a theory and a guess mean the same",
+            "Theories are fully proven and can never be changed",
+            "Theories are opinions that scientists vote on each year"
+          ],
+          "answer": "A",
+          "explanation": "The everyday meaning of ‘theory’ is ‘guess’, but in science it means a well-tested explanation that is still open to improvement."
+        },
+        {
+          "question": "Using the idea of conservation of energy to work out how much energy you need to climb stairs is an example of using a —",
+          "options": [
+            "hypothesis that has never been tested",
+            "unit of measurement",
+            "symbol",
+            "principle"
+          ],
+          "answer": "D",
+          "explanation": "A principle is a broad idea that helps make sense of many situations, like conservation of energy."
+        },
+        {
+          "question": "What makes a scientific prediction different from a guess?",
+          "options": [
+            "It is always correct, whatever happens later",
+            "It is made only after the event has already happened",
+            "It is reasoned from evidence and established ideas",
+            "It depends on how confident the person feels about it"
+          ],
+          "answer": "C",
+          "explanation": "Predictions come from laws, theories and models applied to new conditions. They can still turn out wrong."
+        },
+        {
+          "question": "A carefully made prediction does not match the measurements. What should scientists do next?",
+          "options": [
+            "Re-examine the assumptions, the model and the measurements",
+            "Ignore the measurements and keep the prediction",
+            "Change the measurements so they match",
+            "Stop doing science on that topic"
+          ],
+          "answer": "A",
+          "explanation": "A mismatch is useful: it shows something in the model or the data needs checking, and this drives better understanding."
+        },
+        {
+          "question": "Varsha says it will rain because the clouds look dark. Which question would best make her claim scientifically testable?",
+          "options": [
+            "Do you feel really sure in your heart that it will rain today?",
+            "What was the humidity on recent rainy days, and what is it now?",
+            "Do you like rainy weather more than sunny weather, or less?",
+            "Will it rain this afternoon or not — just answer yes or no?"
+          ],
+          "answer": "B",
+          "explanation": "Testable questions ask for measurable data and past patterns, not feelings or bare yes/no answers."
+        },
+        {
+          "question": "Why are weather forecasts usually reliable for a day or two but much less certain two weeks ahead?",
+          "options": [
+            "Weather instruments always stop working after two days",
+            "Forecasters only ever try to predict short periods",
+            "Weather does not follow any physical laws at all",
+            "Small differences in today’s conditions grow over time"
+          ],
+          "answer": "D",
+          "explanation": "Weather depends on many interacting factors, and small uncertainties multiply as the forecast reaches further into the future."
+        },
+        {
+          "question": "Which statement about scientific theories is correct?",
+          "options": [
+            "Once accepted, it can never be questioned again",
+            "It is rejected whenever people happen to dislike it",
+            "It can be revised if new evidence does not fit it",
+            "An older theory is always completely useless now"
+          ],
+          "answer": "C",
+          "explanation": "Science changes ideas only on evidence. Being open to correction is what makes science reliable."
+        },
+        {
+          "question": "A message claims that food left out during an eclipse becomes harmful. Which is the most scientific response?",
+          "options": [
+            "Ask what change could really happen to food in a shadow",
+            "Believe it, because so many people have shared the message",
+            "Believe it, because eclipses are rare and unusual events",
+            "Reject every claim about eclipses without thinking about it"
+          ],
+          "answer": "A",
+          "explanation": "An eclipse is just a shadow passing. Asking about a real mechanism shows there is no reason for the food to change."
+        },
+        {
+          "question": "A person takes about 15 breaths a minute. Roughly how many breaths is that in one day?",
+          "options": [
+            "About 2,000",
+            "About 20,000",
+            "About 200,000",
+            "About 1,440"
+          ],
+          "answer": "B",
+          "explanation": "15 breaths × 1440 minutes ≈ 21,600, so about 20 thousand breaths a day."
+        },
+        {
+          "question": "A classmate estimates that a family of four needs 50 g of rice for a whole month. What does a quick estimate tell you?",
+          "options": [
+            "The answer is exactly right",
+            "The answer is far too large",
+            "Estimates cannot be used to check answers",
+            "The answer is far too small to be reasonable"
+          ],
+          "answer": "D",
+          "explanation": "Even one meal needs more than 50 g of rice. Rough estimates quickly expose impossible results."
+        },
+        {
+          "question": "A balloon holds about 2 litres and takes about 4 breaths to fill. Roughly how much air is in one breath?",
+          "options": [
+            "About 0.5 litre",
+            "About 8 litres",
+            "About 2 litres",
+            "About 0.05 litre"
+          ],
+          "answer": "A",
+          "explanation": "2 litres ÷ 4 breaths = 0.5 litre per breath."
+        },
+        {
+          "question": "In which situation is an approximate answer good enough?",
+          "options": [
+            "Measuring out the medicine doses for a baby",
+            "Setting the fuel load for a passenger aircraft",
+            "Planning how many buses a school trip needs",
+            "Cutting a gear that must fit inside a watch"
+          ],
+          "answer": "C",
+          "explanation": "A rough count is fine for planning buses, but doses, fuel and precision parts need exact values."
+        },
+        {
+          "question": "Meghnad Saha treated the inside of a star as a hot gas and ignored many complex processes. What did this allow him to do?",
+          "options": [
+            "Count every single atom inside the star",
+            "Travel to the star to check his results",
+            "Link a star’s colour to its temperature",
+            "Prove that stars contain no atoms at all"
+          ],
+          "answer": "C",
+          "explanation": "By focusing only on temperature, pressure and the formation of ions, his simple model explained star colours."
+        },
+        {
+          "question": "Understanding how a face mask filters viruses needs physics, chemistry, biology and mathematics. What does this show?",
+          "options": [
+            "Real problems often need several sciences together",
+            "The branches of science never connect with each other",
+            "Only biology matters when solving health problems",
+            "Mathematics is not really a part of doing science"
+          ],
+          "answer": "A",
+          "explanation": "The divisions between subjects are made by people for convenience; nature does not follow them."
+        },
+        {
+          "question": "Which habit is most useful when starting a new science problem?",
+          "options": [
+            "Find an equation with the right letters and put numbers in at once",
+            "Memorise every formula in the book before reading the question",
+            "Skip estimating, because only exact answers count in science",
+            "Understand the situation and quantities before choosing an equation"
+          ],
+          "answer": "D",
+          "explanation": "Understanding the situation first and checking with an estimate makes equations a guide rather than an obstacle."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "topic": "Cell: The Building Block of Life",
+      "intro": "Every living thing, from a bacterium in a hot spring to a banyan tree, is built from cells. This chapter looks at how we study cells with microscopes, what the cell membrane and cell wall do, how organelles share the work inside a cell, and how cells grow and divide by mitosis and meiosis.",
+      "keyIdeas": [
+        "The cell membrane is selectively permeable; water crosses it by osmosis.",
+        "Plant, fungal and bacterial cells also have a cell wall; in plants it is made of cellulose.",
+        "Prokaryotic cells have a nucleoid and no membrane-bound organelles; eukaryotic cells have a true nucleus.",
+        "Organelles divide the work: ribosomes make proteins, Golgi packages, lysosomes clean up, mitochondria release energy.",
+        "Plastids: chloroplasts make food, chromoplasts give colour, leucoplasts store food.",
+        "Mitosis gives two identical cells; meiosis gives four gametes with half the chromosomes."
+      ],
+      "questions": [
+        {
+          "question": "Under a microscope, a student counts 20 onion peel cells in a straight line across a field of view that is 4 mm wide. What is the approximate size of one cell?",
+          "options": [
+            "20 µm",
+            "200 µm",
+            "2 mm",
+            "80 µm"
+          ],
+          "answer": "B",
+          "explanation": "4 mm = 4000 µm, and 4000 µm ÷ 20 cells = 200 µm per cell."
+        },
+        {
+          "question": "A microscope has a 10X eyepiece and a 40X objective lens. What is its total magnification?",
+          "options": [
+            "50X",
+            "4X",
+            "400X",
+            "30X"
+          ],
+          "answer": "C",
+          "explanation": "Total magnification = eyepiece × objective = 10 × 40 = 400X."
+        },
+        {
+          "question": "A piece of potato kept in a 20 per cent salt solution weighs less after an hour. Why?",
+          "options": [
+            "Water left the potato cells by osmosis",
+            "Salt entered the potato cells and pushed out the trapped air",
+            "The salt dissolved the cellulose walls of the potato cells",
+            "The starch in the potato dissolved into the salt solution"
+          ],
+          "answer": "A",
+          "explanation": "Water moves across the selectively permeable membrane from the dilute cell contents to the concentrated salt solution, so the potato loses water."
+        },
+        {
+          "question": "A cell is placed in a solution whose solute concentration is lower than that inside the cell. What is this solution called?",
+          "options": [
+            "Hypertonic",
+            "Isotonic",
+            "Hypotonic",
+            "Saturated"
+          ],
+          "answer": "C",
+          "explanation": "A hypotonic solution has less solute than the cell, so water tends to move into the cell."
+        },
+        {
+          "question": "A Rhoeo (cradle lily) leaf peel is kept in 20 per cent sugar solution for half an hour. What would you see under the microscope?",
+          "options": [
+            "The cells take in water, swell up and burst open",
+            "The whole cell, cell wall included, shrinks to half its size",
+            "Nothing changes, since a rigid wall stops plant cells losing water",
+            "The contents shrink away from the wall, which keeps its shape"
+          ],
+          "answer": "D",
+          "explanation": "The cells lose water by osmosis, so the membrane and contents pull away from the rigid cell wall, which stays in shape."
+        },
+        {
+          "question": "Which statement about the plant cell wall is correct?",
+          "options": [
+            "It is selectively permeable, exactly like the cell membrane",
+            "It is mostly cellulose and lets water and minerals through",
+            "It is found in all animal cells as well as in plant cells",
+            "It is a lipid bilayer with protein molecules scattered in it"
+          ],
+          "answer": "B",
+          "explanation": "The cell wall is rigid but permeable and is made mostly of cellulose; it is the membrane that is selectively permeable."
+        },
+        {
+          "question": "Why is the cell membrane described as ‘fluid’ in the fluid-mosaic model?",
+          "options": [
+            "It is made up of nothing except water molecules",
+            "Its lipid and protein molecules can move within it",
+            "It dissolves as soon as the cell is put into water",
+            "It flows out of the cell and is lost when the cell divides"
+          ],
+          "answer": "B",
+          "explanation": "The molecules in the lipid bilayer are not fixed in place; they can move within the membrane, so it behaves like a fluid."
+        },
+        {
+          "question": "Which of these is made of prokaryotic cells?",
+          "options": [
+            "Amoeba",
+            "Yeast",
+            "Bacterium",
+            "Onion leaf"
+          ],
+          "answer": "C",
+          "explanation": "Bacteria lack a well-defined nucleus and membrane-bound organelles. Amoeba and yeast are single-celled but eukaryotic."
+        },
+        {
+          "question": "What is the nucleoid?",
+          "options": [
+            "The dense round body found inside the nucleus of a cell",
+            "A membrane-bound organelle that stores starch in plants",
+            "The fluid that fills the space inside a chloroplast",
+            "The area of a prokaryote holding DNA with no membrane"
+          ],
+          "answer": "D",
+          "explanation": "Prokaryotes have no true nucleus; their single circular DNA sits in a region called the nucleoid. The dense body inside a nucleus is the nucleolus."
+        },
+        {
+          "question": "Chromatin in the nucleus becomes organised into rod-shaped chromosomes when —",
+          "options": [
+            "the cell is resting and not dividing",
+            "the cell is about to divide",
+            "the cell dies",
+            "the cell is placed in salt solution"
+          ],
+          "answer": "B",
+          "explanation": "In a non-dividing cell DNA is spread out as chromatin; it condenses into visible chromosomes only when the cell is about to divide."
+        },
+        {
+          "question": "Mature human red blood cells have no nucleus. What is one result of this?",
+          "options": [
+            "They live for many years because nothing inside can go wrong",
+            "They divide rapidly to replace themselves whenever needed",
+            "They hold more haemoglobin but cannot divide or repair",
+            "They keep making their own new proteins throughout life"
+          ],
+          "answer": "C",
+          "explanation": "Without a nucleus, RBCs carry more haemoglobin for oxygen, but they cannot divide or repair themselves, so their lifespan is short."
+        },
+        {
+          "question": "Cells of the pancreas secrete large amounts of digestive proteins. Which organelle would you expect to find in abundance in these cells?",
+          "options": [
+            "Smooth endoplasmic reticulum",
+            "Rough endoplasmic reticulum",
+            "Leucoplasts",
+            "Chromoplasts"
+          ],
+          "answer": "B",
+          "explanation": "Rough ER has ribosomes on its surface and is mainly involved in making and secreting proteins."
+        },
+        {
+          "question": "Which organelle works like the cell’s post office, modifying, sorting and packaging proteins and lipids into vesicles?",
+          "options": [
+            "Mitochondrion",
+            "Golgi apparatus",
+            "Nucleolus",
+            "Central vacuole"
+          ],
+          "answer": "B",
+          "explanation": "The Golgi apparatus receives materials from the ER and packs them into vesicles for transport or secretion."
+        },
+        {
+          "question": "How does a cell get rid of worn-out organelles and unwanted materials?",
+          "options": [
+            "Chloroplasts absorb them and use them as food",
+            "Leucoplasts store them permanently inside the cell",
+            "Mitochondria convert them into fresh strands of DNA",
+            "Lysosomes break them down using their enzymes"
+          ],
+          "answer": "D",
+          "explanation": "Lysosomes are membrane sacs full of enzymes that break down damaged parts and waste; the products can be reused."
+        },
+        {
+          "question": "Why is the inner membrane of a mitochondrion folded into cristae?",
+          "options": [
+            "To store the cell’s DNA safely inside the mitochondrion",
+            "To make the whole mitochondrion stiff and rigid",
+            "To give more surface area for energy-releasing reactions",
+            "To let more sunlight reach the chlorophyll inside it"
+          ],
+          "answer": "C",
+          "explanation": "The folds give more surface area for the chemical reactions of cellular respiration that produce ATP."
+        },
+        {
+          "question": "Which pair of organelles has its own DNA and ribosomes, suggesting a shared history with bacteria?",
+          "options": [
+            "Mitochondria and chloroplasts",
+            "Golgi apparatus and lysosomes",
+            "Endoplasmic reticulum and vacuoles",
+            "Ribosomes and the nucleolus"
+          ],
+          "answer": "A",
+          "explanation": "Mitochondria and plastids carry their own DNA and ribosomes and can make some of their own proteins, like bacteria."
+        },
+        {
+          "question": "The bright orange colour of marigold petals comes from which kind of plastid?",
+          "options": [
+            "Chloroplasts",
+            "Chromoplasts",
+            "Leucoplasts",
+            "Mitochondria"
+          ],
+          "answer": "B",
+          "explanation": "Chromoplasts contain yellow, orange or red pigments that colour flowers and fruits and attract pollinators."
+        },
+        {
+          "question": "In which plastids do potato tuber cells store starch?",
+          "options": [
+            "Leucoplasts",
+            "Chromoplasts",
+            "Chloroplasts",
+            "Lysosomes"
+          ],
+          "answer": "A",
+          "explanation": "Leucoplasts are colourless plastids that store food such as starch, oils or proteins."
+        },
+        {
+          "question": "A potted plant left without water for several days starts to droop. What is the main reason?",
+          "options": [
+            "Its cell walls dissolve once the soil dries out",
+            "Its chloroplasts stop working because of the heat",
+            "Its vacuoles lose water, so the cells go soft",
+            "Its nuclei shrink and stop controlling the cells"
+          ],
+          "answer": "C",
+          "explanation": "A full vacuole keeps pressure inside the cell and holds it firm; when it loses water the cells go soft and the plant wilts."
+        },
+        {
+          "question": "In 2010, scientists placed a laboratory-made copy of a bacterium’s DNA into another bacterial cell whose own DNA had been removed. The cell then grew and divided. What did this show?",
+          "options": [
+            "The DNA directs what the cell becomes and how it behaves",
+            "Scientists can make a complete living cell from non-living chemicals",
+            "The cytoplasm, not the DNA, controls the cell",
+            "Bacteria cannot divide without their original DNA"
+          ],
+          "answer": "A",
+          "explanation": "The cell followed the instructions of the inserted DNA. Only the DNA was synthetic; the rest of the cell came from a living cell."
+        },
+        {
+          "question": "A small cut on your skin heals in a few days. Which kind of cell division makes the new skin cells?",
+          "options": [
+            "Meiosis, producing four cells with half the chromosomes",
+            "Fertilisation of two gametes",
+            "Mitosis, producing genetically identical cells",
+            "Cells do not divide; old cells simply grow bigger"
+          ],
+          "answer": "C",
+          "explanation": "Mitosis gives two daughter cells identical to the parent cell and is used for growth and repair."
+        },
+        {
+          "question": "In humans, where does meiosis take place?",
+          "options": [
+            "In the skin, as it grows",
+            "In the liver and kidneys",
+            "In the bone marrow",
+            "In the testes and ovaries"
+          ],
+          "answer": "D",
+          "explanation": "Meiosis happens only in cells of the reproductive organs, to produce sperm and eggs."
+        },
+        {
+          "question": "A human cell with 46 chromosomes divides by meiosis. What is produced?",
+          "options": [
+            "Four cells, each with 23 chromosomes",
+            "Two cells, each with 46 chromosomes",
+            "Four cells, each with 46 chromosomes",
+            "Two cells, each with 23 chromosomes"
+          ],
+          "answer": "A",
+          "explanation": "Meiosis involves two divisions and halves the chromosome number, giving four gametes; fertilisation later restores 46."
+        },
+        {
+          "question": "Who added the idea that new cells arise only from pre-existing cells to the Cell Theory?",
+          "options": [
+            "Matthias Schleiden",
+            "Theodor Schwann",
+            "Robert Hooke",
+            "Rudolf Virchow"
+          ],
+          "answer": "D",
+          "explanation": "Rudolf Virchow (1855) proposed that all cells come from pre-existing cells. Schleiden and Schwann showed plants and animals are made of cells."
+        },
+        {
+          "question": "In many animal tissues, cells stop dividing when they touch neighbouring cells. Cancer cells lose this control. What is this control called?",
+          "options": [
+            "Contact inhibition",
+            "Osmosis",
+            "Totipotency",
+            "Programmed cell death"
+          ],
+          "answer": "A",
+          "explanation": "Contact inhibition stops division when cells meet their neighbours; without it, cells keep dividing and can form tumours."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "topic": "Tissues in Action",
+      "intro": "In a multicellular organism, similar cells team up as tissues, and each tissue does a particular job. This chapter compares plant and animal tissues: meristems that let plants grow, permanent tissues that protect, support and transport, and the epithelial, connective, muscular and nervous tissues that let animals move, sense and respond.",
+      "keyIdeas": [
+        "Levels of organisation: cell → tissue → organ → organ system → organism.",
+        "Meristems: apical (length), lateral (girth) and intercalary (regrowth at nodes, e.g. grasses).",
+        "Simple permanent tissues: parenchyma (storage), collenchyma (flexible support), sclerenchyma (hard, dead, lignified).",
+        "Complex tissues: xylem carries water and minerals; phloem carries food, helped by companion cells.",
+        "Animal tissues: epithelial, connective (blood, bone, cartilage, tendon, ligament), muscular and nervous.",
+        "Joints: ball and socket (shoulder), hinge (elbow, knee), pivot (neck) and fixed (skull)."
+      ],
+      "questions": [
+        {
+          "question": "In Amoeba a single cell does everything, but in a mango tree different cells do different jobs. What is this sharing of work called?",
+          "options": [
+            "Differentiation of the nucleus",
+            "Division of labour",
+            "Contact inhibition",
+            "Transpiration pull"
+          ],
+          "answer": "B",
+          "explanation": "Grouping cells into tissues that each do one job is division of labour; it makes a multicellular body more efficient."
+        },
+        {
+          "question": "Which is the correct order of organisation in a multicellular body?",
+          "options": [
+            "Tissue → cell → organ → organ system",
+            "Cell → organ → tissue → organ system",
+            "Organ → tissue → cell → organ system",
+            "Cell → tissue → organ → organ system"
+          ],
+          "answer": "D",
+          "explanation": "Similar cells form tissues, tissues form organs, and organs work together as organ systems."
+        },
+        {
+          "question": "Two onion bulbs grow roots in water. On day 3 the root tips of one bulb are cut off. What happens to those roots afterwards?",
+          "options": [
+            "They grow faster than before",
+            "They grow new tips the next day",
+            "They stop growing in length",
+            "They grow at the same rate as the uncut roots"
+          ],
+          "answer": "C",
+          "explanation": "Roots grow in length only from their tips, where the apical meristem divides. Remove the tip and lengthwise growth stops."
+        },
+        {
+          "question": "A tree trunk gets thicker every year. Which tissue is responsible?",
+          "options": [
+            "Lateral meristem",
+            "Apical meristem",
+            "Intercalary meristem",
+            "Epidermis"
+          ],
+          "answer": "A",
+          "explanation": "The lateral meristem is a ring of dividing cells in the stem that adds new cells inside and outside, increasing girth."
+        },
+        {
+          "question": "A lawn is mowed every week, yet the grass keeps growing back. Why?",
+          "options": [
+            "Mowing turns grass leaves into roots",
+            "Grass has intercalary meristems near its nodes",
+            "Grass has no meristems, so it cannot be harmed",
+            "The cut leaves join back together"
+          ],
+          "answer": "B",
+          "explanation": "Intercalary meristems at the base of internodes let grasses regrow after being cut or grazed."
+        },
+        {
+          "question": "A wide annual ring in a tree trunk most likely shows a year that —",
+          "options": [
+            "had a long drought",
+            "was very cold throughout",
+            "had no growth at all",
+            "had good growing conditions"
+          ],
+          "answer": "D",
+          "explanation": "Wide rings form in favourable years with plenty of growth; narrow rings form in poor years."
+        },
+        {
+          "question": "Which set of features best fits cells of a meristem?",
+          "options": [
+            "Small, thin-walled, large nucleus, no big vacuoles",
+            "Large, thick-walled, small nucleus, huge vacuole",
+            "Dead cells with walls made thick by lignin",
+            "Loosely packed cells with large air spaces"
+          ],
+          "answer": "A",
+          "explanation": "Meristem cells are built for rapid division: thin walls, dense cytoplasm, a prominent nucleus and almost no vacuoles."
+        },
+        {
+          "question": "What is the process by which new cells lose the ability to divide and become specialised for one job?",
+          "options": [
+            "Fertilisation",
+            "Transpiration",
+            "Differentiation",
+            "Osmosis"
+          ],
+          "answer": "C",
+          "explanation": "Differentiation turns meristematic cells into permanent tissues specialised for support, transport or storage."
+        },
+        {
+          "question": "Desert plants often have a very thick cuticle on their epidermis. What does it mainly help with?",
+          "options": [
+            "Absorbing water from the air",
+            "Making food faster",
+            "Cutting down water loss",
+            "Letting the stem bend in the wind"
+          ],
+          "answer": "C",
+          "explanation": "The waxy cuticle reduces water loss and protects against injury and parasites, which matters most in dry habitats."
+        },
+        {
+          "question": "Root hairs are outgrowths of epidermal cells. How do they help the plant?",
+          "options": [
+            "They give more surface for taking in water and minerals",
+            "They anchor the plant firmly by turning into wood",
+            "They make food by photosynthesis under the soil",
+            "They store starch for the plant through the winter"
+          ],
+          "answer": "A",
+          "explanation": "Many tiny hairs give a much larger surface in contact with soil water, so absorption is faster."
+        },
+        {
+          "question": "Lotus and water hyacinth float easily. Which tissue helps them float?",
+          "options": [
+            "Sclerenchyma with lignified walls",
+            "Collenchyma with thick corners",
+            "Xylem vessels filled with water",
+            "Parenchyma with large air spaces"
+          ],
+          "answer": "D",
+          "explanation": "In many aquatic plants, parenchyma forms large air spaces that make the plant light enough to float."
+        },
+        {
+          "question": "A young coriander stalk bends easily without breaking. Which tissue gives it this flexible support?",
+          "options": [
+            "Sclerenchyma",
+            "Collenchyma",
+            "Xylem fibres",
+            "Cork"
+          ],
+          "answer": "B",
+          "explanation": "Collenchyma cells are living with unevenly thickened corners (due to pectin), giving support with flexibility."
+        },
+        {
+          "question": "Coconut husk fibres are hard and tough. Which feature of their cells explains this?",
+          "options": [
+            "Thin walls around a large central vacuole",
+            "Living cells whose corners are thick with pectin",
+            "Living cells tightly packed with chloroplasts",
+            "Thick lignin-hardened walls; most cells are dead"
+          ],
+          "answer": "D",
+          "explanation": "Sclerenchyma has thick lignified walls and is mostly dead, which makes husks, nut shells and seed coats hard."
+        },
+        {
+          "question": "Why are xylem and phloem called complex permanent tissues?",
+          "options": [
+            "Each is made of only one type of cell",
+            "Each is made of several types of cell",
+            "Their cells keep dividing all through life",
+            "They are found only in the leaves of a plant"
+          ],
+          "answer": "B",
+          "explanation": "Simple tissues have one cell type; xylem and phloem have several cell types working together."
+        },
+        {
+          "question": "In 1958, single phloem cells from a carrot were grown in a nutrient medium and developed into a whole new carrot plant. What property did this show?",
+          "options": [
+            "Totipotency: some mature plant cells can form a whole plant",
+            "Contact inhibition: cells stop dividing when crowded",
+            "Transpiration: plants lose water through stomata",
+            "Osmosis: water enters cells from a dilute solution"
+          ],
+          "answer": "A",
+          "explanation": "F. C. Steward showed that specialised carrot cells could dedifferentiate, divide and redifferentiate into a complete plant."
+        },
+        {
+          "question": "An elephant strips the bark, including the phloem, all the way round a tree trunk. Which function is hit first?",
+          "options": [
+            "Moving water up from the roots to the leaves",
+            "Making food in the leaves by photosynthesis",
+            "Moving food from the leaves down to the roots",
+            "Taking in carbon dioxide through the stomata"
+          ],
+          "answer": "C",
+          "explanation": "Phloem carries food from leaves to other parts. With it removed in a ring, the roots slowly starve. Xylem lies deeper inside."
+        },
+        {
+          "question": "Which cells monitor the loading and unloading of sugars in the sieve tubes?",
+          "options": [
+            "Companion cells",
+            "Guard cells",
+            "Tracheids",
+            "Cork cambium cells"
+          ],
+          "answer": "A",
+          "explanation": "Companion cells are specialised parenchyma that regulate the sieve tube cells next to them."
+        },
+        {
+          "question": "The lining of the air sacs in the lungs is a single layer of thin, flat cells. Why does this suit its job?",
+          "options": [
+            "It is strong enough to resist friction",
+            "It stores a lot of food",
+            "It produces large amounts of mucus",
+            "Gases can diffuse across it quickly"
+          ],
+          "answer": "D",
+          "explanation": "Exchange surfaces are thin so oxygen and carbon dioxide have only a short distance to travel."
+        },
+        {
+          "question": "Which tissue lines the inside of the small intestine, where nutrients are taken in?",
+          "options": [
+            "Many layers of flat, tightly packed epithelial cells",
+            "A single layer of tall, pillar-like epithelial cells",
+            "Hard bone tissue containing calcium",
+            "Branched cardiac muscle fibres"
+          ],
+          "answer": "B",
+          "explanation": "Absorption needs a single layer of tall columnar cells, often with hair-like projections that add surface area."
+        },
+        {
+          "question": "Blood and bone are both connective tissues, yet one is liquid and the other hard. What causes this difference?",
+          "options": [
+            "Blood has cells but bone has none at all",
+            "Bone is a plant tissue and blood is an animal tissue",
+            "The nature of the matrix between the cells",
+            "Blood contains no proteins of any kind"
+          ],
+          "answer": "C",
+          "explanation": "Blood has a watery, fluid matrix (plasma); bone has a hard matrix containing calcium and phosphorus compounds."
+        },
+        {
+          "question": "When you point your toes up and down, you can feel a cord moving at the back of the ankle. What is it, and what does it connect?",
+          "options": [
+            "A ligament, joining a bone to a bone",
+            "A tendon, joining a muscle to a bone",
+            "Cartilage, cushioning the ends of bones",
+            "A nerve, joining the brain to a muscle"
+          ],
+          "answer": "B",
+          "explanation": "Tendons carry the pull of a contracting muscle to a bone. Ligaments join bone to bone and limit movement."
+        },
+        {
+          "question": "Which type of muscle has branched fibres with one nucleus each and faint stripes?",
+          "options": [
+            "Cardiac muscle",
+            "Skeletal muscle",
+            "Smooth muscle",
+            "Tendon tissue"
+          ],
+          "answer": "A",
+          "explanation": "Cardiac muscle is found only in the heart; it is branched, has a single nucleus per cell and faint striations."
+        },
+        {
+          "question": "Food moves slowly along your intestine without you thinking about it. Which muscle does this?",
+          "options": [
+            "Skeletal muscle, made of long striped fibres",
+            "Cardiac muscle, made of branched fibres",
+            "No muscle; food moves by gravity alone",
+            "Smooth muscle, made of spindle-shaped cells"
+          ],
+          "answer": "D",
+          "explanation": "Smooth muscle carries out slow, involuntary movements in organs like the stomach and intestine."
+        },
+        {
+          "question": "Which part of a neuron receives signals from other neurons?",
+          "options": [
+            "Axon",
+            "Axon terminals",
+            "Dendrites",
+            "Cell wall"
+          ],
+          "answer": "C",
+          "explanation": "Dendrites receive messages, the cell body processes them, and the axon carries them away to the axon terminals."
+        },
+        {
+          "question": "Your shoulder lets your arm swing in a full circle, but your elbow only bends one way. Which pair of joints is this?",
+          "options": [
+            "Ball and socket at the shoulder; hinge at the elbow",
+            "Hinge at the shoulder; ball and socket at the elbow",
+            "Pivot at the shoulder; fixed joint at the elbow",
+            "Fixed joint at the shoulder; pivot at the elbow"
+          ],
+          "answer": "A",
+          "explanation": "A ball-and-socket joint allows movement in many directions; a hinge joint bends and straightens in one plane only."
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "topic": "Describing Motion Around Us",
+      "intro": "This chapter turns motion into numbers, equations and graphs. You will tell distance from displacement and speed from velocity, find acceleration, read position-time and velocity-time graphs, use the kinematic equations for constant acceleration, and see why uniform circular motion is accelerated even at a steady speed.",
+      "keyIdeas": [
+        "Position needs a reference point and a direction; displacement is the net change in position.",
+        "Magnitude of displacement is always less than or equal to the distance travelled.",
+        "Average velocity = displacement ÷ time; average acceleration = change in velocity ÷ time.",
+        "Slope of a position-time graph gives velocity; slope of a velocity-time graph gives acceleration.",
+        "Area under a velocity-time graph gives displacement.",
+        "For constant acceleration: v = u + at, s = ut + ½at², v² = u² + 2as."
+      ],
+      "questions": [
+        {
+          "question": "An athlete runs 100 m forward along a straight track, then turns and runs 60 m back. What are her distance travelled and displacement?",
+          "options": [
+            "160 m travelled; displacement 160 m forward",
+            "40 m travelled; displacement 160 m forward",
+            "160 m travelled; displacement 40 m forward",
+            "100 m travelled; displacement 60 m backward"
+          ],
+          "answer": "C",
+          "explanation": "Distance adds up the whole path: 100 + 60 = 160 m. Displacement is the net change: 100 − 60 = 40 m in the forward direction."
+        },
+        {
+          "question": "A ball is thrown straight up 1.4 m and caught at the same point. What is its displacement for the whole flight?",
+          "options": [
+            "1.4 m upwards",
+            "2.8 m upwards",
+            "Zero",
+            "2.8 m downwards"
+          ],
+          "answer": "C",
+          "explanation": "It ends where it started, so the net change in position is zero, even though it travelled 2.8 m."
+        },
+        {
+          "question": "Which statement about displacement is always true?",
+          "options": [
+            "It can never be larger than the distance travelled",
+            "It is always larger than the distance travelled",
+            "It can never be zero for an object that moved",
+            "It always equals the distance travelled"
+          ],
+          "answer": "A",
+          "explanation": "Displacement is the straight-line change in position, so it can never exceed the length of the path taken."
+        },
+        {
+          "question": "The fuel a scooter uses on a trip depends mainly on —",
+          "options": [
+            "the displacement from home",
+            "the direction it faces when parked",
+            "how far the destination is in a straight line",
+            "the total distance travelled"
+          ],
+          "answer": "D",
+          "explanation": "The engine works over every metre of the path, including going back and forth, so fuel follows distance travelled."
+        },
+        {
+          "question": "What is the difference between an instant of time and a time interval?",
+          "options": [
+            "They mean exactly the same thing in physics",
+            "An instant is one clock reading; an interval spans two",
+            "An instant always lasts longer than an interval",
+            "An interval is just one reading of the clock"
+          ],
+          "answer": "B",
+          "explanation": "‘At 10:05’ is an instant. ‘From 10:05 to 10:20’ is a 15-minute interval."
+        },
+        {
+          "question": "A cyclist covers 1.5 km in 5 minutes. What is the average speed in m/s?",
+          "options": [
+            "0.3 m/s",
+            "7.5 m/s",
+            "300 m/s",
+            "5 m/s"
+          ],
+          "answer": "D",
+          "explanation": "1.5 km = 1500 m and 5 min = 300 s, so 1500 ÷ 300 = 5 m/s."
+        },
+        {
+          "question": "A car moves at 72 km/h. What is this speed in m/s?",
+          "options": [
+            "72 m/s",
+            "20 m/s",
+            "7.2 m/s",
+            "259 m/s"
+          ],
+          "answer": "B",
+          "explanation": "72 × 1000 ÷ 3600 = 20 m/s."
+        },
+        {
+          "question": "Riya walks 250 m from home to a shop and comes straight back home in 10 minutes. What is her average velocity for the round trip?",
+          "options": [
+            "Zero",
+            "50 m/min",
+            "25 m/min",
+            "500 m/min"
+          ],
+          "answer": "A",
+          "explanation": "Average velocity = displacement ÷ time. She ends at home, so displacement is zero. (Her average speed is 500 m ÷ 10 min = 50 m/min.)"
+        },
+        {
+          "question": "A bus speeds up from 10 m/s to 15 m/s in 10 s on a straight road. What is its average acceleration?",
+          "options": [
+            "5 m/s²",
+            "1.5 m/s²",
+            "0.5 m/s²",
+            "2.5 m/s²"
+          ],
+          "answer": "C",
+          "explanation": "a = (15 − 10) ÷ 10 = 0.5 m/s², in the direction of motion."
+        },
+        {
+          "question": "A bus moving at 15 m/s brakes and stops in 5 s. What is its average acceleration?",
+          "options": [
+            "−3 m/s², opposite to its velocity",
+            "+3 m/s², along its velocity",
+            "−75 m/s², opposite to its velocity",
+            "Zero, because it ends at rest"
+          ],
+          "answer": "A",
+          "explanation": "a = (0 − 15) ÷ 5 = −3 m/s². The minus sign shows the acceleration is opposite to the direction of motion."
+        },
+        {
+          "question": "A train runs at a steady 100 km/h along a long straight track. What is its acceleration?",
+          "options": [
+            "100 km/h²",
+            "Large, because it is fast",
+            "Equal to g, 9.8 m/s²",
+            "Zero"
+          ],
+          "answer": "D",
+          "explanation": "Acceleration depends on how quickly velocity changes, not on how fast an object moves. Constant velocity means zero acceleration."
+        },
+        {
+          "question": "A stone dropped from a height has velocities of 9.8, 19.6 and 29.4 m/s after 1, 2 and 3 s. What do these readings show?",
+          "options": [
+            "A constant velocity of 9.8 m/s downwards",
+            "A constant acceleration of 9.8 m/s² downwards",
+            "An acceleration that doubles every second",
+            "An acceleration that falls to zero after 3 s"
+          ],
+          "answer": "B",
+          "explanation": "Velocity rises by the same 9.8 m/s each second, so the acceleration is constant: this is g, due to the Earth’s gravitational force."
+        },
+        {
+          "question": "On a position-time graph, an object’s line is flat and parallel to the time axis at 40 m. What is the object doing?",
+          "options": [
+            "Moving at a steady 40 m/s",
+            "Speeding up at 40 m/s²",
+            "Staying at rest, 40 m from the origin",
+            "Moving back towards the origin"
+          ],
+          "answer": "C",
+          "explanation": "A horizontal position-time line means the position does not change with time, so the object is at rest."
+        },
+        {
+          "question": "Which position-time graph shows motion with constant velocity?",
+          "options": [
+            "A curve that gets steeper",
+            "A straight sloping line",
+            "A curve that flattens out",
+            "A zig-zag line"
+          ],
+          "answer": "B",
+          "explanation": "Equal displacements in equal times give a straight line; its slope is the velocity."
+        },
+        {
+          "question": "A position-time graph curves upward, getting steeper as time passes. What does this tell you?",
+          "options": [
+            "The object is speeding up",
+            "The object is slowing down",
+            "The object is at rest",
+            "The object moves at constant velocity"
+          ],
+          "answer": "A",
+          "explanation": "A steeper slope means larger velocity, so a graph that keeps getting steeper shows increasing velocity: accelerated motion."
+        },
+        {
+          "question": "What does the slope of a velocity-time graph give?",
+          "options": [
+            "Displacement",
+            "Distance from the origin",
+            "Total time taken",
+            "Acceleration"
+          ],
+          "answer": "D",
+          "explanation": "Slope = change in velocity ÷ change in time, which is acceleration. The area under the line gives displacement."
+        },
+        {
+          "question": "A velocity-time graph is a horizontal line at 20 m/s from 0 to 6 s. What displacement does the area under it give?",
+          "options": [
+            "20 m",
+            "26 m",
+            "120 m",
+            "3.3 m"
+          ],
+          "answer": "C",
+          "explanation": "Area of the rectangle = velocity × time = 20 m/s × 6 s = 120 m."
+        },
+        {
+          "question": "On a velocity-time graph, a car’s velocity rises from 5 m/s to 10 m/s between 10 s and 20 s along a straight line. How far does it travel in that interval?",
+          "options": [
+            "75 m",
+            "50 m",
+            "100 m",
+            "150 m"
+          ],
+          "answer": "A",
+          "explanation": "Area = rectangle (5 m/s × 10 s = 50 m) + triangle (½ × 10 s × 5 m/s = 25 m) = 75 m."
+        },
+        {
+          "question": "A scooter starts from rest and accelerates at 2 m/s² for 5 s. What is its final velocity?",
+          "options": [
+            "2.5 m/s",
+            "10 m/s",
+            "7 m/s",
+            "25 m/s"
+          ],
+          "answer": "B",
+          "explanation": "v = u + at = 0 + 2 × 5 = 10 m/s."
+        },
+        {
+          "question": "The same scooter starts from rest and accelerates at 2 m/s² for 5 s. How far does it travel?",
+          "options": [
+            "10 m",
+            "50 m",
+            "5 m",
+            "25 m"
+          ],
+          "answer": "D",
+          "explanation": "s = ut + ½at² = 0 + ½ × 2 × 5² = 25 m."
+        },
+        {
+          "question": "A car at 20 m/s brakes with an acceleration of −4 m/s². How far does it travel before stopping?",
+          "options": [
+            "5 m",
+            "80 m",
+            "50 m",
+            "100 m"
+          ],
+          "answer": "C",
+          "explanation": "v² = u² + 2as gives 0 = 400 − 8s, so s = 50 m."
+        },
+        {
+          "question": "If a car’s speed when braking doubles, and the braking acceleration stays the same, its braking distance becomes —",
+          "options": [
+            "four times as long",
+            "twice as long",
+            "exactly the same",
+            "half as long"
+          ],
+          "answer": "A",
+          "explanation": "From v² = u² + 2as with v = 0, s is proportional to u². Doubling u multiplies the distance by 4, which is why safe gaps must grow with speed."
+        },
+        {
+          "question": "When can the equations v = u + at and s = ut + ½at² be used?",
+          "options": [
+            "Only when the object is at rest",
+            "Only when the acceleration is constant",
+            "Only when the velocity is constant",
+            "For every kind of motion"
+          ],
+          "answer": "B",
+          "explanation": "These kinematic equations were derived assuming constant acceleration and do not hold when acceleration changes."
+        },
+        {
+          "question": "A merry-go-round seat moves in a circle of radius 7 m and completes one turn in 22 s. What is its speed? (Take π = 22/7.)",
+          "options": [
+            "1 m/s",
+            "4 m/s",
+            "0.3 m/s",
+            "2 m/s"
+          ],
+          "answer": "D",
+          "explanation": "Distance in one turn = 2πR = 2 × 22/7 × 7 = 44 m. Speed = 44 m ÷ 22 s = 2 m/s. Its displacement after one full turn is zero."
+        },
+        {
+          "question": "A stone whirled on a string at constant speed is accelerating. Why?",
+          "options": [
+            "The direction of its velocity keeps changing",
+            "Its speed keeps increasing",
+            "The string keeps getting longer",
+            "Its distance travelled stays at zero"
+          ],
+          "answer": "A",
+          "explanation": "Velocity has both size and direction. In uniform circular motion the speed is steady but the direction changes all the time, so there is acceleration."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "topic": "Exploring Mixtures and their Separation",
+      "intro": "Sugar from sugarcane, petrol from crude oil and a malaria test from a drop of blood all depend on separating mixtures. This chapter covers homogeneous and heterogeneous mixtures, how to express the concentration of a solution, solubility, separation methods from crystallization to centrifugation, and how solutions, suspensions and colloids differ, including the Tyndall effect.",
+      "keyIdeas": [
+        "Concentration: % m/m = mass of solute ÷ mass of solution × 100; also % m/v and % v/v.",
+        "Solubility of most solids rises with temperature; solubility of gases falls.",
+        "Crystallization purifies a solid; distillation separates liquids whose boiling points differ by about 25 °C or more.",
+        "Paper chromatography, separating funnels, sublimation, centrifugation and coagulation each use a different property.",
+        "Particle size: solution < 1 nm, colloid 1–1000 nm, suspension > 1000 nm.",
+        "Colloids and suspensions scatter light (Tyndall effect); true solutions do not."
+      ],
+      "questions": [
+        {
+          "question": "A student dissolves 25 g of sugar in 100 g of water. What is the concentration in % m/m?",
+          "options": [
+            "20 %",
+            "25 %",
+            "75 %",
+            "12.5 %"
+          ],
+          "answer": "A",
+          "explanation": "Mass of solution = 25 + 100 = 125 g, so % m/m = 25 ÷ 125 × 100 = 20 %. Divide by the solution, not the solvent."
+        },
+        {
+          "question": "A hospital saline drip is 0.9 % m/v sodium chloride. How much salt is in a 500 mL bag?",
+          "options": [
+            "0.9 g",
+            "45 g",
+            "4.5 g",
+            "9 g"
+          ],
+          "answer": "C",
+          "explanation": "0.9 % m/v means 0.9 g per 100 mL, so 500 mL holds 5 × 0.9 = 4.5 g."
+        },
+        {
+          "question": "25 mL of juice concentrate is topped up with water to make 200 mL of drink. What is its concentration?",
+          "options": [
+            "12.5 % v/v",
+            "25 % v/v",
+            "8 % v/v",
+            "14.3 % v/v"
+          ],
+          "answer": "A",
+          "explanation": "% v/v = 25 ÷ 200 × 100 = 12.5 %. The total volume of solution is 200 mL."
+        },
+        {
+          "question": "A brass key weighing 50 g is 80 % copper by mass and the rest zinc. How much zinc does it contain?",
+          "options": [
+            "40 g",
+            "20 g",
+            "8 g",
+            "10 g"
+          ],
+          "answer": "D",
+          "explanation": "Copper = 80 % of 50 g = 40 g, so zinc = 50 − 40 = 10 g."
+        },
+        {
+          "question": "A cold soft drink stays fizzy longer than a warm one. Why?",
+          "options": [
+            "Gases dissolve better in warm water than in cold",
+            "Gases dissolve better in cold water than in warm water",
+            "Sugar stops the gas from escaping only when cold",
+            "Cold water has no air above it in the bottle"
+          ],
+          "answer": "B",
+          "explanation": "The solubility of gases in liquids generally decreases as temperature rises, so warm drinks lose carbon dioxide faster."
+        },
+        {
+          "question": "A salt has a solubility of 110 g per 100 g water at 60 °C and 64 g at 30 °C. A saturated solution in 100 g water at 60 °C is cooled to 30 °C. About how much solid crystallises out?",
+          "options": [
+            "64 g",
+            "110 g",
+            "46 g",
+            "174 g"
+          ],
+          "answer": "C",
+          "explanation": "Only 64 g can stay dissolved at 30 °C, so 110 − 64 = 46 g separates as crystals."
+        },
+        {
+          "question": "A hot saturated copper sulfate solution is left to cool slowly and undisturbed. What is the advantage?",
+          "options": [
+            "The water boils away faster",
+            "Larger, well-shaped crystals form",
+            "The crystals change colour to white",
+            "All impurities turn into crystals too"
+          ],
+          "answer": "B",
+          "explanation": "Slow cooling gives particles time to arrange in a regular pattern, building bigger, purer crystals."
+        },
+        {
+          "question": "Why is a hot saturated solution filtered before it is left to crystallise?",
+          "options": [
+            "To remove insoluble impurities first",
+            "To make the solution cool down faster",
+            "To remove the dissolved solute",
+            "To increase the solubility of the solid"
+          ],
+          "answer": "A",
+          "explanation": "Filtering while hot removes undissolved dirt, so it does not end up trapped in the crystals."
+        },
+        {
+          "question": "Acetone boils at 56 °C and water at 100 °C. Which method best separates a mixture of the two?",
+          "options": [
+            "Filtration",
+            "Using a separating funnel",
+            "Sublimation",
+            "Simple distillation"
+          ],
+          "answer": "D",
+          "explanation": "They are miscible, so a funnel will not work, but their boiling points differ by more than 25 °C, so distillation separates them."
+        },
+        {
+          "question": "Acetone (56 °C) and chloroform (61 °C) are mixed. Which method would be needed to separate them?",
+          "options": [
+            "Simple distillation",
+            "Decantation",
+            "Fractional distillation",
+            "Chromatography with water"
+          ],
+          "answer": "C",
+          "explanation": "Their boiling points differ by much less than 25 °C, so simple distillation is not enough; fractional distillation is used, as in oil refineries."
+        },
+        {
+          "question": "In a distillation set-up, what is the job of the condenser?",
+          "options": [
+            "Cooling the vapour back into liquid",
+            "Heating the mixture to boiling point",
+            "Filtering solid particles from the vapour",
+            "Measuring the boiling point of the mixture"
+          ],
+          "answer": "A",
+          "explanation": "Cold water flowing around the condenser turns the vapour of the lower-boiling liquid back into pure liquid."
+        },
+        {
+          "question": "In paper chromatography, why must the starting ink spot stay above the level of the solvent?",
+          "options": [
+            "So that the solvent can evaporate much faster",
+            "So the ink travels up the paper instead of dissolving away",
+            "So that the paper does not get wet at any point",
+            "Because ink and water react together dangerously"
+          ],
+          "answer": "B",
+          "explanation": "If the spot is under the solvent, the ink dissolves into the jar instead of travelling up and separating."
+        },
+        {
+          "question": "A black sketch-pen ink separates into blue, red and yellow bands on wet filter paper. What does this show?",
+          "options": [
+            "Water reacted with the ink to make new colours",
+            "The paper contained coloured dyes",
+            "Black ink is a single pure substance",
+            "The ink was a mixture of several dyes"
+          ],
+          "answer": "D",
+          "explanation": "Each dye moves up the paper at a different rate, so a mixture of dyes separates into bands."
+        },
+        {
+          "question": "Mustard oil and water are left in a separating funnel. Which liquid is drained out first through the stopcock?",
+          "options": [
+            "Oil, because it is denser and forms the lower layer",
+            "Both together, because they have mixed fully",
+            "Water, as it is denser and sits below",
+            "Oil, because it is lighter and flows faster"
+          ],
+          "answer": "C",
+          "explanation": "Immiscible liquids form layers by density. Water is denser, sits at the bottom, and drains out first."
+        },
+        {
+          "question": "Which mixture can be separated by sublimation?",
+          "options": [
+            "Camphor and sand",
+            "Salt and sand",
+            "Sugar and water",
+            "Oil and water"
+          ],
+          "answer": "A",
+          "explanation": "Camphor turns directly from solid to vapour on gentle heating and deposits on a cool surface; sand does not sublime."
+        },
+        {
+          "question": "A pinch of alum (fitkari) is stirred into muddy water. Why does the water become clearer?",
+          "options": [
+            "Alum dissolves all the mud particles",
+            "Fine particles clump together and sink",
+            "Alum makes the dirty water evaporate",
+            "Alum reacts and turns the mud into salt"
+          ],
+          "answer": "B",
+          "explanation": "Alum is a coagulant: it makes tiny suspended particles stick into larger clumps that sink and can be removed."
+        },
+        {
+          "question": "Lemon juice is added to hot milk to make paneer. Which process is this?",
+          "options": [
+            "Crystallization of milk sugar",
+            "Distillation of milk fat",
+            "Sublimation of milk solids",
+            "Coagulation of milk proteins"
+          ],
+          "answer": "D",
+          "explanation": "The acid makes milk proteins clump together and separate from the liquid whey."
+        },
+        {
+          "question": "A blood sample is spun at high speed in a centrifuge. What happens?",
+          "options": [
+            "Heavier red cells collect at the bottom; plasma stays on top",
+            "Plasma collects at the bottom; cells stay on top",
+            "All parts mix together more evenly",
+            "The blood turns completely solid"
+          ],
+          "answer": "A",
+          "explanation": "Spinning pushes denser components outwards, to the bottom of the tube, leaving lighter plasma above."
+        },
+        {
+          "question": "A beam of light passes through a glass of salt water and a glass of diluted milk. In which is the beam’s path visible from the side?",
+          "options": [
+            "Only the salt water",
+            "Both glasses equally",
+            "Only the diluted milk",
+            "Neither glass"
+          ],
+          "answer": "C",
+          "explanation": "Milk is a colloid whose particles scatter light (the Tyndall effect). Dissolved salt particles are too small to scatter it."
+        },
+        {
+          "question": "What is the particle size range of a colloid?",
+          "options": [
+            "Less than 1 nm",
+            "More than 1000 nm",
+            "About 1 to 1000 nm",
+            "Exactly 100 nm"
+          ],
+          "answer": "C",
+          "explanation": "Solution particles are under 1 nm, colloid particles 1–1000 nm and suspension particles over 1000 nm."
+        },
+        {
+          "question": "Muddy water left undisturbed slowly clears from the top, but milk never separates this way. Why?",
+          "options": [
+            "Mud forms a suspension; milk is a colloid",
+            "Mud forms a solution; milk is a suspension",
+            "Mud forms a colloid; milk is a solution",
+            "Both are true solutions"
+          ],
+          "answer": "A",
+          "explanation": "Suspension particles are large enough to settle under gravity; colloid particles stay evenly spread."
+        },
+        {
+          "question": "Bright beams of sunlight are seen through gaps in a forest canopy on a misty morning. What causes this?",
+          "options": [
+            "The leaves give out their own light",
+            "Sunlight bends around the edges of leaves",
+            "Mist absorbs all colours except white",
+            "Tiny droplets and dust in the air scatter light"
+          ],
+          "answer": "D",
+          "explanation": "Mist and dust are colloids or suspensions in air; their particles scatter light, making the beam’s path visible."
+        },
+        {
+          "question": "Why can the copper and zinc in brass not be separated by filtering or using a magnet?",
+          "options": [
+            "Brass is a suspension of large particles",
+            "Brass is a homogeneous alloy",
+            "Zinc and copper are the same element",
+            "Brass is made of only one metal"
+          ],
+          "answer": "B",
+          "explanation": "In an alloy the metals are mixed evenly at the particle level, so simple physical methods cannot separate them."
+        },
+        {
+          "question": "Which of these is a water-in-oil emulsion?",
+          "options": [
+            "Milk",
+            "Salt water",
+            "Muddy water",
+            "Butter"
+          ],
+          "answer": "D",
+          "explanation": "In butter, tiny water droplets are spread through fat. Milk is the reverse: fat droplets in water."
+        },
+        {
+          "question": "Sea salt is often made by letting sun and wind evaporate seawater in shallow pans. Why can it not be used to recover drinking water?",
+          "options": [
+            "The salt also turns into vapour and escapes",
+            "The water escapes as vapour and is lost",
+            "Seawater does not contain any dissolved salt",
+            "Evaporation only works on cloudy days"
+          ],
+          "answer": "B",
+          "explanation": "Evaporation leaves the solid but loses the solvent. To collect the water too, the vapour must be condensed, as in distillation."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "topic": "How Forces Affect Motion",
+      "intro": "Chapter 4 described motion; this chapter asks what causes it to change. You will combine forces into a net force, see how friction slows things down, and use Newton’s three laws to explain everything from a fielder catching a ball to a rocket lifting off and a lander slowing down near the Moon.",
+      "keyIdeas": [
+        "Force has magnitude and direction; its SI unit is the newton (N).",
+        "Balanced forces give zero net force; unbalanced forces change an object’s velocity.",
+        "First law: with no net force, an object stays at rest or keeps moving at constant velocity.",
+        "Second law: F = ma; 1 N gives a 1 kg mass an acceleration of 1 m/s².",
+        "Third law: forces come in equal and opposite pairs that act on two different objects.",
+        "Connected objects can be treated as one system: a = external force ÷ total mass."
+      ],
+      "questions": [
+        {
+          "question": "A box is pulled with 12 N to the right while 8 N pulls it to the left. What is the net force?",
+          "options": [
+            "4 N to the right",
+            "20 N to the right",
+            "4 N to the left",
+            "20 N to the left"
+          ],
+          "answer": "A",
+          "explanation": "Opposite forces subtract: 12 − 8 = 4 N, in the direction of the larger force."
+        },
+        {
+          "question": "Two friends push a stalled car forward, one with 300 N and the other with 250 N. What is the net force they apply?",
+          "options": [
+            "50 N forward",
+            "275 N forward",
+            "550 N backward",
+            "550 N forward"
+          ],
+          "answer": "D",
+          "explanation": "Forces in the same direction add: 300 + 250 = 550 N, in the direction they push."
+        },
+        {
+          "question": "In a tug of war the rope does not move even though both teams pull hard. What does this tell you?",
+          "options": [
+            "Neither team is applying any force",
+            "Friction has disappeared from the rope",
+            "The two teams’ forces are balanced",
+            "The rope has no mass at all"
+          ],
+          "answer": "C",
+          "explanation": "Equal and opposite forces on the rope give zero net force, so its velocity does not change."
+        },
+        {
+          "question": "A cupboard is pushed across the floor at a steady speed with a horizontal force of 80 N. What is the friction on it?",
+          "options": [
+            "80 N, opposite to the push",
+            "Zero, because it is moving",
+            "More than 80 N, along the push",
+            "Less than 80 N, opposite to the push"
+          ],
+          "answer": "A",
+          "explanation": "Constant velocity means zero net force, so friction must exactly balance the 80 N push."
+        },
+        {
+          "question": "A coin stack slides further on a polished marble floor than on a wooden table. What does this show?",
+          "options": [
+            "Friction is larger on the marble floor",
+            "Friction is smaller on the marble floor",
+            "There is no friction on wood at all",
+            "Marble pushes the coins forward"
+          ],
+          "answer": "B",
+          "explanation": "With less friction acting against it, the coins lose velocity more slowly and travel further."
+        },
+        {
+          "question": "Who argued, using thought experiments, that a body on a horizontal surface with no impediments would keep moving forever?",
+          "options": [
+            "Isaac Newton",
+            "Albert Einstein",
+            "John Tyndall",
+            "Galileo Galilei"
+          ],
+          "answer": "D",
+          "explanation": "Galileo’s argument in the 17th century overturned the old idea that a force is needed to keep things moving; Newton built on it."
+        },
+        {
+          "question": "A spacecraft far from any planet has its engines off. According to Newton’s first law, what does it do?",
+          "options": [
+            "Slows down gradually and stops",
+            "Speeds up because space is empty",
+            "Keeps moving at constant velocity",
+            "Starts moving in a circle"
+          ],
+          "answer": "C",
+          "explanation": "With no net force, an object keeps its velocity: same speed, same direction."
+        },
+        {
+          "question": "A toy car of mass 0.2 kg moves in a straight line at a constant 0.5 m/s. What is the net force on it?",
+          "options": [
+            "Zero",
+            "0.1 N",
+            "0.4 N",
+            "2.5 N"
+          ],
+          "answer": "A",
+          "explanation": "Constant velocity means zero acceleration, so by F = ma the net force is zero, whatever the mass."
+        },
+        {
+          "question": "What net force is needed to give a 2 kg trolley an acceleration of 3 m/s²?",
+          "options": [
+            "1.5 N",
+            "6 N",
+            "5 N",
+            "0.67 N"
+          ],
+          "answer": "B",
+          "explanation": "F = ma = 2 kg × 3 m/s² = 6 N."
+        },
+        {
+          "question": "Which is the correct definition of one newton?",
+          "options": [
+            "The force that moves 1 kg through a distance of 1 m",
+            "The weight of 1 kg on the surface of the Earth",
+            "The force that keeps 1 kg moving at 1 m/s",
+            "The force that gives 1 kg an acceleration of 1 m/s²"
+          ],
+          "answer": "D",
+          "explanation": "From F = ma, 1 N = 1 kg × 1 m/s². The weight of 1 kg is about 9.8 N."
+        },
+        {
+          "question": "Taking g = 9.8 m/s², what force must a weightlifter apply to hold a 30 kg barbell steady?",
+          "options": [
+            "294 N upwards",
+            "30 N upwards",
+            "294 N downwards",
+            "3 N upwards"
+          ],
+          "answer": "A",
+          "explanation": "Weight = mg = 30 × 9.8 = 294 N downwards; to hold it still, an equal 294 N must be applied upwards."
+        },
+        {
+          "question": "A student pushes a 25 kg block with 55 N while friction opposes with 50 N. What is the block’s acceleration?",
+          "options": [
+            "2.2 m/s²",
+            "4.2 m/s²",
+            "0.2 m/s²",
+            "0.5 m/s²"
+          ],
+          "answer": "C",
+          "explanation": "Net force = 55 − 50 = 5 N, so a = 5 ÷ 25 = 0.2 m/s²."
+        },
+        {
+          "question": "A 1000 kg car speeds up from rest to 20 m/s in 10 s. What net force acts on it?",
+          "options": [
+            "200 N",
+            "20,000 N",
+            "2000 N",
+            "500 N"
+          ],
+          "answer": "C",
+          "explanation": "a = (20 − 0) ÷ 10 = 2 m/s², so F = 1000 × 2 = 2000 N."
+        },
+        {
+          "question": "The same force is applied to an empty cart and to a cart loaded with twice the mass. How do their accelerations compare?",
+          "options": [
+            "The loaded cart’s acceleration is half",
+            "The loaded cart’s acceleration is double",
+            "Both accelerations are exactly the same",
+            "The loaded cart does not accelerate at all"
+          ],
+          "answer": "A",
+          "explanation": "For a fixed force, acceleration is inversely proportional to mass, so doubling the mass halves the acceleration."
+        },
+        {
+          "question": "Why does a fielder pull the hands back while catching a fast cricket ball?",
+          "options": [
+            "It makes the ball travel faster into the hands",
+            "It removes the need for any force at all",
+            "It increases the ball’s momentum safely",
+            "It stretches the stopping time, so less force is needed"
+          ],
+          "answer": "D",
+          "explanation": "Stopping the ball over a longer time means a smaller acceleration, so a smaller force acts on the hands."
+        },
+        {
+          "question": "Airbags in cars reduce injuries in a crash mainly because they —",
+          "options": [
+            "make the car stop in a shorter time",
+            "increase the time over which the person is stopped",
+            "remove the person’s momentum instantly",
+            "push the person back faster than the car"
+          ],
+          "answer": "B",
+          "explanation": "A soft cushion makes the stop last longer, lowering the acceleration and hence the force on the head and chest."
+        },
+        {
+          "question": "What is momentum?",
+          "options": [
+            "Mass multiplied by acceleration",
+            "Force multiplied by time",
+            "Velocity divided by mass",
+            "Mass multiplied by velocity"
+          ],
+          "answer": "D",
+          "explanation": "Momentum = m × v, in the direction of the velocity. Newton’s second law can be written as force = rate of change of momentum."
+        },
+        {
+          "question": "You sit on a wheeled chair and push a heavy table away. Your chair rolls backwards. Which law explains this best?",
+          "options": [
+            "Newton’s first law",
+            "Newton’s third law",
+            "The law of conservation of mass",
+            "Newton’s law of cooling"
+          ],
+          "answer": "B",
+          "explanation": "Pushing the table forward makes the table push you backward with an equal and opposite force."
+        },
+        {
+          "question": "Two spring balances are hooked together and pulled apart. One reads 15 N. What does the other read?",
+          "options": [
+            "15 N",
+            "30 N",
+            "7.5 N",
+            "0 N"
+          ],
+          "answer": "A",
+          "explanation": "Each balance pulls on the other with an equal and opposite force, so both readings are the same."
+        },
+        {
+          "question": "Action and reaction forces are equal and opposite. Why don’t they cancel each other?",
+          "options": [
+            "One is always larger than the other",
+            "They act at different times",
+            "They act on two different objects",
+            "They act on the same object"
+          ],
+          "answer": "C",
+          "explanation": "Forces cancel only when they act on the same object. A third-law pair always acts on two different objects."
+        },
+        {
+          "question": "When you walk, which force actually pushes you forward?",
+          "options": [
+            "The ground’s friction on your foot, acting forwards",
+            "Your own muscles pushing your body directly",
+            "Air pushing you from behind",
+            "Your weight acting forwards"
+          ],
+          "answer": "A",
+          "explanation": "Your foot pushes the ground backwards; friction from the ground pushes your foot forwards. On ice there is too little friction."
+        },
+        {
+          "question": "A rocket’s engine pushes hot gases downwards. Why does the rocket rise?",
+          "options": [
+            "The gases push against the air under the launch pad",
+            "Gravity switches off as soon as the engine starts",
+            "The burning fuel makes the rocket lighter than air",
+            "The gases push it up harder than its weight pulls down"
+          ],
+          "answer": "D",
+          "explanation": "By the third law, expelled gases push the rocket upwards. When that force exceeds the weight, the net force is upward."
+        },
+        {
+          "question": "A fruit falls to the ground, but the Earth does not seem to move towards the fruit. Why?",
+          "options": [
+            "The fruit pulls the Earth with a smaller force",
+            "Earth’s huge mass makes its acceleration tiny",
+            "Only the Earth exerts a gravitational pull",
+            "The two forces cancel since they are opposite"
+          ],
+          "answer": "B",
+          "explanation": "The forces are equal and opposite, but a = F ÷ m, and the Earth’s enormous mass makes its acceleration negligible."
+        },
+        {
+          "question": "A gun of mass 4 kg fires a 0.02 kg bullet, with a force of 400 N acting on each. What is the gun’s acceleration?",
+          "options": [
+            "20,000 m/s²",
+            "1600 m/s²",
+            "100 m/s²",
+            "8 m/s²"
+          ],
+          "answer": "C",
+          "explanation": "The gun gets the same 400 N force: a = 400 ÷ 4 = 100 m/s². The bullet’s is 400 ÷ 0.02 = 20,000 m/s²."
+        },
+        {
+          "question": "Boxes of 3 kg and 2 kg, tied by a string, are pulled by 10 N on a frictionless floor. What is their acceleration?",
+          "options": [
+            "5 m/s²",
+            "2 m/s²",
+            "3.3 m/s²",
+            "0.5 m/s²"
+          ],
+          "answer": "B",
+          "explanation": "Treat them as one system: a = 10 N ÷ (3 + 2) kg = 2 m/s². The string tension is an internal force."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "topic": "Work, Energy, and Simple Machines",
+      "intro": "Work, energy and power give a simpler way to analyse motion than forces alone. This chapter defines work done by a force, links it to energy through the work-energy theorem, develops kinetic and potential energy, shows mechanical energy being conserved, and explains how pulleys, inclined planes and levers make tasks easier without reducing the total work.",
+      "keyIdeas": [
+        "Work = force × displacement in the direction of the force; unit joule (J).",
+        "No work is done if there is no displacement or if force is perpendicular to it.",
+        "Work-energy theorem: work done on an object = change in its energy.",
+        "Kinetic energy = ½mv²; gravitational potential energy = mgh.",
+        "Without friction, mechanical energy (KE + PE) stays constant.",
+        "Power = work ÷ time (watt); mechanical advantage = load ÷ effort."
+      ],
+      "questions": [
+        {
+          "question": "A 5 kg bag of rice is lifted slowly through 2 m. How much work is done on it? (Take g = 10 m/s².)",
+          "options": [
+            "100 J",
+            "10 J",
+            "50 J",
+            "20 J"
+          ],
+          "answer": "A",
+          "explanation": "Force needed = mg = 5 × 10 = 50 N. Work = 50 N × 2 m = 100 J."
+        },
+        {
+          "question": "A trolley is pushed with a constant 20 N force through 3 m in the direction of the push. What work is done?",
+          "options": [
+            "23 J",
+            "60 J",
+            "6.7 J",
+            "17 J"
+          ],
+          "answer": "B",
+          "explanation": "W = F × s = 20 N × 3 m = 60 J."
+        },
+        {
+          "question": "You push hard against a solid wall for five minutes and feel tired. How much work have you done on the wall?",
+          "options": [
+            "A lot, because you used up energy",
+            "It depends on how tired you feel",
+            "Exactly equal to your body weight",
+            "Zero, because the wall does not move"
+          ],
+          "answer": "D",
+          "explanation": "Work needs displacement. Your muscles use energy internally, but no work is done on the wall."
+        },
+        {
+          "question": "A girl carries a box at a steady height while walking along a flat corridor. How much work does her upward holding force do on the box?",
+          "options": [
+            "Zero, as the force is at right angles to the motion",
+            "Positive, as the box moves forward with her",
+            "Negative, as the box’s weight acts downwards",
+            "Equal to the box’s weight times the distance"
+          ],
+          "answer": "A",
+          "explanation": "Her force is vertical and the box moves horizontally; there is no displacement in the direction of her force."
+        },
+        {
+          "question": "A goalkeeper stops a moving football with her hands. What kind of work does she do on the ball?",
+          "options": [
+            "Positive work",
+            "Zero work",
+            "Negative work",
+            "Infinite work"
+          ],
+          "answer": "C",
+          "explanation": "Her force acts opposite to the ball’s displacement, so the work is negative and the ball loses kinetic energy."
+        },
+        {
+          "question": "Which statement is the work-energy theorem?",
+          "options": [
+            "Energy can only ever exist in the form of kinetic energy",
+            "Work done on an object always equals force times time",
+            "Work done on an object equals the change in its energy",
+            "Energy is destroyed whenever any work is done on it"
+          ],
+          "answer": "C",
+          "explanation": "The work done on an object or system shows up as an equal change in its energy."
+        },
+        {
+          "question": "What is the kinetic energy of a 2 kg ball moving at 3 m/s?",
+          "options": [
+            "9 J",
+            "6 J",
+            "3 J",
+            "18 J"
+          ],
+          "answer": "A",
+          "explanation": "KE = ½mv² = ½ × 2 × 3² = 9 J."
+        },
+        {
+          "question": "A scooter’s speed doubles. What happens to its kinetic energy?",
+          "options": [
+            "It becomes 2 times as large",
+            "It stays exactly the same",
+            "It becomes half as large",
+            "It becomes 4 times as large"
+          ],
+          "answer": "D",
+          "explanation": "KE depends on v², so doubling v multiplies KE by 2² = 4."
+        },
+        {
+          "question": "Objects A and B have the same kinetic energy, but B has 4 times the mass of A. How do their speeds compare?",
+          "options": [
+            "B moves twice as fast as A",
+            "A moves twice as fast as B",
+            "A moves four times as fast as B",
+            "Both move at the same speed"
+          ],
+          "answer": "B",
+          "explanation": "½m(vA)² = ½(4m)(vB)² gives vA² = 4vB², so vA = 2vB."
+        },
+        {
+          "question": "A stretched slingshot band, when released, sends a stone flying. Where did the stone’s kinetic energy come from?",
+          "options": [
+            "Kinetic energy that the band already had",
+            "Heat energy released from the stone",
+            "Sound energy made by the band",
+            "Potential energy stored in the stretched band"
+          ],
+          "answer": "D",
+          "explanation": "Stretching the band stores energy due to its changed shape; on release it becomes the stone’s kinetic energy."
+        },
+        {
+          "question": "A ball dropped onto sand from 2 m makes a deeper dent than when dropped from 1 m. What does this show?",
+          "options": [
+            "The ball has more mass when it is higher",
+            "The ball has more potential energy when it is higher",
+            "Sand gets softer as the ball falls",
+            "Gravity is stronger at a greater height"
+          ],
+          "answer": "B",
+          "explanation": "Lifting the ball higher needs more work, so it stores more energy, which then makes a deeper dent."
+        },
+        {
+          "question": "A 0.5 kg ball is held 4 m above the ground. What is its gravitational potential energy? (Take g = 10 m/s².)",
+          "options": [
+            "20 J",
+            "2 J",
+            "8 J",
+            "200 J"
+          ],
+          "answer": "A",
+          "explanation": "PE = mgh = 0.5 × 10 × 4 = 20 J, taking the ground as zero."
+        },
+        {
+          "question": "A ball is thrown straight up. At its highest point, which is true?",
+          "options": [
+            "The force of gravity on it becomes zero",
+            "Its acceleration at that point is zero",
+            "Its KE is zero and its PE is at its largest",
+            "Both its KE and PE are exactly zero"
+          ],
+          "answer": "C",
+          "explanation": "For an instant it stops, so KE is zero and PE is greatest. Gravity still acts, so its acceleration is still g."
+        },
+        {
+          "question": "A stone is dropped from 5 m. Ignoring air resistance, what is its speed just before it hits the ground? (Take g = 10 m/s².)",
+          "options": [
+            "10 m/s",
+            "5 m/s",
+            "50 m/s",
+            "100 m/s"
+          ],
+          "answer": "A",
+          "explanation": "mgh = ½mv², so v² = 2gh = 2 × 10 × 5 = 100, giving v = 10 m/s."
+        },
+        {
+          "question": "A pendulum bob swings from one side to the other. Where is its kinetic energy greatest?",
+          "options": [
+            "At the highest point on either side",
+            "Halfway up one side only",
+            "It is the same everywhere",
+            "At the lowest point of the swing"
+          ],
+          "answer": "D",
+          "explanation": "At the bottom all the potential energy has turned into kinetic energy, so the bob moves fastest there."
+        },
+        {
+          "question": "Two children slide down frictionless slides of the same height, one steep and one curved. How do their speeds at the bottom compare?",
+          "options": [
+            "The steep slide gives more speed",
+            "They are the same",
+            "The curved slide gives more speed",
+            "The heavier child always goes faster"
+          ],
+          "answer": "B",
+          "explanation": "With no friction, mgh = ½mv², so the speed depends only on the height, not the shape of the slide or the mass."
+        },
+        {
+          "question": "A real pendulum slowly swings lower and finally stops. Why?",
+          "options": [
+            "Its mass slowly decreases with every swing",
+            "Gravity gets weaker as time passes by",
+            "Friction and air resistance remove energy",
+            "Its potential energy is slowly destroyed"
+          ],
+          "answer": "C",
+          "explanation": "Energy is not destroyed; it is transferred as heat and sound due to friction and air resistance."
+        },
+        {
+          "question": "A girl lifts a 50 kg load through 3 m in 6 s. What is her average power? (Take g = 10 m/s².)",
+          "options": [
+            "150 W",
+            "250 W",
+            "900 W",
+            "25 W"
+          ],
+          "answer": "B",
+          "explanation": "Work = mgh = 50 × 10 × 3 = 1500 J. Power = 1500 J ÷ 6 s = 250 W."
+        },
+        {
+          "question": "Running up the stairs feels harder than walking up slowly, though you rise the same height. What is different?",
+          "options": [
+            "Your power is greater",
+            "The work you do is greater",
+            "Your weight is greater",
+            "The height you climb is greater"
+          ],
+          "answer": "A",
+          "explanation": "The work done (mgh) is the same; doing it in less time means more power."
+        },
+        {
+          "question": "What is the mechanical advantage of a single fixed pulley used to raise a flag?",
+          "options": [
+            "2",
+            "0",
+            "0.5",
+            "1"
+          ],
+          "answer": "D",
+          "explanation": "Effort equals load, so MA = 1. A fixed pulley only changes the direction of the force, making it easier to pull down."
+        },
+        {
+          "question": "A smooth ramp 4 m long rises 1 m. Ignoring friction, what effort pushes a 400 N box up it at steady speed?",
+          "options": [
+            "400 N",
+            "1600 N",
+            "100 N",
+            "25 N"
+          ],
+          "answer": "C",
+          "explanation": "Effort × length = load × height: F × 4 = 400 × 1, so F = 100 N. The mechanical advantage is 4."
+        },
+        {
+          "question": "Why do mountain roads wind around in gentle slopes instead of going straight up?",
+          "options": [
+            "A longer, gentler slope needs less force",
+            "A winding road reduces the total height climbed",
+            "Vehicles have more mass on a straight road",
+            "Gentle slopes create more energy for engines"
+          ],
+          "answer": "A",
+          "explanation": "A road is an inclined plane: a longer path to the same height means a smaller force, though the work stays the same."
+        },
+        {
+          "question": "A crowbar lifts a 600 N rock. The rock is 0.2 m from the fulcrum and the effort is applied 1.2 m away. What effort is needed?",
+          "options": [
+            "600 N",
+            "100 N",
+            "120 N",
+            "3600 N"
+          ],
+          "answer": "B",
+          "explanation": "Effort × effort arm = load × load arm: E × 1.2 = 600 × 0.2, so E = 100 N."
+        },
+        {
+          "question": "On a seesaw, a 30 kg child sits 2 m from the pivot. Where should a 20 kg child sit on the other side to balance?",
+          "options": [
+            "2 m from the pivot",
+            "1.3 m from the pivot",
+            "5 m from the pivot",
+            "3 m from the pivot"
+          ],
+          "answer": "D",
+          "explanation": "30 × 2 = 20 × d gives d = 3 m. The lighter child must sit further out."
+        },
+        {
+          "question": "Many people have tried to build a machine that runs forever with no energy input. Why do all such machines fail?",
+          "options": [
+            "They are too heavy to start moving at all",
+            "Gravity stops all machines after some time",
+            "Friction always turns some energy into heat",
+            "Simple machines create energy but never store it"
+          ],
+          "answer": "C",
+          "explanation": "Machines cannot create energy. Friction converts some energy to heat, so without input they eventually stop."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "topic": "Journey Inside the Atom",
+      "intro": "Is the atom really the smallest piece of matter? This chapter follows the idea from Acharya Kanada and Democritus through Dalton, Thomson, Rutherford, Bohr and Chadwick, then uses protons, neutrons and electrons to explain atomic number, mass number, electron shells, valency, isotopes and isobars.",
+      "keyIdeas": [
+        "Thomson found electrons; Rutherford’s gold foil experiment revealed a tiny, dense, positive nucleus.",
+        "Bohr: electrons move in fixed shells (K, L, M…) without losing energy.",
+        "Atomic number Z = protons; mass number A = protons + neutrons.",
+        "Shell capacity is 2n²; the outermost shell holds at most 8 electrons.",
+        "Valency is the number of electrons lost, gained or shared to complete an octet.",
+        "Isotopes: same Z, different A. Isobars: same A, different Z."
+      ],
+      "questions": [
+        {
+          "question": "Acharya Kanada called the smallest indivisible particles of matter —",
+          "options": [
+            "atomos",
+            "nucleons",
+            "electrons",
+            "parmanu"
+          ],
+          "answer": "D",
+          "explanation": "Kanada’s Vaisesika Sutras describe parmanu; the Greek thinkers Leucippus and Democritus used the word atomos."
+        },
+        {
+          "question": "Cathode rays behaved the same whatever gas or cathode metal was used. What did J. J. Thomson conclude?",
+          "options": [
+            "Electrons are found only in metal atoms",
+            "Electrons are present in the atoms of every element",
+            "Each gas makes its own kind of particle",
+            "Atoms contain no charged particles at all"
+          ],
+          "answer": "B",
+          "explanation": "Because the rays did not depend on the material, the negative particles must be a common part of all atoms."
+        },
+        {
+          "question": "In Thomson’s ‘plum pudding’ model, what is the atom like?",
+          "options": [
+            "A tiny positive nucleus with electrons in fixed shells",
+            "A solid ball that cannot be divided at all",
+            "A cloud of neutrons with protons at the edge",
+            "A ball of positive charge with electrons spread inside"
+          ],
+          "answer": "D",
+          "explanation": "Thomson pictured positive matter like pudding (or watermelon pulp) with electrons embedded like plums (or seeds)."
+        },
+        {
+          "question": "In the gold foil experiment, most alpha particles passed straight through the foil. What did this suggest?",
+          "options": [
+            "Gold atoms have no electrons",
+            "Most of the atom is empty space",
+            "Alpha particles have no charge",
+            "The foil had small holes in it"
+          ],
+          "answer": "B",
+          "explanation": "If atoms were solid all through, far more particles would have been deflected. Most went through, so atoms are mostly empty."
+        },
+        {
+          "question": "A few alpha particles bounced almost straight back from the gold foil. Why was this so surprising?",
+          "options": [
+            "Only a tiny, dense, positive centre could turn them back",
+            "It showed that electrons are heavier than alpha particles",
+            "It proved that gold atoms carry an overall negative charge",
+            "It meant the alpha particles had turned into electrons"
+          ],
+          "answer": "A",
+          "explanation": "Only a concentrated positive charge with most of the mass could turn a fast alpha particle back. Spread-out charge could not."
+        },
+        {
+          "question": "Rutherford estimated that the nucleus is about how many times smaller across than the whole atom?",
+          "options": [
+            "About 10 times",
+            "About 100 times",
+            "About 10⁵ times",
+            "About 10³ times"
+          ],
+          "answer": "C",
+          "explanation": "Atom ≈ 10⁻¹⁰ m and nucleus ≈ 10⁻¹⁵ m, a ratio of about 10⁵, like a peppercorn in a cricket ground."
+        },
+        {
+          "question": "Atoms are about 10⁻¹⁰ m across. Roughly how many atoms would line up across a 1 mm thick sheet?",
+          "options": [
+            "About 10 million (10⁷)",
+            "About a thousand (10³)",
+            "About a hundred (10²)",
+            "About ten billion (10¹⁰)"
+          ],
+          "answer": "A",
+          "explanation": "1 mm = 10⁻³ m, and 10⁻³ ÷ 10⁻¹⁰ = 10⁷ atoms."
+        },
+        {
+          "question": "What was the main weakness of Rutherford’s planetary model?",
+          "options": [
+            "It could not explain why most alpha particles went through",
+            "It placed all of the electrons inside the nucleus itself",
+            "It said that atoms carry no positive charge at all",
+            "A circling electron should lose energy and fall inwards"
+          ],
+          "answer": "D",
+          "explanation": "An electron moving in a circle is accelerating and, by classical physics, should radiate energy and collapse inwards; real atoms are stable."
+        },
+        {
+          "question": "How did Bohr’s model explain why atoms are stable?",
+          "options": [
+            "Electrons stay completely still near the nucleus",
+            "Electrons in fixed shells do not lose energy",
+            "Electrons are attracted to the neutrons",
+            "The nucleus repels the electrons outward"
+          ],
+          "answer": "B",
+          "explanation": "Bohr proposed stationary states: while an electron stays in an allowed shell, its energy remains constant."
+        },
+        {
+          "question": "A helium atom has 2 protons but about 4 times the mass of a hydrogen atom. Which discovery explained this?",
+          "options": [
+            "Electrons, by J. J. Thomson in 1897",
+            "The nucleus, by Ernest Rutherford",
+            "Neutrons, by James Chadwick in 1932",
+            "Electron shells, by Niels Bohr"
+          ],
+          "answer": "C",
+          "explanation": "Neutrons have nearly the same mass as protons but no charge; helium has 2 protons and 2 neutrons."
+        },
+        {
+          "question": "Why do heavy nuclei like uranium contain many more neutrons than protons?",
+          "options": [
+            "Neutrons carry negative charge to cancel the protons",
+            "Neutrons ease proton repulsion and help bind the nucleus",
+            "Neutrons are much lighter, so more are needed",
+            "Protons slowly change into neutrons over time"
+          ],
+          "answer": "B",
+          "explanation": "Protons repel each other. Neutrons, being neutral, space them out and strengthen the nuclear force holding the nucleus together."
+        },
+        {
+          "question": "The symbol for iron is Fe. Where does it come from?",
+          "options": [
+            "From its Latin name, ferrum",
+            "From the English word ‘ferrous’",
+            "From the German word for steel",
+            "It was chosen at random by IUPAC"
+          ],
+          "answer": "A",
+          "explanation": "Some symbols come from Latin, Greek or German names, such as Fe (ferrum), Hg (hydrargyros) and W (wolfram)."
+        },
+        {
+          "question": "Which of these element symbols is written correctly?",
+          "options": [
+            "MG (magnesium)",
+            "cl (chlorine)",
+            "NA (sodium)",
+            "Ca (calcium)"
+          ],
+          "answer": "D",
+          "explanation": "The first letter is always a capital and the second lowercase: Mg, Cl and Na. Writing CO instead of Co would even mean carbon monoxide."
+        },
+        {
+          "question": "An aluminium atom has atomic number 13 and mass number 27. How many neutrons does it have?",
+          "options": [
+            "13",
+            "27",
+            "14",
+            "40"
+          ],
+          "answer": "C",
+          "explanation": "Neutrons = mass number − atomic number = 27 − 13 = 14."
+        },
+        {
+          "question": "What is the maximum number of electrons the M shell (n = 3) can hold?",
+          "options": [
+            "18",
+            "8",
+            "9",
+            "32"
+          ],
+          "answer": "A",
+          "explanation": "Shell capacity is 2n², so for n = 3 it is 2 × 9 = 18. In the first 18 elements, though, the outermost shell holds at most 8."
+        },
+        {
+          "question": "What is the electronic configuration of potassium (atomic number 19)?",
+          "options": [
+            "2, 8, 9",
+            "2, 8, 8, 1",
+            "2, 9, 8",
+            "2, 8, 1, 8"
+          ],
+          "answer": "B",
+          "explanation": "Shells fill K then L then M; the outermost shell can hold at most 8, so the 19th electron starts the N shell."
+        },
+        {
+          "question": "Sulfur has atomic number 16. What is its valency?",
+          "options": [
+            "6",
+            "8",
+            "16",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "Its configuration is 2, 8, 6. It needs to gain 2 electrons to complete an octet, so its valency is 2."
+        },
+        {
+          "question": "Carbon (2, 4) usually neither loses nor gains electrons. How does it reach a stable octet?",
+          "options": [
+            "By losing all four of its outer electrons",
+            "By gaining four electrons from other atoms",
+            "By sharing four electrons with other atoms",
+            "It is already stable with four electrons"
+          ],
+          "answer": "C",
+          "explanation": "Gaining or losing four electrons is difficult, so carbon shares four electrons, giving it a valency of 4."
+        },
+        {
+          "question": "Why are neon and argon almost completely unreactive?",
+          "options": [
+            "Their outer shells already hold a full octet",
+            "They have no electrons in their outer shells",
+            "Their nuclei do not contain any protons",
+            "They are too heavy to take part in reactions"
+          ],
+          "answer": "A",
+          "explanation": "An atom with a full octet (or 2 for helium) is stable and has no tendency to lose, gain or share electrons."
+        },
+        {
+          "question": "Protium, deuterium and tritium are isotopes of hydrogen. What is the same in all three?",
+          "options": [
+            "Number of neutrons in the nucleus",
+            "Number of protons and electrons",
+            "The mass number of the atom",
+            "The mass of each atom"
+          ],
+          "answer": "B",
+          "explanation": "Each has 1 proton and 1 electron; they have 0, 1 and 2 neutrons, so their mass numbers differ."
+        },
+        {
+          "question": "Why do isotopes of an element have the same chemical properties?",
+          "options": [
+            "They have the same number of neutrons",
+            "They have exactly the same mass",
+            "They all have the same boiling point",
+            "Their electrons are arranged the same way"
+          ],
+          "answer": "D",
+          "explanation": "Chemical behaviour depends on electrons, especially valence electrons, which are the same in all isotopes."
+        },
+        {
+          "question": "Calcium-40 and argon-40 have different atomic numbers but the same mass number. What are they called?",
+          "options": [
+            "Isobars",
+            "Isotopes",
+            "Ions",
+            "Allotropes"
+          ],
+          "answer": "A",
+          "explanation": "Atoms of different elements sharing a mass number are isobars; isotopes are the same element with different mass numbers."
+        },
+        {
+          "question": "Which isotope is used to find the age of ancient wooden objects and fossils?",
+          "options": [
+            "Cobalt-60",
+            "Uranium-235",
+            "Carbon-14",
+            "Iodine-131"
+          ],
+          "answer": "C",
+          "explanation": "Carbon-14 is used for dating. Cobalt-60 is used in radiation therapy, uranium-235 as nuclear fuel, and iodine-131 to treat goitre."
+        },
+        {
+          "question": "Boron has two isotopes: mass 10 u (20 %) and mass 11 u (80 %). What is its average atomic mass?",
+          "options": [
+            "10.5 u",
+            "10.2 u",
+            "10.8 u",
+            "11.0 u"
+          ],
+          "answer": "C",
+          "explanation": "Weighted average = 10 × 0.20 + 11 × 0.80 = 2.0 + 8.8 = 10.8 u. A simple average (10.5 u) ignores abundance."
+        },
+        {
+          "question": "Which order shows how models of the atom developed over time?",
+          "options": [
+            "Dalton → Thomson → Rutherford → Bohr",
+            "Thomson → Dalton → Bohr → Rutherford",
+            "Rutherford → Bohr → Dalton → Thomson",
+            "Bohr → Rutherford → Thomson → Dalton"
+          ],
+          "answer": "A",
+          "explanation": "Dalton’s indivisible atom (1808), Thomson’s plum pudding (after 1897), Rutherford’s nucleus (1911) and Bohr’s shells (1913)."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "topic": "Atomic Foundations of Matter",
+      "intro": "Why is mass never lost in a reaction, and why does pure water always contain hydrogen and oxygen in the same ratio? This chapter connects the laws of chemical combination to Dalton’s atomic theory, then explains how atoms bond by sharing or transferring electrons, how to name compounds and write their formulae, and how to work out molecular and formula unit masses.",
+      "keyIdeas": [
+        "Law of Conservation of Mass: total mass stays the same in a chemical reaction.",
+        "Law of Definite Proportions: a compound always has its elements in a fixed mass ratio.",
+        "Covalent bonds share electron pairs; ionic bonds form when electrons are transferred to make ions.",
+        "Covalent names use prefixes (di-, tri-, tetra-…); ionic names give the cation first, then the anion.",
+        "Formulae come from criss-crossing valencies or charges and simplifying the ratio.",
+        "Molecular mass (covalent) and formula unit mass (ionic) are sums of atomic masses."
+      ],
+      "questions": [
+        {
+          "question": "Baking soda is added to vinegar in an open flask on a balance. The reading drops. Why?",
+          "options": [
+            "Some of the mass is destroyed in the reaction",
+            "The vinegar turns into a lighter liquid",
+            "The balance stops working during fizzing",
+            "Carbon dioxide gas escapes into the air"
+          ],
+          "answer": "D",
+          "explanation": "Mass is conserved; it only seems lost because the gas leaves the flask. In a closed set-up (with a balloon) the reading stays the same."
+        },
+        {
+          "question": "10 g of calcium carbonate is heated and gives 5.6 g of calcium oxide and carbon dioxide. What mass of carbon dioxide forms?",
+          "options": [
+            "5.6 g",
+            "4.4 g",
+            "15.6 g",
+            "10 g"
+          ],
+          "answer": "B",
+          "explanation": "By conservation of mass, 10 g = 5.6 g + mass of CO₂, so CO₂ = 4.4 g."
+        },
+        {
+          "question": "Who is known as the Father of Modern Chemistry and proposed the Law of Conservation of Mass?",
+          "options": [
+            "Joseph Louis Proust",
+            "John Dalton",
+            "Antoine Lavoisier",
+            "J. J. Thomson"
+          ],
+          "answer": "C",
+          "explanation": "Lavoisier stated that an equal quantity of matter exists before and after a chemical operation."
+        },
+        {
+          "question": "Pure water from a river and pure water from the sea are both decomposed. What will be found?",
+          "options": [
+            "More oxygen in sea water because it is salty",
+            "The same 1 : 8 hydrogen-to-oxygen mass ratio",
+            "Different ratios, depending on the source",
+            "Only hydrogen in river water and oxygen in sea water"
+          ],
+          "answer": "B",
+          "explanation": "By the Law of Definite Proportions, a compound has a fixed composition by mass, whatever its source."
+        },
+        {
+          "question": "Water contains hydrogen and oxygen in the mass ratio 1 : 8. How much oxygen is in 27 g of water?",
+          "options": [
+            "24 g",
+            "3 g",
+            "8 g",
+            "18 g"
+          ],
+          "answer": "A",
+          "explanation": "27 g is split in the ratio 1 : 8, i.e. 9 parts of 3 g each: hydrogen 3 g, oxygen 24 g."
+        },
+        {
+          "question": "12 g of carbon burns completely to form 44 g of carbon dioxide. How much carbon dioxide does 6 g of carbon form?",
+          "options": [
+            "44 g",
+            "16 g",
+            "11 g",
+            "22 g"
+          ],
+          "answer": "D",
+          "explanation": "The ratio is fixed, so half the carbon gives half the product: 44 ÷ 2 = 22 g."
+        },
+        {
+          "question": "Magnesium and oxygen combine in a mass ratio of 3 : 2 to form magnesium oxide. What mass of oxide forms from 12 g of magnesium?",
+          "options": [
+            "8 g",
+            "18 g",
+            "20 g",
+            "15 g"
+          ],
+          "answer": "C",
+          "explanation": "Oxygen needed = 12 × 2/3 = 8 g, so magnesium oxide = 12 + 8 = 20 g."
+        },
+        {
+          "question": "Why does the Law of Definite Proportions apply to compounds but not to mixtures?",
+          "options": [
+            "Mixture parts can be in any ratio",
+            "Mixtures are always made of only one element",
+            "Compounds can be in any ratio, mixtures cannot",
+            "Mixtures never have any mass to measure"
+          ],
+          "answer": "A",
+          "explanation": "Salt water can be weak or strong; a compound like water always has the same proportion of elements."
+        },
+        {
+          "question": "Which statement from Dalton’s atomic theory explains the Law of Conservation of Mass?",
+          "options": [
+            "Atoms of the same element can have different masses",
+            "Atoms are neither made nor destroyed, only rearranged",
+            "Atoms can be split into smaller parts in reactions",
+            "Atoms combine in any ratio, not whole numbers"
+          ],
+          "answer": "B",
+          "explanation": "If atoms only rearrange in a reaction, the total mass must stay the same."
+        },
+        {
+          "question": "Helium exists as single atoms, while hydrogen exists as H₂ molecules. Why?",
+          "options": [
+            "Helium atoms are much heavier than hydrogen atoms",
+            "Hydrogen atoms do not have any electrons",
+            "Helium has more electron shells than hydrogen",
+            "A helium atom already has a stable, full shell"
+          ],
+          "answer": "D",
+          "explanation": "Helium has 2 electrons, which fills its only shell, so it is stable alone. A hydrogen atom shares an electron to fill its shell."
+        },
+        {
+          "question": "How are the two atoms in an oxygen molecule (O₂) held together?",
+          "options": [
+            "A single bond: one shared pair of electrons",
+            "An ionic bond: one atom gives two electrons",
+            "A double bond: two shared pairs of electrons",
+            "No bond: they just sit next to each other"
+          ],
+          "answer": "C",
+          "explanation": "Each oxygen atom has 6 valence electrons and needs 2 more, so the atoms share two pairs: O=O."
+        },
+        {
+          "question": "In a hydrogen chloride (HCl) molecule, how do the atoms become stable?",
+          "options": [
+            "Each shares one electron, forming a single bond",
+            "Hydrogen gives its electron away to chlorine",
+            "Chlorine gives seven electrons to hydrogen",
+            "Both atoms lose all of their outer electrons"
+          ],
+          "answer": "A",
+          "explanation": "Both atoms need one electron, so they share one pair. HCl is therefore a covalent compound, written H—Cl."
+        },
+        {
+          "question": "What is the correct name of the covalent compound PCl₅?",
+          "options": [
+            "Monophosphorus pentachloride",
+            "Phosphorus pentachloride",
+            "Phosphorus chloride",
+            "Pentaphosphorus chloride"
+          ],
+          "answer": "B",
+          "explanation": "The first element drops ‘mono’; the prefix penta- shows five chlorine atoms, and the second element ends in ‘-ide’."
+        },
+        {
+          "question": "What is the correct name for N₂O₃?",
+          "options": [
+            "Nitrogen oxide",
+            "Dinitrogen trioxygen",
+            "Trinitrogen dioxide",
+            "Dinitrogen trioxide"
+          ],
+          "answer": "D",
+          "explanation": "Di- shows two nitrogen atoms, tri- shows three oxygen atoms, and the second element takes the ‘-ide’ ending."
+        },
+        {
+          "question": "A sodium atom (11 protons) loses one electron. What does it become?",
+          "options": [
+            "Na⁺, with 11 protons and 10 electrons",
+            "Na⁻, with 11 protons and 12 electrons",
+            "Na⁺, with 10 protons and 11 electrons",
+            "A neutral atom, with 10 protons and 10 electrons"
+          ],
+          "answer": "A",
+          "explanation": "Losing an electron leaves one more proton than electrons, giving a +1 charge. The number of protons does not change."
+        },
+        {
+          "question": "What holds the ions together in sodium chloride?",
+          "options": [
+            "Shared pairs of electrons between ions",
+            "Neutrons moving between the two ions",
+            "Attraction between opposite charges",
+            "Magnetic force between the two nuclei"
+          ],
+          "answer": "C",
+          "explanation": "Na⁺ and Cl⁻ attract each other strongly because of their opposite charges; this is an ionic bond."
+        },
+        {
+          "question": "In a sodium chloride crystal, how many chloride ions surround each sodium ion?",
+          "options": [
+            "One",
+            "Two",
+            "Six",
+            "Eight"
+          ],
+          "answer": "C",
+          "explanation": "Ionic compounds form 3-D crystals; in NaCl each Na⁺ is surrounded by six Cl⁻ ions, and each Cl⁻ by six Na⁺ ions."
+        },
+        {
+          "question": "Aluminium forms Al³⁺ and oxygen forms O²⁻. What is the formula of aluminium oxide?",
+          "options": [
+            "Al₂O₃",
+            "AlO",
+            "Al₃O₂",
+            "AlO₃"
+          ],
+          "answer": "A",
+          "explanation": "Criss-cross the charges: Al gets 2 and O gets 3, giving Al₂O₃, where 2 × (+3) = 3 × (−2) and the compound is neutral."
+        },
+        {
+          "question": "Magnesium forms Mg²⁺ and oxygen forms O²⁻. After criss-crossing you get Mg₂O₂. What is the correct formula?",
+          "options": [
+            "Mg₂O₂",
+            "Mg₂O",
+            "MgO₂",
+            "MgO"
+          ],
+          "answer": "D",
+          "explanation": "A formula shows the simplest ratio, so the subscripts 2 and 2 are divided by 2, giving MgO."
+        },
+        {
+          "question": "Which formula for calcium hydroxide (Ca²⁺ and OH⁻) is written correctly?",
+          "options": [
+            "CaOH₂",
+            "Ca(OH)₂",
+            "Ca₂(OH)",
+            "CaOH"
+          ],
+          "answer": "B",
+          "explanation": "Two hydroxide ions balance one Ca²⁺. Brackets show that the whole OH group is taken twice."
+        },
+        {
+          "question": "Solid salt does not conduct electricity, but salt water does. Why?",
+          "options": [
+            "Water itself carries all the current",
+            "Salt makes new electrons as it dissolves",
+            "Solid salt does not contain any ions",
+            "In solution its ions are free to move"
+          ],
+          "answer": "D",
+          "explanation": "Ions must move to carry charge. In the solid crystal they are locked in place; dissolving frees them."
+        },
+        {
+          "question": "Sugar dissolves in water, but the solution does not conduct electricity. What does this tell us?",
+          "options": [
+            "Sugar is an ionic compound",
+            "Sugar is covalent and forms no ions",
+            "Sugar never really dissolves",
+            "Water blocks all electric current"
+          ],
+          "answer": "B",
+          "explanation": "Covalent compounds like sugar dissolve as whole molecules, not ions, so there are no charged particles to carry current."
+        },
+        {
+          "question": "Camphor and naphthalene dissolve in kerosene but not in water. They are most likely —",
+          "options": [
+            "covalent compounds",
+            "ionic compounds",
+            "pure metals",
+            "mixtures of ions"
+          ],
+          "answer": "A",
+          "explanation": "Most covalent compounds dissolve in solvents like kerosene and petrol; ionic compounds usually dissolve in water instead."
+        },
+        {
+          "question": "What is the molecular mass of sulfuric acid, H₂SO₄? (H = 1 u, S = 32 u, O = 16 u)",
+          "options": [
+            "49 u",
+            "96 u",
+            "98 u",
+            "82 u"
+          ],
+          "answer": "C",
+          "explanation": "(2 × 1) + 32 + (4 × 16) = 2 + 32 + 64 = 98 u."
+        },
+        {
+          "question": "What is the formula unit mass of calcium chloride, CaCl₂? (Ca = 40 u, Cl = 35.5 u)",
+          "options": [
+            "111 u",
+            "75.5 u",
+            "151 u",
+            "110 u"
+          ],
+          "answer": "A",
+          "explanation": "40 + (2 × 35.5) = 40 + 71 = 111 u. Ionic compounds have formula units, not molecules."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "topic": "Sound Waves: Characteristics and Applications",
+      "intro": "How does the twang of a rubber band or a clap of thunder reach your ears? This chapter shows that sound comes from vibrations, travels as compressions and rarefactions through a medium, and can be described by wavelength, frequency, time period, amplitude and speed. It then links these to pitch and loudness, and explains echoes, reverberation, ultrasound, infrasound, sonar and echolocation.",
+      "keyIdeas": [
+        "Sound is produced by vibrating objects and needs a medium; it cannot travel through vacuum.",
+        "Sound is a longitudinal mechanical wave made of compressions and rarefactions.",
+        "Speed = frequency × wavelength; frequency and time period are reciprocals (ν = 1/T).",
+        "Sound is fastest in solids, slower in liquids and slowest in gases.",
+        "Pitch depends on frequency; loudness depends on amplitude. Humans hear about 20 Hz to 20 kHz.",
+        "An echo needs a gap of at least 0.1 s, so the reflector must be about 17 m away or more in air."
+      ],
+      "questions": [
+        {
+          "question": "A stretched rubber band is plucked and makes a sound. When it stops moving, the sound stops. What does this show?",
+          "options": [
+            "Sound is produced by vibrations",
+            "Sound is produced only by metals",
+            "Sound is a type of light energy",
+            "Sound needs the band to be loose"
+          ],
+          "answer": "A",
+          "explanation": "As long as the band vibrates, sound is made. Once the vibration stops, so does the sound."
+        },
+        {
+          "question": "Which part of the human body vibrates to produce our voice?",
+          "options": [
+            "The eardrum inside the ear",
+            "The vocal cords in the larynx",
+            "The cochlea of the inner ear",
+            "The lungs behind the ribs"
+          ],
+          "answer": "B",
+          "explanation": "The vocal cords are stretched muscular flaps in the voice box. The tongue, lips and mouth then shape the sound into speech."
+        },
+        {
+          "question": "Air is slowly pumped out of a jar holding a ringing electric bell. What happens to the sound?",
+          "options": [
+            "It grows louder as the air is removed",
+            "It stays exactly as loud as before",
+            "It changes into a higher-pitched note",
+            "It fades, though the bell is still seen ringing"
+          ],
+          "answer": "D",
+          "explanation": "Sound needs a medium. With almost no air left in the jar, there is almost nothing to carry the sound."
+        },
+        {
+          "question": "Why can two astronauts on a spacewalk not hear each other directly?",
+          "options": [
+            "Their helmets are too thick for sound",
+            "Sound travels too fast in outer space",
+            "Space is a near vacuum with no medium",
+            "Sound waves freeze in cold space"
+          ],
+          "answer": "C",
+          "explanation": "Sound is a mechanical wave and needs matter to travel through. They talk using radio devices in their suits instead."
+        },
+        {
+          "question": "A sound wave passes through air. What actually travels from the source to your ear?",
+          "options": [
+            "The disturbance: compressions and rarefactions",
+            "The air particles that started at the source",
+            "A steady stream of compressed air moving forward",
+            "Tiny particles of sound energy"
+          ],
+          "answer": "A",
+          "explanation": "Each particle only oscillates about its mean position. The pattern of high and low density is what moves forward."
+        },
+        {
+          "question": "A region of air where the density is higher than average is called a —",
+          "options": [
+            "rarefaction",
+            "compression",
+            "trough",
+            "wavelength"
+          ],
+          "answer": "B",
+          "explanation": "When the source pushes forward, it crowds the air particles together, making a compression. Lower density is a rarefaction."
+        },
+        {
+          "question": "Why is sound called a longitudinal wave?",
+          "options": [
+            "Particles vibrate at right angles to its direction",
+            "It can only travel over long distances",
+            "It travels in a straight line through vacuum",
+            "Particles vibrate parallel to the wave’s direction"
+          ],
+          "answer": "D",
+          "explanation": "In a longitudinal wave the back-and-forth motion of particles is along the direction the wave travels. In a transverse wave it is perpendicular."
+        },
+        {
+          "question": "Which of these waves can travel through vacuum?",
+          "options": [
+            "Light",
+            "Sound",
+            "Seismic waves",
+            "Waves on a slinky"
+          ],
+          "answer": "A",
+          "explanation": "Light does not need a medium, which is why sunlight reaches Earth. Sound, seismic and slinky waves are mechanical waves."
+        },
+        {
+          "question": "On a graph of air density against distance for a sound wave, the highest point is called the —",
+          "options": [
+            "trough",
+            "rarefaction",
+            "crest",
+            "amplitude"
+          ],
+          "answer": "C",
+          "explanation": "The crest is the point of maximum density (in a compression); the trough is the point of minimum density (in a rarefaction)."
+        },
+        {
+          "question": "What is the wavelength of a sound wave?",
+          "options": [
+            "The distance between a crest and a trough",
+            "The time for one complete density oscillation",
+            "The distance between two neighbouring crests",
+            "The height of a crest above the average"
+          ],
+          "answer": "C",
+          "explanation": "Wavelength (λ) is the distance between consecutive crests or consecutive troughs. Its SI unit is the metre."
+        },
+        {
+          "question": "30 density oscillations pass a point in 6 seconds. What are the frequency and time period?",
+          "options": [
+            "5 Hz and 0.2 s",
+            "30 Hz and 6 s",
+            "180 Hz and 0.005 s",
+            "0.2 Hz and 5 s"
+          ],
+          "answer": "A",
+          "explanation": "Frequency = 30 ÷ 6 = 5 Hz. Time period = 1 ÷ frequency = 1 ÷ 5 = 0.2 s."
+        },
+        {
+          "question": "A tuning fork vibrates at 500 Hz. What is the time period of its sound?",
+          "options": [
+            "500 s",
+            "0.02 s",
+            "0.5 s",
+            "0.002 s"
+          ],
+          "answer": "D",
+          "explanation": "T = 1/ν = 1/500 = 0.002 s. A higher frequency always means a shorter time period."
+        },
+        {
+          "question": "A sound of frequency 170 Hz travels in air at 340 m/s. What is its wavelength?",
+          "options": [
+            "0.5 m",
+            "2 m",
+            "57 800 m",
+            "170 m"
+          ],
+          "answer": "B",
+          "explanation": "Speed = frequency × wavelength, so λ = 340 ÷ 170 = 2 m."
+        },
+        {
+          "question": "A guitar plays a higher note in the same room. Which quantity stays the same?",
+          "options": [
+            "The wavelength of the sound wave",
+            "The frequency of the sound wave",
+            "The time period of the sound wave",
+            "The speed of the sound in air"
+          ],
+          "answer": "D",
+          "explanation": "In air the speed depends on the medium, not the source. A higher frequency simply gives a shorter wavelength."
+        },
+        {
+          "question": "In which of these does sound travel fastest?",
+          "options": [
+            "Water",
+            "Steel",
+            "Air",
+            "Vacuum"
+          ],
+          "answer": "B",
+          "explanation": "Solids carry sound quickest, then liquids, then gases. Sound cannot travel in vacuum at all."
+        },
+        {
+          "question": "On a hot day compared with a cold day, sound in air travels —",
+          "options": [
+            "slightly faster",
+            "slightly slower",
+            "at exactly the same speed",
+            "not at all"
+          ],
+          "answer": "A",
+          "explanation": "The speed of sound in air rises with temperature and humidity: about 331 m/s at 0 °C, a little more on warmer days."
+        },
+        {
+          "question": "You see lightning and hear the thunder 3 s later. About how far away was the strike? (Speed of sound = 340 m/s.)",
+          "options": [
+            "113 m",
+            "340 m",
+            "1020 m",
+            "3400 m"
+          ],
+          "answer": "C",
+          "explanation": "Light arrives almost at once, so distance = speed of sound × time = 340 × 3 = 1020 m."
+        },
+        {
+          "question": "A whistle sounds shrill while thunder sounds deep. What property of sound mainly causes this difference?",
+          "options": [
+            "Frequency, which we hear as pitch",
+            "Amplitude, which we hear as loudness",
+            "Speed, which depends on the source",
+            "Wavelength, which is fixed for all sounds"
+          ],
+          "answer": "A",
+          "explanation": "High-pitched sounds have higher frequency; low-pitched sounds such as thunder have lower frequency."
+        },
+        {
+          "question": "A drum is struck harder. What changes in the sound wave?",
+          "options": [
+            "Its frequency rises, so its pitch goes up",
+            "Its speed in air becomes much greater",
+            "Its wavelength becomes much shorter",
+            "Its amplitude grows, so it sounds louder"
+          ],
+          "answer": "D",
+          "explanation": "More energy goes into the air, so particles are displaced more. A larger amplitude is heard as a louder sound."
+        },
+        {
+          "question": "A sound wave has a frequency of 35 000 Hz. What is it called?",
+          "options": [
+            "Infrasound",
+            "Ultrasound",
+            "Audible sound",
+            "A musical note"
+          ],
+          "answer": "B",
+          "explanation": "Humans hear about 20 Hz to 20 000 Hz. Above 20 kHz is ultrasonic; below 20 Hz is infrasonic."
+        },
+        {
+          "question": "A flute and a sitar play the same note equally loudly, yet sound different. Which quality makes them different?",
+          "options": [
+            "Pitch",
+            "Loudness",
+            "Timbre",
+            "Speed"
+          ],
+          "answer": "C",
+          "explanation": "Timbre comes from each instrument’s shape, material and construction, which change the pattern of overtones."
+        },
+        {
+          "question": "You clap near a wall and hear an echo 2 s later. How far away is the wall? (Speed of sound = 340 m/s.)",
+          "options": [
+            "680 m",
+            "340 m",
+            "170 m",
+            "1360 m"
+          ],
+          "answer": "B",
+          "explanation": "Sound travels to the wall and back: 340 × 2 = 680 m in total, so the wall is 680 ÷ 2 = 340 m away."
+        },
+        {
+          "question": "Why do you not hear a separate echo in a small classroom?",
+          "options": [
+            "Reflections return in less than 0.1 s",
+            "Walls in a classroom absorb all sound",
+            "Sound cannot reflect off flat walls",
+            "Air in a room stops sound reflecting"
+          ],
+          "answer": "A",
+          "explanation": "The brain needs at least 0.1 s between sounds to hear them separately. In air that needs a reflector about 17 m away or more."
+        },
+        {
+          "question": "A ship’s sonar pulse returns from the seabed after 4 s. If sound travels at 1500 m/s in seawater, how deep is the sea?",
+          "options": [
+            "6000 m",
+            "1500 m",
+            "375 m",
+            "3000 m"
+          ],
+          "answer": "D",
+          "explanation": "The pulse goes down and back, so the one-way time is 2 s. Depth = 1500 × 2 = 3000 m."
+        },
+        {
+          "question": "Bats find insects in the dark by sending out ultrasonic squeaks and sensing the reflections. This is called —",
+          "options": [
+            "reverberation",
+            "audio surveillance",
+            "echolocation",
+            "infrasonic imaging"
+          ],
+          "answer": "C",
+          "explanation": "Echolocation uses reflected sound to locate objects. Dolphins and whales use it too, and sonar works on the same idea."
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "topic": "Reproduction: How Life Continues",
+      "intro": "How do living things make more of their own kind? This chapter compares asexual reproduction (vegetative propagation, budding and spores) with sexual reproduction, shows how meiosis creates variation, follows pollination and fertilisation in flowering plants, contrasts external and internal fertilisation in animals, and explains human reproduction, the menstrual cycle, pregnancy and reproductive health.",
+      "keyIdeas": [
+        "Asexual reproduction uses one parent and mitosis, so offspring are clones of the parent.",
+        "Vegetative propagation (cutting, grafting, layering, tissue culture), budding and spores are asexual methods.",
+        "Meiosis halves the chromosome number to form gametes (46 → 23 in humans) and creates variation.",
+        "A flower’s stamen (anther + filament) is male; the pistil (stigma, style, ovary) is female.",
+        "After fertilisation the ovule becomes the seed and the ovary becomes the fruit.",
+        "In humans the cycle of ovulation and menstruation repeats about every 21–35 days."
+      ],
+      "questions": [
+        {
+          "question": "A Bryophyllum leaf grows tiny plantlets along its edges. What kind of reproduction is this?",
+          "options": [
+            "Vegetative propagation",
+            "Spore formation",
+            "Cross-pollination",
+            "External fertilisation"
+          ],
+          "answer": "A",
+          "explanation": "New plants grow from a vegetative part (the leaf), not from seeds. Only one parent is involved."
+        },
+        {
+          "question": "Why do farmers grow sugarcane from stem cuttings instead of from seeds?",
+          "options": [
+            "Cuttings always produce many more varieties",
+            "Seeds of sugarcane are poisonous to soil",
+            "New plants match the chosen parent",
+            "Cuttings need no water to grow roots"
+          ],
+          "answer": "C",
+          "explanation": "Vegetative propagation gives genetically identical plants, so a desirable variety is kept exactly the same."
+        },
+        {
+          "question": "A lemon twig is bent and its middle is buried in soil while still attached to the plant. Roots grow, then it is cut free. This method is —",
+          "options": [
+            "grafting",
+            "budding",
+            "layering",
+            "tissue culture"
+          ],
+          "answer": "C",
+          "explanation": "In layering, roots form on a stem still joined to the parent; once rooted, it is separated to grow on its own."
+        },
+        {
+          "question": "Banana farmers now buy plantlets grown from the shoot tip in a laboratory. What is one main benefit?",
+          "options": [
+            "Many healthy plants are made fast",
+            "The plants produce seeds of a new variety",
+            "The plants never need any sunlight to grow",
+            "Each plantlet is a mix of two parents"
+          ],
+          "answer": "A",
+          "explanation": "Tissue culture uses the apical meristem to mass-produce healthy, identical plantlets, avoiding virus-infected stock."
+        },
+        {
+          "question": "Under a microscope, small round outgrowths are seen on yeast cells. What are they?",
+          "options": [
+            "Spores that have floated in from the air",
+            "Pollen grains stuck to the yeast cells",
+            "Gametes formed by meiosis in yeast",
+            "Buds that will form new yeast cells"
+          ],
+          "answer": "D",
+          "explanation": "Yeast reproduces asexually by budding; the bud grows and can separate to become a new cell."
+        },
+        {
+          "question": "A hydra grows a small outgrowth that later detaches and lives on its own. This process is called —",
+          "options": [
+            "layering",
+            "budding",
+            "fertilisation",
+            "pollination"
+          ],
+          "answer": "B",
+          "explanation": "Repeated cell division at one spot forms a bud, which separates to become a new hydra."
+        },
+        {
+          "question": "Mould appears on moist bread kept for three days, though the bread was fresh. Where did it come from?",
+          "options": [
+            "The bread itself turned into mould",
+            "Water used on the bread made the mould",
+            "Yeast in the bread changed into mould",
+            "Airborne spores that settled on it"
+          ],
+          "answer": "D",
+          "explanation": "Lightweight spores float everywhere in air. On moist food with nutrients they germinate and grow quickly."
+        },
+        {
+          "question": "Louis Pasteur’s experiments showed that —",
+          "options": [
+            "living things arise from non-living matter",
+            "new life comes only from existing life",
+            "microbes are made by spoiled food",
+            "cells can form from air and water"
+          ],
+          "answer": "B",
+          "explanation": "Pasteur disproved spontaneous generation; his work led to the germ theory and to sterilising food and instruments."
+        },
+        {
+          "question": "Why are offspring from asexual reproduction genetically identical to the parent?",
+          "options": [
+            "They come from mitosis, which copies chromosomes",
+            "They come from meiosis, which halves chromosomes",
+            "They get chromosomes from two different parents",
+            "They are formed by the fusion of two gametes"
+          ],
+          "answer": "A",
+          "explanation": "Mitosis gives daughter cells with the same chromosomes as the parent cell, so the offspring are clones."
+        },
+        {
+          "question": "Human body cells have 46 chromosomes. How many does a human sperm or egg have?",
+          "options": [
+            "46",
+            "92",
+            "23",
+            "12"
+          ],
+          "answer": "C",
+          "explanation": "Meiosis halves the number, so each gamete has 23. When they fuse, the zygote has 46 again."
+        },
+        {
+          "question": "Why must gametes be formed by meiosis rather than mitosis?",
+          "options": [
+            "Otherwise chromosomes would double every generation",
+            "Otherwise the gametes would be far too large to move",
+            "Otherwise the offspring would get no genetic material",
+            "Otherwise fertilisation would need no second parent"
+          ],
+          "answer": "A",
+          "explanation": "If gametes had the full set, the zygote would have twice the normal number, and it would keep doubling."
+        },
+        {
+          "question": "Three pairs of characters are each passed on independently. How many different combinations can a gamete carry?",
+          "options": [
+            "3",
+            "6",
+            "9",
+            "8"
+          ],
+          "answer": "D",
+          "explanation": "Each pair has 2 choices, so 2 × 2 × 2 = 8. With 23 pairs, the number becomes over 8 million."
+        },
+        {
+          "question": "Why does sexual reproduction help a species survive in a changing environment?",
+          "options": [
+            "It makes every offspring identical",
+            "It produces varied offspring",
+            "It is faster than asexual methods",
+            "It needs only one parent to happen"
+          ],
+          "answer": "B",
+          "explanation": "Variation means some individuals may cope better with new conditions; over time this contributes to evolution."
+        },
+        {
+          "question": "Which part of a flower produces pollen grains?",
+          "options": [
+            "Stigma",
+            "Ovary",
+            "Anther",
+            "Sepal"
+          ],
+          "answer": "C",
+          "explanation": "The stamen has a filament and an anther. The anther makes pollen grains containing the male gametes."
+        },
+        {
+          "question": "In a pea-plant experiment, which flower did NOT form a pod?",
+          "options": [
+            "A freshly opened flower left without a bag",
+            "A bud whose stamens were removed, kept bagged",
+            "A freshly opened flower kept inside a bag",
+            "An unopened bud with its stamens, kept bagged"
+          ],
+          "answer": "B",
+          "explanation": "With no stamens and the bag keeping other pollen out, no pollen reached the stigma, so no fruit formed."
+        },
+        {
+          "question": "Pollen from one maize plant reaches the stigma of another maize plant. This is —",
+          "options": [
+            "cross-pollination",
+            "self-pollination",
+            "vegetative propagation",
+            "external fertilisation"
+          ],
+          "answer": "A",
+          "explanation": "Transfer between flowers of two different plants of the same kind is cross-pollination."
+        },
+        {
+          "question": "Wheat and rice flowers have long feathery stigmas and make huge amounts of light, dry pollen. They are pollinated by —",
+          "options": [
+            "bees",
+            "birds",
+            "water",
+            "wind"
+          ],
+          "answer": "D",
+          "explanation": "Wind is wasteful, so these plants make enormous amounts of light pollen and have feathery stigmas to catch it."
+        },
+        {
+          "question": "Hibiscus flowers are brightly coloured and produce nectar. What is the main purpose of these features?",
+          "options": [
+            "To make the pollen lighter for wind",
+            "To stop any pollen reaching the stigma",
+            "To attract animal pollinators",
+            "To help the plant absorb more water"
+          ],
+          "answer": "C",
+          "explanation": "Colour, scent and nectar draw in pollinators, which carry sticky pollen from flower to flower."
+        },
+        {
+          "question": "Pollen has landed on a stigma and a pollen tube is growing down the style. What happens next?",
+          "options": [
+            "A male gamete fuses with the egg",
+            "The petals turn into the fruit wall",
+            "The anther releases more pollen grains",
+            "The stigma becomes the new seed"
+          ],
+          "answer": "A",
+          "explanation": "The pollen tube carries the male gamete to the ovule, where it fuses with the egg: this is fertilisation."
+        },
+        {
+          "question": "After fertilisation in a flower, what do the ovary and ovules become?",
+          "options": [
+            "Ovary → seed, ovules → fruit",
+            "Ovary → fruit, ovules → seeds",
+            "Ovary → petals, ovules → pollen",
+            "Both become part of the stem"
+          ],
+          "answer": "B",
+          "explanation": "The ovary enlarges into the fruit, while each fertilised ovule develops into a seed inside it."
+        },
+        {
+          "question": "Frogs lay thousands of eggs in water, but birds lay only a few. Why can birds survive with fewer eggs?",
+          "options": [
+            "Bird eggs never need any warmth to develop",
+            "Birds have no predators to eat the eggs",
+            "Frog eggs carry much more yolk than bird eggs",
+            "Internal fertilisation keeps embryos safer"
+          ],
+          "answer": "D",
+          "explanation": "In external fertilisation many eggs are lost to currents and predators. Internal fertilisation keeps the embryo safer."
+        },
+        {
+          "question": "A caterpillar feeds a lot and later changes into a butterfly. Why do many insects have such a larval stage?",
+          "options": [
+            "The larva is the stage that lays the eggs",
+            "Larvae do not need to eat anything at all",
+            "Their eggs hold only enough yolk for a larva",
+            "Adult insects cannot survive in any environment"
+          ],
+          "answer": "C",
+          "explanation": "With many small eggs, each has limited yolk. The larva feeds to build up nutrition before turning into the adult."
+        },
+        {
+          "question": "In a human female, what is ovulation?",
+          "options": [
+            "Release of an egg from an ovary",
+            "Shedding of the uterus lining",
+            "Fusion of a sperm with an egg",
+            "Growth of the foetus in the uterus"
+          ],
+          "answer": "A",
+          "explanation": "Usually one mature egg is released each cycle. Shedding of the lining is menstruation; fusion of gametes is fertilisation."
+        },
+        {
+          "question": "A girl’s period comes every 28 days. Her last one began on 5 March. When is the next one most likely to begin?",
+          "options": [
+            "28 March",
+            "2 April",
+            "5 April",
+            "19 March"
+          ],
+          "answer": "B",
+          "explanation": "March has 31 days: 26 days take you to 31 March, and 2 more give 2 April (28 days in all)."
+        },
+        {
+          "question": "The mother always passes on an X chromosome. What decides whether a baby is XX (female) or XY (male)?",
+          "options": [
+            "Whether the mother’s egg carries X or Y",
+            "The mother’s diet during the pregnancy",
+            "The number of eggs released that month",
+            "Whether the sperm carries X or Y"
+          ],
+          "answer": "D",
+          "explanation": "Eggs always carry X. A sperm carrying X gives XX; a sperm carrying Y gives XY."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "topic": "Patterns in Life: Diversity and Classification",
+      "intro": "With millions of kinds of living things on Earth, how do scientists keep track of them all? This chapter explains biodiversity and why India is a biodiversity hotspot, then follows classification from Aristotle to the five kingdom system, works through the groups of plants and animals with their key features, and ends with the hierarchy of classification and binomial (two-part) scientific names.",
+      "keyIdeas": [
+        "Endemic species live naturally in only one region; hotspots have many endemics and much habitat loss.",
+        "Five kingdoms: Monera, Protista, Fungi, Plantae, Animalia, based on cell type, cell wall, cell number and nutrition.",
+        "Plants: Thallophyta → Bryophyta → Pteridophyta → Gymnosperms → Angiosperms.",
+        "Animals are split by the notochord into non-chordates and chordates; vertebrates have a backbone.",
+        "Lower levels of the hierarchy hold fewer organisms that share more features.",
+        "Binomial names: Genus (capital) + species (lowercase), in italics, e.g. Panthera tigris."
+      ],
+      "questions": [
+        {
+          "question": "The Nilgiri tahr and the lion-tailed macaque are found naturally only in India. Such species are called —",
+          "options": [
+            "migratory species",
+            "endemic species",
+            "invasive species",
+            "extinct species"
+          ],
+          "answer": "B",
+          "explanation": "Endemic species are restricted to a particular region and are not found naturally anywhere else."
+        },
+        {
+          "question": "What makes a region a biodiversity hotspot?",
+          "options": [
+            "Many endemics and much habitat loss",
+            "A hot climate all through the year",
+            "A large human population living there",
+            "Only a few species with large numbers"
+          ],
+          "answer": "A",
+          "explanation": "Hotspots, such as the Western Ghats and the Himalayas, are rich in endemic species but have lost much natural habitat."
+        },
+        {
+          "question": "Farmers have long grown many crop varieties instead of just one. What is the main benefit?",
+          "options": [
+            "It makes every plant grow to the same height",
+            "It stops the need for any water or soil",
+            "It lowers the risk of total crop failure",
+            "It ensures all plants ripen on the same day"
+          ],
+          "answer": "C",
+          "explanation": "Different varieties cope with drought, pests or poor soil differently, so diversity protects food security."
+        },
+        {
+          "question": "Why did Aristotle’s grouping of animals by land, water and air have limits?",
+          "options": [
+            "It used only easily visible outer features",
+            "It needed powerful modern microscopes",
+            "It was based on comparing animal DNA",
+            "It placed every animal in one group"
+          ],
+          "answer": "A",
+          "explanation": "Grouping by habitat puts very different animals together, such as a whale and a fish, or a bird and a bat."
+        },
+        {
+          "question": "Why did the two-kingdom system (plants and animals) cause confusion?",
+          "options": [
+            "All plants were found to move like animals",
+            "Animals were found to make their own food",
+            "There were too few organisms to classify",
+            "Some unicellular organisms fit neither group"
+          ],
+          "answer": "D",
+          "explanation": "Amoeba and Paramecium move and are heterotrophic like animals, but they are unicellular, so a new kingdom (Protista) was added."
+        },
+        {
+          "question": "Bacteria and Amoeba are both single-celled. Why were bacteria given a separate kingdom, Monera?",
+          "options": [
+            "Bacteria can make their own food",
+            "Bacteria lack a membrane-bound nucleus",
+            "Amoeba has a cell wall of chitin",
+            "Amoeba is much smaller than bacteria"
+          ],
+          "answer": "B",
+          "explanation": "Bacteria are prokaryotes with no true nucleus; Amoeba is a eukaryote with a membrane-bound nucleus."
+        },
+        {
+          "question": "Which of these is NOT one of the criteria used in the five kingdom classification?",
+          "options": [
+            "Cell type: prokaryote or eukaryote",
+            "Number of cells in the body",
+            "The colour of the organism",
+            "Mode of nutrition"
+          ],
+          "answer": "C",
+          "explanation": "The five kingdom system uses cell type, presence of a cell wall, level of organisation and mode of nutrition."
+        },
+        {
+          "question": "Bacteria in the stomachs of cows help produce biogas from dung. Which kingdom do bacteria belong to?",
+          "options": [
+            "Protista",
+            "Monera",
+            "Fungi",
+            "Plantae"
+          ],
+          "answer": "B",
+          "explanation": "Bacteria and cyanobacteria are single-celled prokaryotes, so they are placed in Monera."
+        },
+        {
+          "question": "A single-celled organism with a true nucleus, a contractile vacuole and flagella is seen in pond water. Which kingdom is it most likely in?",
+          "options": [
+            "Protista",
+            "Monera",
+            "Fungi",
+            "Animalia"
+          ],
+          "answer": "A",
+          "explanation": "Protista holds single-celled eukaryotes that live in water or moist places, such as Paramecium and Euglena."
+        },
+        {
+          "question": "Yeast is unicellular, yet it is placed in kingdom Fungi. Why?",
+          "options": [
+            "It makes food by photosynthesis",
+            "It has no nucleus inside its cell",
+            "It moves around using flagella",
+            "Its cell wall is made of chitin"
+          ],
+          "answer": "D",
+          "explanation": "Fungal cell walls are made of chitin. Yeast shares this feature, so it is grouped with the fungi."
+        },
+        {
+          "question": "Most fungi are saprophytes. What does this mean?",
+          "options": [
+            "They make their own food using sunlight",
+            "They catch and swallow small animals",
+            "They absorb food from dead, decaying matter",
+            "They live only inside other plants"
+          ],
+          "answer": "C",
+          "explanation": "Saprophytic fungi break down fallen leaves and dead organisms, returning minerals to the soil as decomposers."
+        },
+        {
+          "question": "A lichen is made of two partners living together. Which two?",
+          "options": [
+            "An alga and a fungus",
+            "A moss and a fern",
+            "A bacterium and a virus",
+            "An insect and a plant"
+          ],
+          "answer": "A",
+          "explanation": "The alga photosynthesises and makes food; the fungus gives protection. Lichens also act as indicators of air quality."
+        },
+        {
+          "question": "Why are bryophytes like mosses called the ‘amphibians’ of the plant kingdom?",
+          "options": [
+            "They can live only fully under water",
+            "They grow on land but need water to breed",
+            "They have true roots, stems and leaves",
+            "They make seeds that float on water"
+          ],
+          "answer": "B",
+          "explanation": "Bryophytes grow on damp land, but their male reproductive cells must swim through water to reach the female cells."
+        },
+        {
+          "question": "A cross-section of a fern stem shows xylem and phloem. What does this tell us about ferns?",
+          "options": [
+            "They make seeds that are enclosed in fruits",
+            "They have no roots, stems or leaves at all",
+            "They do not need water to reproduce",
+            "They have tissue that transports materials"
+          ],
+          "answer": "D",
+          "explanation": "Pteridophytes have true roots, stems and leaves with vascular tissue, though they still need water for reproduction and make no seeds."
+        },
+        {
+          "question": "Pine trees have seeds that sit exposed on cones, not inside fruits. Which group are they in?",
+          "options": [
+            "Angiosperms",
+            "Bryophytes",
+            "Gymnosperms",
+            "Pteridophytes"
+          ],
+          "answer": "C",
+          "explanation": "Gymnosperm means ‘naked seed’. Their seeds are not enclosed in fruits, and fertilisation does not need water."
+        },
+        {
+          "question": "Which plant group is the most diverse on Earth?",
+          "options": [
+            "Angiosperms (flowering plants)",
+            "Gymnosperms (cone-bearing plants)",
+            "Bryophytes (mosses and liverworts)",
+            "Thallophytes (algae)"
+          ],
+          "answer": "A",
+          "explanation": "Flowers attract pollinators and fruits help spread seeds, letting angiosperms live in a very wide range of places."
+        },
+        {
+          "question": "A sponge has many pores through which water flows, carrying food and oxygen to its cells. Which phylum is it in?",
+          "options": [
+            "Cnidaria",
+            "Porifera",
+            "Annelida",
+            "Mollusca"
+          ],
+          "answer": "B",
+          "explanation": "Porifera means ‘pore-bearers’. Sponges are multicellular but have no true tissues or organs."
+        },
+        {
+          "question": "Hydra and jellyfish catch prey with tentacles but have only one body opening. Which group are they in?",
+          "options": [
+            "Porifera",
+            "Nematoda",
+            "Echinodermata",
+            "Cnidaria"
+          ],
+          "answer": "D",
+          "explanation": "Cnidarians have true tissues and tentacles for catching food, but one opening serves for both taking in food and removing waste."
+        },
+        {
+          "question": "Earthworms are divided into many ring-like segments. What advantage does segmentation give?",
+          "options": [
+            "More flexible, better-controlled movement",
+            "A hard outer skeleton for protection",
+            "The ability to make food from sunlight",
+            "Breathing through gills under water"
+          ],
+          "answer": "A",
+          "explanation": "Annelids have muscles and a nerve cord, and segments let them control movement precisely."
+        },
+        {
+          "question": "A beetle and an earthworm both have segmented bodies. What feature places the beetle in Arthropoda?",
+          "options": [
+            "A soft body with no legs at all",
+            "Many pores all over its body",
+            "Jointed legs and an exoskeleton",
+            "A spiny skin over an inner skeleton"
+          ],
+          "answer": "C",
+          "explanation": "Arthropods have jointed appendages and an exoskeleton that protects them and reduces water loss."
+        },
+        {
+          "question": "Starfish and sea urchins have spiny skin and an internal skeleton of calcium carbonate. They belong to —",
+          "options": [
+            "Arthropoda",
+            "Mollusca",
+            "Echinodermata",
+            "Porifera"
+          ],
+          "answer": "C",
+          "explanation": "Echinoderm means ‘spiny skin’. They have an internal skeleton even though they lack a notochord."
+        },
+        {
+          "question": "Which feature divides the animal kingdom into non-chordates and chordates?",
+          "options": [
+            "The notochord",
+            "The number of legs",
+            "The type of body covering",
+            "The size of the animal"
+          ],
+          "answer": "A",
+          "explanation": "Chordates have a notochord, a flexible rod, at some stage of life; non-chordates (invertebrates) never do."
+        },
+        {
+          "question": "In the classification hierarchy, which group has fewer members that share more features in common?",
+          "options": [
+            "Kingdom",
+            "Class",
+            "Phylum",
+            "Genus"
+          ],
+          "answer": "D",
+          "explanation": "As you move down the hierarchy, groups get smaller and more alike. A genus is nested inside a class."
+        },
+        {
+          "question": "The mango is Mangifera indica. Which rule for writing scientific names does it follow?",
+          "options": [
+            "Both words always start with a capital",
+            "Genus capitalised, species in lowercase",
+            "The species is written before the genus",
+            "Both words are written in plain capitals"
+          ],
+          "answer": "B",
+          "explanation": "The genus starts with a capital letter, the species is all lowercase, and the name is printed in italics (or underlined when handwritten)."
+        },
+        {
+          "question": "The tiger is Panthera tigris and the lion is Panthera leo. What does the shared word ‘Panthera’ show?",
+          "options": [
+            "They belong to the same species",
+            "They can always interbreed freely",
+            "They live in exactly the same place",
+            "They belong to the same genus"
+          ],
+          "answer": "D",
+          "explanation": "The first word is the genus, a group of closely related species. The second word names the species."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "topic": "Earth as a System: Energy, Matter, and Life",
+      "intro": "Snow on a mountain, the air you breathe, the soil under a farm and the fish in the sea are all linked. This chapter treats Earth as one system of interacting spheres, shows how uneven heating by the Sun drives winds and ocean currents, explains the layers of the atmosphere and the greenhouse effect, and follows the water, carbon, nitrogen and oxygen cycles, including how human activity is changing them.",
+      "keyIdeas": [
+        "Earth’s spheres: geosphere, hydrosphere, cryosphere, atmosphere and biosphere; a change in one affects the others.",
+        "Insolation is the solar radiation reaching the surface; the solar constant is about 1.4 kW/m² at the top of the atmosphere.",
+        "Albedo is the fraction of sunlight a surface reflects; snow is high, dark soil and oceans are low.",
+        "Weather happens in the troposphere; the ozone layer in the stratosphere absorbs UV rays.",
+        "Uneven heating creates pressure differences that drive winds and ocean currents.",
+        "Carbon, nitrogen, oxygen and water are recycled between living and non-living parts of Earth."
+      ],
+      "questions": [
+        {
+          "question": "Himalayan glaciers and polar ice caps belong to which of Earth’s spheres?",
+          "options": [
+            "Hydrosphere",
+            "Cryosphere",
+            "Geosphere",
+            "Biosphere"
+          ],
+          "answer": "B",
+          "explanation": "The cryosphere is water in its solid form, such as ice and snow. Liquid water is part of the hydrosphere."
+        },
+        {
+          "question": "Several winters bring very little snow to a mountain area. What is the most likely effect the next summer?",
+          "options": [
+            "Lower lake levels and less grass for grazing",
+            "Higher lake levels and more grass for grazing",
+            "No change, as snow and lakes are not linked",
+            "More snow falls in summer to make up for it"
+          ],
+          "answer": "A",
+          "explanation": "Less melting snow means less water reaching lakes, which affects plants and animals: a change in one sphere spreads to others."
+        },
+        {
+          "question": "Solar radiation reaches Earth through the near vacuum of space. What does this tell us about it?",
+          "options": [
+            "It is a type of mechanical wave",
+            "It travels as a sound wave",
+            "It needs air to travel through",
+            "It is made of EM waves"
+          ],
+          "answer": "D",
+          "explanation": "Electromagnetic waves travel through vacuum at the speed of light, 3 × 10⁸ m/s. Sound needs a medium."
+        },
+        {
+          "question": "About 99 % of the Sun’s energy reaching Earth is in which part of the spectrum?",
+          "options": [
+            "Gamma rays and X-rays",
+            "Microwaves and radio waves",
+            "UV, visible and infrared",
+            "Only visible light"
+          ],
+          "answer": "C",
+          "explanation": "These three regions shape Earth’s climate and support life. Gamma and X-rays are mostly filtered out high in the atmosphere."
+        },
+        {
+          "question": "Which part of the Sun’s radiation provides the energy for photosynthesis?",
+          "options": [
+            "Visible light",
+            "Gamma rays",
+            "Radio waves",
+            "X-rays"
+          ],
+          "answer": "A",
+          "explanation": "Visible light reaches the surface and is used by plants to make food, the base of most food chains."
+        },
+        {
+          "question": "Why is the insolation at Earth’s surface (about 1 kW/m²) less than the solar constant (about 1.4 kW/m²)?",
+          "options": [
+            "The Sun’s energy output drops sharply every night",
+            "Air, clouds and dust absorb or scatter some",
+            "The solar constant is measured in another unit",
+            "Earth’s surface gives some energy back to the Sun"
+          ],
+          "answer": "B",
+          "explanation": "The solar constant is measured at the top of the atmosphere. Some energy is absorbed or scattered on the way down."
+        },
+        {
+          "question": "Sunlight delivers 1 kW per m² to a 2 m² solar panel for 1 hour. How much solar energy falls on it?",
+          "options": [
+            "2 kJ (2000 J)",
+            "3.6 MJ (3 600 000 J)",
+            "120 kJ (120 000 J)",
+            "7.2 MJ (7 200 000 J)"
+          ],
+          "answer": "D",
+          "explanation": "E = intensity × area × time = 1000 J/s/m² × 2 m² × 3600 s = 7 200 000 J."
+        },
+        {
+          "question": "What is the albedo of a surface?",
+          "options": [
+            "The heat it gives off at night",
+            "The amount of sunlight it absorbs",
+            "The fraction of sunlight it reflects",
+            "The time it takes to warm up"
+          ],
+          "answer": "C",
+          "explanation": "Albedo comes from the Latin for ‘whiteness’. High-albedo surfaces reflect more light and stay cooler."
+        },
+        {
+          "question": "Which surface has the highest albedo?",
+          "options": [
+            "Fresh snow",
+            "Black soil",
+            "Ocean water",
+            "Asphalt road"
+          ],
+          "answer": "A",
+          "explanation": "Snow and ice reflect most of the sunlight falling on them, which helps keep polar regions cold."
+        },
+        {
+          "question": "Why are cities often warmer than nearby villages, especially at night?",
+          "options": [
+            "Cities are always located closer to the equator",
+            "Concrete and asphalt store heat, release it later",
+            "City buildings block all of the cooling winds",
+            "Villages receive less sunlight during the day"
+          ],
+          "answer": "B",
+          "explanation": "Built-up materials absorb solar radiation and re-radiate heat, while rural areas stay cooler through shade and transpiration. This is the urban heat island effect."
+        },
+        {
+          "question": "Why are regions near the equator warmer than the poles?",
+          "options": [
+            "The equator is closer to the Sun",
+            "The poles have no atmosphere",
+            "The equator has more oceans",
+            "Sunlight there is more concentrated"
+          ],
+          "answer": "D",
+          "explanation": "On a spherical Earth, the Sun’s rays strike the equator more directly, concentrating the energy. At the poles the same energy spreads over a larger area."
+        },
+        {
+          "question": "In which layer of the atmosphere does almost all weather happen?",
+          "options": [
+            "Troposphere",
+            "Stratosphere",
+            "Mesosphere",
+            "Thermosphere"
+          ],
+          "answer": "A",
+          "explanation": "The troposphere (average height about 12 km) is heated from the ground; rising warm air drives winds, clouds and storms."
+        },
+        {
+          "question": "In the troposphere, temperature falls by about 6.5 °C per km. If it is 30 °C at ground level, roughly how warm is it 4 km up?",
+          "options": [
+            "About 26 °C",
+            "About 56 °C",
+            "About 4 °C",
+            "About 23.5 °C"
+          ],
+          "answer": "C",
+          "explanation": "The fall is 6.5 × 4 = 26 °C, so the temperature is about 30 − 26 = 4 °C."
+        },
+        {
+          "question": "Temperature rises with height in the stratosphere. Why?",
+          "options": [
+            "It is nearer to the hot core of Earth",
+            "Clouds trap heat in this layer",
+            "Ozone there absorbs UV rays from the Sun",
+            "Winds there move faster than sound"
+          ],
+          "answer": "C",
+          "explanation": "The ozone layer absorbs ultraviolet radiation and warms the stratosphere, which also keeps air there calm."
+        },
+        {
+          "question": "How do greenhouse gases keep Earth warm enough for life?",
+          "options": [
+            "They trap heat given off by Earth’s surface",
+            "They block sunlight from reaching the ground",
+            "They make the Sun send out more energy",
+            "They reflect most of the sunlight back to space"
+          ],
+          "answer": "A",
+          "explanation": "The surface absorbs sunlight and re-radiates infrared heat. CO₂, methane and water vapour absorb some of it and stop it escaping."
+        },
+        {
+          "question": "Mercury is closer to the Sun, yet Venus is hotter. Why?",
+          "options": [
+            "It spins much faster than Mercury",
+            "It has a much larger, hotter core",
+            "Mercury is coated in reflective ice",
+            "Its thick atmosphere traps heat"
+          ],
+          "answer": "D",
+          "explanation": "Venus’s dense atmosphere traps heat so strongly that its surface is hotter than Mercury’s, despite being farther away."
+        },
+        {
+          "question": "What helped the ozone layer begin to recover?",
+          "options": [
+            "Planting trees around Antarctica",
+            "Cutting CFC use worldwide",
+            "Burning more fossil fuels",
+            "Building more coastal cities"
+          ],
+          "answer": "B",
+          "explanation": "CFCs from refrigerators and aerosols destroyed ozone. The Montreal Protocol reduced their use, and the layer is slowly healing."
+        },
+        {
+          "question": "On a sunny morning in a hilly town, air flows up the slopes from the valley floor. What is this called?",
+          "options": [
+            "A mountain breeze",
+            "A sea breeze",
+            "An ocean current",
+            "A valley breeze"
+          ],
+          "answer": "D",
+          "explanation": "Sunlit slopes heat faster, so warm air there rises and cooler valley air moves up to replace it. At night the flow reverses (mountain breeze)."
+        },
+        {
+          "question": "Planetary winds do not blow straight from high- to low-pressure belts. Why do they curve?",
+          "options": [
+            "Because mountains block their path",
+            "Because Earth rotates on its axis",
+            "Because the Sun pulls on the air",
+            "Because the oceans are salty"
+          ],
+          "answer": "B",
+          "explanation": "Earth’s rotation deflects winds to the right in the Northern Hemisphere and to the left in the Southern Hemisphere."
+        },
+        {
+          "question": "Many ports in north-western Europe stay ice-free in winter despite being far north. Why?",
+          "options": [
+            "A warm current brings tropical heat",
+            "The sea there is much less salty than elsewhere",
+            "Strong sunlight reaches these ports all winter",
+            "Ships break up all the ice as it starts to form"
+          ],
+          "answer": "A",
+          "explanation": "The North Atlantic Drift, an extension of the Gulf Stream, brings warm water and moderates the climate."
+        },
+        {
+          "question": "In the fast carbon cycle, how do plants take carbon out of the atmosphere?",
+          "options": [
+            "Respiration absorbs CO₂ into their roots",
+            "Plants turn CO₂ directly into coal",
+            "Photosynthesis turns CO₂ into glucose",
+            "Plants store CO₂ as gas in their leaves"
+          ],
+          "answer": "C",
+          "explanation": "Plants use sunlight to convert CO₂ and water into glucose. Respiration and decay later return CO₂ to the air."
+        },
+        {
+          "question": "Plants cannot use nitrogen gas from the air directly. How does it first enter living things?",
+          "options": [
+            "Bacteria like Rhizobium fix it",
+            "Leaves take it in through stomata",
+            "Animals pass it on to plants",
+            "Rain turns it into glucose"
+          ],
+          "answer": "A",
+          "explanation": "Nitrogen-fixing bacteria in root nodules and soil (plus lightning and the Haber-Bosch process) turn N₂ into compounds plants can absorb."
+        },
+        {
+          "question": "Which process returns nitrogen gas to the atmosphere?",
+          "options": [
+            "Nitrification",
+            "Ammonification",
+            "Assimilation",
+            "Denitrification"
+          ],
+          "answer": "D",
+          "explanation": "Denitrifying bacteria such as Pseudomonas turn nitrates back into N₂ gas, completing the nitrogen cycle."
+        },
+        {
+          "question": "Too much fertiliser washes into a lake, algae grow rapidly and fish die. What is this called?",
+          "options": [
+            "Denitrification",
+            "Eutrophication",
+            "Transpiration",
+            "Infiltration"
+          ],
+          "answer": "B",
+          "explanation": "Excess nitrates feed algal blooms; when the algae die and decay, oxygen in the water runs low and fish die."
+        },
+        {
+          "question": "Which pair of processes uses up oxygen from the atmosphere?",
+          "options": [
+            "Photosynthesis and respiration",
+            "Photosynthesis and evaporation",
+            "Respiration and combustion",
+            "Combustion and photosynthesis"
+          ],
+          "answer": "C",
+          "explanation": "Respiration and burning use O₂ and release CO₂. Photosynthesis restores the oxygen."
+        }
+      ]
+    }
+  ],
+  "maths": [],
+  "english": []
+}

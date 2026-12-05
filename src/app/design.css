@@ -262,3 +262,6 @@ html .tpg-result > .text-6xl { display: none; }
 .tpg-ficon svg { display: block; }
 .tpg-ficon.is-sm { width: 40px; height: 40px; border-radius: 12px; box-shadow: 2px 2px 0 #111; }
 .tpg-ficon-bare { display: inline-flex; align-items: center; }
+
+/* Answer explanation under the cheer line */
+html .tpg-explain { background: #fffbea; border: 2px solid #111; border-radius: 12px; padding: 10px 14px; }

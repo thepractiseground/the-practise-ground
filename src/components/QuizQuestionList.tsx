@@ -9,7 +9,7 @@
 const LABELS = ["A", "B", "C", "D", "E"];
 
 interface QuizQuestionListProps {
-  questions: { question: string; options?: string[]; answer?: string }[];
+  questions: { question: string; options?: string[]; answer?: string; explanation?: string }[];
   topic: string;
   subject?: string;
   grade?: number;
@@ -52,6 +52,7 @@ export default function QuizQuestionList({
               {q.options && q.answer && q.options[LABELS.indexOf(q.answer)] !== undefined && (
                 <span className="block ml-5 mt-0.5 text-gray-500">
                   Answer: <span className="font-medium text-gray-700">{q.answer}) {q.options[LABELS.indexOf(q.answer)]}</span>
+                  {q.explanation && <span className="block text-gray-500">{q.explanation}</span>}
                 </span>
               )}
             </li>

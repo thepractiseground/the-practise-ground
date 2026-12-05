@@ -82,6 +82,17 @@ export default async function ScienceGradePage({ params }: Props) {
         </div>
       </section>
 
+      {grade === 9 && (
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+          <Link href="/ncert/class-9/science" className="tpg-card block bg-white rounded-xl p-4 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+            <span className="text-xs font-semibold uppercase tracking-wide text-purple-700">New NCERT 2026-27</span>
+            <span className="block font-semibold text-brand-navy mt-1">
+              Using the new <i>Exploration</i> textbook? Practise chapter by chapter, with answers explained →
+            </span>
+          </Link>
+        </div>
+      )}
+
       {/* Week Grid */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {weeks.length > 0 ? (

@@ -18,11 +18,16 @@ export default function robots(): MetadataRoute.Robots {
       "https://www.thepractiseground.in/quiz/sitemap.xml",
       "https://www.thepractiseground.in/quiz/maths/sitemap.xml",
       "https://www.thepractiseground.in/quiz/science/sitemap.xml",
+      "https://www.thepractiseground.in/quiz/physics/sitemap.xml",
+      "https://www.thepractiseground.in/quiz/chemistry/sitemap.xml",
+      "https://www.thepractiseground.in/quiz/biology/sitemap.xml",
+      "https://www.thepractiseground.in/quiz/maths-higher/sitemap.xml",
       "https://www.thepractiseground.in/quiz/english/sitemap.xml",
       "https://www.thepractiseground.in/quiz/spanish/sitemap.xml",
       "https://www.thepractiseground.in/quiz/french/sitemap.xml",
       "https://www.thepractiseground.in/quiz/german/sitemap.xml",
       "https://www.thepractiseground.in/third-language/sitemap.xml",
+      "https://www.thepractiseground.in/ncert/sitemap.xml",
     ],
   };
 }

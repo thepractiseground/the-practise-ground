@@ -341,6 +341,11 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
             <span>{cheer(selected === q.answer, currentQ)}</span>
           </p>
         )}
+        {showResult && q.explanation && (
+          <p className="tpg-explain mt-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <b>Why: </b>{q.explanation}
+          </p>
+        )}
 
         {/* Action Button */}
         <div className="mt-6 flex justify-end">

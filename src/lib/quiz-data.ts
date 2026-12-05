@@ -4,6 +4,8 @@ export interface Question {
   question: string;
   options: string[];
   answer: string;
+  /** Optional one-line reason, shown after answering and in the answer list. */
+  explanation?: string;
 }
 
 export interface Week {
