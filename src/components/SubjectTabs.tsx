@@ -50,7 +50,7 @@ export default function SubjectTabs({ children }: { children: ReactNode }) {
       {/* Sticky tab bar */}
       <div
         ref={tabBarRef}
-        className="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm"
+        className="tpg-tabbar sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div
@@ -69,7 +69,7 @@ export default function SubjectTabs({ children }: { children: ReactNode }) {
                   tabIndex={isActive ? 0 : -1}
                   onClick={() => switchTab(tab.id)}
                   onKeyDown={(e) => handleKeyDown(e, idx)}
-                  className={`flex items-center gap-1.5 sm:gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-sm sm:text-base font-semibold whitespace-nowrap transition-all duration-200 ${
+                  className={`tpg-tab flex items-center gap-1.5 sm:gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-sm sm:text-base font-semibold whitespace-nowrap transition-all duration-200 ${
                     isActive
                       ? "bg-brand-navy text-white shadow-md scale-105"
                       : "bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-gray-800"

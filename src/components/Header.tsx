@@ -82,12 +82,12 @@ export default function Header() {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <header className="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+    <header className="tpg-header bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="border-2 border-gray-800 rounded-md px-2 py-1">
+            <div className="tpg-logo border-2 border-gray-800 rounded-md px-2 py-1">
               <span className="text-[10px] text-gray-600 block leading-tight">THE</span>
               <span className="text-sm font-bold text-brand-orange leading-tight">PRACTISE</span>
               <span className="text-[10px] text-gray-800 block leading-tight tracking-[0.25em]">GROUND</span>
@@ -95,7 +95,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="tpg-nav hidden md:flex items-center gap-8">
             <div className="relative group">
               <button className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1">
                 Quizzes
@@ -197,7 +197,7 @@ export default function Header() {
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden p-3 min-h-11 min-w-11 flex items-center justify-center text-gray-700"
+            className="tpg-menu-btn md:hidden p-3 min-h-11 min-w-11 flex items-center justify-center text-gray-700"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >

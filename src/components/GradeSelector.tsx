@@ -81,7 +81,7 @@ export default function GradeSelector({ totalQuestions }: { totalQuestions: numb
   };
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-8 text-center">
+    <section className="tpg-hero max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-8 text-center">
       {/* Main headline */}
       <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-navy mb-3 leading-tight">
         Free Weekly Quizzes for{" "}
@@ -108,7 +108,7 @@ export default function GradeSelector({ totalQuestions }: { totalQuestions: numb
               <button
                 key={grade}
                 onClick={() => handleGradeClick(grade)}
-                className={`
+                className={`tpg-grade-btn ${isSelected ? "is-on" : ""}
                   min-w-[52px] min-h-[48px] px-4 py-2.5 rounded-xl text-base font-bold
                   transition-all duration-200 cursor-pointer
                   ${
@@ -143,7 +143,7 @@ export default function GradeSelector({ totalQuestions }: { totalQuestions: numb
                 <Link
                   key={subj.name}
                   href={subj.href}
-                  className={`group block rounded-xl bg-gradient-to-br ${subj.color} p-4 shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-200`}
+                  className={`tpg-subj-card group block rounded-xl bg-gradient-to-br ${subj.color} p-4 shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-200`}
                 >
                   <div className="flex items-center gap-2 mb-1">
                     <span className="text-xl">{subj.emoji}</span>

@@ -25,12 +25,12 @@ export default function HeroImage({
         src={src}
         alt={alt}
         fill
-        className="object-cover"
+        className="tpg-heroimg object-cover"
         sizes="(max-width: 768px) 100vw, 1280px"
         priority
       />
       <div
-        className="absolute inset-0"
+        className="tpg-hero-overlay absolute inset-0"
         style={{ backgroundColor: `rgba(0,0,0,${overlay})` }}
       />
     </>

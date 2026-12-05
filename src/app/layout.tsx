@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Open_Sans, Varela_Round } from "next/font/google";
 import "./globals.css";
+import "./design.css";
+import DesignSwitcher, { DESIGN_INIT_SCRIPT } from "@/components/DesignSwitcher";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ThemeProvider from "@/components/ThemeProvider";
@@ -64,8 +66,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${openSans.variable} ${varelaRound.variable}`}>
+    <html lang="en" className={`${openSans.variable} ${varelaRound.variable}`} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: DESIGN_INIT_SCRIPT }} />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <script
@@ -88,6 +91,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <main>{children}</main>
           <Footer />
           <FloatingPromoBar />
+          <DesignSwitcher />
         </ThemeProvider>
       </body>
     </html>

@@ -12,7 +12,7 @@ export default function StatsBar({ totalQuestions }: { totalQuestions: number })
   ];
 
   return (
-    <section className="border-y border-gray-200/60 bg-white/60 backdrop-blur-sm">
+    <section className="tpg-stats border-y border-gray-200/60 bg-white/60 backdrop-blur-sm">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4">
         <div className="flex items-center justify-around gap-2 sm:gap-6">
           {stats.map((s) => (

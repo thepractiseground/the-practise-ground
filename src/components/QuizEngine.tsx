@@ -85,7 +85,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
     return (
       <div className="max-w-2xl mx-auto">
         {/* Score Card */}
-        <div className="bg-white rounded-2xl shadow-lg p-8 text-center mb-8">
+        <div className="tpg-result bg-white rounded-2xl shadow-lg p-8 text-center mb-8">
           <div className="text-6xl mb-4">
             {percentage >= 80 ? "🏆" : percentage >= 60 ? "⭐" : percentage >= 40 ? "💪" : "📚"}
           </div>
@@ -263,38 +263,38 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
   return (
     <div className="max-w-2xl mx-auto">
       {/* Progress */}
-      <div className="mb-6">
+      <div className="tpg-progress mb-6">
         <div className="flex justify-between items-center mb-2">
           <span className="text-xs sm:text-sm text-gray-500">Question {currentQ + 1} of {questions.length}</span>
           <span className="text-xs sm:text-sm font-semibold text-brand-orange">{score} correct so far</span>
         </div>
         <div className="w-full bg-gray-200 rounded-full h-2">
-          <div className="bg-brand-orange h-2 rounded-full transition-all duration-300" style={{ width: `${((currentQ + 1) / questions.length) * 100}%` }} />
+          <div className="tpg-progress-fill bg-brand-orange h-2 rounded-full transition-all duration-300" style={{ width: `${((currentQ + 1) / questions.length) * 100}%` }} />
         </div>
       </div>
 
       {/* Question Card */}
-      <div className="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
-        <h3 className="text-lg sm:text-xl font-semibold text-gray-800 mb-6 leading-relaxed">{q.question}</h3>
+      <div className="tpg-qcard bg-white rounded-2xl shadow-lg p-6 sm:p-8">
+        <h3 className="tpg-qtext text-lg sm:text-xl font-semibold text-gray-800 mb-6 leading-relaxed">{q.question}</h3>
 
         <div className="space-y-3">
           {q.options.map((opt, idx) => {
             const label = optionLabels[idx];
             const isSelected = selected === label;
             const isCorrect = label === q.answer;
-            let classes = "w-full text-left p-4 rounded-xl border-2 transition-all duration-200 flex items-start gap-3 min-h-14 ";
+            let classes = "tpg-opt w-full text-left p-4 rounded-xl border-2 transition-all duration-200 flex items-start gap-3 min-h-14 ";
 
             if (showResult) {
               if (isCorrect) {
-                classes += "border-green-400 bg-green-50 text-green-800";
+                classes += "is-correct border-green-400 bg-green-50 text-green-800";
               } else if (isSelected && !isCorrect) {
-                classes += "border-red-400 bg-red-50 text-red-800";
+                classes += "is-wrong border-red-400 bg-red-50 text-red-800";
               } else {
-                classes += "border-gray-200 bg-gray-50 text-gray-400";
+                classes += "is-dim border-gray-200 bg-gray-50 text-gray-400";
               }
             } else {
               if (isSelected) {
-                classes += "border-brand-orange bg-brand-orange/10 text-brand-orange ring-2 ring-brand-orange/20";
+                classes += "is-selected border-brand-orange bg-brand-orange/10 text-brand-orange ring-2 ring-brand-orange/20";
               } else {
                 classes += "border-gray-200 hover:border-brand-orange hover:bg-brand-orange/5 text-gray-700 cursor-pointer";
               }
@@ -302,7 +302,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
 
             return (
               <button key={label} onClick={() => handleSelect(label)} className={classes} disabled={showResult}>
-                <span className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold shrink-0 ${
+                <span className={`tpg-opt-badge w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold shrink-0 ${
                   showResult && isCorrect ? "bg-green-400 text-white" :
                   showResult && isSelected && !isCorrect ? "bg-red-400 text-white" :
                   isSelected ? "bg-brand-orange text-white" :
@@ -322,12 +322,12 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
             <button
               onClick={handleCheck}
               disabled={!selected}
-              className="bg-brand-orange text-white px-8 py-3 rounded-xl font-semibold disabled:opacity-40 disabled:cursor-not-allowed hover:opacity-85 transition-all"
+              className="tpg-btn tpg-btn-primary bg-brand-orange text-white px-8 py-3 rounded-xl font-semibold disabled:opacity-40 disabled:cursor-not-allowed hover:opacity-85 transition-all"
             >
               Check Answer
             </button>
           ) : (
-            <button onClick={handleNext} className="bg-brand-navy text-white px-8 py-3 rounded-xl font-semibold hover:opacity-85 transition-all">
+            <button onClick={handleNext} className="tpg-btn tpg-btn-dark bg-brand-navy text-white px-8 py-3 rounded-xl font-semibold hover:opacity-85 transition-all">
               {currentQ < questions.length - 1 ? "Next Question →" : "See Results"}
             </button>
           )}

@@ -75,16 +75,16 @@ export default function Home() {
       <SubjectTabs>
         {/* ── English Tab ── */}
         <section data-tab="english" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-          <div className="relative overflow-hidden rounded-2xl mb-6 p-6">
+          <div className="tpg-banner relative overflow-hidden rounded-2xl mb-6 p-6">
             <Image
               src="/images/og/og-english.png"
               alt="English grammar and vocabulary quiz practice for Grades 5 to 12"
               fill
-              className="object-cover"
+              className="tpg-heroimg object-cover"
               sizes="(max-width: 768px) 100vw, 1280px"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-orange-600/75 to-amber-500/65" />
+            <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-orange-600/75 to-amber-500/65" />
             <div className="relative z-10 flex items-center gap-3">
               <span className="text-3xl">📝</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white">English Quizzes</h2>
@@ -102,7 +102,7 @@ export default function Home() {
                 <Link
                   key={grade}
                   href={`/quiz/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -126,15 +126,15 @@ export default function Home() {
 
         {/* ── Maths Tab (Standard + Higher) ── */}
         <section data-tab="maths" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-          <div className="relative overflow-hidden rounded-2xl mb-6 p-6">
+          <div className="tpg-banner relative overflow-hidden rounded-2xl mb-6 p-6">
             <Image
               src="/images/og/og-maths.png"
               alt="Maths quiz practice covering arithmetic, algebra and geometry for Grades 5 to 12"
               fill
-              className="object-cover"
+              className="tpg-heroimg object-cover"
               sizes="(max-width: 768px) 100vw, 1280px"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-emerald-600/75 to-teal-500/65" />
+            <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-600/75 to-teal-500/65" />
             <div className="relative z-10 flex items-center gap-3">
               <span className="text-3xl">🔢</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white">Maths Quizzes</h2>
@@ -152,7 +152,7 @@ export default function Home() {
                 <Link
                   key={grade}
                   href={`/quiz/maths/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -189,7 +189,7 @@ export default function Home() {
                 <Link
                   key={`mh-${grade}`}
                   href={`/quiz/maths-higher/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -217,15 +217,15 @@ export default function Home() {
 
         {/* ── Science Tab (Combined + Physics/Chemistry/Biology) ── */}
         <section data-tab="science" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-          <div className="relative overflow-hidden rounded-2xl mb-6 p-6">
+          <div className="tpg-banner relative overflow-hidden rounded-2xl mb-6 p-6">
             <Image
               src="/images/og/og-science.png"
               alt="Science quiz practice covering physics, chemistry and biology for Grades 5 to 12"
               fill
-              className="object-cover"
+              className="tpg-heroimg object-cover"
               sizes="(max-width: 768px) 100vw, 1280px"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-purple-600/75 to-indigo-500/65" />
+            <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-purple-600/75 to-indigo-500/65" />
             <div className="relative z-10 flex items-center gap-3">
               <span className="text-3xl">🔬</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white">Science Quizzes</h2>
@@ -243,7 +243,7 @@ export default function Home() {
                 <Link
                   key={grade}
                   href={`/quiz/science/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -279,7 +279,7 @@ export default function Home() {
                 <Link
                   key={`phy-${grade}`}
                   href={`/quiz/physics/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -315,7 +315,7 @@ export default function Home() {
                 <Link
                   key={`chem-${grade}`}
                   href={`/quiz/chemistry/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -351,7 +351,7 @@ export default function Home() {
                 <Link
                   key={`bio-${grade}`}
                   href={`/quiz/biology/${grade}`}
-                  className={`group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                  className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
@@ -376,15 +376,15 @@ export default function Home() {
 
         {/* ── Languages Tab ── */}
         <section data-tab="languages" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-          <div className="relative overflow-hidden rounded-2xl p-6 sm:p-8 mb-6">
+          <div className="tpg-banner relative overflow-hidden rounded-2xl p-6 sm:p-8 mb-6">
             <Image
               src="/images/og/og-languages.png"
               alt="Language quizzes for English, Spanish, French and German — CEFR aligned"
               fill
-              className="object-cover"
+              className="tpg-heroimg object-cover"
               sizes="(max-width: 768px) 100vw, 1280px"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 to-indigo-800/60" />
+            <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-blue-900/80 to-indigo-800/60" />
             <div className="relative z-10 flex items-center gap-3 mb-1">
               <span className="text-3xl">🌍</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white">Language Quizzes</h2>
@@ -405,7 +405,7 @@ export default function Home() {
               <Link
                 key={lang.name}
                 href={lang.href}
-                className={`group block rounded-2xl bg-gradient-to-br ${lang.color} p-5 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
+                className={`tpg-card group block rounded-2xl bg-gradient-to-br ${lang.color} p-5 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
               >
                 <div className="flex items-center gap-3 mb-3">
                   <span className="text-2xl">{lang.emoji}</span>
@@ -430,7 +430,7 @@ export default function Home() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
         <Link
           href="/fun"
-          className="group block bg-gradient-to-r from-rose-50 via-purple-50 to-indigo-50 border border-purple-200/60 rounded-2xl p-5 sm:p-6 hover:shadow-lg hover:border-purple-300 transition-all duration-200"
+          className="tpg-funcard group block bg-gradient-to-r from-rose-50 via-purple-50 to-indigo-50 border border-purple-200/60 rounded-2xl p-5 sm:p-6 hover:shadow-lg hover:border-purple-300 transition-all duration-200"
         >
           <div className="flex items-center gap-4">
             <div className="text-3xl sm:text-4xl shrink-0">🧠</div>
@@ -450,7 +450,7 @@ export default function Home() {
       </section>
 
       {/* Features Section */}
-      <section className="bg-white py-16">
+      <section className="tpg-features bg-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-brand-navy text-center mb-12">Why Practise With Us?</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -497,7 +497,7 @@ export default function Home() {
                 a: "Yes! Our questions are designed to supplement school-level practice and are useful for students following CBSE, ICSE, and state board curricula.",
               },
             ].map((faq) => (
-              <details key={faq.q} className="group border rounded-xl p-4 hover:shadow-sm transition-shadow">
+              <details key={faq.q} className="tpg-faq group border rounded-xl p-4 hover:shadow-sm transition-shadow">
                 <summary className="font-semibold text-brand-navy cursor-pointer list-none flex justify-between items-center">
                   {faq.q}
                   <svg className="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
