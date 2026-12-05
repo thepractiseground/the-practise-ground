@@ -15,6 +15,7 @@ import SubjectTabs from "@/components/SubjectTabs";
 import GradeSelector from "@/components/GradeSelector";
 import StatsBar from "@/components/StatsBar";
 import CardProgress from "@/components/CardProgress";
+import FeatureIcon from "@/components/FeatureIcon";
 
 
 export default function Home() {
@@ -87,7 +88,7 @@ export default function Home() {
             />
             <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-orange-600/75 to-amber-500/65" />
             <div className="relative z-10 flex items-center gap-3">
-              <span className="text-3xl">📝</span>
+              <FeatureIcon emoji="📝" size="sm" />
               <h2 className="text-2xl sm:text-3xl font-bold text-white">English Quizzes</h2>
               <span className="bg-white/25 text-white text-sm font-bold px-3 py-1 rounded-full backdrop-blur-sm">
                 {englishQuestions.toLocaleString()}+ questions
@@ -139,7 +140,7 @@ export default function Home() {
             />
             <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-emerald-600/75 to-teal-500/65" />
             <div className="relative z-10 flex items-center gap-3">
-              <span className="text-3xl">🔢</span>
+              <FeatureIcon emoji="🔢" size="sm" />
               <h2 className="text-2xl sm:text-3xl font-bold text-white">Maths Quizzes</h2>
               <span className="bg-white/25 text-white text-sm font-bold px-3 py-1 rounded-full backdrop-blur-sm">
                 {(mathsQuestions + mathsHigherQuestions).toLocaleString()}+ questions
@@ -180,7 +181,7 @@ export default function Home() {
           </div>
           {/* Maths Higher — Grades 11-12 */}
           <div className="mt-8 mb-4 flex items-center gap-3">
-            <span className="text-xl">📐</span>
+            <FeatureIcon emoji="📐" size="sm" />
             <h3 className="text-lg font-bold text-brand-navy">Maths Higher</h3>
             <span className="text-xs font-semibold text-white bg-rose-500 px-2.5 py-0.5 rounded-full">JEE Prep</span>
             <span className="text-sm text-gray-500">Grades 11 &amp; 12</span>
@@ -234,7 +235,7 @@ export default function Home() {
             />
             <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-purple-600/75 to-indigo-500/65" />
             <div className="relative z-10 flex items-center gap-3">
-              <span className="text-3xl">🔬</span>
+              <FeatureIcon emoji="🔬" size="sm" />
               <h2 className="text-2xl sm:text-3xl font-bold text-white">Science Quizzes</h2>
               <span className="bg-white/25 text-white text-sm font-bold px-3 py-1 rounded-full backdrop-blur-sm">
                 {(scienceQuestions + physicsQuestions + chemistryQuestions + biologyQuestions).toLocaleString()}+ questions
@@ -313,7 +314,7 @@ export default function Home() {
           </div>
           {/* Chemistry — Grades 11-12 */}
           <div className="mt-8 mb-4 flex items-center gap-3">
-            <span className="text-xl">🧪</span>
+            <FeatureIcon emoji="🧪" size="sm" />
             <h3 className="text-lg font-bold text-brand-navy">Chemistry</h3>
             <span className="text-sm text-gray-500">Grades 11 &amp; 12</span>
           </div>
@@ -351,7 +352,7 @@ export default function Home() {
           </div>
           {/* Biology — Grades 11-12 */}
           <div className="mt-8 mb-4 flex items-center gap-3">
-            <span className="text-xl">🧬</span>
+            <FeatureIcon emoji="🧬" size="sm" />
             <h3 className="text-lg font-bold text-brand-navy">Biology</h3>
             <span className="text-sm text-gray-500">Grades 11 &amp; 12</span>
           </div>
@@ -401,7 +402,7 @@ export default function Home() {
             />
             <div className="tpg-hero-overlay absolute inset-0 bg-gradient-to-r from-blue-900/80 to-indigo-800/60" />
             <div className="relative z-10 flex items-center gap-3 mb-1">
-              <span className="text-3xl">🌍</span>
+              <FeatureIcon emoji="🌍" size="sm" />
               <h2 className="text-2xl sm:text-3xl font-bold text-white">Language Quizzes</h2>
             </div>
             <p className="relative z-10 text-blue-200 text-sm sm:text-base ml-12">
@@ -476,7 +477,7 @@ export default function Home() {
               { icon: "📱", title: "Works Everywhere", desc: "Practice on your phone, tablet, or computer — anytime, anywhere" },
             ].map((f) => (
               <div key={f.title} className="text-center p-6">
-                <div className="text-4xl mb-4">{f.icon}</div>
+                <FeatureIcon emoji={f.icon} className="mb-4" />
                 <h3 className="text-lg font-bold text-brand-navy mb-2">{f.title}</h3>
                 <p className="text-gray-600 text-sm">{f.desc}</p>
               </div>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { PHYSICS_GRADES, PHYSICS_GRADE_INFO, getPhysicsGradeWeeks } from "@/lib/physics-quiz-data";
 import HeroImage from "@/components/HeroImage";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "Free Physics Quizzes, Class 11-12, Instant Results",
@@ -107,7 +108,7 @@ export default function PhysicsLandingPage() {
               { icon: "🧠", title: "Build Confidence", desc: "Regular practice builds problem-solving skills and exam confidence" },
             ].map((f) => (
               <div key={f.title} className="text-center p-6">
-                <div className="text-4xl mb-4">{f.icon}</div>
+                <FeatureIcon emoji={f.icon} className="mb-4" />
                 <h3 className="text-lg font-bold text-brand-navy mb-2">{f.title}</h3>
                 <p className="text-gray-600 text-sm">{f.desc}</p>
               </div>

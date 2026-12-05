@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import HeroImage from "@/components/HeroImage";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "Free CBSE Quizzes, Class 5-10 Maths, Science, English",
@@ -172,7 +173,7 @@ export default function CbseLandingPage() {
             { icon: "📱", title: "Mobile-Friendly", desc: "Practice on any device — phone, tablet, or computer. Works everywhere" },
           ].map((item) => (
             <div key={item.title} className="bg-white rounded-xl p-6 shadow-sm text-center">
-              <div className="text-3xl mb-3">{item.icon}</div>
+              <FeatureIcon emoji={item.icon} className="mb-3" />
               <h3 className="font-bold text-brand-navy mb-2">{item.title}</h3>
               <p className="text-gray-600 text-sm">{item.desc}</p>
             </div>

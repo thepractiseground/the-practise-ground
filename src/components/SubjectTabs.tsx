@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, Children, isValidElement, ReactNode, useEffect, useRef } from "react";
+import FeatureIcon from "@/components/FeatureIcon";
 
 const TABS = [
   { id: "english", label: "English", emoji: "📝" },
@@ -75,7 +76,7 @@ export default function SubjectTabs({ children }: { children: ReactNode }) {
                       : "bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-gray-800"
                   }`}
                 >
-                  <span className="text-base sm:text-lg">{tab.emoji}</span>
+                  <FeatureIcon emoji={tab.emoji} size="bare" />
                   {tab.label}
                 </button>
               );

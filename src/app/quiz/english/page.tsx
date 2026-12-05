@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { CEFR_LEVELS, CEFR_LEVEL_INFO, getCefrLevelWeeks } from "@/lib/cefr-quiz-data";
 import HeroImage from "@/components/HeroImage";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "Free English Grammar Test Online, A2 and B1",
@@ -140,7 +141,7 @@ export default function EnglishLevelLandingPage() {
             { icon: "🆓", title: "100% Free", desc: "No sign-up, no payment — just open and start practising at your level" },
           ].map((item) => (
             <div key={item.title} className="bg-white rounded-xl p-6 shadow-sm text-center">
-              <div className="text-3xl mb-3">{item.icon}</div>
+              <FeatureIcon emoji={item.icon} className="mb-3" />
               <h3 className="font-bold text-brand-navy mb-2">{item.title}</h3>
               <p className="text-gray-600 text-sm">{item.desc}</p>
             </div>

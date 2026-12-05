@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { SCIENCE_GRADES, SCIENCE_GRADE_INFO, getScienceGradeWeeks } from "@/lib/science-quiz-data";
 import { getPostsForGrade } from "@/data/blog-posts";
 import HeroImage from "@/components/HeroImage";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "Free Science Quizzes, Class 5-10, Instant Results",
@@ -140,7 +141,7 @@ export default function ScienceLandingPage() {
               className="bg-white rounded-2xl shadow-sm overflow-hidden"
             >
               <div className={`bg-gradient-to-r ${subject.color} px-6 py-5 text-white`}>
-                <span className="text-3xl mb-2 block">{subject.icon}</span>
+                <FeatureIcon emoji={subject.icon} className="mb-2" />
                 <h3 className="text-xl font-bold">{subject.name}</h3>
               </div>
               <div className="p-6">
@@ -178,7 +179,7 @@ export default function ScienceLandingPage() {
             { icon: "🆓", title: "100% Free", desc: "No sign-up, no payment — just open and start practising" },
           ].map((item) => (
             <div key={item.title} className="bg-white rounded-xl p-6 shadow-sm text-center">
-              <div className="text-3xl mb-3">{item.icon}</div>
+              <FeatureIcon emoji={item.icon} className="mb-3" />
               <h3 className="font-bold text-brand-navy mb-2">{item.title}</h3>
               <p className="text-gray-600 text-sm">{item.desc}</p>
             </div>

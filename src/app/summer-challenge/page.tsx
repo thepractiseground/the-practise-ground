@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { SUMMER_CHALLENGE } from "@/data/summer-challenge";
+import FeatureIcon from "@/components/FeatureIcon";
 
 const SUBJECT_COLORS: Record<string, { bg: string; text: string; badge: string; abbr: string }> = {
   English: { bg: "bg-blue-50", text: "text-blue-700", badge: "bg-blue-100 text-blue-700", abbr: "ENG" },
@@ -272,7 +273,7 @@ export default function SummerChallengePage() {
               { step: "4", title: "Master the Basics", desc: "By week 8, your child will have revised all core concepts.", icon: "🏆" },
             ].map((item) => (
               <div key={item.step} className="text-center">
-                <div className="text-3xl mb-3">{item.icon}</div>
+                <FeatureIcon emoji={item.icon} className="mb-3" />
                 <div className="w-8 h-8 rounded-full bg-brand-orange text-white font-bold flex items-center justify-center text-sm mx-auto mb-2">
                   {item.step}
                 </div>
