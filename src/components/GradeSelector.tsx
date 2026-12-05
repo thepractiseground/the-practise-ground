@@ -2,6 +2,7 @@
 
 import { useState, useRef } from "react";
 import Link from "next/link";
+import HeroDoodles from "@/components/HeroDoodles";
 
 const GRADES = [5, 6, 7, 8, 9, 10, 11, 12] as const;
 
@@ -81,7 +82,8 @@ export default function GradeSelector({ totalQuestions }: { totalQuestions: numb
   };
 
   return (
-    <section className="tpg-hero max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-8 text-center">
+    <section className="tpg-hero relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-8 text-center">
+      <HeroDoodles />
       {/* Main headline */}
       <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-navy mb-3 leading-tight">
         Free Weekly Quizzes for{" "}

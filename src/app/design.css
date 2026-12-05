@@ -275,3 +275,101 @@ html[data-design="b"] .tpg-btn {
 html[data-design="b"] .tpg-btn-primary { background: #e86833; }
 html[data-design="b"] .tpg-btn-dark { background: var(--b-navy); }
 html[data-design="b"] .tpg-result h2 { font-family: "Space Grotesk", sans-serif; }
+
+/* ================================================================
+   PLAYFUL ELEMENTS (both designs) — hidden unless a design is active
+   ================================================================ */
+.tpg-kid { display: none; }
+html[data-design] .tpg-kid { display: revert; }
+html[data-design] .tpg-doodles,
+html[data-design] .tpg-badge { display: block; }
+html[data-design] .tpg-chip { display: flex; width: max-content; }
+html[data-design] .tpg-sticker { display: grid; }
+
+/* Hero doodles + speech bubble */
+html[data-design] .tpg-hero { overflow: hidden; }
+.tpg-doodles { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+html[data-design] .tpg-hero > :not(.tpg-doodles) { position: relative; z-index: 1; }
+.tpg-doodles .d { position: absolute; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; animation: tpg-float 6s ease-in-out infinite; }
+.tpg-doodles .d1 { left: 6%; top: 18%; animation-delay: 0s; }
+.tpg-doodles .d2 { right: 8%; top: 14%; animation-delay: -1.5s; }
+.tpg-doodles .d3 { left: 10%; bottom: 14%; animation-delay: -3s; }
+.tpg-doodles .d4 { right: 12%; bottom: 22%; animation-delay: -2s; }
+.tpg-doodles .d5 { left: 24%; top: 8%; animation-delay: -4s; }
+.tpg-doodles .d6 { right: 24%; bottom: 8%; animation-delay: -5s; }
+.tpg-bubble {
+  position: absolute; right: 6%; top: 42%;
+  font-weight: 700; font-size: 14px; padding: 8px 14px; border-radius: 16px;
+  transform: rotate(3deg);
+}
+.tpg-bubble::after { content: ""; position: absolute; left: 18px; bottom: -8px; border: 8px solid transparent; border-bottom: 0; border-top-color: inherit; }
+@keyframes tpg-float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-8px) rotate(6deg); } }
+@media (max-width: 900px) { .tpg-bubble, .tpg-doodles .d5, .tpg-doodles .d6 { display: none; } .tpg-doodles .d { opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { .tpg-doodles .d { animation: none; } }
+
+html[data-design="a"] .tpg-doodles .d { stroke: #e86833; opacity: .55; }
+html[data-design="a"] .tpg-doodles .d3, html[data-design="a"] .tpg-doodles .d6 { stroke: #1a8a7d; }
+html[data-design="a"] .tpg-bubble { background: #fff; color: #1f2a44; border: 1.5px solid #1f2a44; border-top-color: #1f2a44; }
+html[data-design="b"] .tpg-doodles .d { stroke: #f5a623; opacity: .9; }
+html[data-design="b"] .tpg-doodles .d2, html[data-design="b"] .tpg-doodles .d4 { stroke: #ff8fb1; }
+html[data-design="b"] .tpg-doodles .d3 { stroke: #7bdff2; }
+html[data-design="b"] .tpg-bubble { background: #f5a623; color: #111; border: 2px solid #111; border-top-color: #111; box-shadow: 0 3px 0 #111; }
+
+/* Grade sticker + progress chip on cards */
+html[data-design] .tpg-card { position: relative; overflow: visible; }
+.tpg-sticker {
+  position: absolute; right: 16px; top: -16px;
+  width: 60px; height: 60px; border-radius: 50%;
+  place-items: center;
+  font-size: 26px; font-weight: 800; transform: rotate(-10deg);
+  transition: transform .2s;
+}
+/* the sticker replaces the "52 weeks" pill; keep the JEE Prep tag */
+html[data-design] .tpg-card span[class*="bg-white/30"] { display: none; }
+html[data-design] .tpg-card h3 { padding-right: 64px; }
+html[data-design] .tpg-card:hover .tpg-sticker { transform: rotate(6deg) scale(1.08); }
+.tpg-chip { align-items: center; gap: 4px; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 10px; margin: 0 0 12px; }
+
+html[data-design="a"] .tpg-sticker { background: #fff3ea; color: #e86833; border: 2px dashed #e86833; font-family: "Fraunces", Georgia, serif; }
+html[data-design="a"] .tpg-chip { background: #eaf6f3; color: #11594f !important; }
+
+/* B cards: bright solid colours with dark, readable text */
+html[data-design="b"] .tpg-card { background: var(--card, #ffd23f); color: #111; }
+html[data-design="b"] .tpg-card :is(h3, p, div, span) { color: #111; }
+html[data-design="b"] .tpg-card :is(p) { font-weight: 500; opacity: .85; }
+html[data-design="b"] .tpg-card:nth-child(8n+1) { --card: #ffd23f; }
+html[data-design="b"] .tpg-card:nth-child(8n+2) { --card: #ff9ec4; }
+html[data-design="b"] .tpg-card:nth-child(8n+3) { --card: #8fd3ff; }
+html[data-design="b"] .tpg-card:nth-child(8n+4) { --card: #a8ec9c; }
+html[data-design="b"] .tpg-card:nth-child(8n+5) { --card: #ffb36b; }
+html[data-design="b"] .tpg-card:nth-child(8n+6) { --card: #c9b6ff; }
+html[data-design="b"] .tpg-card:nth-child(8n+7) { --card: #7ee8d0; }
+html[data-design="b"] .tpg-card:nth-child(8n+8) { --card: #ff9f8f; }
+html[data-design="b"] .tpg-card span[class*="bg-white"],
+html[data-design="b"] .tpg-card span[class*="bg-rose"] { background: #fff; border: 2px solid #111; color: #111; font-weight: 700; backdrop-filter: none; }
+html[data-design="b"] .tpg-card > div:last-child {
+  display: inline-flex; background: #fff; border: 2px solid #111; border-radius: 12px;
+  padding: 6px 14px; box-shadow: 0 3px 0 #111; font-family: "Space Grotesk", sans-serif;
+}
+html[data-design="b"] .tpg-sticker { background: #fff; color: #111; border: 2px solid #111; box-shadow: 0 3px 0 #111; font-family: "Space Grotesk", sans-serif; }
+html[data-design="b"] .tpg-chip { background: rgba(255,255,255,.75); color: #111 !important; border: 1.5px solid #111; }
+/* Quick-start subject cards in the hero: same readable treatment */
+html[data-design="b"] .tpg-subj-card { background: #fff; }
+html[data-design="b"] .tpg-subj-card :is(h3, p, div) { color: #111; }
+
+/* Quiz: in-a-row, cheer line, result badge */
+.tpg-inarow { color: #e86833; }
+.tpg-cheer { margin-top: 16px; font-weight: 700; font-size: 16px; padding: 10px 14px; border-radius: 12px; animation: tpg-pop .35s ease-out; }
+@keyframes tpg-pop { from { transform: scale(.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+html[data-design] .tpg-cheer.is-good { background: #e3f5f1; color: #0f4f47; }
+html[data-design] .tpg-cheer.is-try { background: #fff7e6; color: #7a4b00; }
+html[data-design="b"] .tpg-cheer { border: 2px solid #111; font-family: "Space Grotesk", sans-serif; }
+.tpg-badge { margin: 0 auto 14px; width: max-content; text-align: center; animation: tpg-pop .5s ease-out; }
+.tpg-badge span { display: grid; place-items: center; width: 96px; height: 96px; margin: 0 auto 8px; border-radius: 50%; font-size: 48px; transform: rotate(-8deg); }
+.tpg-badge b { display: inline-block; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
+html[data-design="a"] .tpg-badge span { background: #fff3ea; border: 2px dashed #e86833; }
+html[data-design="a"] .tpg-badge b { background: #1f2a44; color: #fff; }
+html[data-design="b"] .tpg-badge span { background: #f5a623; border: 3px solid #111; box-shadow: 0 4px 0 #111; }
+html[data-design="b"] .tpg-badge b { background: #111; color: #fff; font-family: "Space Grotesk", sans-serif; }
+/* the old big emoji above "Quiz Complete!" is replaced by the badge */
+html[data-design] .tpg-result > .text-6xl { display: none; }

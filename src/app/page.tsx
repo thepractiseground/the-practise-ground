@@ -14,6 +14,7 @@ import { GERMAN_CEFR_LEVELS, getGermanLevelWeeks } from "@/lib/cefr-german-quiz-
 import SubjectTabs from "@/components/SubjectTabs";
 import GradeSelector from "@/components/GradeSelector";
 import StatsBar from "@/components/StatsBar";
+import CardProgress from "@/components/CardProgress";
 
 
 export default function Home() {
@@ -104,6 +105,7 @@ export default function Home() {
                   href={`/quiz/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <span className="bg-white/30 text-white text-sm px-3 py-1 rounded-full backdrop-blur-sm">
@@ -112,6 +114,7 @@ export default function Home() {
                   </div>
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-4">{totalQ.toLocaleString()} questions</p>
+                    <CardProgress base={`/quiz/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -154,6 +157,7 @@ export default function Home() {
                   href={`/quiz/maths/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <span className="bg-white/30 text-white text-sm px-3 py-1 rounded-full backdrop-blur-sm">
@@ -163,6 +167,7 @@ export default function Home() {
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-2">{totalQ.toLocaleString()} questions</p>
                   <p className="text-white/70 text-xs mb-4">{info.topics}</p>
+                    <CardProgress base={`/quiz/maths/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -191,6 +196,7 @@ export default function Home() {
                   href={`/quiz/maths-higher/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <div className="flex items-center gap-2">
@@ -203,6 +209,7 @@ export default function Home() {
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-2">{totalQ.toLocaleString()} questions</p>
                   <p className="text-white/70 text-xs mb-4">{info.topics}</p>
+                    <CardProgress base={`/quiz/maths-higher/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -245,6 +252,7 @@ export default function Home() {
                   href={`/quiz/science/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <span className="bg-white/30 text-white text-sm px-3 py-1 rounded-full backdrop-blur-sm">
@@ -254,6 +262,7 @@ export default function Home() {
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-2">{totalQ.toLocaleString()} questions</p>
                   <p className="text-white/70 text-xs mb-4">{info.topics}</p>
+                    <CardProgress base={`/quiz/science/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -281,6 +290,7 @@ export default function Home() {
                   href={`/quiz/physics/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <span className="bg-white/30 text-white text-sm px-3 py-1 rounded-full backdrop-blur-sm">
@@ -290,6 +300,7 @@ export default function Home() {
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-2">{totalQ.toLocaleString()} questions</p>
                   <p className="text-white/70 text-xs mb-4">{info.topics}</p>
+                    <CardProgress base={`/quiz/physics/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -317,6 +328,7 @@ export default function Home() {
                   href={`/quiz/chemistry/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <span className="bg-white/30 text-white text-sm px-3 py-1 rounded-full backdrop-blur-sm">
@@ -326,6 +338,7 @@ export default function Home() {
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-2">{totalQ.toLocaleString()} questions</p>
                   <p className="text-white/70 text-xs mb-4">{info.topics}</p>
+                    <CardProgress base={`/quiz/chemistry/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -353,6 +366,7 @@ export default function Home() {
                   href={`/quiz/biology/${grade}`}
                   className={`tpg-card group block rounded-2xl bg-gradient-to-br ${info.color} p-6 shadow-md hover:shadow-xl hover:scale-[1.02] transition-all duration-200`}
                 >
+                    <span className="tpg-kid tpg-sticker" aria-hidden="true">{grade}</span>
                   <div className="flex items-center justify-between mb-4">
                     <h3 className="text-2xl font-bold text-white">Grade {grade}</h3>
                     <span className="bg-white/30 text-white text-sm px-3 py-1 rounded-full backdrop-blur-sm">
@@ -362,6 +376,7 @@ export default function Home() {
                   <p className="text-white/90 text-sm mb-1">Ages {info.ageRange}</p>
                   <p className="text-white/80 text-sm mb-2">{totalQ.toLocaleString()} questions</p>
                   <p className="text-white/70 text-xs mb-4">{info.topics}</p>
+                    <CardProgress base={`/quiz/biology/${grade}`} total={weeks.length} />
                   <div className="flex items-center gap-2 text-white font-semibold group-hover:gap-3 transition-all">
                     Start Practising
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

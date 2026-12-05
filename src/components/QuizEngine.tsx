@@ -4,6 +4,7 @@ import type { Question } from "@/lib/quiz-data";
 import Link from "next/link";
 import ClassroomShare from "@/components/ClassroomShare";
 import { saveResult, track } from "@/lib/progress";
+import { confetti, cheer, badgeFor } from "@/lib/celebrate";
 
 interface Props {
   questions: Question[];
@@ -26,6 +27,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
   const [score, setScore] = useState(0);
   const [answers, setAnswers] = useState<(string | null)[]>(Array(questions.length).fill(null));
   const [finished, setFinished] = useState(false);
+  const [inARow, setInARow] = useState(0);
   const [saved, setSaved] = useState<{ best: number; previousBest: number | null; attempts: number; streak: number } | null>(null);
 
   const q = questions[currentQ];
@@ -45,6 +47,10 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
     setAnswers(newAnswers);
     if (selected === q.answer) {
       setScore((s) => s + 1);
+      setInARow((n) => n + 1);
+      confetti(document.querySelector(".tpg-opt.is-selected, .tpg-qcard"), 18);
+    } else {
+      setInARow(0);
     }
   }, [selected, currentQ, q, answers]);
 
@@ -66,6 +72,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
         streak: r.streak,
       });
       setFinished(true);
+      if (pct >= 60) window.setTimeout(() => confetti(null, 60), 150);
     }
   }, [currentQ, questions.length, score, subject, grade, week]);
 
@@ -77,6 +84,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
     setAnswers(Array(questions.length).fill(null));
     setSaved(null);
     setFinished(false);
+    setInARow(0);
   }, [questions.length]);
 
   const percentage = Math.round((score / questions.length) * 100);
@@ -88,6 +96,10 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
         <div className="tpg-result bg-white rounded-2xl shadow-lg p-8 text-center mb-8">
           <div className="text-6xl mb-4">
             {percentage >= 80 ? "🏆" : percentage >= 60 ? "⭐" : percentage >= 40 ? "💪" : "📚"}
+          </div>
+          <div className="tpg-kid tpg-badge" aria-hidden="true">
+            <span>{badgeFor(percentage).emoji}</span>
+            <b>{badgeFor(percentage).title}</b>
           </div>
           <h2 className="text-3xl font-bold text-brand-navy mb-2">Quiz Complete!</h2>
           <p className="text-gray-500 mb-6">{quizLabel || `Grade ${grade} · Week ${week} · ${topic}`}</p>
@@ -266,7 +278,10 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
       <div className="tpg-progress mb-6">
         <div className="flex justify-between items-center mb-2">
           <span className="text-xs sm:text-sm text-gray-500">Question {currentQ + 1} of {questions.length}</span>
-          <span className="text-xs sm:text-sm font-semibold text-brand-orange">{score} correct so far</span>
+          <span className="text-xs sm:text-sm font-semibold text-brand-orange">
+            {inARow >= 2 && <span className="tpg-kid tpg-inarow">🔥 {inARow} in a row · </span>}
+            {score} correct so far
+          </span>
         </div>
         <div className="w-full bg-gray-200 rounded-full h-2">
           <div className="tpg-progress-fill bg-brand-orange h-2 rounded-full transition-all duration-300" style={{ width: `${((currentQ + 1) / questions.length) * 100}%` }} />
@@ -315,6 +330,13 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
             );
           })}
         </div>
+
+        {showResult && (
+          <p className={`tpg-kid tpg-cheer ${selected === q.answer ? "is-good" : "is-try"}`} role="status">
+            {selected === q.answer ? "🎉 " : "💡 "}
+            {cheer(selected === q.answer, currentQ)}
+          </p>
+        )}
 
         {/* Action Button */}
         <div className="mt-6 flex justify-end">
