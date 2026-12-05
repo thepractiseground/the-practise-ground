@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Logo from "@/components/Logo";
 import { useState, useEffect } from "react";
 
 function MobileSection({
@@ -86,12 +87,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <div className="tpg-logo border-2 border-gray-800 rounded-md px-2 py-1">
-              <span className="text-[10px] text-gray-600 block leading-tight">THE</span>
-              <span className="text-sm font-bold text-brand-orange leading-tight">PRACTISE</span>
-              <span className="text-[10px] text-gray-800 block leading-tight tracking-[0.25em]">GROUND</span>
-            </div>
+          <Link href="/" className="flex items-center gap-2" aria-label="The Practise Ground — home">
+            <Logo />
           </Link>
 
           {/* Desktop Nav */}

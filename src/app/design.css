@@ -34,9 +34,14 @@ html :is(h1, h2, h3, h4) {
 
 /* Header: solid navy */
 html .tpg-header { background: var(--b-navy); box-shadow: none; backdrop-filter: none; }
-html .tpg-logo { border-color: #fff; background: var(--b-navy); }
-html .tpg-logo span { color: #fff; }
-html .tpg-logo span:nth-child(2) { color: var(--b-yellow); }
+/* Logo: Mochi's face + stacked wordmark (Logo.tsx) */
+.tpg-logo { display: flex; align-items: center; gap: 8px; }
+.tpg-logo-face { flex-shrink: 0; filter: drop-shadow(0 2px 0 rgba(0,0,0,.3)); transition: transform .2s; }
+.tpg-logo:hover .tpg-logo-face { transform: rotate(-8deg) scale(1.05); }
+.tpg-logo-wm { display: flex; flex-direction: column; font-family: var(--font-space), var(--font-inter), sans-serif; color: #fff; line-height: 1.05; }
+.tpg-logo-wm span { font-size: 10px; font-weight: 700; letter-spacing: .22em; }
+.tpg-logo-wm b { font-size: 18px; font-weight: 700; letter-spacing: .02em; color: var(--b-yellow); }
+@media (prefers-reduced-motion: reduce) { .tpg-logo-face { transition: none; } }
 html .tpg-nav :is(a, button) { color: #fff; }
 html .tpg-nav :is(a, button):hover { color: var(--b-yellow); }
 html .tpg-nav [class*="absolute"] :is(a, button) { color: #374151; }
@@ -132,7 +137,7 @@ html .tpg-btn-dark { background: var(--b-navy); }
 html .tpg-result h2 { font-family: var(--font-space), sans-serif; }
 
 /* ================================================================
-   PLAYFUL ELEMENTS — stickers, progress chips, doodles, Pip, celebrations
+   PLAYFUL ELEMENTS — stickers, progress chips, doodles, Mochi, celebrations
    ================================================================ */
 html .tpg-doodles,
 html .tpg-badge { display: block; }
@@ -150,9 +155,9 @@ html .tpg-hero > :not(.tpg-doodles) { position: relative; z-index: 1; }
 .tpg-doodles .d4 { right: 12%; bottom: 22%; animation-delay: -2s; }
 .tpg-doodles .d5 { left: 24%; top: 8%; animation-delay: -4s; }
 .tpg-doodles .d6 { right: 24%; bottom: 8%; animation-delay: -5s; }
-/* Pip in the hero, with a speech bubble above */
-.tpg-pip-hero { position: absolute; right: 3%; bottom: 6%; display: flex; flex-direction: column; align-items: center; }
-.tpg-pip-hero .pip { filter: drop-shadow(0 4px 0 rgba(0,0,0,.25)); }
+/* Mochi in the hero, with a speech bubble above */
+.tpg-mochi-hero { position: absolute; right: 3%; bottom: 6%; display: flex; flex-direction: column; align-items: center; }
+.tpg-mochi-hero .mochi { filter: drop-shadow(0 4px 0 rgba(0,0,0,.25)); }
 .tpg-bubble {
   position: relative; margin-bottom: 12px; max-width: 190px; text-align: center;
   font-weight: 700; font-size: 14px; line-height: 1.3; padding: 8px 14px; border-radius: 16px;
@@ -163,15 +168,15 @@ html .tpg-hero > :not(.tpg-doodles) { position: relative; z-index: 1; }
 @media (max-width: 1100px) {
   .tpg-bubble, .tpg-doodles .d5, .tpg-doodles .d6 { display: none; }
   .tpg-doodles .d { opacity: .5; }
-  .tpg-pip-hero { right: 10px; top: 8px; bottom: auto; }
-  .tpg-pip-hero .pip { width: 58px; height: auto; }
+  .tpg-mochi-hero { right: 10px; top: 8px; bottom: auto; }
+  .tpg-mochi-hero .mochi { width: 58px; height: auto; }
 }
-/* Phones: no room beside the headline, so Pip sits centred above it and the doodles go. */
+/* Phones: no room beside the headline, so Mochi sits centred above it and the doodles go. */
 @media (max-width: 900px) {
   html .tpg-hero { padding-top: 84px; }
   .tpg-doodles .d { display: none; }
-  .tpg-pip-hero { left: 50%; right: auto; top: 12px; transform: translateX(-50%); }
-  .tpg-pip-hero .pip { width: 60px; }
+  .tpg-mochi-hero { left: 50%; right: auto; top: 12px; transform: translateX(-50%); }
+  .tpg-mochi-hero .mochi { width: 60px; }
 }
 @media (prefers-reduced-motion: reduce) { .tpg-doodles .d { animation: none; } }
 
@@ -228,8 +233,8 @@ html .tpg-cheer.is-good { background: #e3f5f1; color: #0f4f47; }
 html .tpg-cheer.is-try { background: #fff7e6; color: #7a4b00; }
 html .tpg-cheer { border: 2px solid #111; font-family: var(--font-space), sans-serif; }
 .tpg-badge { margin: 0 auto 14px; width: max-content; text-align: center; animation: tpg-pop .5s ease-out; }
-.tpg-badge-pip { position: relative; width: max-content; margin: 0 auto 6px; }
-.tpg-badge-pip i {
+.tpg-badge-mochi { position: relative; width: max-content; margin: 0 auto 6px; }
+.tpg-badge-mochi i {
   position: absolute; right: -14px; bottom: 6px; width: 44px; height: 44px; border-radius: 50%;
   display: grid; place-items: center; font-style: normal; font-size: 24px;
   background: #f5a623; border: 2px solid #111; box-shadow: 0 3px 0 #111; transform: rotate(10deg);
@@ -238,15 +243,15 @@ html .tpg-cheer { border: 2px solid #111; font-family: var(--font-space), sans-s
 /* the old big emoji above "Quiz Complete!" is replaced by the badge */
 html .tpg-result > .text-6xl { display: none; }
 
-/* Pip animations */
-.pip-wave-arm { transform-origin: 92px 70px; animation: pip-wave 1.8s ease-in-out infinite; }
-@keyframes pip-wave { 0%,60%,100% { transform: rotate(0deg); } 70% { transform: rotate(-14deg); } 80% { transform: rotate(10deg); } 90% { transform: rotate(-8deg); } }
-.pip-eyes { transform-origin: 60px 56px; animation: pip-blink 4.5s infinite; }
-@keyframes pip-blink { 0%,94%,100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
-.pip-cheer { animation: pip-hop .5s ease-out 2; }
-@keyframes pip-hop { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
-.tpg-cheer-pip { flex-shrink: 0; }
-@media (prefers-reduced-motion: reduce) { .pip-wave-arm, .pip-eyes, .pip-cheer { animation: none; } }
+/* Mochi animations */
+.mochi-wave-arm { transform-origin: 92px 70px; animation: mochi-wave 1.8s ease-in-out infinite; }
+@keyframes mochi-wave { 0%,60%,100% { transform: rotate(0deg); } 70% { transform: rotate(-14deg); } 80% { transform: rotate(10deg); } 90% { transform: rotate(-8deg); } }
+.mochi-eyes { transform-origin: 60px 56px; animation: mochi-blink 4.5s infinite; }
+@keyframes mochi-blink { 0%,94%,100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.mochi-cheer { animation: mochi-hop .5s ease-out 2; }
+@keyframes mochi-hop { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
+.tpg-cheer-mochi { flex-shrink: 0; }
+@media (prefers-reduced-motion: reduce) { .mochi-wave-arm, .mochi-eyes, .mochi-cheer { animation: none; } }
 
 /* Feature icons: drawn line icon on a coloured outlined tile (FeatureIcon.tsx) */
 .tpg-ficon {

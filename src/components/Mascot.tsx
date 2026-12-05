@@ -1,10 +1,10 @@
 /**
- * Pip — The Practise Ground's mascot. An original character drawn in SVG:
+ * Mochi — The Practise Ground's mascot. An original character drawn in SVG:
  * a round, sunny learner with a sprout on top ("growing with practice").
  * Moods: wave (home hero), happy (default), cheer (right answer / good score),
  * think (wrong answer / keep going). Decorative: hidden from screen readers.
  */
-export type PipMood = "wave" | "happy" | "cheer" | "think";
+export type MochiMood = "wave" | "happy" | "cheer" | "think";
 
 const INK = "#111";
 const BODY = "#f5a623";
@@ -13,13 +13,13 @@ const FEET = "#e86833";
 const LEAF = "#7bdc65";
 const CHEEK = "#ff8fb1";
 
-export default function Mascot({ mood = "happy", size = 96, className = "" }: { mood?: PipMood; size?: number; className?: string }) {
+export default function Mascot({ mood = "happy", size = 96, className = "" }: { mood?: MochiMood; size?: number; className?: string }) {
   const look = mood === "think" ? { dx: 2, dy: -3 } : { dx: 1, dy: 1 };
   const stroke = { stroke: INK, strokeWidth: 3, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
   return (
     <svg
-      className={`pip pip-${mood} ${className}`}
+      className={`mochi mochi-${mood} ${className}`}
       viewBox="0 0 120 130"
       width={size}
       height={(size * 130) / 120}
@@ -35,7 +35,7 @@ export default function Mascot({ mood = "happy", size = 96, className = "" }: { 
 
       {/* arms behind the body for wave/cheer */}
       {(mood === "cheer") && (
-        <g className="pip-arms-up">
+        <g className="mochi-arms-up">
           <path d="M28 70 Q12 58 14 42" fill="none" {...stroke} />
           <circle cx="14" cy="40" r="5" fill={BODY} {...stroke} />
           <path d="M92 70 Q108 58 106 42" fill="none" {...stroke} />
@@ -43,7 +43,7 @@ export default function Mascot({ mood = "happy", size = 96, className = "" }: { 
         </g>
       )}
       {mood === "wave" && (
-        <g className="pip-wave-arm">
+        <g className="mochi-wave-arm">
           <path d="M92 70 Q108 58 106 42" fill="none" {...stroke} />
           <circle cx="106" cy="40" r="5" fill={BODY} {...stroke} />
         </g>
@@ -59,7 +59,7 @@ export default function Mascot({ mood = "happy", size = 96, className = "" }: { 
       <path d="M61 9 C70 0 80 4 77 11 C71 14 65 12 61 9 Z" fill={LEAF} {...stroke} strokeWidth={2.5} />
 
       {/* eyes */}
-      <g className="pip-eyes">
+      <g className="mochi-eyes">
         <ellipse cx="46" cy="56" rx="10" ry="11" fill="#fff" {...stroke} strokeWidth={2.5} />
         <ellipse cx="74" cy="56" rx="10" ry="11" fill="#fff" {...stroke} strokeWidth={2.5} />
         <circle cx={46 + look.dx} cy={58 + look.dy} r="5" fill={INK} />

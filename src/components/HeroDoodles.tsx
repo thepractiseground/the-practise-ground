@@ -1,7 +1,7 @@
 import Mascot from "@/components/Mascot";
 
 /**
- * Decorative doodles plus Pip the mascot with a speech bubble, for the home hero.
+ * Decorative doodles plus Mochi the mascot with a speech bubble, for the home hero.
  */
 export default function HeroDoodles() {
   return (
@@ -18,8 +18,8 @@ export default function HeroDoodles() {
       <svg className="d d5" viewBox="0 0 24 24" width="30" height="30"><path d="M12 4v16M4 12h16" /></svg>
       {/* book */}
       <svg className="d d6" viewBox="0 0 24 24" width="38" height="38"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2V5z" /><path d="M4 19a2 2 0 012-2h13" /></svg>
-      <div className="tpg-pip-hero">
-        <div className="tpg-bubble">Hi, I&apos;m Pip! Pick your grade — let&apos;s go! 🚀</div>
+      <div className="tpg-mochi-hero">
+        <div className="tpg-bubble">Hi, I&apos;m Mochi! Pick your grade — let&apos;s go! 🚀</div>
         <Mascot mood="wave" size={110} />
       </div>
     </div>

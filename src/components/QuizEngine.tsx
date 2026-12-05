@@ -99,7 +99,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
             {percentage >= 80 ? "🏆" : percentage >= 60 ? "⭐" : percentage >= 40 ? "💪" : "📚"}
           </div>
           <div className="tpg-badge" aria-hidden="true">
-            <div className="tpg-badge-pip">
+            <div className="tpg-badge-mochi">
               <Mascot mood={percentage >= 50 ? "cheer" : "happy"} size={110} />
               <i>{badgeFor(percentage).emoji}</i>
             </div>
@@ -337,7 +337,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
 
         {showResult && (
           <p className={`tpg-cheer ${selected === q.answer ? "is-good" : "is-try"}`} role="status">
-            <Mascot mood={selected === q.answer ? "cheer" : "think"} size={44} className="tpg-cheer-pip" />
+            <Mascot mood={selected === q.answer ? "cheer" : "think"} size={44} className="tpg-cheer-mochi" />
             <span>{cheer(selected === q.answer, currentQ)}</span>
           </p>
         )}
