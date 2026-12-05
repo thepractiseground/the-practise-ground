@@ -1,26 +1,24 @@
 import type { Metadata } from "next";
-import { Open_Sans, Varela_Round } from "next/font/google";
+import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import "./design.css";
-import DesignSwitcher, { DESIGN_INIT_SCRIPT } from "@/components/DesignSwitcher";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import ThemeProvider from "@/components/ThemeProvider";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import FloatingPromoBar from "@/components/FloatingPromoBar";
 
-const openSans = Open_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
-  variable: "--font-open-sans",
+  variable: "--font-inter",
 });
 
-const varelaRound = Varela_Round({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["500", "700"],
   display: "swap",
-  variable: "--font-varela-round",
+  variable: "--font-space",
 });
 
 export const metadata: Metadata = {
@@ -66,9 +64,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${openSans.variable} ${varelaRound.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: DESIGN_INIT_SCRIPT }} />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <script
@@ -86,13 +83,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="antialiased">
         <GoogleAnalytics />
-        <ThemeProvider>
-          <Header />
-          <main>{children}</main>
-          <Footer />
-          <FloatingPromoBar />
-          <DesignSwitcher />
-        </ThemeProvider>
+        <Header />
+        <main>{children}</main>
+        <Footer />
+        <FloatingPromoBar />
       </body>
     </html>
   );

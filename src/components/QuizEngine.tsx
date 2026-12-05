@@ -5,6 +5,7 @@ import Link from "next/link";
 import ClassroomShare from "@/components/ClassroomShare";
 import { saveResult, track } from "@/lib/progress";
 import { confetti, cheer, badgeFor } from "@/lib/celebrate";
+import Mascot from "@/components/Mascot";
 
 interface Props {
   questions: Question[];
@@ -97,8 +98,11 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
           <div className="text-6xl mb-4">
             {percentage >= 80 ? "🏆" : percentage >= 60 ? "⭐" : percentage >= 40 ? "💪" : "📚"}
           </div>
-          <div className="tpg-kid tpg-badge" aria-hidden="true">
-            <span>{badgeFor(percentage).emoji}</span>
+          <div className="tpg-badge" aria-hidden="true">
+            <div className="tpg-badge-pip">
+              <Mascot mood={percentage >= 50 ? "cheer" : "happy"} size={110} />
+              <i>{badgeFor(percentage).emoji}</i>
+            </div>
             <b>{badgeFor(percentage).title}</b>
           </div>
           <h2 className="text-3xl font-bold text-brand-navy mb-2">Quiz Complete!</h2>
@@ -279,7 +283,7 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
         <div className="flex justify-between items-center mb-2">
           <span className="text-xs sm:text-sm text-gray-500">Question {currentQ + 1} of {questions.length}</span>
           <span className="text-xs sm:text-sm font-semibold text-brand-orange">
-            {inARow >= 2 && <span className="tpg-kid tpg-inarow">🔥 {inARow} in a row · </span>}
+            {inARow >= 2 && <span className="tpg-inarow">🔥 {inARow} in a row · </span>}
             {score} correct so far
           </span>
         </div>
@@ -332,9 +336,9 @@ export default function QuizEngine({ questions, grade, week, topic, subject = "E
         </div>
 
         {showResult && (
-          <p className={`tpg-kid tpg-cheer ${selected === q.answer ? "is-good" : "is-try"}`} role="status">
-            {selected === q.answer ? "🎉 " : "💡 "}
-            {cheer(selected === q.answer, currentQ)}
+          <p className={`tpg-cheer ${selected === q.answer ? "is-good" : "is-try"}`} role="status">
+            <Mascot mood={selected === q.answer ? "cheer" : "think"} size={44} className="tpg-cheer-pip" />
+            <span>{cheer(selected === q.answer, currentQ)}</span>
           </p>
         )}
 

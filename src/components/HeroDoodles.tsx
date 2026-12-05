@@ -1,10 +1,11 @@
+import Mascot from "@/components/Mascot";
+
 /**
- * Decorative doodles and a friendly speech bubble for the home hero.
- * Hidden unless a preview design is active (see .tpg-kid in design.css).
+ * Decorative doodles plus Pip the mascot with a speech bubble, for the home hero.
  */
 export default function HeroDoodles() {
   return (
-    <div className="tpg-kid tpg-doodles" aria-hidden="true">
+    <div className="tpg-doodles" aria-hidden="true">
       {/* star */}
       <svg className="d d1" viewBox="0 0 24 24" width="38" height="38"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z" /></svg>
       {/* pencil */}
@@ -17,7 +18,10 @@ export default function HeroDoodles() {
       <svg className="d d5" viewBox="0 0 24 24" width="30" height="30"><path d="M12 4v16M4 12h16" /></svg>
       {/* book */}
       <svg className="d d6" viewBox="0 0 24 24" width="38" height="38"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2V5z" /><path d="M4 19a2 2 0 012-2h13" /></svg>
-      <div className="tpg-bubble">Pick your grade — let&apos;s go! 🚀</div>
+      <div className="tpg-pip-hero">
+        <div className="tpg-bubble">Hi, I&apos;m Pip! Pick your grade — let&apos;s go! 🚀</div>
+        <Mascot mood="wave" size={110} />
+      </div>
     </div>
   );
 }

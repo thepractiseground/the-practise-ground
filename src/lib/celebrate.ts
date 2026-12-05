@@ -1,12 +1,10 @@
 /**
  * Small, dependency-free celebration effects for the playful design.
- * Only runs when a preview design is active (html[data-design]) and the
- * visitor has not asked for reduced motion.
+ * Skipped when the visitor has asked for reduced motion.
  */
 
 export function isPlayful(): boolean {
-  if (typeof document === "undefined") return false;
-  return document.documentElement.hasAttribute("data-design");
+  return typeof document !== "undefined";
 }
 
 function reducedMotion(): boolean {
