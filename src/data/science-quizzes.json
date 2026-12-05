@@ -61505,1025 +61505,1125 @@
     },
     {
       "week": 13,
-      "topic": "Gravitation — Advanced",
+      "topic": "Describing Motion – Circular and Relative Motion",
       "questions": [
         {
-          "question": "Buoyancy is the upward force exerted by:",
+          "question": "An object moving in a circle at constant speed has a velocity that:",
           "options": [
-            "The object itself",
-            "The surface tension",
-            "The density of the object",
-            "A fluid on an object immersed in it"
+            "stays exactly constant",
+            "keeps changing direction",
+            "is always zero",
+            "only changes in size"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Velocity includes direction, which changes all the time."
         },
         {
-          "question": "Archimedes' principle states that:",
+          "question": "Uniform circular motion is accelerated motion because the:",
           "options": [
-            "All submerged objects sink",
-            "The buoyant force equals the weight of the fluid displaced",
-            "Density is constant for all objects",
-            "Pressure increases with depth equally everywhere"
+            "direction of velocity changes",
+            "speed keeps on increasing",
+            "object gets heavier as it turns",
+            "distance it covers stays zero"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Any change in velocity is an acceleration."
         },
         {
-          "question": "An object floats when:",
+          "question": "The distance once around a circle of radius r is:",
           "options": [
-            "Its density is greater than the fluid",
-            "The object has no weight",
-            "Its density equals the fluid's density",
-            "Its density is less than the fluid"
+            "πr²",
+            "r²",
+            "2r",
+            "2πr"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This is the circumference."
         },
         {
-          "question": "An object sinks when:",
+          "question": "A child on a roundabout of radius 2 m makes one turn in 4 s. Her speed is about:",
           "options": [
-            "Its density is greater than the fluid",
-            "Its density is less than the fluid",
-            "Its weight equals the buoyant force",
-            "The object is spherical"
+            "0.5 m/s",
+            "8 m/s",
+            "3.1 m/s",
+            "12.6 m/s"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Speed = 2πr ÷ t = (2 × 3.14 × 2) ÷ 4 ≈ 3.1 m/s."
         },
         {
-          "question": "An object is neutrally buoyant when:",
+          "question": "If the string of a whirling stone breaks, the stone flies off:",
           "options": [
-            "It floats on the surface",
-            "It sinks to the bottom",
-            "Its density equals the fluid's density, and it can remain at any depth",
-            "It has no mass"
+            "in a straight line along the tangent",
+            "straight in towards the centre",
+            "outwards in a widening spiral",
+            "vertically straight upwards"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Without the pull of the string, it keeps moving in the direction it was going."
         },
         {
-          "question": "Density is defined as:",
+          "question": "The force needed to keep an object moving in a circle acts:",
           "options": [
-            "Mass times volume",
-            "Volume divided by mass",
-            "Mass divided by volume",
-            "Weight per unit area"
+            "away from the centre",
+            "towards the centre",
+            "along the direction of motion",
+            "upwards only"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is called a centripetal force."
         },
         {
-          "question": "An object with mass 20 kg and volume 0.025 m³ has density of:",
+          "question": "For the Moon orbiting the Earth, the force towards the centre is provided by:",
           "options": [
-            "0.00125 kg/m³",
-            "800 kg/m³",
-            "500 kg/m³",
-            "0.125 kg/m³"
+            "friction",
+            "air resistance",
+            "magnetism",
+            "gravity"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Gravity keeps planets and satellites in orbit."
         },
         {
-          "question": "Relative density is:",
+          "question": "For a car turning a corner on a flat road, the force towards the centre is provided by:",
           "options": [
-            "Density of a substance relative to water at 4°C",
-            "The ratio of densities of two substances",
-            "Always greater than 1",
-            "The same as absolute density"
+            "the engine's thrust",
+            "air resistance",
+            "friction between tyres and road",
+            "the steering wheel's weight"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "On ice, there is little friction and the car may skid straight on."
         },
         {
-          "question": "Water has a density of approximately:",
+          "question": "The Earth orbits the Sun at about 30 km/s. Its velocity is:",
           "options": [
-            "1 kg/m³",
-            "100 kg/m³",
-            "10000 kg/m³",
-            "1000 kg/m³"
+            "constantly changing",
+            "constant",
+            "zero",
+            "increasing in size only"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Its direction changes as it moves round its orbit."
         },
         {
-          "question": "An object with relative density 0.8 will:",
+          "question": "A geostationary satellite orbits once every 24 hours above the equator. Seen from the ground it appears to:",
           "options": [
-            "Sink in water",
-            "Remain suspended in water",
-            "Float in water",
-            "Dissolve in water"
+            "cross the whole sky every hour",
+            "stay in the same place in the sky",
+            "drift slowly north and south",
+            "rise in the west each evening"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This is useful for TV and weather satellites."
         },
         {
-          "question": "A cube of wood (density 600 kg/m³) floats on water (density 1000 kg/m³). The fraction submerged is:",
+          "question": "The hands of a clock show circular motion. The tip of the minute hand completes one circle in:",
           "options": [
-            "0.4",
-            "1.0",
-            "0.8",
-            "0.6"
+            "1 minute",
+            "12 hours",
+            "24 hours",
+            "60 minutes"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The hour hand takes 12 hours."
         },
         {
-          "question": "The buoyant force on a submerged object depends on:",
+          "question": "An athlete running round a circular track at steady speed is:",
           "options": [
-            "The mass of the object",
-            "The volume of the object and the density of the fluid",
-            "The depth of the object",
-            "The shape only"
+            "accelerating",
+            "not accelerating",
+            "at rest",
+            "in uniform linear motion"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Her direction keeps changing."
         },
         {
-          "question": "A 1 m³ block of iron (density 7800 kg/m³) is fully submerged in water (density 1000 kg/m³). The buoyant force is approximately: (g = 10 m/s²)",
+          "question": "Motion described from a particular viewpoint is said to be relative to a:",
           "options": [
-            "10000 N",
-            "78000 N",
-            "7800000 N",
-            "1000 N"
+            "unit of measurement",
+            "force of gravity",
+            "frame of reference",
+            "type of energy"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "There is no single 'absolute' viewpoint for everyday motion."
         },
         {
-          "question": "Apparent weight in a fluid is:",
+          "question": "You are sitting in a train moving at 80 km/h. Relative to you, your bag on the seat is:",
           "options": [
-            "Actual weight minus buoyant force",
-            "Actual weight plus buoyant force",
-            "The same as actual weight",
-            "Independent of the fluid"
+            "moving at 80 km/h",
+            "moving backwards",
+            "at rest",
+            "accelerating"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It moves with you."
         },
         {
-          "question": "When an object is completely submerged, the buoyant force equals:",
+          "question": "Two cars travel in the same direction at 60 km/h and 80 km/h. The faster car's speed relative to the slower one is:",
           "options": [
-            "The weight of the object",
-            "The volume of the object",
-            "The weight of the fluid displaced",
-            "The density of the object"
+            "20 km/h",
+            "140 km/h",
+            "80 km/h",
+            "0 km/h"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Subtract the speeds when moving in the same direction."
         },
         {
-          "question": "A ship floats because:",
+          "question": "Two trains approach each other on parallel tracks at 50 km/h and 70 km/h. Their speed relative to each other is:",
           "options": [
-            "Iron is lighter than water",
-            "The ship displaces water equal to its weight",
-            "Ships are hollow",
-            "Water is less dense than the ship"
+            "20 km/h",
+            "70 km/h",
+            "50 km/h",
+            "120 km/h"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Add the speeds when moving towards each other."
         },
         {
-          "question": "If the density of an object is 2.5 times the density of water, its relative density is:",
+          "question": "While sitting still at your desk, you are actually moving round the Earth's axis because:",
           "options": [
-            "0.4",
-            "1.0",
-            "5.0",
-            "2.5"
+            "the desk is moving",
+            "the Earth is rotating",
+            "air is pushing you",
+            "the Moon pulls you"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "At the equator this is about 1,670 km/h."
         },
         {
-          "question": "Pressure underwater increases with:",
+          "question": "A ball thrown upwards inside a smoothly moving train lands back in the thrower's hand because:",
           "options": [
-            "Depth",
-            "Temperature",
-            "Salinity only",
-            "Time"
+            "the train stops for a moment",
+            "air inside pushes it back",
+            "gravity switches off in trains",
+            "it keeps the train's forward velocity"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Inside the train, it behaves as if the train were still."
         },
         {
-          "question": "An object of mass 5 kg is fully immersed in water (density 1000 kg/m³). If its density is 2500 kg/m³, the buoyant force is: (g = 10 m/s²)",
+          "question": "A wheel of radius 0.3 m makes 10 complete turns. The bicycle moves forward about:",
           "options": [
-            "200 N",
-            "50 N",
-            "100 N",
-            "20 N"
+            "3 m",
+            "18.8 m",
+            "0.94 m",
+            "94 m"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Each turn moves 2π × 0.3 ≈ 1.88 m, so 10 turns ≈ 18.8 m."
         },
         {
-          "question": "A balloon filled with helium (density less than air) experiences:",
+          "question": "The International Space Station orbits Earth roughly every 90 minutes. How many orbits does it make in a day?",
           "options": [
-            "A downward force",
-            "No net force",
-            "An upward buoyant force",
-            "Constant acceleration downward"
+            "About 16",
+            "About 1",
+            "About 4",
+            "About 90"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "24 × 60 ÷ 90 = 16."
         },
         {
-          "question": "The density of a liquid can be determined using:",
+          "question": "A satellite in a circular orbit moves at constant speed. The angle between its velocity and the force of gravity on it is:",
           "options": [
-            "A thermometer",
-            "A hydrometer",
-            "A voltmeter",
-            "A chronometer"
+            "0°",
+            "45°",
+            "90°",
+            "180°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Gravity points to the centre and velocity along the tangent."
         },
         {
-          "question": "An ice cube (density < water) floats on water. The fraction of ice submerged is approximately:",
+          "question": "A spinning washing machine drum removes water from clothes because:",
           "options": [
-            "0.5",
-            "0.7",
-            "1.0",
-            "0.9"
+            "water flies off through the holes",
+            "the clothes absorb the water",
+            "the water turns into steam",
+            "gravity increases inside"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The drum keeps the clothes moving in a circle, but water escapes through the holes."
         },
         {
-          "question": "When density increases, buoyancy in a given fluid:",
+          "question": "Motion of the tip of a fan blade at a steady rate is an example of:",
           "options": [
-            "Increases",
-            "Remains constant",
-            "Decreases",
-            "Becomes zero"
+            "uniform linear motion",
+            "random motion",
+            "free fall",
+            "uniform circular motion"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Its speed is constant while its direction changes."
         },
         {
-          "question": "Archimedes' principle applies to:",
+          "question": "A hammer thrower releases the hammer at the right moment so that it flies:",
           "options": [
-            "Both liquids and gases",
-            "Only gases",
-            "Only liquids",
-            "Only water"
+            "back towards the thrower again",
+            "along the tangent towards the field",
+            "straight up into the air above",
+            "on round in a circle forever"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Timing the release sets the direction of the tangent."
         },
         {
-          "question": "A solid with density exactly equal to a fluid will:",
+          "question": "Which of these is NOT an example of circular motion?",
           "options": [
-            "Float on the surface",
-            "Remain suspended at any depth (neutral buoyancy)",
-            "Sink to the bottom",
-            "Dissolve completely"
+            "A seat on a moving merry-go-round",
+            "The Moon going around the Earth",
+            "A ball rolling on a straight path",
+            "A seat on a turning Ferris wheel"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Straight-line motion is called linear motion."
         }
       ]
     },
     {
       "week": 14,
-      "topic": "Work and Energy",
+      "topic": "Exploring Mixtures – Pure Substances and Mixtures",
       "questions": [
         {
-          "question": "Which of the following is the correct definition of work in physics?",
+          "question": "In science, a pure substance is one that:",
           "options": [
-            "Force applied to an object",
-            "Force multiplied by displacement in the direction of force",
-            "The energy stored in an object",
-            "The rate of energy transfer"
+            "has nothing harmful added to it",
+            "comes straight from nature",
+            "contains only one kind of particle",
+            "is always found as a liquid"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Pure orange juice is a mixture in the scientific sense."
         },
         {
-          "question": "A box is pushed horizontally with a force of 50 N across a floor for a distance of 10 m. Calculate the work done.",
+          "question": "Which of these is a pure substance?",
           "options": [
-            "5 J",
-            "60 J",
-            "0.2 J",
-            "500 J"
+            "Distilled water",
+            "Fresh cow's milk",
+            "Salty sea water",
+            "Clean country air"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It contains only water molecules."
         },
         {
-          "question": "When is work considered negative?",
+          "question": "Elements and compounds are both:",
           "options": [
-            "When the object moves backward",
-            "When force and displacement are in opposite directions",
-            "When the object slows down",
-            "When the force is very small"
+            "types of mixture",
+            "pure substances",
+            "kinds of solution",
+            "suspensions"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Mixtures contain two or more pure substances."
         },
         {
-          "question": "A book is lifted vertically upward. What can be said about the work done?",
+          "question": "A compound differs from a mixture because in a compound:",
           "options": [
-            "It is zero",
-            "It is negative",
-            "It is positive",
-            "It depends on the weight of the book only"
+            "components keep their own properties",
+            "components can be in any proportion",
+            "components separate by filtering",
+            "elements are joined in a fixed ratio"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Water is always H₂O, with a fixed ratio of hydrogen to oxygen."
         },
         {
-          "question": "What is the work done when a force of 20 N is applied but the object does not move?",
+          "question": "When iron and sulfur are heated together to form iron sulfide, energy is:",
           "options": [
-            "0 J",
-            "Undefined",
-            "20 J",
-            "1 J"
+            "given out",
+            "never involved",
+            "always destroyed",
+            "turned into iron"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Forming a compound usually involves an energy change; making a mixture usually does not."
         },
         {
-          "question": "Kinetic energy depends on which of the following?",
+          "question": "A mixture whose composition is the same throughout is:",
           "options": [
-            "Mass and height",
-            "Mass, velocity, and height",
-            "Height and velocity",
-            "Mass and velocity"
+            "heterogeneous",
+            "a compound",
+            "homogeneous",
+            "an element"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Salt water and air are homogeneous."
         },
         {
-          "question": "A 2 kg ball is moving at 3 m/s. What is its kinetic energy?",
+          "question": "A mixture in which you can see different parts is:",
           "options": [
-            "3 J",
-            "9 J",
-            "6 J",
-            "12 J"
+            "homogeneous",
+            "a pure substance",
+            "heterogeneous",
+            "a compound"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Muddy water and a fruit salad are heterogeneous."
         },
         {
-          "question": "Potential energy is the energy an object possesses due to its:",
+          "question": "Which is a homogeneous mixture?",
           "options": [
-            "Position or condition",
-            "Speed",
-            "Mass",
-            "Movement"
+            "Vinegar",
+            "Sand and water",
+            "Oil and water",
+            "Chalk and water"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Vinegar is a solution of acetic acid in water."
         },
         {
-          "question": "A 5 kg object is raised to a height of 4 m. Calculate its gravitational potential energy (g = 10 m/s²).",
+          "question": "An alloy is best described as:",
           "options": [
-            "20 J",
-            "50 J",
-            "200 J",
-            "9 J"
+            "a pure element of one atom type",
+            "a compound with a fixed formula",
+            "a dense gas formed when metals heat",
+            "a mixture of metals (or metal and carbon)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Its composition can vary, so it is a mixture."
         },
         {
-          "question": "The work-energy theorem states that:",
+          "question": "Steel is mainly a mixture of:",
           "options": [
-            "Work is always equal to kinetic energy",
-            "Work done equals the change in kinetic energy",
-            "Work done equals the change in potential energy",
-            "Work is always positive"
+            "copper and zinc",
+            "iron and carbon",
+            "tin and lead",
+            "gold and silver"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Stainless steel also contains chromium and nickel."
         },
         {
-          "question": "A car moving at constant velocity has a net work done on it of:",
+          "question": "22-carat gold is a mixture of gold with:",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Equal to the force"
+            "fine white sand",
+            "oxygen gas",
+            "a little pure water",
+            "copper or silver"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Pure gold (24-carat) is too soft for most jewellery."
         },
         {
-          "question": "Which statement about work is true?",
+          "question": "A pure substance melts:",
           "options": [
-            "Work is a scalar quantity",
-            "Work is a vector quantity",
-            "Work has direction",
-            "Work is measured in kg·m"
+            "over a wide range of temperatures",
+            "at one sharp, fixed temperature",
+            "only when it is stirred",
+            "at any temperature at all"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Impurities usually lower the melting point and widen the range."
         },
         {
-          "question": "A force of 15 N acts at an angle of 30° to the direction of displacement. If displacement is 6 m, what is the work done? (cos 30° ≈ 0.87)",
+          "question": "Pure water boils at 100 °C at sea level. Salt water boils:",
           "options": [
-            "15 J",
-            "90 J",
-            "9 J",
-            "78.3 J"
+            "above 100 °C",
+            "below 100 °C",
+            "at exactly 100 °C",
+            "at 0 °C"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Dissolved impurities raise the boiling point."
         },
         {
-          "question": "An object of mass 4 kg is dropped from rest. After falling 2 m, its kinetic energy is: (g = 10 m/s²)",
+          "question": "A sample melts between 72 °C and 78 °C. This suggests it is:",
           "options": [
-            "20 J",
-            "80 J",
-            "40 J",
-            "160 J"
+            "pure",
+            "a gas",
+            "impure",
+            "an element"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "A pure solid melts sharply at a single temperature."
         },
         {
-          "question": "The SI unit of work and energy is:",
+          "question": "Which statement about mixtures is correct?",
           "options": [
-            "Newton",
-            "Watt",
-            "Joule",
-            "Pascal"
+            "Their parts can be separated physically",
+            "They always have fixed compositions",
+            "They have new chemical properties",
+            "They cannot be separated at all"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Filtering, evaporation and distillation are physical methods."
         },
         {
-          "question": "When a ball is thrown upward, at the highest point:",
+          "question": "Air is classed as a mixture because:",
           "options": [
-            "Potential energy is maximum",
-            "Kinetic energy is maximum",
-            "Both are equal",
-            "Both are zero"
+            "it has a fixed formula",
+            "it is a single element",
+            "it never changes",
+            "its composition can vary"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Its water vapour and pollutant content vary from place to place."
         },
         {
-          "question": "Which of the following is an example of zero work?",
+          "question": "Brass is used for musical instruments and door handles. It is a mixture of:",
           "options": [
-            "Lifting a box",
-            "Pushing a car until it moves",
-            "Dragging an object along the ground",
-            "Carrying a suitcase horizontally"
+            "iron and carbon",
+            "copper and zinc",
+            "copper and tin",
+            "lead and tin"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Bronze is copper and tin."
         },
         {
-          "question": "An object has kinetic energy equal to its potential energy. This means:",
+          "question": "Carbon dioxide, which contains carbon and oxygen chemically combined, is a:",
           "options": [
-            "They must be zero",
-            "The object is stationary at rest",
-            "The object is both moving and elevated",
-            "The object has uniform velocity"
+            "mixture",
+            "element",
+            "compound",
+            "alloy"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its properties differ from those of carbon and oxygen."
         },
         {
-          "question": "A 10 kg object moving at 4 m/s has a kinetic energy of:",
+          "question": "Which of these is an element?",
           "options": [
-            "40 J",
-            "80 J",
-            "400 J",
-            "160 J"
+            "Water",
+            "Mercury",
+            "Glucose",
+            "Brass"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Mercury is the only metal that is liquid at room temperature."
         },
         {
-          "question": "Work done by friction is always:",
+          "question": "Medicines must be made from very pure substances because:",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Equal to kinetic energy"
+            "impurities may be harmful",
+            "pure substances taste better",
+            "impurities make tablets larger",
+            "purity makes them cheaper"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Drug makers test purity carefully."
         },
         {
-          "question": "A crane lifts a 500 kg load through a height of 20 m in 10 seconds. What is the work done? (g = 10 m/s²)",
+          "question": "Soil is a heterogeneous mixture because it contains:",
           "options": [
-            "100,000 J",
-            "50,000 J",
-            "1,000,000 J",
-            "5,000 J"
+            "only one type of particle",
+            "only pure water",
+            "a single compound",
+            "clay, sand, humus, water and air"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Its composition varies from place to place."
         },
         {
-          "question": "The gravitational potential energy of an object at Earth's surface is taken as:",
+          "question": "Which property is the same throughout a sample of a pure substance?",
           "options": [
-            "Zero by convention",
-            "Negative",
-            "Positive",
-            "Equal to kinetic energy"
+            "Its temperature at all times",
+            "Its shape",
+            "Its composition",
+            "Its price"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A sample of pure water is H₂O everywhere in it."
         },
         {
-          "question": "According to the work-energy theorem, if no net work is done on an object:",
+          "question": "Which pair is a mixture and a compound, in that order?",
           "options": [
-            "Its kinetic energy increases",
-            "Its velocity increases",
-            "Its kinetic energy remains constant",
-            "It must be at rest"
+            "Lemonade and salt",
+            "Salt and lemonade",
+            "Iron and steel",
+            "Oxygen and air"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Lemonade is a mixture; sodium chloride is a compound."
         },
         {
-          "question": "Two objects have the same kinetic energy. Which statement is correct?",
+          "question": "A student mixes 5 g of salt with 100 g of water. The proportions in this mixture are:",
           "options": [
-            "They must have the same mass",
-            "They could have different masses and velocities",
-            "They must have the same velocity",
-            "They must have the same momentum"
+            "fixed by a formula",
+            "variable",
+            "always 1:1",
+            "impossible to change"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They could add more or less salt."
         },
         {
-          "question": "An object moves 8 m under a constant force of 12 N in the direction opposite to the force. The work done is:",
+          "question": "Why do roads in cold countries use salt in winter?",
           "options": [
-            "96 J",
-            "3 J",
-            "4 J",
-            "-96 J"
+            "Salt makes ice harder",
+            "Salt raises the freezing point",
+            "Salt turns ice into steam",
+            "Salt water freezes below 0 °C"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Impurities lower the freezing point of water."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Work and Energy — Advanced",
+      "topic": "Exploring Mixtures – Solutions, Suspensions and Colloids",
       "questions": [
         {
-          "question": "Power is defined as:",
+          "question": "In a solution, the particles of the solute are:",
           "options": [
-            "Force times displacement",
-            "Work done per unit time",
-            "Energy per unit distance",
-            "Force per unit area"
+            "too small to see, even with a microscope",
+            "large enough to see easily by eye",
+            "settled in a layer at the bottom",
+            "floating in a layer on the top"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They are about the size of molecules or ions."
         },
         {
-          "question": "If 500 J of work is done in 10 seconds, what is the power?",
+          "question": "Concentration by mass is calculated as:",
           "options": [
-            "5 W",
-            "50 W",
-            "5000 W",
-            "0.02 W"
+            "(mass of solvent ÷ mass of solute) × 100",
+            "mass of solute × mass of solvent",
+            "mass of solution − mass of solute",
+            "(mass of solute ÷ mass of solution) × 100"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Remember that the solution includes both solute and solvent."
         },
         {
-          "question": "The SI unit of power is:",
+          "question": "10 g of salt is dissolved in 90 g of water. The concentration by mass is:",
           "options": [
-            "Joule",
-            "Newton",
-            "Watt",
-            "Kilogram"
+            "11.1%",
+            "10%",
+            "9%",
+            "90%"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Mass of solution = 100 g, and 10 ÷ 100 × 100 = 10%."
         },
         {
-          "question": "A bulb rated at 60 W means:",
+          "question": "20 g of sugar is dissolved in 180 g of water. The concentration by mass is:",
           "options": [
-            "It consumes 60 J every second",
-            "It uses 60 J of energy",
-            "It produces 60 N of force",
-            "It has 60 units of heat"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The commercial unit of electrical energy is:",
-          "options": [
-            "Joule",
-            "Watt",
-            "kilowatt-hour (kWh)",
-            "Newton-meter"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "How many joules are equal to 1 kWh?",
-          "options": [
-            "3.6 × 10⁶ J",
-            "1,000 J",
-            "100,000 J",
-            "36,000 J"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If an electrical device uses 2 kW of power and operates for 3 hours, the energy consumed is:",
-          "options": [
-            "2 kWh",
-            "3 kWh",
-            "5 kWh",
-            "6 kWh"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The law of conservation of energy states that:",
-          "options": [
-            "Energy is created and destroyed",
-            "Energy can be transformed from one form to another but total energy remains constant",
-            "Energy is only conserved in isolated systems",
-            "Energy always increases"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In a pendulum, what happens as it swings?",
-          "options": [
-            "Kinetic and potential energy interchange while total mechanical energy remains constant (in ideal case)",
-            "Energy is lost to friction",
-            "Potential energy increases while kinetic energy decreases",
-            "Both kinetic and potential energy increase simultaneously"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Which energy transformation takes place in a burning candle?",
-          "options": [
-            "Kinetic energy to chemical energy",
-            "Sound energy to light",
-            "Nuclear energy to sound",
-            "Chemical energy to heat and light"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In an ideal (frictionless) system, if an object falls from height h, its velocity when reaching the ground is found using:",
-          "options": [
-            "v = 2gh",
-            "v = h/g",
-            "v = gh/2",
-            "v = √(2gh)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "An electric motor converts:",
-          "options": [
-            "Mechanical energy to electrical energy",
-            "Electrical energy to mechanical energy",
-            "Heat energy to kinetic energy",
-            "Potential energy to kinetic energy"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A device that converts chemical energy to electrical energy is a:",
-          "options": [
-            "Generator",
-            "Motor",
-            "Cell or Battery",
-            "Transformer"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If a machine consumes 5000 J of energy and does 4000 J of useful work, its efficiency is:",
-          "options": [
+            "11.1%",
             "20%",
-            "40%",
-            "125%",
-            "80%"
+            "18%",
+            "10%"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "20 ÷ (20 + 180) × 100 = 10%."
         },
         {
-          "question": "The reason energy is 'lost' in mechanical systems is due to:",
+          "question": "A 5% (by mass) salt solution of 200 g contains how much salt?",
           "options": [
-            "Violation of conservation of energy",
-            "Conversion to forms like heat due to friction",
-            "Energy escaping into space",
-            "Decrease in total energy"
+            "5 g",
+            "10 g",
+            "40 g",
+            "195 g"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "5% of 200 g = 10 g."
         },
         {
-          "question": "A 40 W lamp operated for 5 hours consumes energy equal to:",
+          "question": "A solution in which no more solute can dissolve at a given temperature is:",
           "options": [
-            "0.2 kWh",
-            "8 kWh",
-            "200 kWh",
-            "2 kWh"
+            "saturated",
+            "unsaturated",
+            "dilute",
+            "colloidal"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Extra solute stays undissolved."
         },
         {
-          "question": "In a hydroelectric power plant, which energy transformation occurs?",
+          "question": "Solubility is the amount of solute that can dissolve in 100 g of solvent:",
           "options": [
-            "Kinetic to potential",
-            "Chemical to electrical",
-            "Potential to kinetic to electrical",
-            "Thermal to mechanical"
+            "at any temperature at all",
+            "in exactly one second",
+            "at a given temperature, to saturation",
+            "after it has been boiled"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Solubility usually depends on temperature."
         },
         {
-          "question": "A car accelerating from rest to 20 m/s requires work. This work is converted to:",
+          "question": "A suspension is a heterogeneous mixture in which:",
           "options": [
-            "Kinetic energy",
-            "Gravitational potential energy",
-            "Heat energy",
-            "Sound energy"
+            "solid particles are visible and settle",
+            "particles are too small to see",
+            "particles never settle",
+            "light cannot pass at all"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Muddy water and chalk in water are suspensions."
         },
         {
-          "question": "If an electric heater rated 2000 W operates for 2 hours, the energy consumed in kWh is:",
+          "question": "Particles in a suspension can be separated by:",
           "options": [
-            "1 kWh",
-            "4 kWh",
-            "2 kWh",
-            "0.5 kWh"
+            "no physical method",
+            "a magnet only",
+            "sublimation",
+            "filtration"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "They are larger than the holes in filter paper."
         },
         {
-          "question": "The efficiency of a system is always:",
+          "question": "A colloid has particles that are:",
           "options": [
-            "100%",
-            "Greater than 100%",
-            "Zero",
-            "Less than or equal to 100%"
+            "larger than in a suspension",
+            "between solution and suspension sizes",
+            "the size of single atoms",
+            "large enough to see with the eye"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Roughly 1–1,000 nanometres across."
         },
         {
-          "question": "A body is projected vertically upward. At what point is its kinetic energy minimum?",
+          "question": "Colloid particles do not settle and cannot be separated by ordinary filtration, but can often be separated by:",
           "options": [
-            "At the initial point",
-            "At half the maximum height",
-            "At the highest point",
-            "When it reaches the ground"
+            "using a magnet",
+            "sieving it",
+            "centrifugation",
+            "decanting it"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Spinning at high speed forces the particles out."
         },
         {
-          "question": "An object at height h and moving with velocity v has total mechanical energy of:",
+          "question": "The scattering of a beam of light by colloid particles, making the beam visible, is called the:",
           "options": [
-            "mgh - (1/2)mv²",
-            "mgh + (1/2)mv²",
-            "mgh × (1/2)mv²",
-            "(1/2)m(gh + v²)"
+            "Doppler effect",
+            "Tyndall effect",
+            "greenhouse effect",
+            "photoelectric effect"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is named after the Irish physicist John Tyndall."
         },
         {
-          "question": "In an internal combustion engine, chemical energy is converted to:",
+          "question": "Sunbeams visible through a forest canopy or in a dusty room are an example of:",
           "options": [
-            "Electrical energy",
-            "Light energy",
-            "Thermal and mechanical energy",
-            "Potential energy"
+            "the Tyndall effect",
+            "refraction by a lens",
+            "reflection by a mirror",
+            "dispersion by a prism"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Tiny droplets or dust particles scatter the light."
         },
         {
-          "question": "If power P is constant and time t increases, the work done will:",
+          "question": "A beam of light passing through a true salt solution:",
           "options": [
-            "Decrease",
-            "Become zero",
-            "Remain the same",
-            "Increase"
+            "is scattered strongly",
+            "is absorbed completely",
+            "changes colour",
+            "is not visible from the side"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Solution particles are too small to scatter light noticeably."
         },
         {
-          "question": "The energy stored in a compressed spring is called:",
+          "question": "Milk is a colloid in which tiny droplets of:",
           "options": [
-            "Elastic potential energy",
-            "Kinetic energy",
-            "Gravitational potential energy",
-            "Thermal energy"
+            "water are dispersed in air",
+            "air are dispersed in oil",
+            "fat are dispersed in water",
+            "salt are dispersed in water"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A liquid dispersed in a liquid is called an emulsion."
+        },
+        {
+          "question": "Fog and clouds are colloids of:",
+          "options": [
+            "liquid droplets in a gas",
+            "solid particles in a liquid",
+            "gas bubbles in a liquid",
+            "a solid in a solid"
+          ],
+          "answer": "A",
+          "explanation": "This type of colloid is called an aerosol."
+        },
+        {
+          "question": "Smoke is a colloid of:",
+          "options": [
+            "liquid droplets in a liquid",
+            "solid particles in a gas",
+            "gas bubbles in a liquid",
+            "liquid droplets in a solid"
+          ],
+          "answer": "B",
+          "explanation": "It is a solid aerosol."
+        },
+        {
+          "question": "Whipped cream and shaving foam are colloids of:",
+          "options": [
+            "solid in a gas",
+            "liquid in a gas",
+            "solid in a solid",
+            "gas in a liquid"
+          ],
+          "answer": "D",
+          "explanation": "These are called foams."
+        },
+        {
+          "question": "Jelly is a colloid in which a liquid is dispersed in a solid. This type is called a:",
+          "options": [
+            "foam",
+            "aerosol",
+            "gel",
+            "sol"
+          ],
+          "answer": "C",
+          "explanation": "Cheese and butter are also gels."
+        },
+        {
+          "question": "Mayonnaise stays mixed because egg yolk acts as an:",
+          "options": [
+            "emulsifier",
+            "acid",
+            "evaporator",
+            "insulator"
+          ],
+          "answer": "A",
+          "explanation": "Emulsifiers stop oil and water from separating."
+        },
+        {
+          "question": "Which mixture is a suspension?",
+          "options": [
+            "Sugar dissolved in water",
+            "Chalk powder in water",
+            "Milk from a carton",
+            "Air in a room"
+          ],
+          "answer": "B",
+          "explanation": "The chalk settles if left to stand."
+        },
+        {
+          "question": "Which mixture shows the Tyndall effect?",
+          "options": [
+            "Copper sulfate solution",
+            "Salt water",
+            "Pure water",
+            "Milk diluted with water"
+          ],
+          "answer": "D",
+          "explanation": "Milk is a colloid."
+        },
+        {
+          "question": "Why are some medicines labelled 'shake well before use'?",
+          "options": [
+            "They are suspensions that settle",
+            "They are pure compounds",
+            "They are colloids that never settle",
+            "Shaking makes them stronger"
+          ],
+          "answer": "A",
+          "explanation": "Shaking spreads the medicine evenly before each dose."
+        },
+        {
+          "question": "A volume-by-volume concentration of 70% for a hand sanitiser means:",
+          "options": [
+            "70 g of alcohol in 100 g of water",
+            "70 mL of water per 100 mL",
+            "70 mL of alcohol per 100 mL of solution",
+            "it is 70% stronger than water"
+          ],
+          "answer": "C",
+          "explanation": "Sanitisers with at least 60% alcohol are effective against many germs."
+        },
+        {
+          "question": "Car headlights on a foggy night show a visible beam because:",
+          "options": [
+            "fog makes the bulb brighter",
+            "fog absorbs all the light",
+            "fog droplets scatter the light",
+            "the beam bends upwards"
+          ],
+          "answer": "C",
+          "explanation": "This is the Tyndall effect again."
         }
       ]
     },
     {
       "week": 16,
-      "topic": "Sound",
+      "topic": "Exploring Mixtures – Separation Techniques I",
       "questions": [
         {
-          "question": "Sound is produced by:",
+          "question": "Evaporation can separate a solid from a solution because the:",
           "options": [
-            "Vibrating objects",
-            "Light",
-            "Static objects",
-            "Moving objects without vibration"
+            "solvent evaporates, leaving the solid",
+            "solid turns into vapour first",
+            "whole solution freezes solid",
+            "solid sinks to the bottom at once"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Salt is obtained from seawater this way."
         },
         {
-          "question": "Sound requires which of the following to propagate?",
+          "question": "Why is the coloured component of blue ink separated by evaporation rather than filtration?",
           "options": [
-            "A vacuum",
-            "Only air",
-            "A medium (solid, liquid, or gas)",
-            "Electromagnetic waves"
+            "It is attracted to magnets",
+            "It escapes as a gas",
+            "It floats on top as a film",
+            "It is dissolved in the water"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Dissolved substances pass through filter paper."
         },
         {
-          "question": "Sound travels fastest in:",
+          "question": "Centrifugation separates substances because spinning:",
           "options": [
-            "Air",
-            "Water",
-            "Vacuum",
-            "Steel"
+            "melts the lighter particles",
+            "forces denser particles outwards",
+            "dissolves the denser particles",
+            "magnetises the mixture"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The denser parts collect at the bottom of the tubes."
         },
         {
-          "question": "Longitudinal waves are those in which:",
+          "question": "Blood samples are spun in a centrifuge to separate:",
           "options": [
-            "Particles move parallel to the direction of wave propagation",
-            "Particles move perpendicular to the direction of wave propagation",
-            "Only sound waves are formed",
-            "Light is produced"
+            "oxygen from the water",
+            "iron from the blood",
+            "blood cells from plasma",
+            "sugar from dissolved salt"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This helps doctors test the blood."
         },
         {
-          "question": "Transverse waves are those in which:",
+          "question": "Liquids that do not mix and form separate layers, like oil and water, are:",
           "options": [
-            "Particles vibrate along the direction of propagation",
-            "Particles vibrate perpendicular to the direction of propagation",
-            "Only mechanical waves exist",
-            "Sound cannot propagate"
+            "miscible",
+            "immiscible",
+            "soluble",
+            "saturated"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Alcohol and water mix completely; they are miscible."
         },
         {
-          "question": "Sound is an example of:",
+          "question": "Immiscible liquids such as kerosene and water are separated using a:",
           "options": [
-            "Longitudinal wave only",
-            "Transverse wave only",
-            "Both transverse and longitudinal",
-            "Electromagnetic wave"
+            "separating funnel",
+            "filter paper",
+            "strong bar magnet",
+            "fine mesh sieve"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The lower, denser layer is run off through the tap first."
         },
         {
-          "question": "The speed of sound in air at room temperature is approximately:",
+          "question": "In a separating funnel containing oil and water, the water forms the lower layer because it is:",
           "options": [
-            "100 m/s",
-            "200 m/s",
-            "340 m/s",
-            "3 × 10⁸ m/s"
+            "lighter than oil",
+            "a gas",
+            "magnetic",
+            "denser than oil"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The denser liquid sinks below the less dense one."
         },
         {
-          "question": "When sound travels from air to water, what changes?",
+          "question": "Sublimation is the change from:",
           "options": [
-            "Frequency changes",
-            "Wavelength changes",
-            "Only amplitude changes",
-            "Both frequency and speed change, but frequency remains the same"
+            "liquid to gas",
+            "gas back to liquid",
+            "solid directly to gas",
+            "solid to liquid"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The reverse, gas to solid, is called deposition."
         },
         {
-          "question": "The frequency range of human hearing is approximately:",
+          "question": "Which substance can be separated from salt by sublimation?",
           "options": [
-            "1 Hz to 10 Hz",
-            "20 Hz to 20,000 Hz",
-            "100 Hz to 5,000 Hz",
-            "50,000 Hz to 100,000 Hz"
+            "Ammonium chloride",
+            "Sand",
+            "Iron filings",
+            "Copper sulfate"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Camphor, naphthalene and iodine also sublime."
         },
         {
-          "question": "Sound with frequency below 20 Hz is called:",
+          "question": "Iodine crystals heated gently produce a:",
           "options": [
-            "Ultrasound",
-            "Infrasound",
-            "Audible sound",
-            "Subsonic sound"
+            "green liquid",
+            "purple vapour",
+            "white powder",
+            "brown solid melt"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The vapour forms crystals again on a cold surface."
         },
         {
-          "question": "Sound with frequency above 20,000 Hz is called:",
+          "question": "A mixture of iron filings and sulfur powder can be separated by:",
           "options": [
-            "Ultrasound",
-            "Hypersound",
-            "Infrasound",
-            "Supersonic sound"
+            "evaporation",
+            "sublimation",
+            "centrifugation",
+            "using a magnet"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Iron is magnetic, sulfur is not."
         },
         {
-          "question": "A sonic boom occurs when:",
+          "question": "Paper chromatography separates substances because they:",
           "options": [
-            "Sound is very loud",
-            "An object moves slower than sound",
-            "An object moves faster than the speed of sound",
-            "An object produces very high frequency"
+            "have different colours and nothing else",
+            "are attracted to the paper by magnets",
+            "travel at different rates in the solvent",
+            "have different masses and nothing else"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Their solubility and attraction to the paper differ."
         },
         {
-          "question": "The distance between two consecutive compressions or rarefactions in a sound wave is called:",
+          "question": "In chromatography, the starting line should be drawn in pencil because:",
           "options": [
-            "Amplitude",
-            "Speed",
-            "Frequency",
-            "Wavelength"
+            "pencil does not dissolve in the solvent",
+            "pencil marks are darker than ink",
+            "pens are not allowed in labs",
+            "pencil makes the spots move faster"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Ink would run and mix with the sample."
         },
         {
-          "question": "Which formula correctly relates wave speed, frequency, and wavelength?",
+          "question": "The starting line must be above the solvent level so that:",
           "options": [
-            "v = λ / f",
-            "v = f / λ",
-            "v = f × λ",
-            "v = f + λ"
+            "the paper stays completely dry",
+            "the spots do not wash into the solvent",
+            "the solvent evaporates more quickly",
+            "the spots move up the paper faster"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Otherwise the samples wash away into the beaker."
         },
         {
-          "question": "Sound travels at 340 m/s in air. If the frequency is 170 Hz, the wavelength is:",
+          "question": "The Rf value in chromatography is calculated as:",
           "options": [
-            "2 m",
-            "0.5 m",
-            "340 m",
-            "170 m"
+            "distance moved by solvent ÷ distance moved by spot",
+            "distance moved by spot × solvent",
+            "colour of spot ÷ solvent",
+            "distance moved by spot ÷ distance moved by solvent"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Rf values are always less than 1."
         },
         {
-          "question": "Compressions and rarefactions are features of:",
+          "question": "A spot travels 3 cm while the solvent front travels 6 cm. The Rf value is:",
           "options": [
-            "Transverse waves",
-            "Neither type",
-            "Both types",
-            "Longitudinal waves"
+            "0.5",
+            "2",
+            "18",
+            "3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "3 ÷ 6 = 0.5."
         },
         {
-          "question": "The speed of sound is affected by:",
+          "question": "A food dye produces three spots on a chromatogram. It contains:",
           "options": [
-            "Frequency only",
-            "Temperature of the medium",
-            "Wavelength only",
-            "Amplitude of the wave"
+            "only one single dye",
+            "no dyes of any kind",
+            "at least three different dyes",
+            "exactly one pure compound"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Two substances could share a spot, so there may be more."
         },
         {
-          "question": "When sound travels from a denser to a less dense medium, it:",
+          "question": "A pure substance on a chromatogram produces:",
           "options": [
-            "Speeds up",
-            "Slows down",
-            "Remains at the same speed",
-            "Stops propagating"
+            "three spots",
+            "no spots at all",
+            "a single spot",
+            "a long smear"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It contains only one component."
         },
         {
-          "question": "Bats use ultrasound for:",
+          "question": "Chromatography is used in forensic science to:",
           "options": [
-            "Communication only",
-            "Echolocation",
-            "Producing high-pitched sounds",
-            "Detecting light"
+            "identify inks and drugs",
+            "measure temperature",
+            "find a person's height",
+            "test eyesight"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Samples are compared with known substances."
         },
         {
-          "question": "The properties of sound include:",
+          "question": "The removal of the lighter husk from heavier grain using wind is called:",
           "options": [
-            "Amplitude and frequency",
-            "Speed and wavelength",
-            "Color and brightness",
-            "Amplitude, frequency, wavelength, and speed"
+            "sublimation",
+            "centrifugation",
+            "chromatography",
+            "winnowing"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It relies on differences in mass and density."
         },
         {
-          "question": "Sound can travel through:",
+          "question": "To separate a mixture of salt, sand and ammonium chloride, the correct first step is:",
           "options": [
-            "Solids only",
-            "Liquids only",
-            "Solids, liquids, and gases",
-            "Gases only"
+            "adding water and then filtering it",
+            "heating it so ammonium chloride sublimes",
+            "using a strong magnet on it",
+            "spinning it in a centrifuge"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Then dissolve, filter and evaporate."
         },
         {
-          "question": "The SI unit of frequency is:",
+          "question": "Butter is made from cream by churning, which separates fat from:",
           "options": [
-            "Watt",
-            "Joule",
-            "Hertz",
-            "Meter"
+            "sugar",
+            "salt",
+            "oil",
+            "buttermilk"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Churning makes the fat droplets clump together."
         },
         {
-          "question": "When the frequency of sound increases, the wavelength:",
+          "question": "Which property makes centrifugation useful in dairies?",
           "options": [
-            "Increases",
-            "Decreases",
-            "Remains constant",
-            "Becomes zero"
+            "Cream is attracted to magnets",
+            "Cream is less dense than skimmed milk",
+            "Cream boils at only 30 °C",
+            "Cream turns into a gas when spun"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The cream collects nearer the centre."
         },
         {
-          "question": "Which of the following is not a property of sound?",
+          "question": "Petrol and water spilled together can be separated with a separating funnel because they are:",
           "options": [
-            "Speed",
-            "Wavelength",
-            "Frequency",
-            "Color"
+            "immiscible",
+            "miscible",
+            "the same substance",
+            "both solids"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Petrol floats on water."
         },
         {
-          "question": "The amplitude of a sound wave determines its:",
+          "question": "A sample's Rf value matches that of a known substance in the same solvent. This suggests:",
           "options": [
-            "Loudness",
-            "Pitch",
-            "Frequency",
-            "Speed"
+            "they are definitely different",
+            "the solvent is wrong",
+            "they may be the same substance",
+            "the paper is faulty"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Running in more than one solvent gives stronger evidence."
         }
       ]
     },
