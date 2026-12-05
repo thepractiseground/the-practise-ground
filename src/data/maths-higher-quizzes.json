@@ -22393,255 +22393,254 @@
       "topic": "Linear Programming - Applications & Optimization",
       "questions": [
         {
-          "question": "Practical LP: resource allocation, diet problem, transportation:",
+          "question": "In a linear programming problem, the linear function to be maximised or minimised is called the",
           "options": [
-            "All real applications",
-            "Mathematical exercises only",
-            "Cannot use LP",
-            "Both 2 and 3"
+            "objective function",
+            "corner point",
+            "constraint",
+            "feasible region"
           ],
           "answer": "A"
         },
         {
-          "question": "Diet problem minimizes cost subject to:",
+          "question": "The feasible region of a linear programming problem is always",
           "options": [
-            "Nutritional requirements",
-            "Caloric limits",
-            "Cost constraints",
-            "Both 1 and 2"
+            "a concave region",
+            "a single point",
+            "a circle",
+            "a convex region"
           ],
           "answer": "D"
         },
         {
-          "question": "Transportation problem optimizes:",
+          "question": "If the feasible region of an LPP is bounded, the optimal value of Z = ax + by occurs at",
           "options": [
-            "Cost minimization",
-            "Profit maximization",
-            "Both possible",
-            "Only cost"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Production optimization variables are:",
-          "options": [
-            "Quantities to produce",
-            "Resources available",
-            "Profit per unit",
-            "Both 1 and 2"
+            "the origin, always",
+            "any interior point",
+            "the centre of the region",
+            "a corner point of the feasible region"
           ],
           "answer": "D"
         },
         {
-          "question": "Assignment problem uses:",
+          "question": "Maximise Z = 3x + 2y subject to x + y ≤ 4, x ≥ 0, y ≥ 0. The maximum value of Z is",
           "options": [
-            "LP formulation",
-            "Hungarian algorithm",
-            "Can be solved graphically",
-            "Both 1 and 2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Blending problem constraints include:",
-          "options": [
-            "Component proportions",
-            "Quality requirements",
-            "Cost minimization",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Inventory optimization balances:",
-          "options": [
-            "Holding vs ordering costs",
-            "Both considerations",
-            "Stockout vs excess stock",
-            "Profit alone"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Maximizing profit = selling price × quantity - costs:",
-          "options": [
-            "Standard formulation",
-            "LP objective",
-            "Subject to constraints",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Constraint 3x + 2y ≤ 20 for workshop hours means:",
-          "options": [
-            "At least 20 hours",
-            "Exactly 20 hours",
-            "At most 20 hours available",
-            "Cannot determine"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Dual problem in LP:",
-          "options": [
-            "Associated with primal",
-            "Provides lower bound information",
-            "Shadow prices",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Shadow price is:",
-          "options": [
-            "Constraint's marginal value",
-            "Worth of additional resource",
-            "Change in objective per unit",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "LP for workforce scheduling:",
-          "options": [
-            "Number of workers daily",
-            "Minimizes labor cost",
-            "Subject to service requirements",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Sensitivity analysis asks:",
-          "options": [
-            "How robust is solution?",
-            "How much can costs change?",
-            "What if constraints change?",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Post-optimality analysis examines:",
-          "options": [
-            "Range of objective coefficients",
-            "Constraint ranges",
-            "Optimality maintenance",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Integer programming restricts variables to:",
-          "options": [
-            "Real numbers",
-            "Integers only",
-            "Non-negative",
-            "Both 2 and 3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Binary variables are used for:",
-          "options": [
-            "Yes/no decisions",
-            "Production/no production",
-            "Facility location",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Branch and bound solves:",
-          "options": [
-            "LP relaxation",
-            "Integer constraints iteratively",
-            "LP with bounds",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Gomory cuts in integer LP:",
-          "options": [
-            "Cut off fractional solutions",
-            "Maintain feasibility",
-            "Converge to integer solution",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "LP with uncertainty uses:",
-          "options": [
-            "Stochastic programming",
-            "Scenario analysis",
-            "Robust optimization",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Multi-objective LP balances:",
-          "options": [
-            "Conflicting objectives",
-            "Pareto optimality",
-            "Weighted sums",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Network flow problems:",
-          "options": [
-            "Source-sink paths",
-            "Capacity constraints",
-            "Cost minimization",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Critical path method uses:",
-          "options": [
-            "Longest path",
-            "Activity durations",
-            "Project scheduling",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Queuing theory optimizes:",
-          "options": [
-            "Both trade-offs",
-            "Staff vs wait time",
-            "Service level vs cost",
-            "Profit only"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Real-world LP rarely has:",
-          "options": [
-            "Perfect information",
-            "Linear relationships exactly",
-            "Fixed coefficients forever",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "12-w36-q25",
-          "question": "If objective function Z = 3x + 2y is to be maximised and corner points are (0,0), (4,0), (2,3), (0,5), max Z is:",
-          "options": [
-            "10",
             "12",
-            "13",
+            "4",
+            "10",
             "8"
           ],
+          "answer": "A"
+        },
+        {
+          "question": "Minimise Z = 3x + 5y subject to x + y ≥ 2, x ≥ 0, y ≥ 0. The minimum value of Z is",
+          "options": [
+            "10",
+            "6",
+            "2",
+            "0"
+          ],
           "answer": "B"
+        },
+        {
+          "question": "A bounded feasible region has corner points (0, 0), (5, 0), (3, 4) and (0, 6). The maximum of Z = 2x + y occurs at",
+          "options": [
+            "(0, 6) only",
+            "every point on the segment joining (5, 0) and (3, 4)",
+            "(5, 0) only",
+            "(3, 4) only"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A bounded feasible region has corner points (0, 0), (4, 0), (2, 3) and (0, 4). The maximum value of Z = x + 3y is",
+          "options": [
+            "11",
+            "4",
+            "8",
+            "12"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "A bounded feasible region has corner points (1, 1), (4, 1), (4, 5) and (1, 3). The minimum value of Z = 4x + y is",
+          "options": [
+            "5",
+            "21",
+            "17",
+            "7"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The constraints x ≥ 0 and y ≥ 0 in an LPP are called",
+          "options": [
+            "corner constraints",
+            "objective constraints",
+            "optimal constraints",
+            "non-negative constraints"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Food F1 costs ₹4 per unit and food F2 costs ₹6 per unit. If x units of F1 and y units of F2 are bought, the cost to be minimised is",
+          "options": [
+            "Z = 6x + 4y",
+            "Z = 10xy",
+            "Z = 4x + 6y",
+            "Z = 4x − 6y"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Product A needs 2 hours and product B needs 1 hour on a machine available for 10 hours. With x units of A and y units of B, the machine constraint is",
+          "options": [
+            "2x + y ≤ 10",
+            "2x + y ≥ 10",
+            "5x + 3y ≤ 10",
+            "x + 2y ≤ 10"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If the feasible region of an LPP is unbounded, a maximum value of the objective function",
+          "options": [
+            "is always zero",
+            "may or may not exist",
+            "always exists",
+            "never exists"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "If the constraints of an LPP have no common region, the problem",
+          "options": [
+            "has a maximum of zero",
+            "has infinitely many optimal solutions",
+            "has no feasible solution",
+            "has its optimum at the origin"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "For an unbounded feasible region, M is the maximum of Z = ax + by if the open half-plane ax + by > M",
+          "options": [
+            "contains the whole feasible region",
+            "has at least one point in common with the feasible region",
+            "has no point in common with the feasible region",
+            "passes through the origin"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Which point lies in the region x + 2y ≤ 8, x ≥ 0, y ≥ 0?",
+          "options": [
+            "(4, 3)",
+            "(6, 2)",
+            "(−1, 2)",
+            "(2, 3)"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "The lines x + y = 6 and x − y = 2 meet at the corner point",
+          "options": [
+            "(2, 4)",
+            "(3, 3)",
+            "(5, 1)",
+            "(4, 2)"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "A bounded feasible region has corner points (0, 0), (4, 0), (3, 2) and (0, 3). The maximum value of Z = 5x + 4y is",
+          "options": [
+            "23",
+            "27",
+            "12",
+            "20"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "How many corner points does the region x ≥ 0, y ≥ 0, x + y ≤ 5 have?",
+          "options": [
+            "4",
+            "3",
+            "5",
+            "2"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Z = px + qy has the same maximum value at the corner points (3, 0) and (1, 2). Then",
+          "options": [
+            "q = 2p",
+            "p = q",
+            "p = 2q",
+            "p = 3q"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In an LPP, the unknowns x and y whose values are to be decided are called",
+          "options": [
+            "decision variables",
+            "slack constants",
+            "objective values",
+            "corner variables"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "An optimal solution of an LPP is",
+          "options": [
+            "any point outside the feasible region",
+            "always the origin",
+            "a point in the feasible region that gives the optimal value of the objective function",
+            "any corner point, whatever its value"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Maximise Z = x + y subject to x + y ≤ 1, x ≥ 0, y ≥ 0. The maximum value of Z is",
+          "options": [
+            "1/2",
+            "1",
+            "0",
+            "2"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A bounded feasible region has corner points (0, 2), (3, 0), (6, 0), (6, 8) and (0, 5). The minimum value of Z = 2x + 3y is",
+          "options": [
+            "15",
+            "12",
+            "6",
+            "36"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The region represented by 3x + 4y ≤ 12 lies",
+          "options": [
+            "only above the line y = 3",
+            "on the side of the line that does not contain the origin",
+            "on the side of the line 3x + 4y = 12 that contains the origin",
+            "only on the line 3x + 4y = 12"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "A bounded feasible region has corner points (0, 0), (3, 0), (3, 1) and (0, 4). The maximum value of Z = 3x + 4y is",
+          "options": [
+            "13",
+            "12",
+            "16",
+            "9"
+          ],
+          "answer": "C"
         }
       ]
     },
@@ -22906,255 +22905,254 @@
       "topic": "Multiplication Theorem, Independent Events",
       "questions": [
         {
-          "question": "Multiplication theorem:",
+          "question": "By the multiplication theorem of probability, P(A ∩ B) =",
           "options": [
-            "P(A∩B) = P(A)·P(B|A)",
-            "Extends to multiple events",
-            "Chain rule",
-            "All above"
+            "P(A) + P(B|A)",
+            "P(A) / P(B|A)",
+            "P(B) · P(A ∪ B)",
+            "P(A) · P(B|A)"
           ],
           "answer": "D"
         },
         {
-          "question": "Independence: A, B independent iff:",
+          "question": "Events A and B are independent if",
           "options": [
-            "P(A∩B) = P(A)P(B)",
-            "P(A|B) = P(A)",
-            "Events don't influence each other",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If A, B, C independent: P(A∩B∩C) =",
-          "options": [
-            "P(A)P(B)P(C)",
-            "Product unchanged",
-            "Also pairwise independent",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Mutual independence requires:",
-          "options": [
-            "Pairwise independence",
-            "Both conditions",
-            "Higher-order independence",
-            "Only pairwise"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Two fair dice: events independent?:",
-          "options": [
-            "No",
-            "Yes",
-            "Sometimes",
-            "Depends on events"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "P(A∩B∩C) = P(A)P(B)P(C) needs:",
-          "options": [
-            "A, B, C independent",
-            "Pairwise independence",
-            "Mutual independence",
-            "Both 2 and 3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Complement independent if A independent:",
-          "options": [
-            "Then A' independent from B",
-            "A, B independent ⟹ A', B' independent",
-            "Both",
-            "Cannot relate"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Correlated events:",
-          "options": [
-            "Not independent",
-            "P(A|B) ≠ P(A)",
-            "Influence each other",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Bernoulli trial:",
-          "options": [
-            "Two outcomes",
-            "Constant probability p",
-            "Trials independent",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Binomial: n independent Bernoulli:",
-          "options": [
-            "P(X=k) = C(n,k)p^k(1-p)^(n-k)",
-            "With replacement",
-            "Both",
-            "Only first formula"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Multiplication for multiple events:",
-          "options": [
-            "P(A₁∩A₂∩...∩Aₙ) = ∏P(Aᵢ|previous)",
-            "Requires sequential multiplication",
-            "Only if independent",
-            "Both 1 and 2"
+            "P(A ∩ B) = P(A) · P(B)",
+            "P(A ∩ B) = 0",
+            "P(A ∩ B) = P(A) − P(B)",
+            "P(A ∩ B) = P(A) + P(B)"
           ],
           "answer": "A"
         },
         {
-          "question": "Tree diagrams show:",
+          "question": "A and B are independent with P(A) = 0.4 and P(B) = 0.5. Find P(A ∩ B).",
           "options": [
-            "Conditional probabilities",
-            "Multiplication rule application",
-            "Sample space structured",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Independence and mutual exclusivity:",
-          "options": [
-            "Same concept",
-            "Mutually exclusive ⟹ dependent",
-            "Independent doesn't mean disjoint",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If A, B mutually exclusive and independent:",
-          "options": [
-            "At least one has probability 0",
-            "Contradiction unless P(A) or P(B) = 0",
-            "Possible only trivially",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Sequential independence: draw with replacement:",
-          "options": [
-            "Events independent",
-            "Probabilities unchanged",
-            "Multiplication rule applies",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Without replacement:",
-          "options": [
-            "Not independent",
-            "Probabilities change",
-            "Cannot use product rule directly",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Birthday problem assumes:",
-          "options": [
-            "Birthdays independent",
-            "Uniform distribution",
-            "365 days",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Joint distribution: P(X=x, Y=y) when independent:",
-          "options": [
-            "P(X=x)·P(Y=y)",
-            "Not necessarily",
-            "Cannot factor",
-            "Only if discrete"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Conditional distribution: f(Y|X=x) when independent:",
-          "options": [
-            "= f(Y)",
-            "Both same",
-            "= f(X,Y)/f(X)",
-            "Cannot compute"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Covariance Cov(X,Y) = 0 when:",
-          "options": [
-            "X, Y independent",
-            "Uncorrelated",
-            "Both possible",
-            "Neither related"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For independent variables: E[XY] =",
-          "options": [
-            "E[X]E[Y]",
-            "E[X]·E[Y]",
-            "Both equal",
-            "Different"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Variance: Var(X+Y) = ",
-          "options": [
-            "Var(X) + Var(Y) + 2Cov(X,Y)",
-            "If independent: Var(X) + Var(Y)",
-            "Both correct conditionally",
-            "Var(X) + Var(Y) always"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Correlation coefficient when independent:",
-          "options": [
-            "ρ = 0",
-            "= -1",
-            "= 1",
-            "Undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Independence in multivariate:",
-          "options": [
-            "All pairwise independent",
-            "Mutual independence required",
-            "Joint factorizes",
-            "Both 2 and 3"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "12-w38-q25",
-          "question": "If P(A) = 0.6, P(B) = 0.5 and A, B are independent, P(A∩B):",
-          "options": [
+            "0.2",
             "0.1",
-            "1.1",
-            "0.3",
+            "0.45",
+            "0.9"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A and B are independent with P(A) = 0.4 and P(B) = 0.5. Find P(A ∪ B).",
+          "options": [
+            "0.9",
+            "0.7",
+            "0.5",
+            "0.2"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Two cards are drawn one after another without replacement from a pack of 52. The probability that both are kings is",
+          "options": [
+            "1/13",
+            "1/169",
+            "1/221",
+            "2/221"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Two cards are drawn one after another with replacement from a pack of 52. The probability that both are kings is",
+          "options": [
+            "2/13",
+            "1/169",
+            "1/26",
+            "1/221"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A fair coin is tossed twice. The probability of getting two heads is",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/3",
+            "3/4"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A bag has 5 red and 3 black balls. Two balls are drawn one by one without replacement. The probability that both are red is",
+          "options": [
+            "25/64",
+            "3/14",
+            "5/8",
+            "5/14"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "If A and B are independent events, then A′ and B′ are",
+          "options": [
+            "independent",
+            "exhaustive",
+            "mutually exclusive",
+            "always dependent"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A and B are independent with P(A) = 1/2 and P(B) = 1/3. The probability that neither occurs is",
+          "options": [
+            "5/6",
+            "1/3",
+            "1/6",
+            "2/3"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A and B are independent with P(A) = 1/2 and P(B) = 1/3. The probability that at least one of them occurs is",
+          "options": [
+            "1/6",
+            "2/3",
+            "1/3",
+            "5/6"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Two mutually exclusive events A and B, each with non-zero probability, are",
+          "options": [
+            "always independent",
+            "not independent",
+            "always exhaustive",
+            "always equally likely"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "P(A) = 0.3, P(B) = 0.6 and P(A ∩ B) = 0.18. The events A and B are",
+          "options": [
+            "mutually exclusive",
+            "complementary",
+            "independent",
+            "dependent"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "P(A) = 0.3, P(B) = 0.4 and P(A ∩ B) = 0.2. Find P(A|B).",
+          "options": [
+            "0.12",
+            "0.75",
+            "0.67",
             "0.5"
           ],
+          "answer": "D"
+        },
+        {
+          "question": "A die is rolled once. A: an even number appears; B: a multiple of 3 appears. The events A and B are",
+          "options": [
+            "exhaustive",
+            "impossible",
+            "independent",
+            "mutually exclusive"
+          ],
           "answer": "C"
+        },
+        {
+          "question": "A die is rolled once. A = {2, 4, 6} and B = {4, 5, 6}. Find P(A|B).",
+          "options": [
+            "2/3",
+            "1/2",
+            "1/4",
+            "1/3"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Three fair coins are tossed. The probability of getting all heads is",
+          "options": [
+            "1/6",
+            "3/8",
+            "1/3",
+            "1/8"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "A hits a target with probability 1/3 and B with probability 1/4, independently. The probability that the target is hit is",
+          "options": [
+            "1/12",
+            "7/12",
+            "1/2",
+            "1/4"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "P(A) = 0.5, P(B) = 0.4 and P(A ∪ B) = 0.7. Find P(A ∩ B).",
+          "options": [
+            "0.1",
+            "0.2",
+            "0.3",
+            "0.9"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "For three events, the multiplication theorem gives P(A ∩ B ∩ C) =",
+          "options": [
+            "P(A) · P(B|C) · P(C|A)",
+            "P(A) + P(B|A) + P(C|A ∩ B)",
+            "P(A) · P(B|A) · P(C|A ∩ B)",
+            "P(A) · P(B) · P(C|B)"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "An urn has 10 balls, 4 of them white. Three balls are drawn one by one without replacement. The probability that all three are white is",
+          "options": [
+            "1/10",
+            "8/125",
+            "1/30",
+            "1/15"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "A and B are independent with P(A) = 0.6 and P(B) = 0.5. Find P(A ∩ B′).",
+          "options": [
+            "0.1",
+            "0.5",
+            "0.2",
+            "0.3"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Two events A and B, with P(B) ≠ 0, are independent if and only if P(A|B) =",
+          "options": [
+            "1",
+            "P(B)",
+            "0",
+            "P(A)"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "A die is rolled and a coin is tossed. The probability of getting a 6 and a head is",
+          "options": [
+            "1/8",
+            "1/6",
+            "2/3",
+            "1/12"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "P(A) = 1/4 and P(B|A) = 1/2. Find P(A ∩ B).",
+          "options": [
+            "1/8",
+            "3/4",
+            "1/6",
+            "1/2"
+          ],
+          "answer": "A"
         }
       ]
     },
@@ -23163,253 +23161,252 @@
       "topic": "Bayes' Theorem & Applications",
       "questions": [
         {
-          "question": "Bayes' Theorem: P(A|B) =",
+          "question": "Bayes' theorem is used to find",
           "options": [
-            "P(B|A)·P(A)/P(B)",
-            "P(A∩B)/P(B)",
-            "Both",
-            "P(B|A)·P(A)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "P(B) = ∑P(B|Aᵢ)P(Aᵢ) is:",
-          "options": [
-            "Total probability law",
-            "Used in Bayes",
-            "Denominator in Bayes",
-            "All above"
+            "the mean of a probability distribution",
+            "the probability of two independent events occurring together",
+            "the number of outcomes of an experiment",
+            "the probability of a cause, given that an event has occurred"
           ],
           "answer": "D"
         },
         {
-          "question": "Prior probability is:",
+          "question": "Events E1, E2, …, En form a partition of the sample space S if they are",
           "options": [
-            "P(A) before observing data",
-            "Initial belief",
-            "Used in Bayes' numerator",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Posterior probability:",
-          "options": [
-            "P(A|B) after observing B",
-            "Updated belief",
-            "Bayes' result",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Likelihood P(B|A):",
-          "options": [
-            "Probability of evidence given cause",
-            "Used in numerator",
-            "Key component",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Medical test: sensitivity = P(+|disease), specificity = P(-|no disease):",
-          "options": [
-            "True positive rate",
-            "Both important",
-            "True negative rate",
-            "Only sensitivity"
+            "all equally likely",
+            "pairwise disjoint, exhaustive and each has non-zero probability",
+            "all independent of one another",
+            "each of probability 1"
           ],
           "answer": "B"
         },
         {
-          "question": "False positive rate = P(+|no disease):",
+          "question": "If E1, E2, …, En form a partition of S, the theorem of total probability gives P(A) =",
           "options": [
-            "Both",
-            "= 1 - P(-|no disease)",
-            "1 - specificity",
-            "= sensitivity"
+            "Σ P(Eᵢ|A)",
+            "Π P(Eᵢ) · P(A|Eᵢ)",
+            "Σ P(Eᵢ) · P(A|Eᵢ)",
+            "Σ P(A) · P(Eᵢ)"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Bag I has 3 red and 4 black balls; bag II has 5 red and 6 black balls. A bag is chosen at random and a red ball is drawn. The probability that it came from bag I is",
+          "options": [
+            "35/68",
+            "33/68",
+            "3/7",
+            "1/2"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Machines A and B make 60% and 40% of a factory's bolts; 2% of A's and 3% of B's bolts are defective. The probability that a randomly chosen bolt is defective is",
+          "options": [
+            "0.025",
+            "0.05",
+            "0.024",
+            "0.012"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Machines A and B make 60% and 40% of a factory's bolts; 2% of A's and 3% of B's bolts are defective. A bolt is found defective. The probability that A made it is",
+          "options": [
+            "1/2",
+            "2/5",
+            "3/5",
+            "1/3"
           ],
           "answer": "A"
         },
         {
-          "question": "Bayes in diagnosis: P(disease|+) uses:",
+          "question": "1% of people have a disease. A test is positive for 90% of people with the disease and for 10% of people without it. A person tests positive. The probability that they have the disease is",
           "options": [
-            "Sensitivity, specificity, prevalence",
-            "All disease parameters",
-            "Test accuracy",
-            "All above"
+            "11/12",
+            "9/10",
+            "1/12",
+            "1/10"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "Spam filter using Bayes:",
+          "question": "A speaks the truth 4 out of 5 times. A die is thrown and A reports that it is a six. The probability that it actually is a six is",
           "options": [
-            "P(spam|certain words)",
-            "Word probabilities in spam/not spam",
-            "Prior P(spam)",
-            "All above"
+            "5/9",
+            "4/9",
+            "1/6",
+            "4/5"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
-          "question": "Multiple observations in Bayes:",
+          "question": "In Bayes' theorem, the probabilities P(Eᵢ) are called",
           "options": [
-            "Sequential application",
-            "Chain rule",
-            "Updated iteratively",
-            "All above"
+            "posterior probabilities",
+            "joint probabilities",
+            "prior probabilities",
+            "likelihoods"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "Three boxes problem (Monty Hall variant):",
+          "question": "In Bayes' theorem, the probabilities P(Eᵢ|A) are called",
           "options": [
-            "Uses conditional probability",
-            "Bayes applicable",
-            "Switching strategy better",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Prosecutor's fallacy:",
-          "options": [
-            "Confusing P(evidence|guilty) with P(guilty|evidence)",
-            "Common Bayes mistake",
-            "Needs prior probability",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Uniform prior means:",
-          "options": [
-            "All hypotheses equally likely initially",
-            "P(H) same for all",
-            "No prior bias",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Laplace's rule of succession:",
-          "options": [
-            "(n successes + 1)/(trials + 2)",
-            "Bayesian estimate",
-            "Handle zero counts",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Beta-binomial conjugacy:",
-          "options": [
-            "Beta prior with binomial likelihood",
-            "Posterior also Beta",
-            "Analytical solution",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Credible interval in Bayesian:",
-          "options": [
-            "Probability interval for parameter",
-            "Unlike frequentist CI",
-            "From posterior distribution",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Hypothesis testing Bayesian:",
-          "options": [
-            "Compare posterior odds",
-            "Bayes factor for model selection",
-            "Prior odds matter",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Naive Bayes classifier:",
-          "options": [
-            "Assumes feature independence",
-            "Used in spam, text",
-            "Despite name, effective",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Markov chain transition:",
-          "options": [
-            "Uses conditional probabilities",
-            "Current depends on previous",
-            "Memoryless property",
-            "Related to Bayes"
+            "posterior probabilities",
+            "prior probabilities",
+            "a priori probabilities",
+            "total probabilities"
           ],
           "answer": "A"
         },
         {
-          "question": "Causal inference:",
+          "question": "If E1, E2, …, En form a partition of S and P(A) ≠ 0, then Σ P(Eᵢ|A) equals",
           "options": [
-            "Bayes doesn't prove causation alone",
-            "Needs domain knowledge",
-            "Intervention, not observation",
-            "All above"
+            "n",
+            "1",
+            "P(A)",
+            "0"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In a class, 60% are girls and 40% are boys. 25% of the girls and 50% of the boys play chess. A chess player is chosen at random. The probability that it is a girl is",
+          "options": [
+            "3/7",
+            "4/7",
+            "1/4",
+            "3/5"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Urn I has 2 white and 3 black balls; urn II has 4 white and 1 black ball. A fair coin decides the urn, and a white ball is drawn. The probability that it came from urn II is",
+          "options": [
+            "1/3",
+            "3/5",
+            "4/5",
+            "2/3"
           ],
           "answer": "D"
         },
         {
-          "question": "Information update Bayesian:",
+          "question": "Urn I has 2 white and 3 black balls; urn II has 4 white and 1 black ball. A fair coin decides the urn. The probability of drawing a white ball is",
           "options": [
-            "Prior × likelihood = posterior",
-            "Normalization constant P(data)",
-            "Sequential learning",
-            "All above"
+            "2/5",
+            "1/2",
+            "4/5",
+            "3/5"
           ],
           "answer": "D"
         },
         {
-          "question": "Odds form Bayes:",
+          "question": "E1 and E2 form a partition with P(E1) = 0.3. If P(A|E1) = 0.5 and P(A|E2) = 0.2, then P(A) =",
           "options": [
-            "Odds posterior = odds prior × likelihood ratio",
-            "Easier computation",
-            "Avoids P(B) calculation",
-            "All above"
+            "0.10",
+            "0.29",
+            "0.7",
+            "0.35"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "E1 and E2 form a partition with P(E1) = 0.3. If P(A|E1) = 0.5 and P(A|E2) = 0.2, then P(E1|A) =",
+          "options": [
+            "3/10",
+            "14/29",
+            "1/2",
+            "15/29"
           ],
           "answer": "D"
         },
         {
-          "question": "Exchangeability in Bayes:",
+          "question": "An insurer covers 2000 scooter drivers, 4000 car drivers and 6000 truck drivers, with accident probabilities 0.01, 0.03 and 0.15. An insured person has an accident. The probability that the person is a scooter driver is",
           "options": [
-            "Order doesn't matter (finite)",
-            "De Finetti's theorem",
-            "Justifies priors",
-            "All above"
+            "1/52",
+            "45/52",
+            "1/3",
+            "3/26"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Bayes' theorem is also known as the formula for",
+          "options": [
+            "the probability of causes (inverse probability)",
+            "the binomial distribution",
+            "the addition rule",
+            "the law of large numbers"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A coin is equally likely to be fair or two-headed. It is tossed once and shows a head. The probability that it is two-headed is",
+          "options": [
+            "2/3",
+            "3/4",
+            "1/3",
+            "1/2"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Bag A has 3 red and 2 blue balls; bag B has 2 red and 3 blue balls. A bag is picked at random. The probability of drawing a red ball is",
+          "options": [
+            "1/4",
+            "3/5",
+            "2/5",
+            "1/2"
           ],
           "answer": "D"
         },
         {
-          "question": "Subjective probability:",
+          "question": "Bag A has 3 red and 2 blue balls; bag B has 2 red and 3 blue balls. A bag is picked at random and a red ball is drawn. The probability that it came from bag A is",
           "options": [
-            "Personal belief degree",
-            "Bayesian interpretation",
-            "Coherent with Dutch book",
-            "All above"
+            "3/10",
+            "2/5",
+            "3/5",
+            "1/2"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "If the events E1, …, En of a partition are equally likely, Bayes' theorem reduces to P(Eᵢ|A) =",
+          "options": [
+            "P(A|Eᵢ)",
+            "1/n",
+            "P(Eᵢ) · P(A)",
+            "P(A|Eᵢ) / Σ P(A|Eⱼ)"
           ],
           "answer": "D"
         },
         {
-          "id": "12-w39-q25",
-          "question": "Bayes' theorem: P(Aᵢ|B) =",
+          "question": "Three machines make 50%, 30% and 20% of the output, with 3%, 4% and 5% defective items. The probability that a randomly chosen item is defective is",
           "options": [
-            "P(B)·P(Aᵢ) / P(B|Aᵢ)",
-            "P(B|Aᵢ)·P(Aᵢ) / P(B)² ",
-            "P(Aᵢ)·P(B|Aᵢ) / Σⱼ P(Aⱼ)·P(B|Aⱼ)",
-            "P(Aᵢ) + P(B|Aᵢ)"
+            "0.04",
+            "0.037",
+            "0.12",
+            "0.012"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Three machines make 50%, 30% and 20% of the output, with 3%, 4% and 5% defective items. An item is defective. The probability that the third machine made it is",
+          "options": [
+            "15/37",
+            "12/37",
+            "10/37",
+            "1/5"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Which condition is NOT required of the events E1, …, En in Bayes' theorem?",
+          "options": [
+            "Each must have non-zero probability",
+            "They must be pairwise disjoint",
+            "They must be independent of each other",
+            "Their union must be the sample space"
           ],
           "answer": "C"
         }
@@ -23420,255 +23417,254 @@
       "topic": "Random Variables & Probability Distributions",
       "questions": [
         {
-          "question": "Random variable:",
+          "question": "A random variable is",
           "options": [
-            "Function from sample space to ℝ",
-            "Assigns numbers to outcomes",
-            "Discrete or continuous",
-            "All above"
+            "the probability of an event",
+            "an event of the experiment",
+            "a fixed number",
+            "a real-valued function whose domain is the sample space"
           ],
           "answer": "D"
         },
         {
-          "question": "Probability mass function (PMF) p(x) =",
+          "question": "For a probability distribution of X, the sum Σ P(X = xᵢ) equals",
           "options": [
-            "P(X = x) for discrete",
-            "Both",
-            "∑p(x) = 1",
-            "Non-negative"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Cumulative distribution function (CDF) F(x) =",
-          "options": [
-            "P(X ≤ x)",
-            "∫f(t)dt from -∞ to x",
-            "Monotonic increasing",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Probability density function (PDF) f(x) ≥ 0 with:",
-          "options": [
-            "∫f(x)dx = 1",
-            "Differentiable CDF",
-            "dF/dx = f(x)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Expected value E[X] =",
-          "options": [
-            "∑x·p(x) for discrete",
-            "∫x·f(x)dx for continuous",
-            "Mean or average",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Variance Var(X) =",
-          "options": [
-            "E[(X - μ)²]",
-            "E[X²] - (E[X])²",
-            "Measure of spread",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Standard deviation σ =",
-          "options": [
-            "√Var(X)",
-            "Square root of variance",
-            "Same units as X",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Linear transformation E[aX + b] =",
-          "options": [
-            "aE[X] + b",
-            "Linearity of expectation",
-            "Property holds always",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For independent X, Y: Var(X + Y) =",
-          "options": [
-            "Var(X) + Var(Y) + 2Cov(X,Y) if dependent",
-            "Var(X) + Var(Y)",
-            "Additivity of independent variance",
-            "All above"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In the context of Random Variables & Probability Distributions: Moment E[Xⁿ]:",
-          "options": [
-            "n-th moment of X",
-            "Central moment about origin",
-            "Used for distribution shape",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the context of Random Variables & Probability Distributions: Skewness:",
-          "options": [
-            "Measure of asymmetry",
-            "E[(X-μ)³]/σ³",
-            "Right vs left tailed",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the context of Random Variables & Probability Distributions: Kurtosis:",
-          "options": [
-            "Measure of tail heaviness",
-            "E[(X-μ)⁴]/σ⁴",
-            "Excess vs normal",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Moment generating function:",
-          "options": [
-            "M(t) = E[e^(tX)]",
-            "Generates all moments",
-            "Uniquely determines distribution",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Characteristic function φ(t) =",
-          "options": [
-            "E[e^(itX)]",
-            "Fourier transform of PDF",
-            "Always exists",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the context of Random Variables & Probability Distributions: Quantile q_p:",
-          "options": [
-            "Value where CDF = p",
-            "P(X ≤ q_p) = p",
-            "Inverse CDF",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Using the standard identity, the value of Median is:",
-          "options": [
-            "q_0.5",
-            "50th percentile",
-            "Robust to outliers",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Interquartile range IQR =",
-          "options": [
-            "q_0.75 - q_0.25",
-            "Spread of middle 50%",
-            "Robust measure",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Covariance Cov(X,Y) =",
-          "options": [
-            "E[(X-μₓ)(Y-μᵧ)]",
-            "E[XY] - E[X]E[Y]",
-            "Measure of association",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Correlation ρ =",
-          "options": [
-            "Cov(X,Y)/(σₓσᵧ)",
-            "Between -1 and 1",
-            "Unitless version of covariance",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Joint distribution:",
-          "options": [
-            "P(X=x, Y=y) for discrete",
-            "f(x,y) for continuous",
-            "Both possible",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Marginal distribution:",
-          "options": [
-            "P(X=x) = ∑ᵧP(X=x,Y=y)",
-            "Obtained from joint",
-            "Single variable distribution",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Conditional distribution f(y|x) =",
-          "options": [
-            "f(x,y)/f(x)",
-            "P(Y=y|X=x)",
-            "Depends on conditioning value",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Law of total expectation:",
-          "options": [
-            "E[X] = E[E[X|Y]]",
-            "Tower property",
-            "Useful for complicated problems",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Law of total variance:",
-          "options": [
-            "Var(X) = E[Var(X|Y)] + Var(E[X|Y])",
-            "Decomposition of variance",
-            "Used in hierarchical models",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "12-w40-q25",
-          "question": "A random variable X has distribution: X: 1,2,3 with P: 0.2, 0.5, 0.3. E(X) equals:",
-          "options": [
-            "2.1",
-            "2.0",
-            "1.5",
-            "3.0"
+            "1",
+            "the mean of X",
+            "any positive number",
+            "0"
           ],
           "answer": "A"
+        },
+        {
+          "question": "In a probability distribution, each probability pᵢ satisfies",
+          "options": [
+            "pᵢ = 0",
+            "0 ≤ pᵢ ≤ 1",
+            "pᵢ < 0",
+            "pᵢ > 1"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "X takes values 0, 1, 2 with probabilities k, 2k, 3k. Find k.",
+          "options": [
+            "1/6",
+            "1/5",
+            "1/4",
+            "1/3"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Two fair coins are tossed and X is the number of heads. Find P(X = 1).",
+          "options": [
+            "1/3",
+            "1/2",
+            "1/4",
+            "3/4"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Two fair coins are tossed and X is the number of tails. Find P(X = 2).",
+          "options": [
+            "3/4",
+            "1/2",
+            "1/3",
+            "1/4"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Three coins are tossed and X is the number of heads. The possible values of X are",
+          "options": [
+            "0, 1, 2, 3",
+            "0 and 3 only",
+            "0, 1, 2",
+            "1, 2, 3"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A fair die is rolled and X is the number shown. Find P(X ≤ 2).",
+          "options": [
+            "1/2",
+            "2/3",
+            "1/3",
+            "1/6"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "P(X = x) = kx for x = 1, 2, 3, 4 (and 0 otherwise). Find k.",
+          "options": [
+            "1/10",
+            "1/8",
+            "1/12",
+            "1/4"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Which of these is a valid probability distribution for X = 0, 1, 2?",
+          "options": [
+            "0.4, 0.4, 0.2",
+            "0.6, 0.5, −0.1",
+            "0.5, 0.6, 0.1",
+            "0.3, 0.3, 0.3"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Two dice are thrown and X is the sum of the numbers. Find P(X = 7).",
+          "options": [
+            "1/12",
+            "5/36",
+            "1/6",
+            "7/36"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Two dice are thrown and X is the sum of the numbers. Find P(X = 12).",
+          "options": [
+            "1/6",
+            "1/12",
+            "1/36",
+            "1/18"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Two dice are thrown and X is the sum of the numbers. How many different values can X take?",
+          "options": [
+            "11",
+            "36",
+            "10",
+            "12"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A random variable is called discrete if",
+          "options": [
+            "it can take every value in an interval",
+            "its probabilities add up to 0",
+            "it takes finitely many or countably many values",
+            "it is always negative"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "X takes values 1, 2, 3 with probabilities 0.2, 0.5, 0.3. Find P(X ≥ 2).",
+          "options": [
+            "0.2",
+            "0.8",
+            "0.5",
+            "0.3"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "X takes values 1, 2, 3 with probabilities 0.2, 0.5, 0.3. Find P(X < 3).",
+          "options": [
+            "0.5",
+            "0.7",
+            "0.2",
+            "0.8"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Two cards are drawn with replacement from a pack of 52 and X is the number of aces. Find P(X = 0).",
+          "options": [
+            "24/169",
+            "144/169",
+            "12/13",
+            "1/169"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Two cards are drawn with replacement from a pack of 52 and X is the number of aces. Find P(X = 1).",
+          "options": [
+            "1/169",
+            "144/169",
+            "12/169",
+            "24/169"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "A die is thrown twice and X is the number of sixes. Find P(X = 2).",
+          "options": [
+            "5/36",
+            "1/6",
+            "1/12",
+            "1/36"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "A die is thrown twice and X is the number of sixes. Find P(X = 0).",
+          "options": [
+            "11/36",
+            "25/36",
+            "5/6",
+            "1/36"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Two balls are drawn without replacement from an urn with 2 red and 3 white balls. X is the number of red balls. Find P(X = 2).",
+          "options": [
+            "4/25",
+            "3/10",
+            "2/5",
+            "1/10"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "Two balls are drawn without replacement from an urn with 2 red and 3 white balls. X is the number of red balls. Find P(X = 1).",
+          "options": [
+            "3/10",
+            "6/25",
+            "2/5",
+            "3/5"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "P(X = x) = kx² for x = 1, 2, 3 (and 0 otherwise). Find k.",
+          "options": [
+            "1/6",
+            "1/9",
+            "1/14",
+            "1/12"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "A coin is tossed 3 times and X = (number of heads) − (number of tails). The possible values of X are",
+          "options": [
+            "−1, 0, 1",
+            "0, 1, 2, 3",
+            "−3, −1, 1, 3",
+            "−3, −2, −1, 0, 1, 2, 3"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The list of values of a discrete random variable X with their probabilities is called",
+          "options": [
+            "the sample space of X",
+            "the variance of X",
+            "the mean of X",
+            "the probability distribution of X"
+          ],
+          "answer": "D"
         }
       ]
     },
@@ -23677,253 +23673,252 @@
       "topic": "Mean & Variance of Random Variables, Binomial Distribution",
       "questions": [
         {
-          "question": "Binomial distribution X ~ B(n, p):",
+          "question": "The mean (expectation) of a discrete random variable X is E(X) =",
           "options": [
-            "n independent Bernoulli trials",
-            "X = number of successes",
-            "P(X=k) = C(n,k)p^k(1-p)^(n-k)",
-            "All above"
+            "Σ xᵢ pᵢ",
+            "Σ pᵢ",
+            "Σ xᵢ / pᵢ",
+            "Σ xᵢ² pᵢ"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The variance of X is",
+          "options": [
+            "E(X²) + [E(X)]²",
+            "E(X²) − [E(X)]²",
+            "[E(X)]²",
+            "[E(X)]² − E(X²)"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A fair die is rolled and X is the number shown. Find E(X).",
+          "options": [
+            "3",
+            "3.5",
+            "21",
+            "6"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "X takes values 0, 1, 2 with probabilities 0.25, 0.5, 0.25. Find the mean of X.",
+          "options": [
+            "1",
+            "0.5",
+            "1.5",
+            "2"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "X takes values 0, 1, 2 with probabilities 0.25, 0.5, 0.25. Find the variance of X.",
+          "options": [
+            "0.5",
+            "1.5",
+            "1",
+            "0.25"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "For a binomial distribution B(n, p), P(X = r) =",
+          "options": [
+            "ⁿCᵣ pⁿ qʳ",
+            "pʳ qʳ",
+            "ⁿPᵣ pʳ qⁿ⁻ʳ",
+            "ⁿCᵣ pʳ qⁿ⁻ʳ"
           ],
           "answer": "D"
         },
         {
-          "question": "E[X] for X ~ B(n, p) =",
+          "question": "The mean of the binomial distribution B(n, p) is",
           "options": [
+            "√(npq)",
             "np",
-            "Average number of successes",
-            "Linear in n and p",
-            "All above"
+            "n/p",
+            "npq"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The variance of the binomial distribution B(n, p) is",
+          "options": [
+            "npq",
+            "np",
+            "√(npq)",
+            "nq"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A fair coin is tossed 6 times. The probability of exactly 3 heads is",
+          "options": [
+            "1/2",
+            "5/16",
+            "1/8",
+            "3/16"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Find the mean of the binomial distribution B(10, 0.4).",
+          "options": [
+            "6",
+            "0.4",
+            "4",
+            "2.4"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Find the variance of the binomial distribution B(10, 0.4).",
+          "options": [
+            "1.6",
+            "4",
+            "2.4",
+            "6"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "A binomial distribution has mean 4 and variance 3. Find n.",
+          "options": [
+            "16",
+            "4",
+            "12",
+            "7"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Which is NOT a condition for Bernoulli trials?",
+          "options": [
+            "The probability of success changes from trial to trial",
+            "Each trial has exactly two outcomes",
+            "The trials are independent",
+            "The number of trials is finite"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A die is thrown 4 times; getting a six is a success. The probability of no success is",
+          "options": [
+            "671/1296",
+            "625/1296",
+            "5/6",
+            "1/1296"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A die is thrown 4 times. The probability of getting at least one six is",
+          "options": [
+            "1/1296",
+            "625/1296",
+            "671/1296",
+            "2/3"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In a binomial distribution with success probability p and failure probability q,",
+          "options": [
+            "p · q = 1",
+            "p + q = n",
+            "p + q = 0",
+            "p + q = 1"
           ],
           "answer": "D"
         },
         {
-          "question": "Var(X) for X ~ B(n, p) =",
+          "question": "For any binomial distribution, the mean is",
           "options": [
-            "np(1-p)",
-            "npq where q = 1-p",
-            "Maximum when p = 0.5",
-            "All above"
+            "always equal to the variance",
+            "greater than or equal to the variance",
+            "always less than the variance",
+            "unrelated to the variance"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "If E(X) = 5, then E(2X + 3) =",
+          "options": [
+            "8",
+            "10",
+            "16",
+            "13"
           ],
           "answer": "D"
         },
         {
-          "question": "Bernoulli X ~ B(1, p) has:",
+          "question": "Find the standard deviation of the binomial distribution B(16, 1/2).",
           "options": [
-            "E[X] = p",
-            "Var(X) = p(1-p)",
-            "Special case of binomial",
-            "All above"
+            "4",
+            "16",
+            "8",
+            "2"
           ],
           "answer": "D"
         },
         {
-          "question": "Sum of independent binomials:",
+          "question": "X takes values 1, 2, 3 with probabilities 1/2, 1/3, 1/6. Find E(X).",
           "options": [
-            "X ~ B(n₁,p) + Y ~ B(n₂,p) ~ B(n₁+n₂,p)",
-            "Additive property",
-            "Only if same p",
-            "All above"
+            "3/2",
+            "2",
+            "5/3",
+            "1"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Ten fair coins are tossed. The probability of getting at least 9 heads is",
+          "options": [
+            "5/512",
+            "1/512",
+            "11/1024",
+            "1/1024"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "X follows B(4, 1/2). Find P(X = 2).",
+          "options": [
+            "1/2",
+            "3/8",
+            "1/16",
+            "1/4"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "A binomial distribution has mean 8 and variance 4. Find p.",
+          "options": [
+            "2/3",
+            "1/4",
+            "1/3",
+            "1/2"
           ],
           "answer": "D"
         },
         {
-          "question": "Normal approximation to binomial:",
+          "question": "A die is rolled; X = 1 if a six appears and X = 0 otherwise. Find E(X).",
           "options": [
-            "When n large, p not extreme",
-            "X ≈ N(np, np(1-p))",
-            "Use continuity correction",
-            "All above"
+            "5/6",
+            "1/2",
+            "1",
+            "1/6"
           ],
           "answer": "D"
         },
         {
-          "question": "Poisson approximation to binomial:",
+          "question": "If Var(X) = 4, then Var(3X) =",
           "options": [
-            "When n large, p small, np = λ",
-            "X ~ P(λ)",
-            "e^(-λ)λ^k/k!",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Negative binomial:",
-          "options": [
-            "Number of trials until r successes",
-            "X ~ NB(r, p)",
-            "E[X] = r/p",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Geometric distribution:",
-          "options": [
-            "X ~ G(p) = trials to first success",
-            "P(X=k) = (1-p)^(k-1)p",
-            "E[X] = 1/p",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Poisson X ~ P(λ) has:",
-          "options": [
-            "E[X] = λ",
-            "Var(X) = λ",
-            "E[X] = Var(X)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Hypergeometric distribution:",
-          "options": [
-            "Sampling without replacement",
-            "Two types of items",
-            "Hypergeometric vs binomial",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Uniform distribution U[a,b]:",
-          "options": [
-            "Equal probability in interval",
-            "E[X] = (a+b)/2",
-            "Var(X) = (b-a)²/12",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Exponential X ~ Exp(λ):",
-          "options": [
-            "Wait time for Poisson event",
-            "E[X] = 1/λ",
-            "Var(X) = 1/λ²",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Normal X ~ N(μ, σ²):",
-          "options": [
-            "Bell curve, symmetric",
-            "E[X] = μ, Var(X) = σ²",
-            "Infinite tails",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Standard normal Z ~ N(0, 1):",
-          "options": [
-            "μ = 0, σ = 1",
-            "Standardization: Z = (X-μ)/σ",
-            "Tables for P(Z ≤ z)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Chi-square X ~ χ²(k):",
-          "options": [
-            "Sum of k independent N(0,1)²",
-            "E[X] = k",
-            "Var(X) = 2k",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "t-distribution t(k):",
-          "options": [
-            "For small sample inference",
-            "Heavier tails than normal",
-            "k degrees of freedom",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "F-distribution F(m,n):",
-          "options": [
-            "Ratio of two chi-squares",
-            "For variance comparison",
-            "Not symmetric",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Beta distribution:",
-          "options": [
-            "Flexible on [0,1]",
-            "Prior in Bayesian",
-            "B(α, β) parameters",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Gamma distribution:",
-          "options": [
-            "E[X] = αβ",
-            "Generalization of exponential",
-            "χ² special case",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Weibull distribution:",
-          "options": [
-            "Failure time model",
-            "Generalization of exponential",
-            "Shape and scale parameters",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the context of Mean & Variance of Random Variables: Lognormal:",
-          "options": [
-            "ln(X) ~ Normal",
-            "For positively skewed data",
-            "Used in finance",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Mixture distribution:",
-          "options": [
-            "Weighted sum of distributions",
-            "f(x) = ∑pᵢfᵢ(x)",
-            "E[X] = ∑pᵢE[Xᵢ]",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Generating function properties:",
-          "options": [
-            "Moment: M'(0) = E[X]",
-            "Probability: G(1) = 1",
-            "Uniqueness theorem",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "12-w41-q25",
-          "question": "For binomial distribution B(n, p), mean and variance are:",
-          "options": [
-            "npq and np",
-            "np² and npq",
-            "np and npq",
-            "n and p"
+            "7",
+            "4",
+            "36",
+            "12"
           ],
           "answer": "C"
         }
@@ -23934,253 +23929,252 @@
       "topic": "Revision - Relations, Functions, Inverse Trig",
       "questions": [
         {
-          "question": "Equivalence relation properties:",
+          "question": "On A = {1, 2, 3}, the relation R = {(1, 1), (2, 2), (3, 3), (1, 2)} is",
           "options": [
-            "Reflexive, symmetric, transitive",
-            "Partitions set into classes",
-            "Congruence example",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Functions bijective definition:",
-          "options": [
-            "One-one and onto",
-            "Both",
-            "Has unique inverse",
-            "Either property"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Inverse function f⁻¹:",
-          "options": [
-            "Reverses f operation",
-            "Defined when f bijective",
-            "f⁻¹(f(x)) = x",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Inverse trig domain/range:",
-          "options": [
-            "sin⁻¹: [-1,1] → [-π/2,π/2]",
-            "cos⁻¹: [-1,1] → [0,π]",
-            "tan⁻¹: ℝ → (-π/2,π/2)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Composition (f∘g)(x):",
-          "options": [
-            "Apply g first, then f",
-            "f(g(x))",
-            "Domain: values where g in domain of f",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Binary operation properties:",
-          "options": [
-            "Closure, associativity, commutativity",
-            "Identity, inverse elements",
-            "Distributive over another",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "sin⁻¹(sin(x)) = x only if:",
-          "options": [
-            "x ∈ [-π/2, π/2]",
-            "Otherwise reduce to range",
-            "cos⁻¹(cos(x)) analogous",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "tan⁻¹(x) + tan⁻¹(y):",
-          "options": [
-            "= tan⁻¹((x+y)/(1-xy)) if xy < 1",
-            "Add π if xy > 1",
-            "Special values easy",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "sin⁻¹(x) + cos⁻¹(x):",
-          "options": [
-            "= π/2",
-            "Constant regardless of x",
-            "Domain [-1, 1]",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Relation vs function:",
-          "options": [
-            "Function: each input ≤ 1 output",
-            "Relation: multiple possible",
-            "Function special case of relation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Continuity at point a:",
-          "options": [
-            "lim(x→a) f(x) = f(a)",
-            "f(a) defined",
-            "Limit exists and equals value",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Differentiability requirement:",
-          "options": [
-            "Both conditions",
-            "Derivative exists",
-            "Continuous first",
-            "Neither sufficient"
+            "reflexive and transitive but not symmetric",
+            "symmetric but not reflexive",
+            "an equivalence relation",
+            "neither reflexive nor transitive"
           ],
           "answer": "A"
         },
         {
-          "question": "Derivative chain rule:",
+          "question": "On the set of all lines in a plane, R = {(L1, L2) : L1 is parallel to L2} (a line taken as parallel to itself) is",
           "options": [
-            "d/dx[f(g(x))] = f'(g(x))·g'(x)",
-            "Composition rule",
-            "Fundamental for complex functions",
-            "All above"
+            "symmetric only",
+            "neither symmetric nor transitive",
+            "reflexive only",
+            "an equivalence relation"
           ],
           "answer": "D"
         },
         {
-          "question": "Implicit differentiation dy/dx:",
+          "question": "How many equivalence relations on {1, 2, 3} contain (1, 2) and (2, 1)?",
           "options": [
-            "x² + y² = 1: dy/dx = -x/y",
-            "Differentiating both sides",
-            "Solve for dy/dx",
-            "All above"
+            "1",
+            "4",
+            "3",
+            "2"
           ],
           "answer": "D"
         },
         {
-          "question": "Parametric curve differentiation:",
+          "question": "The function f : R → R, f(x) = 3x + 2 is",
           "options": [
-            "dy/dx = (dy/dt)/(dx/dt)",
-            "Chain rule application",
-            "Eliminate parameter optional",
-            "All above"
+            "one-one but not onto",
+            "neither one-one nor onto",
+            "one-one and onto",
+            "onto but not one-one"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The function f : R → R, f(x) = x² is",
+          "options": [
+            "one-one and onto",
+            "neither one-one nor onto",
+            "one-one but not onto",
+            "onto but not one-one"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "If f(x) = 2x + 1 and g(x) = x², then (g ∘ f)(1) =",
+          "options": [
+            "9",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If f(x) = x² and g(x) = x + 1, then (f ∘ g)(x) =",
+          "options": [
+            "(x + 1)²",
+            "x² + 1",
+            "2x + 1",
+            "x² + x"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The inverse of f : R → R, f(x) = 2x + 3 is f⁻¹(x) =",
+          "options": [
+            "(x + 3)/2",
+            "(x − 3)/2",
+            "2x − 3",
+            "1/(2x + 3)"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The number of functions from a set with 3 elements to a set with 2 elements is",
+          "options": [
+            "9",
+            "8",
+            "6",
+            "5"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The number of one-one functions from {1, 2, 3} to itself is",
+          "options": [
+            "27",
+            "6",
+            "9",
+            "3"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The principal value branch of sin⁻¹ x is",
+          "options": [
+            "[−π/2, π/2]",
+            "[0, π]",
+            "(−π/2, π/2)",
+            "[0, 2π]"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The principal value of cos⁻¹(−1/2) is",
+          "options": [
+            "4π/3",
+            "π/3",
+            "2π/3",
+            "−π/3"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The value of tan⁻¹(√3) − sec⁻¹(−2) is",
+          "options": [
+            "π",
+            "0",
+            "−π/3",
+            "π/3"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The principal value of sin⁻¹(−1/2) is",
+          "options": [
+            "−π/6",
+            "π/6",
+            "7π/6",
+            "5π/6"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The range (principal value branch) of cos⁻¹ x is",
+          "options": [
+            "[−π/2, π/2]",
+            "[0, π]",
+            "(0, π)",
+            "[−π, π]"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The value of sin(π/3 − sin⁻¹(−1/2)) is",
+          "options": [
+            "√3/2",
+            "1/2",
+            "1",
+            "0"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "For every real x, tan⁻¹ x + cot⁻¹ x =",
+          "options": [
+            "π",
+            "π/4",
+            "0",
+            "π/2"
           ],
           "answer": "D"
         },
         {
-          "question": "Higher derivatives:",
+          "question": "The value of sin⁻¹(sin(2π/3)) is",
           "options": [
-            "f'', f''', etc.",
-            "Concavity from f''",
-            "Inflection points where f'' = 0",
-            "All above"
+            "π/3",
+            "−π/3",
+            "π/6",
+            "2π/3"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The value of cos⁻¹(cos(7π/6)) is",
+          "options": [
+            "π/6",
+            "−5π/6",
+            "7π/6",
+            "5π/6"
           ],
           "answer": "D"
         },
         {
-          "question": "Mean Value Theorem:",
+          "question": "The domain of sin⁻¹ x is",
           "options": [
-            "f'(c) = [f(b) - f(a)]/(b - a)",
-            "Continuous on [a,b], diff on (a,b)",
-            "c in (a, b) guaranteed",
-            "All above"
+            "[0, 1]",
+            "(−1, 1)",
+            "all real numbers",
+            "[−1, 1]"
           ],
           "answer": "D"
         },
         {
-          "question": "Rolle's Theorem:",
+          "question": "On the integers, R = {(a, b) : a − b is divisible by 5} is an equivalence relation. The equivalence class [0] is",
           "options": [
-            "Special case of MVT",
-            "f(a) = f(b) ⟹ f'(c) = 0",
-            "Requires all conditions",
-            "All above"
+            "the set of all integers",
+            "{0, 1, 2, 3, 4}",
+            "{0}",
+            "{…, −10, −5, 0, 5, 10, …}"
           ],
           "answer": "D"
         },
         {
-          "question": "In the context of Revision: Taylor series:",
+          "question": "On R, the relation R = {(a, b) : a ≤ b²} is",
           "options": [
-            "f(x) = ∑f^(n)(a)/n! · (x-a)^n",
-            "Local approximation",
-            "Convergence varies",
-            "All above"
+            "symmetric and transitive",
+            "an equivalence relation",
+            "neither reflexive nor symmetric nor transitive",
+            "reflexive only"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "In the context of Revision: Extrema tests:",
+          "question": "The empty relation on a non-empty set A is",
           "options": [
-            "First derivative: sign change",
-            "Second derivative: f'' > 0 min",
-            "Inconclusive if f''(c) = 0",
-            "All above"
+            "an equivalence relation",
+            "reflexive and symmetric but not transitive",
+            "symmetric and transitive but not reflexive",
+            "reflexive only"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "In the context of Revision: Optimization:",
+          "question": "The value of cot(tan⁻¹ a + cot⁻¹ a) is",
           "options": [
-            "Find critical points",
-            "Check boundary and interior",
-            "Compare values",
-            "All above"
+            "a",
+            "1",
+            "0",
+            "2a"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "Integration by parts:",
+          "question": "The function f : N → N, f(x) = 2x is",
           "options": [
-            "∫u dv = uv - ∫v du",
-            "LIATE rule for u choice",
-            "Repeated for higher powers",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Fundamental Theorem Calculus:",
-          "options": [
-            "d/dx ∫f(t)dt = f(x)",
-            "∫_a^b f'(x)dx = f(b) - f(a)",
-            "Connects differential and integral",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Substitution u-substitution:",
-          "options": [
-            "Change variable",
-            "Simplify integral",
-            "Change limits for definite",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "12-w42-q25",
-          "question": "If R = {(a,b) : a = b} on set A, R is:",
-          "options": [
-            "Only reflexive",
-            "Equivalence relation",
-            "Only symmetric",
-            "Only transitive"
+            "one-one and onto",
+            "one-one but not onto",
+            "onto but not one-one",
+            "neither one-one nor onto"
           ],
           "answer": "B"
         }
@@ -24191,252 +24185,252 @@
       "topic": "Revision - Matrices & Determinants",
       "questions": [
         {
-          "question": "Rank of matrix is:",
+          "question": "A matrix with 3 rows and 2 columns has order",
           "options": [
-            "Number of linearly independent rows",
-            "Number of pivots in REF",
-            "Dimension of row space",
-            "All above"
+            "3 × 2",
+            "3 × 3",
+            "2 × 3",
+            "6 × 1"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
-          "question": "Null space of A contains:",
+          "question": "If A is a 2 × 3 matrix and B is a 3 × 4 matrix, the order of AB is",
           "options": [
-            "Solutions to Ax = 0",
-            "Kernel of transformation",
-            "Zero vector always",
-            "All above"
+            "3 × 3",
+            "4 × 2",
+            "2 × 4",
+            "AB is not defined"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "Eigenvalue λ satisfies:",
+          "question": "For matrices A and B for which AB is defined, (AB)′ =",
           "options": [
-            "det(A - λI) = 0",
-            "AX = λX for non-zero X",
-            "Characteristic equation",
-            "All above"
+            "BA",
+            "B′A′",
+            "AB",
+            "A′B′"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
-          "question": "Diagonalizable matrix:",
+          "question": "A square matrix A with A′ = −A is called",
           "options": [
-            "PDP⁻¹ form",
-            "n independent eigenvectors",
-            "Can be diagonalized",
-            "All above"
+            "skew-symmetric",
+            "symmetric",
+            "an identity matrix",
+            "a scalar matrix"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
-          "question": "Orthogonal matrix QQ^T =:",
+          "question": "All the diagonal elements of a skew-symmetric matrix are",
+          "options": [
+            "negative",
+            "zero",
+            "equal to each other but non-zero",
+            "one"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "If A is a square matrix of order 3 and k is a scalar, then |kA| =",
+          "options": [
+            "3k |A|",
+            "k³ |A|",
+            "k |A|",
+            "k² |A|"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The value of the determinant |2 3; 1 4| is",
+          "options": [
+            "11",
+            "8",
+            "5",
+            "−5"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The determinant of the upper triangular matrix [[1, 2, 3], [0, 4, 5], [0, 0, 6]] is",
+          "options": [
+            "0",
+            "6",
+            "24",
+            "15"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "For any square matrix A, A (adj A) =",
           "options": [
             "I",
-            "Q is invertible",
-            "Preserves lengths",
-            "All above"
+            "the zero matrix O",
+            "|A| I",
+            "A²"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "A square matrix A is invertible if and only if",
+          "options": [
+            "A is symmetric",
+            "|A| = 0",
+            "A is diagonal",
+            "|A| ≠ 0"
           ],
           "answer": "D"
         },
         {
-          "question": "Singular matrix rank <",
+          "question": "The inverse of [[2, 1], [5, 3]] is",
           "options": [
-            "n (order)",
-            "Has non-trivial null space",
-            "det = 0",
-            "All above"
+            "[[2, −1], [−5, 3]]",
+            "[[−3, 1], [5, −2]]",
+            "[[3, 1], [5, 2]]",
+            "[[3, −1], [−5, 2]]"
           ],
           "answer": "D"
         },
         {
-          "question": "Matrix norm ||A|| measures:",
+          "question": "A is a square matrix of order 3 with |A| = 5. Then |adj A| =",
           "options": [
-            "Magnitude of transformation",
-            "Maximum stretching factor",
-            "Related to eigenvalues",
-            "All above"
+            "5",
+            "125",
+            "15",
+            "25"
           ],
           "answer": "D"
         },
         {
-          "question": "Matrix factorization uses:",
+          "question": "A is a square matrix of order 3 with |A| = 4. Then |A⁻¹| =",
           "options": [
-            "LU decomposition",
-            "QR factorization",
-            "SVD",
-            "All above"
+            "4",
+            "16",
+            "1/4",
+            "1/64"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "Using determinants, the area of the triangle with vertices (0, 0), (4, 0) and (0, 3) is",
+          "options": [
+            "12 square units",
+            "6 square units",
+            "7 square units",
+            "3 square units"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The determinant used to check whether (1, 2), (2, 4) and (3, 6) form a triangle has the value",
+          "options": [
+            "0",
+            "6",
+            "2",
+            "1"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If |x 2; 18 x| = |6 2; 18 6|, then x =",
+          "options": [
+            "±6",
+            "6 only",
+            "±3",
+            "36"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If A is non-singular, the system AX = B has",
+          "options": [
+            "a unique solution",
+            "infinitely many solutions",
+            "no solution",
+            "exactly two solutions"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If |A| = 0 and (adj A) B ≠ O, the system AX = B is",
+          "options": [
+            "consistent with infinitely many solutions",
+            "inconsistent (no solution)",
+            "always consistent",
+            "consistent with a unique solution"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "In the matrix [[1, 2], [3, 4]], the minor of the element a₁₂ is",
+          "options": [
+            "−3",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "In the matrix [[1, 2], [3, 4]], the cofactor of the element a₁₂ is",
+          "options": [
+            "2",
+            "−3",
+            "−2",
+            "3"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "If A = [[0, 1], [1, 0]], then A² =",
+          "options": [
+            "2A",
+            "O",
+            "A",
+            "I"
           ],
           "answer": "D"
         },
         {
-          "question": "Cramer's rule for Ax = b:",
+          "question": "Every square matrix can be written as",
           "options": [
-            "x_i = det(A_i)/det(A)",
-            "Useful for small systems",
-            "Determinant method",
-            "All above"
+            "the sum of a symmetric and a skew-symmetric matrix",
+            "the product of two symmetric matrices",
+            "the sum of two diagonal matrices",
+            "the difference of two identity matrices"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "How many 2 × 2 matrices can be formed using only the entries 0 and 1?",
+          "options": [
+            "8",
+            "4",
+            "32",
+            "16"
           ],
           "answer": "D"
         },
         {
-          "question": "Cofactor matrix elements:",
+          "question": "If A = [[2, 0], [0, 3]], then A⁻¹ =",
           "options": [
-            "C_ij = (-1)^(i+j)M_ij",
-            "M_ij is minor",
-            "Used in inverse",
-            "All above"
+            "[[−2, 0], [0, −3]]",
+            "[[1/3, 0], [0, 1/2]]",
+            "[[3, 0], [0, 2]]",
+            "[[1/2, 0], [0, 1/3]]"
           ],
           "answer": "D"
         },
         {
-          "question": "Adjacency matrix:",
+          "question": "A 3 × 3 determinant has rows (1, 1, 1), (a, b, c) and (a, b, c). Its value is",
           "options": [
-            "Graph representation",
-            "Symmetric if undirected",
-            "Powers give path counts",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Vandermonde determinant:",
-          "options": [
-            "Product of differences",
-            "(x_j - x_i) for j > i",
-            "Non-zero if distinct",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Jordan normal form:",
-          "options": [
-            "Generalization of diagonal",
-            "Jordan blocks",
-            "Handles repeated eigenvalues",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Positive definite matrix:",
-          "options": [
-            "All eigenvalues > 0",
-            "x^T Ax > 0 for x ≠ 0",
-            "Invertible",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Cholesky decomposition:",
-          "options": [
-            "A = LL^T for SPD",
-            "Lower triangular L",
-            "Unique and efficient",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Matrix exponential:",
-          "options": [
-            "e^A via Taylor series",
-            "Solution to dX/dt = AX",
-            "Properties like scalar",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Spectral theorem:",
-          "options": [
-            "Diagonalizable by unitary",
-            "Symmetric matrices",
-            "Real eigenvalues",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Trace properties:",
-          "options": [
-            "tr(A + B) = tr(A) + tr(B)",
-            "tr(AB) = tr(BA)",
-            "Invariant under similarity",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Gerschgorin circle theorem:",
-          "options": [
-            "Eigenvalue bounds",
-            "Using diagonal and row sums",
-            "Localization",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Pseudo-inverse A+:",
-          "options": [
-            "Generalizes A⁻¹",
-            "For rectangular matrices",
-            "Least squares solution",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Matrix perturbation:",
-          "options": [
-            "Sensitivity analysis",
-            "Condition number",
-            "Stability study",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Bidiagonal form:",
-          "options": [
-            "Intermediate in SVD",
-            "Diagonal and superdiagonal",
-            "QR-like reduction",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Hessenberg form:",
-          "options": [
-            "Upper triangular + subdiagonal",
-            "Eigenvalue computation",
-            "Krylov method",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Companion matrix:",
-          "options": [
-            "From polynomial coefficients",
-            "Eigenvalues = polynomial roots",
-            "Useful representation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Total matrix concepts:",
-          "options": [
-            "50+ topics covered",
-            "Interconnected thoroughly",
-            "Master thoroughly",
-            "Algebra and analysis"
+            "1",
+            "a + b + c",
+            "0",
+            "abc"
           ],
           "answer": "C"
         }
@@ -24447,252 +24441,252 @@
       "topic": "Revision - Differentiation & Calculus",
       "questions": [
         {
-          "question": "Differentiability requires:",
+          "question": "d/dx (sin x²) =",
           "options": [
-            "Continuity at point",
-            "Both one-sided derivatives equal",
-            "Tangent line exists",
-            "All above"
+            "2 sin x cos x",
+            "2x cos x²",
+            "cos x²",
+            "−2x cos x²"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "d/dx (e³ˣ) =",
+          "options": [
+            "e³ˣ/3",
+            "3e³ˣ",
+            "3x e³ˣ⁻¹",
+            "e³ˣ"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "For x > 0, d/dx (log x) =",
+          "options": [
+            "1/x",
+            "eˣ",
+            "x",
+            "log x / x"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "d/dx (sin⁻¹ x) for −1 < x < 1 is",
+          "options": [
+            "1/√(1 + x²)",
+            "1/√(1 − x²)",
+            "−1/√(1 − x²)",
+            "1/(1 + x²)"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "d/dx (tan⁻¹ x) =",
+          "options": [
+            "1/(1 + x²)",
+            "−1/(1 + x²)",
+            "sec² x",
+            "1/√(1 − x²)"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If y = xˣ (x > 0), then dy/dx =",
+          "options": [
+            "xˣ log x",
+            "xˣ",
+            "x · xˣ⁻¹",
+            "xˣ (1 + log x)"
           ],
           "answer": "D"
         },
         {
-          "question": "Power rule extends to:",
+          "question": "If x = at² and y = 2at, then dy/dx =",
           "options": [
-            "All real exponents",
-            "Negative exponents",
-            "Fractional exponents",
-            "All above"
+            "t",
+            "2a",
+            "1/t",
+            "2t"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "If x² + y² = 25, then dy/dx =",
+          "options": [
+            "x/y",
+            "−x/y",
+            "2x",
+            "−y/x"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "At x = 0, the function f(x) = |x| is",
+          "options": [
+            "continuous but not differentiable",
+            "differentiable",
+            "discontinuous",
+            "neither continuous nor defined"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The radius of a circle grows at 2 cm/s. When r = 5 cm, its area increases at",
+          "options": [
+            "4π cm²/s",
+            "20π cm²/s",
+            "25π cm²/s",
+            "10π cm²/s"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The function f(x) = x³ is",
+          "options": [
+            "neither increasing nor decreasing",
+            "increasing only for x > 0",
+            "strictly decreasing on R",
+            "strictly increasing on R"
           ],
           "answer": "D"
         },
         {
-          "question": "Product rule extends:",
+          "question": "The function f(x) = x² − 4x + 5 is strictly decreasing on",
           "options": [
-            "Three or more functions",
-            "Leibniz rule",
-            "Binomial coefficient pattern",
-            "All above"
+            "(−∞, 2)",
+            "(−∞, −2)",
+            "all of R",
+            "(2, ∞)"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The critical point of f(x) = x² − 6x is",
+          "options": [
+            "x = 0",
+            "x = −3",
+            "x = 3",
+            "x = 6"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The local minimum value of f(x) = x² − 6x + 10 is",
+          "options": [
+            "10",
+            "3",
+            "−1",
+            "1"
           ],
           "answer": "D"
         },
         {
-          "question": "Implicit differentiation works for:",
+          "question": "The maximum value of sin x + cos x is",
           "options": [
-            "Circles, ellipses, curves",
-            "Relations not functions",
-            "Complex relations",
-            "All above"
+            "√2",
+            "2",
+            "1/√2",
+            "1"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If y = x³, then d²y/dx² =",
+          "options": [
+            "3x²",
+            "6",
+            "6x",
+            "x³"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "If y = sin x, then d²y/dx² + y =",
+          "options": [
+            "2 sin x",
+            "0",
+            "1",
+            "cos x"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The slope of the tangent to y = x³ at x = 2 is",
+          "options": [
+            "8",
+            "4",
+            "12",
+            "6"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The equation of the tangent to y = x² at (1, 1) is",
+          "options": [
+            "y = 2x − 1",
+            "y = x + 1",
+            "y = x",
+            "y = 2x + 1"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The slope of the normal to y = x² at (1, 1) is",
+          "options": [
+            "−2",
+            "2",
+            "1/2",
+            "−1/2"
           ],
           "answer": "D"
         },
         {
-          "question": "Chain rule applies to:",
+          "question": "A function f is continuous at x = a if",
           "options": [
-            "Composite functions",
-            "Multiple layers",
-            "Essential technique",
-            "All above"
+            "f(a) = 0",
+            "f(a) is not defined",
+            "f′(a) = 0",
+            "lim (x→a) f(x) = f(a)"
           ],
           "answer": "D"
         },
         {
-          "question": "Related rates use:",
+          "question": "Which statement is true?",
           "options": [
-            "Implicit differentiation",
-            "Time as variable",
-            "Chain rule with t",
-            "All above"
+            "Every differentiable function is continuous",
+            "A discontinuous function can be differentiable there",
+            "|x| is differentiable at x = 0",
+            "Every continuous function is differentiable"
           ],
-          "answer": "D"
+          "answer": "A"
         },
         {
-          "question": "Taylor expansion gives:",
+          "question": "d/dx [log(sin x)] =",
           "options": [
-            "Polynomial approximation",
-            "Function behavior locally",
-            "Error estimation",
-            "All above"
+            "tan x",
+            "1/sin x",
+            "cot x",
+            "−cot x"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "Critical points are:",
+          "question": "f(x) = kx + 1 for x ≤ 5 and f(x) = 3x − 5 for x > 5. For f to be continuous at x = 5, k =",
           "options": [
-            "Where f'(x) = 0",
-            "Where f'(x) undefined",
-            "Candidates for extrema",
-            "All above"
+            "1",
+            "11/5",
+            "9/5",
+            "2"
           ],
-          "answer": "D"
+          "answer": "C"
         },
         {
-          "question": "Second derivative tells:",
+          "question": "The absolute maximum value of f(x) = x² on [−2, 3] is",
           "options": [
-            "Concavity direction",
-            "Inflection point locations",
-            "Extrema type",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Rolle's theorem requires:",
-          "options": [
-            "Continuity on [a,b]",
-            "Differentiability on (a,b)",
-            "f(a) = f(b)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Mean Value Theorem states:",
-          "options": [
-            "Derivative equals average rate",
-            "∃c: f'(c) = [f(b)-f(a)]/(b-a)",
-            "Geometric meaning clear",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Extreme Value Theorem:",
-          "options": [
-            "Continuous on [a,b] has max/min",
-            "Attained at critical or endpoint",
-            "Important application",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "L'Hôpital's rule for:",
-          "options": [
-            "0/0 form limits",
-            "∞/∞ form limits",
-            "Indeterminate forms",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Monotonicity determined by:",
-          "options": [
-            "Sign of first derivative",
-            "f' > 0 increasing",
-            "f' < 0 decreasing",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Curve sketching includes:",
-          "options": [
-            "Domain, range",
-            "Asymptotes, intercepts",
-            "f', f'' analysis",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Optimization problems require:",
-          "options": [
-            "Objective function setup",
-            "Constraint handling",
-            "Boundary checking",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Lagrange multipliers for:",
-          "options": [
-            "Constrained optimization",
-            "∇f = λ∇g at optimum",
-            "Geometric interpretation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Differentials estimate:",
-          "options": [
-            "Small change Δy",
-            "dy = f'(x)dx",
-            "Linear approximation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Newton's method converges:",
-          "options": [
-            "Quadratically near root",
-            "x_{n+1} = x_n - f/f'",
-            "Fast root finding",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Intermediate Value Theorem:",
-          "options": [
-            "Continuous function",
-            "Takes all intermediate values",
-            "∃c: f(c) = k",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Fundamental Theorem connects:",
-          "options": [
-            "Differentiation and integration",
-            "Derivative and antiderivative",
-            "d/dx[∫f] = f",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Integration by parts:",
-          "options": [
-            "∫u dv = uv - ∫v du",
-            "Reduces integral complexity",
-            "LIATE rule for u",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Substitution method:",
-          "options": [
-            "Chain rule in reverse",
-            "u-substitution technique",
-            "Simplifies integrands",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Calculus mastery means:",
-          "options": [
-            "Theory understanding",
-            "Application skill",
-            "Problem-solving ability",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Final exam preparation:",
-          "options": [
-            "Practice problems extensively",
-            "Review all techniques",
-            "Understand concepts deeply",
-            "All above"
+            "6",
+            "4",
+            "0",
+            "9"
           ],
           "answer": "D"
         }
@@ -24703,252 +24697,252 @@
       "topic": "Revision - Integral Applications & Differential Equations",
       "questions": [
         {
-          "question": "Area between curves:",
+          "question": "∫ e²ˣ dx =",
           "options": [
-            "∫|f(x) - g(x)|dx",
-            "Find intersections first",
-            "Integration setup",
-            "All above"
+            "e²ˣ⁺¹/(2x + 1) + C",
+            "2e²ˣ + C",
+            "e²ˣ/2 + C",
+            "e²ˣ + C"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "∫ (1/x) dx =",
+          "options": [
+            "1/x² + C",
+            "−1/x² + C",
+            "x log x + C",
+            "log |x| + C"
           ],
           "answer": "D"
         },
         {
-          "question": "Volume of revolution:",
+          "question": "∫ from 0 to π/2 of sin x dx =",
           "options": [
-            "Disk: π∫[f(x)]²dx",
-            "Shell: 2π∫x·f(x)dx",
-            "Washer: π∫[R² - r²]dx",
-            "All above"
+            "0",
+            "2",
+            "1",
+            "π/2"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "∫ from −1 to 1 of x³ dx =",
+          "options": [
+            "2",
+            "0",
+            "1/2",
+            "1/4"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "∫ from 0 to 1 of x² dx =",
+          "options": [
+            "1",
+            "2/3",
+            "1/3",
+            "1/2"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The area bounded by y = x², the x-axis and the lines x = 0 and x = 3 is",
+          "options": [
+            "27 square units",
+            "6 square units",
+            "9 square units",
+            "3 square units"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "By integration, the area enclosed by the circle x² + y² = 4 is",
+          "options": [
+            "4π square units",
+            "2π square units",
+            "8π square units",
+            "16π square units"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The area enclosed by the ellipse x²/9 + y²/4 = 1 is",
+          "options": [
+            "36π square units",
+            "12π square units",
+            "13π square units",
+            "6π square units"
           ],
           "answer": "D"
         },
         {
-          "question": "Arc length formula:",
+          "question": "The area bounded by y = x, the x-axis and the line x = 2 is",
           "options": [
-            "∫√(1 + [f'(x)]²)dx",
-            "Parametric: √((dx/dt)² + (dy/dt)²)",
-            "3D: similar form",
-            "All above"
+            "2 square units",
+            "1/2 square unit",
+            "1 square unit",
+            "4 square units"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The order of the differential equation d²y/dx² + (dy/dx)³ + y = 0 is",
+          "options": [
+            "6",
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The degree of the differential equation d²y/dx² + (dy/dx)³ + y = 0 is",
+          "options": [
+            "3",
+            "not defined",
+            "1",
+            "2"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The degree of the differential equation (d²y/dx²)² + sin(dy/dx) = 0 is",
+          "options": [
+            "not defined",
+            "2",
+            "1",
+            "0"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The general solution of dy/dx = y is",
+          "options": [
+            "y = eˣ + C",
+            "y = Cx",
+            "y = x + C",
+            "y = Ceˣ"
           ],
           "answer": "D"
         },
         {
-          "question": "Surface area of revolution:",
+          "question": "The general solution of dy/dx = x/y is",
           "options": [
-            "2π∫f(x)√(1 + [f'(x)]²)dx",
-            "Lateral surface generated",
-            "Circular strip circumference",
-            "All above"
+            "y² − x² = C",
+            "x² + y² = C",
+            "xy = C",
+            "y = Cx"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The integrating factor of dy/dx + y/x = x² (x > 0) is",
+          "options": [
+            "log x",
+            "1/x",
+            "x",
+            "eˣ"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The integrating factor of dy/dx + 2y = eˣ is",
+          "options": [
+            "e⁻²ˣ",
+            "2x",
+            "eˣ",
+            "e²ˣ"
           ],
           "answer": "D"
         },
         {
-          "question": "Work and force:",
+          "question": "The homogeneous equation dy/dx = (x + y)/x is solved by the substitution",
           "options": [
-            "W = ∫F(x)dx",
-            "Force times distance",
-            "Variable force integral",
-            "All above"
+            "x = y + v",
+            "y = vx",
+            "y = v + x",
+            "y = v/x"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The general solution of a second-order differential equation contains how many arbitrary constants?",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "2"
           ],
           "answer": "D"
         },
         {
-          "question": "Center of mass:",
+          "question": "∫ sec² x dx =",
           "options": [
-            "ȳ = (1/A)∫y dA",
-            "Balance point",
-            "Geometric centroid",
-            "All above"
+            "tan x + C",
+            "−cot x + C",
+            "sec x tan x + C",
+            "2 sec x + C"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "∫ dx/(1 + x²) =",
+          "options": [
+            "tan⁻¹ x + C",
+            "log(1 + x²) + C",
+            "sin⁻¹ x + C",
+            "cot x + C"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "A standard property of definite integrals: ∫ from 0 to a of f(x) dx =",
+          "options": [
+            "∫ from 0 to a of f(a − x) dx",
+            "−∫ from 0 to a of f(a − x) dx",
+            "2 ∫ from 0 to a of f(x) dx",
+            "∫ from 0 to a of f(x + a) dx"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If f is an odd function, ∫ from −a to a of f(x) dx =",
+          "options": [
+            "∫ from 0 to a of f(x) dx",
+            "0",
+            "2 ∫ from 0 to a of f(x) dx",
+            "a"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "∫ x eˣ dx =",
+          "options": [
+            "x² eˣ/2 + C",
+            "eˣ(x + 1) + C",
+            "x eˣ + C",
+            "eˣ(x − 1) + C"
           ],
           "answer": "D"
         },
         {
-          "question": "Moment of inertia:",
+          "question": "The particular solution of dy/dx = 2x with y(0) = 1 is",
           "options": [
-            "I = ∫r²dm",
-            "Rotational resistance",
-            "Integration of second moment",
-            "All above"
+            "y = 2x + 1",
+            "y = x² + 1",
+            "y = x²",
+            "y = x² − 1"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
-          "question": "Probability via integration:",
+          "question": "∫ from 0 to π of sin x dx =",
           "options": [
-            "∫f(x)dx = 1 for PDF",
-            "Cumulative distribution",
-            "Density function",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Differential equation types:",
-          "options": [
-            "Separable, homogeneous",
-            "Linear first-order",
-            "Exact, Bernoulli",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Variable separable solution:",
-          "options": [
-            "Separate and integrate",
-            "dy/g(y) = f(x)dx",
-            "Antiderivatives each side",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Homogeneous DE method:",
-          "options": [
-            "v = y/x substitution",
-            "Becomes separable",
-            "Standard transformation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Linear DE solution:",
-          "options": [
-            "Integrating factor μ(x)",
-            "μ = e^(∫P dx)",
-            "Multiply and solve",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Exact equation test:",
-          "options": [
-            "∂M/∂y = ∂N/∂x",
-            "Solution F(x,y) = C",
-            "Verify exactness",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Integrating factor finding:",
-          "options": [
-            "μ(x) only, or μ(y) only",
-            "Special cases",
-            "Standard formulas",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Initial value problem:",
-          "options": [
-            "DE + initial condition",
-            "Unique solution guaranteed",
-            "Particular vs general",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Boundary value problem:",
-          "options": [
-            "DE + boundary conditions",
-            "May have multiple solutions",
-            "Different from IVP",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Modelling with DE:",
-          "options": [
-            "Population growth",
-            "Newton's cooling",
-            "Motion equations",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Numerical methods for DE:",
-          "options": [
-            "Euler method",
-            "Runge-Kutta",
-            "Approximation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Stability analysis:",
-          "options": [
-            "Equilibrium points",
-            "Linearization",
-            "Phase plane",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Higher-order DE:",
-          "options": [
-            "Characteristic equation",
-            "Homogeneous + particular",
-            "Constant coefficients",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Laplace transform method:",
-          "options": [
-            "Convert to algebraic",
-            "F(s) integral formula",
-            "Inverse transform",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Fourier series:",
-          "options": [
-            "Periodic decomposition",
-            "Sine and cosine terms",
-            "Orthogonal basis",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Partial differential equations:",
-          "options": [
-            "Multiple variables",
-            "Heat, wave equations",
-            "Advanced techniques",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Real-world applications:",
-          "options": [
-            "Physics, chemistry, biology",
-            "Engineering, economics",
-            "Data analysis",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Complete mastery check:",
-          "options": [
-            "All topics reviewed",
-            "Ready for final",
-            "DE solving confident",
-            "Integration techniques solid"
+            "1",
+            "2",
+            "0",
+            "π"
           ],
           "answer": "B"
         }
@@ -24959,254 +24953,254 @@
       "topic": "Revision - Vectors, Geometry & Advanced Topics",
       "questions": [
         {
-          "question": "Vector operations:",
+          "question": "The magnitude of the vector 3î − 4ĵ is",
           "options": [
-            "Addition, subtraction",
-            "Scalar multiplication",
-            "Magnitude, unit vectors",
-            "All above"
+            "7",
+            "25",
+            "1",
+            "5"
           ],
           "answer": "D"
         },
         {
-          "question": "Dot product properties:",
+          "question": "If a = î + 2ĵ + 3k̂ and b = 2î − ĵ + k̂, then a · b =",
           "options": [
-            "Commutative: a·b = b·a",
-            "Distributive over addition",
-            "|a·b| ≤ |a||b|",
-            "All above"
+            "0",
+            "3",
+            "−3",
+            "6"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
-          "question": "Cross product properties:",
+          "question": "If a · b = 0 for non-zero vectors a and b, then a and b are",
           "options": [
-            "Anti-commutative",
-            "Magnitude: |a||b|sin(θ)",
-            "Perpendicular to both",
-            "All above"
+            "equal",
+            "perpendicular",
+            "parallel",
+            "collinear"
           ],
-          "answer": "D"
+          "answer": "B"
         },
         {
-          "question": "Scalar triple product:",
+          "question": "î × ĵ =",
           "options": [
-            "[a,b,c] = a·(b × c)",
-            "Volume of parallelepiped",
-            "Coplanarity test (=0)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Line in 3D forms:",
-          "options": [
-            "Vector r = a + tb",
-            "Cartesian (x-x₀)/l = ...",
-            "Parametric x(t), y(t), z(t)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Plane equation general:",
-          "options": [
-            "ax + by + cz + d = 0",
-            "Normal vector (a,b,c)",
-            "Through point with normal",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Distance point to plane:",
-          "options": [
-            "|ax₁ + by₁ + cz₁ + d|/√(a²+b²+c²)",
-            "Perpendicular distance",
-            "Formula essential",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Angle between lines:",
-          "options": [
-            "cos(θ) = |b₁·b₂|/(|b₁||b₂|)",
-            "Direction vectors",
-            "Acute angle convention",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Angle between planes:",
-          "options": [
-            "cos(θ) = |n₁·n₂|/(|n₁||n₂|)",
-            "Normal vectors",
-            "Between normals",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Skew lines distance:",
-          "options": [
-            "|[(a₂-a₁)·(b₁ × b₂)]|/|b₁ × b₂|",
-            "Shortest distance",
-            "Scalar triple product",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Direction cosines:",
-          "options": [
-            "l² + m² + n² = 1",
-            "Angles with axes",
-            "cos(α), cos(β), cos(γ)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Linear programming:",
-          "options": [
-            "Objective function optimization",
-            "Linear constraints",
-            "Feasible region convex",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Corner Point Theorem:",
-          "options": [
-            "Optimum at vertex",
-            "Evaluate all corners",
-            "Efficient method",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Probability theory:",
-          "options": [
-            "Sample space, events",
-            "Axioms of probability",
-            "Conditional probability",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Bayes' Theorem:",
-          "options": [
-            "P(A|B) = P(B|A)P(A)/P(B)",
-            "Inverse conditional",
-            "Medical test application",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Random variables:",
-          "options": [
-            "Discrete: PMF",
-            "Continuous: PDF",
-            "CDF both types",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Expected value mean:",
-          "options": [
-            "E[X] = ∑xp(x) discrete",
-            "E[X] = ∫xf(x)dx continuous",
-            "Average value",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Variance spread:",
-          "options": [
-            "Var(X) = E[(X-μ)²]",
-            "Var(X) = E[X²] - (E[X])²",
-            "Standard deviation = √Var",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Binomial distribution:",
-          "options": [
-            "n independent Bernoulli",
-            "E[X] = np",
-            "Var(X) = np(1-p)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Normal distribution:",
-          "options": [
-            "Bell curve, symmetric",
-            "N(μ, σ²) parameters",
-            "Standard normal Z ~ N(0,1)",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Central Limit Theorem:",
-          "options": [
-            "Sample mean distribution",
-            "Approaches normal",
-            "Fundamental theorem",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Hypothesis testing:",
-          "options": [
-            "Null hypothesis",
-            "Significance level α",
-            "p-value interpretation",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Confidence intervals:",
-          "options": [
-            "Parameter estimation",
-            "Margin of error",
-            "Confidence level",
-            "All above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Grand finale mastery:",
-          "options": [
-            "Excellence achieved",
-            "JEE-level competency",
-            "Ready for any challenge",
-            "All 12 chapters mastered"
+            "k̂",
+            "ĵ",
+            "0",
+            "−k̂"
           ],
           "answer": "A"
         },
         {
-          "question": "Final exam success formula:",
+          "question": "|a × b| equals the area of",
           "options": [
-            "Conceptual understanding",
-            "Problem-solving skill",
-            "Time management",
-            "All above"
+            "the parallelogram with adjacent sides a and b",
+            "the square on a",
+            "the triangle with sides a and b",
+            "the circle of radius |a|"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The unit vector in the direction of î + ĵ + k̂ is",
+          "options": [
+            "î + ĵ + k̂",
+            "(î + ĵ + k̂)/√3",
+            "(î + ĵ + k̂)/√2",
+            "(î + ĵ + k̂)/3"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The projection of a = 2î + 3ĵ + 2k̂ on b = î + 2ĵ + k̂ is",
+          "options": [
+            "10/√17",
+            "6/√10",
+            "10",
+            "10/√6"
           ],
           "answer": "D"
+        },
+        {
+          "question": "|a| = √3, |b| = 2 and a · b = √6. The angle between a and b is",
+          "options": [
+            "π/3",
+            "π/2",
+            "π/4",
+            "π/6"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The direction cosines of the x-axis are",
+          "options": [
+            "1, 1, 1",
+            "0, 1, 0",
+            "1, 0, 0",
+            "0, 0, 1"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "If l, m, n are the direction cosines of a line, then l² + m² + n² =",
+          "options": [
+            "1",
+            "l + m + n",
+            "3",
+            "0"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The vector equation of the line through (1, 2, 3) parallel to 3î + 2ĵ − 2k̂ is",
+          "options": [
+            "r = λ(î + 2ĵ + 3k̂)",
+            "r = (î + 2ĵ + 3k̂) + λ(3î + 2ĵ − 2k̂)",
+            "r = (3î + 2ĵ − 2k̂) + λ(î + 2ĵ + 3k̂)",
+            "r = (î + 2ĵ + 3k̂) − (3î + 2ĵ − 2k̂)"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "Lines with direction ratios 1, 2, 3 and 2, −1, 0 are",
+          "options": [
+            "coincident",
+            "parallel",
+            "inclined at 45°",
+            "perpendicular"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "The shortest distance between two lines that intersect is",
+          "options": [
+            "0",
+            "1",
+            "infinite",
+            "the length of either line"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "Skew lines in space are lines that are",
+          "options": [
+            "intersecting",
+            "coincident",
+            "parallel",
+            "neither parallel nor intersecting"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "The distance of the point (3, 4, 12) from the origin is",
+          "options": [
+            "19",
+            "13",
+            "12",
+            "5"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The line (x − 1)/2 = (y + 3)/(−1) = (z − 4)/5 passes through the point",
+          "options": [
+            "(−1, 3, −4)",
+            "(1, 3, 4)",
+            "(1, −3, 4)",
+            "(2, −1, 5)"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The direction ratios of the line (x − 1)/2 = (y + 3)/(−1) = (z − 4)/5 are",
+          "options": [
+            "2, 1, 5",
+            "1, −3, 4",
+            "−1, 3, −4",
+            "2, −1, 5"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "For any vector a, a · a =",
+          "options": [
+            "1",
+            "|a|",
+            "|a|²",
+            "0"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "If a and b are collinear vectors, then a × b is",
+          "options": [
+            "the zero vector",
+            "|a||b|",
+            "a · b",
+            "a unit vector"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "The position vector of the midpoint of P(2î + 3ĵ) and Q(4î + ĵ) is",
+          "options": [
+            "î − ĵ",
+            "3î + 2ĵ",
+            "2î − 2ĵ",
+            "6î + 4ĵ"
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "The vectors 2î + 3ĵ − 4k̂ and λî + 6ĵ − 8k̂ are collinear when λ =",
+          "options": [
+            "2",
+            "−4",
+            "8",
+            "4"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "The angle between lines with direction ratios 1, 1, 0 and 0, 1, 1 is",
+          "options": [
+            "60°",
+            "45°",
+            "30°",
+            "90°"
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "If a and b are non-zero vectors with a · b = |a||b|, the angle between them is",
+          "options": [
+            "π/2",
+            "π",
+            "π/4",
+            "0"
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "The area of the triangle with adjacent sides a = 3î and b = 4ĵ is",
+          "options": [
+            "7 square units",
+            "5 square units",
+            "6 square units",
+            "12 square units"
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "The line through (−1, 0, 2) and (3, 4, 6) has direction ratios proportional to",
+          "options": [
+            "2, 4, 8",
+            "−1, 0, 2",
+            "1, 1, 1",
+            "3, 4, 6"
+          ],
+          "answer": "C"
         }
       ]
     },
