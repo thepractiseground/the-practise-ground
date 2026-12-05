@@ -151,7 +151,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 19, topic: "Active & Passive Voice", quizPath: "/quiz/6/19" },
           { subject: "Maths", quizWeek: 19, topic: "Algebra: Evaluate", quizPath: "/quiz/maths/6/19" },
-          { subject: "Science", quizWeek: 17, topic: "The Cell — Building Block of Life", quizPath: "/quiz/science/6/17" },
+          { subject: "Science", quizWeek: 40, topic: "Living Creatures — Characteristics of Living Beings", quizPath: "/quiz/science/6/40" },
         ],
       },
       {
@@ -160,7 +160,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 14, topic: "Synonyms & Antonyms", quizPath: "/quiz/6/14" },
           { subject: "Maths", quizWeek: 25, topic: "Angles: Complement", quizPath: "/quiz/maths/6/25" },
-          { subject: "Science", quizWeek: 27, topic: "Heat and Temperature", quizPath: "/quiz/science/6/27" },
+          { subject: "Science", quizWeek: 31, topic: "Temperature — Hot, Cold and Temperature Scales", quizPath: "/quiz/science/6/31" },
         ],
       },
       {
@@ -169,7 +169,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 29, topic: "Reading Comprehension", quizPath: "/quiz/6/29" },
           { subject: "Maths", quizWeek: 37, topic: "Data: Mean", quizPath: "/quiz/maths/6/37" },
-          { subject: "Science", quizWeek: 29, topic: "Physical and Chemical Changes", quizPath: "/quiz/science/6/29" },
+          { subject: "Science", quizWeek: 34, topic: "States of Water — Evaporation and Condensation", quizPath: "/quiz/science/6/34" },
         ],
       },
     ],
