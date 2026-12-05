@@ -144,12 +144,12 @@ export default async function SpanishCefrQuizPage({ params }: Props) {
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
               </svg>
-              Week {prevWeek.week}: {prevWeek.topic}
+              <span className="flex flex-col"><span className="text-xs uppercase tracking-wide text-gray-500">Previous week</span><span>Week {prevWeek.week}: {prevWeek.topic}</span></span>
             </Link>
           ) : <div />}
           {nextWeek ? (
             <Link href={`/quiz/spanish/${level}/${nextWeek.week}`} className="text-brand-navy hover:text-brand-orange transition-colors flex items-center gap-2">
-              Week {nextWeek.week}: {nextWeek.topic}
+              <span className="flex flex-col items-end text-right"><span className="text-xs uppercase tracking-wide text-gray-500">Next week</span><span>Week {nextWeek.week}: {nextWeek.topic}</span></span>
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
