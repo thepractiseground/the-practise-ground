@@ -3374,1125 +3374,1125 @@
     },
     {
       "week": 13,
-      "topic": "Chemical Bonding – Molecular Orbital Theory",
+      "topic": "Classification of Elements and Periodicity – Electron Gain Enthalpy, Electronegativity and Chemical Reactivity",
       "questions": [
         {
-          "id": "c11-w13-q1",
-          "question": "MO theory was proposed by:",
+          "question": "Electron gain enthalpy is the enthalpy change when:",
           "options": [
-            "Pauling",
-            "Mulliken & Hund",
-            "Sidgwick",
-            "Lewis"
+            "a gaseous atom loses an electron",
+            "a gaseous atom gains an electron",
+            "a solid melts",
+            "two atoms form a bond"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is often negative, meaning energy is released."
         },
         {
-          "id": "c11-w13-q2",
-          "question": "Number of MOs formed from N AOs:",
+          "question": "The element with the most negative electron gain enthalpy is:",
           "options": [
-            "2N",
-            "N",
-            "N/2",
+            "chlorine",
+            "fluorine",
+            "oxygen",
+            "neon"
+          ],
+          "answer": "A",
+          "explanation": "Fluorine's small size causes extra repulsion for an added electron."
+        },
+        {
+          "question": "Noble gases have positive electron gain enthalpies because:",
+          "options": [
+            "they have very large and heavy nuclei",
+            "they have no electrons of any kind",
+            "their atoms always carry a charge",
+            "the added electron must enter a new shell"
+          ],
+          "answer": "D",
+          "explanation": "Their shells are already full."
+        },
+        {
+          "question": "The second electron gain enthalpy of oxygen (O⁻ → O²⁻) is:",
+          "options": [
+            "negative",
+            "zero",
+            "positive",
+            "the same as the first"
+          ],
+          "answer": "C",
+          "explanation": "The negative ion repels the incoming electron."
+        },
+        {
+          "question": "Electronegativity is the ability of an atom in a molecule to:",
+          "options": [
+            "attract the shared pair of electrons",
+            "lose all its outer electrons",
+            "gain neutrons",
+            "repel other atoms"
+          ],
+          "answer": "A",
+          "explanation": "It is a relative quantity with no unit."
+        },
+        {
+          "question": "The most electronegative element is:",
+          "options": [
+            "oxygen",
+            "fluorine",
+            "chlorine",
+            "caesium"
+          ],
+          "answer": "B",
+          "explanation": "Its Pauling value is 4.0."
+        },
+        {
+          "question": "Across a period, electronegativity generally:",
+          "options": [
+            "decreases",
+            "stays the same",
+            "becomes zero",
+            "increases"
+          ],
+          "answer": "D",
+          "explanation": "Atoms become smaller with greater nuclear charge."
+        },
+        {
+          "question": "Down a group, electronegativity generally:",
+          "options": [
+            "increases",
+            "stays the same",
+            "decreases",
+            "doubles"
+          ],
+          "answer": "C",
+          "explanation": "Bonding electrons are further from the nucleus."
+        },
+        {
+          "question": "Electronegativity is most often expressed on the scale devised by:",
+          "options": [
+            "Linus Pauling",
+            "Dmitri Mendeleev",
+            "Henry Moseley",
+            "John Newlands"
+          ],
+          "answer": "A",
+          "explanation": "It is based on bond energies."
+        },
+        {
+          "question": "The usual valence of elements in group 1 is:",
+          "options": [
+            "2",
+            "1",
+            "7",
+            "8"
+          ],
+          "answer": "B",
+          "explanation": "They have one valence electron."
+        },
+        {
+          "question": "The formula of the compound formed between aluminium and oxygen is:",
+          "options": [
+            "AlO",
+            "AlO₃",
+            "Al₃O₂",
+            "Al₂O₃"
+          ],
+          "answer": "D",
+          "explanation": "Aluminium has valence 3 and oxygen 2."
+        },
+        {
+          "question": "The formula of the compound formed between magnesium and nitrogen is:",
+          "options": [
+            "Mg₃N₂",
+            "MgN",
+            "Mg₂N₃",
+            "MgN₂"
+          ],
+          "answer": "A",
+          "explanation": "Magnesium has valence 2 and nitrogen 3."
+        },
+        {
+          "question": "Sodium oxide, Na₂O, dissolves in water to give a solution that is:",
+          "options": [
+            "acidic",
+            "neutral",
+            "basic",
+            "amphoteric"
+          ],
+          "answer": "C",
+          "explanation": "It forms sodium hydroxide."
+        },
+        {
+          "question": "Dichlorine heptoxide, Cl₂O₇, is:",
+          "options": [
+            "strongly basic",
+            "amphoteric",
+            "strongly acidic",
+            "neutral"
+          ],
+          "answer": "C",
+          "explanation": "Non-metal oxides tend to be acidic."
+        },
+        {
+          "question": "Aluminium oxide, Al₂O₃, reacts with both acids and bases, so it is:",
+          "options": [
+            "amphoteric",
+            "purely acidic",
+            "purely basic",
+            "unreactive"
+          ],
+          "answer": "A",
+          "explanation": "It lies between the metals and non-metals of period 3."
+        },
+        {
+          "question": "Across period 3, the oxides change from:",
+          "options": [
+            "acidic to amphoteric to basic",
+            "neutral to basic to acidic",
+            "amphoteric to acidic to basic",
+            "basic to amphoteric to acidic"
+          ],
+          "answer": "D",
+          "explanation": "Metallic character falls across the period."
+        },
+        {
+          "question": "The most reactive metals are found in:",
+          "options": [
+            "group 18, at the top",
+            "group 1, low in the group",
+            "group 17, at the top",
+            "the d-block, in the middle"
+          ],
+          "answer": "B",
+          "explanation": "They lose their single outer electron most easily."
+        },
+        {
+          "question": "The most reactive non-metal is:",
+          "options": [
+            "iodine",
+            "nitrogen",
+            "carbon",
+            "fluorine"
+          ],
+          "answer": "D",
+          "explanation": "It readily gains an electron."
+        },
+        {
+          "question": "Lithium resembles magnesium, and beryllium resembles aluminium. This is called a:",
+          "options": [
+            "modern periodic law",
+            "diagonal relationship",
+            "Döbereiner triad",
+            "law of octaves"
+          ],
+          "answer": "B",
+          "explanation": "They have similar charge-to-size ratios."
+        },
+        {
+          "question": "Second-period elements behave unusually partly because they have:",
+          "options": [
+            "small size and no available d orbitals",
+            "very large atoms and many d orbitals",
+            "no valence electrons at all",
+            "only filled shells"
+          ],
+          "answer": "A",
+          "explanation": "This limits their maximum covalency to 4."
+        },
+        {
+          "question": "Boron forms at most [BF₄]⁻, while aluminium can form [AlF₆]³⁻ because aluminium:",
+          "options": [
+            "has fewer valence electrons than boron",
+            "is a smaller atom than boron",
+            "can use d orbitals to expand its valence",
+            "is a non-metal, unlike boron"
+          ],
+          "answer": "C",
+          "explanation": "Second-period elements have no d orbitals."
+        },
+        {
+          "question": "A low ionisation enthalpy is linked to strong:",
+          "options": [
+            "metallic character",
+            "non-metallic character",
+            "electronegativity",
+            "electron gain enthalpy"
+          ],
+          "answer": "A",
+          "explanation": "Metals lose electrons easily."
+        },
+        {
+          "question": "Elements with high electronegativity tend to form:",
+          "options": [
+            "positive ions very easily",
+            "metallic bonds with metals",
+            "no compounds of any kind",
+            "negative ions or polar bonds"
+          ],
+          "answer": "D",
+          "explanation": "They attract electrons strongly."
+        },
+        {
+          "question": "Within a group of non-metals such as the halogens, reactivity:",
+          "options": [
+            "increases down the group",
+            "decreases down the group",
+            "stays the same down the group",
+            "is zero at the top"
+          ],
+          "answer": "B",
+          "explanation": "Fluorine is the most reactive halogen."
+        },
+        {
+          "question": "The valence of oxygen in most of its compounds is:",
+          "options": [
+            "6",
+            "8",
+            "2",
             "1"
           ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w13-q3",
-          "question": "Bonding MO has energy:",
-          "options": [
-            "Same as AOs",
-            "Higher than AOs",
-            "Lower than AOs",
-            "Zero"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w13-q4",
-          "question": "Antibonding MO (e.g. σ*) has:",
-          "options": [
-            "Higher energy than AOs",
-            "Lower energy",
-            "Same",
-            "Negative"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w13-q5",
-          "question": "Bond order = ",
-          "options": [
-            "(N_b − N_a)",
-            "N_b + N_a",
-            "N_b/N_a",
-            "(N_b − N_a)/2"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w13-q6",
-          "question": "Bond order of H₂:",
-          "options": [
-            "2",
-            "0",
-            "1",
-            "½"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w13-q7",
-          "question": "Bond order of He₂:",
-          "options": [
-            "1",
-            "0 (unstable)",
-            "2",
-            "½"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w13-q8",
-          "question": "Bond order of N₂:",
-          "options": [
-            "2.5",
-            "2",
-            "1",
-            "3"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w13-q9",
-          "question": "Bond order of O₂:",
-          "options": [
-            "2",
-            "3",
-            "1",
-            "1.5"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w13-q10",
-          "question": "Magnetic nature of O₂:",
-          "options": [
-            "Antiferromagnetic",
-            "Diamagnetic",
-            "Ferromagnetic",
-            "Paramagnetic"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w13-q11",
-          "question": "O₂ is paramagnetic because:",
-          "options": [
-            "2 unpaired e⁻ in π* orbitals",
-            "All paired",
-            "Ionic",
-            "High energy"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w13-q12",
-          "question": "Bond order of O₂⁻ (superoxide):",
-          "options": [
-            "1",
-            "2",
-            "1.5",
-            "2.5"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w13-q13",
-          "question": "Bond order of O₂²⁻ (peroxide):",
-          "options": [
-            "2",
-            "1",
-            "1.5",
-            "3"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w13-q14",
-          "question": "Bond order of F₂:",
-          "options": [
-            "2",
-            "0",
-            "1",
-            "3"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w13-q15",
-          "question": "Which is not stable: He₂ or Be₂:",
-          "options": [
-            "Only He₂",
-            "Both (bond order = 0)",
-            "Only Be₂",
-            "Both stable"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w13-q16",
-          "question": "MO energy order for O₂, F₂:",
-          "options": [
-            "σ1s < σ*1s < σ2s < σ*2s < σ2p_z < π2p < π*2p < σ*2p_z",
-            "Reverse",
-            "σ < π only",
-            "All equal"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w13-q17",
-          "question": "For B₂, C₂, N₂ the order differs in:",
-          "options": [
-            "No change",
-            "σ before π",
-            "Same as O₂",
-            "π2p < σ2p_z"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w13-q18",
-          "question": "Bond order and stability:",
-          "options": [
-            "Opposite",
-            "Higher bond order → more stable",
-            "Unrelated",
-            "Random"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w13-q19",
-          "question": "Bond length and bond order:",
-          "options": [
-            "Zero",
-            "Longer",
-            "Same",
-            "Higher bond order → shorter"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w13-q20",
-          "question": "N₂⁺ bond order:",
-          "options": [
-            "1.5",
-            "3",
-            "2.5",
-            "2"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w13-q21",
-          "question": "N₂⁻ bond order:",
-          "options": [
-            "2.5",
-            "3",
-            "1.5",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w13-q22",
-          "question": "HOMO stands for:",
-          "options": [
-            "Highest Oxidation",
-            "Highest Occupied MO",
-            "Hybrid",
-            "Helium"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w13-q23",
-          "question": "LUMO stands for:",
-          "options": [
-            "Lowest Unoccupied MO",
-            "Lowest Oxidation",
-            "Lattice",
-            "Linear"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w13-q24",
-          "question": "Constructive overlap gives:",
-          "options": [
-            "No MO",
-            "Antibonding MO",
-            "Bonding MO",
-            "Non-bonding"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w13-q25",
-          "question": "Destructive overlap gives:",
-          "options": [
-            "Hybrid",
-            "Bonding",
-            "No effect",
-            "Antibonding MO (with node)"
-          ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It needs two electrons to complete its octet."
         }
       ]
     },
     {
       "week": 14,
-      "topic": "Chemical Bonding – Hydrogen Bonding, Metallic Bonding, van der Waals Forces",
+      "topic": "Chemical Bonding – Lewis Structures, the Octet Rule and Ionic Bonding",
       "questions": [
         {
-          "id": "c11-w14-q1",
-          "question": "Hydrogen bond is between H bonded to ___ and another ___ atom:",
+          "question": "The Kossel–Lewis approach explains bonding in terms of atoms attaining:",
           "options": [
-            "H; H",
-            "C; C",
-            "F/O/N; F/O/N",
-            "Metal; metal"
+            "a larger and heavier nucleus",
+            "more neutrons in the nucleus",
+            "a noble gas electron configuration",
+            "a higher mass number than before"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is the basis of the octet rule."
         },
         {
-          "id": "c11-w14-q2",
-          "question": "Why does water have high boiling point:",
+          "question": "In a Lewis symbol, the dots around the element's symbol represent:",
           "options": [
-            "Extensive H-bonding",
-            "High mass",
-            "Covalent bonds",
-            "Metallic"
+            "valence electrons",
+            "protons",
+            "neutrons",
+            "inner-shell electrons"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Nitrogen's Lewis symbol has 5 dots."
         },
         {
-          "id": "c11-w14-q3",
-          "question": "Intramolecular H-bond is in:",
+          "question": "A single covalent bond is formed by:",
           "options": [
-            "HF dimer",
-            "p-nitrophenol",
-            "Water",
-            "o-nitrophenol"
+            "transferring one electron",
+            "sharing one pair of electrons",
+            "sharing two pairs of electrons",
+            "sharing one proton"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "A double bond shares two pairs."
         },
         {
-          "id": "c11-w14-q4",
-          "question": "Intermolecular H-bond example:",
+          "question": "The bond between the two atoms in N₂ is a:",
           "options": [
-            "o-nitrophenol",
-            "HF chains",
-            "N₂",
-            "CCl₄"
+            "single bond",
+            "double bond",
+            "ionic bond",
+            "triple bond"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Three pairs are shared."
         },
         {
-          "id": "c11-w14-q5",
-          "question": "H-bond energy is about:",
+          "question": "The Lewis structure of CO₂ contains:",
           "options": [
-            "1000 kJ/mol",
-            "400 kJ/mol",
-            "10–40 kJ/mol",
-            "0.1 kJ/mol"
+            "two C=O double bonds",
+            "two C–O single bonds",
+            "one C≡O triple bond only",
+            "four C–O single bonds"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Each oxygen also has two lone pairs."
         },
         {
-          "id": "c11-w14-q6",
-          "question": "Boiling point order: H₂O > H₂S because:",
+          "question": "The number of lone pairs on nitrogen in NH₃ is:",
           "options": [
-            "No reason",
-            "H₂S is ionic",
-            "H₂S heavier",
-            "H₂O has H-bonding"
+            "0",
+            "2",
+            "1",
+            "3"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Three of nitrogen's five electrons form bonds."
         },
         {
-          "id": "c11-w14-q7",
-          "question": "Ice is less dense than water because:",
+          "question": "The number of lone pairs on oxygen in H₂O is:",
           "options": [
-            "Fewer molecules",
-            "Lower mass",
-            "Open cage structure due to H-bonds",
-            "Higher temperature"
+            "1",
+            "0",
+            "2",
+            "3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Two of oxygen's six electrons form bonds."
         },
         {
-          "id": "c11-w14-q8",
-          "question": "H-bonds are present in which biomolecules:",
+          "question": "The number of electrons shared between the two carbon atoms in ethene, C₂H₄, is:",
           "options": [
-            "DNA, proteins",
-            "Only carbohydrates",
-            "Lipids only",
-            "None"
+            "4",
+            "2",
+            "6",
+            "8"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "They form a double bond."
         },
         {
-          "id": "c11-w14-q9",
-          "question": "Metallic bond is formed by:",
+          "question": "The total number of valence electrons in the carbonate ion, CO₃²⁻, is:",
           "options": [
-            "Sharing pairs",
-            "Delocalized sea of electrons",
-            "Transfer",
-            "H-bonding"
+            "22",
+            "18",
+            "26",
+            "24"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "4 + 3 × 6 + 2."
         },
         {
-          "id": "c11-w14-q10",
-          "question": "Metals conduct electricity because:",
+          "question": "With V = valence electrons, L = lone pair electrons and S = shared (bonding) electrons, the formal charge on an atom is:",
           "options": [
-            "Covalent",
-            "H-bonds",
-            "Ionic",
-            "Free-moving electrons"
+            "V + L + ½S",
+            "V − L − ½S",
+            "S − V − ½L",
+            "V − ½L − S"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It helps choose the best Lewis structure."
         },
         {
-          "id": "c11-w14-q11",
-          "question": "Malleability of metals due to:",
+          "question": "In ozone, O₃, the formal charge on the central oxygen atom is:",
           "options": [
-            "Ionic lattice",
-            "Strong covalent",
-            "Layers of atoms can slide",
-            "H-bonds"
+            "0",
+            "−1",
+            "+2",
+            "+1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "6 − 2 − ½ × 6."
         },
         {
-          "id": "c11-w14-q12",
-          "question": "Which is strongest: metallic bond of Na or W:",
+          "question": "The preferred Lewis structure for a molecule usually has:",
           "options": [
-            "Na",
-            "W (more valence e⁻, higher charge)",
-            "Both equal",
-            "Neither"
+            "the largest possible formal charges",
+            "the smallest formal charges on its atoms",
+            "positive charges on the most electronegative atoms",
+            "no lone pairs anywhere"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Lower formal charges mean lower energy."
         },
         {
-          "id": "c11-w14-q13",
-          "question": "van der Waals forces include:",
+          "question": "BF₃ is an exception to the octet rule because boron has:",
           "options": [
-            "Dispersion, dipole-dipole, dipole-induced dipole",
-            "H-bond only",
-            "Ionic",
-            "Covalent"
+            "only six electrons around it",
+            "ten electrons around it",
+            "an odd number of electrons",
+            "twelve electrons around it"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is an incomplete octet."
         },
         {
-          "id": "c11-w14-q14",
-          "question": "London dispersion forces are:",
+          "question": "Nitric oxide, NO, is an exception to the octet rule because it has:",
           "options": [
-            "Permanent dipoles",
-            "Instantaneous induced dipole forces",
-            "H-bonds",
-            "Ionic"
+            "an expanded octet",
+            "an incomplete octet on oxygen only",
+            "an odd number of electrons",
+            "no covalent bonds"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It has 11 valence electrons."
         },
         {
-          "id": "c11-w14-q15",
-          "question": "Dispersion force is largest for:",
+          "question": "In SF₆, the number of electrons around the sulfur atom is:",
           "options": [
-            "Large, more polarizable atoms",
-            "Small atoms",
-            "Polar",
-            "Ions"
+            "12",
+            "8",
+            "6",
+            "10"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is an expanded octet."
         },
         {
-          "id": "c11-w14-q16",
-          "question": "Dipole-dipole force exists in:",
+          "question": "PCl₅ is possible but NCl₅ is not because:",
           "options": [
-            "CH₄",
-            "N₂",
-            "HCl",
-            "He"
+            "nitrogen is a metal",
+            "phosphorus is smaller than nitrogen",
+            "chlorine cannot bond to nitrogen",
+            "phosphorus can use its 3d orbitals"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Nitrogen has no available d orbitals."
         },
         {
-          "id": "c11-w14-q17",
-          "question": "Dispersion force only in:",
+          "question": "An ionic bond is formed by:",
           "options": [
-            "NH₃",
+            "the sharing of electron pairs between atoms",
+            "the transfer of electrons from one atom to another",
+            "the sharing of protons between nuclei",
+            "attraction between neutral atoms"
+          ],
+          "answer": "B",
+          "explanation": "Oppositely charged ions then attract."
+        },
+        {
+          "question": "Ionic bonds form most easily between:",
+          "options": [
+            "two non-metals of similar electronegativity",
+            "two unreactive noble gas atoms",
+            "a reactive metal and a reactive non-metal",
+            "two metals with high ionisation enthalpies"
+          ],
+          "answer": "C",
+          "explanation": "Sodium and chlorine are a typical pair."
+        },
+        {
+          "question": "Lattice enthalpy is the energy needed to:",
+          "options": [
+            "melt one mole of an ionic solid at its melting point",
+            "separate one mole of an ionic solid into gaseous ions",
+            "dissolve one mole of an ionic solid in water",
+            "form one mole of covalent bonds from atoms"
+          ],
+          "answer": "B",
+          "explanation": "Larger lattice enthalpy means a more stable lattice."
+        },
+        {
+          "question": "The lattice enthalpy of sodium chloride is about:",
+          "options": [
+            "788 kJ/mol",
+            "78.8 kJ/mol",
+            "7,880 kJ/mol",
+            "7.88 kJ/mol"
+          ],
+          "answer": "A",
+          "explanation": "This large value helps explain why NaCl forms readily."
+        },
+        {
+          "question": "Lattice enthalpy is larger for ions that are:",
+          "options": [
+            "large and singly charged",
+            "large and highly charged",
+            "uncharged",
+            "small and highly charged"
+          ],
+          "answer": "D",
+          "explanation": "The attraction between them is stronger."
+        },
+        {
+          "question": "The Lewis symbol of a chlorine atom shows:",
+          "options": [
+            "1 dot",
+            "17 dots",
+            "7 dots",
+            "8 dots"
+          ],
+          "answer": "C",
+          "explanation": "Chlorine has 7 valence electrons."
+        },
+        {
+          "question": "In the formation of NaCl, sodium becomes Na⁺ by:",
+          "options": [
+            "losing one electron",
+            "gaining one electron",
+            "sharing one electron",
+            "losing one proton"
+          ],
+          "answer": "A",
+          "explanation": "It then has the configuration of neon."
+        },
+        {
+          "question": "Which molecule has a triple bond?",
+          "options": [
             "H₂O",
-            "HF",
-            "Noble gases, nonpolar molecules"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w14-q18",
-          "question": "Relative strength order:",
-          "options": [
-            "Random",
-            "Reverse",
-            "Ionic > H-bond > dipole-dipole > dispersion",
-            "Equal"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w14-q19",
-          "question": "Boiling point of halogens increases F₂ < Cl₂ < Br₂ < I₂ due to:",
-          "options": [
-            "H-bond",
-            "Increasing dispersion force",
-            "Ionic",
-            "Covalent"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w14-q20",
-          "question": "Which has higher bp: o-nitrophenol or p-nitrophenol:",
-          "options": [
-            "Neither",
-            "o-nitrophenol",
-            "Equal",
-            "p-nitrophenol (intermolecular H-bond)"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w14-q21",
-          "question": "Polarity in HCl is due to:",
-          "options": [
-            "Difference in EN",
-            "Same EN",
-            "Ionic bond",
-            "H-bond"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w14-q22",
-          "question": "Dipole moment of CO₂:",
-          "options": [
-            "Infinite",
-            "Non-zero",
-            "Very large",
-            "Zero (linear, symmetric)"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w14-q23",
-          "question": "Dipole moment of H₂O:",
-          "options": [
-            "Zero",
-            "1.85 D (bent, net dipole)",
-            "10 D",
-            "0.1 D"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w14-q24",
-          "question": "Which has no H-bonding: HF, H₂O, NH₃, CH₄:",
-          "options": [
+            "HCN",
             "CH₄",
-            "HF",
-            "H₂O",
-            "NH₃"
+            "O₂"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "H–C≡N."
         },
         {
-          "id": "c11-w14-q25",
-          "question": "Strongest intermolecular force in liquid NH₃:",
+          "question": "The octet rule is useful but fails to explain:",
           "options": [
-            "Dispersion only",
-            "Ionic",
-            "H-bonding",
-            "Metallic"
+            "the formation of NaCl",
+            "why CH₄ forms",
+            "why noble gases are stable",
+            "the shapes of molecules"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "VSEPR theory is used for shapes."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Chemical Thermodynamics – System, Surroundings, State Functions, First Law",
+      "topic": "Chemical Bonding – Bond Parameters, Resonance and Polarity",
       "questions": [
         {
-          "id": "c11-w15-q1",
-          "question": "In thermodynamics, 'system' means:",
+          "question": "Bond length is the:",
           "options": [
-            "Only container",
-            "Rest of universe",
-            "Both",
-            "Part under study"
+            "equilibrium distance between two bonded nuclei",
+            "total size of the molecule from end to end",
+            "radius of the larger atom in the bond",
+            "distance between two neighbouring lone pairs"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is measured in picometres."
         },
         {
-          "id": "c11-w15-q2",
-          "question": "Everything outside system is:",
+          "question": "As the bond order between two atoms increases, the bond length:",
           "options": [
-            "State",
-            "Boundary",
-            "Universe",
-            "Surroundings"
+            "increases",
+            "stays the same",
+            "doubles",
+            "decreases"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "C≡C is shorter than C=C, which is shorter than C–C."
         },
         {
-          "id": "c11-w15-q3",
-          "question": "Universe = ",
+          "question": "The C–C single bond length is about 154 pm, while the C≡C triple bond length is about:",
           "options": [
-            "System + surroundings",
-            "System only",
-            "Surroundings only",
-            "Reactants"
+            "154 pm",
+            "120 pm",
+            "200 pm",
+            "134 pm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "C=C is about 134 pm."
         },
         {
-          "id": "c11-w15-q4",
-          "question": "A system that exchanges both matter and energy is:",
+          "question": "As bond order increases, bond enthalpy:",
           "options": [
-            "Closed",
-            "Open",
-            "Isolated",
-            "Adiabatic"
+            "decreases",
+            "stays the same",
+            "becomes zero",
+            "increases"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "More shared pairs hold the atoms more strongly."
         },
         {
-          "id": "c11-w15-q5",
-          "question": "A system that exchanges energy but not matter:",
+          "question": "Bond enthalpy is the energy needed to:",
           "options": [
-            "Isolated",
-            "Open",
-            "Closed",
-            "Rigid"
+            "form one mole of a solid from its ions",
+            "break one mole of a bond in the gaseous state",
+            "melt one mole of a substance completely",
+            "ionise one mole of gaseous atoms fully"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The H–H bond enthalpy is about 436 kJ/mol."
         },
         {
-          "id": "c11-w15-q6",
-          "question": "A system that exchanges neither is:",
+          "question": "The bond angle in a water molecule is about:",
           "options": [
-            "Closed",
-            "Open",
-            "Isolated",
-            "Adiabatic"
+            "104.5°",
+            "109.5°",
+            "120°",
+            "180°"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Lone pairs push the bonds closer together."
         },
         {
-          "id": "c11-w15-q7",
-          "question": "Example of isolated system:",
+          "question": "The bond order in an O₂ molecule is:",
           "options": [
-            "Thermos flask (ideal)",
-            "Open beaker",
-            "Closed flask",
-            "Reactor"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w15-q8",
-          "question": "State function depends on:",
-          "options": [
-            "Path",
-            "Initial and final states",
-            "Both",
-            "Neither"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w15-q9",
-          "question": "Which is a state function:",
-          "options": [
-            "Heat capacity",
-            "q",
-            "w",
-            "U (internal energy)"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w15-q10",
-          "question": "Which is NOT a state function:",
-          "options": [
-            "Work (w)",
-            "Enthalpy (H)",
-            "Entropy (S)",
-            "Gibbs energy (G)"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w15-q11",
-          "question": "First law of thermodynamics:",
-          "options": [
-            "q = w",
-            "ΔU = q − w",
-            "ΔH = ΔU",
-            "ΔU = q + w"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w15-q12",
-          "question": "Sign convention: heat absorbed by system:",
-          "options": [
-            "Zero",
-            "−q",
-            "+q",
-            "Undefined"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w15-q13",
-          "question": "Sign convention: work done ON system:",
-          "options": [
-            "−w",
-            "+w",
-            "Zero",
-            "Infinity"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w15-q14",
-          "question": "Work of expansion at constant P: w =",
-          "options": [
-            "PΔV",
-            "−PΔV",
-            "ΔPV",
-            "PV"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w15-q15",
-          "question": "In isothermal process:",
-          "options": [
-            "ΔT = 0",
-            "Δq = 0",
-            "ΔV = 0",
-            "ΔP = 0"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w15-q16",
-          "question": "In adiabatic process:",
-          "options": [
-            "ΔU = 0",
-            "T = 0",
-            "V = 0",
-            "q = 0"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w15-q17",
-          "question": "In isochoric process:",
-          "options": [
-            "ΔP = 0",
-            "ΔT = 0",
-            "ΔV = 0",
-            "q = 0"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w15-q18",
-          "question": "In isobaric process:",
-          "options": [
-            "ΔT = 0",
-            "ΔP = 0",
-            "ΔV = 0",
-            "q = 0"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w15-q19",
-          "question": "For isothermal reversible expansion of ideal gas: w =",
-          "options": [
-            "−PΔV",
-            "nRT ln(V₂/V₁)",
-            "−nRT ln(V₂/V₁)",
-            "zero"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w15-q20",
-          "question": "For isothermal process of ideal gas, ΔU =",
-          "options": [
-            "CvΔT",
-            "−nRT",
-            "nRT",
+            "1",
+            "3",
+            "2",
             "0"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Oxygen atoms share two pairs of electrons."
         },
         {
-          "id": "c11-w15-q21",
-          "question": "Enthalpy H is defined as:",
+          "question": "Resonance is used when a molecule:",
           "options": [
-            "U + PV",
-            "U − PV",
-            "q + w",
-            "TΔS"
+            "cannot be shown by a single Lewis structure",
+            "has only single bonds between its atoms",
+            "has no lone pairs on any of its atoms",
+            "is an ionic solid with a crystal lattice"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The real structure is a resonance hybrid."
         },
         {
-          "id": "c11-w15-q22",
-          "question": "At constant P: ΔH =",
+          "question": "In ozone, O₃, the two O–O bonds are:",
           "options": [
-            "q_p",
-            "q_v",
-            "ΔU",
-            "w"
+            "one single bond and one double bond",
+            "both triple bonds of equal length",
+            "both longer than normal single bonds",
+            "equal in length, between single and double"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Both are about 128 pm."
         },
         {
-          "id": "c11-w15-q23",
-          "question": "At constant V: ΔU =",
+          "question": "In the carbonate ion, CO₃²⁻, the three C–O bonds are:",
           "options": [
-            "w",
-            "q_p",
-            "ΔH",
-            "q_v"
+            "one double and two single",
+            "all identical",
+            "all double bonds",
+            "all different"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "There are three equivalent resonance structures."
         },
         {
-          "id": "c11-w15-q24",
-          "question": "ΔH − ΔU = ",
+          "question": "A resonance hybrid is:",
           "options": [
-            "ΔnRT/V",
-            "nRT",
-            "Δn_g·RT",
-            "−PV"
+            "less stable than every resonance structure",
+            "a mixture of separate molecules",
+            "more stable than any single resonance structure",
+            "a molecule that switches rapidly between forms"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Delocalised electrons lower the energy."
         },
         {
-          "id": "c11-w15-q25",
-          "question": "Heat capacity C = ",
+          "question": "A polar covalent bond forms between two atoms with:",
           "options": [
-            "q × ΔT",
-            "q/ΔT",
-            "ΔT/q",
-            "1/q"
+            "identical electronegativities",
+            "different electronegativities",
+            "no valence electrons",
+            "equal numbers of neutrons"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The electrons are shared unequally."
+        },
+        {
+          "question": "In the HCl molecule, the partial negative charge is on the:",
+          "options": [
+            "chlorine atom",
+            "hydrogen atom",
+            "whole molecule equally",
+            "neither atom"
+          ],
+          "answer": "A",
+          "explanation": "Chlorine is more electronegative."
+        },
+        {
+          "question": "Dipole moment is defined as:",
+          "options": [
+            "charge ÷ distance between the charges",
+            "mass × velocity of the molecule",
+            "energy ÷ bond length",
+            "charge × distance between the charges"
+          ],
+          "answer": "D",
+          "explanation": "Its unit is the debye (D)."
+        },
+        {
+          "question": "Carbon dioxide has a zero dipole moment because:",
+          "options": [
+            "its C=O bonds are not polar",
+            "carbon and oxygen have equal electronegativity",
+            "its linear shape makes the bond dipoles cancel",
+            "it has no electrons in its bonds"
+          ],
+          "answer": "C",
+          "explanation": "Shape decides whether bond dipoles cancel."
+        },
+        {
+          "question": "Water has a dipole moment because:",
+          "options": [
+            "its bent shape stops the dipoles cancelling",
+            "its O–H bonds are completely non-polar",
+            "it is a linear molecule like CO₂",
+            "it has no lone pairs on its oxygen"
+          ],
+          "answer": "A",
+          "explanation": "Its dipole moment is about 1.85 D."
+        },
+        {
+          "question": "BF₃ has zero dipole moment because it is:",
+          "options": [
+            "pyramidal, so the dipoles add up",
+            "trigonal planar, so the dipoles cancel",
+            "linear, with only two B–F bonds",
+            "made only of non-polar B–F bonds"
+          ],
+          "answer": "B",
+          "explanation": "Three equal dipoles at 120° cancel."
+        },
+        {
+          "question": "NH₃ has a larger dipole moment than NF₃ because in NH₃:",
+          "options": [
+            "the bonds are less polar than in NF₃",
+            "there is no lone pair on nitrogen",
+            "fluorine is less electronegative than hydrogen",
+            "the lone pair and bond dipoles act in the same direction"
+          ],
+          "answer": "D",
+          "explanation": "In NF₃ they partly oppose each other."
+        },
+        {
+          "question": "Which molecule is polar?",
+          "options": [
+            "CCl₄",
+            "CO₂",
+            "CHCl₃",
+            "BF₃"
+          ],
+          "answer": "C",
+          "explanation": "The C–H and C–Cl dipoles do not cancel."
+        },
+        {
+          "question": "According to Fajans' rules, covalent character in an ionic bond is greater when the cation is:",
+          "options": [
+            "small and highly charged",
+            "large and singly charged",
+            "large and uncharged",
+            "a noble gas atom"
+          ],
+          "answer": "A",
+          "explanation": "It polarises the anion more."
+        },
+        {
+          "question": "Fajans' rules predict more covalent character when the anion is:",
+          "options": [
+            "small",
+            "large",
+            "uncharged",
+            "a single proton"
+          ],
+          "answer": "B",
+          "explanation": "Large anions are easily polarised."
+        },
+        {
+          "question": "Lithium chloride is more covalent than sodium chloride because:",
+          "options": [
+            "Li⁺ is larger than Na⁺",
+            "lithium is a non-metal",
+            "chloride is smaller in LiCl",
+            "Li⁺ is smaller and more polarising"
+          ],
+          "answer": "D",
+          "explanation": "Smaller cations distort the anion more."
+        },
+        {
+          "question": "Aluminium chloride is more covalent than sodium chloride mainly because Al³⁺ has:",
+          "options": [
+            "a high charge and small size",
+            "a low charge and large size",
+            "no charge at all",
+            "a noble gas configuration only"
+          ],
+          "answer": "A",
+          "explanation": "It strongly polarises chloride ions."
+        },
+        {
+          "question": "Carbon tetrachloride, CCl₄, is non-polar because:",
+          "options": [
+            "its C–Cl bonds are non-polar",
+            "carbon is more electronegative than chlorine",
+            "its tetrahedral shape cancels the bond dipoles",
+            "it has lone pairs on carbon"
+          ],
+          "answer": "C",
+          "explanation": "Four equal dipoles cancel."
+        },
+        {
+          "question": "The SI unit of dipole moment is the coulomb metre; 1 debye equals about:",
+          "options": [
+            "1.6 × 10⁻¹⁹ C m",
+            "6.022 × 10²³ C m",
+            "3.336 × 10⁻³⁰ C m",
+            "1 C m"
+          ],
+          "answer": "C",
+          "explanation": "The debye is more convenient for molecules."
         }
       ]
     },
     {
       "week": 16,
-      "topic": "Chemical Thermodynamics – Enthalpy, Hess's Law, Bond Enthalpy",
+      "topic": "Chemical Bonding – VSEPR Theory and the Shapes of Molecules",
       "questions": [
         {
-          "id": "c11-w16-q1",
-          "question": "Standard enthalpy of formation ΔH°f of elements in standard state:",
+          "question": "VSEPR theory predicts molecular shapes by assuming that electron pairs around a central atom:",
           "options": [
-            "Equal to one",
-            "Positive",
-            "Negative",
-            "Zero"
+            "repel each other and spread out as far as possible",
+            "attract each other and cluster together",
+            "always lie in a straight line",
+            "occupy the nucleus"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "VSEPR stands for valence shell electron pair repulsion."
         },
         {
-          "id": "c11-w16-q2",
-          "question": "ΔH°f of H₂O(l) at 298 K is:",
+          "question": "The order of repulsion between electron pairs is:",
           "options": [
-            "+285.8 kJ/mol",
-            "−285.8 kJ/mol",
-            "Zero",
-            "−44 kJ/mol"
+            "bond pair–bond pair > lone pair–bond pair > lone pair–lone pair",
+            "all repulsions are equal",
+            "lone pair–bond pair > lone pair–lone pair > bond pair–bond pair",
+            "lone pair–lone pair > lone pair–bond pair > bond pair–bond pair"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Lone pairs are held closer to the central atom."
         },
         {
-          "id": "c11-w16-q3",
-          "question": "Exothermic reaction has:",
+          "question": "In VSEPR theory, a double or triple bond is treated as:",
           "options": [
-            "ΔS negative",
-            "ΔH positive",
-            "ΔH zero",
-            "ΔH negative"
+            "two or three separate regions",
+            "a single region of electron density",
+            "a lone pair",
+            "having no effect"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is why CO₂ is linear."
         },
         {
-          "id": "c11-w16-q4",
-          "question": "Endothermic reaction has:",
+          "question": "BeCl₂ is linear with a bond angle of:",
           "options": [
-            "ΔH positive",
-            "ΔH negative",
-            "ΔH zero",
-            "ΔS zero"
+            "120°",
+            "109.5°",
+            "180°",
+            "90°"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "There are two bond pairs and no lone pairs."
         },
         {
-          "id": "c11-w16-q5",
-          "question": "Hess's law is a consequence of:",
+          "question": "BF₃ is trigonal planar with bond angles of:",
           "options": [
-            "Third law",
-            "Second law",
-            "First law of thermodynamics",
-            "Zeroth law"
+            "109.5°",
+            "120°",
+            "90°",
+            "180°"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "There are three bond pairs."
         },
         {
-          "id": "c11-w16-q6",
-          "question": "Hess's law states ΔH of reaction is:",
+          "question": "CH₄ is tetrahedral with bond angles of about:",
           "options": [
-            "Zero always",
-            "Path dependent",
-            "Same regardless of path",
-            "Positive"
+            "109.5°",
+            "120°",
+            "90°",
+            "104.5°"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "There are four bond pairs."
         },
         {
-          "id": "c11-w16-q7",
-          "question": "Born-Haber cycle uses ___ law:",
+          "question": "The shape of NH₃ is:",
           "options": [
-            "Newton's",
-            "Hess's",
-            "Dalton's",
-            "Boyle's"
+            "trigonal planar",
+            "tetrahedral",
+            "T-shaped",
+            "trigonal pyramidal"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Three bond pairs and one lone pair."
         },
         {
-          "id": "c11-w16-q8",
-          "question": "Enthalpy of combustion is always:",
+          "question": "The H–N–H bond angle in NH₃ is about 107°, smaller than 109.5° because:",
           "options": [
-            "Variable",
-            "Positive",
-            "Zero",
-            "Negative"
+            "nitrogen has no lone pairs in the molecule",
+            "the hydrogen atoms attract one another",
+            "the lone pair repels the bond pairs more strongly",
+            "the molecule is flat, with all atoms in a plane"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Lone pair–bond pair repulsion is greater."
         },
         {
-          "id": "c11-w16-q9",
-          "question": "Enthalpy of neutralization (strong acid + strong base):",
+          "question": "The shape of H₂O is:",
           "options": [
-            "−57.1 kJ/mol",
-            "+57.1 kJ/mol",
-            "Zero",
-            "−285.8 kJ/mol"
+            "bent (V-shaped)",
+            "linear",
+            "trigonal planar",
+            "tetrahedral"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Two bond pairs and two lone pairs."
         },
         {
-          "id": "c11-w16-q10",
-          "question": "Enthalpy of atomization is:",
+          "question": "The bond angle in H₂O is smaller than in NH₃ because water's central atom has:",
           "options": [
-            "Energy to break 1 mol substance into atoms",
-            "To form molecule",
-            "Of formation",
-            "Of combustion"
+            "no lone pairs at all",
+            "two lone pairs instead of one",
+            "more bond pairs than nitrogen",
+            "a much larger atomic size"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "More lone pairs squeeze the bonds closer."
         },
         {
-          "id": "c11-w16-q11",
-          "question": "Bond enthalpy is energy to break:",
+          "question": "The shape of PCl₅ is:",
           "options": [
-            "Liquid bonds",
-            "1 mol gaseous bonds",
-            "Solid bonds",
-            "Half mol"
+            "square-based pyramidal",
+            "pentagonal planar",
+            "distorted tetrahedral",
+            "trigonal bipyramidal"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Five bond pairs and no lone pairs."
         },
         {
-          "id": "c11-w16-q12",
-          "question": "ΔH of reaction from bond enthalpies = ",
+          "question": "The shape of SF₆ is:",
           "options": [
-            "Zero",
-            "(Bonds formed) − (broken)",
-            "Sum of all bonds",
-            "(Bonds broken) − (bonds formed)"
+            "trigonal bipyramidal",
+            "square pyramidal",
+            "octahedral",
+            "hexagonal planar"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Six bond pairs at 90° to each other."
         },
         {
-          "id": "c11-w16-q13",
-          "question": "Mean bond enthalpy of C−H in CH₄ is:",
+          "question": "The shape of SF₄, with four bond pairs and one lone pair, is:",
           "options": [
-            "1000 kJ/mol",
-            "100 kJ/mol",
-            "~416 kJ/mol",
-            "50 kJ/mol"
+            "see-saw",
+            "tetrahedral",
+            "square planar",
+            "trigonal pyramidal"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The lone pair sits in an equatorial position."
         },
         {
-          "id": "c11-w16-q14",
-          "question": "Enthalpy of sublimation = ΔH_fusion +",
+          "question": "The shape of ClF₃, with three bond pairs and two lone pairs, is:",
           "options": [
-            "−ΔH_fusion",
-            "ΔH_condensation",
-            "ΔH_vaporization",
-            "ΔH_combustion"
+            "trigonal planar",
+            "T-shaped",
+            "trigonal pyramidal",
+            "bent"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Both lone pairs are equatorial."
         },
         {
-          "id": "c11-w16-q15",
-          "question": "Enthalpy of vaporization of water at 100°C:",
+          "question": "The shape of XeF₂, with two bond pairs and three lone pairs, is:",
           "options": [
-            "+285 kJ/mol",
-            "−40.7 kJ/mol",
-            "+6 kJ/mol",
-            "+40.7 kJ/mol"
+            "bent",
+            "T-shaped",
+            "trigonal planar",
+            "linear"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The three lone pairs occupy equatorial positions."
         },
         {
-          "id": "c11-w16-q16",
-          "question": "Enthalpy of fusion of ice at 0°C:",
+          "question": "The shape of XeF₄, with four bond pairs and two lone pairs, is:",
           "options": [
-            "+6.0 kJ/mol",
-            "+40.7 kJ/mol",
-            "0",
-            "−6 kJ/mol"
+            "square planar",
+            "tetrahedral",
+            "see-saw",
+            "octahedral"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The two lone pairs are opposite each other."
         },
         {
-          "id": "c11-w16-q17",
-          "question": "Standard state of carbon is:",
+          "question": "The shape of BrF₅, with five bond pairs and one lone pair, is:",
           "options": [
-            "Diamond",
-            "Graphite",
-            "Fullerene",
-            "C₆₀"
+            "trigonal bipyramidal",
+            "octahedral",
+            "square pyramidal",
+            "square planar"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "One octahedral position holds the lone pair."
         },
         {
-          "id": "c11-w16-q18",
-          "question": "ΔH°_reaction from ΔH°f: ΔH° = ",
+          "question": "The shape of CO₂ is:",
           "options": [
-            "Σ ΔH°f (products) − Σ ΔH°f (reactants)",
-            "Reverse",
-            "Sum of all",
-            "Product only"
+            "bent",
+            "trigonal planar",
+            "linear",
+            "tetrahedral"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It has two regions of electron density around carbon."
         },
         {
-          "id": "c11-w16-q19",
-          "question": "Enthalpy of solution is:",
+          "question": "SO₂ is bent rather than linear because sulfur has:",
           "options": [
-            "Heat of neutralization",
-            "Heat of reaction",
-            "Heat of fusion",
-            "Heat change when 1 mol dissolves"
+            "a lone pair",
+            "no lone pairs",
+            "four bond pairs",
+            "an incomplete octet"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It has three regions of electron density."
         },
         {
-          "id": "c11-w16-q20",
-          "question": "Heat of combustion of 1 mol C:",
+          "question": "The ammonium ion, NH₄⁺, has the shape:",
           "options": [
-            "−1367",
-            "+393.5",
-            "−393.5 kJ/mol",
-            "−285"
+            "trigonal pyramidal",
+            "square planar",
+            "trigonal planar",
+            "tetrahedral"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Four bond pairs and no lone pairs."
         },
         {
-          "id": "c11-w16-q21",
-          "question": "Calorific value is defined for:",
+          "question": "The hydronium ion, H₃O⁺, has the shape:",
           "options": [
-            "Element",
-            "Fuel (heat released per g)",
-            "Compound",
-            "Gas"
+            "trigonal planar",
+            "trigonal pyramidal",
+            "tetrahedral",
+            "bent"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Three bond pairs and one lone pair."
         },
         {
-          "id": "c11-w16-q22",
-          "question": "Enthalpy of solution of NaOH in water is:",
+          "question": "In NH₃, the arrangement of electron pairs is tetrahedral, but the shape is described as pyramidal because:",
           "options": [
-            "Positive",
-            "Negative (exothermic)",
-            "Zero",
-            "Variable"
+            "the lone pair counts as an extra atom",
+            "nitrogen forms five bonds in NH₃",
+            "each hydrogen atom has a lone pair",
+            "shape describes only where the atoms are"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Lone pairs affect shape but are not counted in it."
         },
         {
-          "id": "c11-w16-q23",
-          "question": "ΔH of reversing a reaction:",
+          "question": "The number of electron pairs around nitrogen in NH₃ is:",
           "options": [
-            "Same value",
-            "Magnitude doubles",
-            "Sign reverses",
-            "Zero"
+            "3",
+            "4",
+            "5",
+            "2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Three bond pairs and one lone pair."
         },
         {
-          "id": "c11-w16-q24",
-          "question": "For 2H₂(g) + O₂(g) → 2H₂O(l), ΔH = ",
+          "question": "Which molecule has bond angles of exactly 90° and 180° only?",
           "options": [
-            "2 × ΔH°f(H₂O)",
-            "ΔH°f(H₂O)",
-            "Zero",
-            "Sum of bonds"
+            "SF₆",
+            "PCl₅",
+            "CH₄",
+            "BF₃"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Octahedral geometry."
         },
         {
-          "id": "c11-w16-q25",
-          "question": "Enthalpy depends on:",
+          "question": "In PCl₅, the axial and equatorial P–Cl bonds are:",
           "options": [
-            "None",
-            "Only T",
-            "Only amount",
-            "Amount, state, temperature"
+            "identical in every way",
+            "different, with axial bonds shorter",
+            "different, with axial bonds longer",
+            "not present at all"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Axial bonds suffer more repulsion."
         }
       ]
     },
