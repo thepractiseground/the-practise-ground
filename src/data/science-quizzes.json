@@ -81739,1025 +81739,1125 @@
     },
     {
       "week": 33,
-      "topic": "Electricity — Numerical Practice",
+      "topic": "Light – Spherical Lenses and Power",
       "questions": [
         {
-          "question": "Calculate current using Ohm's law: V = 12 V, R = 4 Ω. I =?",
+          "question": "A lens that is thicker in the middle than at the edges is a:",
           "options": [
-            "4 A",
-            "3 A",
-            "12 A",
-            "0.33 A"
+            "concave lens",
+            "plane lens",
+            "convex mirror",
+            "convex lens"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is a converging lens."
         },
         {
-          "question": "Two resistors 6 Ω and 3 Ω are in series. Total resistance is:",
+          "question": "A concave lens:",
           "options": [
-            "18 Ω",
-            "2 Ω",
-            "9 Ω",
-            "3 Ω"
+            "brings parallel rays to a real focus",
+            "spreads out parallel rays of light",
+            "reflects all the light back",
+            "has no effect on light at all"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is a diverging lens."
         },
         {
-          "question": "Two resistors 6 Ω and 3 Ω are in parallel. Total resistance is:",
+          "question": "The centre of a lens through which rays pass without bending is the:",
           "options": [
-            "2 Ω",
-            "9 Ω",
-            "18 Ω",
-            "3 Ω"
+            "principal focus",
+            "centre of curvature",
+            "aperture",
+            "optical centre"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is labelled O."
         },
         {
-          "question": "Calculate power: V = 10 V, I = 2 A. P =?",
+          "question": "A convex lens has:",
           "options": [
-            "5 W",
-            "20 W",
-            "12 W",
-            "20 J"
+            "only one focus on the near side",
+            "two principal foci, one on each side",
+            "no principal focus at all",
+            "a focus at its optical centre"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Light can pass through a lens from either side."
         },
         {
-          "question": "Electrical energy consumed: P = 100 W, time = 5 hours. Energy =?",
+          "question": "An object is placed beyond 2F₁ in front of a convex lens. The image is:",
           "options": [
-            "500 J",
-            "100 J",
-            "20 W",
-            "500 Wh or 1.8 MJ"
+            "real, inverted and diminished",
+            "virtual, upright and enlarged",
+            "real, upright and enlarged",
+            "virtual, inverted and diminished"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is how a camera forms an image."
         },
         {
-          "question": "Calculate heat produced using H = I²Rt: I = 2 A, R = 5 Ω, t = 10 s.",
+          "question": "An object is placed between F₁ and the optical centre of a convex lens. The image is:",
           "options": [
-            "200 J",
-            "100 J",
-            "400 J",
-            "50 J"
+            "real, inverted and diminished",
+            "real, inverted and enlarged",
+            "virtual, upright and enlarged",
+            "virtual, upright and diminished"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A magnifying glass works this way."
         },
         {
-          "question": "Monthly electricity bill: 5 units consumed, rate Rs 6/unit. Bill =?",
+          "question": "A concave lens always forms an image that is:",
           "options": [
-            "Rs 6",
-            "Rs 5",
-            "Rs 30",
-            "Rs 300"
+            "virtual, upright and diminished",
+            "real, inverted and enlarged",
+            "real, inverted and diminished",
+            "virtual, upright and enlarged"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The image is on the same side as the object."
         },
         {
-          "question": "Resistance formula: R = ρL/A. If L doubles, R becomes:",
+          "question": "The lens formula is:",
           "options": [
-            "4 times",
-            "Same",
-            "Half",
-            "2 times"
+            "1/v + 1/u = 1/f",
+            "v − u = f",
+            "v × u = f",
+            "1/v − 1/u = 1/f"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Note the minus sign, unlike the mirror formula."
         },
         {
-          "question": "Three resistors 2 Ω, 3 Ω, 6 Ω in parallel. Total R =?",
+          "question": "Magnification by a lens is given by:",
           "options": [
-            "11 Ω",
-            "1 Ω",
-            "0.5 Ω",
-            "3.67 Ω"
+            "m = h/h′ = −v/u",
+            "m = h′/h = v/u",
+            "m = u − v",
+            "m = u × v"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Note there is no minus sign, unlike for mirrors."
         },
         {
-          "question": "If resistivity ρ = 1.7 × 10⁻⁸ Ω·m, length L = 1 m, area A = 1 mm². R =?",
+          "question": "The focal length of a concave lens is taken as:",
           "options": [
-            "1.7 Ω",
-            "0.17 Ω",
-            "0.017 Ω",
-            "17 Ω"
+            "positive",
+            "zero",
+            "negative",
+            "infinite"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its focus is on the same side as the object."
         },
         {
-          "question": "Current through a conductor: I = V/R. If V = 20 V, R = 5 Ω. I =?",
+          "question": "An object is 20 cm from a convex lens of focal length 10 cm. The image distance is:",
           "options": [
-            "4 A",
-            "5 A",
-            "20 A",
-            "0.25 A"
+            "10 cm on the same side",
+            "20 cm on the other side",
+            "20 cm on the same side",
+            "6.7 cm on the other side"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1/v = 1/10 + 1/(−20) = 1/20, so v = +20 cm."
         },
         {
-          "question": "Power dissipated: P = V²/R. V = 15 V, R = 9 Ω. P =?",
+          "question": "For that object (u = −20 cm, v = +20 cm), the magnification is:",
           "options": [
-            "15 W",
-            "25 W",
-            "9 W",
-            "135 W"
+            "−1",
+            "+1",
+            "−2",
+            "+2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "m = v/u = 20/(−20) = −1."
         },
         {
-          "question": "Resistance of two 10 Ω resistors in series is:",
+          "question": "An object is 15 cm from a convex lens of focal length 10 cm. The image forms:",
           "options": [
-            "15 Ω",
-            "10 Ω",
-            "5 Ω",
-            "20 Ω"
+            "6 cm on the same side",
+            "30 cm on the same side",
+            "15 cm on the other side",
+            "30 cm on the other side"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1/v = 1/10 − 1/15 = 1/30, so v = +30 cm."
         },
         {
-          "question": "Heat generated in 5 seconds: H = I²Rt, I = 3 A, R = 10 Ω. H =?",
+          "question": "An object is 5 cm from a convex lens of focal length 10 cm. The image distance is:",
           "options": [
-            "300 J",
-            "150 J",
-            "450 J",
-            "900 J"
+            "+10 cm",
+            "+3.3 cm",
+            "−10 cm",
+            "−3.3 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1/v = 1/10 − 1/5 = −1/10: a virtual image on the object's side."
         },
         {
-          "question": "Unit of electrical energy is:",
+          "question": "An object is 10 cm from a concave lens of focal length 15 cm. The image distance is:",
           "options": [
-            "Ampere (A)",
-            "Watt (W)",
-            "Joule (J)",
-            "Kilowatt-hour (kWh)"
+            "−6 cm",
+            "+6 cm",
+            "−30 cm",
+            "+30 cm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1/v = −1/15 + 1/(−10) = −1/6, so v = −6 cm."
         },
         {
-          "question": "For a 60 W bulb used for 10 hours, energy consumed =?",
+          "question": "The power of a lens is defined as:",
           "options": [
-            "600 J",
-            "0.6 kWh",
-            "60 J",
-            "6 kWh"
+            "focal length in metres × 1",
+            "1 ÷ focal length in metres",
+            "focal length in centimetres",
+            "1 ÷ focal length in centimetres"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "P = 1/f."
         },
         {
-          "question": "Conductance G = 1/R. If R = 4 Ω, then G =?",
+          "question": "The SI unit of the power of a lens is the:",
           "options": [
-            "0.25 S",
-            "4 S",
-            "0.5 S",
-            "2 S"
+            "watt (W)",
+            "joule (J)",
+            "newton (N)",
+            "dioptre (D)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 D is the power of a lens with f = 1 m."
         },
         {
-          "question": "Temperature coefficient of resistance α. If ΔT = 50 K, ΔR/R₀ =?",
+          "question": "A convex lens has a focal length of 0.5 m. Its power is:",
           "options": [
-            "α × 50",
-            "50/α",
-            "α + 50",
-            "50 - α"
+            "−2 D",
+            "+0.5 D",
+            "+2 D",
+            "−0.5 D"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "P = 1/0.5 = +2 D."
         },
         {
-          "question": "Two 8 Ω resistors in parallel have equivalent resistance:",
+          "question": "A concave lens has a focal length of 25 cm. Its power is:",
           "options": [
-            "2 Ω",
-            "8 Ω",
-            "16 Ω",
-            "4 Ω"
+            "−4 D",
+            "+4 D",
+            "−0.25 D",
+            "+25 D"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "f = −0.25 m, so P = 1/(−0.25) = −4 D."
         },
         {
-          "question": "Calculate voltage: I = 5 A, R = 8 Ω. V =?",
+          "question": "An optician prescribes a lens of power +2.5 D. The lens is:",
           "options": [
-            "8 V",
-            "5 V",
-            "40 V",
-            "13 V"
+            "concave, with focal length 40 cm",
+            "convex, with focal length 40 cm",
+            "convex, with focal length 2.5 cm",
+            "concave, with focal length 25 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "f = 1/2.5 = 0.4 m."
         },
         {
-          "question": "Annual electricity consumption: 100 units, rate Rs 8/unit. Cost =?",
+          "question": "Two thin lenses of powers +2.0 D and −0.5 D are placed in contact. The total power is:",
           "options": [
-            "Rs 100",
-            "Rs 800",
-            "Rs 8",
-            "Rs 1000"
+            "+2.5 D",
+            "−1.5 D",
+            "−1.0 D",
+            "+1.5 D"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Powers in contact simply add."
         },
         {
-          "question": "Power factor cos φ = 0.8. Real power if apparent power is 100 VA =?",
+          "question": "A lens with a shorter focal length has:",
           "options": [
-            "20 W",
-            "100 W",
-            "125 W",
-            "80 W"
+            "a greater power",
+            "a smaller power",
+            "no power at all",
+            "the same power"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It bends light more strongly."
         },
         {
-          "question": "Joule's heat law: H = I²Rt. If I doubles, H becomes:",
+          "question": "Rays of light from a very distant object pass through a convex lens and form an image:",
           "options": [
-            "2 times",
-            "4 times",
-            "Same",
-            "Half"
+            "at 2F₂",
+            "at the optical centre",
+            "at the focus",
+            "at infinity"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The rays arrive parallel to each other."
         },
         {
-          "question": "Equivalent resistance of 4 Ω, 6 Ω in parallel =?",
+          "question": "A convex lens is used in:",
           "options": [
-            "2.4 Ω",
-            "10 Ω",
-            "24 Ω",
-            "5 Ω"
+            "a car's rear-view mirror",
+            "a periscope's plane mirror",
+            "a magnifying glass",
+            "a dentist's concave mirror"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A concave lens is used to correct short sight."
         },
         {
-          "question": "An appliance rated 2000 W, 240 V operates for 2 hours. Energy =?",
+          "question": "A ray passing through the optical centre of a lens:",
           "options": [
-            "8 kWh",
-            "2 kWh",
-            "4 kWh",
-            "1 kWh"
+            "goes straight through without bending",
+            "is bent towards the principal axis",
+            "is reflected back the way it came",
+            "passes through the principal focus"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This is one of the rules for drawing ray diagrams."
         }
       ]
     },
     {
       "week": 34,
-      "topic": "Magnetism — Applications",
+      "topic": "The Human Eye – Structure and Defects of Vision",
       "questions": [
         {
-          "question": "Electromagnetic induction is the process of:",
+          "question": "Light enters the eye through a thin, clear membrane called the:",
           "options": [
-            "Temporary magnetization",
-            "Creating magnetic field using current",
-            "Permanent magnetization",
-            "Generating electric current using changing magnetic field"
+            "retina",
+            "iris",
+            "optic nerve",
+            "cornea"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Most of the refraction in the eye happens at the cornea."
         },
         {
-          "question": "Faraday's law states: EMF induced ∝ rate of change of:",
+          "question": "The coloured part of the eye that controls the size of the pupil is the:",
           "options": [
-            "Current",
-            "Magnetic flux",
-            "Resistance",
-            "Voltage"
+            "cornea",
+            "iris",
+            "retina",
+            "lens"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is a ring of muscle."
         },
         {
-          "question": "Lenz's law explains the direction of:",
+          "question": "In dim light, the pupil:",
           "options": [
-            "Induced current",
-            "Magnetic flux",
-            "External field",
-            "Induced EMF"
+            "becomes smaller",
+            "stays the same size",
+            "becomes larger",
+            "closes completely"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This lets more light into the eye."
         },
         {
-          "question": "According to Lenz's law, induced current opposes:",
+          "question": "The light-sensitive layer at the back of the eye is the:",
           "options": [
-            "The conductor",
-            "The external field completely",
-            "The resistivity",
-            "The change in magnetic flux"
+            "cornea",
+            "retina",
+            "iris",
+            "pupil"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It contains cells called rods and cones."
         },
         {
-          "question": "A transformer converts:",
+          "question": "The image formed on the retina is:",
           "options": [
-            "AC to DC",
-            "DC to AC",
-            "Low voltage AC to high voltage AC (or vice versa)",
-            "One frequency to another"
+            "real and inverted",
+            "virtual and upright",
+            "real and upright",
+            "virtual and inverted"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The brain interprets it as upright."
         },
         {
-          "question": "In a transformer, the turns ratio Np/Ns =:",
+          "question": "Signals from the retina are carried to the brain by the:",
           "options": [
-            "Vs/Vp",
-            "Ip/Is",
-            "Vp/Vs",
-            "Vp × Vs"
+            "spinal cord",
+            "ciliary muscles",
+            "cornea",
+            "optic nerve"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The brain turns these signals into images."
         },
         {
-          "question": "An AC generator works on the principle of:",
+          "question": "The ability of the eye lens to change its focal length is called:",
           "options": [
-            "Electromagnetic induction",
-            "Self-induction",
-            "Permanent magnetism",
-            "Electrostatics"
+            "adaptation",
+            "dispersion",
+            "accommodation",
+            "refraction"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It lets us focus on near and far objects."
         },
         {
-          "question": "In an AC generator, EMF induced is maximum when the coil is:",
+          "question": "The focal length of the eye lens is changed by the:",
           "options": [
-            "At any angle",
-            "Parallel to magnetic field",
-            "At 45° to field",
-            "Perpendicular to magnetic field"
+            "ciliary muscles",
+            "iris muscles",
+            "optic nerve",
+            "eyelids"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "They make the lens thicker or thinner."
         },
         {
-          "question": "A DC motor uses:",
+          "question": "To look at a nearby object, the ciliary muscles contract and the lens becomes:",
           "options": [
-            "Slip rings",
-            "Commutator to reverse current direction periodically",
-            "Capacitor",
-            "Diode"
+            "thinner, with a longer focal length",
+            "thicker, with a shorter focal length",
+            "flat, with no focal length",
+            "opaque, letting no light pass"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A thicker lens bends light more strongly."
         },
         {
-          "question": "The rotating coil in a DC motor experiences:",
+          "question": "For a young adult with normal vision, the near point is about:",
           "options": [
-            "Vibratory motion",
-            "Linear motion",
-            "Torque due to force on current-carrying conductors in magnetic field",
-            "No motion"
+            "2.5 cm",
+            "1 m",
+            "infinity",
+            "25 cm"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is the closest distance for comfortable, clear vision."
         },
         {
-          "question": "In household wiring, the neutral wire is connected to:",
+          "question": "For a normal eye, the far point is:",
           "options": [
-            "The bulb only",
-            "Live wire",
-            "The switch",
-            "Earth/ground"
+            "at 25 cm",
+            "at 1 m",
+            "at infinity",
+            "at the retina"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "We can see distant stars clearly."
         },
         {
-          "question": "The earth pin in a three-pin plug is a safety feature that:",
+          "question": "A person with myopia (short-sightedness) can see clearly:",
           "options": [
-            "Prevents electric shock by providing path for fault current",
-            "Reduces voltage",
-            "Increases current",
-            "Stores charge"
+            "near objects but not distant ones",
+            "distant objects but not near ones",
+            "nothing at all, near or far",
+            "only things in colour"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Their far point is closer than infinity."
         },
         {
-          "question": "In a household circuit, devices are connected in:",
+          "question": "In a myopic eye, the image of a distant object forms:",
           "options": [
-            "Series",
-            "Parallel",
-            "Series-parallel mix",
-            "Random"
+            "behind the retina",
+            "in front of the retina",
+            "on the retina",
+            "on the cornea"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The eye lens bends light too strongly, or the eyeball is too long."
         },
         {
-          "question": "An MCB (Miniature Circuit Breaker) trips when:",
+          "question": "Myopia is corrected using a:",
           "options": [
-            "Voltage increases",
-            "Current exceeds safe limit",
-            "Resistance decreases",
-            "Temperature rises"
+            "convex lens",
+            "plane mirror",
+            "prism",
+            "concave lens"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It spreads rays out before they enter the eye."
         },
         {
-          "question": "Mutual induction is the basis for:",
+          "question": "A person with hypermetropia (long-sightedness) has difficulty seeing:",
           "options": [
-            "Motors",
-            "Generators",
-            "Transformers",
-            "Electromagnets"
+            "nearby objects clearly",
+            "distant objects clearly",
+            "any colours",
+            "in bright light"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Their near point is farther than 25 cm."
         },
         {
-          "question": "Self-induction opposes change in:",
+          "question": "In a hypermetropic eye, light from a nearby object focuses:",
           "options": [
-            "Current through the coil",
-            "Voltage across it",
-            "Magnetic field",
-            "Resistance"
+            "in front of the retina",
+            "on the cornea",
+            "behind the retina",
+            "inside the lens"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The eyeball may be too short."
         },
         {
-          "question": "The symbol used for AC in diagrams is:",
+          "question": "Hypermetropia is corrected using a:",
           "options": [
-            "⊕",
-            "−",
-            "|",
-            "~"
+            "concave lens",
+            "plane mirror",
+            "convex lens",
+            "concave mirror"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It adds converging power."
         },
         {
-          "question": "A step-down transformer has:",
+          "question": "Presbyopia, common in older people, is caused by:",
           "options": [
-            "Equal turns in both coils",
-            "Secondary coil with more turns",
-            "Secondary coil with fewer turns than primary",
-            "No secondary coil"
+            "weakening ciliary muscles and a less flexible lens",
+            "an eyeball that grew far too long in childhood",
+            "too much bright light entering through the pupil",
+            "damage to the optic nerve from very loud noise"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Accommodation becomes harder with age."
         },
         {
-          "question": "RMS value of AC is related to peak value by:",
+          "question": "People with both myopia and hypermetropia may wear:",
           "options": [
-            "V_rms = V_peak × √2",
-            "V_rms = V_peak/√2",
-            "V_rms = V_peak/2",
-            "V_rms = V_peak × 2"
+            "coloured lenses",
+            "plane glass",
+            "single convex lenses",
+            "bifocal lenses"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The upper part corrects distant vision and the lower part near vision."
         },
         {
-          "question": "In the equation ε = -dΦ/dt, the negative sign indicates:",
+          "question": "When the eye lens becomes cloudy, causing blurred vision, the condition is called:",
           "options": [
-            "Current direction",
-            "Faraday's law",
-            "Energy conservation",
-            "Lenz's law"
+            "myopia",
+            "cataract",
+            "presbyopia",
+            "astigmatism"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It can be treated by replacing the lens in an operation."
         },
         {
-          "question": "Eddy currents are induced currents that:",
+          "question": "Rod cells in the retina respond to:",
           "options": [
-            "Flow in circular paths in conductors",
-            "Only flow in coils",
-            "Flow in straight lines",
-            "Never dissipate energy"
+            "colour",
+            "sound",
+            "heat",
+            "dim light"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Cone cells respond to colour and bright light."
         },
         {
-          "question": "A solenoid acts as an electromagnet when:",
+          "question": "A myopic person's far point is 80 cm. The lens needed to correct this has a focal length of:",
           "options": [
-            "Current flows through it",
-            "It is placed in a magnetic field",
-            "It rotates",
-            "It is heated"
+            "+80 cm",
+            "−80 cm",
+            "−25 cm",
+            "+25 cm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The lens must form images of distant objects at 80 cm."
         },
         {
-          "question": "The frequency of household AC current in India is:",
+          "question": "The power of the lens needed for a far point of 80 cm is:",
           "options": [
-            "100 Hz",
-            "60 Hz",
-            "50 Hz",
-            "200 Hz"
+            "−1.25 D",
+            "+1.25 D",
+            "−0.8 D",
+            "+0.8 D"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "P = 1/(−0.8 m) = −1.25 D."
         },
         {
-          "question": "A fuse in a circuit acts as:",
+          "question": "Having two eyes rather than one gives us:",
           "options": [
-            "Resistance regulator",
-            "Voltage regulator",
-            "Current amplifier",
-            "Safety device that melts on overload"
+            "the ability to see clearly in total darkness",
+            "vision in only black and white, with no colour",
+            "a wider field of view and better depth judgement",
+            "no blind spot in either of the two eyes at all"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Each eye sees a slightly different picture."
         },
         {
-          "question": "The back EMF in a DC motor:",
+          "question": "Donated eyes are used to restore sight to people with:",
           "options": [
-            "Aids applied voltage",
-            "Opposes applied voltage and increases with speed",
-            "Remains constant",
-            "Depends on load"
+            "corneal blindness",
+            "colour blindness",
+            "night blindness",
+            "short sight"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "One donor's eyes can help up to four people."
         }
       ]
     },
     {
       "week": 35,
-      "topic": "Life Processes — Comprehensive Review",
+      "topic": "The Human Eye – Dispersion, Atmospheric Refraction and Scattering",
       "questions": [
         {
-          "question": "Nutrition is the process of:",
+          "question": "The angle between the incident ray and the emergent ray through a prism is the:",
           "options": [
-            "Obtaining and utilizing food for energy and growth",
-            "Breaking down food",
-            "Absorption only",
-            "Digestion only"
+            "angle of deviation",
+            "angle of incidence",
+            "angle of the prism",
+            "critical angle"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It shows how much the light has been bent."
         },
         {
-          "question": "Autotrophic organisms include:",
+          "question": "The splitting of white light into its colours is called:",
           "options": [
-            "All decomposers",
-            "Animals and fungi",
-            "Plants and some bacteria",
-            "Parasitic organisms"
+            "reflection",
+            "dispersion",
+            "diffusion",
+            "absorption"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A glass prism disperses white light."
         },
         {
-          "question": "The enzyme that breaks down starch in the mouth is:",
+          "question": "The band of colours produced by a prism is called a:",
           "options": [
-            "Salivary amylase",
-            "Pepsin",
-            "Lipase",
-            "Protease"
+            "shadow",
+            "lens",
+            "filter",
+            "spectrum"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Its colours are often remembered as VIBGYOR."
         },
         {
-          "question": "Photosynthesis occurs in which organelle?",
+          "question": "When white light passes through a prism, the colour that bends the most is:",
           "options": [
-            "Mitochondria",
-            "Chloroplast",
-            "Ribosome",
-            "Nucleus"
+            "red",
+            "yellow",
+            "violet",
+            "green"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Violet light slows down the most in glass."
         },
         {
-          "question": "The equation for photosynthesis is:",
+          "question": "The colour that bends the least through a prism is:",
           "options": [
-            "6O₂ + C₆H₁₂O₆ → 6CO₂ + 6H₂O",
-            "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
-            "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
-            "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light required)"
+            "red",
+            "violet",
+            "blue",
+            "indigo"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Red light has the longest wavelength of visible light."
         },
         {
-          "question": "Aerobic respiration produces approximately:",
+          "question": "Light splits into colours in a prism because:",
           "options": [
-            "10 ATP molecules",
-            "2 ATP molecules",
-            "100 ATP molecules",
-            "36-38 ATP molecules per glucose"
+            "the prism adds colour to the light",
+            "each colour bends by a different amount",
+            "each colour travels in a vacuum",
+            "white light is reflected inside"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The refractive index of glass is slightly different for each colour."
         },
         {
-          "question": "Anaerobic respiration in muscles during strenuous exercise produces:",
+          "question": "Isaac Newton showed that white light is made of colours by:",
           "options": [
-            "Ethanol",
-            "Lactic acid",
-            "Acetyl-CoA",
-            "Pyruvate"
+            "painting a glass prism with every colour in turn",
+            "shining a torch through a magnifying lens",
+            "mixing coloured paints together on a palette",
+            "recombining a spectrum with a second, inverted prism"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The second prism turned the spectrum back into white light."
         },
         {
-          "question": "Transportation in plants occurs through:",
+          "question": "A rainbow is formed by sunlight being:",
           "options": [
-            "Only phloem",
-            "Only xylem",
-            "Xylem and phloem",
-            "Root and leaf"
+            "refracted, dispersed and reflected in raindrops",
+            "absorbed completely by the clouds overhead",
+            "reflected by the surface of the sea or lakes",
+            "scattered by tiny dust particles in the air"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Each raindrop acts like a tiny prism."
         },
         {
-          "question": "Xylem transports:",
+          "question": "To see a rainbow, you should stand with:",
           "options": [
-            "Water and mineral ions (upward)",
-            "Sugars and amino acids",
-            "Both up and down",
-            "Only water"
+            "the Sun in front of you",
+            "the Sun directly overhead",
+            "the Sun behind you",
+            "no sunlight at all"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The rainbow forms opposite the Sun."
         },
         {
-          "question": "In animals, blood is circulated by:",
+          "question": "Atmospheric refraction happens because:",
           "options": [
-            "Heart",
-            "Lungs",
-            "Kidneys",
-            "Brain"
+            "air does not slow light down at all",
+            "the Sun moves around the Earth",
+            "air layers have different densities",
+            "clouds reflect all of the sunlight"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Warmer air is optically rarer than cooler air."
         },
         {
-          "question": "The blood vessel that carries oxygenated blood to the heart is:",
+          "question": "Planets do not usually twinkle because they:",
           "options": [
-            "Vena cava",
-            "Pulmonary artery",
-            "Aorta",
-            "Pulmonary vein"
+            "are close and look like extended sources",
+            "give out their own steady light",
+            "are much further away than stars",
+            "are never seen at night"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The variations from many points average out."
         },
         {
-          "question": "Excretion is different from defecation because:",
+          "question": "Because of atmospheric refraction, the Sun is visible:",
           "options": [
-            "Excretion is faster",
-            "They are the same",
-            "Excretion removes metabolic wastes; defecation removes undigested food",
-            "Defecation is more important"
+            "about 2 hours before it actually rises",
+            "only after it is fully above the horizon",
+            "only when the sky is completely clear",
+            "about 2 minutes before it actually rises"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is also visible about 2 minutes after it actually sets."
         },
         {
-          "question": "In plants, excess water is removed through:",
+          "question": "The scattering of light by particles in a colloid, making the path of a beam visible, is the:",
           "options": [
-            "Guttation",
-            "Transpiration",
-            "Root absorption",
-            "Photosynthesis"
+            "Doppler effect",
+            "Tyndall effect",
+            "greenhouse effect",
+            "photoelectric effect"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Sunbeams through a forest canopy show this."
         },
         {
-          "question": "The kidney filters blood to form:",
+          "question": "Very small particles in the atmosphere scatter:",
           "options": [
-            "Plasma proteins",
-            "Urine",
-            "Blood cells",
-            "Glomerular filtrate"
+            "red light more than blue light",
+            "all colours equally",
+            "no light at all",
+            "blue light more than red light"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Shorter wavelengths are scattered more strongly."
         },
         {
-          "question": "The functional unit of kidney is:",
+          "question": "The sky appears blue on a clear day because:",
           "options": [
-            "Glomerulus",
-            "Nephron",
-            "Bowman's capsule",
-            "Collecting duct"
+            "the oceans reflect blue light upwards",
+            "air molecules scatter blue light most",
+            "the Sun gives out only blue light",
+            "the air absorbs all the red light"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Scattered blue light reaches our eyes from all directions."
         },
         {
-          "question": "Stomata in plants are used for:",
+          "question": "At sunrise and sunset, the Sun appears red because:",
           "options": [
-            "Gas exchange and water loss",
-            "Nutrient absorption",
-            "Root growth",
-            "Seed dispersal"
+            "most blue light is scattered out along the long path",
+            "the Sun is much cooler in the morning and evening",
+            "red light is scattered most strongly by the air",
+            "the clouds near the horizon reflect red light only"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Light travels through more air when the Sun is low."
         },
         {
-          "question": "Hemoglobin in blood carries:",
+          "question": "To an astronaut high above the atmosphere, the sky appears:",
           "options": [
-            "Nitrogen",
-            "Carbon dioxide",
-            "Oxygen",
-            "Hydrogen"
+            "blue",
+            "red",
+            "dark",
+            "white"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "There is little air to scatter light."
         },
         {
-          "question": "Double circulation in humans refers to:",
+          "question": "Danger signals and stop lights are red because red light:",
           "options": [
-            "Right and left atrium",
-            "Pulmonary and systemic circulation",
-            "Arteries and veins",
-            "Capillaries and arteries"
+            "is scattered least and travels furthest in fog",
+            "is scattered most and looks brightest",
+            "cannot be seen in fog or smoke at all",
+            "is the only colour our eyes can detect"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It can be seen from a long way off."
         },
         {
-          "question": "Comparing plant and animal respiration, plants:",
+          "question": "Clouds appear white because their water droplets:",
           "options": [
-            "Respire only at night",
-            "Do not respire",
-            "Respire continuously but absorb CO₂ during photosynthesis",
-            "Produce O₂ during respiration"
+            "scatter only blue light strongly",
+            "absorb all colours of light",
+            "give out their own white light",
+            "scatter all colours about equally"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The droplets are much larger than air molecules."
         },
         {
-          "question": "Root nodules in legumes contain bacteria that fix:",
+          "question": "The order of colours in the visible spectrum, from red, is:",
           "options": [
-            "Nitrogen from air into usable compounds",
-            "Carbon dioxide",
-            "Oxygen",
-            "Phosphorus"
+            "violet, blue, green, red, yellow, orange, indigo",
+            "red, orange, yellow, green, blue, indigo, violet",
+            "red, green, blue, yellow, orange, indigo, violet",
+            "orange, red, yellow, blue, green, violet, indigo"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "VIBGYOR read backwards."
         },
         {
-          "question": "The pressure that moves water and minerals up in xylem is:",
+          "question": "A rainbow seen in the sky has red on the:",
           "options": [
-            "Gravity",
-            "Osmotic pressure alone",
-            "Atmospheric pressure",
-            "Root pressure and transpiration pull"
+            "inner edge",
+            "middle",
+            "outer edge",
+            "bottom only"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Violet is on the inner edge."
         },
         {
-          "question": "In the process of translocation, phloem moves:",
+          "question": "The faint shimmering of objects seen above a hot road or fire is caused by:",
           "options": [
-            "Only upward",
-            "Water from roots",
-            "Mineral ions downward",
-            "Manufactured sugars from source to sink"
+            "reflection from the road surface",
+            "refraction through air of varying temperature",
+            "dispersion into the colours of light",
+            "scattering by large raindrops"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The hot air keeps changing its refractive index."
         },
         {
-          "question": "Glomerular filtration produces filtrate that is similar to plasma except it lacks:",
+          "question": "A glass prism has:",
           "options": [
-            "Water",
-            "Large proteins and blood cells",
-            "Glucose",
-            "Urea"
+            "two triangular faces and three rectangular faces",
+            "four triangular faces and no others",
+            "two circular faces and one curved face",
+            "six square faces of equal size"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Light passes through two of the rectangular faces."
         },
         {
-          "question": "The graph showing relationship between photosynthesis and light intensity is:",
+          "question": "The Sun appears slightly flattened when near the horizon because of:",
           "options": [
-            "Always decreasing",
-            "Linear throughout",
-            "Initially rises, then plateaus",
-            "Constant"
+            "Tyndall scattering",
+            "lunar reflection",
+            "dispersion by clouds",
+            "atmospheric refraction"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Light from the lower edge is bent more."
         },
         {
-          "question": "Glucose is selectively reabsorbed in the kidneys in:",
+          "question": "Smoke from a chimney or dust in a dark room makes a sunbeam visible because the particles:",
           "options": [
-            "Proximal convoluted tubule",
-            "Loop of Henle",
-            "Distal convoluted tubule",
-            "Collecting duct"
+            "absorb all the light falling on them",
+            "give out their own bright light",
+            "scatter light towards our eyes",
+            "reflect light back to the source only"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This is another example of the Tyndall effect."
         }
       ]
     },
     {
       "week": 36,
-      "topic": "Genetics — Problem Solving",
+      "topic": "Electricity – Charge, Current and Potential Difference",
       "questions": [
         {
-          "question": "In a monohybrid cross Aa × Aa, what is the phenotypic ratio of offspring?",
+          "question": "The SI unit of electric charge is the:",
           "options": [
-            "1:1",
-            "3:1 (dominant:recessive)",
-            "1:2:1",
-            "9:3:3:1"
+            "coulomb (C)",
+            "ampere (A)",
+            "volt (V)",
+            "ohm (Ω)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is named after Charles-Augustin de Coulomb."
         },
         {
-          "question": "If two heterozygous tall plants (Tt) are crossed, how many homozygous tall offspring will be produced?",
+          "question": "The charge on one electron is about:",
           "options": [
-            "75%",
-            "50%",
-            "25% (1 out of 4)",
-            "100%"
+            "+1.6 × 10⁻¹⁹ C",
+            "−1 C",
+            "−1.6 × 10⁻¹⁹ C",
+            "−6 × 10¹⁸ C"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Electrons carry a tiny negative charge."
         },
         {
-          "question": "A person with blood type AB marries someone with blood type O. What are possible blood types of offspring?",
+          "question": "Electric current is the rate of flow of:",
           "options": [
-            "A and B",
-            "AB and O",
-            "A, B, and AB",
-            "O only"
+            "electric energy only",
+            "atoms in a wire",
+            "electric charge",
+            "heat along a wire"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "I = Q ÷ t."
         },
         {
-          "question": "In a dihybrid cross AaBb × AaBb, what is the phenotypic ratio?",
+          "question": "The SI unit of current is the:",
           "options": [
-            "3:1",
-            "9:3:3:1",
-            "1:1:1:1",
-            "12:3:1"
+            "ampere (A)",
+            "volt (V)",
+            "coulomb (C)",
+            "watt (W)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "1 A = 1 coulomb per second."
         },
         {
-          "question": "In a monohybrid cross, if phenotypic ratio is 1:1, the parents must be:",
+          "question": "A charge of 10 C flows past a point in 5 s. The current is:",
           "options": [
-            "aa × aa",
-            "Aa × Aa",
-            "AA × aa",
-            "Aa × aa (heterozygous × homozygous recessive)"
+            "50 A",
+            "0.5 A",
+            "15 A",
+            "2 A"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "I = 10 ÷ 5 = 2 A."
         },
         {
-          "question": "If both parents are carriers of a recessive disease (Aa), probability of affected child is:",
+          "question": "A current of 0.5 A flows for 10 minutes. The charge that flows is:",
           "options": [
-            "100%",
-            "50%",
-            "75%",
-            "25% (1/4)"
+            "5 C",
+            "300 C",
+            "50 C",
+            "3,000 C"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Q = I × t = 0.5 × 600 s."
         },
         {
-          "question": "In humans, male hemophilia is X-linked recessive. If an affected male (XᵃY) marries a normal woman (XᴬXᴬ), their daughters will be:",
+          "question": "One milliampere (mA) is equal to:",
           "options": [
-            "All affected (XᵃXᵃ)",
-            "All carriers (XᴬXᵃ)",
-            "All normal (XᴬXᴬ)",
-            "50% affected"
+            "0.1 A",
+            "1,000 A",
+            "0.000001 A",
+            "0.001 A"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Milli means one-thousandth."
         },
         {
-          "question": "In sex-linked inheritance, color blindness (Xᵇ) is recessive. What is probability of color-blind female?",
+          "question": "Current is measured with an:",
           "options": [
-            "XᵇXᵇ from Xᴮ Xᵇ mother and Xᵇ Y father = 50%",
-            "25%",
-            "Cannot occur",
-            "75%"
+            "ammeter connected in parallel",
+            "ammeter connected in series",
+            "voltmeter connected in series",
+            "ohmmeter connected in parallel"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "All the current must pass through the ammeter."
         },
         {
-          "question": "For a gene with alleles A and a, if frequency of A = 0.6, frequency of a =?",
+          "question": "By convention, electric current is taken to flow:",
           "options": [
-            "0.36",
-            "0.6",
-            "0.4",
-            "0.24"
+            "from positive to negative",
+            "from negative to positive",
+            "in both directions at once",
+            "only inside the battery"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Electrons actually move the opposite way."
         },
         {
-          "question": "In Hardy-Weinberg equation p² + 2pq + q² = 1, what does 2pq represent?",
+          "question": "In a metal wire, current is carried by:",
           "options": [
-            "Frequency of heterozygotes",
-            "Frequency of dominant homozygotes",
-            "Frequency of recessive homozygotes",
-            "Allele frequency"
+            "protons",
+            "neutrons",
+            "free electrons",
+            "whole atoms"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Metals have electrons that are free to move."
         },
         {
-          "question": "A Punnett square for Aa × Aa shows:",
+          "question": "Potential difference between two points is the:",
           "options": [
-            "3 A_ : 1 aa",
-            "1 AA : 2 Aa : 1 aa",
-            "1 AA : 1 aa",
-            "All Aa"
+            "work done per unit charge moved between them",
+            "charge that flows per second between them",
+            "resistance of the wire between them",
+            "power used per second between them"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "V = W ÷ Q."
         },
         {
-          "question": "If a test cross (Aa × aa) produces 100 offspring, expected ratio is:",
+          "question": "The SI unit of potential difference is the:",
           "options": [
-            "100 Aa",
-            "75 A_ : 25 aa",
-            "50 Aa : 50 aa",
-            "All aa"
+            "ampere (A)",
+            "ohm (Ω)",
+            "joule (J)",
+            "volt (V)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "1 V = 1 joule per coulomb."
         },
         {
-          "question": "In a cross AaBb × aabb, number of phenotypic classes expected is:",
+          "question": "Moving 2 C of charge through a potential difference of 12 V needs:",
           "options": [
-            "16",
-            "9",
-            "2",
-            "4"
+            "6 J of work",
+            "24 J of work",
+            "14 J of work",
+            "0.17 J of work"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "W = V × Q = 12 × 2."
         },
         {
-          "question": "If a man with genotype AaBb has children, maximum number of different gamete types he can produce is:",
+          "question": "If 30 J of work is done moving 5 C of charge, the potential difference is:",
           "options": [
-            "2",
-            "4",
-            "8",
-            "16"
+            "150 V",
+            "35 V",
+            "6 V",
+            "0.17 V"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "V = 30 ÷ 5."
         },
         {
-          "question": "Two parents with blood type AB and B can have child with blood type:",
+          "question": "Potential difference is measured with a:",
           "options": [
-            "AB or B only",
-            "A, B, AB, or O",
-            "A, B, or AB (not O)",
-            "B only"
+            "voltmeter connected in series",
+            "voltmeter connected in parallel",
+            "ammeter connected in parallel",
+            "galvanometer in series only"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is connected across the component."
         },
         {
-          "question": "In a dihybrid cross, if both parents are AaBb, probability of aabb offspring is:",
+          "question": "A cell keeps charge flowing in a circuit by:",
           "options": [
-            "1/16 (6.25%)",
-            "1/4",
-            "1/8",
-            "1/2"
+            "maintaining a potential difference",
+            "creating brand-new electrons",
+            "storing a fixed amount of current",
+            "removing all resistance from wires"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Chemical reactions in the cell provide the energy."
         },
         {
-          "question": "An X-linked dominant trait (Xᴰ) in a heterozygous female (XᴰXᵈ) crossed with normal male (XᵈY) will produce:",
+          "question": "In a circuit diagram, a long line next to a short line represents a:",
           "options": [
-            "75% affected daughters",
-            "All affected offspring",
-            "No affected offspring",
-            "50% affected daughters, 50% affected sons"
+            "resistor",
+            "switch",
+            "bulb",
+            "cell"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The long line is the positive terminal."
         },
         {
-          "question": "Crossing over increases genetic variation by:",
+          "question": "A closed path through which current can flow is called a:",
           "options": [
-            "Duplicating chromosomes",
-            "Creating new combinations of alleles",
-            "Mutating genes",
-            "Segregating chromosomes"
+            "fuse",
+            "switch",
+            "circuit",
+            "magnet"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "If there is a break, no current flows."
         },
         {
-          "question": "If both parents are TtPp (heterozygous for two traits), probability of one specific phenotype like TTPP is:",
+          "question": "An ideal ammeter should have:",
           "options": [
-            "1/2",
-            "1/4",
-            "1/8",
-            "1/16"
+            "very low resistance",
+            "very high resistance",
+            "infinite charge",
+            "no current through it"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It must not reduce the current it measures."
         },
         {
-          "question": "In incomplete dominance, red flowers (RR) × white flowers (WW) produce:",
+          "question": "An ideal voltmeter should have:",
           "options": [
-            "White flowers only",
-            "Red flowers only",
-            "Pink flowers (RW)",
-            "Red and white flowers"
+            "very low resistance",
+            "very high resistance",
+            "no terminals at all",
+            "a large current through it"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It should draw almost no current."
         },
         {
-          "question": "Codominance example: Blood type AB person has:",
+          "question": "The number of electrons that make up a charge of 1 C is about:",
           "options": [
-            "Both I^A and I^B alleles expressed equally",
-            "Only I^A expressed",
-            "Only I^B expressed",
-            "Neither expressed"
+            "6 × 10⁸",
+            "1.6 × 10¹⁹",
+            "1",
+            "6 × 10¹⁸"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 ÷ (1.6 × 10⁻¹⁹) ≈ 6.25 × 10¹⁸."
         },
         {
-          "question": "A person is heterozygous for sickle cell (AS). Their phenotype is:",
+          "question": "A current of 2 A flows through a bulb for 1 minute. The charge passing is:",
           "options": [
-            "Severe anemia",
-            "Full sickle cell disease",
-            "Completely normal",
-            "Sickle cell trait (generally healthy with resistance to malaria)"
+            "2 C",
+            "30 C",
+            "120 C",
+            "60 C"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Q = 2 × 60 s."
         },
         {
-          "question": "If allele frequency of recessive trait is 0.2, frequency of dominant phenotype is:",
+          "question": "Water flowing in pipes is a useful model of a circuit. In this model, the pump is like the:",
           "options": [
-            "0.96",
-            "0.04",
-            "0.64",
-            "0.36"
+            "cell",
+            "wire",
+            "ammeter",
+            "lamp"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It provides the 'push' that keeps the flow going."
         },
         {
-          "question": "In testcross of AaBbCc × aabbcc, total number of possible offspring phenotypes is:",
+          "question": "A switch in a circuit is used to:",
           "options": [
-            "27",
-            "64",
-            "8",
-            "3"
+            "increase the voltage",
+            "make or break the circuit",
+            "store charge",
+            "measure current"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "When open, it stops the current."
         },
         {
-          "question": "A heterozygous black cow (B) is crossed with homozygous recessive brown cow (b). Ratio of phenotypes is:",
+          "question": "Electric charge is conserved, which means it:",
           "options": [
-            "3:1",
-            "1:1 (black:brown)",
-            "All black",
-            "All brown"
+            "is used up inside a bulb",
+            "is made by the battery itself",
+            "disappears in long wires",
+            "cannot be created or destroyed"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The same current flows into and out of a bulb."
         }
       ]
     },
