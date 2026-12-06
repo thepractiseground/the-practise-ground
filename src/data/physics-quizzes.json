@@ -25856,1025 +25856,1125 @@
     },
     {
       "week": 41,
-      "topic": "Revision - Ray Optics",
+      "topic": "Revision – Electrostatic Potential and Capacitance",
       "questions": [
         {
-          "question": "A concave mirror has a focal length of 10 cm. An object is placed 20 cm in front of it. The image is at:",
+          "question": "The potential 0.3 m from a point charge of 2 nC is:",
           "options": [
-            "v = −20 cm (real)",
-            "v = +20 cm",
-            "v = −10 cm",
-            "v = −6.7 cm"
+            "60 V",
+            "6 V",
+            "600 V",
+            "200 V"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "V = 9 × 10⁹ × 2 × 10⁻⁹ ÷ 0.3."
         },
         {
-          "question": "A convex mirror has f = +20 cm. An object is at u = −20 cm. The image is at:",
+          "question": "At the midpoint between charges +q and −q, the electric potential is:",
           "options": [
-            "v = +20 cm",
-            "v = −10 cm",
-            "v = +40 cm",
-            "v = +10 cm"
+            "2kq/r",
+            "kq/r",
+            "−2kq/r",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The two contributions cancel."
         },
         {
-          "question": "A convex mirror forms an image at v = +10 cm of an object at u = −20 cm. The magnification is:",
+          "question": "Moving a 3 μC charge through a potential difference of 50 V needs work of:",
           "options": [
-            "−0.5",
-            "+2",
-            "−2",
-            "+0.5"
+            "1.5 × 10⁻⁶ J",
+            "1.5 × 10⁻⁴ J",
+            "6 × 10⁻⁸ J",
+            "150 J"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "W = qV."
         },
         {
-          "question": "The speed of light in a medium of refractive index 1.25 is:",
+          "question": "Two plates 4 mm apart have a potential difference of 200 V. The field between them is:",
           "options": [
-            "2.4 × 10⁸ m/s",
-            "3.75 × 10⁸ m/s",
-            "1.25 × 10⁸ m/s",
-            "3 × 10⁸ m/s"
+            "800 V m⁻¹",
+            "5 × 10² V m⁻¹",
+            "5 × 10⁴ V m⁻¹",
+            "8 × 10⁵ V m⁻¹"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "E = V/d."
         },
         {
-          "question": "For glass of refractive index 1.5, the critical angle is about:",
+          "question": "Electric field points in the direction in which potential:",
           "options": [
-            "41.8°",
-            "30°",
-            "48.6°",
-            "60°"
+            "increases most steeply",
+            "decreases most steeply",
+            "stays constant",
+            "is exactly zero"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "E = −dV/dr."
         },
         {
-          "question": "A coin lies under a glass slab 6 cm thick (n = 1.5). Seen from above, it appears raised by:",
+          "question": "The potential energy of charges +1 μC and −2 μC placed 0.1 m apart is:",
           "options": [
-            "4 cm",
-            "3 cm",
-            "2 cm",
-            "1.5 cm"
+            "−0.18 J",
+            "+0.18 J",
+            "−1.8 J",
+            "−0.018 J"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "U = 9 × 10⁹ × (1 × 10⁻⁶)(−2 × 10⁻⁶) ÷ 0.1."
         },
         {
-          "question": "A convex lens of focal length 20 cm forms an image of an object 60 cm away. The image distance is:",
+          "question": "A negative potential energy for a pair of charges means they:",
           "options": [
-            "30 cm",
-            "15 cm",
-            "40 cm",
-            "60 cm"
+            "repel each other",
+            "are infinitely apart",
+            "carry the same sign",
+            "attract each other"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Work must be done to separate them."
         },
         {
-          "question": "A convex lens forms an image 30 cm behind it of an object 60 cm in front. The magnification is:",
+          "question": "An electron accelerated from rest through 500 V gains a kinetic energy of:",
           "options": [
-            "+0.5",
-            "−0.5",
-            "−2",
-            "+2"
+            "500 J",
+            "0.5 eV",
+            "500 eV",
+            "8 × 10⁻²² J"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "K = eV."
         },
         {
-          "question": "A concave lens of focal length 10 cm has an object 10 cm in front of it. The image is:",
+          "question": "A dipole in a uniform field has its lowest potential energy when it is:",
           "options": [
-            "At infinity",
-            "10 cm behind the lens",
-            "20 cm in front of the lens",
-            "5 cm in front of the lens (virtual)"
+            "aligned with the field",
+            "opposite to the field",
+            "at right angles to it",
+            "at 45° to the field"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "U = −pE cos θ is smallest at θ = 0."
         },
         {
-          "question": "Lenses of power +5 D and −2 D are placed in contact. The focal length of the combination is about:",
+          "question": "The electrostatic potential throughout the volume of a charged conductor is:",
           "options": [
-            "14.3 cm",
-            "30 cm",
-            "33.3 cm",
-            "3 cm"
+            "zero everywhere",
+            "the same everywhere",
+            "greatest at the centre",
+            "greatest at sharp points"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The field inside is zero."
         },
         {
-          "question": "A prism with A = 60° is made of glass with n = √2. Its angle of minimum deviation is:",
+          "question": "A sensitive instrument inside a closed metal box is protected from external fields by:",
           "options": [
-            "30°",
-            "45°",
-            "60°",
-            "15°"
+            "dielectric polarisation",
+            "magnetic induction",
+            "thermal insulation",
+            "electrostatic shielding"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The field inside a conducting cavity is zero."
         },
         {
-          "question": "A compound microscope has f_o = 1 cm, f_e = 5 cm and tube length 20 cm. Its magnifying power (D = 25 cm) is about:",
+          "question": "Charge on an isolated conductor tends to collect most densely at:",
           "options": [
-            "25",
-            "20",
-            "100",
-            "500"
+            "flat surfaces",
+            "the centre",
+            "sharp points",
+            "the inside surface"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Surface charge density is greatest where curvature is greatest."
         },
         {
-          "question": "A telescope has f_o = 150 cm and f_e = 5 cm. Its length in normal adjustment is:",
+          "question": "The capacitance of a capacitor is defined as:",
           "options": [
-            "145 cm",
-            "155 cm",
-            "30 cm",
-            "750 cm"
+            "C = Q/V",
+            "C = V/Q",
+            "C = QV",
+            "C = Q²/V"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Its SI unit is the farad."
         },
         {
-          "question": "A telescope has f_o = 150 cm and f_e = 5 cm. Its magnifying power in normal adjustment is:",
+          "question": "A parallel-plate capacitor has plates of area 0.02 m² separated by 1 mm in air. Its capacitance is about:",
           "options": [
-            "155",
-            "145",
-            "30",
-            "750"
+            "17.7 pF",
+            "177 pF",
+            "1.77 nF",
+            "17.7 μF"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "C = 8.85 × 10⁻¹² × 0.02 ÷ 10⁻³."
         },
         {
-          "question": "In the Cartesian sign convention, the focal length of a concave mirror is:",
+          "question": "The plate separation of a parallel-plate capacitor is halved. Its capacitance:",
           "options": [
-            "Positive",
-            "Zero",
-            "Infinite",
-            "Negative"
+            "halves",
+            "stays the same",
+            "becomes four times",
+            "doubles"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "C = ε₀A/d."
         },
         {
-          "question": "A concave mirror forms a virtual image when the object is:",
+          "question": "A dielectric of constant K fills a capacitor completely. Its capacitance becomes:",
           "options": [
-            "Beyond the centre of curvature",
-            "Between the focus and the pole",
-            "At the centre of curvature",
-            "At infinity"
+            "K times larger",
+            "K times smaller",
+            "unchanged",
+            "K² times larger"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The field inside is reduced by the polarised dielectric."
         },
         {
-          "question": "Light passing through a parallel-sided glass slab emerges:",
+          "question": "Capacitors of 6 μF and 3 μF are connected in series. The combined capacitance is:",
           "options": [
-            "Along the normal",
-            "At the critical angle",
-            "Bent through 90°",
-            "Parallel to the incident ray but shifted sideways"
+            "9 μF",
+            "4.5 μF",
+            "2 μF",
+            "18 μF"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "1/C = 1/6 + 1/3."
         },
         {
-          "question": "Diamond has a refractive index of about 2.42. The speed of light in diamond is about:",
+          "question": "Capacitors of 6 μF and 3 μF are connected in parallel. The combined capacitance is:",
           "options": [
-            "1.24 × 10⁸ m/s",
-            "2.42 × 10⁸ m/s",
-            "7.26 × 10⁸ m/s",
-            "3 × 10⁸ m/s"
+            "2 μF",
+            "4.5 μF",
+            "9 μF",
+            "18 μF"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "C = C₁ + C₂."
         },
         {
-          "question": "A plano-convex lens has R = 30 cm on its curved face and n = 1.5. Its focal length is:",
+          "question": "A 10 μF capacitor is charged to 100 V. The energy stored is:",
           "options": [
-            "30 cm",
-            "60 cm",
-            "15 cm",
-            "45 cm"
+            "0.05 J",
+            "0.5 J",
+            "5 J",
+            "0.001 J"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "U = ½CV²."
         },
         {
-          "question": "A plane mirror is moved 5 cm away from a fixed object. The image moves by:",
+          "question": "The energy density of an electric field in vacuum is:",
           "options": [
-            "5 cm",
-            "2.5 cm",
-            "20 cm",
-            "10 cm"
+            "ε₀E²",
+            "½ε₀E",
+            "2ε₀E²",
+            "½ε₀E²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Energy per unit volume."
         },
         {
-          "question": "Two plane mirrors are inclined at 60°. The number of images of an object placed between them is:",
+          "question": "A charged capacitor is disconnected from its battery and a dielectric slab is inserted. Its potential difference:",
           "options": [
-            "6",
-            "3",
-            "5",
-            "4"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Q is fixed and C rises, so V = Q/C falls."
         },
         {
-          "question": "The dispersive power of a material is:",
+          "question": "A capacitor stays connected to its battery while a dielectric is inserted. Its charge:",
           "options": [
-            "ω = n_v − n_r",
-            "ω = (n_y − 1)/(n_v − n_r)",
-            "ω = (n_v − n_r)/(n_y − 1)",
-            "ω = n_v/n_r"
+            "decreases",
+            "stays the same",
+            "becomes zero",
+            "increases"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "V is fixed and C rises, so Q = CV rises."
         },
         {
-          "question": "Stars twinkle because of:",
+          "question": "A charged capacitor is joined to an identical uncharged one. The total stored energy:",
           "options": [
-            "Atmospheric refraction",
-            "Total internal reflection",
-            "Polarisation",
-            "Diffraction by clouds"
+            "doubles",
+            "halves",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The charge shares equally; some energy is lost as heat and radiation."
         },
         {
-          "question": "The Sun is seen about 2 minutes before it actually rises because of:",
+          "question": "When a dielectric is placed in an electric field, its molecules become:",
           "options": [
-            "Scattering of light",
-            "Atmospheric refraction",
-            "Dispersion",
-            "Reflection from the ocean"
+            "polarised",
+            "ionised",
+            "magnetised",
+            "superconducting"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Induced dipoles line up with the field."
         },
         {
-          "question": "The ability of the eye lens to change its focal length is called:",
+          "question": "The dielectric constant of a material is the ratio:",
           "options": [
-            "Dispersion",
-            "Accommodation",
-            "Polarisation",
-            "Persistence of vision"
+            "C in vacuum ÷ C with dielectric",
+            "charge ÷ potential",
+            "C with dielectric ÷ C in vacuum",
+            "field in it ÷ field in vacuum"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It equals the relative permittivity ε_r."
         }
       ]
     },
     {
       "week": 42,
-      "topic": "Revision - Wave Optics",
+      "topic": "Revision – Current Electricity",
       "questions": [
         {
-          "question": "In Young's experiment, λ = 500 nm, D = 2 m and d = 0.5 mm. The fringe width is:",
+          "question": "Current in a metal wire in terms of drift velocity is:",
           "options": [
-            "2 mm",
-            "0.2 mm",
-            "20 mm",
-            "5 mm"
+            "I = nev_d/A",
+            "I = Aev_d/n",
+            "I = nAev_d",
+            "I = n²Aev_d"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "n is the number of free electrons per unit volume."
         },
         {
-          "question": "In Young's experiment, the wavelength is changed from 500 nm to 600 nm. The fringe width:",
+          "question": "The typical drift speed of electrons in a copper wire carrying a few amperes is of the order of:",
           "options": [
-            "Decreases by a factor of 1.2",
-            "Increases by a factor of 1.2",
-            "Stays the same",
-            "Doubles"
+            "10⁻⁴ m s⁻¹",
+            "10⁴ m s⁻¹",
+            "3 × 10⁸ m s⁻¹",
+            "10² m s⁻¹"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is very slow compared with the thermal speed."
         },
         {
-          "question": "In Young's experiment, the first dark fringe is at a distance from the centre of:",
+          "question": "A lamp lights almost at once when switched on, despite the slow drift speed, because:",
           "options": [
-            "λD/d",
-            "2λD/d",
-            "λd/2D",
-            "λD/2d"
+            "electrons move at light speed",
+            "the field is set up almost at once",
+            "the wire stores spare charge",
+            "the lamp has no resistance"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Electrons all along the wire start drifting together."
         },
         {
-          "question": "Two coherent waves of intensity I₀ each meet with a path difference of λ/3. The resultant intensity is:",
+          "question": "Mobility is defined as:",
           "options": [
-            "2I₀",
-            "3I₀",
-            "4I₀",
-            "I₀"
+            "current per unit area",
+            "charge per unit time",
+            "resistance per unit length",
+            "drift velocity per unit field"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "μ = v_d/E."
         },
         {
-          "question": "A single slit of width 0.1 mm is lit by 600 nm light; the screen is 1 m away. The width of the central maximum is:",
+          "question": "Mobility, expressed in SI base and derived units, is measured in:",
           "options": [
-            "6 mm",
-            "12 mm",
-            "1.2 mm",
-            "24 mm"
+            "m V⁻¹ s⁻¹",
+            "V m⁻² s",
+            "m² V⁻¹ s⁻¹",
+            "A m⁻²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(m s⁻¹) ÷ (V m⁻¹)."
         },
         {
-          "question": "For a single slit of width a, the first minimum occurs at an angle θ where:",
+          "question": "The resistivity of a metal in terms of its electrons' relaxation time τ is:",
           "options": [
-            "sin θ = a/λ",
-            "sin θ = λ/a",
-            "sin θ = 2λ/a",
-            "sin θ = λ/2a"
+            "ρ = m/(ne²τ)",
+            "ρ = ne²τ/m",
+            "ρ = mτ/(ne²)",
+            "ρ = m/(neτ)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A longer relaxation time means lower resistivity."
         },
         {
-          "question": "If the width of a single slit is doubled, the angular width of the central maximum:",
+          "question": "A wire is stretched uniformly to twice its length. Its resistance becomes:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Stays the same",
-            "Becomes four times"
+            "twice as large",
+            "four times as large",
+            "half as large",
+            "exactly the same as before"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "L doubles and A halves."
         },
         {
-          "question": "Plane-polarised light of intensity I passes through a polaroid whose axis is at 45° to its plane. The transmitted intensity is:",
+          "question": "Two wires of the same material have equal length, but one has twice the diameter. Its resistance is:",
           "options": [
-            "I",
-            "I/4",
-            "I/2",
-            "Zero"
+            "half of the other's",
+            "twice the other's",
+            "the same as the other's",
+            "a quarter of the other's"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Area rises by four."
         },
         {
-          "question": "The Brewster angle for glass of refractive index 1.5 is about:",
+          "question": "The resistivity of a metal changes with temperature as:",
           "options": [
-            "33.7°",
-            "45°",
-            "56.3°",
-            "60°"
+            "ρ = ρ₀[1 + α(T − T₀)]",
+            "ρ = ρ₀[1 − α(T − T₀)]",
+            "ρ = ρ₀α(T − T₀)",
+            "ρ = ρ₀/[1 + α(T − T₀)]"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "α is the temperature coefficient of resistivity."
         },
         {
-          "question": "In single-slit diffraction, compared with the central maximum, the secondary maxima are:",
+          "question": "Nichrome is used for heating elements partly because it has:",
           "options": [
-            "Much less intense",
-            "Equally intense",
-            "More intense",
-            "Absent"
+            "low melting point",
+            "very low resistivity",
+            "high resistivity",
+            "high magnetism"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It also has a low temperature coefficient."
         },
         {
-          "question": "Laser light is especially suitable for interference experiments because it is:",
+          "question": "A 60 W lamp is designed for 240 V. Its resistance when lit is:",
           "options": [
-            "Very dim",
-            "White light",
-            "Unpolarised and incoherent",
-            "Highly coherent and monochromatic"
+            "4 Ω",
+            "240 Ω",
+            "960 Ω",
+            "14,400 Ω"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "R = V²/P."
         },
         {
-          "question": "The phase difference between any two points on the same wavefront is:",
+          "question": "The current through that lamp is:",
           "options": [
-            "π",
-            "π/2",
-            "Zero",
-            "2π"
+            "0.25 A",
+            "4 A",
+            "0.5 A",
+            "2.5 A"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "I = P/V."
         },
         {
-          "question": "The Fresnel distance for an aperture of size a and wavelength λ is:",
+          "question": "A 1 kW heater runs for 3 hours. The energy used is:",
           "options": [
-            "λ/a²",
-            "a/λ",
-            "a²/λ",
-            "λ²/a"
+            "0.33 kWh",
+            "3,000 kWh",
+            "1 kWh",
+            "3 kWh"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Energy = power × time."
         },
         {
-          "question": "The angular limit of resolution of a telescope of aperture D is about:",
+          "question": "A cell of emf 12 V and internal resistance 0.5 Ω drives current through a 5.5 Ω resistor. The current is:",
           "options": [
-            "D/1.22λ",
-            "1.22D/λ",
-            "λD",
-            "1.22λ/D"
+            "2.2 A",
+            "2 A",
+            "24 A",
+            "1.8 A"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "I = ε/(R + r)."
         },
         {
-          "question": "Light reflected from the surface of a denser medium undergoes a phase change of:",
+          "question": "In that circuit, the terminal potential difference is:",
           "options": [
-            "π",
-            "π/2",
-            "2π",
-            "Zero"
+            "12 V",
+            "1 V",
+            "10.5 V",
+            "11 V"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "V = ε − Ir."
         },
         {
-          "question": "Two coherent waves meet with a path difference of 3λ. At that point there is:",
+          "question": "The terminal potential difference of a cell equals its emf when:",
           "options": [
-            "A bright fringe",
-            "A dark fringe",
-            "No light at all from either wave",
-            "A fringe of half intensity"
+            "a large current flows",
+            "no current flows",
+            "it is short-circuited",
+            "it is being recharged"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "There is then no drop across the internal resistance."
         },
         {
-          "question": "Two coherent waves meet with a path difference of 2.5λ. At that point there is:",
+          "question": "Three identical cells, each of emf 1.5 V and internal resistance 0.2 Ω, are in series. The total internal resistance is:",
           "options": [
-            "A bright fringe",
-            "A dark fringe",
-            "Maximum intensity",
-            "Double intensity"
+            "0.6 Ω",
+            "0.2 Ω",
+            "0.067 Ω",
+            "4.5 Ω"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Internal resistances add in series."
         },
         {
-          "question": "If one slit in Young's experiment is covered:",
+          "question": "Two identical cells of emf ε are connected in parallel. The combined emf is:",
           "options": [
-            "The fringes become sharper",
-            "The fringe width doubles",
-            "The interference fringes disappear",
-            "The central fringe becomes dark"
+            "2ε",
+            "ε/2",
+            "ε",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Their internal resistance is halved."
         },
         {
-          "question": "The Brewster angle for light reflected from water (n = 1.33) is about:",
+          "question": "Kirchhoff's junction rule is a statement of conservation of:",
           "options": [
-            "37°",
-            "45°",
-            "60°",
-            "53°"
+            "charge",
+            "energy",
+            "momentum",
+            "mass"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Current into a junction equals current out."
         },
         {
-          "question": "Plane-polarised light of intensity I₀ passes through an analyser at 30° to its plane. The transmitted intensity is:",
+          "question": "Kirchhoff's loop rule is a statement of conservation of:",
           "options": [
-            "3I₀/4",
-            "I₀/4",
-            "I₀/2",
-            "√3 I₀/2"
+            "charge",
+            "momentum",
+            "mass",
+            "energy"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The sum of potential changes round a loop is zero."
         },
         {
-          "question": "Light can be polarised but sound in air cannot. This shows that light is:",
+          "question": "Currents of 3 A and 2 A flow into a junction, and one wire carries 4 A out. The current in the remaining wire is:",
           "options": [
-            "Longitudinal",
-            "Transverse",
-            "Slower than sound",
-            "A stream of charged particles"
+            "1 A in",
+            "1 A out",
+            "9 A out",
+            "5 A in"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "In = out: 5 = 4 + I."
         },
         {
-          "question": "In Huygens' construction, the new wavefront is:",
+          "question": "A Wheatstone bridge has P = 10 Ω, Q = 20 Ω and R = 15 Ω. For balance, S must be:",
           "options": [
-            "The backward envelope of the wavelets",
-            "The forward envelope of the secondary wavelets",
-            "A single wavelet",
-            "A straight line in every case"
+            "7.5 Ω",
+            "45 Ω",
+            "30 Ω",
+            "20 Ω"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "P/Q = R/S."
         },
         {
-          "question": "The fringe width in Young's double-slit experiment does NOT depend on the:",
+          "question": "At balance in a Wheatstone bridge, the galvanometer current is:",
           "options": [
-            "Wavelength of the light",
-            "Distance to the screen",
-            "Intensity of the light",
-            "Separation of the slits"
+            "maximum",
+            "zero",
+            "equal to the battery current",
+            "doubled"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Its two ends are at the same potential."
         },
         {
-          "question": "Light from a star moving away from Earth is shifted towards:",
+          "question": "Ohm's law is not obeyed by a:",
           "options": [
-            "The violet end of the spectrum",
-            "No end; it is unshifted",
-            "The ultraviolet only",
-            "The red end of the spectrum"
+            "semiconductor diode",
+            "copper wire at constant temperature",
+            "manganin resistor",
+            "nichrome coil kept cool"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Its V–I graph is not a straight line."
         },
         {
-          "question": "In Young's experiment, the spacing between two consecutive dark fringes is:",
+          "question": "The current density J in a conductor of conductivity σ in a field E is:",
           "options": [
-            "Equal to the fringe width β",
-            "Half the fringe width",
-            "Twice the fringe width",
-            "Zero"
+            "J = E/σ",
+            "J = σ/E",
+            "J = σE²",
+            "J = σE"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is the microscopic form of Ohm's law."
         }
       ]
     },
     {
       "week": 43,
-      "topic": "Revision - Dual Nature & Atoms",
+      "topic": "Revision – Moving Charges, Magnetism and Matter",
       "questions": [
         {
-          "question": "A photon of wavelength 400 nm has energy of about (E ≈ 1240/λ in eV, λ in nm):",
+          "question": "A charge moving parallel to a magnetic field experiences a force of:",
           "options": [
-            "1.55 eV",
-            "4.96 eV",
-            "0.31 eV",
-            "3.1 eV"
+            "qvB",
+            "qvB/2",
+            "2qvB",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "F = qvB sin θ with θ = 0."
         },
         {
-          "question": "Light of 3.1 eV falls on a metal of work function 2.1 eV. The maximum kinetic energy of the photoelectrons is:",
+          "question": "The magnetic force on a moving charge does no work because it is:",
           "options": [
-            "1 eV",
-            "5.2 eV",
-            "2.1 eV",
-            "3.1 eV"
+            "perpendicular to the velocity",
+            "parallel to the velocity",
+            "always very small",
+            "opposite to the field"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It changes direction, not speed."
         },
         {
-          "question": "A metal has a work function of 3.1 eV. Its threshold wavelength is about:",
+          "question": "A charged particle's speed is doubled in the same uniform magnetic field. The radius of its circular path:",
           "options": [
-            "400 nm",
-            "310 nm",
-            "620 nm",
-            "800 nm"
+            "halves",
+            "stays the same",
+            "doubles",
+            "becomes four times"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "r = mv/(qB)."
         },
         {
-          "question": "Photoelectrons have a maximum kinetic energy of 1.5 eV. The stopping potential is:",
+          "question": "The period of a charged particle circling in a uniform magnetic field:",
           "options": [
-            "3 V",
-            "0.75 V",
-            "1.5 V",
-            "15 V"
+            "rises with its speed",
+            "falls with its speed",
+            "does not depend on its speed",
+            "depends on the radius only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "T = 2πm/(qB)."
         },
         {
-          "question": "An electron is accelerated through 10⁴ V. Its de Broglie wavelength is about:",
+          "question": "A charged particle enters a uniform magnetic field at an angle other than 0° or 90°. Its path is a:",
           "options": [
-            "0.1227 nm",
-            "1.227 nm",
-            "0.01227 nm",
-            "12.27 nm"
+            "helix",
+            "straight line",
+            "circle",
+            "parabola"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The parallel velocity component is unchanged."
         },
         {
-          "question": "Electrons accelerated through V and through 4V have de Broglie wavelengths in the ratio:",
+          "question": "The magnetic field 5 cm from a long straight wire carrying 10 A is:",
           "options": [
-            "1 : 2",
-            "4 : 1",
-            "2 : 1",
-            "1 : 4"
+            "4 × 10⁻³ T",
+            "2 × 10⁻⁵ T",
+            "4 × 10⁻⁷ T",
+            "4 × 10⁻⁵ T"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "B = μ₀I/(2πr)."
         },
         {
-          "question": "If the frequency of a photon is doubled, its energy:",
+          "question": "A single circular turn of radius R carries current I. The magnetic field at its centre is:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Stays the same",
-            "Becomes four times"
+            "μ₀I/(2πR)",
+            "μ₀I/(2R)",
+            "μ₀IR/2",
+            "μ₀I/R²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "For N turns, multiply by N."
         },
         {
-          "question": "A 10 W source emits light of wavelength 663 nm. The number of photons it emits per second is about:",
+          "question": "A long solenoid has 1,000 turns per metre and carries 2 A. The field inside is about:",
           "options": [
-            "3.3 × 10²⁰",
-            "3.3 × 10¹⁹",
-            "1.5 × 10¹⁹",
-            "6.6 × 10¹⁸"
+            "2.5 × 10⁻⁵ T",
+            "2 × 10⁻³ T",
+            "0.25 T",
+            "2.5 × 10⁻³ T"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "B = μ₀nI = 4π × 10⁻⁷ × 2,000."
         },
         {
-          "question": "The photon emitted when a hydrogen electron falls from n = 4 to n = 2 has energy:",
+          "question": "Well away from its ends, the magnetic field inside a long solenoid is:",
           "options": [
-            "3.4 eV",
-            "0.85 eV",
-            "2.55 eV",
-            "12.75 eV"
+            "zero",
+            "nearly uniform",
+            "strongest at the walls",
+            "circular round the axis"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Outside it is nearly zero."
         },
         {
-          "question": "The ratio of the radius of the third Bohr orbit to the first is:",
+          "question": "The tool that relates the line integral of B round a closed loop to the current enclosed is:",
           "options": [
-            "3 : 1",
-            "9 : 1",
-            "1 : 9",
-            "27 : 1"
+            "Ampère's circuital law",
+            "Gauss's law for electricity",
+            "Faraday's law",
+            "Coulomb's law"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "∮B · dl = μ₀I."
         },
         {
-          "question": "The ratio of the energy E₁ to E₂ for a hydrogen atom is:",
+          "question": "Two long parallel wires carry currents in opposite directions. They:",
           "options": [
-            "1 : 4",
-            "2 : 1",
-            "1 : 2",
-            "4 : 1"
+            "attract",
+            "do not interact",
+            "repel",
+            "twist round"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Like currents attract; unlike currents repel."
         },
         {
-          "question": "The speed of the electron in the first Bohr orbit of hydrogen is about:",
+          "question": "The force per unit length between two long parallel wires carrying currents I₁ and I₂ a distance d apart is:",
           "options": [
-            "3 × 10⁸ m/s",
-            "2.2 × 10³ m/s",
-            "2.2 × 10⁹ m/s",
-            "2.2 × 10⁶ m/s"
+            "μ₀I₁I₂/(2πd)",
+            "μ₀I₁I₂/(4πd²)",
+            "μ₀I₁I₂d/2π",
+            "μ₀I₁I₂/d²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is equal and opposite on each wire."
         },
         {
-          "question": "In a Bohr orbit, the total energy E and kinetic energy K of the electron are related by:",
+          "question": "A flat coil has N turns, each of area A, and carries current I. Its magnetic dipole moment is:",
           "options": [
-            "E = −K",
-            "E = K",
-            "E = 2K",
-            "E = −2K"
+            "NI/A",
+            "IA/N",
+            "NA/I",
+            "NIA"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Its direction follows the right-hand rule."
         },
         {
-          "question": "The energy of a hydrogen atom with its electron in the n = 3 level is:",
+          "question": "A coil of magnetic moment m sits in a field B at angle θ. The torque on it is:",
           "options": [
-            "−1.51 eV",
-            "−3.4 eV",
-            "−4.53 eV",
-            "−0.85 eV"
+            "mB cos θ",
+            "mB sin θ",
+            "mB tan θ",
+            "m/B"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "τ = m × B."
         },
         {
-          "question": "If the kinetic energy of the alpha particles is reduced, their distance of closest approach to a nucleus:",
+          "question": "A galvanometer is converted into an ammeter by connecting:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Stays the same",
-            "Becomes zero"
+            "a high resistance in series",
+            "a low resistance in series",
+            "a low resistance in parallel",
+            "a high resistance in parallel"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Most of the current bypasses the coil."
         },
         {
-          "question": "As the collector potential is made more positive, the photoelectric current:",
+          "question": "A galvanometer is converted into a voltmeter by connecting:",
           "options": [
-            "Keeps rising without limit",
-            "Rises and then becomes constant (saturates)",
-            "Falls to zero",
-            "Reverses direction"
+            "a low resistance in parallel",
+            "a high resistance in series",
+            "a high resistance in parallel",
+            "a capacitor in series"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It then draws very little current."
         },
         {
-          "question": "A hydrogen atom in its ground state absorbs a photon of 10.2 eV. The electron moves to:",
+          "question": "Traced both inside and outside the magnet, the field lines of a bar magnet:",
           "options": [
-            "n = 3",
-            "n = 4",
-            "It is ionised",
-            "n = 2"
+            "form closed loops",
+            "start at N and end at S",
+            "never leave the magnet",
+            "cross each other"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Inside the magnet they run from S to N."
         },
         {
-          "question": "Compared with the first Balmer line (Hα), the first Lyman line has a:",
+          "question": "By Gauss's law for magnetism, the net magnetic flux through any closed surface is:",
           "options": [
-            "Longer wavelength",
-            "Shorter wavelength",
-            "Equal wavelength",
-            "Wavelength in the infrared"
+            "μ₀ times enclosed current",
+            "equal to B × A",
+            "always infinite",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "There are no isolated magnetic poles."
         },
         {
-          "question": "The de Broglie wavelength of the electron in the nth Bohr orbit of radius rₙ is:",
+          "question": "A diamagnetic material has a magnetic susceptibility that is:",
           "options": [
-            "nrₙ",
-            "2πnrₙ",
-            "rₙ/2πn",
-            "2πrₙ/n"
+            "small and positive",
+            "large and positive",
+            "small and negative",
+            "exactly zero"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is weakly repelled by a magnet."
         },
         {
-          "question": "The ionisation potential of hydrogen in its ground state is:",
+          "question": "A paramagnetic material has a magnetic susceptibility that is:",
           "options": [
-            "3.4 V",
-            "10.2 V",
-            "13.6 V",
-            "1.51 V"
+            "small and positive",
+            "small and negative",
+            "large and negative",
+            "exactly zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is weakly attracted by a magnet."
         },
         {
-          "question": "Photons of 5 eV produce photoelectrons with a maximum kinetic energy of 2 eV. The work function is:",
+          "question": "A ferromagnetic material has a relative permeability that is:",
           "options": [
-            "3 eV",
-            "7 eV",
-            "2 eV",
-            "2.5 eV"
+            "slightly below one",
+            "very large",
+            "slightly above one",
+            "exactly one"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Iron can have μ_r in the thousands."
         },
         {
-          "question": "If the frequency of light falling on a metal (above threshold) is doubled, the maximum kinetic energy of the photoelectrons:",
+          "question": "Relative permeability μ_r and susceptibility χ are related by:",
           "options": [
-            "Exactly doubles",
-            "Halves",
-            "Stays the same",
-            "Becomes more than double"
+            "μ_r = 1 − χ",
+            "μ_r = χ²",
+            "μ_r = 1/χ",
+            "μ_r = 1 + χ"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "So μ = μ₀(1 + χ)."
         },
         {
-          "question": "Which photon has more energy?",
+          "question": "A superconductor expels magnetic field lines, behaving as a:",
           "options": [
-            "A red-light photon",
-            "Both have equal energy",
-            "A blue-light photon",
-            "It depends only on the brightness"
+            "perfect paramagnet",
+            "strong ferromagnet",
+            "perfect diamagnet",
+            "perfect conductor of flux"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is the Meissner effect."
         },
         {
-          "question": "The wave number (1/λ) is measured in:",
+          "question": "Which of these is ferromagnetic?",
           "options": [
-            "m⁻¹",
-            "m",
-            "m/s",
-            "Hz m"
+            "nickel",
+            "copper",
+            "aluminium",
+            "bismuth"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Iron, cobalt and nickel are ferromagnetic."
         },
         {
-          "question": "The angular momentum of the electron in the third Bohr orbit is:",
+          "question": "In a ferromagnetic material, strong magnetisation arises from:",
           "options": [
-            "h/2π",
-            "3h/2π",
-            "9h/2π",
-            "3h"
+            "free electrons only",
+            "aligned domains",
+            "nuclear spin only",
+            "external charge"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Each domain is magnetised in one direction."
         }
       ]
     },
     {
       "week": 44,
-      "topic": "Revision - Nuclei & Semiconductors",
+      "topic": "Revision – Electromagnetic Induction",
       "questions": [
         {
-          "question": "A radioactive sample has a half-life of 2 hours. The fraction that has decayed after 6 hours is:",
+          "question": "The magnetic flux through a flat area A in a uniform field B at angle θ to the normal is:",
           "options": [
-            "1/8",
-            "7/8",
-            "3/4",
-            "1/3"
+            "BA sin θ",
+            "B/A",
+            "BA tan θ",
+            "BA cos θ"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Flux is greatest when the field is along the normal."
         },
         {
-          "question": "A substance has a half-life of 693 s. Its decay constant is:",
+          "question": "Magnetic flux is measured in SI units of the:",
           "options": [
-            "1000 s⁻¹",
-            "0.693 s⁻¹",
-            "0.001 s⁻¹",
-            "0.01 s⁻¹"
+            "tesla",
+            "weber",
+            "henry",
+            "gauss"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1 Wb = 1 T m²."
         },
         {
-          "question": "²²⁶₈₈Ra emits an alpha particle. The product nucleus is:",
+          "question": "A coil of 100 turns has its flux changed by 0.02 Wb in 0.1 s. The average induced emf is:",
           "options": [
-            "²²²₈₆Rn",
-            "²²²₈₈Ra",
-            "²²⁶₈₆Rn",
-            "²³⁰₉₀Th"
+            "20 V",
+            "2 V",
+            "0.2 V",
+            "200 V"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "ε = NΔΦ/Δt."
         },
         {
-          "question": "¹⁴₆C undergoes beta-minus decay. The product is:",
+          "question": "By Faraday's law, the size of the emf induced in a coil is set by the:",
           "options": [
-            "¹⁴₅B",
-            "¹³₆C",
-            "¹⁴₇N",
-            "¹⁰₄Be"
+            "amount of flux only",
+            "coil's resistance",
+            "rate of change of flux",
+            "colour of the wire"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Faraday's law."
         },
         {
-          "question": "A nucleus has a mass defect of 0.03 u. Its binding energy is about:",
+          "question": "The minus sign in Faraday's law, ε = −dΦ/dt, represents:",
           "options": [
-            "279 MeV",
-            "2.79 MeV",
-            "0.03 MeV",
-            "27.9 MeV"
+            "Lenz's law",
+            "Ohm's law",
+            "Ampère's law",
+            "Coulomb's law"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The induced current opposes the change causing it."
         },
         {
-          "question": "The ratio of the nuclear radii of ²⁷Al and ¹²⁵Te is:",
+          "question": "Lenz's law is a consequence of conservation of:",
           "options": [
-            "3 : 5",
-            "27 : 125",
-            "9 : 25",
-            "5 : 3"
+            "charge",
+            "mass",
+            "momentum",
+            "energy"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Otherwise energy could be created from nothing."
         },
         {
-          "question": "The Sun's energy is produced mainly by the:",
+          "question": "A north pole is pushed towards a coil. The near face of the coil becomes a:",
           "options": [
-            "Fission of uranium",
-            "Proton–proton fusion chain",
-            "Decay of radium",
-            "Burning of hydrogen gas with oxygen"
+            "south pole",
+            "north pole",
+            "neutral face",
+            "positive charge"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It repels the approaching magnet."
         },
         {
-          "question": "A typical fission of U-235 by a slow neutron gives:",
+          "question": "A magnet dropped through a vertical copper tube falls:",
           "options": [
-            "Two helium nuclei",
-            "Barium-141, krypton-92 and three neutrons",
-            "Lead-206 and an alpha particle",
-            "Uranium-238 and a photon"
+            "faster than in free fall",
+            "at exactly g",
+            "more slowly than in free fall",
+            "not at all"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Induced currents in the tube oppose its motion."
         },
         {
-          "question": "The average number of neutrons released per fission of U-235 is about:",
-          "options": [
-            "10",
-            "0.5",
-            "2.5",
-            "100"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The critical mass of a fissile material is the:",
-          "options": [
-            "Maximum mass that can be stored safely",
-            "Mass of one nucleus",
-            "Minimum mass needed for a self-sustaining chain reaction",
-            "Mass lost in one fission"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A p-n junction with its n-side connected to the positive terminal of a battery is:",
-          "options": [
-            "Reverse biased",
-            "Forward biased",
-            "Unbiased",
-            "Short-circuited"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The barrier potential of a germanium p-n junction is about:",
-          "options": [
-            "0.7 V",
-            "3 V",
-            "0.03 V",
-            "0.3 V"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The band gap of germanium is about:",
-          "options": [
-            "1.1 eV",
-            "6 eV",
-            "0.01 eV",
-            "0.7 eV"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The number of diodes in a centre-tap full-wave rectifier is:",
-          "options": [
-            "1",
-            "4",
-            "2",
-            "3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A Zener diode rated at 6 V is used as a regulator with a 10 V input. The output voltage is about:",
+          "question": "A rod 0.2 m long moves at 10 m s⁻¹ at right angles to a field of 0.5 T. The motional emf is:",
           "options": [
             "10 V",
+            "1 V",
+            "0.1 V",
+            "100 V"
+          ],
+          "answer": "B",
+          "explanation": "ε = Blv."
+        },
+        {
+          "question": "The motional emf across a moving rod arises from the:",
+          "options": [
+            "magnetic force on its free charges",
+            "electric field of the Earth",
+            "heating of the rod",
+            "friction with the rails"
+          ],
+          "answer": "A",
+          "explanation": "F = qv × B pushes charges along the rod."
+        },
+        {
+          "question": "Self-inductance and mutual inductance are both measured in SI units of the:",
+          "options": [
+            "weber",
+            "tesla",
+            "farad",
+            "henry"
+          ],
+          "answer": "D",
+          "explanation": "1 H = 1 Wb A⁻¹."
+        },
+        {
+          "question": "The self-inductance of a long solenoid is:",
+          "options": [
+            "μ₀nAl",
+            "μ₀n²/(Al)",
+            "μ₀n²Al",
+            "μ₀nA/l"
+          ],
+          "answer": "C",
+          "explanation": "n is turns per unit length, A the area and l the length."
+        },
+        {
+          "question": "If the number of turns of a solenoid of fixed length is doubled, its self-inductance becomes:",
+          "options": [
+            "four times as large",
+            "twice as large",
+            "half as large",
+            "exactly the same as before"
+          ],
+          "answer": "A",
+          "explanation": "L ∝ n²."
+        },
+        {
+          "question": "An inductor of 0.2 H carries 3 A. The energy stored is:",
+          "options": [
+            "0.6 J",
+            "0.9 J",
+            "1.8 J",
+            "0.3 J"
+          ],
+          "answer": "B",
+          "explanation": "U = ½LI²."
+        },
+        {
+          "question": "The current in a 0.5 H inductor falls from 4 A to 0 in 0.1 s. The average induced emf is:",
+          "options": [
+            "2 V",
+            "0.2 V",
+            "200 V",
+            "20 V"
+          ],
+          "answer": "D",
+          "explanation": "ε = L ΔI/Δt."
+        },
+        {
+          "question": "A spark can occur at a switch when a circuit with a large inductor is broken because of a:",
+          "options": [
+            "large steady current",
+            "sudden fall in resistance",
+            "large induced emf",
+            "flow of positive charges"
+          ],
+          "answer": "C",
+          "explanation": "The rapid fall in current gives a large L dI/dt."
+        },
+        {
+          "question": "The mutual inductance of two coils depends on their:",
+          "options": [
+            "geometry and separation",
+            "the currents they carry",
+            "the resistances of the coils",
+            "the room temperature only"
+          ],
+          "answer": "A",
+          "explanation": "It also depends on the medium between them."
+        },
+        {
+          "question": "The mutual inductance of two coils is increased by:",
+          "options": [
+            "moving them further apart",
+            "winding them on a soft-iron core",
+            "using thinner wire",
+            "placing them at 90°"
+          ],
+          "answer": "B",
+          "explanation": "Iron concentrates the flux."
+        },
+        {
+          "question": "In an AC generator, the peak emf of a coil of N turns, area A, spinning at ω in field B is:",
+          "options": [
+            "NBA/ω",
+            "BAω/N",
+            "NBω/A",
+            "NBAω"
+          ],
+          "answer": "D",
+          "explanation": "ε = NBAω sin ωt."
+        },
+        {
+          "question": "The emf of an AC generator is zero when the plane of the coil is:",
+          "options": [
+            "perpendicular to the field",
+            "parallel to the field",
+            "at 45° to the field",
+            "at 30° to the field"
+          ],
+          "answer": "A",
+          "explanation": "The flux is then maximum but not changing."
+        },
+        {
+          "question": "A generator coil has 50 turns of area 0.01 m² in a 0.4 T field and spins at 100 rad s⁻¹. Its peak emf is:",
+          "options": [
+            "2 V",
+            "200 V",
+            "20 V",
+            "0.2 V"
+          ],
+          "answer": "C",
+          "explanation": "50 × 0.4 × 0.01 × 100."
+        },
+        {
+          "question": "Doubling the speed of rotation of a generator coil makes the peak emf:",
+          "options": [
+            "halve",
+            "stay the same",
+            "double",
+            "become four times"
+          ],
+          "answer": "C",
+          "explanation": "ε₀ = NBAω."
+        },
+        {
+          "question": "A metal ring placed over a solenoid jumps up when AC is switched on because of:",
+          "options": [
+            "repulsion by induced current",
+            "attraction by induced current",
+            "gravity acting on the ring",
+            "heat from the solenoid"
+          ],
+          "answer": "A",
+          "explanation": "By Lenz's law, the induced current opposes the change in flux."
+        },
+        {
+          "question": "Inductance plays a role in a circuit similar to that of:",
+          "options": [
+            "force in mechanics",
+            "speed in mechanics",
+            "friction in mechanics",
+            "mass in mechanics"
+          ],
+          "answer": "D",
+          "explanation": "It opposes changes in current, as mass opposes changes in velocity."
+        },
+        {
+          "question": "The flux through a coil changes as Φ = 0.5t² Wb. The induced emf at t = 2 s is:",
+          "options": [
+            "1 V",
+            "2 V",
             "4 V",
-            "16 V",
-            "6 V"
+            "0.5 V"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "In common-emitter configuration, a transistor has:",
-          "options": [
-            "High input resistance and low output resistance",
-            "Zero input resistance",
-            "Infinite input and output resistance",
-            "Low input resistance and high output resistance"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A NOR gate has inputs A = 0 and B = 0. Its output is:",
-          "options": [
-            "1",
-            "0",
-            "2",
-            "Undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An AND gate can be built from a NAND gate followed by a:",
-          "options": [
-            "NOT gate",
-            "OR gate",
-            "NOR gate",
-            "XOR gate"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A transistor has β = 50 and a collector current of 5 mA. Its base current is:",
-          "options": [
-            "250 mA",
-            "10 mA",
-            "0.1 mA",
-            "0.25 mA"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Which element is a typical acceptor impurity for silicon?",
-          "options": [
-            "Phosphorus",
-            "Boron",
-            "Arsenic",
-            "Antimony"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which element is a typical donor impurity for germanium?",
-          "options": [
-            "Arsenic",
-            "Boron",
-            "Indium",
-            "Gallium"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In beta-plus decay, a proton in the nucleus changes into a:",
-          "options": [
-            "Neutron, emitting an electron",
-            "Neutron, emitting a positron and a neutrino",
-            "Helium nucleus",
-            "Gamma ray only"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The neutrino was proposed to explain the:",
-          "options": [
-            "Stability of electrons",
-            "Discovery of the neutron",
-            "Colour of light",
-            "Conservation of energy and momentum in beta decay"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The activity of a sample falls to 1/16 of its initial value in 40 days. Its half-life is:",
-          "options": [
-            "2.5 days",
-            "10 days",
-            "20 days",
-            "4 days"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In nuclear reactions, which quantity is always conserved?",
-          "options": [
-            "Total charge (atomic number)",
-            "Number of protons only",
-            "Mass only, not energy",
-            "Number of neutrons only"
-          ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "ε = dΦ/dt = t."
         }
       ]
     },
