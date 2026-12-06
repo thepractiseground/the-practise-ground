@@ -3611,9 +3611,9 @@
           "question": "Work done can be:",
           "options": [
             "positive, negative or zero",
-            "only ever positive",
-            "only ever negative",
-            "only ever zero"
+            "only ever positive in sign",
+            "only ever negative in sign",
+            "only ever exactly zero"
           ],
           "answer": "A",
           "explanation": "It depends on the angle between force and displacement."
@@ -4498,1025 +4498,1125 @@
     },
     {
       "week": 17,
-      "topic": "Work, Energy and Power – Power, Collisions (Elastic & Inelastic)",
+      "topic": "System of Particles and Rotational Motion – Rigid Bodies and Centre of Mass",
       "questions": [
         {
-          "question": "Power is defined as:",
+          "question": "A rigid body is one in which:",
           "options": [
-            "Force per unit area",
-            "Rate of doing work",
-            "Work per unit volume",
-            "Energy per unit mass"
+            "all of its particles always remain at rest",
+            "its shape changes whenever a force acts on it",
+            "the distances between all pairs of particles stay fixed",
+            "only its centre stays fixed while the rest moves"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Real bodies deform slightly, but often this can be ignored."
         },
         {
-          "question": "SI unit of power is:",
+          "question": "In pure translational motion of a rigid body, every particle:",
           "options": [
-            "Watt",
-            "Joule",
-            "Newton",
-            "Pascal"
+            "has the same velocity at any instant",
+            "moves in a circle about an axis",
+            "is at rest except the centre",
+            "has a different velocity"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The whole body moves together."
         },
         {
-          "question": "1 horsepower equals approximately:",
+          "question": "In pure rotation of a rigid body about a fixed axis, every particle:",
           "options": [
-            "500 W",
-            "1000 W",
-            "746 W",
-            "100 W"
+            "moves in a straight line parallel to the axis",
+            "moves in a circle centred on the axis",
+            "has the same linear speed as every other",
+            "stays at rest while the axis turns"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Particles further from the axis move faster."
         },
         {
-          "question": "Average power = :",
+          "question": "A wheel rolling along a road shows:",
           "options": [
-            "Energy × time",
-            "Force / time",
-            "Force × velocity",
-            "Work done / time"
+            "pure translation only",
+            "pure rotation only",
+            "neither translation nor rotation",
+            "a combination of translation and rotation"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Its centre moves forwards while it turns."
         },
         {
-          "question": "Instantaneous power P equals:",
+          "question": "A ceiling fan turning at constant speed is an example of:",
           "options": [
-            "F/v",
-            "F·v",
-            "F+v",
-            "F-v"
+            "pure translation in a line",
+            "rolling motion along a path",
+            "rotation about a fixed axis",
+            "projectile motion through air"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Its axis does not move."
         },
         {
-          "question": "Dimensions of power:",
+          "question": "Masses of 1 kg at x = 0 and 3 kg at x = 4 m have their centre of mass at:",
           "options": [
-            "[ML²T⁻²]",
-            "[MLT⁻²]",
-            "[ML²T⁻³]",
-            "[MLT⁻¹]"
+            "x = 3 m",
+            "x = 2 m",
+            "x = 1 m",
+            "x = 4 m"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(1 × 0 + 3 × 4) ÷ 4."
         },
         {
-          "question": "A pump lifts 100 kg of water per second to height 10 m (g=10). Power:",
+          "question": "The centre of mass of a two-particle system lies:",
           "options": [
-            "10 kW",
-            "1 kW",
-            "100 W",
-            "100 kW"
+            "closer to the lighter particle",
+            "closer to the heavier particle",
+            "always exactly midway",
+            "outside the line joining them"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is a mass-weighted average position."
         },
         {
-          "question": "1 kilowatt-hour equals:",
+          "question": "Masses of 2 kg at (1, 2) and 3 kg at (6, −3), in metres, have their centre of mass at:",
           "options": [
-            "1000 J",
-            "3.6 × 10⁶ J",
-            "3600 J",
-            "10⁶ J"
+            "(3.5, −0.5)",
+            "(4, 1)",
+            "(3, −1)",
+            "(4, −1)"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "x = (2 + 18) ÷ 5; y = (4 − 9) ÷ 5."
         },
         {
-          "question": "Collision in which KE is conserved is called:",
+          "question": "Three equal masses at (0, 0), (4, 0) and (2, 6) have their centre of mass at:",
           "options": [
-            "Semi-elastic",
-            "Inelastic",
-            "Perfectly inelastic",
-            "Elastic"
+            "(2, 2)",
+            "(2, 3)",
+            "(3, 2)",
+            "(2, 6)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The average of the coordinates, which is the centroid."
         },
         {
-          "question": "In inelastic collision:",
+          "question": "The centre of mass of a uniform rod is:",
           "options": [
-            "KE is conserved",
-            "Neither conserved",
-            "Both conserved",
-            "Momentum is conserved, KE is not"
+            "at one end",
+            "a third of the way along",
+            "at its midpoint",
+            "outside the rod"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The mass is spread evenly."
         },
         {
-          "question": "Perfectly inelastic collision means:",
+          "question": "The centre of mass of a uniform ring lies:",
           "options": [
-            "Bodies separate with the same speed",
-            "No force acts during impact",
-            "Bodies stick together after collision",
-            "Kinetic energy is fully conserved"
+            "on the ring at its heaviest point",
+            "anywhere at all on the ring",
+            "at its centre, where there is no mass",
+            "infinitely far from the ring"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The centre of mass need not be inside the material."
         },
         {
-          "question": "Momentum is conserved in:",
+          "question": "The motion of the centre of mass of a system is determined by:",
           "options": [
-            "All collisions",
-            "Inelastic collision only",
-            "Elastic collision only",
-            "No collision"
+            "the external forces only",
+            "the internal forces only",
+            "both, equally",
+            "neither"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "M a_cm = F_ext."
         },
         {
-          "question": "Coefficient of restitution for perfectly elastic collision is:",
+          "question": "A shell explodes in mid-air. Ignoring air resistance, the centre of mass of the fragments:",
           "options": [
-            "0",
-            "1",
-            "0.5",
-            "∞"
+            "falls vertically straight to the ground",
+            "stops at the point of the explosion",
+            "moves upwards away from the ground",
+            "continues along the original parabolic path"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The explosion forces are internal."
         },
         {
-          "question": "Coefficient of restitution for perfectly inelastic collision is:",
+          "question": "A 2 kg body moves at 3 m/s and a 1 kg body moves at −3 m/s along the same line. Their centre of mass moves at:",
           "options": [
-            "0",
-            "1",
-            "0.5",
-            "∞"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Two identical balls, one at rest, undergo head-on elastic collision. After collision:",
-          "options": [
-            "Both move together",
-            "Moving ball stops, other moves with same speed",
-            "Both rebound",
-            "Moving ball continues at same speed"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In elastic collision between two equal masses where one is at rest, they:",
-          "options": [
-            "Move in opposite directions with same speed",
-            "Stick together",
-            "Exchange velocities",
-            "Both stop"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A 2 kg body at 5 m/s collides head-on with 3 kg at rest, sticking together. Final speed:",
-          "options": [
-            "5 m/s",
-            "3 m/s",
+            "0 m/s",
             "1 m/s",
+            "3 m/s",
             "2 m/s"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "(6 − 3) ÷ 3."
         },
         {
-          "question": "Coefficient of restitution e is defined as:",
+          "question": "The total momentum of a system of particles equals:",
           "options": [
-            "p_final / p_initial",
-            "v_approach / v_separation",
-            "KE_final / KE_initial",
-            "v_separation / v_approach"
+            "the sum of the speeds of all particles",
+            "zero in every case",
+            "the momentum of the heaviest particle",
+            "the total mass × velocity of the centre of mass"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "P = M v_cm."
         },
         {
-          "question": "A ball falls from height h, rebounds to h'. e equals:",
+          "question": "If no external force acts on a system initially at rest, its centre of mass:",
           "options": [
-            "√(h/h')",
-            "h'/h",
-            "√(h'/h)",
-            "h'/(h+h')"
+            "moves at constant acceleration",
+            "stays at rest",
+            "moves in a circle",
+            "moves randomly"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "a_cm = 0."
         },
         {
-          "question": "When a bullet embeds in a block, the collision is:",
+          "question": "A person walks from one end of a boat floating on still water to the other. The boat:",
           "options": [
-            "Perfectly inelastic",
-            "Elastic",
-            "Semi-elastic",
-            "Super-elastic"
+            "moves in the opposite direction",
+            "moves in the same direction",
+            "stays still",
+            "sinks"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The centre of mass of person and boat stays fixed."
         },
         {
-          "question": "Loss in KE in perfectly inelastic collision of two equal masses (one at rest) is:",
+          "question": "A hammer is thrown spinning through the air. The point that follows a smooth parabola is its:",
           "options": [
-            "25%",
-            "50%",
-            "75%",
-            "100%"
+            "handle end",
+            "heavy head",
+            "centre of mass",
+            "geometric centre always"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Other points spin around it."
         },
         {
-          "question": "A machine does 600 J of work in 20 s. Power is:",
+          "question": "In a uniform gravitational field, the centre of gravity of a body:",
           "options": [
-            "12000 W",
-            "60 W",
-            "30 W",
-            "600 W"
+            "coincides with its centre of mass",
+            "is always above the centre of mass",
+            "is always below the centre of mass",
+            "does not exist"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "They differ only when g varies across the body."
         },
         {
-          "question": "Average power × time equals:",
+          "question": "The centre of mass of the Earth–Moon system lies:",
           "options": [
-            "Force",
-            "Work",
-            "Momentum",
-            "Energy density"
+            "inside the Moon",
+            "halfway between them",
+            "outside both, near the Moon",
+            "inside the Earth"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The Earth is about 81 times more massive."
         },
         {
-          "question": "Which is not a unit of power?",
+          "question": "Two equal masses 2 m apart have their centre of mass:",
           "options": [
-            "Joule",
-            "Horsepower",
-            "Joule/second",
-            "Watt"
+            "0.5 m from one",
+            "1 m from each",
+            "2 m from each",
+            "at one of the masses"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is at the midpoint."
         },
         {
-          "question": "If power = 100 W and velocity = 10 m/s, force is:",
+          "question": "A spinning top whose axis moves around while it spins shows:",
           "options": [
-            "100 N",
-            "1000 N",
-            "1 N",
-            "10 N"
+            "pure translation with no spin",
+            "rotation about a fixed axis",
+            "rotation about a moving axis",
+            "no rotation of any kind at all"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This motion is called precession."
+        },
+        {
+          "question": "For a uniform triangular plate, the centre of mass is at the:",
+          "options": [
+            "midpoint of the longest side",
+            "centroid, where the medians meet",
+            "vertex with the largest angle",
+            "midpoint of any side"
+          ],
+          "answer": "B",
+          "explanation": "Each median divides the plate into two equal masses."
+        },
+        {
+          "question": "Internal forces between the particles of a system:",
+          "options": [
+            "cancel in pairs by Newton's third law",
+            "always add up to a large force",
+            "change the momentum of the system",
+            "act only on the centre of mass"
+          ],
+          "answer": "A",
+          "explanation": "So they cannot change the total momentum."
+        },
+        {
+          "question": "In rotation about a fixed axis, particles further from the axis have:",
+          "options": [
+            "smaller linear speed",
+            "the same linear speed",
+            "zero linear speed",
+            "greater linear speed"
+          ],
+          "answer": "D",
+          "explanation": "v = ωr."
         }
       ]
     },
     {
       "week": 18,
-      "topic": "System of Particles and Rotational Motion – Centre of Mass",
+      "topic": "System of Particles and Rotational Motion – Torque, Angular Momentum and Equilibrium",
       "questions": [
         {
-          "question": "Centre of mass of a system of particles is:",
+          "question": "Torque is defined as:",
           "options": [
-            "Point of maximum mass",
-            "Geometrical centre always",
-            "Centre of gravity only",
-            "Point where total mass is assumed concentrated"
+            "τ = r · F",
+            "τ = F/r",
+            "τ = m × a",
+            "τ = r × F"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Its magnitude is rF sin θ."
         },
         {
-          "question": "Position of COM for two particles m₁ at x₁ and m₂ at x₂:",
+          "question": "The SI unit of torque is the:",
           "options": [
-            "(m₁x₁+m₂x₂)/(m₁+m₂)",
-            "(x₁+x₂)/2",
-            "m₁+m₂ / x₁+x₂",
-            "m₁x₂+m₂x₁"
+            "newton metre (N m)",
+            "joule per second",
+            "newton per metre",
+            "kilogram metre"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is not written as joules, although the dimensions are the same."
         },
         {
-          "question": "COM of a uniform rod is at:",
+          "question": "A 20 N force acts at right angles to a spanner 0.5 m from the bolt. The torque is:",
           "options": [
-            "One end",
-            "Depends on orientation",
-            "Quarter length",
-            "Midpoint"
+            "40 N m",
+            "20 N m",
+            "10 N m",
+            "0.025 N m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "τ = rF."
         },
         {
-          "question": "COM of a uniform circular disc is at:",
+          "question": "The same 20 N force acts at 30° to the spanner, 0.5 m from the bolt. The torque is:",
           "options": [
-            "Rim",
-            "Centre",
-            "One-fourth radius",
-            "Half radius"
+            "10 N m",
+            "8.7 N m",
+            "5 N m",
+            "20 N m"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "τ = 0.5 × 20 × sin 30°."
         },
         {
-          "question": "Velocity of COM of a system is:",
+          "question": "A force whose line of action passes through the axis of rotation produces:",
           "options": [
-            "Σmᵢ / Σvᵢ",
-            "Σvᵢ / n",
-            "Σmᵢvᵢ / Σmᵢ",
-            "mean velocity"
+            "zero torque",
+            "maximum torque",
+            "a couple",
+            "angular momentum"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Its moment arm is zero."
         },
         {
-          "question": "If no external force acts, velocity of COM is:",
+          "question": "Door handles are fitted far from the hinges so that:",
           "options": [
-            "Zero",
-            "Constant",
-            "Changing",
-            "Maximum"
+            "the door becomes lighter to carry around",
+            "the torque on the door becomes zero",
+            "the door cannot be opened by mistake",
+            "less force is needed to produce the same torque"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A larger moment arm gives more torque."
         },
         {
-          "question": "Internal forces affect COM motion:",
+          "question": "The magnitude of the vector product A × B is:",
           "options": [
-            "Yes, strongly",
-            "Only gravitational",
-            "Depends on type",
-            "No, only external forces do"
+            "AB cos θ",
+            "AB sin θ",
+            "A + B",
+            "AB"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Its direction is given by the right-hand rule."
         },
         {
-          "question": "A body explodes in mid-air. COM of fragments:",
+          "question": "The value of î × ĵ is:",
           "options": [
-            "Moves in original trajectory",
-            "Stops",
-            "Moves upward",
-            "Moves randomly"
+            "−k̂",
+            "0",
+            "1",
+            "k̂"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The x, y and z unit vectors follow a cyclic order."
         },
         {
-          "question": "For a system with constant total mass, F_ext = :",
+          "question": "For any two vectors, B × A equals:",
           "options": [
-            "m·a_cm",
-            "M·v_cm",
-            "M·a_cm",
-            "ma"
+            "A × B",
+            "−(A × B)",
+            "A · B",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The vector product is not commutative."
         },
         {
-          "question": "COM of Earth-Moon system lies:",
+          "question": "Angular momentum of a particle about a point is:",
           "options": [
-            "Inside Earth, between them",
-            "At Moon's centre",
-            "At Earth's centre",
-            "Outside Earth"
+            "L = r × p",
+            "L = r · p",
+            "L = p/r",
+            "L = m × r"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "p is its linear momentum."
         },
         {
-          "question": "If COM is at origin for two particles m₁ and m₂ at x₁ and x₂, then:",
+          "question": "A 0.5 kg particle moves at 2 m/s in a circle of radius 3 m. Its angular momentum about the centre is:",
           "options": [
-            "x₁=x₂",
-            "x₁+x₂=0",
-            "m₁=m₂",
-            "m₁x₁ + m₂x₂ = 0"
+            "1 kg m²/s",
+            "12 kg m²/s",
+            "3 kg m²/s",
+            "0.33 kg m²/s"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "L = mvr."
         },
         {
-          "question": "Two masses 3 kg and 5 kg are at positions 2 m and 10 m. COM is at:",
+          "question": "The rate of change of angular momentum of a body equals the:",
           "options": [
-            "6 m",
-            "7 m",
-            "5 m",
-            "8 m"
+            "net external torque",
+            "net external force",
+            "total kinetic energy",
+            "moment of inertia"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "τ = dL/dt."
         },
         {
-          "question": "For a uniform triangular lamina, COM is at:",
+          "question": "Angular momentum is conserved when:",
           "options": [
-            "Circumcentre",
-            "Orthocentre",
-            "Incentre",
-            "Centroid"
+            "the net external force is zero",
+            "the body is at rest",
+            "kinetic energy is conserved",
+            "the net external torque is zero"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This is the rotational version of momentum conservation."
         },
         {
-          "question": "COM of a uniform hemispherical shell is at:",
+          "question": "Two equal and opposite forces whose lines of action do not coincide form a:",
           "options": [
-            "R/2 from flat face",
-            "R/3 from flat face",
-            "3R/8 from flat face",
-            "At the centre of curvature"
+            "balanced pair",
+            "couple",
+            "lever",
+            "resultant"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A couple produces rotation without translation."
         },
         {
-          "question": "COM of uniform solid hemisphere from flat face:",
+          "question": "A couple produces:",
           "options": [
-            "R/4",
-            "R/2",
-            "3R/8",
-            "5R/8"
+            "a net force but no net torque",
+            "both net force and net torque",
+            "a net torque but no net force",
+            "neither net force nor torque"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Turning a tap is an example."
         },
         {
-          "question": "Momentum of system equals:",
+          "question": "For a rigid body to be in mechanical equilibrium:",
           "options": [
-            "M·v_cm",
-            "Σmᵢvᵢ",
-            "Both M·v_cm and Σmᵢvᵢ",
-            "m/v"
+            "only the net force on it must be zero",
+            "both the net force and net torque must be zero",
+            "only the net torque on it must be zero",
+            "it must have zero mass and zero speed"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This prevents both translation and rotation."
         },
         {
-          "question": "If a system has F_ext = 0, total momentum is:",
+          "question": "A 30 kg child sits 2 m from the pivot of a see-saw. To balance, a 40 kg child must sit at:",
           "options": [
-            "Increasing",
-            "Conserved",
-            "Zero",
-            "Variable"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Two particles of equal mass move in opposite directions with same speed. COM velocity:",
-          "options": [
-            "Zero",
-            "Same as particles",
-            "Double",
-            "Half"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A boy walks from one end of a boat to the other. COM of boy+boat:",
-          "options": [
-            "Moves with boy",
-            "Stays fixed (no external force)",
-            "Moves opposite to boy",
-            "Depends on mass"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The acceleration of COM depends on:",
-          "options": [
-            "Both",
-            "Internal forces only",
-            "External forces only",
-            "Neither"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "COM and centre of gravity coincide when:",
-          "options": [
-            "Always",
-            "Body is symmetric",
-            "Body is rigid",
-            "g is uniform"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For a uniform sphere, COM is at:",
-          "options": [
-            "Surface",
-            "Geometric centre",
-            "At R/2",
-            "At any point"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If m₁=2, m₂=3 kg at (0,0) and (5,0), COM x-coordinate:",
-          "options": [
-            "5 m",
-            "2.5 m",
+            "1.5 m",
+            "2.67 m",
             "2 m",
-            "3 m"
+            "1 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "30 × 2 = 40 × d."
         },
         {
-          "question": "COM of a system of particles depends on:",
+          "question": "A metre rule is balanced at 50 cm. 20 g hangs at 30 cm. To balance it, x grams must hang at 60 cm, where x is:",
           "options": [
-            "Masses and positions",
-            "Velocities",
-            "Forces",
-            "Time only"
+            "20 g",
+            "10 g",
+            "60 g",
+            "40 g"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "20 × 20 = x × 10."
         },
         {
-          "question": "If the total momentum of an isolated system is zero, its centre of mass:",
+          "question": "For a lever, the principle of moments states that:",
           "options": [
-            "Moves with constant acceleration",
-            "Moves in a circle",
-            "Stays at rest",
-            "Must be at the origin"
+            "load + load arm = effort + effort arm",
+            "load × effort = load arm × effort arm",
+            "load × load arm = effort × effort arm",
+            "load ÷ effort = load arm × effort arm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Mechanical advantage = effort arm ÷ load arm."
+        },
+        {
+          "question": "A lever with an effort arm of 1.2 m and a load arm of 0.3 m has a mechanical advantage of:",
+          "options": [
+            "4",
+            "0.25",
+            "3.6",
+            "1.5"
+          ],
+          "answer": "A",
+          "explanation": "1.2 ÷ 0.3."
+        },
+        {
+          "question": "The centre of gravity of a body is the point about which:",
+          "options": [
+            "the body has no weight at all",
+            "the total gravitational torque is zero",
+            "the mass of the body is greatest",
+            "the body always rotates freely"
+          ],
+          "answer": "B",
+          "explanation": "A body supported there balances."
+        },
+        {
+          "question": "The SI unit of angular momentum is:",
+          "options": [
+            "kg m s⁻¹",
+            "N m",
+            "kg m² s⁻²",
+            "kg m² s⁻¹"
+          ],
+          "answer": "D",
+          "explanation": "It is the same as J s."
+        },
+        {
+          "question": "Which statement about torque is correct?",
+          "options": [
+            "It depends only on the size of the force",
+            "It is the same about every possible axis",
+            "It depends on where and how the force acts",
+            "It is a scalar quantity with no direction"
+          ],
+          "answer": "C",
+          "explanation": "τ = r × F depends on r and on the angle."
+        },
+        {
+          "question": "A spanner with a longer handle makes it easier to loosen a nut because it:",
+          "options": [
+            "gives more torque for the same force",
+            "reduces the friction on the nut",
+            "makes the nut lighter",
+            "changes the direction of gravity"
+          ],
+          "answer": "A",
+          "explanation": "τ = rF."
+        },
+        {
+          "question": "The direction of the torque vector is:",
+          "options": [
+            "parallel to the force F",
+            "perpendicular to both r and F",
+            "parallel to the position r",
+            "always vertically upwards"
+          ],
+          "answer": "B",
+          "explanation": "It lies along the axis of rotation."
         }
       ]
     },
     {
       "week": 19,
-      "topic": "Rotational Motion – Moment of Inertia, Torque, Angular Momentum",
+      "topic": "System of Particles and Rotational Motion – Moment of Inertia and Rotational Kinematics",
       "questions": [
         {
-          "question": "Moment of inertia is the rotational analogue of:",
+          "question": "The moment of inertia of a system of particles about an axis is:",
           "options": [
-            "Velocity",
-            "Mass",
-            "Force",
-            "Energy"
+            "Σ mr",
+            "Σ m/r",
+            "Σ m²r",
+            "Σ mr²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "r is each particle's distance from the axis."
         },
         {
-          "question": "SI unit of moment of inertia:",
+          "question": "The moment of inertia of a body about a given axis is determined by:",
           "options": [
-            "kg/m²",
-            "kg·m",
-            "kg·m²",
-            "kg·m/s"
+            "its mass only, not its arrangement",
+            "its mass and how that mass is arranged",
+            "its speed of rotation only",
+            "its shape only, not its mass"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The same body has different values about different axes."
         },
         {
-          "question": "MOI of a ring of mass M and radius R about its axis perpendicular to its plane:",
+          "question": "Two 1 kg particles each sit 1 m from an axis. Their moment of inertia about it is:",
+          "options": [
+            "2 kg m²",
+            "1 kg m²",
+            "4 kg m²",
+            "0.5 kg m²"
+          ],
+          "answer": "A",
+          "explanation": "1 × 1² + 1 × 1²."
+        },
+        {
+          "question": "The moment of inertia of a thin ring of mass M and radius R about its central axis is:",
           "options": [
             "½MR²",
-            "MR²",
-            "⅔MR²",
-            "⅖MR²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "MOI of a disc about its axis:",
-          "options": [
-            "½MR²",
-            "MR²",
-            "⅖MR²",
-            "¼MR²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "MOI of a solid sphere about its diameter:",
-          "options": [
-            "⅔MR²",
             "⅖MR²",
             "MR²",
-            "½MR²"
+            "⅔MR²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "All the mass is at distance R."
         },
         {
-          "question": "MOI of a hollow sphere about diameter:",
-          "options": [
-            "⅔MR²",
-            "⅖MR²",
-            "MR²",
-            "½MR²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "MOI of a rod of length L about centre perpendicular to length:",
-          "options": [
-            "ML²/2",
-            "ML²/3",
-            "ML²/12",
-            "ML²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "MOI of a rod about one end perpendicular to length:",
-          "options": [
-            "ML²",
-            "ML²/12",
-            "ML²/2",
-            "ML²/3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Torque equals:",
-          "options": [
-            "r·F",
-            "r × F",
-            "r/F",
-            "F/r"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Unit of torque is:",
-          "options": [
-            "N·s",
-            "N/m",
-            "N·m",
-            "J/s"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Rotational analogue of Newton's second law:",
-          "options": [
-            "τ = Iα",
-            "τ = Iω",
-            "τ = I/α",
-            "τ = F/a"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Angular momentum L equals:",
-          "options": [
-            "rω",
-            "mv",
-            "mω",
-            "Iω"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "SI unit of angular momentum:",
-          "options": [
-            "kg·m/s",
-            "N·m",
-            "kg·m²",
-            "kg·m²/s (equivalently J·s)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Law of conservation of angular momentum states:",
-          "options": [
-            "None",
-            "L always increases",
-            "Iω always constant",
-            "If τ_ext=0, L is constant"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "An ice skater pulls arms in; her angular velocity:",
-          "options": [
-            "Increases",
-            "Decreases",
-            "Unchanged",
-            "Becomes zero"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Relation between τ and L:",
-          "options": [
-            "τ = L/t",
-            "τ = L·t",
-            "τ = dL/dt",
-            "τ = Lω"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Parallel axis theorem: I = I_cm + Md². Here d is:",
-          "options": [
-            "Radius of gyration",
-            "Distance between the axes",
-            "Side of object",
-            "Diameter"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Perpendicular axis theorem applies to:",
-          "options": [
-            "3D bodies",
-            "Planar (laminar) bodies",
-            "All bodies",
-            "Point masses"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Perpendicular axis theorem: I_z = :",
-          "options": [
-            "I_x + I_y",
-            "I_x - I_y",
-            "I_x·I_y",
-            "√(I_x²+I_y²)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Radius of gyration k is defined by:",
-          "options": [
-            "I = M/k²",
-            "k = I/M",
-            "k = I·M",
-            "I = Mk²"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A torque produces:",
-          "options": [
-            "Linear acceleration",
-            "Both",
-            "Angular acceleration",
-            "Neither"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "MOI depends on:",
-          "options": [
-            "Neither",
-            "Mass only",
-            "Axis only",
-            "Mass distribution and axis"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Kinetic energy of rotation equals:",
-          "options": [
-            "½Iω²",
-            "½mv²",
-            "Iω",
-            "mω"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Work done by torque = :",
-          "options": [
-            "τ·ω",
-            "τ·t",
-            "τ·θ",
-            "τ/θ"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Power in rotation P = :",
-          "options": [
-            "τ/ω",
-            "τ·ω",
-            "τ·θ",
-            "τ+ω"
-          ],
-          "answer": "B"
-        }
-      ]
-    },
-    {
-      "week": 20,
-      "topic": "Rotational Motion – Rolling Motion, Theorems of MOI",
-      "questions": [
-        {
-          "question": "A body rolling without slipping has v_cm equal to:",
-          "options": [
-            "R/ω",
-            "Rω",
-            "R·ω²",
-            "R+ω"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "KE of a rolling body:",
-          "options": [
-            "½Iω²",
-            "½Mv²",
-            "½Mv² + ½Iω²",
-            "Mv²+Iω²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a ring rolling, fraction of KE in rotation:",
-          "options": [
-            "⅓",
-            "½",
-            "⅖",
-            "⅕"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For a solid disc rolling, KE_rot / KE_total:",
-          "options": [
-            "⅓",
-            "½",
-            "⅖",
-            "⅕"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For a solid sphere rolling, KE_rot / KE_total:",
-          "options": [
-            "3/7",
-            "⅖",
-            "½",
-            "2/7"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In rolling without slipping, friction does:",
-          "options": [
-            "Infinite work",
-            "Positive work",
-            "Negative work",
-            "No work"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The direction of friction in pure rolling on horizontal surface is:",
-          "options": [
-            "Backward",
-            "Forward",
-            "Zero (static friction adjusts)",
-            "Depends"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A solid sphere, hollow sphere, disc, and ring roll down an incline. Which reaches first?",
-          "options": [
-            "Solid sphere",
-            "Hollow sphere",
-            "Disc",
-            "Ring"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Acceleration of solid sphere rolling down incline θ:",
-          "options": [
-            "g sinθ",
-            "(5/7)g sinθ",
-            "(2/3)g sinθ",
-            "(3/5)g sinθ"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Acceleration of disc rolling down incline θ:",
-          "options": [
-            "g sinθ",
-            "(2/3)g sinθ",
-            "(5/7)g sinθ",
-            "½g sinθ"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Acceleration of ring rolling down incline θ:",
-          "options": [
-            "½g sinθ",
-            "g sinθ",
-            "(2/3)g sinθ",
-            "(5/7)g sinθ"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In pure rolling, contact point has velocity:",
-          "options": [
-            "2v",
-            "v",
-            "Zero",
-            "½v"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Top of a rolling wheel has velocity:",
-          "options": [
-            "½v",
-            "v",
-            "Zero",
-            "2v"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Parallel axis theorem gives MOI about a parallel axis distance d from COM axis:",
-          "options": [
-            "I_cm/d²",
-            "I_cm - Md²",
-            "Md²",
-            "I_cm + Md²"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "MOI of rod of length L about axis through one end (M=mass):",
-          "options": [
-            "ML²/12",
-            "ML²/3",
-            "ML²/6",
-            "ML²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "MOI of disc about a tangent in plane:",
-          "options": [
-            "(5/4)MR²",
-            "½MR²",
-            "MR²",
-            "(3/2)MR²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "MOI of disc about diameter:",
-          "options": [
-            "MR²",
-            "½MR²",
-            "¼MR²",
-            "⅖MR²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "MOI of ring about diameter:",
-          "options": [
-            "⅖MR²",
-            "MR²",
-            "¼MR²",
-            "½MR²"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For a rolling ring, rotational KE = translational KE ×",
-          "options": [
-            "1",
-            "2",
-            "½",
-            "¼"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Total KE of rolling sphere = Translational KE × :",
-          "options": [
-            "3/2",
-            "5/7",
-            "7/5",
-            "2/3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Condition for pure rolling:",
-          "options": [
-            "v > Rω",
-            "v = Rω",
-            "v < Rω",
-            "v = R/ω"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A hoop (ring) and disc roll down same incline. Which is faster at bottom?",
-          "options": [
-            "Both same",
-            "Ring",
-            "Disc",
-            "Cannot say"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "MOI of solid cylinder about its axis (M=mass, R=radius):",
+          "question": "The moment of inertia of a uniform disc of mass M and radius R about its central axis is:",
           "options": [
             "½MR²",
             "MR²",
             "⅖MR²",
             "⅓MR²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Much of the mass is closer to the axis than in a ring."
         },
         {
-          "question": "A rolling body's total KE is shared between translation and rotation. For ring ratio is:",
+          "question": "A uniform disc of mass 4 kg and radius 0.5 m has a moment of inertia about its central axis of:",
           "options": [
-            "2:1",
-            "1:1",
-            "1:2",
-            "3:1"
+            "1 kg m²",
+            "2 kg m²",
+            "0.25 kg m²",
+            "0.5 kg m²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "½ × 4 × 0.25."
         },
         {
-          "question": "Perpendicular axis theorem for disc: I_z (through centre ⊥ plane) = :",
+          "question": "The moment of inertia of a solid sphere about a diameter is:",
           "options": [
-            "⅓MR²",
-            "¼MR²",
-            "MR²",
-            "I_x + I_y where both = ¼MR², so ½MR²"
+            "⅔MR²",
+            "⅖MR²",
+            "½MR²",
+            "MR²"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "A hollow sphere has ⅔MR²."
+        },
+        {
+          "question": "The moment of inertia of a thin rod of length L about a perpendicular axis through its centre is:",
+          "options": [
+            "ML²/3",
+            "ML²/2",
+            "ML²/12",
+            "ML²"
+          ],
+          "answer": "C",
+          "explanation": "About one end it is ML²/3."
+        },
+        {
+          "question": "A uniform 3 kg rod 2 m long has a moment of inertia about its centre (perpendicular axis) of:",
+          "options": [
+            "4 kg m²",
+            "1 kg m²",
+            "3 kg m²",
+            "0.5 kg m²"
+          ],
+          "answer": "B",
+          "explanation": "3 × 4 ÷ 12."
+        },
+        {
+          "question": "A ring and a disc have the same mass and radius. About their central axes, the ring has:",
+          "options": [
+            "the larger moment of inertia",
+            "the smaller moment of inertia",
+            "the same moment of inertia",
+            "zero moment of inertia"
+          ],
+          "answer": "A",
+          "explanation": "Its mass is all at the rim."
+        },
+        {
+          "question": "The radius of gyration k of a body is defined by:",
+          "options": [
+            "I = Mk",
+            "I = M/k²",
+            "k = MI",
+            "I = Mk²"
+          ],
+          "answer": "D",
+          "explanation": "It is the distance at which all the mass could be placed to give the same I."
+        },
+        {
+          "question": "For a uniform disc about its central axis, the radius of gyration is:",
+          "options": [
+            "R",
+            "R/2",
+            "R/√2",
+            "√2 R"
+          ],
+          "answer": "C",
+          "explanation": "½MR² = Mk²."
+        },
+        {
+          "question": "Rotational kinetic energy is:",
+          "options": [
+            "½Iω²",
+            "Iω²",
+            "½Iω",
+            "½mω²"
+          ],
+          "answer": "A",
+          "explanation": "It is the rotational form of ½mv²."
+        },
+        {
+          "question": "A disc with I = 0.5 kg m² spins at 4 rad/s. Its rotational kinetic energy is:",
+          "options": [
+            "2 J",
+            "4 J",
+            "8 J",
+            "1 J"
+          ],
+          "answer": "B",
+          "explanation": "½ × 0.5 × 16."
+        },
+        {
+          "question": "Flywheels in engines have a large moment of inertia so that they:",
+          "options": [
+            "speed up and slow down quickly",
+            "make the engine much lighter",
+            "stop rotating easily",
+            "keep the speed of rotation steady"
+          ],
+          "answer": "D",
+          "explanation": "They resist sudden changes in angular velocity."
+        },
+        {
+          "question": "The SI unit of moment of inertia is:",
+          "options": [
+            "kg m",
+            "kg m² s⁻¹",
+            "kg m²",
+            "N m"
+          ],
+          "answer": "C",
+          "explanation": "Its dimensions are [M L²]."
+        },
+        {
+          "question": "For constant angular acceleration, the equation corresponding to v = u + at is:",
+          "options": [
+            "ω = ω₀ + αt",
+            "ω = ω₀ + αθ",
+            "θ = ω₀ + αt",
+            "α = ω₀ + ωt"
+          ],
+          "answer": "A",
+          "explanation": "Linear quantities are replaced by angular ones."
+        },
+        {
+          "question": "A wheel starts from rest with α = 2 rad/s². After 5 s, its angular velocity is:",
+          "options": [
+            "2.5 rad/s",
+            "10 rad/s",
+            "25 rad/s",
+            "7 rad/s"
+          ],
+          "answer": "B",
+          "explanation": "ω = 0 + 2 × 5."
+        },
+        {
+          "question": "That wheel (from rest, α = 2 rad/s², 5 s) turns through an angle of:",
+          "options": [
+            "10 rad",
+            "50 rad",
+            "5 rad",
+            "25 rad"
+          ],
+          "answer": "D",
+          "explanation": "θ = ½ × 2 × 25."
+        },
+        {
+          "question": "A fan spinning at 30 rad/s slows uniformly and stops in 10 s. Its angular acceleration is:",
+          "options": [
+            "−3 rad/s²",
+            "3 rad/s²",
+            "−300 rad/s²",
+            "−0.33 rad/s²"
+          ],
+          "answer": "A",
+          "explanation": "α = (0 − 30) ÷ 10."
+        },
+        {
+          "question": "The equation ω² = ω₀² + 2αθ is the rotational form of:",
+          "options": [
+            "s = ut + ½at²",
+            "v = u + at",
+            "v² = u² + 2as",
+            "F = ma"
+          ],
+          "answer": "C",
+          "explanation": "θ replaces s and α replaces a."
+        },
+        {
+          "question": "In rotational motion, the quantity that plays the part of mass is:",
+          "options": [
+            "angular velocity",
+            "torque",
+            "moment of inertia",
+            "angular displacement"
+          ],
+          "answer": "C",
+          "explanation": "It measures rotational inertia."
+        },
+        {
+          "question": "A solid sphere and a hollow sphere have the same mass and radius. The one with the larger moment of inertia is the:",
+          "options": [
+            "hollow sphere",
+            "solid sphere",
+            "neither; they are equal",
+            "the one rotating faster"
+          ],
+          "answer": "A",
+          "explanation": "⅔MR² is greater than ⅖MR²."
+        },
+        {
+          "question": "A tightrope walker carries a long pole mainly to:",
+          "options": [
+            "reduce their total mass",
+            "lower their walking speed",
+            "increase their weight on the rope",
+            "increase their moment of inertia"
+          ],
+          "answer": "D",
+          "explanation": "This makes it harder to topple quickly."
+        },
+        {
+          "question": "The angular displacement of a wheel making 10 full turns is:",
+          "options": [
+            "10 rad",
+            "20π rad",
+            "10π rad",
+            "2π rad"
+          ],
+          "answer": "B",
+          "explanation": "Each turn is 2π radians."
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "topic": "System of Particles and Rotational Motion – Rotational Dynamics, Conservation of Angular Momentum and Rolling",
+      "questions": [
+        {
+          "question": "The rotational form of Newton's second law is:",
+          "options": [
+            "F = Iα",
+            "τ = mα",
+            "τ = Iα",
+            "L = Iτ"
+          ],
+          "answer": "C",
+          "explanation": "Torque causes angular acceleration."
+        },
+        {
+          "question": "A torque of 10 N m acts on a wheel with I = 2 kg m². Its angular acceleration is:",
+          "options": [
+            "20 rad/s²",
+            "5 rad/s²",
+            "0.2 rad/s²",
+            "12 rad/s²"
+          ],
+          "answer": "B",
+          "explanation": "α = τ/I."
+        },
+        {
+          "question": "A 10 N force pulls a rope wound round a wheel of radius 0.2 m and I = 0.1 kg m². The angular acceleration is:",
+          "options": [
+            "20 rad/s²",
+            "2 rad/s²",
+            "200 rad/s²",
+            "0.2 rad/s²"
+          ],
+          "answer": "A",
+          "explanation": "τ = 10 × 0.2 = 2 N m; α = 2 ÷ 0.1."
+        },
+        {
+          "question": "The work done by a constant torque τ turning a body through angle θ is:",
+          "options": [
+            "τ/θ",
+            "½τθ²",
+            "τω",
+            "τθ"
+          ],
+          "answer": "D",
+          "explanation": "This is the rotational form of W = Fs."
+        },
+        {
+          "question": "The power delivered by a torque τ rotating a shaft at angular velocity ω is:",
+          "options": [
+            "τ/ω",
+            "½τω²",
+            "τω",
+            "τθ"
+          ],
+          "answer": "C",
+          "explanation": "P = Fv in rotational form."
+        },
+        {
+          "question": "A motor supplies 20 N m of torque at 50 rad/s. Its power is:",
+          "options": [
+            "1 kW",
+            "2.5 W",
+            "70 W",
+            "10 kW"
+          ],
+          "answer": "A",
+          "explanation": "20 × 50 = 1,000 W."
+        },
+        {
+          "question": "The angular momentum of a body rotating about a fixed axis is:",
+          "options": [
+            "½Iω²",
+            "Iω",
+            "Iα",
+            "mω"
+          ],
+          "answer": "B",
+          "explanation": "It is the rotational form of mv."
+        },
+        {
+          "question": "A skater spinning with I = 4 kg m² pulls in her arms, reducing I to 2 kg m². Her angular velocity:",
+          "options": [
+            "halves",
+            "stays the same",
+            "becomes four times as large",
+            "doubles"
+          ],
+          "answer": "D",
+          "explanation": "I₁ω₁ = I₂ω₂."
+        },
+        {
+          "question": "When that skater (I halved, ω doubled) pulls her arms in, her rotational kinetic energy:",
+          "options": [
+            "decreases",
+            "stays the same",
+            "increases",
+            "becomes zero"
+          ],
+          "answer": "C",
+          "explanation": "½Iω² doubles; she does work pulling her arms in."
+        },
+        {
+          "question": "A diver tucks in their body during a dive in order to:",
+          "options": [
+            "spin faster",
+            "fall faster",
+            "spin more slowly",
+            "stop spinning"
+          ],
+          "answer": "A",
+          "explanation": "Reducing I increases ω, since angular momentum is conserved."
+        },
+        {
+          "question": "A collapsing star spins faster as it shrinks because:",
+          "options": [
+            "its mass increases greatly as it shrinks",
+            "its angular momentum is conserved while I falls",
+            "gravity adds extra angular momentum to it",
+            "its temperature rises as it collapses"
+          ],
+          "answer": "B",
+          "explanation": "Neutron stars can spin hundreds of times a second."
+        },
+        {
+          "question": "For a wheel rolling without slipping, the speed of its centre and its angular velocity are related by:",
+          "options": [
+            "v = ω/R",
+            "v = 2ωR",
+            "v = ω²R",
+            "v = ωR"
+          ],
+          "answer": "D",
+          "explanation": "There is no slipping at the contact point."
+        },
+        {
+          "question": "For a wheel rolling without slipping, the point in contact with the ground is:",
+          "options": [
+            "momentarily at rest",
+            "moving at v",
+            "moving at 2v",
+            "moving backwards at v"
+          ],
+          "answer": "A",
+          "explanation": "Translation and rotation cancel there."
+        },
+        {
+          "question": "For a wheel rolling without slipping, the topmost point moves at:",
+          "options": [
+            "v",
+            "zero",
+            "2v",
+            "v/2"
+          ],
+          "answer": "C",
+          "explanation": "Translation and rotation add there."
+        },
+        {
+          "question": "The total kinetic energy of a body rolling without slipping is:",
+          "options": [
+            "½mv²",
+            "½Iω²",
+            "½mv²(1 + k²/R²)",
+            "½mv²(1 − k²/R²)"
+          ],
+          "answer": "C",
+          "explanation": "It is the sum of translational and rotational kinetic energy."
+        },
+        {
+          "question": "For a disc rolling without slipping, the fraction of its kinetic energy that is rotational is:",
+          "options": [
+            "1/3",
+            "1/2",
+            "2/3",
+            "1/4"
+          ],
+          "answer": "A",
+          "explanation": "Rotational ¼mv², total ¾mv²."
+        },
+        {
+          "question": "For a ring rolling without slipping, the fraction of its kinetic energy that is rotational is:",
+          "options": [
+            "1/3",
+            "2/3",
+            "1/4",
+            "1/2"
+          ],
+          "answer": "D",
+          "explanation": "Rotational ½mv², total mv²."
+        },
+        {
+          "question": "A solid sphere, a disc and a ring roll from rest down the same slope. The first to reach the bottom is the:",
+          "options": [
+            "ring",
+            "solid sphere",
+            "disc",
+            "all arrive together"
+          ],
+          "answer": "B",
+          "explanation": "It has the smallest k²/R², so least energy goes into rotation."
+        },
+        {
+          "question": "A disc rolls from rest down a slope of height 3 m (g = 10 m/s²). Its speed at the bottom is about:",
+          "options": [
+            "7.7 m/s",
+            "5.5 m/s",
+            "4.0 m/s",
+            "6.3 m/s"
+          ],
+          "answer": "D",
+          "explanation": "v² = 2gh ÷ (1 + ½) = 60 ÷ 1.5 = 40."
+        },
+        {
+          "question": "A body rolls rather than slides down a slope. Compared with sliding without friction, it reaches the bottom:",
+          "options": [
+            "faster",
+            "more slowly",
+            "at the same speed",
+            "with more energy"
+          ],
+          "answer": "B",
+          "explanation": "Some potential energy becomes rotational kinetic energy."
+        },
+        {
+          "question": "In the analogy between linear and rotational motion, torque corresponds to:",
+          "options": [
+            "force",
+            "mass",
+            "velocity",
+            "momentum"
+          ],
+          "answer": "A",
+          "explanation": "Moment of inertia corresponds to mass."
+        },
+        {
+          "question": "Angular momentum about an axis is conserved for a body when:",
+          "options": [
+            "no external force acts on it at all",
+            "it is moving in a straight line",
+            "no external torque acts about that axis",
+            "its kinetic energy is constant"
+          ],
+          "answer": "C",
+          "explanation": "Forces through the axis produce no torque."
+        },
+        {
+          "question": "A wheel with I = 2 kg m² rotating at 10 rad/s is brought to rest in 5 s. The average braking torque is:",
+          "options": [
+            "4 N m",
+            "10 N m",
+            "20 N m",
+            "100 N m"
+          ],
+          "answer": "A",
+          "explanation": "α = −2 rad/s²; τ = 2 × 2."
+        },
+        {
+          "question": "For rolling without slipping on a rough surface, the friction at the point of contact does:",
+          "options": [
+            "large positive work",
+            "large negative work",
+            "work equal to the kinetic energy",
+            "no work"
+          ],
+          "answer": "D",
+          "explanation": "The contact point does not slide."
+        },
+        {
+          "question": "The Earth's angular momentum about its own axis stays nearly constant because:",
+          "options": [
+            "it has no moment of inertia at all",
+            "external torques on it are very small",
+            "it is not really rotating at all",
+            "the Sun keeps pushing it round"
+          ],
+          "answer": "B",
+          "explanation": "So the length of the day changes only very slowly."
         }
       ]
     },
