@@ -11242,1125 +11242,1125 @@
     },
     {
       "week": 41,
-      "topic": "Waves – Vibrations of Strings & Air Columns (Organ Pipes)",
+      "topic": "Waves – The Speed of Travelling Waves",
       "questions": [
         {
-          "id": "p11-w41-q1",
-          "question": "A closed organ pipe is closed at:",
+          "question": "The speed of a transverse wave on a stretched string is:",
           "options": [
-            "Middle",
-            "Both ends",
-            "Neither end",
-            "One end"
+            "v = √(T/μ)",
+            "v = √(μ/T)",
+            "v = Tμ",
+            "v = T/μ²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "T is the tension and μ the mass per unit length."
         },
         {
-          "id": "p11-w41-q2",
-          "question": "An open organ pipe is open at:",
+          "question": "A string with tension 100 N and mass per unit length 0.01 kg/m carries waves at:",
           "options": [
-            "Middle",
-            "One end",
-            "Neither end",
-            "Both ends"
+            "10 m/s",
+            "1,000 m/s",
+            "1 m/s",
+            "100 m/s"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "√(100/0.01) = √10,000."
         },
         {
-          "id": "p11-w41-q3",
-          "question": "Closed end of an organ pipe is a:",
+          "question": "If the tension in a string is made four times as large, the wave speed:",
           "options": [
-            "Pressure node",
-            "Displacement antinode",
-            "Displacement node / pressure antinode",
-            "Neither"
+            "becomes four times as large",
+            "doubles",
+            "halves",
+            "stays the same"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "v ∝ √T."
         },
         {
-          "id": "p11-w41-q4",
-          "question": "Open end of an organ pipe is a:",
+          "question": "A thicker string of the same material and tension carries waves:",
           "options": [
-            "Displacement node",
-            "Displacement antinode / pressure node",
-            "Pressure antinode",
-            "Neither"
+            "faster",
+            "at the same speed",
+            "more slowly",
+            "only longitudinally"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It has a larger μ."
         },
         {
-          "id": "p11-w41-q5",
-          "question": "Fundamental frequency of closed pipe of length L is:",
+          "question": "The speed of a wave in a given medium depends on the:",
           "options": [
-            "4v/L",
-            "v/2L",
-            "v/L",
-            "v/4L"
+            "amplitude of the source",
+            "properties of the medium",
+            "frequency of the source",
+            "loudness of the sound"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Changing the frequency changes the wavelength instead."
         },
         {
-          "id": "p11-w41-q6",
-          "question": "Fundamental frequency of open pipe of length L is:",
+          "question": "When a wave passes from one medium into another, the quantity that stays the same is its:",
           "options": [
-            "v/4L",
-            "v/2L",
-            "v/L",
-            "2v/L"
+            "frequency",
+            "speed",
+            "wavelength",
+            "direction in all cases"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The frequency is fixed by the source."
         },
         {
-          "id": "p11-w41-q7",
-          "question": "Closed organ pipe supports:",
+          "question": "The speed of longitudinal waves in a solid rod is:",
           "options": [
-            "All harmonics",
-            "Only even harmonics",
-            "Only odd harmonics",
-            "No harmonics"
+            "v = √(ρ/Y)",
+            "v = Yρ",
+            "v = √(B/Y)",
+            "v = √(Y/ρ)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Y is Young's modulus."
         },
         {
-          "id": "p11-w41-q8",
-          "question": "Open organ pipe supports:",
+          "question": "The speed of sound in a fluid is:",
           "options": [
-            "None",
-            "Only odd",
-            "Only even",
-            "All harmonics"
+            "v = √(ρ/B)",
+            "v = Bρ",
+            "v = √(B/ρ)",
+            "v = √(Y/B)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "B is the bulk modulus."
         },
         {
-          "id": "p11-w41-q9",
-          "question": "The 3rd harmonic of closed pipe has frequency:",
+          "question": "Sound generally travels fastest in:",
           "options": [
-            "v/4L",
-            "3v/2L",
-            "3v/4L",
-            "v/2L"
+            "solids",
+            "liquids",
+            "gases",
+            "a vacuum"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Solids have much larger elastic moduli."
         },
         {
-          "id": "p11-w41-q10",
-          "question": "An open pipe and closed pipe of same length have fundamental ratio:",
+          "question": "The speed of sound in water is about:",
           "options": [
-            "1:2",
-            "2:1 (open:closed)",
-            "1:1",
-            "4:1"
+            "340 m/s",
+            "1,500 m/s",
+            "5,000 m/s",
+            "3 × 10⁸ m/s"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is used in sonar calculations."
         },
         {
-          "id": "p11-w41-q11",
-          "question": "If a closed pipe's length doubles, fundamental frequency:",
+          "question": "The speed of sound in dry air at 20 °C is about:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Quadruples",
-            "Unchanged"
+            "3,430 m/s",
+            "34 m/s",
+            "3 × 10⁸ m/s",
+            "343 m/s"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "At 0 °C it is about 331 m/s."
         },
         {
-          "id": "p11-w41-q12",
-          "question": "Quality/timbre of sound depends on:",
+          "question": "Newton assumed sound in air travelled isothermally. His formula v = √(P/ρ) gave a value that was:",
           "options": [
-            "Presence of harmonics (overtones)",
-            "Loudness only",
-            "Pitch only",
-            "Speed only"
+            "about 15% too high",
+            "exactly correct",
+            "about 15% too low",
+            "ten times too high"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It gave about 280 m/s."
         },
         {
-          "id": "p11-w41-q13",
-          "question": "Loudness of sound depends on:",
+          "question": "Laplace corrected Newton's formula by assuming that sound waves in air are:",
           "options": [
-            "Frequency only",
-            "Amplitude squared (intensity)",
-            "Wavelength",
-            "Phase"
+            "adiabatic, giving v = √(γP/ρ)",
+            "isothermal, giving v = √(P/ρ)",
+            "isobaric, giving v = √(P/γρ)",
+            "isochoric, giving v = P/ρ"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Compressions happen too fast for heat to flow."
         },
         {
-          "id": "p11-w41-q14",
-          "question": "Pitch of sound depends on:",
+          "question": "At a fixed temperature, changing the pressure of air:",
           "options": [
-            "Direction",
-            "Amplitude",
-            "Phase",
-            "Frequency"
+            "doubles the speed of sound in it",
+            "does not change the speed of sound",
+            "halves the speed of sound in it",
+            "stops sound travelling through it"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "P/ρ stays constant at constant temperature."
         },
         {
-          "id": "p11-w41-q15",
-          "question": "Audible range for humans is approximately:",
+          "question": "The speed of sound in a gas is proportional to:",
           "options": [
-            "1 kHz to 100 kHz",
-            "0 to 100 Hz",
-            "20 Hz to 20 kHz",
-            "100 kHz to 1 MHz"
+            "T, where T is absolute temperature",
+            "T², where T is absolute temperature",
+            "1/T, where T is absolute temperature",
+            "√T, where T is absolute temperature"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "v = √(γRT/M)."
         },
         {
-          "id": "p11-w41-q16",
-          "question": "Ultrasonic waves have frequency:",
+          "question": "If the absolute temperature of air is made four times as large, the speed of sound:",
           "options": [
-            "Above 20 kHz",
-            "Below 20 Hz",
-            "Between 20 and 20 kHz",
-            "Near zero"
+            "doubles",
+            "becomes four times as large",
+            "halves",
+            "stays the same"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "v ∝ √T."
         },
         {
-          "id": "p11-w41-q17",
-          "question": "Infrasonic waves have frequency:",
+          "question": "Sound travels slightly faster in humid air than in dry air because humid air:",
           "options": [
-            "Below 20 Hz",
-            "Above 20 kHz",
-            "Between 20 and 20 kHz",
-            "Exactly 10 kHz"
+            "is more dense",
+            "is always colder",
+            "is less dense",
+            "has a higher pressure"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Water vapour is lighter than nitrogen and oxygen."
         },
         {
-          "id": "p11-w41-q18",
-          "question": "End correction in organ pipes arises due to:",
+          "question": "At the same temperature, sound travels fastest in:",
           "options": [
-            "Temperature effect",
-            "Antinode forming slightly beyond open end",
-            "Friction",
-            "Phase lag"
+            "oxygen",
+            "nitrogen",
+            "hydrogen",
+            "carbon dioxide"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Hydrogen has the smallest molar mass."
         },
         {
-          "id": "p11-w41-q19",
-          "question": "For open pipe, effective length = L + 2e where e is:",
+          "question": "Thunder is heard 3 s after a lightning flash (sound speed 340 m/s). The storm is about:",
           "options": [
-            "Amplitude",
-            "Length of pipe",
-            "Wavelength",
-            "End correction per end"
+            "1 km away",
+            "100 m away",
+            "3 km away",
+            "10 km away"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "340 × 3 ≈ 1,020 m."
         },
         {
-          "id": "p11-w41-q20",
-          "question": "Speed of sound in air at 27°C is approximately:",
+          "question": "A ship's sonar pulse returns from the sea bed after 2 s (speed in water 1,500 m/s). The depth is:",
           "options": [
-            "300 m/s",
-            "331 m/s",
-            "348 m/s",
-            "400 m/s"
+            "3,000 m",
+            "750 m",
+            "6,000 m",
+            "1,500 m"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The pulse travels down and back."
         },
         {
-          "id": "p11-w41-q21",
-          "question": "A sonometer is used to study:",
+          "question": "A sound of frequency 686 Hz in air at 343 m/s has a wavelength of:",
           "options": [
-            "Vibrations of stretched strings",
-            "Beats only",
-            "Air columns",
-            "Magnets"
+            "2 m",
+            "0.5 m",
+            "1 m",
+            "0.25 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "λ = v/f."
         },
         {
-          "id": "p11-w41-q22",
-          "question": "The velocity of transverse wave on sonometer wire depends on:",
+          "question": "A sound passes from air into water. Its wavelength:",
           "options": [
-            "Tension and linear mass density",
-            "Length only",
-            "Frequency only",
-            "Amplitude"
+            "decreases",
+            "stays the same",
+            "becomes zero",
+            "increases"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Speed rises while frequency stays fixed."
         },
         {
-          "id": "p11-w41-q23",
-          "question": "Resonance tube experiment determines:",
+          "question": "Sound cannot travel through outer space because:",
           "options": [
-            "Wavelength of light",
-            "Density of water",
-            "Velocity of sound in air",
-            "Pressure"
+            "it is far too cold out there",
+            "there is no medium to carry it",
+            "the Sun's light blocks it",
+            "gravity is too weak there"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Sound is a mechanical wave."
         },
         {
-          "id": "p11-w41-q24",
-          "question": "In resonance tube, first resonance length L₁ corresponds to:",
+          "question": "Putting an ear to a railway track lets you hear a train sooner because sound:",
           "options": [
-            "3λ/4",
-            "λ/2",
-            "λ",
-            "λ/4 (approx, with end correction)"
+            "travels faster in steel than in air",
+            "travels slower in steel than in air",
+            "is louder in air than in steel",
+            "travels only in the ground"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Speed in steel is about 5,000 m/s or more."
         },
         {
-          "id": "p11-w41-q25",
-          "question": "Second resonance length in resonance tube is approximately:",
+          "question": "Guitarists tighten a string to raise its pitch because more tension:",
           "options": [
-            "λ/4",
-            "3λ/4",
-            "λ/2",
-            "λ"
+            "decreases the wave speed on the string",
+            "increases the string's mass",
+            "increases the wave speed on the string",
+            "makes the string longer"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Higher speed on the same length gives higher frequency."
         }
       ]
     },
     {
       "week": 42,
-      "topic": "Revision – Kinematics (Straight Line + Plane)",
+      "topic": "Waves – Superposition, Interference and Reflection",
       "questions": [
         {
-          "id": "p11-w42-q1",
-          "question": "Displacement is a:",
+          "question": "The principle of superposition states that the resultant displacement when waves overlap is the:",
           "options": [
-            "Scalar quantity",
-            "Vector quantity",
-            "Dimensionless",
-            "Always positive"
+            "product of the individual displacements",
+            "larger of the two displacements only",
+            "algebraic sum of the individual displacements",
+            "average of the individual displacements"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This holds for small displacements."
         },
         {
-          "id": "p11-w42-q2",
-          "question": "Distance is always:",
+          "question": "Two wave pulses travelling towards each other on a string:",
           "options": [
-            "Negative",
-            "Vector",
-            "Non-negative scalar",
-            "Zero"
+            "pass through each other unchanged",
+            "bounce off each other",
+            "destroy each other permanently",
+            "stick together and stop"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "They superpose only while overlapping."
         },
         {
-          "id": "p11-w42-q3",
-          "question": "Slope of position-time graph gives:",
+          "question": "Two waves of the same amplitude a and frequency meet in phase. The resultant amplitude is:",
           "options": [
-            "Time",
-            "Acceleration",
-            "Displacement",
-            "Velocity"
+            "a",
+            "2a",
+            "zero",
+            "a/2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is constructive interference."
         },
         {
-          "id": "p11-w42-q4",
-          "question": "Slope of velocity-time graph gives:",
+          "question": "Two waves of the same amplitude a and frequency meet with a phase difference of π. The resultant amplitude is:",
           "options": [
-            "Displacement",
-            "Acceleration",
-            "Velocity",
-            "Momentum"
+            "2a",
+            "a",
+            "a√2",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This is destructive interference."
         },
         {
-          "id": "p11-w42-q5",
-          "question": "Area under v-t graph gives:",
+          "question": "Two waves of amplitude a with phase difference φ combine to give an amplitude of:",
           "options": [
-            "Displacement",
-            "Acceleration",
-            "Speed",
-            "Time"
+            "2a sin(φ/2)",
+            "a cos φ",
+            "2a cos(φ/2)",
+            "2a cos φ"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It ranges from 2a to 0."
         },
         {
-          "id": "p11-w42-q6",
-          "question": "For uniform motion, a-t graph is:",
+          "question": "Two waves of amplitude a with phase difference 2π/3 combine to give an amplitude of:",
           "options": [
-            "Vertical line",
-            "Straight sloped line",
-            "Parabola",
-            "Horizontal line at zero"
+            "a",
+            "2a",
+            "zero",
+            "a√3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "2a cos(π/3) = a."
         },
         {
-          "id": "p11-w42-q7",
-          "question": "First equation of motion: v = :",
+          "question": "Constructive interference occurs when the path difference between two waves is:",
           "options": [
-            "u² + 2as",
-            "u + at",
-            "s + ut",
-            "at²"
+            "an odd number of half wavelengths",
+            "a whole number of wavelengths",
+            "exactly a quarter wavelength",
+            "any value at all"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The waves then arrive in phase."
         },
         {
-          "id": "p11-w42-q8",
-          "question": "Second equation of motion: s = :",
+          "question": "Destructive interference occurs when the path difference is:",
           "options": [
-            "v² - u²",
-            "u + at",
-            "ut + ½at²",
-            "a/t"
+            "a whole number of wavelengths",
+            "exactly zero",
+            "twice the wavelength",
+            "an odd number of half wavelengths"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The waves then arrive in antiphase."
         },
         {
-          "id": "p11-w42-q9",
-          "question": "Third equation of motion: v² = :",
+          "question": "When two waves interfere destructively, their energy is:",
           "options": [
-            "u² + 2as",
-            "u + at",
-            "ut + ½at²",
-            "2as"
+            "redistributed to other places",
+            "destroyed completely at that point",
+            "turned into mass in the medium",
+            "doubled at the point of cancelling"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Energy is conserved overall."
         },
         {
-          "id": "p11-w42-q10",
-          "question": "A ball dropped from rest falls with acceleration (ignore air resistance):",
+          "question": "Noise-cancelling headphones work by:",
           "options": [
-            "g downward",
-            "g upward",
-            "Zero",
-            "Variable"
+            "absorbing all sound with thick padding",
+            "amplifying the noise outside",
+            "producing sound in antiphase to the noise",
+            "reflecting the noise back out"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The waves interfere destructively."
         },
         {
-          "id": "p11-w42-q11",
-          "question": "Time of flight for vertical projection upward with speed u:",
+          "question": "A pulse on a string reflects from a rigid (fixed) end. The reflected pulse is:",
           "options": [
-            "u²/g",
-            "u/g",
-            "2u/g",
-            "u/2g"
+            "upright",
+            "doubled in size",
+            "inverted",
+            "absorbed completely"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "There is a phase change of π."
         },
         {
-          "id": "p11-w42-q12",
-          "question": "Maximum height of vertical projection: H = :",
+          "question": "A pulse on a string reflects from a free end. The reflected pulse is:",
           "options": [
-            "u/(2g)",
-            "u²/(2g)",
-            "2u/g",
-            "ug"
+            "upright",
+            "inverted",
+            "absorbed completely",
+            "turned into sound"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "There is no phase change."
         },
         {
-          "id": "p11-w42-q13",
-          "question": "Range of projectile (level ground): R = :",
+          "question": "At a rigid boundary, the phase change of the reflected wave is:",
           "options": [
-            "u/g",
-            "u² sinθ/g",
-            "u sin(2θ)/g",
-            "u² sin(2θ)/g"
+            "zero",
+            "π/2",
+            "2π",
+            "π"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The displacement at the boundary must stay zero."
         },
         {
-          "id": "p11-w42-q14",
-          "question": "Maximum range of projectile is achieved at angle:",
+          "question": "A pulse travels from a light string into a heavier string. The reflected pulse is:",
           "options": [
-            "30°",
-            "45°",
-            "60°",
-            "90°"
+            "upright",
+            "inverted",
+            "absent",
+            "faster"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The heavier string acts like a more rigid boundary."
         },
         {
-          "id": "p11-w42-q15",
-          "question": "Time of flight of projectile: T = :",
+          "question": "A pulse travels from a heavy string into a lighter string. The reflected pulse is:",
           "options": [
-            "2u sinθ/g",
-            "u sinθ/g",
-            "u cosθ/g",
-            "2u cosθ/g"
+            "inverted",
+            "absent",
+            "faster than before",
+            "upright"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The lighter string acts like a free end."
         },
         {
-          "id": "p11-w42-q16",
-          "question": "Maximum height of projectile: H = :",
+          "question": "When a wave is partly transmitted into a new string, the transmitted pulse is:",
           "options": [
-            "u sinθ/g",
-            "u² cos²θ/(2g)",
-            "u² sin²θ/(2g)",
-            "u²/g"
+            "always inverted",
+            "always upright",
+            "always absent",
+            "always doubled"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Only the reflected pulse can be inverted."
         },
         {
-          "id": "p11-w42-q17",
-          "question": "A projectile's horizontal component of velocity (no air resistance):",
+          "question": "An echo is an example of the:",
           "options": [
-            "Oscillates",
-            "Increases",
-            "Decreases",
-            "Stays constant"
+            "reflection of sound",
+            "refraction of sound",
+            "interference of sound",
+            "absorption of sound"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Sound reflects from large hard surfaces."
         },
         {
-          "id": "p11-w42-q18",
-          "question": "In 2D motion, motion along x and y can be analyzed:",
+          "question": "For an echo to be heard separately, the reflecting surface must be at least about:",
           "options": [
-            "Independently",
-            "Only together",
-            "Only on straight line",
-            "Randomly"
+            "1.7 m away",
+            "170 m away",
+            "17 m away",
+            "1 m away"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The echo must arrive at least 0.1 s later."
         },
         {
-          "id": "p11-w42-q19",
-          "question": "Relative velocity of A w.r.t. B = v_A - v_B; if both in same direction:",
+          "question": "Two loudspeakers play the same note in phase. A listener 0.5 λ further from one speaker than the other hears:",
           "options": [
-            "Divide",
-            "Add magnitudes",
-            "Multiply",
-            "Subtract magnitudes"
+            "a quieter sound",
+            "a louder sound",
+            "exactly the same sound",
+            "a higher-pitched sound"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The waves arrive in antiphase."
         },
         {
-          "id": "p11-w42-q20",
-          "question": "A train moving at 20 m/s is passed by a car at 30 m/s same direction. Relative velocity =",
+          "question": "The superposition principle applies to waves whose displacements are:",
           "options": [
-            "50 m/s",
-            "10 m/s",
-            "30 m/s",
-            "600 m/s"
+            "very large, so the medium breaks",
+            "always zero at every point",
+            "always equal and opposite",
+            "small, so the medium behaves linearly"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Very large waves can behave non-linearly."
         },
         {
-          "id": "p11-w42-q21",
-          "question": "In uniform circular motion, speed:",
+          "question": "Concert halls are designed with soft materials on walls to:",
           "options": [
-            "Zero",
-            "Changes",
-            "Constant, velocity changes",
-            "Negative"
+            "increase every echo",
+            "reduce unwanted reflections",
+            "make sound travel faster",
+            "raise the pitch of sound"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Too much reverberation blurs speech and music."
         },
         {
-          "id": "p11-w42-q22",
-          "question": "Centripetal acceleration: a_c = :",
+          "question": "Two waves of amplitudes 3 cm and 4 cm meet exactly in phase. The resultant amplitude is:",
           "options": [
-            "v/r",
-            "v²/r",
-            "vr",
-            "r/v²"
+            "1 cm",
+            "5 cm",
+            "7 cm",
+            "12 cm"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "In phase, amplitudes add."
         },
         {
-          "id": "p11-w42-q23",
-          "question": "Instantaneous velocity = limit of:",
+          "question": "Two waves of amplitudes 3 cm and 4 cm meet exactly out of phase. The resultant amplitude is:",
           "options": [
-            "r/t",
-            "Δr × Δt",
-            "Δr/Δt as Δt → 0",
-            "average velocity"
+            "7 cm",
+            "1 cm",
+            "5 cm",
+            "0 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Out of phase, amplitudes subtract."
         },
         {
-          "id": "p11-w42-q24",
-          "question": "Dimensions of velocity:",
+          "question": "Bats find their way in the dark by:",
           "options": [
-            "[T]",
-            "[LT⁻²]",
-            "[L]",
-            "[LT⁻¹]"
+            "detecting reflected ultrasound",
+            "seeing infrared light",
+            "sensing magnetic fields",
+            "hearing thunder from far away"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is called echolocation."
         },
         {
-          "id": "p11-w42-q25",
-          "question": "A stone is thrown horizontally from a cliff; it reaches ground in time independent of:",
+          "question": "Interference patterns are evidence that sound and light both behave as:",
           "options": [
-            "Initial horizontal speed",
-            "Height",
-            "g",
-            "Mass"
+            "particles only",
+            "solids",
+            "electric currents",
+            "waves"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Particles do not cancel each other out."
         }
       ]
     },
     {
       "week": 43,
-      "topic": "Revision – Laws of Motion & Friction",
+      "topic": "Waves – Standing Waves on Strings and in Pipes",
       "questions": [
         {
-          "id": "p11-w43-q1",
-          "question": "Newton's first law is also called:",
+          "question": "A standing wave is formed when:",
           "options": [
-            "Law of momentum",
-            "Law of inertia",
-            "Law of action-reaction",
-            "Gravitation"
+            "one wave travels steadily in one direction",
+            "two waves of very different frequencies meet",
+            "a wave passes through a vacuum",
+            "two identical waves travel in opposite directions"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Usually a wave and its reflection."
         },
         {
-          "id": "p11-w43-q2",
-          "question": "Newton's second law: F = :",
+          "question": "Points on a standing wave that never move are called:",
           "options": [
-            "dp/dt",
-            "mv",
-            "ma only at low v",
-            "p/t"
+            "nodes",
+            "antinodes",
+            "crests",
+            "troughs"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Antinodes have the largest amplitude."
         },
         {
-          "id": "p11-w43-q3",
-          "question": "Newton's third law is:",
+          "question": "The distance between two neighbouring nodes in a standing wave is:",
           "options": [
-            "Inertia principle",
-            "Action-reaction pair equal and opposite",
-            "Force = ma",
-            "Gravity"
+            "λ",
+            "λ/4",
+            "λ/2",
+            "2λ"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Antinodes are also λ/2 apart."
         },
         {
-          "id": "p11-w43-q4",
-          "question": "Linear momentum is defined as:",
+          "question": "The distance between a node and the nearest antinode is:",
           "options": [
-            "F/m",
-            "ma",
-            "mv",
-            "mv²"
+            "λ/2",
+            "λ",
+            "λ/4",
+            "2λ"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "They alternate along the wave."
         },
         {
-          "id": "p11-w43-q5",
-          "question": "Conservation of momentum holds when:",
+          "question": "Unlike a travelling wave, a standing wave:",
           "options": [
-            "Any time",
-            "System is accelerating",
-            "Friction is present",
-            "Net external force is zero"
+            "does not transport energy along the medium",
+            "transports energy at the speed of light",
+            "has no nodes or antinodes at all",
+            "can only exist in a vacuum"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Energy is stored, not carried along."
         },
         {
-          "id": "p11-w43-q6",
-          "question": "A body in equilibrium has:",
+          "question": "For a string fixed at both ends, the allowed wavelengths are:",
           "options": [
-            "Maximum force",
-            "Zero net force",
-            "Variable force",
-            "Zero mass"
+            "λ = L/n",
+            "λ = 4L/n",
+            "λ = nL",
+            "λ = 2L/n"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "n = 1, 2, 3, …"
         },
         {
-          "id": "p11-w43-q7",
-          "question": "Coefficient of static friction μ_s vs kinetic friction μ_k:",
+          "question": "The fundamental frequency of a string of length L fixed at both ends is:",
           "options": [
-            "Equal",
-            "μ_s < μ_k",
-            "μ_s > μ_k",
-            "Always zero"
+            "v/L",
+            "v/2L",
+            "v/4L",
+            "2v/L"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is the first harmonic."
         },
         {
-          "id": "p11-w43-q8",
-          "question": "Kinetic friction force is:",
+          "question": "A string 0.5 m long carries waves at 100 m/s. Its fundamental frequency is:",
           "options": [
-            "Zero",
-            "mg only",
-            "Weight/2",
-            "μ_k × Normal force"
+            "50 Hz",
+            "200 Hz",
+            "25 Hz",
+            "100 Hz"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "f = v/2L."
         },
         {
-          "id": "p11-w43-q9",
-          "question": "Friction acts:",
+          "question": "The harmonics produced by a string fixed at both ends are:",
           "options": [
-            "Opposite to relative motion or tendency",
-            "Along motion",
-            "Perpendicular to motion only",
-            "Zero always"
+            "only odd multiples of f₁",
+            "all whole-number multiples of f₁",
+            "only even multiples of f₁",
+            "unrelated to f₁"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "f_n = nf₁."
         },
         {
-          "id": "p11-w43-q10",
-          "question": "On a horizontal surface with friction, a block moves with constant velocity, so net force is:",
+          "question": "A string vibrating in its third harmonic has how many nodes, including the ends?",
           "options": [
-            "Maximum",
-            "Zero",
-            "Gravity",
-            "Negative"
+            "4",
+            "3",
+            "2",
+            "6"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It has 3 loops."
         },
         {
-          "id": "p11-w43-q11",
-          "question": "The angle of friction θ satisfies:",
+          "question": "Pressing a guitar string against a fret raises the note because it:",
           "options": [
-            "μ = 1",
-            "sinθ = μ",
-            "cosθ = μ",
-            "tanθ = μ"
+            "lengthens the vibrating length",
+            "reduces the string's tension",
+            "shortens the vibrating length",
+            "adds mass to the string"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "f ∝ 1/L."
         },
         {
-          "id": "p11-w43-q12",
-          "question": "Angle of repose for a block on incline, with μ_s:",
+          "question": "At the closed end of a pipe there is always a:",
           "options": [
-            "90°",
-            "sin⁻¹(μ_s)",
-            "tan⁻¹(μ_s)",
-            "0°"
+            "displacement node",
+            "displacement antinode",
+            "pressure node",
+            "compression only"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The air cannot move there."
         },
         {
-          "id": "p11-w43-q13",
-          "question": "Tension in light string connecting two masses is:",
+          "question": "At the open end of a pipe there is approximately a:",
           "options": [
-            "Same throughout",
-            "Greater on heavier side",
-            "Zero",
-            "Variable"
+            "displacement node",
+            "pressure antinode",
+            "solid wall",
+            "displacement antinode"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The air is free to move there."
         },
         {
-          "id": "p11-w43-q14",
-          "question": "On an incline of angle θ, component of weight along incline is:",
+          "question": "The fundamental frequency of a pipe closed at one end is:",
           "options": [
-            "mg tanθ",
-            "mg cosθ",
-            "mg",
-            "mg sinθ"
+            "v/2L",
+            "v/4L",
+            "v/L",
+            "2v/L"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The pipe holds a quarter wavelength."
         },
         {
-          "id": "p11-w43-q15",
-          "question": "Normal reaction on incline of angle θ is:",
+          "question": "A pipe closed at one end produces:",
           "options": [
-            "mg sinθ",
-            "mg cosθ",
-            "mg",
-            "mg/cosθ"
+            "only even harmonics",
+            "all harmonics",
+            "only odd harmonics",
+            "no harmonics"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "f = (2n − 1)v/4L."
         },
         {
-          "id": "p11-w43-q16",
-          "question": "Banking of roads is done to:",
+          "question": "A pipe open at both ends produces:",
           "options": [
-            "Increase friction",
-            "Reduce speed",
-            "Provide centripetal force without relying on friction",
-            "Protect from wind"
+            "only odd harmonics",
+            "all harmonics",
+            "only even harmonics",
+            "no harmonics"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "f = nv/2L."
         },
         {
-          "id": "p11-w43-q17",
-          "question": "On a banked curve (frictionless), v² = :",
+          "question": "A pipe 0.25 m long, closed at one end, with sound at 340 m/s has a fundamental frequency of:",
           "options": [
-            "rg tanθ",
-            "rg sinθ",
-            "rg/cosθ",
-            "r/g"
+            "340 Hz",
+            "680 Hz",
+            "170 Hz",
+            "1,360 Hz"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "340 ÷ (4 × 0.25)."
         },
         {
-          "id": "p11-w43-q18",
-          "question": "A block on rough horizontal surface pulled by 20 N, μ_k = 0.2, m = 5 kg. If a = ? (g=10):",
+          "question": "A pipe 0.5 m long, open at both ends, with sound at 340 m/s has a fundamental frequency of:",
           "options": [
-            "2 m/s²",
-            "4 m/s²",
-            "6 m/s²",
-            "1 m/s²"
+            "170 Hz",
+            "680 Hz",
+            "85 Hz",
+            "340 Hz"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "340 ÷ (2 × 0.5)."
         },
         {
-          "id": "p11-w43-q19",
-          "question": "Free body diagram shows:",
+          "question": "Compared with an open pipe of the same length, a closed pipe has a fundamental frequency that is:",
           "options": [
-            "Only friction",
-            "Only gravity",
-            "All forces on a body",
-            "Velocity"
+            "twice as large",
+            "the same",
+            "half as large",
+            "four times as large"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "v/4L compared with v/2L."
         },
         {
-          "id": "p11-w43-q20",
-          "question": "Impulse = :",
+          "question": "The second overtone of a pipe closed at one end is which harmonic?",
           "options": [
-            "Energy",
-            "Force/time",
-            "Mass×velocity²",
-            "Change in momentum (F·Δt)"
+            "the fifth",
+            "the third",
+            "the second",
+            "the fourth"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Only odd harmonics are present: 1st, 3rd, 5th."
         },
         {
-          "id": "p11-w43-q21",
-          "question": "SI unit of impulse:",
+          "question": "The possible patterns of vibration of a system are called its:",
           "options": [
-            "N/s",
-            "N·s",
-            "J",
-            "W"
+            "beats",
+            "normal modes",
+            "echoes",
+            "pulses"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Each has its own frequency."
         },
         {
-          "id": "p11-w43-q22",
-          "question": "Rolling friction is generally:",
+          "question": "Increasing the tension in a string fixed at both ends:",
           "options": [
-            "Larger",
-            "Smaller than kinetic friction",
-            "Same",
-            "Zero"
+            "lowers all its natural frequencies",
+            "leaves its frequencies unchanged",
+            "removes all its harmonics",
+            "raises all its natural frequencies"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The wave speed increases."
         },
         {
-          "id": "p11-w43-q23",
-          "question": "Friction can be reduced by:",
+          "question": "The different 'quality' or timbre of the same note on a violin and a flute is due to:",
           "options": [
-            "Polishing and lubrication",
-            "Heating",
-            "Increasing load",
-            "Increasing area"
+            "different fundamental frequencies",
+            "different speeds of sound",
+            "different mixtures of harmonics",
+            "different amplitudes only"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The overtones differ in strength."
         },
         {
-          "id": "p11-w43-q24",
-          "question": "In a frictionless system, pulling a block needs:",
+          "question": "A string fixed at both ends has a fundamental of 200 Hz. Its third harmonic is:",
           "options": [
-            "Net force",
-            "Variable",
-            "Unlimited force",
-            "No force to keep it moving"
+            "600 Hz",
+            "400 Hz",
+            "800 Hz",
+            "300 Hz"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "3 × 200."
         },
         {
-          "id": "p11-w43-q25",
-          "question": "A bullet of mass 0.01 kg moving at 200 m/s embeds in block of 0.99 kg. Common velocity:",
+          "question": "Blowing harder into a flute can make it jump to a higher note because it:",
           "options": [
-            "200 m/s",
-            "20 m/s",
-            "2 m/s",
-            "0.2 m/s"
+            "makes the flute longer",
+            "excites a higher harmonic",
+            "lowers the speed of sound",
+            "closes one end of the flute"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The air column vibrates in a higher mode."
         }
       ]
     },
     {
       "week": 44,
-      "topic": "Revision – Work, Energy, Power & Collisions",
+      "topic": "Waves – Beats and the Characteristics of Sound",
       "questions": [
         {
-          "id": "p11-w44-q1",
-          "question": "Work done by constant force F over displacement d (angle θ):",
+          "question": "Beats are heard when two sounds:",
           "options": [
-            "Fd",
-            "Fd sinθ",
-            "Fd cosθ",
-            "F/d"
+            "of exactly the same frequency overlap",
+            "of very different frequencies overlap",
+            "are reflected from a wall",
+            "of slightly different frequencies overlap"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The loudness rises and falls regularly."
         },
         {
-          "id": "p11-w44-q2",
-          "question": "SI unit of work:",
+          "question": "The beat frequency produced by two notes of frequencies f₁ and f₂ is:",
           "options": [
-            "Pascal",
-            "Watt",
-            "Newton",
-            "Joule"
+            "f₁ + f₂",
+            "|f₁ − f₂|",
+            "(f₁ + f₂)/2",
+            "f₁f₂"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is the number of loud sounds per second."
         },
         {
-          "id": "p11-w44-q3",
-          "question": "Kinetic energy = :",
+          "question": "Two tuning forks of 256 Hz and 260 Hz sound together. The beat frequency is:",
           "options": [
-            "mgh",
-            "mv",
-            "½mv²",
-            "ma"
+            "4 Hz",
+            "516 Hz",
+            "258 Hz",
+            "2 Hz"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "260 − 256."
         },
         {
-          "id": "p11-w44-q4",
-          "question": "Work-energy theorem: W_net = :",
+          "question": "The note heard when 256 Hz and 260 Hz sound together has a frequency of about:",
           "options": [
-            "ΔKE",
-            "ΔPE",
-            "PE + KE",
-            "F × t"
+            "4 Hz",
+            "516 Hz",
+            "258 Hz",
+            "256 Hz"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is the average of the two."
         },
         {
-          "id": "p11-w44-q5",
-          "question": "Gravitational PE near Earth's surface:",
+          "question": "Musicians tune two instruments together by adjusting one until the beats:",
           "options": [
-            "mh",
-            "mgh",
-            "½mgh²",
-            "Fg"
+            "disappear",
+            "become faster",
+            "become louder",
+            "double"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "No beats means equal frequencies."
         },
         {
-          "id": "p11-w44-q6",
-          "question": "Mechanical energy is conserved when:",
+          "question": "A tuning fork of 256 Hz gives 4 beats per second with an unknown fork. The unknown frequency is:",
           "options": [
-            "Always",
-            "Friction is present",
-            "External forces act",
-            "Only conservative forces do work"
+            "260 Hz, and no other value",
+            "252 Hz, and no other value",
+            "1,024 Hz or 64 Hz",
+            "252 Hz or 260 Hz"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "More information is needed to decide."
         },
         {
-          "id": "p11-w44-q7",
-          "question": "Power = :",
+          "question": "Loading a tuning fork with a little wax:",
           "options": [
-            "Work/time",
-            "Work × time",
-            "Energy × time",
-            "Force/time"
+            "raises its frequency",
+            "lowers its frequency",
+            "leaves its frequency unchanged",
+            "stops it vibrating"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The prongs become heavier."
         },
         {
-          "id": "p11-w44-q8",
-          "question": "SI unit of power:",
+          "question": "Filing the prongs of a tuning fork:",
           "options": [
-            "Joule",
-            "Watt",
-            "Newton",
-            "Hertz"
+            "lowers its frequency",
+            "leaves its frequency unchanged",
+            "raises its frequency",
+            "doubles its amplitude"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The prongs become lighter."
         },
         {
-          "id": "p11-w44-q9",
-          "question": "1 horsepower ≈ :",
+          "question": "A 256 Hz fork gives 4 beats/s with an unknown fork. Waxing the unknown fork increases the beats to 6 per second. The unknown frequency was:",
           "options": [
-            "100 W",
-            "1000 W",
-            "746 W",
-            "10000 W"
+            "260 Hz",
+            "252 Hz",
+            "256 Hz",
+            "262 Hz"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Waxing lowered it further from 256 Hz."
         },
         {
-          "id": "p11-w44-q10",
-          "question": "1 kWh = :",
+          "question": "A 256 Hz fork gives 4 beats/s with an unknown fork. Waxing the unknown fork reduces the beats to 2 per second. The unknown frequency was:",
           "options": [
-            "3600 J",
-            "3.6 × 10⁶ J",
-            "1000 J",
-            "10⁶ J"
+            "260 Hz",
+            "252 Hz",
+            "254 Hz",
+            "258 Hz"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Waxing lowered it closer to 256 Hz."
         },
         {
-          "id": "p11-w44-q11",
-          "question": "Power can be written as P = F·v when:",
+          "question": "Beats are generally only heard clearly when the frequency difference is:",
           "options": [
-            "Zero",
-            "Perpendicular",
-            "Force is along velocity",
-            "Random"
+            "exactly zero",
+            "greater than 1,000 Hz",
+            "equal to the frequency itself",
+            "small, up to about 10 Hz"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Larger differences sound rough or like separate notes."
         },
         {
-          "id": "p11-w44-q12",
-          "question": "Elastic PE stored in a spring: U = :",
+          "question": "The pitch of a sound depends mainly on its:",
           "options": [
-            "mgh",
-            "kx",
-            "kx²",
-            "½kx²"
+            "amplitude",
+            "speed",
+            "frequency",
+            "wavelength in a vacuum"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Higher frequency means higher pitch."
         },
         {
-          "id": "p11-w44-q13",
-          "question": "An elastic collision conserves:",
+          "question": "The loudness of a sound depends mainly on its:",
           "options": [
-            "Both KE and momentum",
-            "Momentum only",
-            "KE only",
-            "Neither"
+            "amplitude",
+            "frequency",
+            "speed",
+            "period"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Larger amplitude means more energy."
         },
         {
-          "id": "p11-w44-q14",
-          "question": "In a perfectly inelastic collision:",
+          "question": "Two instruments playing the same note at the same loudness sound different because of their:",
           "options": [
-            "Nothing conserved",
-            "Separate, KE conserved",
-            "Both conserved",
-            "Objects stick together, momentum conserved"
+            "pitch, or frequency",
+            "quality, or timbre",
+            "speed in the air",
+            "wavelength in air"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Each has a different mix of overtones."
         },
         {
-          "id": "p11-w44-q15",
-          "question": "For 1D elastic collision between equal masses with one at rest:",
+          "question": "The normal range of human hearing is about:",
           "options": [
-            "Both stop",
-            "They exchange velocities",
-            "Both continue",
-            "They stick"
+            "2 Hz to 2,000 Hz",
+            "200 Hz to 200,000 Hz",
+            "20 kHz to 20 MHz",
+            "20 Hz to 20,000 Hz"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The upper limit falls with age."
         },
         {
-          "id": "p11-w44-q16",
-          "question": "Coefficient of restitution e for elastic collision:",
+          "question": "Sound with a frequency above about 20 kHz is called:",
           "options": [
-            "0.5",
-            "0",
-            "1",
-            "Negative"
+            "infrasound",
+            "audible sound",
+            "ultrasound",
+            "supersonic sound"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is used in medical scans."
         },
         {
-          "id": "p11-w44-q17",
-          "question": "For perfectly inelastic collision, e = :",
+          "question": "Sound with a frequency below about 20 Hz is called:",
           "options": [
-            "0",
-            "1",
-            "0.5",
-            "Infinity"
+            "infrasound",
+            "ultrasound",
+            "audible sound",
+            "subsonic flight"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Elephants and whales can communicate with it."
         },
         {
-          "id": "p11-w44-q18",
-          "question": "A conservative force satisfies:",
+          "question": "Ultrasound scans are used to image babies before birth because ultrasound:",
           "options": [
-            "Work always positive",
-            "Work done in closed loop = 0",
-            "Depends on path",
-            "Always zero"
+            "passes through without any reflection",
+            "is safe and reflects from tissue boundaries",
+            "is a form of harmful ionising radiation",
+            "travels faster than light in the body"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Echoes from different tissues build up an image."
         },
         {
-          "id": "p11-w44-q19",
-          "question": "Friction is a:",
+          "question": "Raising a note by one octave means:",
           "options": [
-            "Gravitational",
-            "Conservative force",
-            "Non-conservative force",
-            "Electrical"
+            "halving its frequency",
+            "doubling its amplitude",
+            "doubling its speed",
+            "doubling its frequency"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Notes an octave apart sound similar."
         },
         {
-          "id": "p11-w44-q20",
-          "question": "The area under F-x graph gives:",
+          "question": "Sound intensity level is usually measured in:",
           "options": [
-            "Work done",
-            "Power",
-            "Energy density",
-            "Impulse"
+            "decibels (dB)",
+            "hertz (Hz)",
+            "watts (W)",
+            "newtons (N)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A whisper is about 30 dB and a rock concert about 110 dB."
         },
         {
-          "id": "p11-w44-q21",
-          "question": "Power developed by a horse pulling 200 N at 5 m/s steady:",
+          "question": "Long exposure to sounds above about 85 dB can:",
           "options": [
-            "10000 W",
-            "100 W",
-            "40 W",
-            "1000 W"
+            "improve hearing",
+            "have no effect on hearing",
+            "damage hearing permanently",
+            "make sound travel faster"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Ear protection is advised in noisy workplaces."
         },
         {
-          "id": "p11-w44-q22",
-          "question": "A body of mass 2 kg falls 5 m. KE just before impact (g=10):",
+          "question": "A piano and a guitar play middle C (about 262 Hz). They have the same:",
           "options": [
-            "1000 J",
-            "50 J",
-            "10 J",
-            "100 J"
+            "mixture of overtones",
+            "shape of waveform",
+            "fundamental frequency",
+            "instrument quality"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Their overtones differ."
         },
         {
-          "id": "p11-w44-q23",
-          "question": "When a ball bounces back with lower speed, the collision is:",
+          "question": "In beats, the time between two loudest sounds is:",
           "options": [
-            "Perfectly elastic",
-            "Partially elastic",
-            "Perfectly inelastic",
-            "None"
+            "1/|f₁ − f₂|",
+            "|f₁ − f₂|",
+            "1/(f₁ + f₂)",
+            "f₁/f₂"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is the beat period."
         },
         {
-          "id": "p11-w44-q24",
-          "question": "In explosion, fragments fly apart. Momentum is conserved if:",
+          "question": "A whistle produces 5 beats per second with a 440 Hz tuning fork. If its frequency is higher, it is:",
           "options": [
-            "No external force",
-            "External force present",
-            "Always",
-            "Never"
+            "435 Hz",
+            "440 Hz",
+            "2,200 Hz",
+            "445 Hz"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "440 + 5."
         },
         {
-          "id": "p11-w44-q25",
-          "question": "Internal forces between parts of a system can change:",
+          "question": "Beats are an example of:",
           "options": [
-            "Both",
-            "Momentum, not KE",
-            "KE, not total momentum",
-            "Neither"
+            "reflection from a surface",
+            "interference varying with time",
+            "refraction between media",
+            "absorption by the air"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The phase difference between the waves keeps changing."
         }
       ]
     },
