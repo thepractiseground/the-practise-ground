@@ -17131,15 +17131,15 @@
           "explanation": "Only the ratios of the resistances matter."
         },
         {
-          "question": "In a balanced bridge where P, Q, R and S are each 10 Ω, the resistance between the cell's connection points is:",
+          "question": "A Wheatstone bridge has P = 5 Ω, Q = 10 Ω and R = 20 Ω. For balance, S must be:",
           "options": [
-            "10 Ω",
             "40 Ω",
-            "20 Ω",
-            "5 Ω"
+            "10 Ω",
+            "2.5 Ω",
+            "25 Ω"
           ],
           "answer": "A",
-          "explanation": "No current flows in the galvanometer, so two 20 Ω paths are in parallel."
+          "explanation": "P/Q = R/S, so S = QR/P = 10 × 20 ÷ 5."
         }
       ]
     },
@@ -18889,26 +18889,26 @@
           "explanation": "ε = ½Bωl² = ½ × 0.5 × 400 × 1²."
         },
         {
-          "question": "A rod on rails is pulled at constant speed v through a field B, in a circuit of resistance R. The power needed is:",
+          "question": "A rod 2 m long moves at 5 m s⁻¹ perpendicular to a 0.1 T field. The emf between its ends is:",
           "options": [
-            "B²l²v²/R",
-            "Blv/R",
-            "B²l²v/R",
-            "Blv²R"
+            "1 V",
+            "0.1 V",
+            "10 V",
+            "0.5 V"
           ],
           "answer": "A",
-          "explanation": "P = Fv, where F = IlB and I = Blv/R."
+          "explanation": "ε = Blv = 0.1 × 2 × 5."
         },
         {
-          "question": "In that case, the mechanical work done is converted into:",
+          "question": "A rod sliding on rails induces an emf that Faraday's law also predicts, because the rod changes the:",
           "options": [
-            "kinetic energy of the rod",
-            "magnetic potential energy",
-            "chemical energy",
-            "Joule heat in the circuit"
+            "resistance of the rails",
+            "strength of the field",
+            "charge on the rod",
+            "flux through the circuit"
           ],
           "answer": "D",
-          "explanation": "Energy is conserved."
+          "explanation": "The area of the circuit, and so the flux Blx, changes at the rate Blv."
         },
         {
           "question": "The emf induced in coil 2 by a changing current in coil 1 is:",
@@ -22608,15 +22608,15 @@
           "explanation": "The average intensity over the pattern is unchanged."
         },
         {
-          "question": "The fringe width in Young's experiment is:",
+          "question": "In Young's experiment, the second bright fringe from the centre is at a distance:",
           "options": [
-            "β = λ/(Dd)",
-            "β = λD/d",
-            "β = Dd/λ",
-            "β = d/(λD)"
+            "x = λD/(2d)",
+            "x = 2λD/d",
+            "x = 2λ/(Dd)",
+            "x = 2Dd/λ"
           ],
           "answer": "B",
-          "explanation": "D is the screen distance and d the slit separation."
+          "explanation": "Bright fringes are at x = nλD/d; D is the screen distance and d the slit separation."
         },
         {
           "question": "The position of the nth bright fringe from the centre is:",
@@ -22641,7 +22641,7 @@
           "explanation": "Dark fringes lie halfway between bright ones."
         },
         {
-          "question": "Light of wavelength 600 nm falls on slits 1 mm apart, with the screen 1 m away. The fringe width is:",
+          "question": "Light of wavelength 600 nm falls on slits 1 mm apart, with the screen 1 m away. The first bright fringe from the centre is at:",
           "options": [
             "0.6 mm",
             "6 mm",
@@ -22649,7 +22649,7 @@
             "1.67 mm"
           ],
           "answer": "A",
-          "explanation": "β = 600 × 10⁻⁹ × 1 ÷ 10⁻³ m."
+          "explanation": "x = λD/d = 600 × 10⁻⁹ × 1 ÷ 10⁻³ m."
         },
         {
           "question": "In Young's experiment, the central fringe is:",
@@ -22663,48 +22663,48 @@
           "explanation": "The path difference there is zero."
         },
         {
-          "question": "If the slit separation in Young's experiment is doubled, the fringe width:",
+          "question": "If the slit separation in Young's experiment is doubled, the first bright fringe moves to:",
           "options": [
-            "doubles",
-            "stays the same",
-            "halves",
-            "becomes four times"
+            "twice its distance from the centre",
+            "the same position as before",
+            "half its distance from the centre",
+            "four times its distance from the centre"
           ],
           "answer": "C",
-          "explanation": "β = λD/d."
+          "explanation": "x = λD/d, so x is inversely proportional to d."
         },
         {
-          "question": "If the screen is moved further from the slits, the fringe width:",
+          "question": "If the screen is moved further from the slits, the bright fringes move:",
           "options": [
-            "increases",
-            "decreases",
-            "stays the same",
-            "becomes zero"
+            "further from the centre",
+            "closer to the centre",
+            "to the same positions as before",
+            "all onto the central fringe"
           ],
           "answer": "A",
-          "explanation": "β is proportional to D."
+          "explanation": "x = nλD/d is proportional to D."
         },
         {
-          "question": "Red light replaces blue light in Young's experiment. The fringes become:",
+          "question": "Red light replaces blue light in Young's experiment. The first dark fringe moves:",
           "options": [
-            "narrower",
-            "wider",
-            "unchanged in width",
-            "invisible"
+            "closer to the centre",
+            "further from the centre",
+            "to the same position as before",
+            "onto the central bright fringe"
           ],
           "answer": "B",
-          "explanation": "Red light has a longer wavelength."
+          "explanation": "Red light has a longer wavelength, and x = ½λD/d."
         },
         {
-          "question": "The whole Young's apparatus is placed in water of refractive index 4/3. The fringe width:",
+          "question": "The whole Young's apparatus is placed in water of refractive index 4/3. The first bright fringe is now at:",
           "options": [
-            "increases to 4/3 of its value",
-            "stays the same",
-            "becomes zero",
-            "decreases to ¾ of its value"
+            "4/3 of its distance in air",
+            "the same distance as in air",
+            "the centre of the screen",
+            "¾ of its distance in air"
           ],
           "answer": "D",
-          "explanation": "The wavelength in water is λ/n."
+          "explanation": "The wavelength in water is λ/n, so x = λD/(nd)."
         },
         {
           "question": "With white light in Young's experiment, the central fringe is:",
@@ -22726,7 +22726,7 @@
             "completely dark"
           ],
           "answer": "A",
-          "explanation": "Blue has the smallest fringe width."
+          "explanation": "Blue has the shortest wavelength, so its first bright fringe (x = λD/d) is closest to the centre."
         },
         {
           "question": "In Young's experiment, the fringes are:",
@@ -22737,7 +22737,7 @@
             "randomly spaced"
           ],
           "answer": "B",
-          "explanation": "For small angles, β is constant."
+          "explanation": "Bright fringes at x = nλD/d are the same distance apart for small angles."
         },
         {
           "question": "If one of the two slits is covered, the fringes:",
@@ -26779,15 +26779,15 @@
           "explanation": "It repels the approaching magnet."
         },
         {
-          "question": "A magnet dropped through a vertical copper tube falls:",
+          "question": "A north pole is pulled away from a coil. The near face of the coil becomes a:",
           "options": [
-            "faster than in free fall",
-            "at exactly g",
-            "more slowly than in free fall",
-            "not at all"
+            "north pole",
+            "neutral face",
+            "south pole",
+            "positive terminal"
           ],
           "answer": "C",
-          "explanation": "Induced currents in the tube oppose its motion."
+          "explanation": "The coil attracts the retreating pole, opposing the change in flux."
         },
         {
           "question": "A rod 0.2 m long moves at 10 m s⁻¹ at right angles to a field of 0.5 T. The motional emf is:",
@@ -27914,7 +27914,7 @@
           "explanation": "4I₀ × cos² 45° = 4I₀ × ½."
         },
         {
-          "question": "Light of wavelength 500 nm falls on two slits 0.5 mm apart, with the screen 1.5 m away. The fringe width is:",
+          "question": "Light of wavelength 500 nm falls on two slits 0.5 mm apart, with the screen 1.5 m away. The first bright fringe from the centre is at:",
           "options": [
             "0.15 mm",
             "15 mm",
@@ -27922,7 +27922,7 @@
             "0.75 mm"
           ],
           "answer": "C",
-          "explanation": "β = 500 × 10⁻⁹ × 1.5 ÷ 0.5 × 10⁻³."
+          "explanation": "x = λD/d = 500 × 10⁻⁹ × 1.5 ÷ 0.5 × 10⁻³ m."
         },
         {
           "question": "In that experiment, the third bright fringe from the centre is at:",
@@ -27933,7 +27933,7 @@
             "3 mm"
           ],
           "answer": "A",
-          "explanation": "x = 3β."
+          "explanation": "x = 3λD/d."
         },
         {
           "question": "In that experiment, the first dark fringe from the centre is at:",
@@ -27944,7 +27944,7 @@
             "0.375 mm"
           ],
           "answer": "B",
-          "explanation": "x = ½β."
+          "explanation": "x = ½λD/d."
         },
         {
           "question": "At a dark fringe, the path difference between the two waves is:",
@@ -27958,15 +27958,15 @@
           "explanation": "They arrive in antiphase."
         },
         {
-          "question": "In Young's experiment, the slit separation is halved and the screen distance doubled. The fringe width becomes:",
+          "question": "In Young's experiment, the slit separation is halved and the screen distance doubled. The first bright fringe is now:",
           "options": [
-            "twice as wide",
-            "the same as before",
-            "four times as wide",
-            "half as wide"
+            "twice as far from the centre",
+            "at the same distance as before",
+            "four times as far from the centre",
+            "half as far from the centre"
           ],
           "answer": "C",
-          "explanation": "β ∝ D/d."
+          "explanation": "x = λD/d, so x ∝ D/d."
         },
         {
           "question": "A thin transparent sheet is placed over one slit in Young's experiment. The fringe pattern:",
@@ -29104,7 +29104,7 @@
           "explanation": "45° exceeds the critical angle of about 42°."
         },
         {
-          "question": "In Young's experiment with green light, the fringe width is 0.5 mm. With red light of 1.2 times the wavelength, it becomes:",
+          "question": "In Young's experiment with green light, the first bright fringe is 0.5 mm from the centre. With red light of 1.2 times the wavelength, it is at:",
           "options": [
             "0.42 mm",
             "0.5 mm",
@@ -29112,7 +29112,7 @@
             "1.2 mm"
           ],
           "answer": "C",
-          "explanation": "β ∝ λ."
+          "explanation": "x = λD/d, so x ∝ λ."
         },
         {
           "question": "Single-slit diffraction becomes more pronounced when the slit is:",
