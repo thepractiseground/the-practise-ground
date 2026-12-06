@@ -491,7 +491,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Advanced Tenses – Present Perfect & Present Perfect Continuous", quizPath: "/quiz/11/1" },
           { subject: "Maths", quizWeek: 1, topic: "Sets – Concepts, Notation & Types of Sets", quizPath: "/quiz/maths/11/1" },
-          { subject: "Physics", quizWeek: 1, topic: "Physical World – Scope, Nature of Physical Laws", quizPath: "/quiz/physics/11/1" },
+          { subject: "Physics", quizWeek: 1, topic: "Units and Measurement – SI Units, Prefixes and Conversions", quizPath: "/quiz/physics/11/1" },
           { subject: "Chemistry", quizWeek: 1, topic: "Some Basic Concepts – Matter, Laws of Chemical Combination", quizPath: "/quiz/chemistry/11/1" },
           { subject: "Biology", quizWeek: 1, topic: "The Living World – Characteristics, Biodiversity, Taxonomy", quizPath: "/quiz/biology/11/1" },
         ],
@@ -502,7 +502,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 3, topic: "Modals – Obligation, Permission, Ability & Possibility", quizPath: "/quiz/11/3" },
           { subject: "Maths", quizWeek: 5, topic: "Trigonometric Functions – Angles, Degree & Radian Measure", quizPath: "/quiz/maths/11/5" },
-          { subject: "Physics", quizWeek: 5, topic: "Motion in a Straight Line – Acceleration, Equations of Motion", quizPath: "/quiz/physics/11/5" },
+          { subject: "Physics", quizWeek: 4, topic: "Motion in a Straight Line – Position, Displacement and Velocity", quizPath: "/quiz/physics/11/4" },
           { subject: "Chemistry", quizWeek: 5, topic: "Structure of Atom – Bohr's Model, Quantum Numbers", quizPath: "/quiz/chemistry/11/5" },
           { subject: "Biology", quizWeek: 3, topic: "Biological Classification – Five Kingdom Classification", quizPath: "/quiz/biology/11/3" },
         ],
@@ -513,7 +513,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 5, topic: "Clauses – Noun, Adjective & Adverb Clauses", quizPath: "/quiz/11/5" },
           { subject: "Maths", quizWeek: 10, topic: "Complex Numbers – Modulus, Conjugate, Argand Plane", quizPath: "/quiz/maths/11/10" },
-          { subject: "Physics", quizWeek: 7, topic: "Motion in a Plane – Scalars & Vectors, Vector Addition", quizPath: "/quiz/physics/11/7" },
+          { subject: "Physics", quizWeek: 7, topic: "Motion in a Plane – Scalars, Vectors and Vector Addition", quizPath: "/quiz/physics/11/7" },
           { subject: "Chemistry", quizWeek: 10, topic: "Chemical Bonding – Covalent Bond, Lewis Structures", quizPath: "/quiz/chemistry/11/10" },
           { subject: "Biology", quizWeek: 10, topic: "Animal Kingdom – Basis of Classification", quizPath: "/quiz/biology/11/10" },
         ],
@@ -524,7 +524,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 10, topic: "Error Correction & Editing (CBSE Board Pattern)", quizPath: "/quiz/11/10" },
           { subject: "Maths", quizWeek: 15, topic: "Combinations – Formulae & Applications", quizPath: "/quiz/maths/11/15" },
-          { subject: "Physics", quizWeek: 12, topic: "Laws of Motion – Newton's Third Law, Free Body Diagrams", quizPath: "/quiz/physics/11/12" },
+          { subject: "Physics", quizWeek: 10, topic: "Laws of Motion – Inertia, Newton's First and Second Laws, Momentum and Impulse", quizPath: "/quiz/physics/11/10" },
           { subject: "Chemistry", quizWeek: 12, topic: "Chemical Bonding – Hybridization (sp, sp², sp³)", quizPath: "/quiz/chemistry/11/12" },
           { subject: "Biology", quizWeek: 15, topic: "Morphology of Flowering Plants – Root System, Stem", quizPath: "/quiz/biology/11/15" },
         ],
@@ -535,7 +535,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 18, topic: "Reading Comprehension – Factual Passages", quizPath: "/quiz/11/18" },
           { subject: "Maths", quizWeek: 18, topic: "Binomial Theorem – Applications & Middle Term", quizPath: "/quiz/maths/11/18" },
-          { subject: "Physics", quizWeek: 15, topic: "Work, Energy and Power – Work-Energy Theorem", quizPath: "/quiz/physics/11/15" },
+          { subject: "Physics", quizWeek: 13, topic: "Work, Energy and Power – Scalar Product and Work Done by a Force", quizPath: "/quiz/physics/11/13" },
           { subject: "Chemistry", quizWeek: 15, topic: "Chemical Thermodynamics – First Law, State Functions", quizPath: "/quiz/chemistry/11/15" },
           { subject: "Biology", quizWeek: 25, topic: "Cell – Cell Membrane, Endomembrane System", quizPath: "/quiz/biology/11/25" },
         ],
@@ -546,7 +546,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 25, topic: "Speech Writing – Structure, Tone & Persuasion", quizPath: "/quiz/11/25" },
           { subject: "Maths", quizWeek: 25, topic: "Conic Sections – Circle (Standard & General Form)", quizPath: "/quiz/maths/11/25" },
-          { subject: "Physics", quizWeek: 25, topic: "Mechanical Properties of Fluids – Pascal's Law, Bernoulli", quizPath: "/quiz/physics/11/25" },
+          { subject: "Physics", quizWeek: 26, topic: "Mechanical Properties of Fluids – Pressure, Pascal's Law and Buoyancy", quizPath: "/quiz/physics/11/26" },
           { subject: "Chemistry", quizWeek: 18, topic: "Equilibrium – Physical & Chemical, Law of Mass Action", quizPath: "/quiz/chemistry/11/18" },
           { subject: "Biology", quizWeek: 30, topic: "Biomolecules – Carbohydrates", quizPath: "/quiz/biology/11/30" },
         ],
@@ -557,7 +557,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 35, topic: "Discovering Tut: The Saga Continues - A.R. Williams", quizPath: "/quiz/11/35" },
           { subject: "Maths", quizWeek: 35, topic: "Statistics – Measures of Dispersion", quizPath: "/quiz/maths/11/35" },
-          { subject: "Physics", quizWeek: 35, topic: "Oscillations – Simple Harmonic Motion (SHM)", quizPath: "/quiz/physics/11/35" },
+          { subject: "Physics", quizWeek: 37, topic: "Oscillations – Periodic Motion and Simple Harmonic Motion", quizPath: "/quiz/physics/11/37" },
           { subject: "Chemistry", quizWeek: 25, topic: "Organic Chemistry – IUPAC Nomenclature", quizPath: "/quiz/chemistry/11/25" },
           { subject: "Biology", quizWeek: 35, topic: "Transport in Plants – Transpiration, Translocation", quizPath: "/quiz/biology/11/35" },
         ],
@@ -568,7 +568,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 50, topic: "Albert Einstein at School - Patrick Pringle", quizPath: "/quiz/11/50" },
           { subject: "Maths", quizWeek: 52, topic: "Revision – Statistics, Probability & Applied Maths", quizPath: "/quiz/maths/11/52" },
-          { subject: "Physics", quizWeek: 52, topic: "Comprehensive Revision – Full Syllabus", quizPath: "/quiz/physics/11/52" },
+          { subject: "Physics", quizWeek: 52, topic: "Revision – Final Mixed Quiz", quizPath: "/quiz/physics/11/52" },
           { subject: "Chemistry", quizWeek: 52, topic: "Comprehensive Revision – Full Syllabus", quizPath: "/quiz/chemistry/11/52" },
           { subject: "Biology", quizWeek: 52, topic: "Chemical Coordination – Feedback Mechanisms", quizPath: "/quiz/biology/11/52" },
         ],
