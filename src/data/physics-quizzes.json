@@ -19348,10 +19348,10 @@
         {
           "question": "The projection of a phasor on the vertical axis gives the:",
           "options": [
-            "peak value",
-            "rms value",
+            "peak (maximum) value",
+            "root-mean-square value",
             "instantaneous value",
-            "average value"
+            "average over a cycle"
           ],
           "answer": "C",
           "explanation": "This is v_m sin ωt."
@@ -20060,9 +20060,9 @@
           "question": "A transformer works only with:",
           "options": [
             "alternating current",
-            "direct current",
-            "both AC and DC",
-            "pulsed DC only"
+            "steady direct current",
+            "both AC and steady DC",
+            "a steady battery supply"
           ],
           "answer": "A",
           "explanation": "It needs a changing magnetic flux."
@@ -20160,7 +20160,7 @@
           "options": [
             "double the input",
             "half the input",
-            "zero",
+            "set by the turns ratio",
             "the same as the input"
           ],
           "answer": "D",
@@ -20236,1025 +20236,1125 @@
     },
     {
       "week": 21,
-      "topic": "Electromagnetic Waves - Displacement Current, EM Spectrum",
+      "topic": "Electromagnetic Waves – Displacement Current and the Nature of EM Waves",
       "questions": [
         {
-          "question": "Maxwell's displacement current is:",
+          "question": "Displacement current was introduced by:",
           "options": [
-            "μ₀ dΦ_B/dt",
-            "ε₀ E A",
-            "ε₀ dΦ_E/dt",
-            "μ₀ I"
+            "Heinrich Hertz",
+            "Michael Faraday",
+            "J. C. Bose",
+            "James Clerk Maxwell"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "He corrected Ampère's circuital law."
         },
         {
-          "question": "The idea of displacement current was introduced by:",
+          "question": "Displacement current is given by:",
           "options": [
-            "Faraday",
-            "Ampère",
-            "Maxwell",
-            "Hertz"
+            "i_d = μ₀ dΦ_B/dt",
+            "i_d = ε₀Φ_E",
+            "i_d = ε₀ dΦ_E/dt",
+            "i_d = dQ/ε₀"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Φ_E is the electric flux."
         },
         {
-          "question": "Displacement current exists:",
+          "question": "Displacement current arises from:",
           "options": [
-            "Only inside copper wires",
-            "Where the electric field is changing, e.g. between the plates of a charging capacitor",
-            "Only in resistors",
-            "Only in circuits with steady DC"
+            "a changing electric field",
+            "a steady electric field",
+            "a moving bar magnet",
+            "flowing electrons only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It produces a magnetic field just as a conduction current does."
         },
         {
-          "question": "Electromagnetic waves are produced by:",
+          "question": "In the gap between the plates of a charging capacitor there is:",
           "options": [
-            "Charges at rest",
-            "Accelerated charges",
-            "Charges moving with constant velocity",
-            "Neutral atoms at rest"
+            "a conduction current",
+            "a displacement current",
+            "no current of any kind",
+            "a flow of electrons"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It equals the conduction current in the wires."
         },
         {
-          "question": "In an electromagnetic wave, E and B are:",
+          "question": "Maxwell's form of Ampère's circuital law is ∮B·dl =",
           "options": [
-            "Perpendicular to each other and to the direction of travel",
-            "Parallel to each other",
-            "E along the direction of travel",
-            "B along the direction of travel"
+            "μ₀ i_c only",
+            "μ₀ i_d only",
+            "ε₀(i_c + i_d)",
+            "μ₀(i_c + i_d)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "i_c is conduction current and i_d displacement current."
         },
         {
-          "question": "Electromagnetic waves are:",
+          "question": "Maxwell's equations led to the conclusion that light is:",
           "options": [
-            "Transverse",
-            "Longitudinal",
-            "Both transverse and longitudinal",
-            "Neither transverse nor longitudinal"
+            "an electromagnetic wave",
+            "a stream of electrons",
+            "a longitudinal sound wave",
+            "a gravitational wave"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The predicted speed of EM waves matched the speed of light."
         },
         {
           "question": "The speed of electromagnetic waves in vacuum is:",
           "options": [
             "√(μ₀ε₀)",
             "μ₀ε₀",
-            "1/(μ₀ε₀)",
-            "1/√(μ₀ε₀)"
+            "1/√(μ₀ε₀)",
+            "√(μ₀/ε₀)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This works out to about 3 × 10⁸ m s⁻¹."
         },
         {
-          "question": "The speed of light in vacuum is about:",
+          "question": "The speed of electromagnetic waves in vacuum is about:",
           "options": [
-            "3 × 10⁸ m/s",
-            "3 × 10⁶ m/s",
-            "3 × 10¹⁰ m/s",
-            "340 m/s"
+            "3 × 10⁶ m s⁻¹",
+            "3 × 10¹⁰ m s⁻¹",
+            "3 × 10⁸ m s⁻¹",
+            "340 m s⁻¹"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "340 m s⁻¹ is roughly the speed of sound in air."
         },
         {
-          "question": "For an electromagnetic wave in vacuum, E₀/B₀ equals:",
+          "question": "Electromagnetic waves are produced by:",
           "options": [
-            "1/c",
-            "c²",
-            "c",
-            "1"
+            "accelerated charges",
+            "charges at rest",
+            "charges at constant velocity",
+            "neutral atoms at rest"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A charge at rest or in uniform motion does not radiate."
         },
         {
-          "question": "An electromagnetic wave has E₀ = 300 V/m. Its B₀ is:",
+          "question": "A charge oscillating at frequency ν produces EM waves of:",
           "options": [
-            "1 × 10⁻⁶ T",
-            "9 × 10¹⁰ T",
-            "1 × 10⁻⁸ T",
-            "3 × 10⁻⁶ T"
+            "double the frequency",
+            "half the frequency",
+            "zero frequency",
+            "the same frequency ν"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The fields oscillate with the source."
+        },
+        {
+          "question": "Heinrich Hertz first produced and detected EM waves in the laboratory in:",
+          "options": [
+            "1865",
+            "1887",
+            "1905",
+            "1895"
+          ],
+          "answer": "B",
+          "explanation": "Maxwell's prediction had come in the 1860s."
+        },
+        {
+          "question": "J. C. Bose produced and observed EM waves with wavelengths of:",
+          "options": [
+            "25 m to 5 m",
+            "25 km to 5 km",
+            "25 nm to 5 nm",
+            "25 mm to 5 mm"
+          ],
+          "answer": "D",
+          "explanation": "These are microwaves."
+        },
+        {
+          "question": "Guglielmo Marconi is known for:",
+          "options": [
+            "discovering X-rays in 1895",
+            "long-distance radio transmission",
+            "inventing the first laser",
+            "measuring the speed of light"
+          ],
+          "answer": "B",
+          "explanation": "He sent radio signals over many kilometres."
+        },
+        {
+          "question": "In an electromagnetic wave, the electric and magnetic fields are:",
+          "options": [
+            "at right angles to each other and to c",
+            "parallel to each other and to c",
+            "parallel to each other, at 90° to c",
+            "at 45° to each other and to c"
+          ],
+          "answer": "A",
+          "explanation": "EM waves are transverse."
+        },
+        {
+          "question": "Electromagnetic waves are:",
+          "options": [
+            "longitudinal",
+            "both kinds at once",
+            "transverse",
+            "neither kind"
+          ],
+          "answer": "C",
+          "explanation": "The fields oscillate perpendicular to the direction of travel."
         },
         {
           "question": "Electromagnetic waves:",
           "options": [
-            "Need a material medium",
-            "Can travel through a vacuum",
-            "Travel only through solids",
-            "Travel only through air"
+            "do not need a medium",
+            "need air to travel",
+            "need water to travel",
+            "need a metal wire"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They travel through the vacuum of space."
         },
         {
-          "question": "Which list is in order of increasing wavelength?",
+          "question": "An EM wave travels along the x-axis with its magnetic field along z. Its electric field oscillates along the:",
           "options": [
-            "Gamma rays, X-rays, ultraviolet, visible, infrared",
-            "Radio, microwaves, infrared, visible, ultraviolet",
-            "X-rays, gamma rays, ultraviolet, visible, infrared",
-            "Visible, ultraviolet, infrared, X-rays, gamma rays"
+            "x-axis",
+            "z-axis",
+            "nowhere; E is zero",
+            "y-axis"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "E × B points along the direction of travel."
         },
         {
-          "question": "Which electromagnetic waves have the shortest wavelength?",
+          "question": "For an EM wave in vacuum, the ratio of the amplitudes E₀/B₀ is:",
           "options": [
-            "Radio waves",
-            "Gamma rays",
-            "Microwaves",
-            "Infrared"
+            "1/c",
+            "c",
+            "c²",
+            "μ₀"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "E₀ = cB₀."
         },
         {
-          "question": "RADAR systems use:",
+          "question": "An EM wave in vacuum has an electric field amplitude of 6.3 V m⁻¹. Its magnetic field amplitude is:",
           "options": [
-            "Microwaves",
-            "Gamma rays",
-            "Ultraviolet rays",
-            "X-rays"
+            "1.9 × 10⁹ T",
+            "6.3 T",
+            "2.1 × 10⁻⁸ T",
+            "2.1 × 10⁻⁶ T"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "B₀ = E₀/c = 6.3 ÷ (3 × 10⁸)."
         },
         {
-          "question": "Doctors use which radiation to image broken bones?",
+          "question": "The speed of EM waves in a medium of permeability μ and permittivity ε is:",
           "options": [
-            "Radio waves",
-            "Infrared",
-            "Microwaves",
-            "X-rays"
+            "√(με)",
+            "1/√(με)",
+            "1/(με)",
+            "μ/ε"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is less than c in a material medium."
         },
         {
-          "question": "The ozone layer protects life by absorbing:",
+          "question": "An EM wave in vacuum has a frequency of 25 MHz. Its wavelength is:",
           "options": [
-            "Radio waves",
-            "Microwaves",
-            "Ultraviolet radiation",
-            "Visible light only"
+            "12 m",
+            "1.2 m",
+            "120 m",
+            "0.12 m"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "λ = c/ν = 3 × 10⁸ ÷ (25 × 10⁶)."
         },
         {
-          "question": "Infrared waves are often called:",
+          "question": "In vacuum, all electromagnetic waves have the same:",
           "options": [
-            "Cosmic rays",
-            "Sound waves",
-            "Matter waves",
-            "Heat waves"
+            "frequency",
+            "wavelength",
+            "energy",
+            "speed"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Visible light has wavelengths of about:",
-          "options": [
-            "1 nm to 10 nm",
-            "400 nm to 700 nm",
-            "1 mm to 1 m",
-            "10 μm to 100 μm"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "An FM station broadcasts at 100 MHz. Its wavelength is:",
-          "options": [
-            "30 m",
-            "0.3 m",
-            "300 m",
-            "3 m"
-          ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "They all travel at c."
         },
         {
           "question": "Electromagnetic waves carry:",
           "options": [
-            "Energy and momentum",
-            "Energy but no momentum",
-            "Electric charge",
-            "Mass"
+            "energy but no momentum",
+            "momentum but no energy",
+            "energy and momentum",
+            "neither energy nor momentum"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This is why they can exert pressure."
         },
         {
-          "question": "Light falling on a surface exerts pressure on it because electromagnetic waves carry:",
+          "question": "The pressure exerted by EM waves falling on a surface is called:",
           "options": [
-            "Charge",
-            "Mass",
-            "Sound energy",
-            "Momentum"
+            "radiation pressure",
+            "atmospheric pressure",
+            "osmotic pressure",
+            "vapour pressure"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is very small for everyday light."
         },
         {
-          "question": "Gamma rays are emitted by:",
+          "question": "Feeling warm in sunlight shows that EM waves:",
           "options": [
-            "Radio antennas",
-            "Outer electrons of atoms",
-            "Atomic nuclei",
-            "Vibrating molecules in warm objects"
+            "have no frequency",
+            "carry energy",
+            "need a medium",
+            "are longitudinal"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "The first person to produce and detect electromagnetic (radio) waves in a laboratory was:",
-          "options": [
-            "Newton",
-            "Hertz",
-            "Faraday",
-            "Ohm"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "When light passes from air into glass, its frequency:",
-          "options": [
-            "Increases",
-            "Decreases",
-            "Stays the same",
-            "Becomes zero"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Microwave ovens heat food mainly because microwaves:",
-          "options": [
-            "Ionise the atoms of the food",
-            "Are absorbed only by the metal walls",
-            "Start nuclear reactions in the food",
-            "Make water molecules in the food rotate and vibrate"
-          ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Energy from the Sun reaches us across empty space."
         }
       ]
     },
     {
       "week": 22,
-      "topic": "Ray Optics - Reflection, Refraction, Total Internal Reflection",
+      "topic": "Electromagnetic Waves – The Electromagnetic Spectrum",
       "questions": [
         {
-          "question": "The focal length f of a spherical mirror of radius of curvature R is:",
+          "question": "Which list is in order of increasing wavelength?",
           "options": [
-            "2R",
-            "R",
-            "R/4",
-            "R/2"
+            "visible, UV, X-rays, γ-rays",
+            "X-rays, γ-rays, visible, UV",
+            "γ-rays, X-rays, UV, visible",
+            "UV, visible, γ-rays, X-rays"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Gamma rays have the shortest wavelength."
         },
         {
-          "question": "The mirror formula is:",
+          "question": "Which of these has the highest frequency?",
           "options": [
-            "1/v − 1/u = 1/f",
-            "1/v + 1/u = 1/f",
-            "v + u = f",
-            "uv = f"
+            "gamma rays",
+            "X-rays",
+            "ultraviolet",
+            "microwaves"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Frequency increases as wavelength decreases."
         },
         {
-          "question": "A concave mirror has f = −15 cm. An object is at u = −30 cm. The image is at:",
+          "question": "Visible light has wavelengths of roughly:",
           "options": [
-            "v = +30 cm (behind the mirror)",
-            "v = −30 cm (real, in front of the mirror)",
-            "v = −10 cm",
-            "v = −15 cm"
+            "40 nm to 70 nm",
+            "400 μm to 700 μm",
+            "40 cm to 70 cm",
+            "400 nm to 700 nm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Violet is near 400 nm and red near 700 nm."
         },
         {
-          "question": "The magnification produced by a spherical mirror is:",
+          "question": "The different types of EM waves differ mainly in their:",
           "options": [
-            "m = v/u",
-            "m = u/v",
-            "m = −u/v",
-            "m = −v/u"
+            "speed in a vacuum",
+            "frequency and wavelength",
+            "being transverse or not",
+            "need for a medium"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "All travel at c in vacuum."
         },
         {
-          "question": "A convex mirror always forms an image that is:",
+          "question": "A microwave of frequency 3 GHz has a wavelength of:",
           "options": [
-            "Virtual, erect and diminished",
-            "Real, inverted and diminished",
-            "Virtual, erect and magnified",
-            "Real, erect and magnified"
+            "1 cm",
+            "1 m",
+            "100 m",
+            "10 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "λ = 3 × 10⁸ ÷ (3 × 10⁹) = 0.1 m."
         },
         {
-          "question": "Rear-view mirrors in vehicles are:",
+          "question": "Radio waves are produced by:",
           "options": [
-            "Concave mirrors",
-            "Convex mirrors",
-            "Plane mirrors only",
-            "Cylindrical mirrors"
+            "radioactive decay of nuclei",
+            "charges accelerating in wires",
+            "hot bodies such as the Sun",
+            "inner-shell electron jumps"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Antennas radiate radio waves."
         },
         {
-          "question": "Snell's law of refraction is:",
+          "question": "The AM radio broadcast band is about:",
           "options": [
-            "n₁ cos i = n₂ cos r",
-            "n₁ tan i = n₂ tan r",
-            "n₁ i = n₂ sin r",
-            "n₁ sin i = n₂ sin r"
+            "530 kHz to 1,710 kHz",
+            "88 MHz to 108 MHz",
+            "54 MHz to 890 MHz",
+            "1 GHz to 300 GHz"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Higher frequencies are used for FM and television."
         },
         {
-          "question": "The refractive index of a medium is:",
+          "question": "The FM radio broadcast band is about:",
           "options": [
-            "n = v/c",
-            "n = c × v",
-            "n = c/v",
-            "n = 1/(cv)"
+            "530 kHz to 1,710 kHz",
+            "1 GHz to 300 GHz",
+            "88 MHz to 108 MHz",
+            "400 THz to 750 THz"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Television signals use 54 MHz to 890 MHz."
         },
         {
-          "question": "The speed of light in glass of refractive index 1.5 is:",
+          "question": "Microwaves are produced by special vacuum tubes such as:",
           "options": [
-            "4.5 × 10⁸ m/s",
-            "1.5 × 10⁸ m/s",
-            "2 × 10⁸ m/s",
-            "3 × 10⁸ m/s"
+            "klystrons and magnetrons",
+            "X-ray tubes with metal targets",
+            "radioactive nuclei",
+            "hot tungsten filaments"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Gunn diodes are also used."
         },
         {
-          "question": "A ray of light passing from a rarer to a denser medium bends:",
+          "question": "Microwaves are used in:",
           "options": [
-            "Away from the normal",
-            "Towards the normal",
-            "Not at all",
-            "Along the surface"
+            "X-ray imaging",
+            "sterilising water",
+            "night-vision goggles",
+            "radar systems"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Their short wavelength suits aircraft navigation."
         },
         {
-          "question": "When viewed from directly above, the apparent depth of an object under a liquid of refractive index n is:",
+          "question": "A microwave oven heats food because the microwave frequency matches:",
           "options": [
-            "Real depth / n",
-            "Real depth × n",
-            "Real depth + n",
-            "Real depth − n"
+            "the speed of light in food",
+            "the resonance of water molecules",
+            "the colour of the food",
+            "the density of the plate"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Water molecules absorb the energy and heat up."
         },
         {
-          "question": "A tank is filled with water (n = 4/3) to a depth of 3 m. Its apparent depth, viewed from above, is:",
+          "question": "Infrared waves are sometimes called:",
           "options": [
-            "4 m",
-            "3 m",
-            "2.25 m",
-            "1.33 m"
+            "radio waves",
+            "cosmic rays",
+            "heat waves",
+            "sound waves"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "They are produced by hot bodies and molecules."
         },
         {
-          "question": "Total internal reflection occurs when light travels from a:",
+          "question": "Television remote controls usually use:",
           "options": [
-            "Rarer to a denser medium at any angle",
-            "Denser to a rarer medium at an angle smaller than the critical angle",
-            "Denser to a rarer medium at an angle greater than the critical angle",
-            "Medium into a vacuum at normal incidence"
+            "ultraviolet rays",
+            "infrared waves",
+            "X-rays",
+            "gamma rays"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Infrared LEDs send the signals."
         },
         {
-          "question": "The critical angle C for a medium of refractive index n (with respect to air) is given by:",
+          "question": "Infrared radiation helps keep the Earth warm through:",
           "options": [
-            "sin C = n",
-            "sin C = 1/n²",
-            "sin C = n − 1",
-            "sin C = 1/n"
+            "the greenhouse effect",
+            "the photoelectric effect",
+            "the Doppler effect",
+            "the Meissner effect"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Gases trap infrared radiated by the Earth's surface."
         },
         {
-          "question": "The critical angle for a medium of refractive index 2 is:",
+          "question": "Which animals can detect infrared waves?",
           "options": [
-            "60°",
-            "45°",
-            "30°",
-            "90°"
+            "honeybees",
+            "bats",
+            "dolphins",
+            "snakes"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Some snakes sense the heat of warm-blooded prey."
         },
         {
-          "question": "The critical angle for a medium of refractive index √2 is:",
+          "question": "The main natural source of ultraviolet radiation is:",
           "options": [
-            "45°",
-            "30°",
-            "60°",
-            "90°"
+            "radio antennas",
+            "radar",
+            "the Sun",
+            "microwave ovens"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Very hot bodies emit UV."
         },
         {
-          "question": "Optical fibres work on the principle of:",
+          "question": "Most of the Sun's ultraviolet radiation is absorbed by:",
           "options": [
-            "Total internal reflection",
-            "Dispersion",
-            "Diffraction",
-            "Polarisation"
+            "the ozone layer",
+            "clouds of water vapour",
+            "the Earth's magnetic field",
+            "the oceans"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Too much UV can harm living tissue."
         },
         {
-          "question": "The sparkle of a well-cut diamond is mainly due to:",
+          "question": "Welders wear special glass goggles to protect their eyes from:",
           "options": [
-            "Diffraction",
-            "Polarisation",
-            "Interference",
-            "Total internal reflection"
+            "radio waves",
+            "UV radiation",
+            "microwaves",
+            "infrared only"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Welding arcs give out large amounts of UV."
         },
         {
-          "question": "A mirage in a hot desert is caused by:",
+          "question": "UV lamps are used in water purifiers because UV:",
           "options": [
-            "Reflection from a pool of water",
-            "Diffraction of light",
-            "Polarisation of light",
-            "Total internal reflection in layers of hot air"
+            "adds minerals",
+            "heats water",
+            "removes salt",
+            "kills germs"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It destroys bacteria."
         },
         {
-          "question": "For glass, the refractive index is greatest for:",
+          "question": "LASIK eye surgery uses:",
           "options": [
-            "Violet light",
-            "Red light",
-            "Yellow light",
-            "All colours equally"
+            "radio waves",
+            "microwaves",
+            "UV lasers",
+            "gamma rays"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The UV beam can be focused very precisely."
         },
         {
-          "question": "The image formed by a plane mirror is:",
+          "question": "X-rays are produced when:",
           "options": [
-            "Real and inverted",
-            "Virtual, the same size and laterally inverted",
-            "Magnified",
-            "Diminished"
+            "fast electrons hit a metal",
+            "charges oscillate in wires",
+            "hot molecules vibrate",
+            "uranium nuclei decay"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The electrons are suddenly decelerated in the metal target."
         },
         {
-          "question": "An object placed at the centre of curvature of a concave mirror forms an image that is:",
+          "question": "X-rays are used in:",
           "options": [
-            "At C, real, inverted and the same size",
-            "At F, real and diminished",
-            "At infinity",
-            "Behind the mirror and virtual"
+            "cooking food",
+            "medical diagnosis",
+            "radio broadcasting",
+            "TV remote controls"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "They pass through soft tissue but are absorbed by bone."
         },
         {
-          "question": "An object placed at the focus of a concave mirror forms its image:",
+          "question": "Gamma rays are produced in:",
           "options": [
-            "At infinity",
-            "At the focus",
-            "At the centre of curvature",
-            "Behind the mirror"
+            "chemical reactions",
+            "hot filaments",
+            "radio antennas",
+            "nuclear reactions"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "They come from atomic nuclei."
         },
         {
-          "question": "The refractive index of glass (n = 3/2) with respect to water (n = 4/3) is:",
+          "question": "In medicine, gamma rays are used to:",
           "options": [
-            "8/9",
-            "9/8",
-            "2",
-            "1/2"
+            "destroy cancer cells",
+            "warm the body",
+            "check bones for breaks",
+            "measure blood pressure"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This is a form of radiotherapy; X-rays are used to check bones."
         },
         {
-          "question": "A ray passing through the centre of curvature of a spherical mirror, after reflection:",
+          "question": "Our eyes are sensitive only to:",
           "options": [
-            "Passes through the focus",
-            "Becomes parallel to the principal axis",
-            "Retraces its path",
-            "Is absorbed"
+            "infrared",
+            "ultraviolet",
+            "visible light",
+            "radio waves"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Other parts of the spectrum need special detectors."
         }
       ]
     },
     {
       "week": 23,
-      "topic": "Ray Optics - Lenses, Power, Combinations",
+      "topic": "Ray Optics and Optical Instruments – Reflection by Spherical Mirrors",
       "questions": [
         {
-          "question": "The lens formula is:",
+          "question": "By the laws of reflection, the angle of reflection is equal to:",
+          "options": [
+            "twice the angle of incidence",
+            "90° minus incidence",
+            "the angle of incidence",
+            "half the angle of incidence"
+          ],
+          "answer": "C",
+          "explanation": "The incident ray, reflected ray and normal also lie in one plane."
+        },
+        {
+          "question": "The focal length f of a spherical mirror of radius of curvature R is:",
+          "options": [
+            "R/2",
+            "2R",
+            "R",
+            "R/4"
+          ],
+          "answer": "A",
+          "explanation": "This holds for paraxial rays."
+        },
+        {
+          "question": "A spherical mirror has a radius of curvature of 30 cm. Its focal length is:",
+          "options": [
+            "60 cm",
+            "30 cm",
+            "7.5 cm",
+            "15 cm"
+          ],
+          "answer": "D",
+          "explanation": "f = R/2."
+        },
+        {
+          "question": "Paraxial rays are rays that are:",
+          "options": [
+            "far from the principal axis",
+            "close to the principal axis",
+            "through the centre of curvature",
+            "parallel to the mirror surface"
+          ],
+          "answer": "B",
+          "explanation": "Mirror formulae are accurate for paraxial rays."
+        },
+        {
+          "question": "In the Cartesian sign convention, all distances are measured from the:",
+          "options": [
+            "centre of curvature",
+            "principal focus",
+            "pole of the mirror",
+            "object"
+          ],
+          "answer": "C",
+          "explanation": "Distances along the incident light are positive."
+        },
+        {
+          "question": "In the Cartesian sign convention, distances measured in the direction of the incident light are:",
+          "options": [
+            "negative",
+            "positive",
+            "always zero",
+            "undefined"
+          ],
+          "answer": "B",
+          "explanation": "Distances against the incident light are negative."
+        },
+        {
+          "question": "With light coming from the left, the focal length of a concave mirror is:",
+          "options": [
+            "negative",
+            "positive",
+            "zero",
+            "infinite"
+          ],
+          "answer": "A",
+          "explanation": "Its focus lies in front of the mirror, against the incident light."
+        },
+        {
+          "question": "The mirror equation is:",
           "options": [
             "1/v − 1/u = 1/f",
-            "1/v + 1/u = 1/f",
-            "v − u = f",
-            "uv = f"
+            "v + u = f",
+            "1/v + 1/u = 2f",
+            "1/v + 1/u = 1/f"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "u is the object distance and v the image distance."
         },
         {
-          "question": "The magnification produced by a lens is:",
+          "question": "The linear magnification produced by a mirror is:",
           "options": [
-            "m = −v/u",
             "m = v/u",
             "m = u/v",
-            "m = v × u"
+            "m = −v/u",
+            "m = −u/v"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It is the ratio of image height to object height."
         },
         {
-          "question": "The power of a lens of focal length f (in metres) is:",
+          "question": "A positive magnification means that the image is:",
           "options": [
-            "P = f",
-            "P = 1/f²",
-            "P = 2/f",
-            "P = 1/f"
+            "erect",
+            "inverted",
+            "real",
+            "magnified"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A negative magnification means an inverted image."
         },
         {
-          "question": "The SI unit of the power of a lens is the:",
+          "question": "A ray through the centre of curvature of a concave mirror, after reflection:",
           "options": [
-            "Dioptre (D)",
-            "Watt (W)",
-            "Joule (J)",
-            "Metre (m)"
+            "passes through the focus",
+            "retraces its path",
+            "becomes parallel to the axis",
+            "is absorbed"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It strikes the mirror along the normal."
         },
         {
-          "question": "A convex lens of focal length 0.5 m has power:",
+          "question": "A ray parallel to the principal axis of a concave mirror, after reflection:",
           "options": [
-            "−2 D",
-            "+0.5 D",
-            "+5 D",
-            "+2 D"
+            "passes through the pole",
+            "returns along itself",
+            "travels along the mirror",
+            "passes through the focus"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This defines the principal focus."
         },
         {
-          "question": "A concave lens of focal length 25 cm has power:",
+          "question": "Rays from a very distant object such as the Sun are brought together by a concave mirror at:",
           "options": [
-            "−4 D",
-            "+4 D",
-            "−0.25 D",
-            "−25 D"
+            "the pole",
+            "the centre of curvature",
+            "the focus",
+            "twice the focal length"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The rays arrive almost parallel."
         },
         {
-          "question": "Lenses of power +3 D and −1 D are placed in contact. Their combined power is:",
+          "question": "An object is placed at the focus of a concave mirror. The image is formed:",
           "options": [
-            "+4 D",
-            "−3 D",
-            "+2 D",
-            "−2 D"
+            "at infinity",
+            "at the focus",
+            "at the pole",
+            "at the centre of curvature"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The reflected rays are parallel."
         },
         {
-          "question": "Two convex lenses of focal lengths 20 cm and 30 cm are placed in contact. The combined focal length is:",
+          "question": "An object is 30 cm in front of a concave mirror of focal length 15 cm. The image is formed:",
           "options": [
-            "50 cm",
-            "12 cm",
-            "10 cm",
-            "25 cm"
+            "15 cm in front of the mirror",
+            "30 cm in front of the mirror",
+            "30 cm behind the mirror",
+            "at infinity"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "1/v = −1/15 + 1/30, so v = −30 cm; the object is at C."
         },
         {
-          "question": "The lens maker's formula is:",
+          "question": "In that case, the image is:",
           "options": [
-            "1/f = (n + 1)(1/R₁ − 1/R₂)",
-            "1/f = n(1/R₁ + 1/R₂)",
-            "1/f = (n − 1)(1/R₁ − 1/R₂)",
-            "f = (n − 1)(R₁ − R₂)"
+            "magnified and erect",
+            "diminished and erect",
+            "the same size and erect",
+            "the same size and inverted"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "m = −v/u = −1."
         },
         {
-          "question": "An equiconvex lens has R = 20 cm on both faces and n = 1.5. Its focal length is:",
+          "question": "A concave mirror of focal length 20 cm has an object 60 cm in front of it. The image distance v is:",
           "options": [
-            "20 cm",
-            "10 cm",
-            "40 cm",
-            "30 cm"
+            "−30 cm",
+            "−15 cm",
+            "+30 cm",
+            "−60 cm"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1/v = −1/20 + 1/60 = −1/30."
         },
         {
-          "question": "An object placed at 2F in front of a convex lens forms an image that is:",
+          "question": "The magnification in that case is:",
           "options": [
-            "At 2F, real, inverted and the same size",
-            "At F, real and diminished",
-            "At infinity",
-            "Virtual and magnified"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An object placed between the focus and the optical centre of a convex lens forms an image that is:",
-          "options": [
-            "Real, inverted and magnified",
-            "Real and diminished",
-            "Not formed at all",
-            "Virtual, erect and magnified"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A concave lens always forms an image that is:",
-          "options": [
-            "Real and inverted",
-            "Virtual and magnified",
-            "Real and magnified",
-            "Virtual, erect and diminished"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A convex lens (f = 10 cm) forms an image of an object at u = −15 cm. The image distance is:",
-          "options": [
-            "v = +6 cm",
-            "v = +30 cm",
-            "v = −30 cm",
-            "v = +15 cm"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A convex lens (f = 10 cm) forms an image of an object at u = −15 cm at v = +30 cm. The magnification is:",
-          "options": [
+            "+0.5",
             "−2",
-            "+2",
             "−0.5",
-            "+0.5"
+            "+2"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "m = −v/u = −(−30)/(−60)."
         },
         {
-          "question": "A glass convex lens immersed in a liquid of the same refractive index:",
+          "question": "An object between the focus and the pole of a concave mirror gives an image that is:",
           "options": [
-            "Has its focal length halved",
-            "Behaves like a plane glass plate (no focusing)",
-            "Has its focal length doubled",
-            "Becomes a concave lens"
+            "real, inverted and diminished",
+            "real, inverted and magnified",
+            "virtual, erect and magnified",
+            "virtual, erect and diminished"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is how a make-up mirror works."
         },
         {
-          "question": "A glass convex lens (n = 1.5) is placed in water (n = 1.33). Its focal length:",
+          "question": "Shaving and make-up mirrors are:",
           "options": [
-            "Decreases",
-            "Stays the same",
-            "Increases",
-            "Becomes zero"
+            "concave",
+            "convex",
+            "plane",
+            "cylindrical"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Close to a concave mirror, the face appears enlarged and upright."
         },
         {
-          "question": "Myopia (short-sightedness) is corrected with a:",
+          "question": "A convex mirror always forms images that are:",
           "options": [
-            "Convex lens",
-            "Cylindrical lens only",
-            "Plane glass plate",
-            "Concave lens"
+            "real, inverted and magnified",
+            "real, erect and diminished",
+            "virtual, inverted and large",
+            "virtual, erect and diminished"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This is true for any position of a real object."
         },
         {
-          "question": "Hypermetropia (long-sightedness) is corrected with a:",
+          "question": "Convex mirrors are used as rear-view mirrors in vehicles because:",
           "options": [
-            "Concave lens",
-            "Convex lens",
-            "Cylindrical lens only",
-            "Plane glass plate"
+            "they form magnified images",
+            "they give a wider field of view",
+            "they form real, inverted images",
+            "they focus sunlight brightly"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Their images are erect and cover a large area."
         },
         {
-          "question": "A lens has power +2.5 D. It is a:",
+          "question": "An object is 10 cm in front of a convex mirror of focal length 15 cm. The image is:",
           "options": [
-            "Diverging lens of focal length 40 cm",
-            "Converging lens of focal length 40 cm",
-            "Converging lens of focal length 25 cm",
-            "Diverging lens of focal length 25 cm"
+            "6 cm in front of the mirror",
+            "30 cm behind the mirror",
+            "15 cm behind the mirror",
+            "6 cm behind the mirror"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1/v = 1/15 + 1/10 = 1/6."
         },
         {
-          "question": "In the Cartesian sign convention, the image distance v of a real image formed by a convex lens is:",
+          "question": "The magnification produced by the convex mirror in that case is:",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Always infinite"
+            "−0.6",
+            "+0.6",
+            "+1.67",
+            "−1.67"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "m = −v/u = −6/(−10)."
         },
         {
-          "question": "Lenses of focal length +20 cm and −20 cm are placed in contact. The combination:",
+          "question": "Unlike a virtual image, a real image can be:",
           "options": [
-            "Has focal length 10 cm",
-            "Has focal length 40 cm",
-            "Has zero power and acts like a plane glass plate",
-            "Has focal length −10 cm"
+            "obtained on a screen",
+            "seen only in a mirror",
+            "never photographed",
+            "made only by convex mirrors"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "For a convex lens, the focal length is:",
-          "options": [
-            "Longer for violet light than for red light",
-            "The same for all colours",
-            "Longer for red light than for violet light",
-            "Zero for red light"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A ray passing through the optical centre of a thin lens:",
-          "options": [
-            "Bends towards the focus",
-            "Is reflected back",
-            "Goes through undeviated",
-            "Becomes parallel to the principal axis"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A lens forms a 6 cm tall image of a 2 cm tall object. The size of the magnification is:",
-          "options": [
-            "1/3",
-            "12",
-            "4",
-            "3"
-          ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Light rays actually meet at a real image."
         }
       ]
     },
     {
       "week": 24,
-      "topic": "Ray Optics - Prism, Dispersion, Optical Instruments",
+      "topic": "Ray Optics and Optical Instruments – Refraction and Total Internal Reflection",
       "questions": [
         {
-          "question": "For a prism of angle A, the angle of incidence i, angle of emergence e and deviation δ are related by:",
+          "question": "Snell's law of refraction is:",
           "options": [
-            "i + e = A − δ",
-            "i + e = A + δ",
-            "i − e = A + δ",
-            "δ = A"
+            "n₁ cos i = n₂ cos r",
+            "n₁ i = n₂ r exactly",
+            "sin i/sin r = n₁/n₂",
+            "n₁ sin i = n₂ sin r"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "i and r are measured from the normal."
         },
         {
-          "question": "At minimum deviation in a prism:",
+          "question": "The refractive index of medium 2 with respect to medium 1 is:",
           "options": [
-            "i = 0",
-            "e = 90°",
-            "r₁ = A",
-            "i = e and r₁ = r₂ = A/2"
+            "n₂₁ = n₁/n₂",
+            "n₂₁ = n₁n₂",
+            "n₂₁ = n₂/n₁",
+            "n₂₁ = n₁ − n₂"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Here n₁ and n₂ are absolute refractive indices."
         },
         {
-          "question": "The refractive index of a prism in terms of A and minimum deviation δm is:",
+          "question": "The refractive index of a medium with respect to vacuum is called its:",
           "options": [
-            "n = sin[(A + δm)/2] / sin(A/2)",
-            "n = sin(A/2) / sin[(A + δm)/2]",
-            "n = sin(A + δm) / sin A",
-            "n = (A + δm)/A"
+            "absolute refractive index",
+            "relative refractive index",
+            "critical index",
+            "optical path ratio"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "n = c/v."
         },
         {
-          "question": "A prism with A = 60° has a minimum deviation of 60°. Its refractive index is:",
+          "question": "Light passing from an optically rarer medium into a denser one bends:",
           "options": [
-            "1.5",
-            "2",
-            "√3 ≈ 1.73",
-            "√2 ≈ 1.41"
+            "away from the normal",
+            "towards the normal",
+            "along the surface",
+            "back on itself"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It slows down in the denser medium."
         },
         {
-          "question": "For a thin prism of angle A and refractive index n, the deviation is:",
+          "question": "Refraction happens because, in a new medium:",
           "options": [
-            "δ = nA",
-            "δ = A/n",
-            "δ = (n − 1)A",
-            "δ = (n + 1)A"
+            "the frequency of light changes",
+            "the colour of light changes",
+            "light loses its energy",
+            "the speed of light changes"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Frequency stays the same; speed and wavelength change."
         },
         {
-          "question": "A thin prism has A = 5° and n = 1.5. The deviation it produces is:",
+          "question": "When light passes from air into glass, which quantity does NOT change?",
           "options": [
-            "2.5°",
-            "7.5°",
-            "5°",
-            "3.33°"
+            "wavelength",
+            "speed",
+            "frequency",
+            "direction"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Frequency is set by the source."
         },
         {
-          "question": "Dispersion of light is the:",
+          "question": "The speed of light in glass of refractive index 1.5 is:",
           "options": [
-            "Bending of light around obstacles",
-            "Superposition of two light waves",
-            "Restriction of light vibrations to one plane",
-            "Splitting of white light into its colours"
+            "2 × 10⁸ m s⁻¹",
+            "4.5 × 10⁸ m s⁻¹",
+            "1.5 × 10⁸ m s⁻¹",
+            "3 × 10⁸ m s⁻¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "v = c/n = 3 × 10⁸ ÷ 1.5."
         },
         {
-          "question": "When white light passes through a prism, the colour deviated most is:",
+          "question": "Light of wavelength 600 nm in air enters glass of refractive index 1.5. Its wavelength in the glass is:",
           "options": [
-            "Red",
-            "Yellow",
-            "Green",
-            "Violet"
+            "900 nm",
+            "400 nm",
+            "600 nm",
+            "300 nm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "λ_glass = λ_air/n."
         },
         {
-          "question": "Dispersion of light by a prism happens because the refractive index of glass:",
+          "question": "The refractive indices of glass and water are 1.5 and 1.33. The refractive index of glass relative to water is about:",
           "options": [
-            "Depends on the wavelength of light",
-            "Depends on the intensity of light",
-            "Is the same for all colours",
-            "Depends on the thickness of the prism only"
+            "0.89",
+            "2.0",
+            "2.83",
+            "1.13"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "n = 1.5 ÷ 1.33."
         },
         {
-          "question": "A rainbow is formed by:",
+          "question": "Which of these is optically densest?",
           "options": [
-            "Reflection of sunlight from clouds",
-            "Diffraction by dust particles",
-            "Polarisation of sunlight",
-            "Dispersion, refraction and internal reflection of sunlight in raindrops"
+            "glass (n = 1.5)",
+            "water (n = 1.33)",
+            "air (n = 1.0003)",
+            "ice (n = 1.31)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Higher refractive index means optically denser."
         },
         {
-          "question": "The sky appears blue because:",
+          "question": "A pool of water looks shallower than it really is because:",
           "options": [
-            "Air molecules scatter shorter (blue) wavelengths much more",
-            "The oceans reflect blue light",
-            "Air absorbs red light completely",
-            "Sunlight is mostly blue"
+            "water reflects light upwards",
+            "light travels faster in water",
+            "light bends as it leaves the water",
+            "the eye's lens changes shape"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Rays bend away from the normal entering air."
         },
         {
-          "question": "In Rayleigh scattering, the intensity of scattered light is proportional to:",
+          "question": "A pool is 2 m deep. Viewed from directly above, with n = 4/3 for water, it appears to be:",
           "options": [
-            "λ⁴",
-            "1/λ⁴",
-            "1/λ",
-            "λ²"
+            "2.67 m deep",
+            "2 m deep",
+            "1.5 m deep",
+            "0.75 m deep"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Apparent depth = real depth ÷ n."
         },
         {
-          "question": "The Sun looks reddish at sunrise and sunset because:",
+          "question": "A coin lies under 12 cm of water (n = 4/3). Seen from above, it appears raised by:",
           "options": [
-            "Red light is scattered more than blue",
-            "Blue light is scattered away along the long path through the atmosphere",
-            "The Sun is cooler at those times",
-            "The atmosphere acts as a prism"
+            "3 cm",
+            "9 cm",
+            "4 cm",
+            "16 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Apparent depth is 9 cm, so the coin seems 3 cm higher."
         },
         {
-          "question": "The magnifying power of a simple microscope with the image at the near point D is:",
+          "question": "A ray striking a glass slab along the normal:",
           "options": [
-            "m = D/f − 1",
-            "m = f/D",
-            "m = 1 + D/f",
-            "m = D × f"
+            "bends towards the normal",
+            "bends away from the normal",
+            "is totally reflected",
+            "passes through undeviated"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The angle of incidence is zero."
         },
         {
-          "question": "A simple microscope has f = 5 cm. With the image at the near point (D = 25 cm), its magnifying power is:",
+          "question": "A ray passing through a parallel-sided glass slab emerges:",
           "options": [
-            "5",
-            "4",
-            "6",
-            "30"
+            "perpendicular to the incident ray",
+            "parallel to the incident ray",
+            "along the normal",
+            "reflected back"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is shifted sideways (lateral shift)."
         },
         {
-          "question": "In a compound microscope, the objective lens has:",
+          "question": "Total internal reflection can occur when light travels:",
           "options": [
-            "A long focal length and large aperture",
-            "Zero focal length",
-            "A short focal length and small aperture",
-            "Negative power"
+            "rarer to denser, beyond the critical angle",
+            "denser to rarer, below the critical angle",
+            "rarer to denser, at any angle at all",
+            "denser to rarer, beyond the critical angle"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Both conditions are needed."
         },
         {
-          "question": "The magnifying power of an astronomical telescope in normal adjustment is:",
+          "question": "The critical angle C for a medium of refractive index n (in air) is given by:",
           "options": [
-            "f_e / f_o",
-            "f_o / f_e",
-            "f_o + f_e",
-            "f_o × f_e"
+            "sin C = n",
+            "sin C = 1/n",
+            "cos C = 1/n",
+            "tan C = 1/n"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "At C, the refracted ray travels along the surface."
         },
         {
-          "question": "The length of an astronomical telescope in normal adjustment is:",
+          "question": "The critical angle for glass of refractive index 1.5 is about:",
           "options": [
-            "f_o − f_e",
-            "f_o + f_e",
-            "f_o × f_e",
-            "f_o / f_e"
+            "42°",
+            "48°",
+            "30°",
+            "56°"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "sin C = 1/1.5 ≈ 0.667."
         },
         {
-          "question": "A telescope has f_o = 100 cm and f_e = 5 cm. Its magnifying power in normal adjustment is:",
+          "question": "The critical angle for water of refractive index 1.33 is about:",
           "options": [
-            "105",
-            "20",
-            "95",
-            "500"
+            "42°",
+            "24°",
+            "49°",
+            "60°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "sin C = 1/1.33 ≈ 0.75."
         },
         {
-          "question": "A telescope objective with a large aperture:",
+          "question": "Light inside glass (n = 1.5) strikes the glass–air surface at 30°. The angle of refraction is about:",
           "options": [
-            "Reduces the magnifying power",
-            "Makes the image dimmer",
-            "Shortens the telescope",
-            "Gathers more light and improves resolving power"
+            "48.6°",
+            "19.5°",
+            "30°",
+            "60°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "sin r = 1.5 × sin 30° = 0.75."
         },
         {
-          "question": "An advantage of a reflecting telescope over a refracting one is that it has:",
+          "question": "Light inside glass (n = 1.5) strikes the glass–air surface at 60°. It:",
           "options": [
-            "No chromatic aberration",
-            "More chromatic aberration",
-            "A smaller objective",
-            "No need for an eyepiece"
+            "refracts at about 35°",
+            "refracts at about 60°",
+            "passes straight through",
+            "is totally internally reflected"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "60° is greater than the critical angle of about 42°."
         },
         {
-          "question": "The final image formed by an astronomical telescope is:",
+          "question": "Optical fibres work on the principle of:",
           "options": [
-            "Inverted",
-            "Erect",
-            "Real and on a screen",
-            "Not formed at all"
+            "refraction only",
+            "total internal reflection",
+            "diffraction",
+            "dispersion"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Light is trapped inside the core."
         },
         {
-          "question": "The magnifying power of a compound microscope is approximately:",
+          "question": "In an optical fibre, the core has a refractive index that is:",
           "options": [
-            "f_o / f_e",
-            "f_e / f_o",
-            "L × D",
-            "(L/f_o)(D/f_e)"
+            "lower than the cladding's",
+            "equal to the cladding's",
+            "higher than the cladding's",
+            "less than one"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This allows total internal reflection at the core–cladding boundary."
         },
         {
-          "question": "The resolving power of a microscope can be increased by:",
+          "question": "Optical fibres are widely used in:",
           "options": [
-            "Using light of shorter wavelength",
-            "Using light of longer wavelength",
-            "Using a smaller objective aperture",
-            "Using dimmer light"
+            "magnifying distant stars",
+            "communication and endoscopy",
+            "generating electricity",
+            "heating food in ovens"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "They carry light signals with very little loss."
         },
         {
-          "question": "The least distance of distinct vision for a normal eye is about:",
+          "question": "An optical fibre can carry light around gentle bends because the light:",
           "options": [
-            "25 m",
-            "2.5 cm",
-            "25 cm",
-            "Infinity"
+            "keeps reflecting totally inside",
+            "travels faster when it bends",
+            "is absorbed and re-emitted",
+            "is guided by electric charge"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Each reflection is at more than the critical angle."
         }
       ]
     },
