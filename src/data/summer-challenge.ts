@@ -337,7 +337,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 2, topic: "Tenses — Present, Past, Future", quizPath: "/quiz/9/2" },
           { subject: "Maths", quizWeek: 1, topic: "Number Systems", quizPath: "/quiz/maths/9/1" },
-          { subject: "Science", quizWeek: 1, topic: "Matter — Nature and Behaviour", quizPath: "/quiz/science/9/1" },
+          { subject: "Science", quizWeek: 1, topic: "Exploration — Thinking Like a Scientist", quizPath: "/quiz/science/9/1" },
         ],
       },
       {
@@ -346,7 +346,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 5, topic: "Reported Speech", quizPath: "/quiz/9/5" },
           { subject: "Maths", quizWeek: 4, topic: "Polynomials", quizPath: "/quiz/maths/9/4" },
-          { subject: "Science", quizWeek: 4, topic: "Atoms and Molecules", quizPath: "/quiz/science/9/4" },
+          { subject: "Science", quizWeek: 3, topic: "Cell — The Building Block of Life", quizPath: "/quiz/science/9/3" },
         ],
       },
       {
@@ -355,7 +355,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 10, topic: "Voice (Active and Passive)", quizPath: "/quiz/9/10" },
           { subject: "Maths", quizWeek: 7, topic: "Coordinate Geometry", quizPath: "/quiz/maths/9/7" },
-          { subject: "Science", quizWeek: 6, topic: "Cell — The Fundamental Unit of Life", quizPath: "/quiz/science/9/6" },
+          { subject: "Science", quizWeek: 7, topic: "Tissues in Action", quizPath: "/quiz/science/9/7" },
         ],
       },
       {
@@ -364,7 +364,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 9, topic: "Clauses (Noun, Adjective, Adverb)", quizPath: "/quiz/9/9" },
           { subject: "Maths", quizWeek: 10, topic: "Linear Equations in Two Variables", quizPath: "/quiz/maths/9/10" },
-          { subject: "Science", quizWeek: 8, topic: "Motion", quizPath: "/quiz/science/9/8" },
+          { subject: "Science", quizWeek: 10, topic: "Describing Motion", quizPath: "/quiz/science/9/10" },
         ],
       },
       {
@@ -373,7 +373,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 12, topic: "Cohesive Devices", quizPath: "/quiz/9/12" },
           { subject: "Maths", quizWeek: 16, topic: "Triangle Congruence", quizPath: "/quiz/maths/9/16" },
-          { subject: "Science", quizWeek: 10, topic: "Force and Laws of Motion", quizPath: "/quiz/science/9/10" },
+          { subject: "Science", quizWeek: 14, topic: "Exploring Mixtures", quizPath: "/quiz/science/9/14" },
         ],
       },
       {
@@ -382,7 +382,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 21, topic: "Transformation of Sentences", quizPath: "/quiz/9/21" },
           { subject: "Maths", quizWeek: 25, topic: "Circles", quizPath: "/quiz/maths/9/25" },
-          { subject: "Science", quizWeek: 14, topic: "Work and Energy", quizPath: "/quiz/science/9/14" },
+          { subject: "Science", quizWeek: 18, topic: "How Forces Affect Motion", quizPath: "/quiz/science/9/18" },
         ],
       },
       {
@@ -391,7 +391,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 49, topic: "Vocabulary in Context", quizPath: "/quiz/9/49" },
           { subject: "Maths", quizWeek: 37, topic: "Statistics", quizPath: "/quiz/maths/9/37" },
-          { subject: "Science", quizWeek: 16, topic: "Sound", quizPath: "/quiz/science/9/16" },
+          { subject: "Science", quizWeek: 22, topic: "Work, Energy and Simple Machines", quizPath: "/quiz/science/9/22" },
         ],
       },
       {
@@ -400,7 +400,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 26, topic: "Reading Comprehension", quizPath: "/quiz/9/26" },
           { subject: "Maths", quizWeek: 40, topic: "Probability", quizPath: "/quiz/maths/9/40" },
-          { subject: "Science", quizWeek: 18, topic: "Diversity in Living Organisms", quizPath: "/quiz/science/9/18" },
+          { subject: "Science", quizWeek: 26, topic: "Journey Inside the Atom", quizPath: "/quiz/science/9/26" },
         ],
       },
     ],
