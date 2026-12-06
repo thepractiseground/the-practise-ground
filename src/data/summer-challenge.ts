@@ -584,7 +584,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Tenses (Present, Past, Future - All Forms)", quizPath: "/quiz/12/1" },
           { subject: "Maths", quizWeek: 1, topic: "Relations (types, equivalence)", quizPath: "/quiz/maths/12/1" },
-          { subject: "Physics", quizWeek: 1, topic: "Electric Charges and Fields – Coulomb's Law", quizPath: "/quiz/physics/12/1" },
+          { subject: "Physics", quizWeek: 1, topic: "Electric Charges and Fields – Electric Charge and Coulomb's Law", quizPath: "/quiz/physics/12/1" },
           { subject: "Chemistry", quizWeek: 1, topic: "Solid State – Crystal Lattices, Unit Cells", quizPath: "/quiz/chemistry/12/1" },
           { subject: "Biology", quizWeek: 1, topic: "Reproduction in Organisms – Asexual & Sexual", quizPath: "/quiz/biology/12/1" },
         ],
@@ -595,7 +595,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 5, topic: "Reported Speech / Indirect Speech", quizPath: "/quiz/12/5" },
           { subject: "Maths", quizWeek: 5, topic: "Matrix Operations (addition, scalar multiplication)", quizPath: "/quiz/maths/12/5" },
-          { subject: "Physics", quizWeek: 7, topic: "Current Electricity – Ohm's Law, Drift Velocity", quizPath: "/quiz/physics/12/7" },
+          { subject: "Physics", quizWeek: 7, topic: "Current Electricity – Electric Current, Ohm's Law, Drift Velocity and Mobility", quizPath: "/quiz/physics/12/7" },
           { subject: "Chemistry", quizWeek: 7, topic: "Electrochemistry – Nernst Equation, Conductance", quizPath: "/quiz/chemistry/12/7" },
           { subject: "Biology", quizWeek: 9, topic: "Principles of Inheritance – Mendel's Laws", quizPath: "/quiz/biology/12/9" },
         ],
@@ -606,7 +606,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 9, topic: "Sentence Reordering & Transformation", quizPath: "/quiz/12/9" },
           { subject: "Maths", quizWeek: 12, topic: "Continuity of Functions", quizPath: "/quiz/maths/12/12" },
-          { subject: "Physics", quizWeek: 9, topic: "Current Electricity – Kirchhoff's Laws, Wheatstone Bridge", quizPath: "/quiz/physics/12/9" },
+          { subject: "Physics", quizWeek: 9, topic: "Current Electricity – Kirchhoff's Rules and the Wheatstone Bridge", quizPath: "/quiz/physics/12/9" },
           { subject: "Chemistry", quizWeek: 9, topic: "Chemical Kinetics – Rate of Reaction, Rate Law", quizPath: "/quiz/chemistry/12/9" },
           { subject: "Biology", quizWeek: 14, topic: "Pedigree Analysis, Genetic Disorders", quizPath: "/quiz/biology/12/14" },
         ],
@@ -617,7 +617,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 14, topic: "Reading Comprehension – Discursive Passages", quizPath: "/quiz/12/14" },
           { subject: "Maths", quizWeek: 14, topic: "Derivatives of Standard Functions", quizPath: "/quiz/maths/12/14" },
-          { subject: "Physics", quizWeek: 12, topic: "Moving Charges and Magnetism – Ampere's Law", quizPath: "/quiz/physics/12/12" },
+          { subject: "Physics", quizWeek: 11, topic: "Moving Charges and Magnetism – Biot–Savart Law, Circular Loop, Ampère's Law and the Solenoid", quizPath: "/quiz/physics/12/11" },
           { subject: "Chemistry", quizWeek: 12, topic: "Surface Chemistry – Adsorption, Catalysis", quizPath: "/quiz/chemistry/12/12" },
           { subject: "Biology", quizWeek: 18, topic: "Molecular Basis of Inheritance – Translation, Genetic Code", quizPath: "/quiz/biology/12/18" },
         ],
@@ -628,7 +628,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 18, topic: "Notice Writing & Invitation Writing", quizPath: "/quiz/12/18" },
           { subject: "Maths", quizWeek: 18, topic: "Maxima and Minima", quizPath: "/quiz/maths/12/18" },
-          { subject: "Physics", quizWeek: 22, topic: "Ray Optics – Reflection, Refraction, Total Internal Reflection", quizPath: "/quiz/physics/12/22" },
+          { subject: "Physics", quizWeek: 24, topic: "Ray Optics and Optical Instruments – Refraction and Total Internal Reflection", quizPath: "/quiz/physics/12/24" },
           { subject: "Chemistry", quizWeek: 22, topic: "Coordination Compounds – Werner's Theory, IUPAC", quizPath: "/quiz/chemistry/12/22" },
           { subject: "Biology", quizWeek: 22, topic: "Evolution – Darwin's Theory, Natural Selection", quizPath: "/quiz/biology/12/22" },
         ],
@@ -639,7 +639,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 22, topic: "Report Writing", quizPath: "/quiz/12/22" },
           { subject: "Maths", quizWeek: 25, topic: "Differential Equations – Variable Separable", quizPath: "/quiz/maths/12/25" },
-          { subject: "Physics", quizWeek: 27, topic: "Dual Nature of Radiation – Photoelectric Effect", quizPath: "/quiz/physics/12/27" },
+          { subject: "Physics", quizWeek: 31, topic: "Dual Nature of Radiation and Matter – Electron Emission and the Photoelectric Effect", quizPath: "/quiz/physics/12/31" },
           { subject: "Chemistry", quizWeek: 25, topic: "Haloalkanes and Haloarenes – Properties", quizPath: "/quiz/chemistry/12/25" },
           { subject: "Biology", quizWeek: 25, topic: "Human Health – Immunity (Innate, Acquired)", quizPath: "/quiz/biology/12/25" },
         ],
@@ -650,7 +650,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 27, topic: "The Last Lesson (Alphonse Daudet)", quizPath: "/quiz/12/27" },
           { subject: "Maths", quizWeek: 30, topic: "Bayes' Theorem", quizPath: "/quiz/maths/12/30" },
-          { subject: "Physics", quizWeek: 30, topic: "Atoms – Hydrogen Spectrum, Energy Levels", quizPath: "/quiz/physics/12/30" },
+          { subject: "Physics", quizWeek: 34, topic: "Atoms – The Bohr Model and the Hydrogen Spectrum", quizPath: "/quiz/physics/12/34" },
           { subject: "Chemistry", quizWeek: 30, topic: "Ethers – Preparation and Properties", quizPath: "/quiz/chemistry/12/30" },
           { subject: "Biology", quizWeek: 30, topic: "Strategies for Enhancement in Food Production", quizPath: "/quiz/biology/12/30" },
         ],
@@ -661,7 +661,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 52, topic: "Grand Revision – All Sections Combined", quizPath: "/quiz/12/52" },
           { subject: "Maths", quizWeek: 27, topic: "Linear Programming – Applications", quizPath: "/quiz/maths/12/27" },
-          { subject: "Physics", quizWeek: 52, topic: "Grand Revision", quizPath: "/quiz/physics/12/52" },
+          { subject: "Physics", quizWeek: 52, topic: "Revision – Final Mixed Paper", quizPath: "/quiz/physics/12/52" },
           { subject: "Chemistry", quizWeek: 52, topic: "Grand Revision", quizPath: "/quiz/chemistry/12/52" },
           { subject: "Biology", quizWeek: 52, topic: "Grand Revision", quizPath: "/quiz/biology/12/52" },
         ],
