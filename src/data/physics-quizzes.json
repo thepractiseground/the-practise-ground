@@ -2,1025 +2,1125 @@
   "11": [
     {
       "week": 1,
-      "topic": "Physical World – Scope, Nature of Physical Laws, Fundamental Forces",
+      "topic": "Units and Measurement – SI Units, Prefixes and Conversions",
       "questions": [
         {
-          "question": "Which of the following is NOT a fundamental force?",
+          "question": "How many base quantities are there in the SI system?",
           "options": [
-            "Frictional",
-            "Electromagnetic",
-            "Strong nuclear",
-            "Gravitational"
+            "5",
+            "7",
+            "3",
+            "9"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Length, mass, time, electric current, temperature, amount of substance and luminous intensity."
         },
         {
-          "question": "The scope of physics includes:",
+          "question": "The SI base unit of thermodynamic temperature is the:",
           "options": [
-            "Study of matter and energy",
-            "Living organisms only",
-            "Chemical reactions only",
-            "Consciousness only"
+            "degree Celsius",
+            "degree Fahrenheit",
+            "joule",
+            "kelvin"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Kelvin is a base unit; the degree Celsius is a derived unit."
         },
         {
-          "question": "Physical laws are based on:",
+          "question": "The SI base unit of amount of substance is the:",
           "options": [
-            "Historical records",
-            "Philosophical reasoning",
-            "Observation and experimentation",
-            "Personal beliefs"
+            "kilogram",
+            "mole",
+            "gram",
+            "candela"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "One mole contains exactly 6.022 140 76 × 10²³ entities."
         },
         {
-          "question": "Which force holds nucleus together?",
+          "question": "The SI base unit of luminous intensity is the:",
           "options": [
-            "Electromagnetic",
-            "Strong nuclear",
-            "Gravitational",
-            "Weak nuclear"
+            "candela",
+            "lumen",
+            "lux",
+            "watt"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The candela measures the light from a source in a given direction."
         },
         {
-          "question": "Weakest fundamental force is:",
+          "question": "Since 2019, the kilogram has been defined by fixing the value of the:",
           "options": [
-            "Electromagnetic",
-            "Weak nuclear",
-            "Strong nuclear",
-            "Gravitational"
+            "speed of light",
+            "Avogadro constant",
+            "Planck constant",
+            "gravitational constant"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is no longer defined by a metal cylinder kept in France."
         },
         {
-          "question": "Physics is broadly classified as:",
+          "question": "The metre is now defined using the:",
           "options": [
-            "Mechanics and Thermodynamics",
-            "Theoretical and Experimental",
-            "Classical and Quantum",
-            "Newtonian and Relativistic"
+            "speed of light in a vacuum",
+            "length of a platinum bar",
+            "circumference of the Earth",
+            "wavelength of sound in air"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is the distance light travels in 1/299,792,458 of a second."
         },
         {
-          "question": "A physical law is:",
+          "question": "The second is defined using radiation from atoms of:",
           "options": [
-            "Rule by scientists",
-            "Mathematical equation only",
-            "A hypothesis",
-            "Statement describing phenomena"
+            "carbon-12",
+            "hydrogen-1",
+            "uranium-235",
+            "caesium-133"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "One second is 9,192,631,770 periods of this radiation."
         },
         {
-          "question": "Range of strong nuclear force:",
+          "question": "Expressed in SI base units, the newton is:",
           "options": [
-            "10^-10 m",
-            "10^-15 m",
-            "10^-5 m",
-            "Infinite"
+            "kg m² s⁻²",
+            "kg m s⁻²",
+            "kg m s⁻¹",
+            "kg m⁻¹ s⁻²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "From F = ma."
         },
         {
-          "question": "Unified at high energies:",
+          "question": "Expressed in SI base units, the joule is:",
           "options": [
-            "EM and weak",
-            "Gravity and EM",
-            "Strong and weak",
-            "All four"
+            "kg m s⁻²",
+            "kg m² s⁻³",
+            "kg m² s⁻²",
+            "kg m⁻¹ s⁻²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "1 J = 1 N × 1 m."
         },
         {
-          "question": "Subatomic particles studied in:",
+          "question": "Expressed in SI base units, the watt is:",
           "options": [
-            "Quantum Physics",
-            "Classical Physics",
-            "Astrophysics",
-            "Geophysics"
+            "kg m² s⁻²",
+            "kg m² s⁻³",
+            "kg m s⁻³",
+            "kg m² s⁻¹"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1 W = 1 J/s."
         },
         {
-          "question": "Physics studies:",
+          "question": "The prefix 'nano' means:",
           "options": [
-            "Celestial bodies only",
-            "Terrestrial motion only",
-            "All phenomena at all scales",
-            "Atomic structure only"
+            "10⁻⁹",
+            "10⁻⁶",
+            "10⁻¹²",
+            "10⁹"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A nanometre is a billionth of a metre."
         },
         {
-          "question": "The ratio of gravitational to electrostatic force between two electrons is of the order of:",
+          "question": "The prefix 'giga' means:",
           "options": [
-            "10⁴³",
-            "10⁻³",
-            "1",
-            "10⁻⁴³"
+            "10⁶",
+            "10¹²",
+            "10⁻⁹",
+            "10⁹"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A gigabyte is about a billion bytes."
         },
         {
-          "question": "Responsible for radioactive decay:",
+          "question": "A speed of 72 km/h is equal to:",
           "options": [
-            "Electromagnetic",
-            "Weak nuclear",
-            "Gravitational",
-            "Strong nuclear"
+            "72 m/s",
+            "7.2 m/s",
+            "20 m/s",
+            "259 m/s"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "72 × 1,000 ÷ 3,600 = 20 m/s."
         },
         {
-          "question": "Range of EM force:",
+          "question": "A density of 1 g/cm³ is equal to:",
           "options": [
-            "Infinite",
-            "10^-10 m",
-            "10^-15 m",
-            "10^-5 m"
+            "1,000 kg/m³",
+            "1 kg/m³",
+            "100 kg/m³",
+            "0.001 kg/m³"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1 g/cm³ = 10⁻³ kg ÷ 10⁻⁶ m³."
         },
         {
-          "question": "Physics concerns:",
+          "question": "One ångström (Å) is equal to:",
           "options": [
-            "Technology only",
-            "Mathematics only",
-            "How nature works",
-            "New materials"
+            "10⁻⁹ m",
+            "10⁻¹⁰ m",
+            "10⁻¹⁵ m",
+            "10⁻⁶ m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is used for atomic sizes."
         },
         {
-          "question": "At the atomic level, friction and the normal reaction arise from which fundamental force?",
+          "question": "One fermi (femtometre), used for nuclear sizes, is:",
           "options": [
-            "Gravitational",
-            "Electromagnetic",
-            "Strong nuclear",
-            "Weak nuclear"
+            "10⁻¹⁰ m",
+            "10⁻¹² m",
+            "10⁻¹⁸ m",
+            "10⁻¹⁵ m"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A nucleus is a few fermi across."
         },
         {
-          "question": "Gravitational force range:",
+          "question": "One light year is the distance that light travels in one year, about:",
           "options": [
-            "10^-15 m",
-            "10^-10 m",
-            "10^-5 m",
-            "Infinite"
+            "3 × 10⁸ m",
+            "1.5 × 10¹¹ m",
+            "9.46 × 10¹⁵ m",
+            "3.08 × 10¹⁶ m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is a unit of distance, not time."
         },
         {
-          "question": "Which fundamental force has no experimentally confirmed mediating particle?",
+          "question": "The astronomical unit (AU) is the mean distance between the:",
           "options": [
-            "Electromagnetic",
-            "Strong nuclear",
-            "Weak nuclear",
-            "Gravitational"
+            "Earth and the Sun",
+            "Earth and the Moon",
+            "Sun and Pluto",
+            "Sun and the nearest star"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1 AU ≈ 1.496 × 10¹¹ m."
         },
         {
-          "question": "Physical laws must be:",
+          "question": "One parsec is about:",
           "options": [
-            "Theoretical",
-            "Changeable",
-            "Universal based on observations",
-            "Specific regions"
+            "9.46 × 10¹⁵ m",
+            "3.08 × 10¹⁶ m",
+            "1.5 × 10¹¹ m",
+            "3 × 10⁸ m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is about 3.26 light years."
         },
         {
-          "question": "Compared with the electromagnetic force, the strong nuclear force is roughly:",
+          "question": "In the parallax method, if the parallax angle of a star halves, its distance:",
           "options": [
-            "About 100 times weaker",
-            "About 100 times stronger",
-            "About 10³⁸ times stronger",
-            "Equal in strength"
+            "halves",
+            "stays the same",
+            "becomes four times",
+            "doubles"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Distance D = b/θ, where b is the baseline."
         },
         {
-          "question": "Physics bridges:",
+          "question": "One radian is approximately:",
           "options": [
-            "Theory and practice",
-            "Chemistry and Biology",
-            "Math and Philosophy",
-            "Astronomy and Geology"
+            "57.3°",
+            "90°",
+            "1°",
+            "3.14°"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "180° = π rad."
         },
         {
-          "question": "Force at all scales:",
+          "question": "The unified atomic mass unit (u) is about:",
           "options": [
-            "Strong nuclear",
-            "Weak nuclear",
-            "Gravitational",
-            "Electromagnetic"
+            "9.11 × 10⁻³¹ kg",
+            "1.66 × 10⁻²⁴ kg",
+            "1.66 × 10⁻²⁷ kg",
+            "6.02 × 10²³ kg"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is one-twelfth of the mass of a carbon-12 atom."
         },
         {
-          "question": "Physical laws are:",
+          "question": "Which is a derived unit rather than a base unit?",
           "options": [
-            "Changeable",
-            "Non-mathematical",
-            "Locally applicable",
-            "Universal (hold everywhere)"
+            "The ampere",
+            "The kelvin",
+            "The newton",
+            "The second"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The newton is defined from the kilogram, metre and second."
         },
         {
-          "question": "Fundamental forces:",
+          "question": "1 kilowatt-hour expressed in joules is:",
           "options": [
-            "Mediate interactions",
-            "Created or destroyed",
-            "Lab phenomena only",
-            "Follow chemistry"
+            "3.6 × 10⁶ J",
+            "3.6 × 10³ J",
+            "1 × 10³ J",
+            "6 × 10⁴ J"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1,000 W × 3,600 s."
         },
         {
-          "question": "Which fundamental force binds electrons to the nucleus in an atom?",
+          "question": "A good unit for a physical quantity should be:",
           "options": [
-            "Strong nuclear",
-            "Electromagnetic",
-            "Weak nuclear",
-            "Gravitational"
+            "different in every country and region",
+            "based on the size of a person's body",
+            "hard to reproduce in other laboratories",
+            "well defined and not change with time"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This is why SI units are now defined using constants of nature."
         }
       ]
     },
     {
       "week": 2,
-      "topic": "Units and Measurements – SI Units, Dimensional Analysis",
+      "topic": "Units and Measurement – Dimensions and Dimensional Analysis",
       "questions": [
         {
-          "question": "SI unit of force:",
+          "question": "The dimensional formula of force is:",
           "options": [
-            "m/s²",
-            "kg.m²/s²",
-            "kg/s²",
-            "kg.m/s²"
+            "[M L² T⁻²]",
+            "[M L T⁻²]",
+            "[M L T⁻¹]",
+            "[M L⁻¹ T⁻²]"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Force = mass × acceleration."
         },
         {
-          "question": "NOT a basic SI unit:",
+          "question": "The dimensional formula of work or energy is:",
           "options": [
-            "Kilogram",
-            "Joule",
-            "Second",
-            "Ampere"
+            "[M L T⁻²]",
+            "[M L² T⁻³]",
+            "[M L² T⁻²]",
+            "[M L⁻² T⁻²]"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Work = force × distance."
         },
         {
-          "question": "Dimensional formula of work:",
+          "question": "The dimensional formula of power is:",
           "options": [
-            "ML T^-2",
-            "ML²T^-1",
-            "ML²T^-2",
-            "ML T^-1"
+            "[M L² T⁻²]",
+            "[M L² T⁻³]",
+            "[M L T⁻³]",
+            "[M L² T⁻¹]"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Power = work ÷ time."
         },
         {
-          "question": "Dimensional analysis useful for:",
+          "question": "The dimensional formula of pressure is:",
           "options": [
-            "Checking equations",
-            "Deriving relations",
-            "Experiments only",
-            "Both"
+            "[M L⁻¹ T⁻²]",
+            "[M L T⁻²]",
+            "[M L² T⁻²]",
+            "[M L⁻² T⁻¹]"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Pressure = force ÷ area."
         },
         {
-          "question": "SI unit of pressure:",
+          "question": "The dimensional formula of momentum is:",
           "options": [
-            "N/m²",
-            "N/m",
-            "N.m",
-            "N.m²"
+            "[M L T⁻²]",
+            "[M L² T⁻¹]",
+            "[M L⁻¹ T⁻¹]",
+            "[M L T⁻¹]"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "If [a]=MLT^-2 and [b]=ML²T^-2, [a/b]=:",
-          "options": [
-            "T²",
-            "T^-2",
-            "L^-1",
-            "MLT^-2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of basic SI units:",
-          "options": [
-            "5",
-            "6",
-            "8",
-            "7"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Dimensional formula of velocity:",
-          "options": [
-            "LT^-1",
-            "LT",
-            "LT^-2",
-            "L²T^-1"
-          ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Momentum = mass × velocity."
         },
         {
           "question": "Which pair of quantities has the same dimensions?",
           "options": [
-            "Energy and power",
-            "Work and energy",
-            "Force and pressure",
-            "Momentum and force"
+            "Force and power",
+            "Momentum and energy",
+            "Work and torque",
+            "Velocity and acceleration"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Both are [M L² T⁻²], though torque is not measured in joules."
         },
         {
-          "question": "SI unit of current:",
+          "question": "Impulse has the same dimensions as:",
           "options": [
-            "Ampere",
-            "Volt",
-            "Coulomb",
-            "Watt"
+            "momentum",
+            "force",
+            "energy",
+            "power"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Impulse = force × time."
         },
         {
-          "question": "Dimensional formula of momentum:",
+          "question": "Which quantity is dimensionless?",
           "options": [
-            "MLT^-2",
-            "MLT^-1",
-            "ML²T^-1",
-            "MLT"
+            "Stress",
+            "Strain",
+            "Velocity",
+            "Density"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Strain is a ratio of two lengths."
         },
         {
-          "question": "Dimensionally correct equation:",
+          "question": "The dimensional formula of the gravitational constant G is:",
           "options": [
-            "Always physically correct",
-            "Never correct",
-            "May or may not be correct",
-            "SI units only"
+            "[M L³ T⁻²]",
+            "[M⁻¹ L² T⁻²]",
+            "[M⁻² L³ T⁻¹]",
+            "[M⁻¹ L³ T⁻²]"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "From F = Gm₁m₂/r², G = Fr²/(m₁m₂)."
         },
         {
-          "question": "SI prefix micro (μ):",
+          "question": "The dimensional formula of Planck's constant h (from E = hν) is:",
           "options": [
-            "10^-3",
-            "10^-12",
-            "10^-9",
-            "10^-6"
+            "[M L² T⁻²]",
+            "[M L T⁻¹]",
+            "[M L² T⁻¹]",
+            "[M L² T]"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "h = E/ν, and frequency has dimensions [T⁻¹]."
         },
         {
-          "question": "Dimensional formula of angular velocity:",
+          "question": "In x = A sin(ωt), the dimensions of ω are:",
           "options": [
-            "ML²T^-1",
-            "LT^-1",
-            "MLT^-1",
-            "T^-1"
+            "[T⁻¹]",
+            "[T]",
+            "[L T⁻¹]",
+            "dimensionless"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The argument of a sine must be dimensionless."
         },
         {
-          "question": "SI unit of thermal conductivity:",
+          "question": "The dimensional formula of surface tension (force per unit length) is:",
           "options": [
-            "W/(m.K)",
-            "W/(m².K)",
-            "W.m/K",
-            "W/(m.K²)"
+            "[M L T⁻²]",
+            "[M T⁻²]",
+            "[M L⁻¹ T⁻²]",
+            "[M L² T⁻²]"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "[M L T⁻²] ÷ [L]."
         },
         {
-          "question": "Dimensional analysis can:",
+          "question": "Energy per unit volume has the same dimensions as:",
           "options": [
-            "Determine constants",
-            "All applications",
-            "Verify formulas",
-            "Complex equations only"
+            "force",
+            "power",
+            "momentum",
+            "pressure"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Both are [M L⁻¹ T⁻²]."
         },
         {
-          "question": "SI unit of magnetic field:",
+          "question": "The equation v = u + at is dimensionally consistent because each term has dimensions:",
           "options": [
-            "Henry",
-            "Tesla",
-            "Weber",
-            "Gauss"
+            "[L T⁻¹]",
+            "[L T⁻²]",
+            "[L]",
+            "[T]"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "at has dimensions [L T⁻²][T] = [L T⁻¹]."
         },
         {
-          "question": "If [x]=ML²T^-3, [y]=MLT^-2, [x/y]=:",
+          "question": "Using dimensions, the time period of a simple pendulum depends on length l and g as:",
           "options": [
-            "LT^-1",
-            "L²T^-1",
-            "LT^-3",
-            "T"
+            "T ∝ √(g/l)",
+            "T ∝ l/g",
+            "T ∝ √(l/g)",
+            "T ∝ lg"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Only √(l/g) gives the dimension of time."
         },
         {
-          "question": "SI unit of capacitance:",
+          "question": "Centripetal force F depends on mass m, speed v and radius r. Dimensional analysis gives:",
           "options": [
-            "Ohm",
-            "Farad",
-            "Henry",
-            "Weber"
+            "F ∝ mv/r",
+            "F ∝ mv²r",
+            "F ∝ mv²/r",
+            "F ∝ m²v/r"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Matching [M L T⁻²] requires m¹ v² r⁻¹."
         },
         {
-          "question": "Dimensional formula of pressure:",
+          "question": "Dimensional analysis cannot find:",
           "options": [
-            "ML²T^-2",
-            "MLT^-2",
-            "ML^-1T^-2",
-            "MLT^-3"
+            "dimensionless constants such as 2π",
+            "the dimensions of a force",
+            "whether units are consistent",
+            "conversion factors between units"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The 2π in T = 2π√(l/g) must be found another way."
         },
         {
-          "question": "SI unit of luminous intensity:",
+          "question": "A dimensionally correct equation:",
           "options": [
-            "Watt",
-            "Lumen",
-            "Lux",
-            "Candela"
+            "is always physically correct",
+            "can never contain constants",
+            "must include every variable",
+            "may still be physically wrong"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "For example, s = ut + at² is dimensionally correct but wrong."
         },
         {
-          "question": "Not dimensionally homogeneous equation:",
+          "question": "Using dimensions, 1 newton expressed in dynes (g cm s⁻²) is:",
           "options": [
-            "Always correct",
-            "May be correct",
-            "Definitely wrong",
-            "Correct in SI units only"
+            "10³ dyne",
+            "10⁵ dyne",
+            "10⁷ dyne",
+            "10² dyne"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1 kg = 10³ g and 1 m = 10² cm, so 10³ × 10² = 10⁵."
         },
         {
-          "question": "SI unit of charge:",
+          "question": "Using dimensions, 1 joule expressed in ergs (g cm² s⁻²) is:",
           "options": [
-            "Ampere",
-            "Volt",
-            "Farad",
-            "Coulomb"
+            "10⁵ erg",
+            "10³ erg",
+            "10⁹ erg",
+            "10⁷ erg"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "10³ × (10²)² = 10⁷."
         },
         {
-          "question": "Dimensional formula of acceleration:",
+          "question": "Which pair has the same dimensions as frequency?",
           "options": [
-            "LT^-2",
-            "LT^-1",
-            "LT",
-            "L²T^-2"
+            "Velocity and acceleration due to gravity",
+            "Angular velocity and velocity gradient",
+            "Force and the rate of change of energy",
+            "Energy and the rate of doing work"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "All three have dimensions [T⁻¹]."
         },
         {
-          "question": "True about SI units:",
+          "question": "Which of these is dimensionless?",
           "options": [
-            "Not universal",
-            "Decimal based",
-            "Variable by country",
-            "Difficult to convert"
+            "Refractive index",
+            "Speed of light",
+            "Wavelength",
+            "Frequency"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is a ratio of two speeds."
+        },
+        {
+          "question": "The coefficient of viscosity η appears in F = 6πηrv. Its dimensions are:",
+          "options": [
+            "[M L T⁻¹]",
+            "[M L⁻¹ T⁻²]",
+            "[M L⁻¹ T⁻¹]",
+            "[M L² T⁻¹]"
+          ],
+          "answer": "C",
+          "explanation": "η = F/(rv) = [M L T⁻²] ÷ ([L][L T⁻¹])."
+        },
+        {
+          "question": "Dimensional analysis cannot be used to derive an equation containing:",
+          "options": [
+            "a sum of terms with different variables",
+            "only products of powers of the variables",
+            "a single power law with one constant",
+            "only mass, length and time as variables"
+          ],
+          "answer": "A",
+          "explanation": "It also fails for exponential and trigonometric functions."
+        },
+        {
+          "question": "The dimensional formula of angular momentum is:",
+          "options": [
+            "[M L² T⁻²]",
+            "[M L T⁻¹]",
+            "[M L² T⁻³]",
+            "[M L² T⁻¹]"
+          ],
+          "answer": "D",
+          "explanation": "Angular momentum has the same dimensions as Planck's constant."
         }
       ]
     },
     {
       "week": 3,
-      "topic": "Units and Measurements – Significant Figures, Errors in Measurement",
+      "topic": "Units and Measurement – Errors and Significant Figures",
       "questions": [
         {
-          "question": "Significant figures in 0.0045:",
+          "question": "A measurement that is close to the true value is:",
           "options": [
-            "5",
+            "precise",
+            "accurate",
+            "random",
+            "dimensionless"
+          ],
+          "answer": "B",
+          "explanation": "Precision describes how close repeated readings are to each other."
+        },
+        {
+          "question": "Readings of 3.21, 3.22 and 3.21 cm when the true value is 3.50 cm are:",
+          "options": [
+            "accurate but not precise",
+            "both accurate and precise",
+            "neither accurate nor precise",
+            "precise but not accurate"
+          ],
+          "answer": "D",
+          "explanation": "They agree closely with each other but not with the true value."
+        },
+        {
+          "question": "An error that always shifts readings in the same direction is a:",
+          "options": [
+            "random error",
+            "gross error only",
+            "systematic error",
+            "least count error"
+          ],
+          "answer": "C",
+          "explanation": "A zero error in an instrument is an example."
+        },
+        {
+          "question": "Random errors can be reduced by:",
+          "options": [
+            "taking many readings and averaging",
+            "using one reading only",
+            "ignoring the instrument's scale",
+            "repeating the same mistake"
+          ],
+          "answer": "A",
+          "explanation": "Random errors are equally likely to be positive or negative."
+        },
+        {
+          "question": "The smallest value that an instrument can measure is its:",
+          "options": [
+            "zero error",
+            "least count",
+            "range",
+            "precision ratio"
+          ],
+          "answer": "B",
+          "explanation": "A metre rule's least count is usually 1 mm."
+        },
+        {
+          "question": "Five readings of a pendulum's period are 2.63, 2.56, 2.42, 2.71 and 2.80 s. The mean period is:",
+          "options": [
+            "2.56 s",
+            "2.71 s",
+            "2.80 s",
+            "2.62 s"
+          ],
+          "answer": "D",
+          "explanation": "13.12 ÷ 5 = 2.624 s, rounded to 2.62 s."
+        },
+        {
+          "question": "For those readings (mean 2.62 s), the mean absolute error is about:",
+          "options": [
+            "0.11 s",
+            "0.01 s",
+            "0.38 s",
+            "0.54 s"
+          ],
+          "answer": "A",
+          "explanation": "The absolute errors are 0.01, 0.06, 0.20, 0.09 and 0.18 s, averaging 0.108 s."
+        },
+        {
+          "question": "The percentage error in that measurement (2.62 ± 0.11 s) is about:",
+          "options": [
+            "0.4%",
+            "11%",
+            "4%",
+            "24%"
+          ],
+          "answer": "C",
+          "explanation": "0.11 ÷ 2.62 × 100 ≈ 4%."
+        },
+        {
+          "question": "A = 20.0 ± 0.5 cm and B = 10.0 ± 0.2 cm. The value of A + B is:",
+          "options": [
+            "30.0 ± 0.3 cm",
+            "30.0 ± 0.1 cm",
+            "30.0 ± 0.7 cm",
+            "30.0 ± 0.35 cm"
+          ],
+          "answer": "C",
+          "explanation": "In a sum, absolute errors add."
+        },
+        {
+          "question": "For the same A and B, the value of A − B is:",
+          "options": [
+            "10.0 ± 0.7 cm",
+            "10.0 ± 0.3 cm",
+            "10.0 ± 0.1 cm",
+            "10.0 ± 0 cm"
+          ],
+          "answer": "A",
+          "explanation": "In a difference, absolute errors still add."
+        },
+        {
+          "question": "When two quantities are multiplied, the relative error of the result is:",
+          "options": [
+            "the difference of their relative errors",
+            "the product of their relative errors",
+            "always zero",
+            "the sum of their relative errors"
+          ],
+          "answer": "D",
+          "explanation": "If Z = AB, then ΔZ/Z = ΔA/A + ΔB/B."
+        },
+        {
+          "question": "Resistance is found using R = V/I. V has a 2% error and I has a 1% error. The error in R is:",
+          "options": [
+            "1%",
+            "3%",
+            "2%",
+            "0.5%"
+          ],
+          "answer": "B",
+          "explanation": "Relative errors add for a quotient too."
+        },
+        {
+          "question": "The side of a cube is measured with a 1% error. The percentage error in its volume is:",
+          "options": [
+            "1%",
+            "2%",
+            "6%",
+            "3%"
+          ],
+          "answer": "D",
+          "explanation": "V = a³, so the error is multiplied by 3."
+        },
+        {
+          "question": "In g = 4π²L/T², L has a 1% error and T has a 1% error. The error in g is:",
+          "options": [
+            "2%",
+            "3%",
+            "1%",
+            "4%"
+          ],
+          "answer": "B",
+          "explanation": "1% + 2 × 1% = 3%."
+        },
+        {
+          "question": "The number of significant figures in 0.00250 is:",
+          "options": [
             "3",
-            "4",
+            "5",
+            "6",
             "2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Leading zeros are not significant; the trailing zero after the decimal is."
         },
         {
-          "question": "Significant figures in 25.30 cm:",
+          "question": "The number of significant figures in 4.700 is:",
           "options": [
-            "4",
+            "2",
             "3",
-            "5",
-            "2"
+            "4",
+            "1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Trailing zeros after a decimal point are significant."
         },
         {
-          "question": "Absolute error:",
+          "question": "The number of significant figures in 2.30 × 10³ is:",
           "options": [
-            "Always positive",
-            "Greater than relative",
-            "Zero for ideal",
-            "Positive or negative"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The product 2.0 × 3.15, to the correct significant figures, is:",
-          "options": [
-            "6.30",
-            "6.300",
-            "6.3",
+            "3",
+            "4",
+            "2",
             "6"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The power of ten does not affect significant figures."
         },
         {
-          "question": "Relative error defined as:",
+          "question": "2.5 m + 3.42 m, written to the correct precision, is:",
           "options": [
-            "Absolute × True value",
-            "Absolute / True value",
-            "True value / Absolute",
-            "Absolute + True value"
+            "5.92 m",
+            "6 m",
+            "5.920 m",
+            "5.9 m"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The result keeps the fewest decimal places (one)."
         },
         {
-          "question": "45.6 g + 4.3 g:",
+          "question": "4.237 × 2.1, written to the correct number of significant figures, is:",
           "options": [
-            "4 sig figs",
-            "3 sig figs",
-            "2 sig figs",
-            "1 decimal place"
+            "8.8977",
+            "8.9",
+            "8.90",
+            "9"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The result keeps the fewest significant figures (two)."
         },
         {
-          "question": "Sig figs in 6.02 × 10^23:",
+          "question": "Following the usual convention, 2.745 rounded to three significant figures is:",
           "options": [
-            "2",
-            "23",
-            "3",
-            "5"
+            "2.75",
+            "2.7",
+            "2.74",
+            "2.80"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "When the dropped digit is 5, the preceding even digit is left unchanged."
         },
         {
-          "question": "Random errors in measurement can be best managed by:",
+          "question": "Following the same convention, 2.735 rounded to three significant figures is:",
           "options": [
-            "Reduced by averaging",
-            "Eliminated completely",
-            "Identified before",
-            "Avoided by calibration"
+            "2.73",
+            "2.74",
+            "2.7",
+            "2.70"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The preceding odd digit is raised by one."
         },
         {
-          "question": "Systematic errors due to:",
+          "question": "In the formula C = 2πr, the number 2 has:",
           "options": [
-            "Fluctuations",
-            "Faulty instruments",
-            "Weather",
-            "Observer carelessness"
+            "an unlimited number of significant figures",
+            "exactly one significant figure only",
+            "exactly two significant figures only",
+            "no significant figures of any kind"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Exact numbers do not limit precision."
         },
         {
-          "question": "Sig figs in 3.20 × 10^-4:",
+          "question": "A vernier calliper shows a reading of 0.02 cm when its jaws are closed. This is a:",
           "options": [
-            "2",
-            "4",
-            "3",
-            "6"
+            "random error that averages out",
+            "least count of the instrument",
+            "percentage error of 2%",
+            "zero error, a systematic error"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It must be subtracted from every reading."
         },
         {
-          "question": "Percentage error:",
+          "question": "Relative error is defined as:",
           "options": [
-            "= Relative × 100",
-            "= Relative error",
-            "= Relative / 100",
-            "= 1 / Relative"
+            "mean value ÷ mean absolute error",
+            "mean value − mean absolute error",
+            "mean absolute error ÷ mean value",
+            "mean absolute error × mean value"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Multiplying by 100 gives the percentage error."
         },
         {
-          "question": "Multiplying/dividing:",
+          "question": "A length of 5.0 cm is measured with an absolute error of 0.1 cm. The percentage error is:",
           "options": [
-            "Maximum sig figs",
-            "All digits shown",
-            "Sum of sig figs",
-            "Minimum sig figs"
+            "2%",
+            "0.1%",
+            "5%",
+            "0.5%"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Sig figs in 50 (not counted):",
-          "options": [
-            "1",
-            "Ambiguous",
-            "2",
-            "Infinite"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Precision refers to:",
-          "options": [
-            "Closeness to true",
-            "Reproducibility",
-            "Smallest scale",
-            "Accuracy only"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Accuracy refers to:",
-          "options": [
-            "Closeness to each other",
-            "Instrumental capability",
-            "Decimal places",
-            "Closeness to true value"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Least count of ruler:",
-          "options": [
-            "0.01 mm",
-            "0.1 mm",
-            "1 mm",
-            "10 mm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "12.5 cm + 8.25 cm:",
-          "options": [
-            "20.8 cm",
-            "20.75 cm",
-            "21 cm",
-            "20 cm"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Sig figs in 0.0050 L:",
-          "options": [
-            "1",
-            "3",
-            "2",
-            "4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Mean absolute error:",
-          "options": [
-            "|Mean - Measurement| / n",
-            "Sum of absolute errors / n",
-            "√(Sum²)",
-            "Maximum only"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Sig figs in 100.0:",
-          "options": [
-            "1",
-            "2",
-            "3",
-            "4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Parallax error:",
-          "options": [
-            "Incorrect line of sight",
-            "Instrumental fault",
-            "Temperature",
-            "Air resistance"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "0.00304 km sig figs:",
-          "options": [
-            "2",
-            "3",
-            "4",
-            "5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Rounding 8.767 to 3 significant figures gives:",
-          "options": [
-            "8.77",
-            "8.76",
-            "8.7",
-            "8.8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A length read on a metre scale (least count 1 mm) as 25.3 cm has an uncertainty of:",
-          "options": [
-            "±1 cm",
-            "±0.01 cm",
-            "±0.1 cm",
-            "±1 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Cannot reduce by averaging:",
-          "options": [
-            "Random",
-            "Neither",
-            "Both",
-            "Systematic"
-          ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "0.1 ÷ 5.0 × 100 = 2%."
         }
       ]
     },
     {
       "week": 4,
-      "topic": "Motion in a Straight Line – Distance, Displacement, Speed, Velocity",
+      "topic": "Motion in a Straight Line – Position, Displacement and Velocity",
       "questions": [
         {
-          "question": "Distance is _____, displacement is _____:",
+          "question": "To describe the position of an object, we need a:",
           "options": [
-            "vector, scalar",
-            "scalar, vector",
-            "fundamental, derived",
-            "derived, fundamental"
+            "unit of mass",
+            "source of energy",
+            "frame of reference",
+            "measuring jug"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It includes an origin, axes and a clock."
         },
         {
-          "question": "10 m north, 10 m south:",
+          "question": "A car travels 4 km east and then 3 km west. Its displacement is:",
           "options": [
-            "20 m, 20 m",
-            "20 m, 0 m",
-            "0 m, 20 m",
-            "10 m, 10 m"
+            "7 km east",
+            "1 km west",
+            "1 km east",
+            "7 km west"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Displacement is the change in position."
         },
         {
-          "question": "Speed defined as:",
+          "question": "For the same journey (4 km east, 3 km west), the distance travelled is:",
           "options": [
-            "Rate of distance",
-            "Rate of displacement",
-            "Distance/Time with direction",
-            "Position change"
+            "7 km",
+            "1 km",
+            "5 km",
+            "12 km"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Distance, or path length, adds up the whole route."
         },
         {
-          "question": "In kinematics, velocity is best classified as:",
+          "question": "A runner completes one lap of a 400 m track and stops at the start line. Her displacement is:",
           "options": [
-            "scalar",
-            "dimensionless",
-            "tensor",
-            "vector"
+            "400 m",
+            "200 m",
+            "800 m",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "She ends where she began."
         },
         {
-          "question": "SI unit of velocity:",
+          "question": "Displacement is a vector because it has:",
           "options": [
-            "m/s²",
-            "m",
-            "m/s",
-            "s"
+            "magnitude only",
+            "both magnitude and direction",
+            "direction only",
+            "neither magnitude nor direction"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Distance is a scalar."
         },
         {
-          "question": "Average velocity defined as:",
+          "question": "For any journey, the magnitude of the displacement is:",
           "options": [
-            "Displacement / time",
-            "Total distance / time",
-            "Speed / time",
-            "Speed change"
+            "always greater than the distance",
+            "always equal to the distance",
+            "always zero",
+            "less than or equal to the distance"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "They are equal only for motion in one direction without turning back."
         },
         {
-          "question": "100 km in 2 hours:",
+          "question": "Average velocity is defined as:",
           "options": [
-            "100 km/h",
+            "distance ÷ time taken",
+            "displacement ÷ time taken",
+            "time taken ÷ displacement",
+            "displacement × time taken"
+          ],
+          "answer": "B",
+          "explanation": "It is a vector."
+        },
+        {
+          "question": "A speed of 54 km/h is:",
+          "options": [
+            "15 m/s",
+            "54 m/s",
+            "5.4 m/s",
+            "150 m/s"
+          ],
+          "answer": "A",
+          "explanation": "54 × 1,000 ÷ 3,600."
+        },
+        {
+          "question": "A bus travels 100 m in 20 s, then 200 m in the next 20 s. Its average speed is:",
+          "options": [
+            "5 m/s",
+            "10 m/s",
+            "7.5 m/s",
+            "15 m/s"
+          ],
+          "answer": "C",
+          "explanation": "300 m ÷ 40 s."
+        },
+        {
+          "question": "A car covers half a distance at 40 km/h and the other half at 60 km/h. Its average speed is:",
+          "options": [
+            "48 km/h",
             "50 km/h",
-            "200 km/h",
-            "25 km/h"
+            "45 km/h",
+            "52 km/h"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "2 × 40 × 60 ÷ (40 + 60) = 48 km/h."
         },
         {
-          "question": "Instantaneous velocity:",
+          "question": "A car travels for half the time at 40 km/h and half the time at 60 km/h. Its average speed is:",
           "options": [
-            "At start",
-            "Average",
-            "At any time",
-            "At end"
+            "48 km/h",
+            "45 km/h",
+            "52 km/h",
+            "50 km/h"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Equal times give the simple average."
         },
         {
-          "question": "Displacement magnitude:",
+          "question": "A person walks to a shop and back home. Their average velocity for the whole trip is:",
           "options": [
-            "Greater than distance",
-            "Equal to distance",
-            "Zero",
-            "Less than or equal"
+            "their average speed",
+            "zero",
+            "twice their speed",
+            "impossible to find"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The total displacement is zero."
         },
         {
-          "question": "A particle moves along a semicircle of radius r. The ratio of its displacement to distance is:",
+          "question": "Instantaneous velocity is the:",
           "options": [
-            "1 : 1",
-            "π : 2",
-            "1 : 2",
-            "2 : π"
+            "area under the position–time graph to that instant",
+            "total distance divided by the total time taken",
+            "slope of the position–time graph at that instant",
+            "slope of the velocity–time graph at that instant"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "v = dx/dt."
         },
         {
-          "question": "Displacement = distance when:",
+          "question": "An object's position is x = 3t² + 2 (metres, seconds). Its velocity at t = 2 s is:",
           "options": [
-            "Straight line no turn",
-            "Curved path",
-            "Zig-zag",
-            "No movement"
+            "14 m/s",
+            "12 m/s",
+            "6 m/s",
+            "8 m/s"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "v = dx/dt = 6t = 12 m/s."
         },
         {
-          "question": "60 km/h in m/s:",
+          "question": "An object moves with x = 5 + 4t − t² (metres, seconds). It is momentarily at rest at:",
           "options": [
-            "60",
-            "16.67",
-            "3.6",
-            "36"
+            "t = 2 s",
+            "t = 4 s",
+            "t = 1 s",
+            "t = 5 s"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "v = 4 − 2t = 0 when t = 2 s."
         },
         {
-          "question": "Returns to start:",
+          "question": "For x = 5 + 4t − t², the object's position when it is momentarily at rest is:",
           "options": [
-            "Both zero",
-            "Distance non-zero",
-            "Displacement zero",
-            "Both equal"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Average speed always:",
-          "options": [
-            "Less than instantaneous",
-            "Zero",
-            "Equal avg velocity",
-            "Greater or equal |avg vel|"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If the average velocity over a time interval is zero, then:",
-          "options": [
-            "The body never moved",
-            "Net displacement is zero",
-            "Distance travelled is zero",
-            "Speed was infinite"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The slope of a distance–time graph gives:",
-          "options": [
-            "Speed",
-            "Velocity",
-            "Acceleration",
-            "Displacement"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Displacement-time slope:",
-          "options": [
-            "Speed",
-            "Acceleration",
-            "Velocity",
-            "Distance"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Parallel to time axis:",
-          "options": [
-            "Uniform",
-            "Accelerated",
-            "No motion",
-            "Retarded"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Equal distances in equal time:",
-          "options": [
-            "Accelerated",
-            "Random",
-            "Decelerated",
-            "Uniform"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Relation between the magnitude of average velocity |v| and average speed s:",
-          "options": [
-            "v > s",
-            "|v| ≤ s",
-            "v = s",
-            "s < |v|"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "5 m east, 12 m north:",
-          "options": [
+            "5 m",
+            "4 m",
             "13 m",
-            "7 m",
-            "17 m",
-            "8.5 m"
+            "9 m"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "x = 5 + 8 − 4 = 9 m."
         },
         {
-          "question": "Avg velocity / avg speed:",
+          "question": "For x = 2t² (metres, seconds), the average velocity between t = 0 and t = 4 s is:",
           "options": [
-            "Always 1",
-            "Less or equal 1",
-            "Greater 1",
-            "Always 2"
+            "16 m/s",
+            "32 m/s",
+            "8 m/s",
+            "4 m/s"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Δx = 32 m in 4 s."
         },
         {
-          "question": "Velocity can be:",
+          "question": "A straight, sloping line on a position–time graph shows:",
           "options": [
-            "Only positive",
-            "Only negative",
-            "Always zero",
-            "Both"
+            "uniform velocity",
+            "uniform acceleration",
+            "an object at rest",
+            "changing direction"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The slope is constant."
         },
         {
-          "question": "Speed is always:",
+          "question": "A horizontal line on a position–time graph shows that the object is:",
           "options": [
-            "Equal velocity",
-            "Can be negative",
-            "Positive or zero",
-            "Less than velocity"
+            "moving at constant speed",
+            "at rest",
+            "accelerating",
+            "moving backwards"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Its position does not change."
         },
         {
-          "question": "100 km at 50 km/h, 100 km at 100 km/h:",
+          "question": "A negative velocity means that the object is moving:",
           "options": [
-            "66.67 km/h",
-            "75 km/h",
-            "50 km/h",
-            "100 km/h"
+            "more slowly than it was moving before",
+            "with a negative amount of kinetic energy",
+            "backwards in time compared with the clock",
+            "in the negative direction of the chosen axis"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The sign depends on the chosen positive direction."
+        },
+        {
+          "question": "Speed differs from velocity because speed:",
+          "options": [
+            "is always larger",
+            "is a vector",
+            "has no direction",
+            "is measured in m/s²"
+          ],
+          "answer": "C",
+          "explanation": "The magnitude of instantaneous velocity is the instantaneous speed."
+        },
+        {
+          "question": "A car's odometer measures:",
+          "options": [
+            "distance travelled",
+            "displacement",
+            "instantaneous velocity",
+            "acceleration"
+          ],
+          "answer": "A",
+          "explanation": "The speedometer shows instantaneous speed."
+        },
+        {
+          "question": "Treating a car as a point object is reasonable when:",
+          "options": [
+            "the car is not moving at all on the road",
+            "the distance it travels is much larger than its size",
+            "the car is very large compared with others",
+            "it turns sharply while parking in a car park"
+          ],
+          "answer": "B",
+          "explanation": "Its size then does not affect the description of its motion."
+        },
+        {
+          "question": "Average speed over an interval is always:",
+          "options": [
+            "less than the magnitude of the average velocity",
+            "equal to the average velocity in all possible cases",
+            "negative whenever the motion is towards the left",
+            "greater than or equal to the magnitude of average velocity"
+          ],
+          "answer": "D",
+          "explanation": "Distance can never be less than the size of the displacement."
+        },
+        {
+          "question": "Which can never be negative?",
+          "options": [
+            "Speed",
+            "Velocity",
+            "Displacement",
+            "Position"
+          ],
+          "answer": "A",
+          "explanation": "Speed is a magnitude."
         }
       ]
     },
