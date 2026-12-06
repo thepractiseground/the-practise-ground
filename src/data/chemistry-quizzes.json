@@ -4498,1125 +4498,1125 @@
     },
     {
       "week": 17,
-      "topic": "Chemical Thermodynamics – Entropy, Gibbs Free Energy, Spontaneity",
+      "topic": "Chemical Bonding – Valence Bond Theory and Hybridisation",
       "questions": [
         {
-          "id": "c11-w17-q1",
-          "question": "Entropy S is a measure of:",
+          "question": "According to valence bond theory, a covalent bond forms by:",
           "options": [
-            "Temperature",
-            "Energy",
-            "Disorder / randomness",
-            "Mass"
+            "transfer of an electron between atoms",
+            "attraction between two nuclei only",
+            "overlap of half-filled atomic orbitals",
+            "overlap of two completely filled orbitals"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The shared pair has opposite spins."
         },
         {
-          "id": "c11-w17-q2",
-          "question": "Units of entropy:",
+          "question": "When two hydrogen atoms approach, the energy is lowest at:",
           "options": [
-            "J K⁻¹ mol⁻¹",
-            "kJ mol⁻¹",
-            "K",
-            "J/s"
+            "the bond length",
+            "infinite separation",
+            "zero separation",
+            "half the bond length"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Here attraction and repulsion balance."
         },
         {
-          "id": "c11-w17-q3",
-          "question": "Second law of thermodynamics:",
+          "question": "A sigma (σ) bond is formed by:",
           "options": [
-            "q = w",
-            "ΔU = 0",
-            "Entropy of universe always increases in spontaneous process",
-            "ΔH = TΔS"
+            "sideways overlap of two parallel p orbitals",
+            "head-on overlap along the internuclear axis",
+            "transfer of electrons between ions",
+            "attraction between dipoles in a liquid"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is cylindrically symmetrical about the axis."
         },
         {
-          "id": "c11-w17-q4",
-          "question": "For reversible process: ΔS_sys =",
+          "question": "A pi (π) bond is formed by:",
           "options": [
-            "U/T",
-            "q_irr/T",
-            "w/T",
-            "q_rev/T"
+            "head-on overlap of two s orbitals",
+            "head-on overlap of s and p orbitals",
+            "transfer of electrons between ions",
+            "sideways overlap of parallel p orbitals"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Electron density lies above and below the axis."
         },
         {
-          "id": "c11-w17-q5",
-          "question": "ΔS for gas → liquid is:",
+          "question": "A sigma bond is generally:",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Infinity"
+            "weaker than a pi bond",
+            "exactly as strong as a pi bond",
+            "stronger than a pi bond",
+            "impossible between carbon atoms"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Head-on overlap is more extensive."
         },
         {
-          "id": "c11-w17-q6",
-          "question": "ΔS for solid → gas is:",
+          "question": "A double bond consists of:",
           "options": [
-            "Zero",
-            "Negative",
-            "Positive",
-            "−infinity"
+            "one sigma bond and one pi bond",
+            "two sigma bonds side by side",
+            "two pi bonds with no sigma bond",
+            "one sigma bond and two pi bonds"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A triple bond has one σ and two π bonds."
         },
         {
-          "id": "c11-w17-q7",
-          "question": "Entropy increases in which direction:",
+          "question": "The number of sigma and pi bonds in ethyne, C₂H₂, is:",
           "options": [
-            "Equal",
-            "Gas < liquid < solid",
-            "Random",
-            "Solid < liquid < gas"
+            "2 sigma and 3 pi",
+            "3 sigma and 2 pi",
+            "5 sigma and 0 pi",
+            "3 sigma and 1 pi"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Two C–H σ, one C–C σ, and two C–C π."
         },
         {
-          "id": "c11-w17-q8",
-          "question": "Third law of thermodynamics:",
+          "question": "The number of sigma and pi bonds in ethene, C₂H₄, is:",
           "options": [
-            "ΔS ∞ at 0 K",
-            "S = 0 for perfect crystal at 0 K",
-            "S = R at 0 K",
-            "Entropy is zero always"
+            "4 sigma and 2 pi",
+            "6 sigma and 0 pi",
+            "5 sigma and 2 pi",
+            "5 sigma and 1 pi"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Four C–H σ, one C–C σ and one C–C π."
         },
         {
-          "id": "c11-w17-q9",
-          "question": "Gibbs free energy G = ",
+          "question": "A pi bond cannot be formed by s orbitals because s orbitals:",
           "options": [
-            "H − TS",
-            "U − TS",
-            "H + TS",
-            "U + TS"
+            "are spherical and cannot overlap sideways",
+            "have no electrons in them at any time",
+            "are always larger than p orbitals",
+            "only form ionic bonds with metals"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "π bonds need parallel p (or d) orbitals."
         },
         {
-          "id": "c11-w17-q10",
-          "question": "For spontaneous process:",
+          "question": "Hybridisation is the:",
           "options": [
-            "ΔG = 0",
-            "ΔG > 0",
-            "ΔG < 0",
-            "ΔH < 0"
+            "transfer of electrons from one atom to another",
+            "splitting of a nucleus into smaller parts",
+            "mixing of atomic orbitals to give equivalent new orbitals",
+            "mixing of two different molecules together"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Hybrid orbitals explain observed shapes."
         },
         {
-          "id": "c11-w17-q11",
-          "question": "At equilibrium:",
+          "question": "The number of hybrid orbitals formed is:",
           "options": [
-            "ΔG = 0",
-            "ΔG < 0",
-            "ΔG > 0",
-            "ΔS = 0"
+            "always four, whatever is mixed",
+            "half the number of orbitals mixed",
+            "equal to the number of atomic orbitals mixed",
+            "twice the number of orbitals mixed"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Orbitals are conserved in hybridisation."
         },
         {
-          "id": "c11-w17-q12",
-          "question": "ΔG = ΔH − TΔS. For ΔH < 0, ΔS > 0:",
+          "question": "The hybridisation of carbon in methane, CH₄, is:",
           "options": [
-            "Never spontaneous",
-            "Non-spontaneous",
-            "Depends on T",
-            "Spontaneous at all T"
+            "sp³",
+            "sp²",
+            "sp",
+            "sp³d"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Four equivalent orbitals point to the corners of a tetrahedron."
         },
         {
-          "id": "c11-w17-q13",
-          "question": "ΔH > 0, ΔS < 0: Reaction is:",
+          "question": "The hybridisation of each carbon in ethene, C₂H₄, is:",
           "options": [
-            "Spontaneous",
-            "Non-spontaneous at all T",
-            "Depends on T",
-            "Equilibrium"
+            "sp³",
+            "sp",
+            "sp³d²",
+            "sp²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The unhybridised p orbital forms the π bond."
         },
         {
-          "id": "c11-w17-q14",
-          "question": "ΔH < 0, ΔS < 0: Spontaneous at:",
+          "question": "The hybridisation of each carbon in ethyne, C₂H₂, is:",
           "options": [
-            "High T",
-            "Low T",
-            "All T",
-            "Never"
+            "sp²",
+            "sp",
+            "sp³",
+            "dsp²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Two unhybridised p orbitals form two π bonds."
         },
         {
-          "id": "c11-w17-q15",
-          "question": "ΔH > 0, ΔS > 0: Spontaneous at:",
+          "question": "sp hybrid orbitals are arranged at an angle of:",
           "options": [
-            "Never",
-            "Low T",
-            "All T",
-            "High T"
+            "120°",
+            "109.5°",
+            "90°",
+            "180°"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This gives a linear shape, as in BeCl₂."
         },
         {
-          "id": "c11-w17-q16",
-          "question": "ΔG° = ",
+          "question": "sp² hybrid orbitals are arranged at an angle of:",
           "options": [
-            "−RT ln K",
-            "RT ln K",
-            "−RT K",
-            "RT/K"
+            "180°",
+            "120°",
+            "109.5°",
+            "90°"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "This gives a trigonal planar shape, as in BF₃."
         },
         {
-          "id": "c11-w17-q17",
-          "question": "When K > 1, ΔG° is:",
+          "question": "The percentage s-character of an sp³ hybrid orbital is:",
           "options": [
-            "Zero",
-            "Positive",
-            "Negative",
-            "Infinity"
+            "25%",
+            "50%",
+            "33.3%",
+            "75%"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "One s orbital is mixed with three p orbitals."
         },
         {
-          "id": "c11-w17-q18",
-          "question": "When K < 1, ΔG° is:",
+          "question": "The percentage s-character of an sp hybrid orbital is:",
           "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Unknown"
+            "25%",
+            "33.3%",
+            "50%",
+            "100%"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "One s orbital is mixed with one p orbital."
         },
         {
-          "id": "c11-w17-q19",
-          "question": "Enthalpy-driven reactions have:",
+          "question": "The hybridisation of nitrogen in ammonia, NH₃, is:",
           "options": [
-            "ΔS large",
-            "ΔH dominant negative",
-            "T high",
-            "Small values"
+            "sp³",
+            "sp²",
+            "sp",
+            "sp³d"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "One hybrid orbital holds the lone pair."
         },
         {
-          "id": "c11-w17-q20",
-          "question": "Entropy-driven reactions have:",
+          "question": "The hybridisation of oxygen in water, H₂O, is:",
           "options": [
-            "Neither",
-            "ΔH dominant",
-            "Both zero",
-            "TΔS dominant"
+            "sp",
+            "sp²",
+            "sp³d²",
+            "sp³"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Two hybrid orbitals hold lone pairs."
         },
         {
-          "id": "c11-w17-q21",
-          "question": "ΔS universe = ΔS system + ",
+          "question": "The hybridisation of phosphorus in PCl₅ is:",
           "options": [
-            "ΔG",
-            "ΔH",
-            "ΔS surroundings",
-            "ΔU"
+            "sp³",
+            "sp³d",
+            "sp³d²",
+            "dsp²"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Five hybrid orbitals give a trigonal bipyramid."
         },
         {
-          "id": "c11-w17-q22",
-          "question": "ΔS_surr = ",
+          "question": "The hybridisation of sulfur in SF₆ is:",
           "options": [
-            "−ΔH_sys/T",
-            "ΔH_sys/T",
-            "TΔH_sys",
-            "ΔS_sys"
+            "sp³d",
+            "sp³",
+            "sp³d²",
+            "sp²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Six hybrid orbitals give an octahedron."
         },
         {
-          "id": "c11-w17-q23",
-          "question": "For 2H₂ + O₂ → 2H₂O(g), ΔS_sys is:",
+          "question": "The hybridisation of carbon in carbon dioxide, CO₂, is:",
           "options": [
-            "Positive",
-            "Negative (moles decrease)",
-            "Zero",
-            "Infinity"
+            "sp²",
+            "sp",
+            "sp³",
+            "sp³d"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The molecule is linear."
         },
         {
-          "id": "c11-w17-q24",
-          "question": "The entropy of universe is:",
+          "question": "Rotation about a carbon–carbon double bond is restricted because:",
           "options": [
-            "Zero",
-            "Constant",
-            "Decreasing",
-            "Always increasing"
+            "rotation would break the pi bond",
+            "the sigma bond is far too strong",
+            "carbon atoms are too heavy to turn",
+            "double bonds contain no electrons"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This leads to geometrical isomerism."
         },
         {
-          "id": "c11-w17-q25",
-          "question": "Standard Gibbs energy of formation of elements:",
+          "question": "Hybrid orbitals are used to form:",
           "options": [
-            "Negative",
-            "Positive",
-            "Zero",
-            "Variable"
+            "pi bonds only, never sigma bonds",
+            "ionic bonds with metal ions",
+            "hydrogen bonds between molecules",
+            "sigma bonds and hold lone pairs"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "π bonds use unhybridised orbitals."
         }
       ]
     },
     {
       "week": 18,
-      "topic": "Equilibrium – Physical & Chemical Equilibrium, Law of Mass Action",
+      "topic": "Chemical Bonding – Molecular Orbital Theory and Hydrogen Bonding",
       "questions": [
         {
-          "id": "c11-w18-q1",
-          "question": "Equilibrium is characterized by:",
+          "question": "Molecular orbitals are formed by the:",
           "options": [
-            "Complete conversion",
-            "No reaction",
-            "Only forward reaction",
-            "Equal rates of forward and backward reactions"
+            "transfer of electrons between atoms",
+            "splitting of atomic nuclei",
+            "mixing of two molecules",
+            "linear combination of atomic orbitals"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This is called the LCAO method."
         },
         {
-          "id": "c11-w18-q2",
-          "question": "Physical equilibrium example:",
+          "question": "Compared with the atomic orbitals that form it, a bonding molecular orbital has:",
           "options": [
-            "N₂ + 3H₂ ⇌ 2NH₃",
-            "H₂O(l) ⇌ H₂O(g)",
-            "Combustion",
-            "Neutralization"
+            "lower energy",
+            "higher energy",
+            "the same energy",
+            "no electrons ever"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Electron density builds up between the nuclei."
         },
         {
-          "id": "c11-w18-q3",
-          "question": "Chemical equilibrium example:",
+          "question": "Compared with the atomic orbitals that form it, an antibonding molecular orbital has:",
           "options": [
-            "Boiling",
-            "Ice melting",
-            "Dissolution",
-            "N₂ + 3H₂ ⇌ 2NH₃"
+            "lower energy",
+            "the same energy",
+            "higher energy",
+            "zero energy"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It has a node between the nuclei."
         },
         {
-          "id": "c11-w18-q4",
-          "question": "At equilibrium, concentrations of reactants and products are:",
+          "question": "Combining two atomic orbitals gives:",
           "options": [
-            "Constant",
-            "Equal",
-            "Zero",
-            "Increasing"
+            "one molecular orbital",
+            "four molecular orbitals",
+            "two molecular orbitals",
+            "no molecular orbitals"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "One bonding and one antibonding."
         },
         {
-          "id": "c11-w18-q5",
-          "question": "Law of mass action states rate ∝ :",
+          "question": "Bond order in molecular orbital theory is calculated as:",
           "options": [
-            "Product sum only",
-            "Reactant sum",
-            "Product of concentrations of reactants (each ^stoichiometric coef)",
-            "1/[Reactants]"
+            "½ (bonding electrons − antibonding electrons)",
+            "bonding electrons + antibonding electrons",
+            "2 × (bonding − antibonding electrons)",
+            "antibonding electrons ÷ bonding electrons"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A bond order of zero means no stable molecule."
         },
         {
-          "id": "c11-w18-q6",
-          "question": "For aA + bB ⇌ cC + dD, Kc = ",
-          "options": [
-            "[A][B]/[C][D]",
-            "[C]^c[D]^d / [A]^a[B]^b",
-            "[C]+[D] / [A]+[B]",
-            "Zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w18-q7",
-          "question": "Kc depends on:",
-          "options": [
-            "Volume only",
-            "Concentration",
-            "Pressure only",
-            "Temperature"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w18-q8",
-          "question": "Kp for gaseous reactions uses:",
-          "options": [
-            "Partial pressures",
-            "Concentrations",
-            "Molarities",
-            "Volumes"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w18-q9",
-          "question": "Kp = Kc × (RT)^Δn where Δn is:",
-          "options": [
-            "Zero always",
-            "Total moles",
-            "Moles gas products − reactants",
-            "Stoichiometry"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w18-q10",
-          "question": "For N₂ + 3H₂ ⇌ 2NH₃, Δn_g =",
+          "question": "The bond order of H₂ is:",
           "options": [
             "0",
-            "+2",
-            "−2",
+            "2",
+            "0.5",
             "1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Two bonding electrons and none antibonding."
         },
         {
-          "id": "c11-w18-q11",
-          "question": "Reaction quotient Q uses:",
+          "question": "The He₂ molecule does not exist because its bond order is:",
           "options": [
-            "Current concentrations",
-            "Equilibrium concentrations only",
-            "Initial only",
-            "Pressure only"
+            "1",
+            "0",
+            "2",
+            "0.5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Two bonding and two antibonding electrons."
         },
         {
-          "id": "c11-w18-q12",
-          "question": "If Q < K, reaction proceeds:",
+          "question": "The bond order of the H₂⁺ ion is:",
           "options": [
-            "Reverse",
-            "Forward",
-            "At equilibrium",
-            "Does not proceed"
+            "1",
+            "0",
+            "1.5",
+            "0.5"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "One bonding electron."
         },
         {
-          "id": "c11-w18-q13",
-          "question": "If Q > K, reaction proceeds:",
+          "question": "The bond order of N₂ is:",
           "options": [
-            "Complete",
-            "Forward",
-            "Equilibrium",
-            "Reverse"
+            "2",
+            "3",
+            "1",
+            "2.5"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This matches its triple bond."
         },
         {
-          "id": "c11-w18-q14",
-          "question": "If Q = K:",
+          "question": "O₂ is paramagnetic because it has:",
           "options": [
-            "Forward",
-            "At equilibrium",
-            "Reverse",
-            "No reaction"
+            "two unpaired electrons in π* orbitals",
+            "all of its electrons paired up",
+            "an odd total number of electrons",
+            "no electrons in antibonding orbitals"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Valence bond theory could not explain this."
         },
         {
-          "id": "c11-w18-q15",
-          "question": "Kc for reversed reaction is:",
+          "question": "A substance with all its electrons paired is:",
           "options": [
-            "−Kc",
-            "Kc",
-            "1/Kc",
-            "Kc²"
+            "paramagnetic",
+            "ferromagnetic",
+            "diamagnetic",
+            "radioactive"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is weakly repelled by a magnetic field."
         },
         {
-          "id": "c11-w18-q16",
-          "question": "Kc for doubled reaction:",
+          "question": "The bond order of O₂⁺ is:",
           "options": [
-            "Kc²",
-            "2Kc",
-            "Kc/2",
-            "√Kc"
+            "2.5",
+            "2",
+            "1.5",
+            "3"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "One antibonding electron has been removed."
         },
         {
-          "id": "c11-w18-q17",
-          "question": "Dissociation constant α for aA ⇌ bB is related to Kc via ICE table at:",
+          "question": "The bond order of the superoxide ion, O₂⁻, is:",
           "options": [
-            "Initial concentrations",
-            "Half",
-            "Both",
-            "Equilibrium concentrations"
+            "2.5",
+            "2",
+            "1",
+            "1.5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "One extra antibonding electron."
         },
         {
-          "id": "c11-w18-q18",
-          "question": "At equilibrium, Gibbs energy change ΔG = ",
+          "question": "The correct order of stability is:",
           "options": [
-            "Infinity",
-            "Negative",
-            "Positive",
-            "0"
+            "O₂²⁻ > O₂⁻ > O₂ > O₂⁺",
+            "O₂⁺ > O₂ > O₂⁻ > O₂²⁻",
+            "O₂ > O₂⁺ > O₂²⁻ > O₂⁻",
+            "all four are equally stable"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Higher bond order means greater stability."
         },
         {
-          "id": "c11-w18-q19",
-          "question": "Units of Kc for A + B ⇌ C:",
+          "question": "As bond order increases, bond length:",
           "options": [
-            "M⁻¹",
-            "M",
-            "Dimensionless if pure",
-            "M²"
+            "increases",
+            "stays the same",
+            "decreases",
+            "becomes infinite"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Higher bond order holds the atoms closer."
         },
         {
-          "id": "c11-w18-q20",
-          "question": "Units of Kc for A ⇌ B:",
+          "question": "The bond order of Li₂ is:",
           "options": [
-            "M",
-            "Dimensionless",
-            "M⁻¹",
-            "M²"
+            "0",
+            "1",
+            "2",
+            "3"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Two electrons in the σ2s bonding orbital."
         },
         {
-          "id": "c11-w18-q21",
-          "question": "Homogeneous equilibrium: all species in:",
+          "question": "A hydrogen bond forms when hydrogen bonded to a highly electronegative atom is attracted to:",
           "options": [
-            "Any phase",
-            "Different phases",
-            "Same phase",
-            "Liquid only"
+            "a lone pair on another F, O or N atom",
+            "a metal ion in a crystal",
+            "another hydrogen atom in the same bond",
+            "a noble gas atom nearby"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is mostly an electrostatic attraction."
         },
         {
-          "id": "c11-w18-q22",
-          "question": "Heterogeneous equilibrium example:",
+          "question": "Hydrogen bonding is strongest with hydrogen attached to:",
           "options": [
-            "H₂ + I₂ ⇌ HI",
-            "N₂ + H₂ ⇌ NH₃",
-            "2NO₂ ⇌ N₂O₄",
-            "CaCO₃(s) ⇌ CaO(s) + CO₂(g)"
+            "carbon, silicon or boron",
+            "sodium, potassium or lithium",
+            "helium, neon or argon",
+            "fluorine, oxygen or nitrogen"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "These atoms are small and very electronegative."
         },
         {
-          "id": "c11-w18-q23",
-          "question": "In heterogeneous equilibrium, pure solids and liquids:",
+          "question": "Water has a much higher boiling point than hydrogen sulfide because:",
           "options": [
-            "Half included",
-            "Included fully",
-            "Excluded from K expression",
-            "Inverted"
+            "H₂S molecules are much lighter",
+            "water has weaker intermolecular forces",
+            "water molecules form hydrogen bonds",
+            "H₂S forms stronger hydrogen bonds"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Energy is needed to break these bonds."
         },
         {
-          "id": "c11-w18-q24",
-          "question": "Relation ΔG° = −RT ln K at equilibrium allows:",
+          "question": "Ice floats on water because hydrogen bonding in ice creates:",
           "options": [
-            "Nothing",
-            "K determination from ΔG°",
-            "Rate calculation",
-            "Mass measurement"
+            "an open structure that is less dense",
+            "a closely packed, denser structure",
+            "covalent bonds between all molecules",
+            "ionic bonds between H⁺ and O²⁻"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Each molecule bonds to four others."
         },
         {
-          "id": "c11-w18-q25",
-          "question": "Large K means:",
+          "question": "Hydrogen bonding within a single molecule, as in ortho-nitrophenol, is called:",
           "options": [
-            "Products favored",
-            "Reactants favored",
-            "Equal amounts",
-            "No reaction"
+            "intermolecular hydrogen bonding",
+            "intramolecular hydrogen bonding",
+            "ionic bonding",
+            "metallic bonding"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It lowers the boiling point compared with para-nitrophenol."
+        },
+        {
+          "question": "HF has a higher boiling point than HCl mainly because:",
+          "options": [
+            "HCl molecules are much smaller than HF",
+            "HF has a much larger molar mass",
+            "chlorine is more electronegative than fluorine",
+            "HF molecules form strong hydrogen bonds"
+          ],
+          "answer": "D",
+          "explanation": "Chlorine is too large to form strong hydrogen bonds."
+        },
+        {
+          "question": "Ethanol mixes completely with water because:",
+          "options": [
+            "it reacts chemically with water to form salts",
+            "it is an ionic compound like sodium chloride",
+            "it forms hydrogen bonds with water molecules",
+            "it has no polar groups in its molecules"
+          ],
+          "answer": "C",
+          "explanation": "Its –OH group bonds to water."
+        },
+        {
+          "question": "Compared with a covalent bond, a hydrogen bond is:",
+          "options": [
+            "much weaker",
+            "much stronger",
+            "exactly as strong",
+            "always ionic"
+          ],
+          "answer": "A",
+          "explanation": "Typically 10–40 kJ/mol, compared with hundreds for covalent bonds."
+        },
+        {
+          "question": "Molecular orbital theory, unlike Lewis theory, correctly predicts that O₂ is:",
+          "options": [
+            "diamagnetic",
+            "paramagnetic",
+            "a single-bonded molecule",
+            "unstable"
+          ],
+          "answer": "B",
+          "explanation": "Liquid oxygen is attracted to a magnet."
         }
       ]
     },
     {
       "week": 19,
-      "topic": "Equilibrium – Equilibrium Constant (Kp, Kc), Le Chatelier's Principle",
+      "topic": "Thermodynamics – Systems, Internal Energy, Work and the First Law",
       "questions": [
         {
-          "id": "c11-w19-q1",
-          "question": "Le Chatelier's principle states system responds to disturbance by:",
+          "question": "In thermodynamics, the part of the universe being studied is called the:",
           "options": [
-            "Breaking",
-            "Shifting to counteract disturbance",
-            "No change",
-            "Accelerating"
+            "surroundings",
+            "boundary",
+            "universe",
+            "system"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Everything else is the surroundings."
         },
         {
-          "id": "c11-w19-q2",
-          "question": "Adding more reactant shifts equilibrium:",
+          "question": "A reaction in an open beaker is an example of:",
           "options": [
-            "Stops",
-            "Reverse",
-            "No change",
-            "Forward"
+            "a closed system",
+            "an open system",
+            "an isolated system",
+            "an adiabatic system"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It exchanges both matter and energy."
         },
         {
-          "id": "c11-w19-q3",
-          "question": "Removing product shifts equilibrium:",
+          "question": "A reaction in a sealed metal flask is an example of:",
           "options": [
-            "Reverse",
-            "Forward",
-            "No change",
-            "Stops"
+            "a closed system",
+            "an open system",
+            "an isolated system",
+            "no system at all"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It exchanges energy but not matter."
         },
         {
-          "id": "c11-w19-q4",
-          "question": "For N₂ + 3H₂ ⇌ 2NH₃, increasing pressure favors:",
+          "question": "Hot coffee in a perfectly insulated, sealed flask is an example of:",
           "options": [
-            "Forward (fewer moles)",
-            "Reverse",
-            "No change",
-            "Decomposition"
+            "an open system",
+            "a closed system",
+            "an isolated system",
+            "a surroundings system"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It exchanges neither matter nor energy."
         },
         {
-          "id": "c11-w19-q5",
-          "question": "For N₂O₄ ⇌ 2NO₂, increasing pressure:",
+          "question": "A state function is a property that depends only on:",
           "options": [
-            "No change",
-            "Favors forward",
-            "Favors reverse (fewer moles)",
-            "Stops"
+            "the state of the system, not the path taken",
+            "the path taken between the two states",
+            "the time taken for the change to happen",
+            "the size of the container, and nothing else"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Examples include U, H, P, V and T."
         },
         {
-          "id": "c11-w19-q6",
-          "question": "Adding inert gas at constant V:",
+          "question": "Which quantity is not a state function?",
           "options": [
-            "Reverse shift",
-            "Forward shift",
-            "No shift",
-            "Stops reaction"
+            "Internal energy, U",
+            "Enthalpy, H",
+            "Temperature, T",
+            "Work, w"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Work and heat depend on the path."
         },
         {
-          "id": "c11-w19-q7",
-          "question": "Adding inert gas at constant P:",
+          "question": "Internal energy, U, is the:",
           "options": [
-            "No shift",
-            "Shifts toward more moles of gas",
-            "Stops",
-            "Forward always"
+            "work done on a system by its surroundings",
+            "total energy stored within a system",
+            "heat lost by a system to its surroundings",
+            "kinetic energy of the container"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Only changes in U can be measured."
         },
         {
-          "id": "c11-w19-q8",
-          "question": "For exothermic reaction, increasing T:",
+          "question": "A process in which no heat passes between system and surroundings is:",
           "options": [
-            "Stops",
-            "Forward",
-            "No change",
-            "Shifts reverse (decrease K)"
+            "isothermal",
+            "isobaric",
+            "adiabatic",
+            "isochoric"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "q = 0."
         },
         {
-          "id": "c11-w19-q9",
-          "question": "For endothermic reaction, increasing T:",
+          "question": "In chemistry's sign convention, heat absorbed by the system is:",
           "options": [
-            "Shifts forward (increase K)",
-            "Reverse",
-            "No change",
-            "Stops"
+            "negative",
+            "positive",
+            "zero",
+            "always ignored"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Energy entering the system is positive."
         },
         {
-          "id": "c11-w19-q10",
-          "question": "Catalyst effect on equilibrium:",
+          "question": "In chemistry's sign convention, work done on the system is:",
           "options": [
-            "No shift, only faster approach",
-            "Shifts forward",
-            "Shifts reverse",
-            "Changes K"
+            "positive",
+            "negative",
+            "zero",
+            "always ignored"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Work done by the system is negative."
         },
         {
-          "id": "c11-w19-q11",
-          "question": "Haber process uses catalyst:",
+          "question": "The first law of thermodynamics, as used in chemistry, is:",
           "options": [
-            "V₂O₅",
-            "Pt",
-            "Ni",
-            "Fe with promoters (Mo, K₂O)"
+            "ΔU = q − w",
+            "ΔU = w − q",
+            "ΔU = qw",
+            "ΔU = q + w"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "w is work done on the system."
         },
         {
-          "id": "c11-w19-q12",
-          "question": "Contact process produces H₂SO₄ via:",
+          "question": "A system absorbs 400 J of heat and does 150 J of work on its surroundings. ΔU is:",
           "options": [
-            "NH₃ oxidation",
-            "Haber",
-            "2SO₂ + O₂ ⇌ 2SO₃, V₂O₅",
-            "Electrolysis"
+            "+550 J",
+            "−250 J",
+            "+250 J",
+            "−550 J"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "ΔU = 400 + (−150)."
         },
         {
-          "id": "c11-w19-q13",
-          "question": "Optimum T for Haber process:",
+          "question": "Work done by a gas expanding against a constant external pressure is:",
           "options": [
-            "1000 K",
-            "~700 K (450°C)",
-            "300 K",
-            "2000 K"
+            "w = −p_ext ΔV",
+            "w = p_ext ΔV",
+            "w = −ΔV / p_ext",
+            "w = p_ext / ΔV"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The minus sign shows the system loses energy."
         },
         {
-          "id": "c11-w19-q14",
-          "question": "Optimum P for Haber process:",
+          "question": "A gas expands from 1 L to 5 L against a constant 2 bar (1 L bar = 100 J). The work done on the gas is:",
           "options": [
-            "1000 atm",
-            "1 atm",
-            "200 atm",
-            "10 atm"
+            "+800 J",
+            "−800 J",
+            "−400 J",
+            "−1,000 J"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "w = −2 × 4 L bar."
         },
         {
-          "id": "c11-w19-q15",
-          "question": "For A(g) ⇌ B(g), halving V:",
+          "question": "A gas expanding freely into a vacuum does:",
           "options": [
-            "Forward",
-            "No shift (Δn = 0)",
-            "Reverse",
-            "Stops"
+            "a large amount of work",
+            "negative work equal to its energy",
+            "work equal to its pressure",
+            "no work"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "There is no external pressure to work against."
         },
         {
-          "id": "c11-w19-q16",
-          "question": "For PCl₅ ⇌ PCl₃ + Cl₂, increasing V:",
+          "question": "For the isothermal expansion of an ideal gas, ΔU is:",
           "options": [
-            "Forward (more moles)",
-            "Reverse",
-            "No change",
-            "Stops"
+            "equal to q",
+            "equal to w",
+            "zero",
+            "always negative"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Internal energy depends only on temperature."
         },
         {
-          "id": "c11-w19-q17",
-          "question": "Vapor pressure of water increases with:",
+          "question": "For a change at constant volume, ΔU equals:",
           "options": [
-            "Adding salt",
-            "Pressure",
-            "Volume",
-            "Temperature"
+            "the heat exchanged, q_v",
+            "the work done, w",
+            "zero, in every case",
+            "the product pΔV"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "No pressure–volume work is done."
         },
         {
-          "id": "c11-w19-q18",
-          "question": "Henry's law: solubility of gas ∝",
+          "question": "Which property is extensive?",
           "options": [
-            "Partial pressure",
-            "Volume",
             "Temperature",
-            "Molarity"
+            "Volume",
+            "Pressure",
+            "Density"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It depends on the amount of substance."
         },
         {
-          "id": "c11-w19-q19",
-          "question": "Raoult's law for solvent:",
+          "question": "Which property is intensive?",
           "options": [
-            "P_A = P°_A/X_A",
-            "P_A = X_A P°_A",
-            "P_A = X_A T",
-            "P = RT"
+            "Mass",
+            "Internal energy",
+            "Enthalpy",
+            "Molar heat capacity"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It does not depend on the amount of substance."
         },
         {
-          "id": "c11-w19-q20",
-          "question": "Van't Hoff equation: d(lnK)/dT =",
+          "question": "Heat capacity, C, is defined as:",
           "options": [
-            "ΔG°/RT",
-            "ΔS/R",
-            "ΔH°/RT²",
-            "R/T"
+            "heat needed to raise the temperature by 1 K",
+            "heat needed to melt the substance",
+            "work done to compress the substance",
+            "energy released when it burns"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "C = q/ΔT."
         },
         {
-          "id": "c11-w19-q21",
-          "question": "If ΔH > 0, K increases with:",
+          "question": "For an isolated system, ΔU is:",
           "options": [
-            "Catalyst",
-            "P",
-            "V",
-            "T"
+            "always positive",
+            "always negative",
+            "zero",
+            "equal to q"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "No energy enters or leaves."
         },
         {
-          "id": "c11-w19-q22",
-          "question": "If ΔH < 0, K decreases with:",
+          "question": "A reversible process is one that:",
           "options": [
-            "P",
-            "V",
-            "T",
-            "Inert gas"
+            "happens suddenly in one single step",
+            "cannot be reversed in any way at all",
+            "happens through near-equilibrium steps",
+            "involves no change in the system at all"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It proceeds infinitely slowly."
         },
         {
-          "id": "c11-w19-q23",
-          "question": "CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g), ΔH=−ve. Increasing T:",
+          "question": "When a gas is compressed by its surroundings, the work done on the gas is:",
           "options": [
-            "Stops",
-            "Increases K",
-            "No effect",
-            "Decreases K, favors reverse"
+            "positive",
+            "negative",
+            "zero",
+            "undefined"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Energy is transferred into the system."
         },
         {
-          "id": "c11-w19-q24",
-          "question": "Equilibrium is dynamic — this means:",
+          "question": "The first law of thermodynamics is a form of the law of:",
           "options": [
-            "Both reactions continue at equal rates",
-            "Stops",
-            "Only forward",
-            "Backward"
+            "conservation of mass",
+            "definite proportions",
+            "multiple proportions",
+            "conservation of energy"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Energy is neither created nor destroyed."
         },
         {
-          "id": "c11-w19-q25",
-          "question": "Degree of dissociation α for PCl₅ ⇌ PCl₃ + Cl₂ increases with:",
+          "question": "The standard state of a substance is its pure form at a pressure of:",
           "options": [
-            "Higher P",
-            "T and V (lower P)",
-            "Lower T",
-            "Adding PCl₅"
+            "1 Pa",
+            "1 bar",
+            "10 bar",
+            "0 bar"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Temperature is usually 298 K but must be stated."
         }
       ]
     },
     {
       "week": 20,
-      "topic": "Equilibrium – Ionic Equilibrium, Acids & Bases (Arrhenius, Brønsted, Lewis)",
+      "topic": "Thermodynamics – Enthalpy, Heat Capacity and Calorimetry",
       "questions": [
         {
-          "id": "c11-w20-q1",
-          "question": "Arrhenius acid:",
+          "question": "Enthalpy, H, is defined as:",
           "options": [
-            "Gives OH⁻",
-            "Gives H⁺ in water",
-            "Accepts H⁺",
-            "Donates lone pair"
+            "H = U − pV",
+            "H = pV − U",
+            "H = U + pV",
+            "H = U × pV"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It is a state function."
         },
         {
-          "id": "c11-w20-q2",
-          "question": "Arrhenius base:",
+          "question": "At constant pressure, the heat absorbed by a system equals:",
           "options": [
-            "Gives H⁺",
-            "Gives OH⁻",
-            "Accepts OH⁻",
-            "Accepts pair"
+            "ΔU",
+            "ΔH",
+            "w",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "q_p = ΔH."
         },
         {
-          "id": "c11-w20-q3",
-          "question": "Brønsted acid:",
+          "question": "ΔH and ΔU for a reaction involving gases are related by:",
           "options": [
-            "Proton donor",
-            "Proton acceptor",
-            "Electron donor",
-            "Electron acceptor"
+            "ΔH = ΔU + Δn_g RT",
+            "ΔH = ΔU − Δn_g RT",
+            "ΔH = ΔU × Δn_g RT",
+            "ΔH = Δn_g RT − ΔU"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Δn_g is the change in moles of gas."
         },
         {
-          "id": "c11-w20-q4",
-          "question": "Brønsted base:",
+          "question": "For N₂(g) + 3H₂(g) → 2NH₃(g), the value of Δn_g is:",
           "options": [
-            "OH⁻ giver",
-            "Proton donor",
-            "Electron donor",
-            "Proton acceptor"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w20-q5",
-          "question": "Conjugate base of HCl:",
-          "options": [
-            "HCl₂⁻",
-            "H⁺",
-            "Cl⁻",
-            "H₂O"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w20-q6",
-          "question": "Conjugate acid of NH₃:",
-          "options": [
-            "N₂",
-            "NH₂⁻",
-            "NH₃⁺",
-            "NH₄⁺"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w20-q7",
-          "question": "Lewis acid:",
-          "options": [
-            "Electron pair donor",
-            "Electron pair acceptor",
-            "Proton donor",
-            "Hydroxide donor"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w20-q8",
-          "question": "Lewis base:",
-          "options": [
-            "Proton donor",
-            "Acceptor",
-            "Electron pair donor",
-            "Hydroxide acceptor"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w20-q9",
-          "question": "BF₃ is:",
-          "options": [
-            "Lewis acid",
-            "Lewis base",
-            "Brønsted acid",
-            "Arrhenius acid"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w20-q10",
-          "question": "NH₃ acts as:",
-          "options": [
-            "Oxidizer",
-            "Lewis acid",
-            "Lewis/Brønsted base",
-            "Reductant only"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w20-q11",
-          "question": "H₂O can act as:",
-          "options": [
-            "Both acid and base (amphoteric)",
-            "Only acid",
-            "Only base",
-            "Neutral"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w20-q12",
-          "question": "Autoionization: 2H₂O ⇌ H₃O⁺ + OH⁻ with Kw = ",
-          "options": [
-            "10⁻¹⁰",
-            "10⁻⁷",
-            "10⁻²",
-            "10⁻¹⁴ at 25°C"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w20-q13",
-          "question": "In pure water at 25°C, [H⁺] = [OH⁻] =",
-          "options": [
-            "10⁻¹⁴ M",
-            "10⁻⁷ M",
-            "1 M",
-            "10⁻² M"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w20-q14",
-          "question": "Strong acid examples:",
-          "options": [
-            "HCl, HNO₃, H₂SO₄",
-            "CH₃COOH",
-            "H₂CO₃",
-            "HF only"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w20-q15",
-          "question": "Strong base examples:",
-          "options": [
-            "Fe(OH)₃",
-            "NH₃",
-            "Al(OH)₃",
-            "NaOH, KOH, Ba(OH)₂"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w20-q16",
-          "question": "Weak acid example:",
-          "options": [
-            "HCl",
-            "CH₃COOH",
-            "HClO₄",
-            "HNO₃"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w20-q17",
-          "question": "Weak base example:",
-          "options": [
-            "KOH",
-            "NaOH",
-            "NH₃",
-            "Ba(OH)₂"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w20-q18",
-          "question": "Ka × Kb = ",
-          "options": [
-            "2Kw",
-            "1",
+            "+2",
+            "−4",
             "0",
-            "Kw"
+            "−2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "2 − (1 + 3)."
         },
         {
-          "id": "c11-w20-q19",
-          "question": "pKa + pKb = ",
+          "question": "For H₂(g) + Cl₂(g) → 2HCl(g), ΔH and ΔU are:",
           "options": [
-            "0",
-            "7",
-            "14 (at 25°C)",
-            "10"
+            "very different",
+            "always opposite in sign",
+            "equal",
+            "both zero"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Δn_g = 0."
         },
         {
-          "id": "c11-w20-q20",
-          "question": "Smaller Ka means:",
+          "question": "For 2H₂(g) + O₂(g) → 2H₂O(l), the value of Δn_g is:",
           "options": [
-            "Stronger acid",
-            "Weaker acid",
-            "Neutral",
-            "Base"
+            "−3",
+            "−1",
+            "+3",
+            "0"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Liquid water is not counted; 0 − 3."
         },
         {
-          "id": "c11-w20-q21",
-          "question": "Acid strength order: HF, HCl, HBr, HI:",
+          "question": "A reaction with Δn_g = +1 at 298 K (RT ≈ 2.5 kJ/mol) has ΔH that is:",
           "options": [
-            "HI > HBr > HCl > HF",
-            "HF > HCl > HBr > HI",
-            "HCl > HBr",
-            "All equal"
+            "about 2.5 kJ/mol less than ΔU",
+            "about 2.5 kJ/mol more than ΔU",
+            "exactly equal to ΔU",
+            "about 25 kJ/mol more than ΔU"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "ΔH = ΔU + RT."
         },
         {
-          "id": "c11-w20-q22",
-          "question": "Oxyacid strength: HOCl, HOBr, HOI:",
+          "question": "An exothermic reaction has:",
           "options": [
-            "HOI > HOBr > HOCl",
-            "HOCl > HOBr > HOI",
-            "Equal",
-            "HOBr largest"
+            "a positive ΔH",
+            "ΔH equal to zero",
+            "no heat change",
+            "a negative ΔH"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Heat is released to the surroundings."
         },
         {
-          "id": "c11-w20-q23",
-          "question": "Leveling effect: strongest acid in water:",
+          "question": "An endothermic reaction has:",
           "options": [
-            "H₃O⁺",
-            "HCl",
-            "HClO₄",
-            "H₂SO₄"
+            "a negative ΔH",
+            "ΔH equal to zero",
+            "a positive ΔH",
+            "no heat change"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Heat is absorbed from the surroundings."
         },
         {
-          "id": "c11-w20-q24",
-          "question": "Degree of ionization α for weak acid is:",
+          "question": "For an ideal gas, Cp − Cv equals:",
           "options": [
-            "Large",
-            "1",
-            "Small",
-            "Zero"
+            "R",
+            "2R",
+            "zero",
+            "R/2"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This is per mole of gas."
         },
         {
-          "id": "c11-w20-q25",
-          "question": "For weak acid HA with conc c, [H⁺] ≈",
+          "question": "A bomb calorimeter measures the heat of reaction at constant volume, which is:",
           "options": [
-            "c/Ka",
-            "Ka/c",
-            "Ka·c",
-            "√(Ka·c)"
+            "ΔH",
+            "ΔU",
+            "ΔG",
+            "ΔS"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The sealed steel vessel cannot expand."
+        },
+        {
+          "question": "A simple coffee-cup calorimeter at atmospheric pressure measures:",
+          "options": [
+            "ΔU",
+            "ΔG",
+            "ΔS",
+            "ΔH"
+          ],
+          "answer": "D",
+          "explanation": "The pressure stays constant."
+        },
+        {
+          "question": "A calorimeter with heat capacity 2 kJ/K warms by 3 K. The heat released by the reaction is:",
+          "options": [
+            "6 kJ",
+            "1.5 kJ",
+            "5 kJ",
+            "0.67 kJ"
+          ],
+          "answer": "A",
+          "explanation": "q = CΔT."
+        },
+        {
+          "question": "Heating 100 g of water by 10 K (c = 4.18 J g⁻¹ K⁻¹) needs:",
+          "options": [
+            "418 J",
+            "41,800 J",
+            "4,180 J",
+            "41.8 J"
+          ],
+          "answer": "C",
+          "explanation": "q = mcΔT."
+        },
+        {
+          "question": "The enthalpy of fusion of ice is:",
+          "options": [
+            "negative",
+            "zero",
+            "positive",
+            "the same as its enthalpy of combustion"
+          ],
+          "answer": "C",
+          "explanation": "Melting absorbs heat."
+        },
+        {
+          "question": "The enthalpy of vaporisation of water at 373 K is about:",
+          "options": [
+            "40.7 kJ/mol",
+            "4.07 kJ/mol",
+            "407 kJ/mol",
+            "0.407 kJ/mol"
+          ],
+          "answer": "A",
+          "explanation": "Much more than its enthalpy of fusion."
+        },
+        {
+          "question": "The enthalpy of sublimation of a substance equals:",
+          "options": [
+            "enthalpy of fusion − enthalpy of vaporisation",
+            "enthalpy of vaporisation alone",
+            "zero in every case",
+            "enthalpy of fusion + enthalpy of vaporisation"
+          ],
+          "answer": "D",
+          "explanation": "Solid → liquid → gas."
+        },
+        {
+          "question": "Combustion reactions are always:",
+          "options": [
+            "endothermic",
+            "exothermic",
+            "thermoneutral",
+            "non-spontaneous"
+          ],
+          "answer": "B",
+          "explanation": "They release heat and usually light."
+        },
+        {
+          "question": "A thermochemical equation must show:",
+          "options": [
+            "only the formulae of reactants",
+            "the speed of the reaction",
+            "the colour of the products",
+            "the physical states and ΔH"
+          ],
+          "answer": "D",
+          "explanation": "ΔH depends on the states."
+        },
+        {
+          "question": "If a thermochemical equation is reversed, ΔH:",
+          "options": [
+            "stays the same",
+            "changes sign",
+            "doubles",
+            "becomes zero"
+          ],
+          "answer": "B",
+          "explanation": "The energy change is in the opposite direction."
+        },
+        {
+          "question": "If all coefficients in a thermochemical equation are doubled, ΔH:",
+          "options": [
+            "doubles",
+            "halves",
+            "stays the same",
+            "changes sign"
+          ],
+          "answer": "A",
+          "explanation": "Enthalpy is an extensive property."
+        },
+        {
+          "question": "The standard enthalpy of reaction is measured with all substances:",
+          "options": [
+            "cooled to absolute zero",
+            "dissolved in pure water",
+            "in their standard states",
+            "as gases at a pressure of 1 Pa"
+          ],
+          "answer": "C",
+          "explanation": "This is shown by the symbol ⦵."
+        },
+        {
+          "question": "Enthalpy change is an extensive property because it depends on:",
+          "options": [
+            "the amount of substance reacting",
+            "the temperature only",
+            "the colour of the substances",
+            "the pressure only"
+          ],
+          "answer": "A",
+          "explanation": "Twice the amount gives twice the heat."
+        },
+        {
+          "question": "Dissolving ammonium nitrate in water makes the solution colder, so the process is:",
+          "options": [
+            "exothermic",
+            "thermoneutral",
+            "explosive",
+            "endothermic"
+          ],
+          "answer": "D",
+          "explanation": "This is used in instant cold packs."
+        },
+        {
+          "question": "When one mole of water vapour condenses to liquid, ΔH is:",
+          "options": [
+            "positive",
+            "negative",
+            "zero",
+            "the same as vaporisation"
+          ],
+          "answer": "B",
+          "explanation": "Condensation releases heat."
         }
       ]
     },
