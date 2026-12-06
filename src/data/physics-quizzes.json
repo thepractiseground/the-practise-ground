@@ -22484,1025 +22484,1125 @@
     },
     {
       "week": 29,
-      "topic": "Atoms - Rutherford Model, Bohr Model",
+      "topic": "Wave Optics – Coherent Sources and Interference",
       "questions": [
         {
-          "question": "In Rutherford's scattering experiment, alpha particles were fired at a thin foil of:",
+          "question": "Two sources are coherent if they have:",
           "options": [
-            "Copper",
-            "Iron",
-            "Gold",
-            "Aluminium"
+            "a changing phase difference",
+            "different frequencies",
+            "a constant phase difference",
+            "different directions only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Coherent sources produce a steady interference pattern."
         },
         {
-          "question": "Most alpha particles passed straight through the foil. This showed that the atom is:",
+          "question": "Two separate sodium lamps do not give a steady interference pattern because they are:",
           "options": [
-            "Mostly empty space",
-            "Completely solid",
-            "Negatively charged",
-            "Made only of electrons"
+            "too bright",
+            "monochromatic",
+            "incoherent",
+            "of the same frequency"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Their phase difference changes randomly and rapidly."
         },
         {
-          "question": "A few alpha particles bounced back by more than 90°. This showed that the positive charge of the atom is:",
+          "question": "In Young's experiment, coherent sources are obtained by:",
           "options": [
-            "Spread evenly through the atom",
-            "Concentrated in a tiny nucleus",
-            "Absent",
-            "Carried by the electrons"
+            "splitting light from one source",
+            "using two separate lamps",
+            "using two lasers of any colour",
+            "heating the slits"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Both slits are lit by the same wavefront."
         },
         {
-          "question": "In alpha-particle scattering, an impact parameter of zero gives a scattering angle of:",
+          "question": "The principle of superposition states that the resultant displacement is the:",
           "options": [
-            "0°",
-            "180°",
-            "90°",
-            "45°"
+            "product of the displacements",
+            "larger of the two displacements",
+            "difference of the intensities",
+            "vector sum of the displacements"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Each wave acts independently of the other."
         },
         {
-          "question": "In a head-on approach to a nucleus, at the distance of closest approach the alpha particle's kinetic energy is:",
+          "question": "Constructive interference happens when the path difference is:",
           "options": [
-            "Zero (momentarily)",
-            "Maximum",
-            "Equal to its initial value",
-            "Negative"
+            "(n + ½)λ",
+            "nλ",
+            "λ/4",
+            "(2n + 1)λ/4"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "n = 0, 1, 2, …"
         },
         {
-          "question": "A major drawback of Rutherford's model was that it could not explain:",
+          "question": "Destructive interference happens when the path difference is:",
           "options": [
-            "The stability of the atom (orbiting electrons should radiate and spiral in)",
-            "The existence of the nucleus",
-            "The scattering of alpha particles",
-            "The positive charge of the nucleus"
+            "nλ",
+            "2nλ",
+            "λ/4",
+            "(n + ½)λ"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The waves arrive half a cycle out of step."
         },
         {
-          "question": "Bohr's quantisation condition for angular momentum is:",
+          "question": "A path difference of λ/2 corresponds to a phase difference of:",
           "options": [
-            "mvr = nh",
-            "mvr = h/n",
-            "mvr = nh/2π",
-            "mvr = 2πnh"
+            "2π",
+            "π",
+            "π/2",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Phase difference = (2π/λ) × path difference."
         },
         {
-          "question": "In Bohr's model, the radius of the nth orbit is proportional to:",
+          "question": "Two waves of equal intensity I₀ interfere constructively. The resultant intensity is:",
           "options": [
-            "n",
-            "1/n",
-            "1/n²",
-            "n²"
+            "4I₀",
+            "2I₀",
+            "I₀",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The amplitude doubles, so intensity rises fourfold."
         },
         {
-          "question": "The Bohr radius (radius of the first orbit of hydrogen) is about:",
+          "question": "Two waves of equal intensity I₀ interfere destructively. The resultant intensity is:",
           "options": [
-            "5.3 Å",
-            "0.053 Å",
-            "0.53 Å",
-            "53 Å"
+            "I₀",
+            "2I₀",
+            "zero",
+            "4I₀"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The amplitudes cancel completely."
         },
         {
-          "question": "The radius of the second Bohr orbit of hydrogen is about:",
+          "question": "For two incoherent sources each of intensity I₀, the resultant intensity is:",
           "options": [
-            "2.12 Å",
-            "1.06 Å",
-            "0.53 Å",
-            "4.24 Å"
+            "2I₀",
+            "4I₀",
+            "zero",
+            "I₀"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "With incoherent sources, intensities simply add."
         },
         {
-          "question": "The energy of the electron in the nth orbit of hydrogen is:",
+          "question": "In interference, energy is:",
           "options": [
-            "−13.6/n² eV",
-            "−13.6n² eV",
-            "−13.6/n eV",
-            "+13.6/n² eV"
+            "destroyed at dark fringes",
+            "created at bright fringes",
+            "lost as heat at slits",
+            "redistributed, not destroyed"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The average intensity over the pattern is unchanged."
         },
         {
-          "question": "The ground-state energy of the hydrogen atom is:",
+          "question": "The fringe width in Young's experiment is:",
           "options": [
-            "+13.6 eV",
-            "−3.4 eV",
-            "0 eV",
-            "−13.6 eV"
+            "β = λ/(Dd)",
+            "β = λD/d",
+            "β = Dd/λ",
+            "β = d/(λD)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "D is the screen distance and d the slit separation."
         },
         {
-          "question": "The energy of the hydrogen atom with its electron in the n = 2 level is:",
+          "question": "The position of the nth bright fringe from the centre is:",
           "options": [
-            "−6.8 eV",
-            "−3.4 eV",
-            "−13.6 eV",
-            "−1.51 eV"
+            "x = (n + ½)λD/d",
+            "x = nλ/(Dd)",
+            "x = nλD/d",
+            "x = nd/(λD)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The central fringe is n = 0."
         },
         {
-          "question": "The ionisation energy of a hydrogen atom in its ground state is:",
+          "question": "The position of the nth dark fringe from the centre is:",
           "options": [
-            "13.6 eV",
-            "3.4 eV",
-            "10.2 eV",
-            "1.51 eV"
+            "x = nλD/d",
+            "x = (n + ½)λD/d",
+            "x = (n + ½)λ/(Dd)",
+            "x = 2nλD/d"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Dark fringes lie halfway between bright ones."
         },
         {
-          "question": "In Bohr's model, the speed of the electron in the nth orbit is proportional to:",
+          "question": "Light of wavelength 600 nm falls on slits 1 mm apart, with the screen 1 m away. The fringe width is:",
           "options": [
-            "n",
-            "n²",
-            "1/n",
-            "1/n²"
+            "0.6 mm",
+            "6 mm",
+            "0.06 mm",
+            "1.67 mm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "β = 600 × 10⁻⁹ × 1 ÷ 10⁻³ m."
         },
         {
-          "question": "When an electron jumps from a higher level Eᵢ to a lower level E_f, it emits a photon of energy:",
+          "question": "In Young's experiment, the central fringe is:",
           "options": [
-            "hν = Eᵢ + E_f",
-            "hν = Eᵢ − E_f",
-            "hν = E_f − Eᵢ − 13.6",
-            "hν = Eᵢ × E_f"
+            "dark",
+            "missing",
+            "always coloured",
+            "bright"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The path difference there is zero."
         },
         {
-          "question": "According to Bohr, an electron in a stationary orbit:",
+          "question": "If the slit separation in Young's experiment is doubled, the fringe width:",
           "options": [
-            "Radiates energy continuously",
-            "Does not radiate energy",
-            "Moves in a straight line",
-            "Has zero speed"
+            "doubles",
+            "stays the same",
+            "halves",
+            "becomes four times"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "β = λD/d."
         },
         {
-          "question": "Bohr's model applies only to:",
+          "question": "If the screen is moved further from the slits, the fringe width:",
           "options": [
-            "All atoms",
-            "Only heavy atoms",
-            "Hydrogen and hydrogen-like (one-electron) ions",
-            "Molecules"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "β is proportional to D."
         },
         {
-          "question": "The ground-state energy of He⁺ (Z = 2) is:",
+          "question": "Red light replaces blue light in Young's experiment. The fringes become:",
           "options": [
-            "−13.6 eV",
-            "−27.2 eV",
-            "−6.8 eV",
-            "−54.4 eV"
+            "narrower",
+            "wider",
+            "unchanged in width",
+            "invisible"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Red light has a longer wavelength."
         },
         {
-          "question": "The kinetic energy of the electron in the ground state of hydrogen is:",
+          "question": "The whole Young's apparatus is placed in water of refractive index 4/3. The fringe width:",
           "options": [
-            "−13.6 eV",
-            "27.2 eV",
-            "Zero",
-            "13.6 eV"
+            "increases to 4/3 of its value",
+            "stays the same",
+            "becomes zero",
+            "decreases to ¾ of its value"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The wavelength in water is λ/n."
         },
         {
-          "question": "The potential energy of the electron in the ground state of hydrogen is:",
+          "question": "With white light in Young's experiment, the central fringe is:",
           "options": [
-            "−13.6 eV",
-            "−27.2 eV",
-            "+13.6 eV",
-            "Zero"
+            "red",
+            "violet",
+            "white",
+            "dark"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "All colours have zero path difference there."
         },
         {
-          "question": "Using de Broglie's idea, Bohr's allowed orbits are those whose circumference equals:",
+          "question": "Using white light, the fringe nearest the central one on either side is:",
           "options": [
-            "Half a wavelength",
-            "The wavelength squared",
-            "Any value",
-            "A whole number of wavelengths (nλ)"
+            "coloured, with blue on the inside",
+            "coloured, with red on the inside",
+            "pure white",
+            "completely dark"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Blue has the smallest fringe width."
         },
         {
-          "question": "The size of a nucleus is of the order of:",
+          "question": "In Young's experiment, the fringes are:",
           "options": [
-            "10⁻¹⁰ m",
-            "10⁻⁵ m",
-            "10⁻¹⁵ m",
-            "10⁻²⁰ m"
+            "more widely spaced outwards",
+            "equally spaced",
+            "more closely spaced outwards",
+            "randomly spaced"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "For small angles, β is constant."
         },
         {
-          "question": "The size of an atom is of the order of:",
+          "question": "If one of the two slits is covered, the fringes:",
           "options": [
-            "10⁻¹⁵ m",
-            "10⁻⁵ m",
-            "10⁻² m",
-            "10⁻¹⁰ m"
+            "become twice as wide",
+            "become twice as bright",
+            "become half as wide",
+            "disappear"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "There is no second wave to interfere with."
         },
         {
-          "question": "Thomson's model of the atom is also called the:",
+          "question": "Two coherent waves have a phase difference of 2π. They interfere:",
           "options": [
-            "Plum pudding model",
-            "Planetary model",
-            "Nuclear model",
-            "Quantum model"
+            "constructively",
+            "destructively",
+            "partly at random",
+            "not at all"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A phase difference of 2π is the same as zero."
         }
       ]
     },
     {
       "week": 30,
-      "topic": "Atoms - Hydrogen Spectrum, Energy Levels",
+      "topic": "Wave Optics – Diffraction at a Single Slit",
       "questions": [
         {
-          "question": "The Lyman series of hydrogen lies in the:",
+          "question": "Diffraction is the:",
           "options": [
-            "Ultraviolet region",
-            "Visible region",
-            "Infrared region",
-            "Microwave region"
+            "bending of waves round obstacles",
+            "reflection of waves at a mirror",
+            "change of speed in a medium",
+            "loss of energy by absorption"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Waves spread into the region of geometrical shadow."
         },
         {
-          "question": "The Balmer series of hydrogen lies mainly in the:",
+          "question": "Diffraction is most noticeable when the size of the gap is:",
           "options": [
-            "Visible region",
-            "Ultraviolet region",
-            "Infrared region",
-            "X-ray region"
+            "much larger than the wavelength",
+            "infinitely large",
+            "comparable to the wavelength",
+            "exactly zero"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Narrow gaps spread waves more."
         },
         {
-          "question": "The Paschen series of hydrogen lies in the:",
+          "question": "We hear sound round a corner but cannot see round it because:",
           "options": [
-            "Visible region",
-            "Ultraviolet region",
-            "Infrared region",
-            "Gamma-ray region"
+            "sound has a much longer wavelength",
+            "sound travels faster than light",
+            "light cannot diffract at all",
+            "sound has a higher frequency"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Sound wavelengths are about a metre; visible light is under a micrometre."
         },
         {
-          "question": "Lines of the Lyman series are produced by transitions ending on:",
+          "question": "Single-slit diffraction is explained by treating the slit as:",
           "options": [
-            "n = 2",
-            "n = 3",
-            "n = 4",
-            "n = 1"
+            "a single point source of light rays",
+            "a small flat reflecting mirror",
+            "a thin converging glass lens",
+            "many sources of secondary wavelets"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This applies Huygens' principle."
         },
         {
-          "question": "Lines of the Balmer series are produced by transitions ending on:",
+          "question": "The single-slit diffraction pattern has:",
           "options": [
-            "n = 2",
-            "n = 1",
-            "n = 3",
-            "n = 5"
+            "a dark centre",
+            "a broad central maximum",
+            "equally bright fringes",
+            "no maxima at all"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Most of the light lies in the central maximum."
         },
         {
-          "question": "Lines of the Paschen series are produced by transitions ending on:",
+          "question": "In single-slit diffraction, the central maximum is:",
           "options": [
-            "n = 1",
-            "n = 3",
-            "n = 2",
-            "n = 4"
+            "half as wide as the others",
+            "the same width as the others",
+            "twice as wide as the others",
+            "the narrowest fringe"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It extends from the first minimum on one side to the first minimum on the other."
         },
         {
-          "question": "The Rydberg formula for hydrogen is:",
+          "question": "Away from the centre of a single-slit pattern, the secondary maxima:",
           "options": [
-            "1/λ = R(1/n_f² − 1/nᵢ²)",
-            "1/λ = R(1/nᵢ − 1/n_f)",
-            "λ = R(n_f² − nᵢ²)",
-            "1/λ = R(nᵢ² − n_f²)"
+            "become brighter",
+            "become weaker",
+            "stay equally bright",
+            "become wider"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Their intensity falls rapidly with order."
         },
         {
-          "question": "The Rydberg constant R is about:",
+          "question": "For a slit of width a, the first minimum occurs at an angle θ given approximately by:",
           "options": [
-            "1.097 × 10⁻⁷ m⁻¹",
-            "1.097 × 10⁷ m⁻¹",
-            "6.63 × 10⁻³⁴ m⁻¹",
-            "3 × 10⁸ m⁻¹"
+            "θ = λ/a",
+            "θ = a/λ",
+            "θ = 2a/λ",
+            "θ = λa"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Here the slit divides into two halves whose wavelets cancel in pairs."
         },
         {
-          "question": "The energy of the photon emitted when a hydrogen electron falls from n = 3 to n = 2 is about:",
+          "question": "Narrowing the slit makes the central maximum:",
           "options": [
-            "3.4 eV",
-            "1.89 eV",
-            "12.09 eV",
-            "10.2 eV"
+            "narrower",
+            "the same width",
+            "disappear",
+            "wider"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "θ = λ/a increases as a decreases."
         },
         {
-          "question": "The energy of the photon emitted when a hydrogen electron falls from n = 2 to n = 1 is:",
+          "question": "Using a longer wavelength with the same slit makes the diffraction pattern:",
           "options": [
-            "13.6 eV",
-            "3.4 eV",
-            "1.89 eV",
-            "10.2 eV"
+            "spread out less",
+            "stay exactly the same",
+            "spread out more",
+            "become a single line"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "θ is proportional to λ."
         },
         {
-          "question": "The shortest wavelength in the Lyman series (series limit) is about:",
+          "question": "Light of wavelength 500 nm passes through a slit of width 0.1 mm. The first minimum is at an angle of about:",
           "options": [
-            "121.6 nm",
-            "656.3 nm",
-            "91.2 nm",
-            "364.6 nm"
+            "5 × 10⁻³ rad",
+            "5 × 10⁻⁵ rad",
+            "2 × 10² rad",
+            "0.5 rad"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "θ = 500 × 10⁻⁹ ÷ 10⁻⁴."
         },
         {
-          "question": "The longest wavelength in the Lyman series (n = 2 → 1) is about:",
+          "question": "With white light, the central maximum of a single-slit pattern is:",
           "options": [
-            "121.6 nm",
-            "91.2 nm",
-            "656.3 nm",
-            "1875 nm"
+            "dark",
+            "white",
+            "red only",
+            "violet only"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "All wavelengths are bright at the centre."
         },
         {
-          "question": "The Hα line of hydrogen (n = 3 → 2, about 656 nm) has the colour:",
+          "question": "With white light, the edges of the central maximum of a single-slit pattern look:",
           "options": [
-            "Red",
-            "Violet",
-            "Blue",
-            "Green"
+            "completely white",
+            "jet black",
+            "sharp and clear",
+            "coloured"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Each colour spreads by a different amount."
         },
         {
-          "question": "The number of spectral lines possible when electrons fall from n = 4 to the ground state is:",
+          "question": "Shadows of objects are not perfectly sharp because of:",
           "options": [
-            "4",
-            "6",
-            "3",
-            "10"
+            "dispersion",
+            "refraction",
+            "diffraction",
+            "reflection"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Light bends slightly at the edges."
         },
         {
-          "question": "The number of spectral lines possible when electrons fall from n = 5 to the ground state is:",
+          "question": "Ray optics works well when the obstacles and openings are:",
           "options": [
-            "5",
-            "15",
-            "10",
-            "6"
+            "much larger than the wavelength",
+            "much smaller than the wavelength",
+            "equal to the wavelength",
+            "of zero thickness"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Diffraction effects are then very small."
         },
         {
-          "question": "The emission spectrum of atomic hydrogen is a:",
+          "question": "A source of coherent light is a:",
           "options": [
-            "Continuous spectrum",
-            "Band spectrum",
-            "Single line",
-            "Line spectrum"
+            "candle flame",
+            "laser",
+            "filament lamp",
+            "sodium street lamp"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Laser light is highly coherent."
         },
         {
-          "question": "At room temperature, hydrogen gas mainly shows absorption lines of the:",
+          "question": "Compared with Young's double-slit fringes, single-slit diffraction fringes are:",
           "options": [
-            "Balmer series only",
-            "Paschen series only",
-            "Lyman series (atoms start in the ground state)",
-            "Pfund series only"
+            "of equal intensity",
+            "always equally wide",
+            "always all dark",
+            "of falling intensity"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Interference fringes from two narrow slits are nearly equally bright."
         },
         {
-          "question": "The energy needed to excite a hydrogen atom from n = 1 to n = 3 is about:",
+          "question": "Interference in Young's experiment is the superposition of waves from:",
           "options": [
-            "13.6 eV",
-            "12.09 eV",
-            "10.2 eV",
-            "1.89 eV"
+            "two coherent sources",
+            "two sodium street lamps",
+            "two independent lamps",
+            "one mirror and one lens"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Diffraction is the superposition of wavelets from one wavefront."
         },
         {
-          "question": "The series limit of the Balmer series is about:",
+          "question": "Diffraction is the superposition of wavelets from:",
           "options": [
-            "364.6 nm",
-            "656.3 nm",
-            "91.2 nm",
-            "121.6 nm"
+            "two separate filament light bulbs",
+            "two independent laser sources",
+            "different parts of one wavefront",
+            "the Sun and the Moon together"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "There is no real distinction in physics between interference and diffraction."
         },
         {
-          "question": "The energy needed to ionise a hydrogen atom whose electron is in the n = 2 level is:",
+          "question": "In Young's experiment, each slit also produces:",
           "options": [
-            "13.6 eV",
-            "10.2 eV",
-            "1.51 eV",
-            "3.4 eV"
+            "a plane mirror image",
+            "a sharp geometrical shadow",
+            "its own diffraction pattern",
+            "a uniform dark screen"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The double-slit fringes lie within the central diffraction maximum."
         },
         {
-          "question": "Which transition in hydrogen emits the photon of highest energy?",
+          "question": "Diffraction shows that light behaves as a:",
           "options": [
-            "n = 3 → n = 2",
-            "n = 4 → n = 3",
-            "n = 5 → n = 4",
-            "n = 2 → n = 1"
+            "wave",
+            "stream of particles only",
+            "beam of charged ions",
+            "static field"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Particles in straight lines would give sharp shadows."
         },
         {
-          "question": "Atomic spectral lines are produced by:",
+          "question": "Diffraction effects in light are hard to notice in daily life because:",
           "options": [
-            "Electrons spiralling continuously into the nucleus",
-            "Vibrations of the nucleus only",
-            "Electron transitions between discrete energy levels",
-            "Collisions of whole atoms only"
+            "light never diffracts at all",
+            "light travels too slowly",
+            "light has no wavelength",
+            "light's wavelength is very small"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Everyday openings are far larger than visible wavelengths."
         },
         {
-          "question": "A larger energy gap between two levels produces a photon of:",
+          "question": "Radio waves diffract round hills more than visible light does because they have:",
           "options": [
-            "Longer wavelength",
-            "The same wavelength",
-            "Shorter wavelength",
-            "No wavelength"
+            "much higher frequencies",
+            "much longer wavelengths",
+            "much higher speeds",
+            "much smaller amplitudes"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Long waves spread round large obstacles."
         },
         {
-          "question": "The ratio of the ionisation energy of He⁺ to that of hydrogen is:",
+          "question": "If the slit width is made much larger than the wavelength, the pattern on the screen becomes:",
           "options": [
-            "2",
-            "4",
-            "1",
-            "1/4"
+            "a very broad central maximum",
+            "a set of equal fringes",
+            "completely dark",
+            "a sharp image of the slit"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Diffraction spread becomes negligible."
         },
         {
-          "question": "Bohr's model fails to explain the:",
+          "question": "In a single-slit pattern, the centre of the central maximum is bright because the wavelets there:",
           "options": [
-            "Positions of hydrogen lines",
-            "Ionisation energy of hydrogen",
-            "Balmer series of hydrogen",
-            "Spectra of atoms with many electrons"
+            "arrive in antiphase",
+            "arrive in phase",
+            "never reach the centre",
+            "cancel out in pairs"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "All parts of the slit are at the same distance from the centre."
         }
       ]
     },
     {
       "week": 31,
-      "topic": "Nuclei - Nuclear Size, Mass Defect, Binding Energy",
+      "topic": "Dual Nature of Radiation and Matter – Electron Emission and the Photoelectric Effect",
       "questions": [
         {
-          "question": "The radius of a nucleus of mass number A is given by:",
+          "question": "The minimum energy needed to remove an electron from a metal surface is the:",
           "options": [
-            "R = R₀A",
-            "R = R₀A^(1/3)",
-            "R = R₀A²",
-            "R = R₀/A"
+            "work function",
+            "binding energy",
+            "ionisation current",
+            "stopping potential"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is written φ₀ and depends on the metal and its surface."
         },
         {
-          "question": "The ratio of the radius of a nucleus with A = 64 to that of a nucleus with A = 1 is:",
+          "question": "Work function is usually measured in:",
           "options": [
-            "64",
-            "8",
-            "4",
-            "16"
+            "volts per metre",
+            "ampere hours",
+            "newtons per coulomb",
+            "electron volts"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "1 eV = 1.6 × 10⁻¹⁹ J."
         },
         {
-          "question": "Nuclear density:",
+          "question": "One electron volt is the energy gained by an electron when it:",
           "options": [
-            "Is nearly the same for all nuclei",
-            "Increases with mass number",
-            "Decreases with mass number",
-            "Is zero for light nuclei"
+            "moves 1 m in a field",
+            "moves at 1 m s⁻¹",
+            "is accelerated through 1 V",
+            "absorbs 1 W of power"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Energy = charge × potential difference."
         },
         {
-          "question": "Nuclear density is of the order of:",
+          "question": "An energy of 4.8 × 10⁻¹⁹ J is equal to:",
           "options": [
-            "10³ kg/m³",
-            "10⁸ kg/m³",
-            "2.3 × 10¹⁷ kg/m³",
-            "10³⁰ kg/m³"
+            "3 eV",
+            "4.8 eV",
+            "0.3 eV",
+            "30 eV"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Divide by 1.6 × 10⁻¹⁹ J per eV."
         },
         {
-          "question": "Isotopes have the same:",
+          "question": "The emission of electrons from a heated metal is called:",
           "options": [
-            "Mass number but different atomic numbers",
-            "Number of neutrons but different atomic numbers",
-            "Mass number and atomic number",
-            "Atomic number but different mass numbers"
+            "photoelectric emission",
+            "thermionic emission",
+            "field emission",
+            "radioactive emission"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Heat gives the electrons enough energy to escape."
         },
         {
-          "question": "Isobars have the same:",
+          "question": "Electrons pulled out of a metal by a very strong electric field show:",
           "options": [
-            "Atomic number but different mass numbers",
-            "Number of neutrons only",
-            "Chemical properties",
-            "Mass number but different atomic numbers"
+            "thermionic emission",
+            "photoelectric emission",
+            "nuclear emission",
+            "field emission"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Fields of about 10⁸ V m⁻¹ are needed."
         },
         {
-          "question": "Isotones have the same:",
+          "question": "The emission of electrons from a metal when light falls on it is called:",
           "options": [
-            "Number of neutrons",
-            "Number of protons",
-            "Mass number",
-            "Number of electrons"
+            "thermionic emission",
+            "field emission",
+            "the photoelectric effect",
+            "the Compton effect"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The emitted electrons are called photoelectrons."
         },
         {
-          "question": "The number of neutrons in the nucleus ²³⁵₉₂U is:",
+          "question": "Zinc emits photoelectrons with ultraviolet light but not with visible light because:",
           "options": [
-            "92",
-            "235",
-            "327",
-            "143"
+            "visible light's frequency is too low",
+            "visible light is too bright",
+            "zinc reflects all ultraviolet",
+            "zinc has no free electrons"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each metal has a threshold frequency."
         },
         {
-          "question": "1 atomic mass unit (u) is equal to about:",
+          "question": "Alkali metals such as caesium emit photoelectrons even with visible light because they have:",
           "options": [
-            "9.1 × 10⁻³¹ kg",
-            "1.6 × 10⁻¹⁹ kg",
-            "1.66 × 10⁻²⁷ kg",
-            "6.02 × 10²³ kg"
+            "a high work function",
+            "a low work function",
+            "a high melting point",
+            "no free electrons"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Less energy is needed to free an electron."
         },
         {
-          "question": "The energy equivalent of 1 u of mass is about:",
+          "question": "The minimum frequency of light that can cause photoelectric emission is the:",
           "options": [
-            "13.6 eV",
-            "1.6 × 10⁻¹⁹ J",
-            "0.511 MeV",
-            "931.5 MeV"
+            "resonant frequency",
+            "natural frequency",
+            "critical frequency",
+            "threshold frequency"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Below it, no electrons are emitted however bright the light."
         },
         {
-          "question": "The mass defect of a nucleus is the:",
+          "question": "Light below the threshold frequency falls on a metal. If its intensity is increased, photoelectrons are:",
           "options": [
-            "Difference between the total mass of its separate nucleons and the mass of the nucleus",
-            "Mass of its electrons",
-            "Mass of its protons only",
-            "Total mass of the atom"
+            "still not emitted",
+            "emitted after a delay",
+            "emitted faster",
+            "emitted in greater number"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Intensity cannot make up for low frequency."
         },
         {
-          "question": "The binding energy of a nucleus with mass defect Δm is:",
+          "question": "Above the threshold frequency, the photoelectric current is proportional to the:",
           "options": [
-            "Δm c",
-            "Δm c²",
-            "Δm/c²",
-            "Δm g"
+            "frequency of the light",
+            "work function",
+            "intensity of the light",
+            "stopping potential"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "More photons per second free more electrons."
         },
         {
-          "question": "A nucleus has a mass defect of 0.1 u. Its binding energy is about:",
+          "question": "The time lag between light falling on a metal and photoelectron emission is:",
           "options": [
-            "931.5 MeV",
-            "93.15 MeV",
-            "9.315 MeV",
-            "0.1 MeV"
+            "about one whole second",
+            "about one whole minute",
+            "less than about 10⁻⁹ s",
+            "a few hours or more"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Emission is practically instantaneous."
         },
         {
-          "question": "The binding energy per nucleon is highest for nuclei near:",
+          "question": "As the positive potential of the collector is raised, the photocurrent eventually reaches a:",
           "options": [
-            "Hydrogen",
-            "Uranium",
-            "Helium-3",
-            "Iron (⁵⁶Fe)"
+            "saturation value",
+            "value of zero",
+            "negative value",
+            "value set by frequency"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "All emitted electrons are then collected."
         },
         {
-          "question": "For most nuclei, the binding energy per nucleon is about:",
+          "question": "The negative collector potential at which the photocurrent just becomes zero is the:",
           "options": [
-            "0.8 MeV",
-            "8 MeV",
-            "80 MeV",
-            "800 MeV"
+            "threshold potential",
+            "work function",
+            "saturation potential",
+            "stopping potential"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It stops even the fastest photoelectrons."
         },
         {
-          "question": "The nuclear force is:",
+          "question": "The maximum kinetic energy of photoelectrons is related to the stopping potential V₀ by:",
           "options": [
-            "Strong, short-range and nearly charge-independent",
-            "Weak and long-range",
-            "Purely electrostatic",
-            "Repulsive at all distances"
+            "K_max = V₀/e",
+            "K_max = eV₀",
+            "K_max = e/V₀",
+            "K_max = e²V₀"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The electrons do work against the retarding field."
         },
         {
-          "question": "The range of the nuclear force is about:",
+          "question": "A stopping potential of 1.5 V means the fastest photoelectrons have a kinetic energy of:",
           "options": [
-            "A few femtometres (10⁻¹⁵ m)",
-            "A few metres",
-            "A few millimetres",
-            "Infinite"
+            "3 eV",
+            "0.75 eV",
+            "1.5 J",
+            "1.5 eV"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "K_max = eV₀."
         },
         {
-          "question": "The nuclear force between two neutrons, two protons, or a neutron and a proton is:",
+          "question": "For a given frequency, increasing the intensity of light changes the stopping potential:",
           "options": [
-            "Strongest between two protons",
-            "Zero between two neutrons",
-            "About the same in all three cases",
-            "Repulsive between a neutron and a proton"
+            "by doubling it",
+            "not at all",
+            "by halving it",
+            "to zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The stopping potential depends only on frequency."
         },
         {
-          "question": "If 1 g of matter were completely converted into energy, the energy released would be:",
+          "question": "Above threshold, increasing the frequency of the incident light makes the stopping potential:",
           "options": [
-            "9 × 10¹⁶ J",
-            "3 × 10⁸ J",
-            "9 × 10¹³ J",
-            "9 × 10¹⁰ J"
+            "larger",
+            "smaller",
+            "stay the same",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The photoelectrons have more kinetic energy."
         },
         {
-          "question": "Energy is released when light nuclei fuse because the product nucleus has:",
+          "question": "A graph of stopping potential against frequency for a metal is a:",
           "options": [
-            "A higher binding energy per nucleon",
-            "A lower binding energy per nucleon",
-            "More mass than the reactants",
-            "More electrons"
+            "parabola",
+            "circle",
+            "straight line",
+            "horizontal line"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It cuts the frequency axis at the threshold frequency."
         },
         {
-          "question": "Energy is released in the fission of a heavy nucleus because the fragments have:",
+          "question": "Graphs of stopping potential against frequency for different metals are:",
           "options": [
-            "A lower binding energy per nucleon",
-            "A higher binding energy per nucleon",
-            "More total mass",
-            "No binding energy"
+            "parallel lines",
+            "lines through the origin",
+            "curves of different shape",
+            "the same line"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The slope h/e is the same for all metals."
         },
         {
-          "question": "The deuteron has a binding energy of about 2.2 MeV. Its binding energy per nucleon is about:",
+          "question": "The intercept on the frequency axis of a V₀–ν graph gives the:",
           "options": [
-            "2.2 MeV",
-            "1.1 MeV",
-            "4.4 MeV",
-            "0.55 MeV"
+            "work function in volts",
+            "Planck constant",
+            "saturation current",
+            "threshold frequency"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "At ν₀, the stopping potential is zero."
         },
         {
-          "question": "A nucleus with 26 protons and 30 neutrons is:",
+          "question": "Photoelectrons emitted from a metal have:",
           "options": [
-            "³⁰₂₆Fe",
-            "⁵⁶₃₀Fe",
-            "⁵⁶₂₆Fe",
-            "²⁶₅₆Fe"
+            "exactly the same kinetic energy",
+            "a range of kinetic energies",
+            "zero kinetic energy",
+            "infinite kinetic energy"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Electrons deeper in the metal lose energy escaping."
         },
         {
-          "question": "The neutron was discovered by:",
+          "question": "The wave picture of light fails to explain the photoelectric effect because it predicts:",
           "options": [
-            "Chadwick",
-            "Rutherford",
-            "Thomson",
-            "Bohr"
+            "no emission at all",
+            "emission only for red light",
+            "emission at any frequency",
+            "the threshold frequency"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "In the wave picture, enough intensity should always free electrons, but it does not."
         },
         {
-          "question": "The mass of a nucleus, compared with the total mass of its separate nucleons, is:",
+          "question": "The work function of caesium is 2.14 eV. In joules this is about:",
           "options": [
-            "More",
-            "Exactly equal",
-            "Zero",
-            "Less"
+            "2.1 × 10⁻¹⁹ J",
+            "3.4 × 10⁻¹⁹ J",
+            "1.3 × 10⁻¹⁹ J",
+            "3.4 × 10⁻¹⁸ J"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "2.14 × 1.6 × 10⁻¹⁹ J."
         }
       ]
     },
     {
       "week": 32,
-      "topic": "Nuclei - Radioactivity, Nuclear Reactions, Fission & Fusion",
+      "topic": "Dual Nature of Radiation and Matter – Einstein's Equation, Photons and de Broglie Waves",
       "questions": [
         {
-          "question": "Natural radioactivity was discovered by:",
+          "question": "Einstein's photoelectric equation is:",
           "options": [
-            "Ernest Rutherford",
-            "James Chadwick",
-            "Niels Bohr",
-            "Henri Becquerel"
+            "K_max = hν − φ₀",
+            "K_max = hν + φ₀",
+            "K_max = φ₀ − hν",
+            "K_max = hν × φ₀"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A photon gives all its energy to one electron."
         },
         {
-          "question": "An alpha particle is a:",
+          "question": "In terms of stopping potential, Einstein's equation becomes:",
           "options": [
-            "Fast electron",
-            "High-energy photon",
-            "Helium nucleus (⁴₂He)",
-            "Neutron"
+            "eV₀ = hν + φ₀",
+            "eV₀ = hν − φ₀",
+            "V₀ = hν − eφ₀",
+            "eV₀ = φ₀ − hν"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "K_max = eV₀."
         },
         {
-          "question": "A beta-minus particle is a:",
+          "question": "The work function φ₀ and threshold frequency ν₀ are related by:",
           "options": [
-            "Fast electron emitted from the nucleus",
-            "Helium nucleus",
-            "High-energy photon",
-            "Proton"
+            "φ₀ = ν₀/h",
+            "φ₀ = h/ν₀",
+            "φ₀ = hν₀²",
+            "φ₀ = hν₀"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "At threshold, K_max is zero."
         },
         {
-          "question": "Gamma rays are:",
+          "question": "The slope of a graph of stopping potential against frequency is:",
           "options": [
-            "High-energy electromagnetic radiation (photons)",
-            "Helium nuclei",
-            "Electrons",
-            "Neutrons"
+            "h/e",
+            "e/h",
+            "he",
+            "φ₀/e"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Millikan used this to measure h."
         },
         {
-          "question": "In alpha decay, the mass number and atomic number of the nucleus change by:",
+          "question": "Light of photon energy 4 eV falls on a metal of work function 2.5 eV. The maximum kinetic energy of photoelectrons is:",
           "options": [
-            "−2 and −4",
-            "−4 and +2",
-            "−4 and −2",
-            "0 and −1"
+            "6.5 eV",
+            "2.5 eV",
+            "1.5 eV",
+            "4 eV"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "K_max = 4 − 2.5."
         },
         {
-          "question": "In beta-minus decay:",
+          "question": "In that case, the stopping potential is:",
           "options": [
-            "Z decreases by 1 and A stays the same",
-            "Z increases by 1 and A stays the same",
-            "A decreases by 4",
-            "Z and A both stay the same"
+            "6.5 V",
+            "4 V",
+            "1.5 V",
+            "2.5 V"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "V₀ = K_max/e."
         },
         {
-          "question": "In gamma emission, the mass number and atomic number:",
+          "question": "A metal has a work function of 2.48 eV. Its threshold wavelength is about:",
           "options": [
-            "Both decrease by 1",
-            "Both increase by 1",
-            "Change by −4 and −2",
-            "Both stay the same"
+            "500 nm",
+            "250 nm",
+            "400 nm",
+            "620 nm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "λ₀ = hc/φ₀ ≈ 1240 eV nm ÷ 2.48 eV."
         },
         {
-          "question": "²³⁸₉₂U emits an alpha particle. The product nucleus is:",
+          "question": "The energy of a photon of frequency ν is:",
           "options": [
-            "²³⁴₉₀Th",
-            "²³⁴₉₂U",
-            "²³⁸₉₀Th",
-            "²³⁴₉₁Pa"
+            "h/ν",
+            "ν/h",
+            "hν²",
+            "hν"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "h is the Planck constant, 6.63 × 10⁻³⁴ J s."
         },
         {
-          "question": "The radioactive decay law is:",
+          "question": "The energy of a photon of wavelength λ is:",
           "options": [
-            "N = N₀e^(λt)",
-            "N = N₀e^(−λt)",
-            "N = N₀ − λt",
-            "N = N₀λt"
+            "hλ/c",
+            "hc/λ",
+            "λ/(hc)",
+            "hcλ"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Since c = νλ."
         },
         {
-          "question": "The half-life of a radioactive substance is:",
+          "question": "A photon of wavelength 620 nm has an energy of about:",
           "options": [
-            "T½ = 0.693/λ",
-            "T½ = λ/0.693",
-            "T½ = 0.693λ",
-            "T½ = 1/λ²"
+            "1 eV",
+            "3 eV",
+            "6.2 eV",
+            "2 eV"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "E ≈ 1240 ÷ 620 eV."
         },
         {
-          "question": "A substance has a half-life of 10 days. The fraction remaining after 30 days is:",
+          "question": "Photons of violet light, compared with red light, carry:",
           "options": [
-            "1/3",
-            "1/4",
-            "1/8",
-            "1/16"
+            "less energy each",
+            "more energy each",
+            "the same energy",
+            "no energy at all"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Violet light has a higher frequency."
         },
         {
-          "question": "16 g of a substance with a half-life of 5 years is left for 20 years. The amount remaining is:",
+          "question": "The momentum of a photon of wavelength λ is:",
           "options": [
-            "2 g",
-            "1 g",
-            "4 g",
-            "0.5 g"
+            "h/λ",
+            "hλ",
+            "λ/h",
+            "hc/λ"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "p = E/c."
         },
         {
-          "question": "The mean life τ of a radioactive substance is:",
+          "question": "The rest mass of a photon is:",
           "options": [
-            "0.693/λ",
-            "1/λ",
-            "λ",
-            "0.693λ"
+            "the electron's rest mass",
+            "the proton's rest mass",
+            "zero",
+            "h/c²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Photons always travel at c in vacuum."
         },
         {
-          "question": "The activity of a radioactive sample containing N nuclei is:",
+          "question": "Increasing the intensity of light of a fixed frequency increases the:",
           "options": [
-            "A = λN",
-            "A = N/λ",
-            "A = λ/N",
-            "A = λN²"
+            "number of photons per second",
+            "energy of each photon",
+            "speed of each photon",
+            "frequency of each photon"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Photon energy depends only on frequency."
         },
         {
-          "question": "The SI unit of radioactivity is the:",
+          "question": "In a collision with an electron, the total energy and momentum of a photon and electron are:",
           "options": [
-            "Curie (Ci)",
-            "Gray (Gy)",
-            "Sievert (Sv)",
-            "Becquerel (Bq)"
+            "both lost",
+            "both doubled",
+            "always zero",
+            "conserved"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Photons can be created or absorbed, but energy and momentum are conserved."
         },
         {
-          "question": "1 curie is equal to:",
+          "question": "The de Broglie wavelength of a particle of momentum p is:",
           "options": [
-            "3.7 × 10¹⁰ Bq",
-            "1 Bq",
-            "3.7 × 10⁷ Bq",
-            "10⁶ Bq"
+            "λ = hp",
+            "λ = h/p",
+            "λ = p/h",
+            "λ = h/p²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "This applies to all moving matter."
         },
         {
-          "question": "The most penetrating of alpha, beta and gamma radiation is:",
+          "question": "The de Broglie wavelength of a particle of mass m and kinetic energy K is:",
           "options": [
-            "Alpha",
-            "Beta",
-            "Gamma",
-            "All are equal"
+            "h√(2mK)",
+            "√(2mK)/h",
+            "h/√(2mK)",
+            "h/(2mK)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "p = √(2mK)."
         },
         {
-          "question": "The most strongly ionising of alpha, beta and gamma radiation is:",
+          "question": "If the speed of a particle doubles, its de Broglie wavelength:",
           "options": [
-            "Alpha",
-            "Gamma",
-            "Beta",
-            "All are equal"
+            "doubles",
+            "halves",
+            "stays the same",
+            "becomes four times"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "λ = h/(mv)."
         },
         {
-          "question": "Which radiation is NOT deflected by electric or magnetic fields?",
+          "question": "A proton and an electron have the same speed. The one with the longer de Broglie wavelength is the:",
           "options": [
-            "Alpha particles",
-            "Beta particles",
-            "Gamma rays",
-            "Protons"
+            "electron",
+            "proton",
+            "neither: they are equal",
+            "one with more charge"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The electron has much less mass, so less momentum."
         },
         {
-          "question": "Nuclear fission is the:",
+          "question": "A proton and an electron have the same kinetic energy. The proton's de Broglie wavelength is:",
           "options": [
-            "Joining of two light nuclei",
-            "Splitting of a heavy nucleus into two lighter nuclei",
-            "Emission of an electron from a nucleus",
-            "Emission of a photon from an atom"
+            "longer",
+            "the same",
+            "zero",
+            "shorter"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "p = √(2mK) is larger for the heavier proton."
         },
         {
-          "question": "The energy released in the fission of one U-235 nucleus is about:",
+          "question": "The de Broglie wavelength of an electron accelerated through V volts is about:",
           "options": [
-            "2 MeV",
-            "200 MeV",
-            "20 eV",
-            "2000 MeV"
+            "1.227√V nm",
+            "1.227/V nm",
+            "1.227/√V nm",
+            "12.27V nm"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "λ = h/√(2meV)."
         },
         {
-          "question": "In a nuclear reactor, the chain reaction is controlled by:",
+          "question": "An electron is accelerated through 100 V. Its de Broglie wavelength is about:",
           "options": [
-            "A moderator that speeds up neutrons",
-            "Adding more uranium",
-            "Removing the coolant",
-            "Control rods (e.g. cadmium or boron) that absorb neutrons"
+            "0.123 nm",
+            "1.23 nm",
+            "12.3 nm",
+            "0.0123 nm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1.227/√100 nm."
         },
         {
-          "question": "The moderator in a nuclear reactor (e.g. heavy water or graphite) is used to:",
+          "question": "We do not notice the wave nature of a moving cricket ball because its de Broglie wavelength is:",
           "options": [
-            "Absorb all neutrons",
-            "Speed up neutrons",
-            "Cool the control rods",
-            "Slow down neutrons"
+            "far too large",
+            "far too small",
+            "exactly zero",
+            "the same as light's"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Its momentum is enormous compared with h."
         },
         {
-          "question": "The Sun's energy comes mainly from:",
+          "question": "The wave nature of electrons is used in the:",
           "options": [
-            "Fission of uranium",
-            "Burning of coal",
-            "Fusion of hydrogen nuclei into helium",
-            "Chemical reactions of oxygen"
+            "optical telescope",
+            "simple pendulum",
+            "solar cooker",
+            "electron microscope"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Electron wavelengths are much shorter than visible light's."
         },
         {
-          "question": "Nuclear fusion needs very high temperatures because the nuclei must:",
+          "question": "The idea that radiation and matter behave as both waves and particles is called:",
           "options": [
-            "Lose all their neutrons",
-            "Become neutral atoms",
-            "Emit gamma rays first",
-            "Overcome their electrostatic repulsion"
+            "the uncertainty limit",
+            "the quantum of action",
+            "wave–particle duality",
+            "the correspondence rule"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Which nature shows depends on the experiment."
         }
       ]
     },
