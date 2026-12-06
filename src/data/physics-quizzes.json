@@ -7870,1025 +7870,1125 @@
     },
     {
       "week": 29,
-      "topic": "Thermal Properties of Matter – Heat Transfer (Conduction, Convection, Radiation)",
+      "topic": "Thermal Properties of Matter – Temperature and Thermal Expansion",
       "questions": [
         {
-          "question": "Conduction occurs mainly in:",
+          "question": "The relationship between Celsius and Fahrenheit temperatures is:",
           "options": [
-            "Plasmas only",
-            "Gases",
-            "Vacuum",
-            "Solids"
+            "t_F = (5/9)t_C + 32",
+            "t_F = (9/5)t_C − 32",
+            "t_F = (9/5)t_C + 32",
+            "t_F = (5/9)(t_C − 32)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Water freezes at 32 °F and boils at 212 °F."
         },
         {
-          "question": "Fourier's law: Q/t = :",
+          "question": "The temperature that reads the same on the Celsius and Fahrenheit scales is:",
           "options": [
-            "kA(dT/dt)",
-            "-kA(dT/dx)",
-            "kA/dx",
-            "-dT/dx"
+            "0°",
+            "40°",
+            "−40°",
+            "−32°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "−40 = (9/5)(−40) + 32."
         },
         {
-          "question": "k in Fourier's law is:",
+          "question": "Water boils at 100 °C at standard pressure. On the Fahrenheit scale this is:",
           "options": [
-            "Boltzmann constant",
-            "Specific heat",
-            "Stefan constant",
-            "Thermal conductivity"
+            "212 °F",
+            "180 °F",
+            "100 °F",
+            "132 °F"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "(9/5) × 100 + 32."
         },
         {
-          "question": "Unit of thermal conductivity:",
+          "question": "Absolute zero on the Celsius scale is:",
           "options": [
-            "W/(m·K)",
-            "J/K",
-            "W/m",
-            "K/m"
+            "0 °C",
+            "−100 °C",
+            "−459.67 °C",
+            "−273.15 °C"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is 0 K; −459.67 is its Fahrenheit value."
         },
         {
-          "question": "Convection occurs in:",
+          "question": "A temperature of 27 °C on the kelvin scale is about:",
           "options": [
-            "Vacuum",
-            "Solids only",
-            "Fluids (liquids and gases)",
-            "None"
+            "246 K",
+            "300 K",
+            "27 K",
+            "273 K"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "T = t + 273.15."
         },
         {
-          "question": "Convection involves:",
+          "question": "A temperature change of 10 °C is equal to a change of:",
           "options": [
-            "Random molecular motion",
-            "Bulk motion of fluid",
-            "EM waves",
-            "Particle oscillation"
+            "283 K",
+            "18 K",
+            "50 K",
+            "10 K"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The two scales have degrees of the same size."
         },
         {
-          "question": "Radiation occurs in:",
+          "question": "The increase in length of a rod on heating is given by:",
           "options": [
-            "Plasma only",
-            "Solids only",
-            "Fluids only",
-            "All media including vacuum"
+            "ΔL = αL/ΔT",
+            "ΔL = αLΔT",
+            "ΔL = LΔT/α",
+            "ΔL = α/(LΔT)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "α is the coefficient of linear expansion."
         },
         {
-          "question": "Stefan-Boltzmann law: P = :",
+          "question": "The SI unit of the coefficient of linear expansion is:",
           "options": [
-            "σAT⁴",
-            "σAT",
-            "σAT²",
-            "σAT³"
+            "K⁻¹",
+            "K",
+            "m K⁻¹",
+            "m⁻¹"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is the fractional change in length per kelvin."
         },
         {
-          "question": "Stefan-Boltzmann constant σ:",
+          "question": "A steel rail 1 m long (α = 1.2 × 10⁻⁵ K⁻¹) warms by 50 K. It lengthens by:",
           "options": [
-            "1.38 × 10⁻²³",
-            "6.67 × 10⁻¹¹",
-            "5.67 × 10⁻⁸ W/(m²K⁴)",
-            "3 × 10⁸"
+            "6 mm",
+            "0.06 mm",
+            "0.6 mm",
+            "60 mm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1.2 × 10⁻⁵ × 1 × 50 = 6 × 10⁻⁴ m."
         },
         {
-          "question": "A black body is:",
+          "question": "For a solid, the coefficient of area expansion β is related to α by:",
           "options": [
-            "Transparent",
-            "White",
-            "Perfect absorber and emitter",
-            "Reflector"
+            "β = 2α",
+            "β = α",
+            "β = 3α",
+            "β = α/2"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Area has two dimensions that each expand."
         },
         {
-          "question": "Emissivity e of black body:",
+          "question": "For a solid, the coefficient of volume expansion γ is related to α by:",
           "options": [
-            "1",
-            "0",
-            "0.5",
-            "Infinite"
+            "γ = 2α",
+            "γ = α",
+            "γ = α/3",
+            "γ = 3α"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Volume has three dimensions."
         },
         {
-          "question": "Wien's displacement law: λ_max × T = :",
+          "question": "A metal plate with a circular hole is heated. The hole:",
           "options": [
-            "T², variable",
-            "Constant (2.9×10⁻³ m·K)",
-            "Stefan constant",
-            "Boltzmann const"
+            "becomes smaller",
+            "becomes larger",
+            "keeps the same size",
+            "closes up completely"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Every length on the plate expands, including the hole's diameter."
         },
         {
-          "question": "Newton's law of cooling: rate ∝ :",
+          "question": "Small gaps are left between sections of railway track to:",
           "options": [
-            "T²",
-            "Temperature",
-            "T⁴",
-            "Temperature difference"
+            "drain rainwater from the rails",
+            "reduce the noise of the trains",
+            "allow for expansion on hot days",
+            "save on the cost of the steel"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Without them the rails could buckle."
         },
         {
-          "question": "Good conductors are usually:",
+          "question": "A bimetallic strip bends when heated because the two metals:",
           "options": [
-            "Plastics",
-            "Metals",
-            "Wood",
-            "Ceramics"
+            "expand by the same amount",
+            "expand by different amounts",
+            "contract when heated",
+            "have the same α"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is used in some thermostats."
         },
         {
-          "question": "Silver is the best:",
+          "question": "When heated, a bimetallic strip bends so that the metal with the larger α is on the:",
           "options": [
-            "Thermal conductor",
-            "Insulator",
-            "Radiator",
-            "None"
+            "outside of the curve",
+            "inside of the curve",
+            "middle of the curve",
+            "neither side"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The longer strip must be on the outside."
         },
         {
-          "question": "Vacuum flask (thermos) reduces heat loss by:",
+          "question": "Water has its maximum density at about:",
           "options": [
-            "None",
-            "Only conduction",
-            "Only radiation",
-            "Conduction, convection, and radiation"
+            "0 °C",
+            "100 °C",
+            "−4 °C",
+            "4 °C"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Between 0 °C and 4 °C water contracts as it warms."
         },
         {
-          "question": "Silvered walls in thermos reduce:",
+          "question": "In winter, a lake freezes from the top downwards because:",
           "options": [
-            "Convection",
-            "Conduction",
-            "Radiation",
-            "Nothing"
+            "ice is denser than water",
+            "cold water always rises",
+            "water at 4 °C sinks to the bottom",
+            "the bottom is heated by the Sun"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Ice floats, insulating the water below."
         },
         {
-          "question": "Wall of thermos is vacuum to reduce:",
+          "question": "Fish can survive in a frozen lake because the water at the bottom stays at about:",
           "options": [
-            "Conduction and convection",
-            "Radiation only",
-            "Nothing",
-            "Convection only"
+            "4 °C",
+            "0 °C",
+            "−4 °C",
+            "10 °C"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The ice layer insulates the water beneath."
         },
         {
-          "question": "Heat transfer in a pan on stove is primarily by:",
-          "options": [
-            "Convection",
-            "Conduction",
-            "Radiation",
-            "Sublimation"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Heat from Sun reaches Earth by:",
-          "options": [
-            "All three",
-            "Conduction",
-            "Convection",
-            "Radiation"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Kirchhoff's law: good absorbers are:",
-          "options": [
-            "Transparent",
-            "Poor emitters",
-            "Good emitters",
-            "Reflective"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A body at 300 K emits maximum power at λ_max ~ :",
-          "options": [
-            "~10 μm (infrared)",
-            "~500 nm (visible)",
-            "~100 nm (UV)",
-            "~1 pm"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Greenhouse effect involves:",
-          "options": [
-            "Neutron emission",
-            "Reflection of UV",
-            "Blue light absorption",
-            "Trapping of IR radiation by atmospheric gases"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Rate of radiation depends on T as:",
+          "question": "For an ideal gas at constant pressure, the coefficient of volume expansion is:",
           "options": [
             "T",
-            "T⁴",
+            "1/T",
             "T²",
-            "T³"
+            "1/T²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is about 3.7 × 10⁻³ K⁻¹ at 0 °C."
         },
         {
-          "question": "Convection is absent in:",
+          "question": "Compared with solids, gases generally have:",
           "options": [
-            "Gases",
-            "Liquids",
-            "Solids and vacuum",
-            "Plasma"
+            "much smaller expansion coefficients",
+            "the same expansion coefficients",
+            "no thermal expansion",
+            "much larger expansion coefficients"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Their particles are far apart and weakly bound."
+        },
+        {
+          "question": "If a rod is clamped so it cannot expand, heating it produces:",
+          "options": [
+            "thermal strain only",
+            "no stress at all",
+            "thermal stress",
+            "a loss of mass"
+          ],
+          "answer": "C",
+          "explanation": "Thermal stress = YαΔT."
+        },
+        {
+          "question": "A tight metal lid on a glass jar can be loosened by running it under hot water because:",
+          "options": [
+            "the metal expands more than the glass",
+            "the glass expands more than the metal",
+            "hot water dissolves the seal",
+            "both contract equally"
+          ],
+          "answer": "A",
+          "explanation": "Metals usually have larger α than glass."
+        },
+        {
+          "question": "A pendulum clock with a metal rod runs slow in hot weather because the rod:",
+          "options": [
+            "shortens, decreasing the period",
+            "lengthens, increasing the period",
+            "becomes lighter in the heat",
+            "stops swinging completely"
+          ],
+          "answer": "B",
+          "explanation": "T = 2π√(L/g)."
+        },
+        {
+          "question": "Overhead power cables are hung with some sag so that in cold weather they:",
+          "options": [
+            "expand and touch the ground",
+            "carry more electric current",
+            "become heavier than usual",
+            "can contract without snapping"
+          ],
+          "answer": "D",
+          "explanation": "Cables shorten when they cool."
+        },
+        {
+          "question": "Pyrex glassware resists cracking under sudden heating because it has:",
+          "options": [
+            "a very small coefficient of expansion",
+            "a very large coefficient of expansion",
+            "a very high density",
+            "a very low melting point"
+          ],
+          "answer": "A",
+          "explanation": "Uneven expansion causes cracks."
         }
       ]
     },
     {
       "week": 30,
-      "topic": "Thermodynamics – Zeroth & First Law, Internal Energy, Work Done",
+      "topic": "Thermal Properties of Matter – Specific Heat, Calorimetry and Latent Heat",
       "questions": [
         {
-          "question": "Zeroth law of thermodynamics:",
+          "question": "The heat needed to raise the temperature of a mass m by ΔT is:",
           "options": [
-            "If A and B each in equilibrium with C, then A and B in equilibrium",
-            "Energy conservation",
-            "Entropy increases",
-            "PV=nRT"
+            "Q = mcΔT",
+            "Q = mc/ΔT",
+            "Q = m/(cΔT)",
+            "Q = cΔT/m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "c is the specific heat capacity."
         },
         {
-          "question": "Zeroth law defines:",
+          "question": "The SI unit of specific heat capacity is:",
           "options": [
-            "Enthalpy",
-            "Entropy",
-            "Temperature",
-            "Work"
+            "J K⁻¹",
+            "J kg⁻¹",
+            "J kg⁻¹ K⁻¹",
+            "W m⁻¹ K⁻¹"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "J K⁻¹ is the unit of heat capacity."
         },
         {
-          "question": "First law of thermodynamics:",
+          "question": "The specific heat capacity of water is about:",
           "options": [
-            "F=ma",
-            "PV = nRT",
-            "ΔS ≥ 0",
-            "ΔU = Q - W"
+            "4,200 J kg⁻¹ K⁻¹",
+            "420 J kg⁻¹ K⁻¹",
+            "42,000 J kg⁻¹ K⁻¹",
+            "4.2 J kg⁻¹ K⁻¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "More precisely 4,186 J kg⁻¹ K⁻¹."
         },
         {
-          "question": "In first law, sign convention: Q positive when:",
+          "question": "Heating 2 kg of water from 20 °C to 30 °C (c = 4,200 J kg⁻¹ K⁻¹) needs:",
           "options": [
-            "Heat added to system",
-            "Heat leaves system",
-            "System does work",
-            "System compressed"
+            "8,400 J",
+            "42,000 J",
+            "840,000 J",
+            "84,000 J"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "2 × 4,200 × 10."
         },
         {
-          "question": "W positive (in ΔU=Q-W) when:",
+          "question": "Water is used as a coolant in car engines because it has a:",
           "options": [
-            "Work done on system",
-            "System does work on surroundings",
-            "Heat added",
-            "No change"
+            "low specific heat capacity",
+            "high specific heat capacity",
+            "low boiling point",
+            "high density"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It absorbs a lot of heat for a small temperature rise."
         },
         {
-          "question": "Internal energy U depends on:",
+          "question": "Coastal areas have milder climates than inland areas mainly because:",
           "options": [
-            "Path",
-            "State of system",
-            "Time",
-            "Phase only"
+            "the sea warms and cools quickly",
+            "sand has a high specific heat",
+            "the sea warms and cools slowly",
+            "it never rains on the coast"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Water's high specific heat moderates temperatures."
         },
         {
-          "question": "U is a function of state; Q and W are:",
+          "question": "The principle of calorimetry states that, in an insulated system:",
           "options": [
-            "Path-dependent",
-            "State-functions too",
-            "Constants",
-            "Zero"
+            "heat lost by hot bodies is always destroyed",
+            "heat lost by hot bodies = heat gained by cold ones",
+            "temperature lost equals temperature gained",
+            "heat gained is always twice the heat lost"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It follows from conservation of energy."
         },
         {
-          "question": "Work done by gas in isobaric process:",
+          "question": "1 kg of water at 80 °C is mixed with 1 kg of water at 20 °C. Ignoring losses, the final temperature is:",
           "options": [
-            "Zero",
-            "ΔU",
-            "nRT",
-            "PΔV"
+            "50 °C",
+            "60 °C",
+            "100 °C",
+            "40 °C"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Equal masses of the same substance give the average."
         },
         {
-          "question": "Work done in isochoric process:",
+          "question": "2 kg of water at 10 °C is mixed with 1 kg of water at 70 °C. The final temperature is:",
           "options": [
-            "nRT ln(V₂/V₁)",
-            "PΔV",
-            "Zero",
-            "ΔU"
+            "40 °C",
+            "35 °C",
+            "45 °C",
+            "30 °C"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "2(T − 10) = 1(70 − T)."
         },
         {
-          "question": "First law for adiabatic process:",
+          "question": "While a pure solid is melting, its temperature:",
           "options": [
-            "ΔU = 0",
-            "ΔU = Q",
-            "Q=0 and ΔU=-W",
-            "W = 0"
+            "rises steadily",
+            "falls steadily",
+            "stays constant",
+            "first rises, then falls"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The heat breaks bonds rather than raising temperature."
         },
         {
-          "question": "For ideal gas, U depends only on:",
+          "question": "The heat needed to change the state of mass m without a temperature change is:",
           "options": [
-            "Temperature",
-            "Pressure",
-            "Volume",
-            "Both P and V"
+            "Q = mL",
+            "Q = mcΔT",
+            "Q = L/m",
+            "Q = m/L"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "L is the specific latent heat."
         },
         {
-          "question": "Heat capacity at constant volume C_v = :",
+          "question": "The specific latent heat of fusion of ice is about:",
           "options": [
-            "(dQ/dT)_P",
-            "(dU/dT)_V",
-            "(dU/dV)",
-            "PV"
+            "3.3 × 10³ J/kg",
+            "3.3 × 10⁵ J/kg",
+            "2.3 × 10⁶ J/kg",
+            "4.2 × 10³ J/kg"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "2.26 × 10⁶ J/kg is the latent heat of vaporisation of water."
         },
         {
-          "question": "Heat capacity at constant pressure C_p = :",
+          "question": "Melting 0.5 kg of ice at 0 °C (L = 3.3 × 10⁵ J/kg) requires:",
           "options": [
-            "R",
-            "C_v - R",
-            "C_v",
-            "(dQ/dT)_P = C_v + R"
+            "6.6 × 10⁵ J",
+            "3.3 × 10⁵ J",
+            "1.65 × 10³ J",
+            "1.65 × 10⁵ J"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "0.5 × 3.3 × 10⁵."
         },
         {
-          "question": "Relation: C_p - C_v = :",
+          "question": "The specific latent heat of vaporisation of water is about:",
           "options": [
-            "R/2",
-            "0",
-            "2R",
-            "R (for ideal gas)"
+            "3.3 × 10⁵ J/kg",
+            "4.2 × 10³ J/kg",
+            "2.26 × 10⁶ J/kg",
+            "2.26 × 10³ J/kg"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is nearly seven times the latent heat of fusion."
         },
         {
-          "question": "Specific heat ratio γ = :",
+          "question": "A burn from steam at 100 °C is worse than one from water at 100 °C because steam:",
           "options": [
-            "C_v/C_p",
-            "C_p/C_v",
-            "C_p·C_v",
-            "R"
+            "releases latent heat as it condenses",
+            "is always much hotter than 100 °C",
+            "has a lower specific heat than water",
+            "contains no water molecules"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Each kilogram gives out 2.26 × 10⁶ J on condensing."
         },
         {
-          "question": "γ for monatomic ideal gas:",
+          "question": "Food cooks faster in a pressure cooker because the higher pressure:",
           "options": [
-            "4/3",
-            "7/5",
-            "5/3",
-            "2"
+            "lowers the boiling point of water",
+            "raises the boiling point of water",
+            "lowers the melting point of food",
+            "stops the water boiling entirely"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Water can boil at about 120 °C."
         },
         {
-          "question": "γ for diatomic ideal gas:",
+          "question": "At high altitudes, water boils at:",
           "options": [
-            "7/5",
-            "5/3",
-            "4/3",
-            "2"
+            "above 100 °C",
+            "exactly 100 °C",
+            "0 °C",
+            "below 100 °C"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Air pressure is lower there."
         },
         {
-          "question": "Unit of internal energy:",
+          "question": "Increasing the pressure on ice:",
           "options": [
-            "Joule",
-            "Watt",
-            "Pascal",
-            "Kelvin"
+            "lowers its melting point",
+            "raises its melting point",
+            "has no effect on melting",
+            "turns it straight into steam"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This explains regelation."
         },
         {
-          "question": "Perpetual motion machine of first kind violates:",
+          "question": "A wire with weights on each end passes slowly through a block of ice, which refreezes behind it. This is called:",
           "options": [
-            "Second law",
-            "First law",
-            "Zeroth law",
-            "None"
+            "sublimation",
+            "evaporation",
+            "regelation",
+            "condensation"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Pressure melts the ice below the wire."
         },
         {
-          "question": "In isothermal process, ΔU for ideal gas:",
+          "question": "Dry ice (solid carbon dioxide) turning directly into gas is an example of:",
           "options": [
-            "PV",
-            "nRT",
-            "Zero",
-            "Positive"
+            "melting",
+            "evaporation",
+            "sublimation",
+            "condensation"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Iodine and naphthalene also sublime."
         },
         {
-          "question": "Q in isothermal process equals:",
+          "question": "The triple point of water is the temperature and pressure at which:",
           "options": [
-            "U",
-            "ΔU",
-            "0",
-            "W"
+            "ice, water and steam coexist",
+            "water boils at sea level",
+            "ice melts at normal pressure",
+            "water has its highest density"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is at 273.16 K and about 611 Pa."
         },
         {
-          "question": "Work done by ideal gas in isothermal expansion from V₁ to V₂:",
+          "question": "Heat capacity differs from specific heat capacity because heat capacity:",
           "options": [
-            "PV",
-            "PΔV",
-            "nRΔT",
-            "nRT ln(V₂/V₁)"
+            "is measured per kilogram of material",
+            "has no unit of any kind",
+            "is the same for every body",
+            "is for the whole body, not per kilogram"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Heat capacity = mc."
         },
         {
-          "question": "Extensive properties include:",
+          "question": "Evaporation causes cooling because:",
           "options": [
-            "Volume, energy, mass",
-            "Temperature, pressure",
-            "Density",
-            "Temperature only"
+            "the slowest molecules escape from the liquid",
+            "the fastest molecules escape from the liquid",
+            "the liquid absorbs heat from the air only",
+            "the liquid's mass increases over time"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The average kinetic energy of those left behind falls."
         },
         {
-          "question": "Intensive properties include:",
+          "question": "For a gas, the molar specific heat at constant pressure Cp is:",
           "options": [
-            "Energy only",
-            "Mass, volume",
-            "Temperature, pressure, density",
-            "Entropy"
+            "less than at constant volume Cv",
+            "equal to at constant volume Cv",
+            "always zero for a gas",
+            "greater than at constant volume Cv"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "At constant pressure, some heat is used to do work."
         },
         {
-          "question": "A gas absorbs 200 J heat and does 50 J work. ΔU:",
+          "question": "A substance with a low specific heat capacity, such as copper, will:",
           "options": [
-            "250 J",
-            "150 J",
-            "50 J",
-            "200 J"
+            "heat up slowly for a given energy",
+            "heat up quickly for a given energy",
+            "never change its temperature",
+            "always melt when heated"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Less energy is needed per kelvin."
         }
       ]
     },
     {
       "week": 31,
-      "topic": "Thermodynamics – Thermodynamic Processes (Isothermal, Adiabatic, Isochoric, Isobaric)",
+      "topic": "Thermal Properties of Matter – Heat Transfer and Newton's Law of Cooling",
       "questions": [
         {
-          "question": "Isothermal process: T is constant means:",
+          "question": "Heat transfer through a solid without any movement of the material is:",
           "options": [
-            "P is constant",
-            "Q = 0",
-            "W = 0",
-            "ΔU = 0 (for ideal gas), Q = W"
+            "conduction",
+            "convection",
+            "radiation",
+            "evaporation"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Energy passes from particle to particle."
         },
         {
-          "question": "Adiabatic process: Q = 0 means:",
+          "question": "The rate of heat flow through a slab of area A and thickness L is:",
           "options": [
-            "T is constant",
-            "ΔU = Q",
-            "W = 0",
-            "ΔU = -W"
+            "H = KL(T_C − T_D)/A",
+            "H = K(T_C − T_D)/(AL)",
+            "H = KAL(T_C − T_D)",
+            "H = KA(T_C − T_D)/L"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "K is the thermal conductivity."
         },
         {
-          "question": "Isochoric process: V constant means:",
+          "question": "The SI unit of thermal conductivity is:",
           "options": [
-            "Q = 0",
-            "W = 0, Q = ΔU",
-            "T = constant",
-            "P = constant"
+            "J kg⁻¹ K⁻¹",
+            "W m⁻² K⁻⁴",
+            "W m⁻¹ K⁻¹",
+            "J K⁻¹"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "W m⁻² K⁻⁴ is the unit of the Stefan–Boltzmann constant."
         },
         {
-          "question": "Isobaric process: P constant means:",
+          "question": "A slab of area 2 m², thickness 0.1 m and K = 1 W m⁻¹ K⁻¹ has a temperature difference of 10 K. The heat flow is:",
           "options": [
-            "W = PΔV",
-            "V = constant",
-            "Q = 0",
-            "ΔU = 0"
+            "200 W",
+            "20 W",
+            "2 W",
+            "2,000 W"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1 × 2 × 10 ÷ 0.1."
         },
         {
-          "question": "Adiabatic equation: PV^γ = :",
+          "question": "Cooking pots often have copper bottoms because copper:",
           "options": [
-            "Zero",
-            "nRT",
-            "Constant",
-            "Linear in V"
+            "is a poor conductor of heat",
+            "is a good conductor of heat",
+            "has a very high melting point",
+            "reflects all heat radiation"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Heat spreads quickly and evenly."
         },
         {
-          "question": "Isothermal equation: PV = :",
+          "question": "Double-glazed windows reduce heat loss because the trapped air:",
           "options": [
-            "nRT (constant at const T)",
-            "constant·V²",
-            "nRT²",
-            "γR"
+            "is a good conductor",
+            "absorbs all radiation",
+            "removes all convection",
+            "is a poor conductor"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Gases have very low thermal conductivity."
         },
         {
-          "question": "In adiabatic expansion, temperature:",
+          "question": "Heat transfer in a fluid by the bulk movement of the fluid is:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Same",
-            "Oscillates"
+            "conduction",
+            "radiation",
+            "convection",
+            "sublimation"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Warmer, less dense fluid rises."
         },
         {
-          "question": "In adiabatic compression, temperature:",
+          "question": "A sea breeze blows from the sea towards the land during the day because the land:",
           "options": [
-            "Zero",
-            "Decreases",
-            "Same",
-            "Increases"
+            "warms faster, so air above it rises",
+            "warms more slowly than the sea",
+            "cools faster than the sea by day",
+            "has a higher specific heat than water"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Cooler air from the sea moves in to replace it."
         },
         {
-          "question": "Relation TV^(γ-1) = constant applies to:",
+          "question": "Heat from the Sun reaches the Earth through space by:",
           "options": [
-            "Isobaric",
-            "Isothermal",
-            "Adiabatic process",
-            "Isochoric"
+            "conduction",
+            "radiation",
+            "convection",
+            "evaporation"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Radiation needs no medium."
         },
         {
-          "question": "Relation T·P^((1-γ)/γ) = constant applies to:",
+          "question": "A perfect black body is one that:",
           "options": [
-            "Isothermal",
-            "Adiabatic",
-            "Isobaric",
-            "Isochoric"
+            "reflects all radiation falling on it",
+            "transmits all radiation falling on it",
+            "emits no radiation at any temperature",
+            "absorbs all radiation falling on it"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Good absorbers are also good emitters."
         },
         {
-          "question": "Slope of P-V curve: isothermal vs adiabatic:",
+          "question": "The Stefan–Boltzmann law gives the power radiated by a black body as:",
           "options": [
-            "Same",
-            "Isothermal steeper",
-            "Adiabatic steeper",
-            "Adiabatic flat"
+            "H = σAT⁴",
+            "H = σAT²",
+            "H = σA/T⁴",
+            "H = σAT"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "T is the absolute temperature."
         },
         {
-          "question": "Cyclic process: ΔU = :",
+          "question": "If the absolute temperature of a black body doubles, the power it radiates becomes:",
           "options": [
-            "0",
-            "Q",
-            "W",
-            "nRT"
+            "4 times as large",
+            "2 times as large",
+            "16 times as large",
+            "8 times as large"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "2⁴ = 16."
         },
         {
-          "question": "In cyclic process, Q = :",
+          "question": "The Stefan–Boltzmann constant σ is about:",
           "options": [
-            "nRT",
-            "ΔU",
-            "0",
-            "W"
+            "5.67 × 10⁸ W m⁻² K⁻⁴",
+            "6.67 × 10⁻¹¹ W m⁻² K⁻⁴",
+            "5.67 × 10⁻⁸ W m⁻² K⁻⁴",
+            "2.9 × 10⁻³ W m⁻² K⁻⁴"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "6.67 × 10⁻¹¹ is the gravitational constant G."
         },
         {
-          "question": "Quasi-static process is:",
+          "question": "Wien's displacement law states that:",
           "options": [
-            "Carried out slowly through equilibrium states",
-            "Fast",
-            "Instantaneous",
-            "Irreversible"
+            "λ_m T is a constant",
+            "λ_m / T is a constant",
+            "λ_m T² is a constant",
+            "λ_m + T is a constant"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The constant b is about 2.9 × 10⁻³ m K."
         },
         {
-          "question": "Reversible process requires:",
+          "question": "As a body is heated more and more, its colour changes from red towards white because:",
           "options": [
-            "Irreversibility",
-            "Fast change",
-            "Quasi-static, no friction/dissipation",
-            "Entropy decrease"
+            "the peak wavelength shifts longer",
+            "the body stops emitting red light",
+            "its emissivity drops to zero",
+            "the peak wavelength shifts shorter"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "λ_m ∝ 1/T."
         },
         {
-          "question": "In free expansion of ideal gas:",
+          "question": "The Sun's radiation peaks at about 500 nm. Using b = 2.9 × 10⁻³ m K, its surface temperature is about:",
           "options": [
-            "T changes",
-            "W=0, Q=0, ΔU=0, T unchanged",
-            "PV increases",
-            "All values change"
+            "580 K",
+            "5,800 K",
+            "58,000 K",
+            "1,450 K"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "2.9 × 10⁻³ ÷ 5 × 10⁻⁷."
         },
         {
-          "question": "For ideal gas in adiabatic: W = :",
+          "question": "Light-coloured clothes are more comfortable in summer because they:",
           "options": [
-            "nRΔT",
-            "nRT ln(V₂/V₁)",
-            "PΔV",
-            "(P₁V₁ - P₂V₂)/(γ-1)"
+            "absorb more of the Sun's radiation",
+            "conduct heat into the body faster",
+            "trap a layer of hot air near the skin",
+            "reflect more of the Sun's radiation"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Dark surfaces absorb more."
         },
         {
-          "question": "Isothermal process of ideal gas: Work = :",
+          "question": "A vacuum flask reduces heat transfer by conduction and convection using:",
           "options": [
-            "PV",
-            "CvΔT",
-            "nRT ln(V₂/V₁)",
-            "ΔU"
+            "a thick plastic outer case",
+            "a vacuum between double walls",
+            "a black outer surface",
+            "holes in the stopper"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Its silvered walls also reduce radiation."
         },
         {
-          "question": "Most rapid real gas compressions approximate:",
+          "question": "The greenhouse effect warms the Earth because greenhouse gases:",
           "options": [
-            "Adiabatic",
-            "Isothermal",
-            "Isochoric",
-            "Isobaric"
+            "absorb infrared radiated by the Earth",
+            "block all visible light from the Sun",
+            "reflect sunlight back into space",
+            "produce heat by chemical reactions"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "They re-emit some of it back towards the surface."
         },
         {
-          "question": "In isobaric heating, ΔU = :",
+          "question": "Newton's law of cooling states that, for small temperature differences, the rate of cooling is proportional to:",
           "options": [
-            "nC_p ΔT",
-            "nC_v ΔT",
-            "nRΔT",
-            "0"
+            "the square of the body's temperature",
+            "the fourth power of the surroundings' temperature",
+            "the temperature difference with the surroundings",
+            "the time since cooling began"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "dT/dt = −k(T − T_s)."
         },
         {
-          "question": "In isobaric heating, Q = :",
+          "question": "A cup of tea cools from 80 °C to 60 °C in a room at 20 °C. Cooling from 60 °C to 40 °C will take:",
           "options": [
-            "PV",
-            "nC_v ΔT",
-            "0",
-            "nC_p ΔT"
+            "longer",
+            "less time",
+            "the same time",
+            "no time"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The temperature difference is smaller, so it cools more slowly."
         },
         {
-          "question": "PV diagram area enclosed in cycle = :",
+          "question": "According to Newton's law of cooling, a graph of ln(T − T_s) against time is:",
           "options": [
-            "Net work done",
-            "Heat added",
-            "ΔU",
-            "Entropy"
+            "a straight line with positive slope",
+            "a parabola opening upwards",
+            "a horizontal straight line",
+            "a straight line with negative slope"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The excess temperature falls exponentially."
         },
         {
-          "question": "If cycle runs clockwise on PV diagram:",
+          "question": "Land and sea breezes and trade winds are examples of:",
           "options": [
-            "Neither",
-            "Refrigerator",
-            "Both",
-            "Engine (positive work)"
+            "forced convection",
+            "natural convection",
+            "conduction",
+            "radiation"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Uneven heating drives the air flow."
         },
         {
-          "question": "Polytropic process: PV^n = constant where n:",
+          "question": "A fan cooling a computer chip is an example of:",
           "options": [
-            "Always 1",
-            "Always γ",
-            "Any constant value",
-            "Always 0"
+            "natural convection",
+            "conduction only",
+            "forced convection",
+            "radiation only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A pump or fan moves the fluid."
         },
         {
-          "question": "Isothermal: n = ; Adiabatic: n = ; Isobaric: n = ; Isochoric: n = :",
+          "question": "Metals are good conductors of heat mainly because they have:",
           "options": [
-            "0; 1; γ; ∞",
-            "1; γ; 0; ∞",
-            "γ; 1; 0; ∞",
-            "1; ∞; 0; γ"
+            "very large and heavy atoms",
+            "free electrons that carry energy",
+            "no particles that vibrate",
+            "a very low density"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Electrons move quickly through the lattice."
         }
       ]
     },
     {
       "week": 32,
-      "topic": "Thermodynamics – Second Law, Heat Engines, Carnot Cycle, Refrigerators",
+      "topic": "Thermodynamics – Thermal Equilibrium and the First Law",
       "questions": [
         {
-          "question": "Second law of thermodynamics (Kelvin-Planck):",
+          "question": "Two systems are in thermal equilibrium when they have the same:",
           "options": [
-            "Heat flows spontaneously from cold to hot",
-            "Energy is always conserved",
-            "No engine working in a cycle can convert all the heat absorbed into work",
-            "Entropy of the universe decreases"
+            "temperature",
+            "internal energy",
+            "heat content",
+            "volume"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "No net heat then flows between them."
         },
         {
-          "question": "Clausius statement:",
+          "question": "The zeroth law of thermodynamics states that if A and B are each in thermal equilibrium with C, then:",
           "options": [
-            "Heat cannot flow from cold to hot without external work",
-            "Q=mcΔT",
-            "PV=nRT",
-            "No 100% efficient engine"
+            "A and B must have equal energies",
+            "A and B are in thermal equilibrium",
+            "A is always hotter than B",
+            "C must be at absolute zero"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It gives temperature its meaning."
         },
         {
-          "question": "Efficiency of heat engine η = :",
+          "question": "The zeroth law is the basis for using a:",
           "options": [
-            "W/Q_hot = 1 - Q_cold/Q_hot",
-            "Q_hot/W",
-            "Q_cold/Q_hot",
-            "W/Q_cold"
+            "barometer",
+            "manometer",
+            "hygrometer",
+            "thermometer"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The thermometer acts as the third body C."
         },
         {
-          "question": "Carnot engine efficiency η_Carnot = :",
+          "question": "A wall that allows no heat to flow between two systems is called:",
           "options": [
-            "T_hot/T_cold",
-            "1 - T_cold/T_hot",
-            "T_cold/T_hot",
-            "T_hot - T_cold"
+            "adiabatic",
+            "diathermic",
+            "isothermal",
+            "isobaric"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A diathermic wall lets heat flow."
         },
         {
-          "question": "Carnot engine operates between two temperatures with:",
+          "question": "The internal energy of a system is the:",
           "options": [
-            "Only isochoric",
-            "Three isotherms",
-            "Only adiabats",
-            "Two isotherms and two adiabatics"
+            "kinetic energy of the whole system as it moves",
+            "work done on the system by its surroundings",
+            "total kinetic and potential energy of its molecules",
+            "heat added to the system during a process"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It does not include the motion of the system as a whole."
         },
         {
-          "question": "Max possible efficiency of engine between T₁ and T₂ (T₂<T₁):",
+          "question": "The internal energy of an ideal gas depends only on its:",
           "options": [
-            "(T₁-T₂)/T₁",
-            "T₂/T₁",
-            "T₁/T₂",
-            "100%"
+            "pressure",
+            "volume",
+            "temperature",
+            "shape"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "There are no intermolecular forces in an ideal gas."
         },
         {
-          "question": "A heat engine working between 500 K and 300 K has max efficiency:",
+          "question": "Heat and work are:",
           "options": [
-            "100%",
-            "60%",
-            "40%",
-            "30%"
+            "ways of transferring energy, not state variables",
+            "state variables like pressure and volume",
+            "the same as internal energy",
+            "properties stored in a body"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A body has internal energy, not 'heat' or 'work'."
         },
         {
-          "question": "Refrigerator COP β = :",
+          "question": "Which is a state variable?",
           "options": [
-            "W/Q_cold",
-            "Q_cold/W",
-            "Q_hot/W",
-            "T_hot/T_cold"
+            "Heat supplied",
+            "Work done",
+            "Time taken",
+            "Internal energy"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its value depends only on the state, not the path."
         },
         {
-          "question": "Carnot refrigerator COP:",
+          "question": "The first law of thermodynamics, with W as work done by the system, is:",
           "options": [
-            "T_cold/T_hot",
-            "T_hot/(T_hot - T_cold)",
-            "(T_hot-T_cold)/T_hot",
-            "T_cold/(T_hot - T_cold)"
+            "ΔQ = ΔU − ΔW",
+            "ΔQ = ΔU + ΔW",
+            "ΔU = ΔQ + ΔW",
+            "ΔW = ΔQ + ΔU"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is a statement of energy conservation."
         },
         {
-          "question": "Heat pump COP:",
+          "question": "A gas is given 500 J of heat and does 200 J of work. Its internal energy changes by:",
           "options": [
-            "W/Q_cold",
-            "T_cold/T_hot",
-            "1-T_cold/T_hot",
-            "T_hot/(T_hot-T_cold)"
+            "+700 J",
+            "−300 J",
+            "+200 J",
+            "+300 J"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "ΔU = ΔQ − ΔW."
         },
         {
-          "question": "Perpetual motion machine of second kind violates:",
+          "question": "A gas does 150 J of work with no heat exchanged. Its internal energy:",
           "options": [
-            "Second law",
-            "First law",
-            "Zeroth law",
-            "Newton's laws"
+            "rises by 150 J",
+            "falls by 150 J",
+            "stays the same",
+            "falls by 300 J"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "ΔU = 0 − 150."
         },
         {
-          "question": "Entropy change for reversible process ΔS = :",
+          "question": "Work done by a gas expanding at constant pressure P from V₁ to V₂ is:",
           "options": [
-            "Q·T",
-            "Q/T",
-            "∫dQ/T",
-            "dU/dV"
+            "P(V₂ − V₁)",
+            "P(V₁ − V₂)",
+            "P(V₂ + V₁)",
+            "(V₂ − V₁)/P"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "W = PΔV."
         },
         {
-          "question": "In all spontaneous processes, total entropy:",
+          "question": "A gas at 1 × 10⁵ Pa expands by 2 × 10⁻³ m³ at constant pressure. The work done by the gas is:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Constant",
-            "Zero"
+            "20 J",
+            "2,000 J",
+            "200 J",
+            "2 J"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "10⁵ × 2 × 10⁻³."
         },
         {
-          "question": "SI unit of entropy:",
+          "question": "On a P–V diagram, the work done by a gas is given by the:",
           "options": [
-            "J/K",
-            "K/J",
-            "W/K",
-            "J·K"
+            "area under the curve",
+            "slope of the curve",
+            "highest point of the curve",
+            "length of the curve"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "W = ∫P dV."
         },
         {
-          "question": "Entropy is a measure of:",
+          "question": "When a gas is compressed, the work done by the gas is:",
           "options": [
-            "Temperature",
-            "Energy",
-            "Disorder",
-            "Pressure"
+            "positive",
+            "zero",
+            "infinite",
+            "negative"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Work is done on the gas instead."
         },
         {
-          "question": "Efficiency of actual heat engine compared to Carnot:",
+          "question": "In a complete cycle, the change in internal energy of a system is:",
           "options": [
-            "Double",
-            "More",
-            "Equal",
-            "Less"
+            "equal to the heat supplied",
+            "zero",
+            "equal to the work done",
+            "always negative"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It returns to its starting state."
         },
         {
-          "question": "Carnot's theorem: all reversible engines between same temperatures have:",
+          "question": "In a cyclic process, the net heat absorbed by the system equals the:",
           "options": [
-            "Different efficiencies",
-            "Same efficiency",
-            "Zero efficiency",
-            "100% efficiency"
+            "change in internal energy",
+            "initial internal energy",
+            "net work done by the system",
+            "heat lost to the surroundings"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Since ΔU = 0, ΔQ = ΔW."
         },
         {
-          "question": "In a reversible cycle, ΔS_universe = :",
+          "question": "The equation of state of an ideal gas is:",
           "options": [
-            "Negative",
-            "Positive",
-            "0",
-            "Infinite"
+            "PV = μR/T",
+            "PV = μRT",
+            "P = μRTV",
+            "PT = μRV"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "μ is the number of moles."
         },
         {
-          "question": "For cyclic process, ΔS_system = :",
+          "question": "The value of the universal gas constant R is about:",
           "options": [
-            "Negative",
-            "Q/T",
-            "Positive",
-            "0"
+            "8.31 J mol⁻¹ K⁻¹",
+            "0.0821 J mol⁻¹ K⁻¹",
+            "1.38 J mol⁻¹ K⁻¹",
+            "6.02 J mol⁻¹ K⁻¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1.38 × 10⁻²³ J/K is Boltzmann's constant."
         },
         {
-          "question": "A heat engine takes 1000 J from hot and rejects 600 J to cold. W = :",
+          "question": "An example of an extensive variable, which depends on the size of the system, is:",
           "options": [
-            "400 J",
-            "600 J",
-            "1000 J",
-            "1600 J"
+            "temperature",
+            "pressure",
+            "density",
+            "volume"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Temperature, pressure and density are intensive."
         },
         {
-          "question": "η of that engine:",
+          "question": "For an ideal gas, Cp − Cv equals:",
           "options": [
-            "60%",
-            "40%",
-            "100%",
-            "25%"
+            "2R",
+            "R/2",
+            "R",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is Mayer's relation, per mole."
         },
         {
-          "question": "Impossibility of 100% efficient engine is due to:",
+          "question": "A system is in thermodynamic equilibrium when its macroscopic variables:",
           "options": [
-            "First law",
-            "Second law",
-            "Zeroth law",
-            "Conservation of energy"
+            "do not change with time",
+            "change steadily with time",
+            "are all equal to zero",
+            "change randomly with time"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Pressure, volume and temperature stay fixed."
         },
         {
-          "question": "A Carnot engine's working substance can be any:",
+          "question": "Joule's experiments showed that 1 calorie is equivalent to about:",
           "options": [
-            "Only water",
-            "Only ideal gas",
-            "Only real gas",
-            "Ideal or real gas (result is universal)"
+            "1 J",
+            "4.2 J",
+            "42 J",
+            "0.24 J"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is the mechanical equivalent of heat."
         },
         {
-          "question": "If T_cold = T_hot, Carnot efficiency:",
+          "question": "Rubbing your hands together warms them. In terms of the first law, this is:",
           "options": [
-            "Zero",
-            "1",
-            "0.5",
-            "100%"
+            "heat increasing internal energy",
+            "internal energy doing work",
+            "heat being destroyed",
+            "work increasing internal energy"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "No heat is supplied; work is done."
         },
         {
-          "question": "Otto cycle is used in:",
+          "question": "When a bicycle pump is used quickly, the air inside gets warm because:",
           "options": [
-            "Refrigerators",
-            "Diesel engines",
-            "Petrol engines",
-            "Steam engines"
+            "heat flows in from the warm pump handle",
+            "the air loses internal energy as it moves",
+            "work done on the air raises its internal energy",
+            "the air does work on the pump's piston"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Fast compression leaves little time for heat to escape."
         }
       ]
     },
