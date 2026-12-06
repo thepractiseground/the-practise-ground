@@ -23608,1025 +23608,1125 @@
     },
     {
       "week": 33,
-      "topic": "Semiconductor Electronics - Energy Bands, p-n Junction",
+      "topic": "Atoms – Alpha-Particle Scattering and Rutherford's Nuclear Model",
       "questions": [
         {
-          "question": "In a conductor, the valence band and conduction band:",
+          "question": "Before Rutherford, Thomson's model pictured the atom as:",
           "options": [
-            "Are separated by a large gap",
-            "Are separated by a small gap of about 1 eV",
-            "Do not exist",
-            "Overlap"
+            "a tiny nucleus with orbiting electrons",
+            "electrons in fixed energy levels",
+            "neutrons and protons only",
+            "positive charge with embedded electrons"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It was sometimes called the plum pudding model."
         },
         {
-          "question": "In an insulator, the energy gap between the valence and conduction bands is:",
+          "question": "In the Geiger–Marsden experiment, the projectiles fired at the foil were:",
           "options": [
-            "Zero",
-            "Large (more than about 3 eV)",
-            "About 0.1 eV",
-            "Negative"
+            "fast electrons",
+            "alpha particles",
+            "slow neutrons",
+            "gamma-ray photons"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They came from a radioactive source, bismuth-214."
         },
         {
-          "question": "In a semiconductor, the energy gap is:",
+          "question": "In the Geiger–Marsden experiment, the target was a thin foil of:",
           "options": [
-            "Small (about 1 eV)",
-            "Zero",
-            "More than 10 eV",
-            "Infinite"
+            "copper",
+            "lead",
+            "aluminium",
+            "gold"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The foil was about 2.1 × 10⁻⁷ m thick."
         },
         {
-          "question": "The band gap of silicon is about:",
+          "question": "In the scattering experiment, most alpha particles:",
           "options": [
-            "0.7 eV",
-            "1.1 eV",
-            "6 eV",
-            "0.01 eV"
+            "bounced straight back",
+            "passed straight through",
+            "were absorbed by the foil",
+            "turned through 90°"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Most of the atom is empty space."
         },
         {
-          "question": "At absolute zero (0 K), a pure semiconductor behaves as:",
+          "question": "Only about 0.14% of the alpha particles were scattered by more than:",
           "options": [
-            "A perfect conductor",
-            "An insulator",
-            "A superconductor",
-            "A metal"
+            "1°",
+            "90°",
+            "180°",
+            "45°"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "About 1 in 8,000 was deflected by more than 90°."
         },
         {
-          "question": "In an intrinsic semiconductor, the number of free electrons is:",
+          "question": "A few alpha particles bouncing back showed that the atom has a:",
           "options": [
-            "Greater than the number of holes",
-            "Less than the number of holes",
-            "Zero at room temperature",
-            "Equal to the number of holes"
+            "uniform spread of positive charge",
+            "large, light, negative core",
+            "tiny, massive, positive nucleus",
+            "shell of neutrons"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Only a concentrated charge can repel alpha particles that strongly."
         },
         {
-          "question": "When the temperature of a semiconductor rises, its resistance:",
+          "question": "The size of a nucleus compared with that of an atom is roughly:",
           "options": [
-            "Increases",
-            "Stays the same",
-            "Decreases",
-            "Becomes infinite"
+            "about 1/100,000 of it",
+            "about 1/100 of it",
+            "about the same",
+            "about 100,000 times larger"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "About 10⁻¹⁵ m compared with about 10⁻¹⁰ m."
         },
         {
-          "question": "An n-type semiconductor is made by doping silicon with a:",
+          "question": "The force that deflects an alpha particle near a nucleus is:",
           "options": [
-            "Trivalent impurity (e.g. boron)",
-            "Noble gas",
-            "Pentavalent impurity (e.g. phosphorus or arsenic)",
-            "Metal such as copper"
+            "gravitational attraction",
+            "magnetic attraction",
+            "nuclear attraction",
+            "electrostatic repulsion"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Both carry positive charge."
         },
         {
-          "question": "A p-type semiconductor is made by doping silicon with a:",
+          "question": "The perpendicular distance of an alpha particle's initial path from the centre of the nucleus is the:",
           "options": [
-            "Pentavalent impurity (e.g. phosphorus)",
-            "Noble gas",
-            "Trivalent impurity (e.g. boron or aluminium)",
-            "Halogen"
+            "distance of closest approach",
+            "impact parameter",
+            "Bohr radius",
+            "nuclear radius"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is written b."
         },
         {
-          "question": "The majority charge carriers in an n-type semiconductor are:",
+          "question": "An alpha particle with a small impact parameter is:",
           "options": [
-            "Electrons",
-            "Holes",
-            "Protons",
-            "Positive ions"
+            "scattered through a small angle",
+            "never scattered",
+            "scattered through a large angle",
+            "absorbed by the nucleus"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It passes close to the nucleus and feels a strong force."
         },
         {
-          "question": "The majority charge carriers in a p-type semiconductor are:",
+          "question": "An alpha particle aimed head-on at a nucleus (impact parameter zero) is scattered through:",
           "options": [
-            "Electrons",
-            "Neutrons",
-            "Holes",
-            "Negative ions"
+            "90°",
+            "180°",
+            "0°",
+            "45°"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It stops and returns along its path."
         },
         {
-          "question": "Overall, an n-type semiconductor is:",
+          "question": "At the distance of closest approach in a head-on collision, the alpha particle's kinetic energy has become:",
           "options": [
-            "Negatively charged",
-            "Positively charged",
-            "Charged depending on temperature",
-            "Electrically neutral"
+            "electrostatic potential energy",
+            "light emitted by the foil",
+            "nuclear binding energy",
+            "thermal energy of the gold"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is momentarily at rest."
         },
         {
-          "question": "In a doped semiconductor in equilibrium, nₑ and nₕ are related to the intrinsic carrier density nᵢ by:",
+          "question": "The distance of closest approach d for an alpha particle of kinetic energy K and a nucleus of charge Ze is:",
           "options": [
-            "nₑ + nₕ = nᵢ",
-            "nₑ/nₕ = nᵢ",
-            "nₑnₕ = nᵢ",
-            "nₑnₕ = nᵢ²"
+            "d = Ze²/(4πε₀K²)",
+            "d = 4πε₀K/(2Ze²)",
+            "d = 2Ze/(4πε₀K²)",
+            "d = 2Ze²/(4πε₀K)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "K = (1/4πε₀)(2e)(Ze)/d."
         },
         {
-          "question": "The depletion layer of a p-n junction is a region that:",
+          "question": "If the kinetic energy of the alpha particles is doubled, the distance of closest approach:",
           "options": [
-            "Has no free charge carriers, only immobile ions",
-            "Has a very large number of free electrons",
-            "Has a very large number of holes",
-            "Is made of metal"
+            "doubles",
+            "stays the same",
+            "halves",
+            "becomes four times"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "d is inversely proportional to K."
         },
         {
-          "question": "The barrier potential of a silicon p-n junction is about:",
+          "question": "An alpha particle has a charge of:",
           "options": [
-            "7 V",
-            "0.07 V",
-            "70 V",
-            "0.7 V"
+            "+2e",
+            "+e",
+            "−2e",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is a helium nucleus with two protons."
         },
         {
-          "question": "A p-n junction is forward biased when the:",
+          "question": "In Rutherford's model, electrons:",
           "options": [
-            "p-side is connected to the positive terminal",
-            "n-side is connected to the positive terminal",
-            "Junction is heated",
-            "Junction is not connected to any battery"
+            "sit inside the nucleus",
+            "orbit the nucleus",
+            "are spread evenly",
+            "stay still outside"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The electrostatic attraction provides the centripetal force."
         },
         {
-          "question": "Forward biasing a p-n junction:",
+          "question": "In a hydrogen atom, the electrostatic force on the electron provides the:",
           "options": [
-            "Reduces the width of the depletion layer",
-            "Increases the width of the depletion layer",
-            "Leaves the depletion layer unchanged",
-            "Removes all charge carriers"
+            "magnetic force",
+            "nuclear force",
+            "frictional force",
+            "centripetal force"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "F = (1/4πε₀)e²/r² = mv²/r."
         },
         {
-          "question": "Reverse biasing a p-n junction:",
+          "question": "For an electron in a circular orbit in Rutherford's model, the total energy is:",
           "options": [
-            "Reduces the width of the depletion layer",
-            "Increases the width of the depletion layer",
-            "Leaves the depletion layer unchanged",
-            "Makes the junction a conductor"
+            "positive",
+            "zero",
+            "negative",
+            "infinite"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The electron is bound to the nucleus."
         },
         {
-          "question": "The small current in a reverse-biased p-n junction is due to:",
+          "question": "For an electron in a circular orbit, the kinetic energy K and potential energy U are related by:",
           "options": [
-            "Majority carriers",
-            "Protons",
-            "Ions in the depletion layer",
-            "Minority carriers"
+            "U = −2K",
+            "U = 2K",
+            "U = −K",
+            "U = K/2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "So the total energy E = −K."
         },
         {
-          "question": "In a p-n junction, the drift current is caused by the:",
+          "question": "The main problem with Rutherford's model is that, according to classical physics, an orbiting electron should:",
           "options": [
-            "Difference in carrier concentration",
-            "Electric field across the junction",
-            "Heat of the junction",
-            "Light falling on it"
+            "gain energy and fly away",
+            "radiate energy and spiral in",
+            "stay still in its orbit",
+            "turn into a proton"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "An accelerating charge emits electromagnetic radiation."
         },
         {
-          "question": "A pentavalent impurity in silicon is called a donor because it:",
+          "question": "Classically, a spiralling electron would emit a spectrum that is:",
           "options": [
-            "Gives a free electron",
-            "Accepts an electron",
-            "Creates a hole",
-            "Removes a proton"
+            "a set of sharp lines",
+            "absent",
+            "only in X-rays",
+            "continuous"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Its orbital frequency would change continuously."
         },
         {
-          "question": "A trivalent impurity in silicon is called an acceptor because it:",
+          "question": "Real hydrogen atoms emit light only at certain wavelengths, giving a:",
           "options": [
-            "Gives a free electron",
-            "Gives a proton",
-            "Accepts an electron, creating a hole",
-            "Removes a neutron"
+            "line spectrum",
+            "continuous spectrum",
+            "flat spectrum",
+            "white spectrum"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This could not be explained by Rutherford's model."
         },
         {
-          "question": "A hole in a semiconductor is:",
+          "question": "Thin foil was used in the scattering experiment so that most alpha particles were:",
           "options": [
-            "A free proton",
-            "A neutron",
-            "A vacancy left by an electron, which behaves like a positive charge",
-            "A gap in the crystal surface"
+            "stopped completely in the foil",
+            "turned into fast electrons",
+            "scattered by only one nucleus",
+            "slowed gently to rest"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Single scattering could then be analysed."
         },
         {
-          "question": "The dynamic resistance of a p-n junction diode is:",
+          "question": "Rutherford's model correctly showed that most of an atom's mass is:",
           "options": [
-            "V × I",
-            "ΔV/ΔI",
-            "ΔI/ΔV",
-            "V/I²"
+            "in the electrons",
+            "spread evenly",
+            "in the nucleus",
+            "in empty space"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The nucleus contains nearly all of the mass."
         },
         {
-          "question": "Pure silicon has nᵢ = 1.5 × 10¹⁶ m⁻³. It is doped so that nₑ = 4.5 × 10²² m⁻³. The hole density is:",
+          "question": "The number of alpha particles scattered at a given angle depends on the target's:",
           "options": [
-            "5 × 10⁹ m⁻³",
-            "1.5 × 10¹⁶ m⁻³",
-            "4.5 × 10²² m⁻³",
-            "3 × 10⁶ m⁻³"
+            "atomic number",
+            "temperature",
+            "colour",
+            "density of electrons only"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A larger nuclear charge scatters more strongly."
         }
       ]
     },
     {
       "week": 34,
-      "topic": "Semiconductor Electronics - Diode, Rectifier",
+      "topic": "Atoms – The Bohr Model and the Hydrogen Spectrum",
       "questions": [
         {
-          "question": "A p-n junction diode allows current to flow:",
+          "question": "Bohr's first postulate says that an electron in a stationary orbit:",
           "options": [
-            "Mainly in one direction (when forward biased)",
-            "Equally in both directions",
-            "Only when it is reverse biased",
-            "In neither direction"
+            "radiates energy continuously",
+            "has zero kinetic energy",
+            "moves in a straight line",
+            "does not radiate energy"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This goes against classical electromagnetism."
         },
         {
-          "question": "In a half-wave rectifier, current flows through the load during:",
+          "question": "Bohr's second postulate says that the angular momentum of an orbiting electron is:",
           "options": [
-            "Both halves of each AC cycle",
-            "No part of the AC cycle",
-            "Only one half of each AC cycle",
-            "Only at the peak of the cycle"
+            "2πnh",
+            "nh/2π",
+            "h/(2πn)",
+            "nh"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "n = 1, 2, 3, …"
         },
         {
-          "question": "In a full-wave rectifier, current flows through the load during:",
+          "question": "Bohr's third postulate says that, when an electron jumps between orbits, the photon energy is:",
           "options": [
-            "Only one half of each AC cycle",
-            "No part of the AC cycle",
-            "Both halves of each AC cycle",
-            "Only at the zero of the cycle"
+            "hν = E_i + E_f",
+            "hν = E_i × E_f",
+            "hν = E_i − E_f",
+            "hν = E_f/E_i"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The energy difference between the levels is emitted."
         },
         {
-          "question": "A half-wave rectifier is fed with 50 Hz AC. The frequency of the output ripple is:",
+          "question": "The energy of the electron in the nth orbit of hydrogen is:",
           "options": [
-            "100 Hz",
-            "50 Hz",
-            "25 Hz",
-            "200 Hz"
+            "−13.6n² eV",
+            "−13.6/n² eV",
+            "+13.6/n² eV",
+            "−13.6/n eV"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "n = 1 is the ground state."
         },
         {
-          "question": "A full-wave rectifier is fed with 50 Hz AC. The frequency of the output ripple is:",
+          "question": "The ground-state energy of a hydrogen atom is:",
           "options": [
-            "100 Hz",
-            "50 Hz",
-            "25 Hz",
-            "200 Hz"
+            "−13.6 eV",
+            "+13.6 eV",
+            "−3.4 eV",
+            "zero"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is the lowest energy level."
         },
         {
-          "question": "A full-wave bridge rectifier uses:",
+          "question": "The energy of the n = 2 level of hydrogen is:",
           "options": [
-            "One diode",
-            "Two diodes",
-            "Four diodes",
-            "Three diodes"
+            "−6.8 eV",
+            "−13.6 eV",
+            "−1.51 eV",
+            "−3.4 eV"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "−13.6 ÷ 4."
         },
         {
-          "question": "In a rectifier circuit, a capacitor connected across the load:",
+          "question": "The ionisation energy of hydrogen in its ground state is:",
           "options": [
-            "Increases the ripple",
-            "Smooths the output by reducing ripple",
-            "Converts DC back to AC",
-            "Blocks all current"
+            "10.2 eV",
+            "3.4 eV",
+            "13.6 eV",
+            "27.2 eV"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This removes the electron to n = ∞."
         },
         {
-          "question": "A Zener diode is mainly used as a:",
+          "question": "The energy needed to excite a hydrogen atom from n = 1 to n = 2 is:",
           "options": [
-            "Rectifier for large currents",
-            "Voltage regulator",
-            "Light source",
-            "Amplifier"
+            "10.2 eV",
+            "13.6 eV",
+            "3.4 eV",
+            "12.1 eV"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "−3.4 − (−13.6)."
         },
         {
-          "question": "A Zener diode is operated in the:",
+          "question": "A hydrogen atom drops from n = 3 to n = 2. The emitted photon has an energy of about:",
           "options": [
-            "Forward bias region only",
-            "Unbiased state",
-            "Saturation region of a transistor",
-            "Reverse breakdown region"
+            "12.1 eV",
+            "1.89 eV",
+            "3.4 eV",
+            "1.51 eV"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "−1.51 − (−3.4)."
         },
         {
-          "question": "A Zener diode is heavily doped, so its depletion layer is:",
+          "question": "The photon emitted for the n = 3 to n = 2 transition in hydrogen is:",
           "options": [
-            "Very thick",
-            "Absent",
-            "Made of metal",
-            "Very thin"
+            "ultraviolet light",
+            "infrared light",
+            "X-rays",
+            "visible red light"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Its wavelength is about 656 nm."
         },
         {
-          "question": "A light-emitting diode (LED) emits light when it is:",
+          "question": "The radius of the first Bohr orbit of hydrogen is about:",
           "options": [
-            "Reverse biased",
-            "Heated strongly",
-            "Forward biased, as electrons and holes recombine",
-            "Unbiased in the dark"
+            "5.3 × 10⁻¹⁵ m",
+            "5.3 × 10⁻⁸ m",
+            "5.3 × 10⁻¹¹ m",
+            "0.53 m"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is the Bohr radius, a₀."
         },
         {
-          "question": "A photodiode is normally operated:",
+          "question": "In the Bohr model, the radius of the nth orbit is proportional to:",
           "options": [
-            "In forward bias",
-            "In reverse bias",
-            "Without any connection",
-            "Above its breakdown voltage"
+            "n²",
+            "n",
+            "1/n",
+            "1/n²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "r_n = n²a₀."
         },
         {
-          "question": "A solar cell:",
+          "question": "The radius of the n = 3 orbit of hydrogen is:",
           "options": [
-            "Produces an emf when light falls on it, without an external bias",
-            "Needs a large reverse bias to work",
-            "Emits light when forward biased",
-            "Works only in the dark"
+            "3a₀",
+            "9a₀",
+            "6a₀",
+            "a₀/9"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "r ∝ n²."
         },
         {
-          "question": "The colour of light from an LED depends on the:",
+          "question": "In the Bohr model, the speed of the electron in the nth orbit is proportional to:",
           "options": [
-            "Size of the LED",
-            "Applied current only",
-            "Length of its leads",
-            "Band gap of the semiconductor"
+            "n",
+            "n²",
+            "1/n²",
+            "1/n"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Electrons move more slowly in outer orbits."
         },
         {
-          "question": "For an LED to emit visible light, its band gap should be roughly:",
+          "question": "The kinetic energy of an electron in the hydrogen ground state is:",
           "options": [
-            "1.8 eV to 3 eV",
-            "0.01 eV to 0.1 eV",
-            "10 eV to 20 eV",
-            "Zero"
+            "13.6 eV",
+            "−13.6 eV",
+            "27.2 eV",
+            "−27.2 eV"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "K = −E."
         },
         {
-          "question": "Rectification is the conversion of:",
+          "question": "The potential energy of an electron in the hydrogen ground state is:",
           "options": [
-            "DC into AC",
-            "Low voltage into high voltage",
-            "Light into electricity",
-            "AC into DC"
+            "−13.6 eV",
+            "+27.2 eV",
+            "−27.2 eV",
+            "+13.6 eV"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "U = 2E."
         },
         {
-          "question": "An ideal diode has a forward resistance of:",
+          "question": "As n increases, the energy levels of hydrogen get:",
           "options": [
-            "Zero",
-            "Infinity",
-            "1 kΩ",
-            "1 MΩ"
+            "further apart",
+            "equally spaced",
+            "closer together",
+            "more negative"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "E ∝ −1/n²."
         },
         {
-          "question": "An ideal diode has a reverse resistance of:",
+          "question": "At room temperature, most hydrogen atoms are in the:",
           "options": [
-            "Zero",
-            "1 Ω",
-            "100 Ω",
-            "Infinity"
+            "ground state",
+            "first excited state",
+            "ionised state",
+            "n = 3 state"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Collisions rarely provide 10.2 eV."
         },
         {
-          "question": "The peak inverse voltage (PIV) of a diode is the:",
+          "question": "Hydrogen gives a line spectrum because its electron can have:",
           "options": [
-            "Forward voltage at which it conducts",
-            "Average output voltage",
-            "Maximum reverse voltage it can withstand without breakdown",
-            "Voltage across the load"
+            "any energy at all",
+            "no energy at all",
+            "only positive energy",
+            "only certain energies"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Each line corresponds to a jump between two levels."
         },
         {
-          "question": "A silicon diode starts conducting noticeably in forward bias at about:",
+          "question": "A hydrogen atom absorbs light only at certain wavelengths because:",
           "options": [
-            "7 V",
-            "0.7 V",
-            "0.07 V",
-            "70 V"
+            "it is a perfect black body",
+            "it absorbs exact level gaps",
+            "its electron is always free",
+            "it reflects other wavelengths"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The photon energy must match an energy difference."
         },
         {
-          "question": "The maximum efficiency of a full-wave rectifier is about:",
+          "question": "De Broglie explained Bohr's second postulate by saying the orbit circumference must hold:",
           "options": [
-            "40.6%",
-            "81.2%",
-            "100%",
-            "50%"
+            "exactly half a wavelength",
+            "a random number of wavelengths",
+            "one wavelength per proton",
+            "a whole number of wavelengths"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2πr = nλ, giving a standing wave."
         },
         {
-          "question": "The output of a rectifier without a filter is:",
+          "question": "Combining 2πr = nλ with λ = h/mv gives:",
           "options": [
-            "Pure steady DC",
-            "Pure AC",
-            "Pulsating DC",
-            "Zero"
+            "mvr = 2πnh",
+            "mvr = nh/2π",
+            "mv = nh/r",
+            "mvr = h/(2πn)"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This is Bohr's quantisation condition."
         },
         {
-          "question": "The reverse current in a photodiode increases when:",
+          "question": "The Bohr model works well for:",
           "options": [
-            "It is placed in the dark",
-            "Its temperature is reduced to 0 K",
-            "The reverse bias is removed",
-            "The intensity of light falling on it increases"
+            "hydrogen-like atoms",
+            "all large atoms",
+            "molecules only",
+            "solid metals only"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It applies to atoms with a single electron."
         },
         {
-          "question": "Solar cells are commonly made from semiconductors such as:",
+          "question": "One limitation of the Bohr model is that it cannot explain the:",
           "options": [
-            "Silicon or gallium arsenide",
-            "Copper or silver",
-            "Glass or plastic",
-            "Iron or nickel"
+            "existence of energy levels",
+            "ionisation energy of hydrogen",
+            "relative intensities of lines",
+            "radius of hydrogen atoms"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It also fails for atoms with more than one electron."
         },
         {
-          "question": "A device used to detect optical signals in communication receivers is the:",
+          "question": "An electron in hydrogen drops from n = 4 to n = 1. The number of different lines possible on the way down, via any route, is:",
           "options": [
-            "Photodiode",
-            "Zener diode",
-            "Rectifier diode",
-            "Transformer"
+            "6",
+            "3",
+            "4",
+            "10"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "n(n − 1)/2 = 4 × 3 ÷ 2."
         }
       ]
     },
     {
       "week": 35,
-      "topic": "Semiconductor Electronics - Transistor, Logic Gates",
+      "topic": "Nuclei – Composition, Size and Mass–Energy Equivalence",
       "questions": [
         {
-          "question": "A bipolar junction transistor has:",
+          "question": "One atomic mass unit (1 u) is defined as:",
           "options": [
-            "Two terminals only",
-            "Three terminals: emitter, base and collector",
-            "Four terminals",
-            "One terminal"
+            "1/12 the mass of a carbon-12 atom",
+            "the mass of a hydrogen atom",
+            "the mass of a neutron",
+            "1/16 the mass of an oxygen atom"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "1 u = 1.660539 × 10⁻²⁷ kg."
         },
         {
-          "question": "In a transistor, the base is:",
+          "question": "1 u is approximately:",
           "options": [
-            "Thick and heavily doped",
-            "The largest region",
-            "Made of metal",
-            "Thin and lightly doped"
+            "1.66 × 10⁻³⁰ kg",
+            "1.66 × 10⁻²⁷ kg",
+            "9.11 × 10⁻³¹ kg",
+            "1.66 × 10⁻²⁴ kg"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Close to the mass of a proton."
         },
         {
-          "question": "In a transistor, the emitter is:",
+          "question": "The mass number A of a nucleus is the number of:",
           "options": [
-            "Heavily doped",
-            "Lightly doped",
-            "Undoped",
-            "Made of an insulator"
+            "protons only",
+            "neutrons only",
+            "electrons plus protons",
+            "protons plus neutrons"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Protons and neutrons are called nucleons."
         },
         {
-          "question": "The currents in a transistor are related by:",
+          "question": "The atomic number Z of a nucleus is the number of:",
           "options": [
-            "I_C = I_E + I_B",
-            "I_E = I_B + I_C",
-            "I_B = I_E + I_C",
-            "I_E = I_B − I_C"
+            "neutrons",
+            "nucleons",
+            "protons",
+            "electrons plus neutrons"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It equals the number of electrons in a neutral atom."
         },
         {
-          "question": "The current gain β of a transistor in common-emitter mode is:",
+          "question": "A nucleus with A = 23 and Z = 11 contains:",
           "options": [
-            "I_B/I_C",
-            "I_C/I_B",
-            "I_E/I_C",
-            "I_C/I_E"
+            "12 neutrons",
+            "11 neutrons",
+            "23 neutrons",
+            "34 neutrons"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "N = A − Z."
         },
         {
-          "question": "A transistor has β = 100 and a base current of 20 μA. Its collector current is:",
+          "question": "The neutron was discovered by:",
           "options": [
-            "0.2 mA",
-            "20 mA",
-            "2000 mA",
-            "2 mA"
+            "Ernest Rutherford",
+            "James Chadwick",
+            "Niels Bohr",
+            "J. J. Thomson"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "In 1932."
         },
         {
-          "question": "For a transistor to work as an amplifier, its:",
+          "question": "A free neutron is:",
           "options": [
-            "Both junctions are forward biased",
-            "Both junctions are reverse biased",
-            "Emitter–base junction is forward biased and collector–base junction is reverse biased",
-            "Emitter–base junction is reverse biased"
+            "completely stable",
+            "negatively charged",
+            "massless",
+            "unstable"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It decays with a mean life of about 1,000 s."
         },
         {
-          "question": "In a common-emitter amplifier, the output voltage is:",
+          "question": "The mass of a neutron compared with a proton is:",
           "options": [
-            "In phase with the input",
-            "90° out of phase with the input",
-            "Always zero",
-            "180° out of phase with the input"
+            "slightly greater",
+            "much smaller",
+            "exactly equal",
+            "about 1,836 times greater"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1.00866 u compared with 1.00727 u."
         },
         {
-          "question": "A transistor used as a switch operates between the:",
+          "question": "Nuclides with the same Z but different A are called:",
           "options": [
-            "Active region only",
-            "Breakdown region only",
-            "Cut-off and saturation regions",
-            "Forward and reverse active regions only"
+            "isobars",
+            "isotones",
+            "isotopes",
+            "isomers"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "They have the same chemical properties."
         },
         {
-          "question": "The common-base current gain α and common-emitter gain β are related by:",
+          "question": "Nuclides with the same mass number A are called:",
           "options": [
-            "β = (1 − α)/α",
-            "β = α/(1 − α)",
-            "β = α(1 − α)",
-            "β = 1/α"
+            "isotopes",
+            "isotones",
+            "isobars",
+            "isomers"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "For example, ³H and ³He."
         },
         {
-          "question": "A transistor has α = 0.98. Its β is:",
+          "question": "Nuclides with the same number of neutrons but different Z are called:",
           "options": [
-            "49",
-            "98",
-            "0.98",
-            "50"
+            "isotones",
+            "isotopes",
+            "isobars",
+            "isomers"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "For example, ¹⁹⁸Hg and ¹⁹⁷Au."
         },
         {
-          "question": "A CE amplifier has β = 50, load resistance 2 kΩ and input resistance 1 kΩ. Its voltage gain is:",
+          "question": "Deuterium and tritium are isotopes of:",
           "options": [
-            "25",
-            "50",
-            "100",
-            "52"
+            "helium",
+            "lithium",
+            "carbon",
+            "hydrogen"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "They have one and two neutrons respectively."
         },
         {
-          "question": "The Boolean expression for an OR gate is:",
+          "question": "The radius of a nucleus of mass number A is given by:",
           "options": [
-            "Y = A · B",
-            "Y = Ā",
-            "Y = A + B",
-            "Y = (A · B)′"
+            "R = R₀A",
+            "R = R₀A^(1/3)",
+            "R = R₀A^(2/3)",
+            "R = R₀A^(1/2)"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "R₀ ≈ 1.2 × 10⁻¹⁵ m."
         },
         {
-          "question": "The Boolean expression for an AND gate is:",
+          "question": "Nuclear sizes are usually given in femtometres. One femtometre is:",
           "options": [
-            "Y = A + B",
-            "Y = A · B",
-            "Y = Ā",
-            "Y = (A + B)′"
+            "10⁻¹² m",
+            "10⁻¹⁰ m",
+            "10⁻⁹ m",
+            "10⁻¹⁵ m"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is also called a fermi."
         },
         {
-          "question": "The Boolean expression for a NOT gate is:",
+          "question": "The ratio of the radii of nuclei with A = 27 and A = 125 is:",
           "options": [
-            "Y = Ā",
-            "Y = A",
-            "Y = A + 1",
-            "Y = A · 0"
+            "27 : 125",
+            "3 : 5",
+            "9 : 25",
+            "1 : 5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "∛27 : ∛125."
         },
         {
-          "question": "A two-input NAND gate gives output 0 only when:",
+          "question": "Using R₀ = 1.2 fm, the radius of a nucleus with A = 64 is about:",
           "options": [
-            "Both inputs are 1",
-            "Both inputs are 0",
-            "One input is 1",
-            "The inputs are different"
+            "4.8 fm",
+            "76.8 fm",
+            "9.6 fm",
+            "1.2 fm"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1.2 × ∛64."
         },
         {
-          "question": "A two-input NOR gate gives output 1 only when:",
+          "question": "The density of nuclear matter is:",
           "options": [
-            "Both inputs are 1",
-            "One input is 1",
-            "The inputs are different",
-            "Both inputs are 0"
+            "greater for heavier nuclei",
+            "greater for lighter nuclei",
+            "about the same for all nuclei",
+            "about that of water"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Volume is proportional to A, and so is mass."
         },
         {
-          "question": "The universal logic gates are:",
+          "question": "The density of nuclear matter is about:",
           "options": [
-            "AND and OR",
-            "NAND and NOR",
-            "NOT and OR",
-            "XOR and AND"
+            "2.3 × 10¹⁷ kg m⁻³",
+            "2.3 × 10³ kg m⁻³",
+            "2.3 × 10⁸ kg m⁻³",
+            "2.3 × 10²⁷ kg m⁻³"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Far denser than ordinary matter."
         },
         {
-          "question": "An XOR gate gives output 1 when:",
+          "question": "Einstein's mass–energy relation is:",
           "options": [
-            "Its two inputs are the same",
-            "Both inputs are 1",
-            "Both inputs are 0",
-            "Its two inputs are different"
+            "E = mc",
+            "E = m²c",
+            "E = ½mc²",
+            "E = mc²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "c is the speed of light in vacuum."
         },
         {
-          "question": "An AND gate has inputs A = 1 and B = 0. Its output is:",
+          "question": "The energy equivalent of 1 u is about:",
           "options": [
-            "1",
-            "2",
-            "Undefined",
-            "0"
+            "931.5 keV",
+            "931.5 MeV",
+            "9.315 MeV",
+            "1.66 MeV"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "E = 1.66 × 10⁻²⁷ × (3 × 10⁸)² J."
         },
         {
-          "question": "An OR gate has inputs A = 0 and B = 1. Its output is:",
+          "question": "The energy equivalent of 1 g of matter is about:",
           "options": [
-            "0",
-            "2",
-            "1",
-            "Undefined"
+            "9 × 10¹⁶ J",
+            "3 × 10⁵ J",
+            "9 × 10¹³ J",
+            "9 × 10¹⁰ J"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "E = 10⁻³ × (3 × 10⁸)²."
         },
         {
-          "question": "A NAND gate has inputs A = 1 and B = 1. Its output is:",
+          "question": "1 MeV is equal to:",
           "options": [
-            "0",
-            "1",
-            "2",
-            "Undefined"
+            "1.6 × 10⁻¹⁹ J",
+            "1.6 × 10⁻¹³ J",
+            "1.6 × 10⁻¹⁶ J",
+            "1.6 × 10⁻¹⁰ J"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "10⁶ × 1.6 × 10⁻¹⁹ J."
         },
         {
-          "question": "Two NOT gates connected in series give an output that is:",
+          "question": "Mass–energy equivalence means that, in nuclear reactions, it is the total of:",
           "options": [
-            "The same as the input",
-            "The opposite of the input",
-            "Always 0",
-            "Always 1"
+            "mass and energy that is conserved",
+            "mass alone that is conserved",
+            "kinetic energy that is conserved",
+            "nucleons that is destroyed"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Mass can turn into energy and back."
         },
         {
-          "question": "A NAND gate with both its inputs joined together acts as a:",
+          "question": "The nucleons in a nucleus are held together by the:",
           "options": [
-            "AND gate",
-            "OR gate",
-            "NOT gate",
-            "NOR gate"
+            "electrostatic force",
+            "gravitational force",
+            "magnetic force",
+            "strong nuclear force"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It overcomes the repulsion between protons."
         },
         {
-          "question": "In Boolean algebra, A + A equals:",
+          "question": "The volume of a nucleus is proportional to its:",
           "options": [
-            "A",
-            "2A",
-            "0",
-            "1"
+            "atomic number Z",
+            "neutron number squared",
+            "mass number A",
+            "radius only"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "V ∝ R³ ∝ A."
         }
       ]
     },
     {
       "week": 36,
-      "topic": "Communication Systems / Revision Electrostatics",
+      "topic": "Nuclei – Binding Energy, Nuclear Force, Fission and Fusion",
       "questions": [
         {
-          "question": "The three basic elements of a communication system are:",
+          "question": "The mass of a nucleus compared with the total mass of its separate nucleons is:",
           "options": [
-            "Transmitter, amplifier and speaker",
-            "Microphone, battery and wire",
-            "Transmitter, channel and receiver",
-            "Antenna, diode and resistor"
+            "less",
+            "greater",
+            "exactly equal",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The difference is the mass defect."
         },
         {
-          "question": "Low-frequency audio signals are modulated onto a high-frequency carrier mainly because:",
+          "question": "The mass defect ΔM of a nucleus is:",
           "options": [
-            "Low frequencies travel faster",
-            "High frequencies need no antenna",
-            "Modulation reduces the signal's energy",
-            "Antennas for low frequencies would be impractically long"
+            "M − [Zm_p + (A − Z)m_n]",
+            "Zm_p − (A − Z)m_n",
+            "[Zm_p + (A − Z)m_n] − M",
+            "M + Zm_p"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "M is the mass of the nucleus."
         },
         {
-          "question": "For efficient transmission, the length of an antenna should be about:",
+          "question": "The binding energy of a nucleus is:",
           "options": [
-            "10λ",
-            "100λ",
-            "λ/1000",
-            "λ/4"
+            "E_b = ΔM/c²",
+            "E_b = ΔMc",
+            "E_b = ΔMc²",
+            "E_b = Mc²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is the energy needed to separate all its nucleons."
         },
         {
-          "question": "In amplitude modulation (AM), the carrier's:",
+          "question": "A nucleus has a mass defect of 0.1 u. Its binding energy is about:",
           "options": [
-            "Frequency varies with the signal",
-            "Phase is fixed and amplitude constant",
-            "Amplitude varies with the signal",
-            "Speed varies with the signal"
+            "93 MeV",
+            "931 MeV",
+            "9.3 MeV",
+            "0.93 MeV"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "0.1 × 931.5 MeV."
         },
         {
-          "question": "In frequency modulation (FM), the carrier's:",
+          "question": "The binding energy of a deuteron is about 2.22 MeV. Its binding energy per nucleon is about:",
           "options": [
-            "Amplitude varies with the signal",
-            "Frequency varies with the signal",
-            "Speed varies with the signal",
-            "Wavelength stays constant"
+            "2.22 MeV",
+            "4.44 MeV",
+            "0.74 MeV",
+            "1.11 MeV"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A deuteron has two nucleons."
         },
         {
-          "question": "In sky-wave propagation, radio waves are reflected back to Earth by the:",
+          "question": "A helium-4 nucleus has a binding energy of about 28.3 MeV. Its binding energy per nucleon is about:",
           "options": [
-            "Ozone layer",
-            "Clouds",
-            "Ionosphere",
-            "Ocean surface"
+            "28.3 MeV",
+            "7.1 MeV",
+            "14.2 MeV",
+            "4.7 MeV"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "28.3 ÷ 4."
         },
         {
-          "question": "Television and satellite signals mainly travel by:",
+          "question": "For mass numbers from about 30 to 170, the binding energy per nucleon is roughly:",
           "options": [
-            "Sky-wave propagation",
-            "Space wave (line-of-sight) propagation",
-            "Ground-wave propagation only",
-            "Sound waves"
+            "rising steeply with A",
+            "falling steeply with A",
+            "zero for every nucleus",
+            "constant, about 8 MeV"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This shows the nuclear force saturates."
         },
         {
-          "question": "The range d of a TV tower of height h (Earth's radius R) is about:",
+          "question": "The binding energy per nucleon is greatest, about 8.75 MeV, near:",
           "options": [
-            "√(2Rh)",
-            "2Rh",
-            "R/h",
-            "h²/R"
+            "A = 4",
+            "A = 56",
+            "A = 238",
+            "A = 1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Iron-56 is among the most stable nuclei."
         },
         {
-          "question": "Two charges of 1 μC each are 1 m apart in air. The force between them is:",
+          "question": "A higher binding energy per nucleon means a nucleus is:",
           "options": [
-            "9 × 10⁹ N",
-            "9 × 10³ N",
-            "9 × 10⁻³ N",
-            "1 N"
+            "more stable",
+            "less stable",
+            "radioactive",
+            "lighter"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "More energy is needed to pull it apart."
         },
         {
-          "question": "If the distance between two point charges is halved, the force between them becomes:",
+          "question": "The binding energy per nucleon is low for:",
           "options": [
-            "Twice",
-            "Four times",
-            "Half",
-            "One-fourth"
+            "medium-mass nuclei only",
+            "iron and nickel nuclei",
+            "very light and very heavy nuclei",
+            "all nuclei to the same degree"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Both ends of the curve are lower."
         },
         {
-          "question": "The electric field at distance r from a point charge q is:",
+          "question": "The nuclear force is:",
           "options": [
-            "kq/r",
-            "kq/r²",
-            "kq²/r",
-            "kqr"
+            "much stronger than the Coulomb force",
+            "weaker than gravity",
+            "the same as the Coulomb force",
+            "a magnetic force"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It holds protons together despite their repulsion."
         },
         {
-          "question": "The electric field inside a charged hollow conducting sphere is:",
+          "question": "The nuclear force has a range of about:",
           "options": [
-            "Zero",
-            "Maximum",
-            "kq/r²",
-            "Infinite"
+            "a few metres",
+            "a few nanometres",
+            "an infinite distance",
+            "a few femtometres"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It falls rapidly to zero beyond this."
         },
         {
-          "question": "Gauss's law states that the electric flux through a closed surface is:",
+          "question": "For separations below about 0.8 fm, the nuclear force becomes:",
           "options": [
-            "q(enclosed)/ε₀",
-            "ε₀ q(enclosed)",
-            "q(enclosed) × r²",
-            "Zero always"
+            "attractive",
+            "repulsive",
+            "zero",
+            "magnetic"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "This stops nucleons collapsing together."
         },
         {
-          "question": "A closed surface encloses a charge of 8.85 × 10⁻¹² C. The electric flux through it is:",
+          "question": "The nuclear force between two neutrons, compared with two protons, is:",
           "options": [
-            "8.85 N m²/C",
-            "10¹² N m²/C",
-            "Zero",
-            "1 N m²/C"
+            "much stronger",
+            "much weaker",
+            "about the same",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The nuclear force does not depend on electric charge."
         },
         {
-          "question": "The electric potential at distance r from a point charge q is:",
+          "question": "Each nucleon interacts only with its nearest neighbours because the nuclear force is:",
           "options": [
-            "kq/r²",
-            "kqr",
-            "kq²/r",
-            "kq/r"
+            "long-ranged",
+            "short-ranged",
+            "infinitely strong",
+            "purely electric"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is why binding energy per nucleon is nearly constant."
         },
         {
-          "question": "The electric potential 0.1 m from a charge of 1 nC is:",
+          "question": "Nuclear fission is the:",
           "options": [
-            "90 V",
-            "9 V",
-            "900 V",
-            "0.9 V"
+            "splitting of a heavy nucleus",
+            "joining of light nuclei",
+            "emission of an electron",
+            "orbiting of electrons"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "For example, uranium-235 after absorbing a neutron."
         },
         {
-          "question": "The work done in moving a charge along an equipotential surface is:",
+          "question": "Uranium-235 undergoes fission when it absorbs a:",
           "options": [
-            "Positive",
-            "Negative",
-            "Infinite",
-            "Zero"
+            "fast electron",
+            "proton",
+            "photon of red light",
+            "slow neutron"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "²³⁵U + n → ²³⁶U, which then splits."
         },
         {
-          "question": "The capacitance of a parallel-plate capacitor in air is:",
+          "question": "The energy released in the fission of one uranium-235 nucleus is about:",
           "options": [
-            "ε₀d/A",
-            "Ad/ε₀",
-            "ε₀A/d",
-            "ε₀Ad"
+            "2 MeV",
+            "20 keV",
+            "200 MeV",
+            "2,000 MeV"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Most of it appears as kinetic energy of the fragments."
         },
         {
-          "question": "Capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is:",
+          "question": "Fission releases energy because the products have:",
           "options": [
-            "9 μF",
-            "18 μF",
-            "4.5 μF",
-            "2 μF"
+            "higher binding energy per nucleon",
+            "lower binding energy per nucleon",
+            "more total nucleons",
+            "less kinetic energy"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Their binding energy per nucleon is about 8.5 MeV, compared with about 7.6 MeV for uranium."
         },
         {
-          "question": "Capacitors of 6 μF and 3 μF are connected in parallel. Their equivalent capacitance is:",
+          "question": "Nuclear fusion is the:",
           "options": [
-            "2 μF",
-            "18 μF",
-            "9 μF",
-            "3 μF"
+            "splitting of heavy nuclei",
+            "joining of light nuclei",
+            "decay of a neutron",
+            "capture of an electron"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "For example, hydrogen isotopes forming helium."
         },
         {
-          "question": "A 10 μF capacitor is charged to 100 V. The energy stored in it is:",
+          "question": "Fusion needs very high temperatures because the nuclei must:",
           "options": [
-            "0.1 J",
-            "0.05 J",
-            "1000 J",
-            "0.5 J"
+            "overcome gravitational attraction",
+            "lose all of their neutrons",
+            "first become electrons",
+            "overcome electrostatic repulsion"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Both nuclei are positively charged."
         },
         {
-          "question": "A dielectric of constant K fills a capacitor connected to a battery. Its capacitance becomes:",
+          "question": "The energy of the Sun comes mainly from:",
           "options": [
-            "K times larger",
-            "K times smaller",
-            "Unchanged",
-            "Zero"
+            "fission of uranium in its core",
+            "chemical burning of carbon",
+            "fusion of hydrogen into helium",
+            "decay of free neutrons"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Its core is at about 1.5 × 10⁷ K."
         },
         {
-          "question": "The torque on an electric dipole p in a uniform field E is:",
+          "question": "Fusion releases energy because the product nucleus has:",
           "options": [
-            "p × E",
-            "p · E",
-            "pE²",
-            "p/E"
+            "higher binding energy per nucleon",
+            "lower binding energy per nucleon",
+            "a larger number of protons",
+            "a smaller mass number"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Light nuclei lie on the rising part of the curve."
         },
         {
-          "question": "Electric field lines start on:",
+          "question": "In both fission and fusion, the total mass of the products is:",
           "options": [
-            "Negative charges and end on positive charges",
-            "Positive charges and end on negative charges",
-            "Neutral objects",
-            "Magnetic poles"
+            "more than that of the reactants",
+            "less than that of the reactants",
+            "equal to that of the reactants",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The lost mass appears as energy."
         },
         {
-          "question": "Quantisation of charge means that any charge is:",
+          "question": "A controlled fusion reactor is difficult to build because the fuel must be:",
           "options": [
-            "q = ne, where n is an integer",
-            "Any real number of coulombs",
-            "Always zero",
-            "q = e/n"
+            "kept extremely cold",
+            "made of very heavy nuclei",
+            "kept in liquid water",
+            "kept extremely hot and confined"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Temperatures of about 10⁸ K are needed."
         }
       ]
     },
