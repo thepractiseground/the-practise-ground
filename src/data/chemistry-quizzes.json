@@ -6746,1125 +6746,1125 @@
     },
     {
       "week": 25,
-      "topic": "Organic Chemistry – IUPAC Nomenclature (Alkanes, Alkenes, Alkynes)",
+      "topic": "Equilibrium – Le Chatelier's Principle and Factors Affecting Equilibrium",
       "questions": [
         {
-          "id": "c11-w25-q1",
-          "question": "IUPAC name of CH₄:",
+          "question": "Le Chatelier's principle states that when a system at equilibrium is disturbed, it:",
           "options": [
-            "Propane",
-            "Ethane",
-            "Methane",
-            "Butane"
+            "shifts to make the change even larger",
+            "shifts to partly counteract the change",
+            "stops reacting completely",
+            "always shifts towards the products"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A new equilibrium is then established."
         },
         {
-          "id": "c11-w25-q2",
-          "question": "IUPAC name of CH₃CH₃:",
+          "question": "Adding more of a reactant to a system at equilibrium shifts the position:",
           "options": [
-            "Methane",
-            "Ethane",
-            "Propane",
-            "Ethene"
+            "towards the reactants",
+            "nowhere at all",
+            "to make more reactant",
+            "towards the products"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The extra reactant is partly used up."
         },
         {
-          "id": "c11-w25-q3",
-          "question": "IUPAC name of CH₃CH₂CH₃:",
+          "question": "Removing a product from a system at equilibrium shifts the position:",
           "options": [
-            "Propane",
-            "Butane",
-            "Ethane",
-            "Propene"
+            "towards the products",
+            "towards the reactants",
+            "nowhere at all",
+            "to use up more products"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The system replaces some of the product."
         },
         {
-          "id": "c11-w25-q4",
-          "question": "General formula of alkanes:",
+          "question": "Just after more reactant is added to a system at equilibrium, the reaction quotient Q is:",
           "options": [
-            "CₙH₂ₙ₋₂",
-            "CₙH₂ₙ",
-            "CₙH₂ₙ₊₂",
-            "CₙHₙ"
+            "greater than K",
+            "equal to K",
+            "less than K",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "So the forward reaction is favoured."
         },
         {
-          "id": "c11-w25-q5",
-          "question": "General formula of alkenes:",
+          "question": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing the pressure shifts the equilibrium:",
           "options": [
-            "CₙH₂ₙ₋₂",
-            "CₙH₂ₙ₊₂",
-            "CₙH₂ₙ",
-            "CₙHₙ"
+            "to the left, towards more gas molecules",
+            "nowhere, as pressure has no effect",
+            "to the right, towards fewer gas molecules",
+            "to the right, towards more gas molecules"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Four moles of gas become two."
         },
         {
-          "id": "c11-w25-q6",
-          "question": "General formula of alkynes:",
+          "question": "For H₂(g) + I₂(g) ⇌ 2HI(g), increasing the pressure:",
           "options": [
-            "CₙH₂ₙ₋₂",
-            "CₙH₂ₙ",
-            "CₙH₂ₙ₊₂",
-            "CₙHₙ"
+            "has no effect on the position",
+            "shifts it to the right, towards HI",
+            "shifts it to the left, towards H₂",
+            "doubles the value of K at once"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "There are 2 moles of gas on each side."
         },
         {
-          "id": "c11-w25-q7",
-          "question": "IUPAC name of (CH₃)₃CH:",
+          "question": "For PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), increasing the pressure shifts the equilibrium:",
           "options": [
-            "n-Butane",
-            "Isobutane",
-            "Butane",
-            "2-Methylpropane"
+            "to the right",
+            "nowhere",
+            "to the right, then back",
+            "to the left"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The left has fewer gas molecules."
         },
         {
-          "id": "c11-w25-q8",
-          "question": "IUPAC name of CH₃CH₂CH=CH₂:",
+          "question": "For an exothermic forward reaction, raising the temperature:",
           "options": [
-            "But-2-ene",
-            "But-1-ene",
-            "Butane",
-            "Butyne"
+            "shifts the equilibrium right and increases K",
+            "shifts the equilibrium left and decreases K",
+            "has no effect on the equilibrium or K",
+            "shifts it right but leaves K unchanged"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The system absorbs the added heat."
         },
         {
-          "id": "c11-w25-q9",
-          "question": "IUPAC name of CH₃C≡CCH₃:",
+          "question": "For an endothermic forward reaction, raising the temperature:",
           "options": [
-            "Butane",
-            "But-1-yne",
-            "But-2-yne",
-            "Propyne"
+            "shifts the equilibrium left and decreases K",
+            "has no effect on the equilibrium or K",
+            "shifts it left but leaves K unchanged",
+            "shifts the equilibrium right and increases K"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The forward reaction absorbs heat."
         },
         {
-          "id": "c11-w25-q10",
-          "question": "IUPAC name of CH₃CHO:",
+          "question": "Adding a catalyst to a system at equilibrium:",
           "options": [
-            "Acetone",
-            "Methanal",
-            "Propanal",
-            "Ethanal"
+            "shifts it towards the products",
+            "does not shift the equilibrium",
+            "shifts it towards the reactants",
+            "changes the value of K"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It speeds both reactions equally."
         },
         {
-          "id": "c11-w25-q11",
-          "question": "IUPAC name of CH₃COCH₃:",
+          "question": "Adding an inert gas such as argon at constant volume:",
           "options": [
-            "Propan-1-one",
-            "Propanal",
-            "Ethanone",
-            "Propan-2-one"
+            "does not shift the equilibrium",
+            "shifts it towards fewer gas moles",
+            "shifts it towards more gas moles",
+            "increases the value of K"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Partial pressures of the reacting gases do not change."
         },
         {
-          "id": "c11-w25-q12",
-          "question": "IUPAC name of CH₃COOH:",
+          "question": "The only change that alters the value of an equilibrium constant is a change in:",
           "options": [
-            "Methanoic acid",
-            "Ethanoic acid",
-            "Propanoic acid",
-            "Formic acid"
+            "pressure",
+            "concentration",
+            "temperature",
+            "volume"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Other changes alter the position but not K."
         },
         {
-          "id": "c11-w25-q13",
-          "question": "IUPAC name of CH₃OH:",
+          "question": "The Haber process uses high pressure (about 200 atm) because:",
           "options": [
-            "Methanol",
-            "Ethanol",
-            "Propanol",
-            "Methoxide"
+            "it favours forming fewer gas molecules of ammonia",
+            "it lowers the cost of building the plant",
+            "it makes the reaction endothermic",
+            "it stops the iron catalyst working"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This increases the yield of ammonia."
         },
         {
-          "id": "c11-w25-q14",
-          "question": "IUPAC name of CH₃CH₂OH:",
+          "question": "The forward reaction in the Haber process is exothermic, yet a fairly high temperature is used because:",
           "options": [
-            "Ethanol",
-            "Methanol",
-            "Ethanal",
-            "Ethanoic acid"
+            "a high temperature increases K greatly",
+            "the iron catalyst only works when cold",
+            "ammonia decomposes at low temperatures",
+            "a low temperature would make it too slow"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is a compromise between rate and yield."
         },
         {
-          "id": "c11-w25-q15",
-          "question": "IUPAC name of CH₃NH₂:",
+          "question": "The catalyst used in the Haber process is:",
           "options": [
-            "Methanamine",
-            "Both same",
-            "Methylamine (common)",
-            "Methanal"
+            "platinum",
+            "iron",
+            "vanadium(V) oxide",
+            "nickel"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Vanadium(V) oxide is used in the Contact process."
         },
         {
-          "id": "c11-w25-q16",
-          "question": "Longest chain must contain:",
+          "question": "For 2NO₂(g, brown) ⇌ N₂O₄(g, colourless), which is exothermic in the forward direction, cooling the mixture makes it:",
           "options": [
-            "Shortest path",
-            "Random carbons",
-            "Functional group and maximum substituents",
-            "Only one substituent"
+            "darker brown",
+            "turn green",
+            "paler",
+            "stay exactly the same"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Cooling shifts the equilibrium towards N₂O₄."
         },
         {
-          "id": "c11-w25-q17",
-          "question": "Numbering gives lowest locants to:",
+          "question": "For Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺ (blood red), adding a substance that removes Fe³⁺ makes the colour:",
           "options": [
-            "Substituents only",
-            "Random",
-            "Highest first",
-            "Principal functional group"
+            "deepen",
+            "fade",
+            "stay the same",
+            "turn blue"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The equilibrium shifts left."
         },
         {
-          "id": "c11-w25-q18",
-          "question": "Alphabetical order for substituents ignores:",
+          "question": "Removing water as it forms in an esterification reaction:",
           "options": [
-            "None",
-            "All letters",
-            "First letter",
-            "Multiplying prefixes (di, tri)"
+            "increases the yield of ester",
+            "decreases the yield of ester",
+            "has no effect on the yield",
+            "stops the reaction completely"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The equilibrium shifts towards products."
         },
         {
-          "id": "c11-w25-q19",
-          "question": "IUPAC name of CH₃CH(CH₃)CH₂CH₃:",
+          "question": "Calcium carbonate decomposes completely in an open lime kiln because:",
           "options": [
-            "Pentane",
-            "3-Methylbutane",
-            "2-Methylbutane",
-            "Isopentane"
+            "the kiln is kept at a very low temperature throughout",
+            "a catalyst is mixed in with the limestone",
+            "lime reacts back quickly with the CO₂ formed",
+            "carbon dioxide escapes, so equilibrium is never reached"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The system is open."
         },
         {
-          "id": "c11-w25-q20",
-          "question": "IUPAC name of CH₃CH(Cl)CH₃:",
+          "question": "Changes in pressure have very little effect on equilibria involving only:",
           "options": [
-            "1-Chloropropane",
-            "2-Chloropropane",
-            "Propylchloride",
-            "Chloropropane"
+            "gases",
+            "ions in solution",
+            "solids and liquids",
+            "radicals"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "They are almost incompressible."
         },
         {
-          "id": "c11-w25-q21",
-          "question": "Name for −CHO group when naming acid/ester:",
+          "question": "Decreasing the volume of a gaseous equilibrium mixture has the same effect as:",
           "options": [
-            "'Oxo' prefix / aldehyde suffix",
-            "Ketone",
-            "Amine",
-            "Nitrile"
+            "increasing the pressure",
+            "decreasing the pressure",
+            "adding a catalyst",
+            "lowering the temperature"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The gas molecules are crowded together."
         },
         {
-          "id": "c11-w25-q22",
-          "question": "IUPAC name of HCOOH:",
+          "question": "At high altitude, the equilibrium Hb + O₂ ⇌ HbO₂ in blood shifts:",
           "options": [
-            "Propanoic acid",
-            "Ethanoic acid",
-            "Methanoic acid (formic)",
-            "Formal"
+            "to the right, delivering more oxygen",
+            "to the left, delivering less oxygen",
+            "nowhere, as air pressure is irrelevant",
+            "to the right, as air is colder"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The partial pressure of oxygen is lower."
         },
         {
-          "id": "c11-w25-q23",
-          "question": "CH₂=CHCl is called:",
+          "question": "[Co(H₂O)₆]²⁺ (pink) + 4Cl⁻ ⇌ [CoCl₄]²⁻ (blue) is endothermic in the forward direction. Heating the solution makes it:",
           "options": [
-            "Chloroethene (vinyl chloride)",
-            "Ethyl chloride",
-            "Chloromethane",
-            "Vinyl chloride only"
+            "more pink",
+            "colourless",
+            "red-brown",
+            "more blue"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Heat shifts the equilibrium to the right."
         },
         {
-          "id": "c11-w25-q24",
-          "question": "IUPAC name of benzene derivative C₆H₅CH₃:",
+          "question": "In the Contact process, 2SO₂ + O₂ ⇌ 2SO₃, adding extra oxygen:",
           "options": [
-            "Benzene",
-            "Methylbenzene (toluene)",
-            "Phenol",
-            "Xylene"
+            "decreases the conversion of SO₂",
+            "has no effect on conversion",
+            "increases the conversion of SO₂",
+            "changes the value of K"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The equilibrium shifts right."
         },
         {
-          "id": "c11-w25-q25",
-          "question": "Priority of functional groups (decreasing):",
+          "question": "A change in concentration alters the equilibrium position but leaves K unchanged because:",
           "options": [
-            "−OH highest",
-            "Opposite",
-            "Random",
-            "−COOH > −CHO > −CO− > −OH > −NH₂"
+            "the system adjusts until Q equals K again",
+            "K always depends on concentration",
+            "concentration changes the temperature",
+            "catalysts are always present"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "K is fixed at a given temperature."
         }
       ]
     },
     {
       "week": 26,
-      "topic": "Organic Chemistry – Isomerism (Structural: Chain, Position, Functional Group)",
+      "topic": "Equilibrium – Acids, Bases, the Ionic Product of Water and pH",
       "questions": [
         {
-          "id": "c11-w26-q1",
-          "question": "Isomers are compounds with:",
+          "question": "An Arrhenius acid is a substance that, in water:",
           "options": [
-            "Same molecular formula, different structure",
-            "Different formulas",
-            "Same structure",
-            "Different masses"
+            "produces hydroxide ions",
+            "produces hydrogen ions (H₃O⁺)",
+            "accepts a pair of electrons",
+            "accepts a proton from water"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "An Arrhenius base produces OH⁻ ions."
         },
         {
-          "id": "c11-w26-q2",
-          "question": "Structural isomers differ in:",
+          "question": "A Brønsted–Lowry acid is a:",
           "options": [
-            "Spatial arrangement only",
-            "Connectivity of atoms",
-            "Molecular formula",
-            "Mass"
+            "proton acceptor",
+            "electron-pair donor",
+            "hydroxide donor",
+            "proton donor"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A Brønsted–Lowry base is a proton acceptor."
         },
         {
-          "id": "c11-w26-q3",
-          "question": "Chain isomers differ in:",
+          "question": "A Lewis acid is an:",
           "options": [
-            "Functional group type",
-            "Position of functional group",
-            "Chain skeleton",
-            "Geometry"
+            "electron-pair donor",
+            "electron-pair acceptor",
+            "proton donor only",
+            "hydroxide donor"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This definition does not need protons at all."
         },
         {
-          "id": "c11-w26-q4",
-          "question": "Example of chain isomers:",
+          "question": "Which is a Lewis acid?",
           "options": [
-            "cis/trans but-2-ene",
-            "Butan-1-ol and butan-2-ol",
-            "Ethanol and dimethyl ether",
-            "n-butane and iso-butane"
+            "BF₃",
+            "NH₃",
+            "H₂O",
+            "OH⁻"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Boron has an empty orbital to accept a pair."
         },
         {
-          "id": "c11-w26-q5",
-          "question": "Position isomers differ in:",
+          "question": "Which is a Lewis base?",
           "options": [
-            "Position of functional group",
-            "Chain",
-            "Functional group",
-            "Geometry"
+            "BF₃",
+            "AlCl₃",
+            "NH₃",
+            "H⁺"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Nitrogen has a lone pair to donate."
         },
         {
-          "id": "c11-w26-q6",
-          "question": "Example of position isomers:",
+          "question": "The conjugate base of H₂SO₄ is:",
           "options": [
-            "Ethanol, DME",
-            "n-butane, iso-butane",
-            "Butan-1-ol and butan-2-ol",
-            "cis-2-butene"
+            "HSO₄⁻",
+            "SO₄²⁻",
+            "H₃SO₄⁺",
+            "H₂O"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Remove one proton."
         },
         {
-          "id": "c11-w26-q7",
-          "question": "Functional group isomers differ in:",
+          "question": "The conjugate acid of NH₃ is:",
           "options": [
-            "Stereo",
-            "Chain",
-            "Position",
-            "Functional group"
+            "NH₂⁻",
+            "N³⁻",
+            "H₂O",
+            "NH₄⁺"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Add one proton."
         },
         {
-          "id": "c11-w26-q8",
-          "question": "Example of functional group isomers:",
+          "question": "Water can act as both an acid and a base, so it is described as:",
           "options": [
-            "n-butane, iso-butane",
-            "Ethanol and dimethyl ether",
-            "cis-2-butene",
-            "Butan-1-ol, butan-2-ol"
+            "neutral and unreactive",
+            "amphoteric (amphiprotic)",
+            "a Lewis acid only",
+            "a strong electrolyte"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It can donate or accept a proton."
         },
         {
-          "id": "c11-w26-q9",
-          "question": "Metamers differ in:",
+          "question": "In HCl + H₂O → H₃O⁺ + Cl⁻, water acts as:",
           "options": [
-            "Alkyl groups on same functional group",
-            "Chain",
-            "Position",
-            "Geometry"
+            "an acid",
+            "a catalyst",
+            "a base",
+            "a spectator"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It accepts a proton."
         },
         {
-          "id": "c11-w26-q10",
-          "question": "Example of metamers:",
+          "question": "In NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water acts as:",
           "options": [
-            "Butan-1-ol and 2-ol",
-            "Ethanol and DME",
-            "n-butane, iso-butane",
-            "Methoxypropane and ethoxyethane"
+            "a base",
+            "an acid",
+            "a catalyst",
+            "a salt"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It donates a proton."
         },
         {
-          "id": "c11-w26-q11",
-          "question": "Tautomers are:",
+          "question": "The conjugate base of a strong acid is:",
           "options": [
-            "Dynamic isomers (keto-enol)",
-            "Chain isomers",
-            "Geometrical isomers",
-            "Optical isomers"
+            "very weak",
+            "very strong",
+            "equally strong",
+            "not a base at all"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Cl⁻ is a very weak base."
         },
         {
-          "id": "c11-w26-q12",
-          "question": "Keto-enol tautomerism example:",
+          "question": "In water, a free H⁺ ion exists mainly as the:",
           "options": [
-            "Cis-trans",
-            "CH₃COCH₃ ⇌ CH₂=C(OH)CH₃",
-            "Geometrical",
-            "Chain"
+            "hydride ion, H⁻",
+            "hydroxide ion, OH⁻",
+            "hydrogen molecule, H₂",
+            "hydronium ion, H₃O⁺"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The proton bonds to a water molecule."
         },
         {
-          "id": "c11-w26-q13",
-          "question": "Stereoisomers have:",
+          "question": "At 298 K, the ionic product of water, Kw, is:",
           "options": [
-            "Different formula",
-            "Different connectivity",
-            "Same connectivity, different spatial arrangement",
-            "Same everything"
+            "1.0 × 10⁻⁷",
+            "1.0 × 10⁷",
+            "1.0 × 10⁻¹⁴",
+            "1.0 × 10¹⁴"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Kw = [H⁺][OH⁻]."
         },
         {
-          "id": "c11-w26-q14",
-          "question": "Geometrical (cis-trans) isomerism arises in:",
+          "question": "pH is defined as:",
           "options": [
-            "Noble gases",
-            "All alkanes",
-            "All alcohols",
-            "Alkenes with restricted rotation"
+            "−log[H⁺]",
+            "log[H⁺]",
+            "−log[OH⁻]",
+            "[H⁺] × [OH⁻]"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "[H⁺] is in mol/L."
         },
         {
-          "id": "c11-w26-q15",
-          "question": "cis-2-butene has CH₃ groups on:",
+          "question": "The pH of a 0.01 M solution of HCl is:",
           "options": [
-            "Opposite sides",
-            "Same side of C=C",
-            "Triple bond",
-            "Random"
+            "1",
+            "2",
+            "12",
+            "0.01"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "[H⁺] = 10⁻² M."
         },
         {
-          "id": "c11-w26-q16",
-          "question": "trans-2-butene has CH₃ groups on:",
+          "question": "The pH of a 0.001 M solution of NaOH at 298 K is:",
           "options": [
-            "Opposite sides of C=C",
-            "Same side",
-            "Tetrahedral",
-            "Random"
+            "3",
+            "10",
+            "14",
+            "11"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "pOH = 3, so pH = 14 − 3."
         },
         {
-          "id": "c11-w26-q17",
-          "question": "Requirement for geometrical isomerism:",
+          "question": "At 298 K, pH + pOH equals:",
           "options": [
-            "Single bond only",
-            "Same groups",
-            "Each carbon of C=C must have 2 different groups",
-            "No requirement"
+            "7",
+            "1",
+            "14",
+            "0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This follows from Kw = 10⁻¹⁴."
         },
         {
-          "id": "c11-w26-q18",
-          "question": "Which has no geometrical isomers: 2-methylbut-2-ene, but-2-ene:",
+          "question": "A solution with pH 5 has a hydrogen ion concentration of:",
           "options": [
-            "Neither",
-            "But-2-ene",
-            "Both have",
-            "2-methylbut-2-ene (C has 2 CH₃)"
+            "1 × 10⁻⁵ M",
+            "5 M",
+            "1 × 10⁵ M",
+            "5 × 10⁻¹ M"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "[H⁺] = 10⁻ᵖᴴ."
         },
         {
-          "id": "c11-w26-q19",
-          "question": "Optical isomers rotate:",
+          "question": "A solution at pH 3 has a hydrogen ion concentration that is how many times that at pH 5?",
           "options": [
-            "Unpolarized light",
-            "Plane of polarized light",
-            "Frequency",
-            "Wavelength"
+            "2",
+            "100",
+            "10",
+            "1,000"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Each pH unit is a factor of 10."
         },
         {
-          "id": "c11-w26-q20",
-          "question": "Dextrorotatory rotates plane:",
+          "question": "When water is heated, Kw:",
           "options": [
-            "Clockwise (+)",
-            "Anticlockwise",
-            "No rotation",
-            "Random"
+            "decreases",
+            "stays the same",
+            "becomes zero",
+            "increases"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The ionisation of water is endothermic."
         },
         {
-          "id": "c11-w26-q21",
-          "question": "Chiral center is a carbon bonded to:",
+          "question": "At 323 K, pure water has a pH below 7. It is:",
           "options": [
-            "3 different",
-            "4 same",
-            "4 different groups",
-            "2 different"
+            "still neutral",
+            "acidic",
+            "basic",
+            "no longer water"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "[H⁺] still equals [OH⁻]."
         },
         {
-          "id": "c11-w26-q22",
-          "question": "Enantiomers are:",
+          "question": "Hydrochloric acid is called a strong acid because it:",
           "options": [
-            "Geometric",
-            "Identical",
-            "Diastereomers",
-            "Non-superimposable mirror images"
+            "is always very concentrated",
+            "is very corrosive to the skin",
+            "ionises almost completely in water",
+            "has a very high pH value"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Strength is about ionisation, not concentration."
         },
         {
-          "id": "c11-w26-q23",
-          "question": "Racemic mixture contains:",
+          "question": "The pH of human blood is about:",
           "options": [
-            "Only (−)",
-            "Only (+)",
-            "50% (+) and 50% (−) enantiomers",
-            "Diastereomers"
+            "1.2",
+            "5.5",
+            "7.4",
+            "10.0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is kept within narrow limits."
         },
         {
-          "id": "c11-w26-q24",
-          "question": "Racemic mixture is:",
+          "question": "The pH of gastric juice in the stomach is about:",
           "options": [
-            "Optically active (+)",
-            "Optically inactive",
-            "Optically active (−)",
-            "Both active"
+            "1 to 2",
+            "7 to 8",
+            "4 to 5",
+            "12 to 13"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It contains hydrochloric acid."
         },
         {
-          "id": "c11-w26-q25",
-          "question": "Meso compound has:",
+          "question": "Aluminium chloride, AlCl₃, acts as a Lewis acid because aluminium:",
           "options": [
-            "Chiral centers but internal plane of symmetry (optically inactive)",
-            "No chiral centers",
-            "Active",
-            "Enantiomer only"
+            "can donate its lone pairs to others",
+            "releases protons in every solvent",
+            "releases hydroxide ions in water",
+            "can accept a lone pair into an empty orbital"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It has only six electrons in its outer shell."
         }
       ]
     },
     {
       "week": 27,
-      "topic": "Organic Chemistry – Electronic Effects (Inductive, Resonance, Hyperconjugation)",
+      "topic": "Equilibrium – Weak Acids and Bases, Ionisation Constants and Salt Hydrolysis",
       "questions": [
         {
-          "id": 1,
-          "question": "What is the inductive effect?",
+          "question": "For a weak acid HA, the ionisation constant Ka is:",
           "options": [
-            "Resonance effect",
-            "Delocalisation of π-electrons",
-            "Overlap of σ-bond with π-bond",
-            "Permanent polarisation of σ-bond due to EN difference"
+            "[HA] / [H⁺][A⁻]",
+            "[H⁺][A⁻] / [HA]",
+            "[H⁺] + [A⁻]",
+            "[H⁺][HA] / [A⁻]"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It measures the extent of ionisation."
         },
         {
-          "id": 2,
-          "question": "Which group shows +I effect (electron donating)?",
+          "question": "A larger value of Ka means the acid is:",
           "options": [
-            "−Cl",
-            "−NO₂",
-            "−COOH",
-            "−CH₃"
+            "weaker",
+            "more concentrated",
+            "stronger",
+            "more dilute"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It ionises to a greater extent."
         },
         {
-          "id": 3,
-          "question": "Which group shows −I effect (electron withdrawing)?",
+          "question": "pKa is defined as:",
           "options": [
-            "−C₂H₅",
-            "−CH₃",
-            "−NO₂",
-            "−C(CH₃)₃"
+            "log Ka",
+            "−log Ka",
+            "1/Ka",
+            "Ka × Kw"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A smaller pKa means a stronger acid."
         },
         {
-          "id": 4,
-          "question": "Order of +I effect:",
+          "question": "For a weak acid of concentration c, the degree of ionisation α is approximately:",
           "options": [
-            "−CH₃ > −C₂H₅ > −C(CH₃)₃",
-            "−C(CH₃)₃ > −CH(CH₃)₂ > −C₂H₅ > −CH₃",
-            "−NO₂ > −CN > −COOH",
-            "−Cl > −Br > −I"
+            "√(Ka / c)",
+            "Ka × c",
+            "c / Ka",
+            "√(c × Ka)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This holds when α is small."
         },
         {
-          "id": 5,
-          "question": "Order of −I effect (strongest first):",
+          "question": "A 0.1 M weak acid has Ka = 1 × 10⁻⁵. Its [H⁺] is about:",
           "options": [
-            "−NO₂ > −CN > −SO₃H > −COOH > −F",
-            "−CH₃ > −NH₂ > −OH",
-            "−F > −CH₃ > −H",
-            "−I > −Br > −Cl > −F"
+            "1 × 10⁻⁵ M",
+            "1 × 10⁻⁶ M",
+            "1 × 10⁻¹ M",
+            "1 × 10⁻³ M"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "[H⁺] ≈ √(Ka × c) = √10⁻⁶."
         },
         {
-          "id": 6,
-          "question": "Inductive effect decreases with:",
+          "question": "The pH of that 0.1 M weak acid (Ka = 1 × 10⁻⁵) is about:",
           "options": [
-            "Molecular weight",
-            "Increasing temperature",
-            "Increasing pressure",
-            "Distance (becomes negligible after 3rd C)"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": 7,
-          "question": "Resonance effect involves delocalisation of:",
-          "options": [
-            "σ-electrons only",
-            "π-electrons or lone pairs",
-            "Nuclei",
-            "Inner shell electrons"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": 8,
-          "question": "+R (+M) groups are:",
-          "options": [
-            "Electron donating via resonance (−OH, −NH₂, −OR, −X)",
-            "Electron withdrawing",
-            "Non-polar",
-            "Acidic"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": 9,
-          "question": "−R (−M) groups are:",
-          "options": [
-            "Alkyl groups",
-            "Electron donating",
-            "Electron withdrawing via resonance (−NO₂, −CN, −COOH, −CHO)",
-            "Halogens"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": 10,
-          "question": "Which shows both +I and +M effect?",
-          "options": [
-            "−COOH",
-            "−NO₂",
-            "−CN",
-            "−OR"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": 11,
-          "question": "Hyperconjugation is also called:",
-          "options": [
-            "Baker-Nathan effect / no-bond resonance",
-            "Resonance effect",
-            "Inductive effect",
-            "Electromeric effect"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": 12,
-          "question": "Hyperconjugation involves:",
-          "options": [
-            "Only π-bonds",
-            "σ-C-H bond overlap with adjacent π-bond or p-orbital",
-            "Only σ-bonds",
-            "Lone pairs"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": 13,
-          "question": "Stability of alkenes by hyperconjugation (α-H):",
-          "options": [
-            "Not related",
-            "Less α-H → more stable",
-            "More α-H → more stable",
-            "Depends on chain length"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": 14,
-          "question": "Number of α-H in 2-methylbut-2-ene ((CH₃)₂C=CHCH₃):",
-          "options": [
-            "12",
-            "6",
+            "1",
+            "5",
             "3",
-            "9"
+            "6"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "−log(10⁻³)."
         },
         {
-          "id": 15,
-          "question": "Stability order of carbocations:",
+          "question": "The degree of ionisation of that acid (0.1 M, Ka = 1 × 10⁻⁵) is about:",
           "options": [
-            "1° > 2° > 3°",
-            "CH₃⁺ > 1° > 2° > 3°",
-            "3° > 2° > 1° > CH₃⁺",
-            "All equal"
+            "1%",
+            "10%",
+            "0.1%",
+            "50%"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "√(10⁻⁵ ÷ 0.1) = 0.01."
         },
         {
-          "id": 16,
-          "question": "Tertiary carbocation is most stable due to:",
+          "question": "When a weak acid is diluted, its degree of ionisation:",
           "options": [
-            "Resonance only",
-            "Hyperconjugation and +I of alkyl groups",
-            "Low mass",
-            "High EN"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "α ≈ √(Ka/c), so lower c means larger α."
         },
         {
-          "id": 17,
-          "question": "Stability order of free radicals:",
+          "question": "For a conjugate acid–base pair, Ka and Kb are related by:",
           "options": [
-            "3° > 2° > 1° > CH₃·",
-            "CH₃· > 1° > 2° > 3°",
-            "All equal",
-            "1° > 2° > 3°"
+            "Ka + Kb = Kw",
+            "Ka ÷ Kb = Kw",
+            "Ka − Kb = Kw",
+            "Ka × Kb = Kw"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "So pKa + pKb = 14 at 298 K."
         },
         {
-          "id": 18,
-          "question": "Stability order of carbanions:",
+          "question": "Acetic acid has Ka = 1.8 × 10⁻⁵. The Kb of the acetate ion is about:",
           "options": [
-            "CH₃⁻ > 1° > 2° > 3° (opposite of carbocation)",
-            "3° > 2° > 1° > CH₃⁻",
-            "All equal",
-            "1° > 2° > 3°"
+            "1.8 × 10⁻⁵",
+            "1.8 × 10⁻⁹",
+            "5.6 × 10⁻¹⁰",
+            "5.6 × 10⁻⁵"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Kw ÷ Ka = 10⁻¹⁴ ÷ 1.8 × 10⁻⁵."
         },
         {
-          "id": 19,
-          "question": "Electromeric effect (E effect) is:",
+          "question": "A 0.01 M weak base has Kb = 1 × 10⁻⁶. The pH of its solution at 298 K is about:",
           "options": [
-            "Permanent polarisation",
-            "Temporary shift of π-e⁻ in presence of attacking reagent",
-            "Resonance",
-            "Hyperconjugation"
+            "10",
+            "4",
+            "8",
+            "12"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "[OH⁻] = √10⁻⁸ = 10⁻⁴, so pOH = 4."
         },
         {
-          "id": 20,
-          "question": "+E effect is observed when attacking reagent is:",
+          "question": "For a polyprotic acid such as H₂CO₃, the first ionisation constant is:",
           "options": [
-            "Radical",
-            "Nucleophile",
-            "Electrophile",
-            "Base"
+            "smaller than the second",
+            "larger than the second",
+            "equal to the second",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is harder to remove H⁺ from a negative ion."
         },
         {
-          "id": 21,
-          "question": "Benzyl cation stability is due to:",
+          "question": "Among the hydrogen halides, acid strength in water increases in the order:",
           "options": [
-            "H-bonding",
-            "Inductive effect only",
-            "Hyperconjugation",
-            "Resonance with benzene ring"
+            "HI < HBr < HCl < HF",
+            "HCl < HF < HI < HBr",
+            "all four are equal",
+            "HF < HCl < HBr < HI"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The H–X bond gets weaker down the group."
         },
         {
-          "id": 22,
-          "question": "Allyl cation stabilised by:",
+          "question": "Salt hydrolysis is the reaction of:",
           "options": [
-            "Lone pair",
-            "Inductive effect",
-            "H-bonding",
-            "Resonance with adjacent C=C"
+            "a salt's ions with water to change the pH",
+            "a salt with a metal to form hydrogen",
+            "a salt melting at high temperature",
+            "a salt with oxygen in air"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Ions from weak acids or bases react with water."
         },
         {
-          "id": 23,
-          "question": "Acidity of carboxylic acids increases with:",
+          "question": "A solution of sodium chloride, NaCl, is:",
           "options": [
-            "−I groups (Cl, NO₂) near COOH",
-            "+I groups (alkyl)",
-            "Increasing chain length",
-            "Presence of −NH₂"
+            "acidic",
+            "basic",
+            "neutral",
+            "strongly acidic"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It comes from a strong acid and a strong base."
         },
         {
-          "id": 24,
-          "question": "Order of acidity: HCOOH, CH₃COOH, ClCH₂COOH, CCl₃COOH:",
+          "question": "A solution of sodium acetate, CH₃COONa, is:",
           "options": [
-            "All equal",
-            "CH₃COOH > HCOOH > ClCH₂COOH > CCl₃COOH",
-            "CCl₃COOH > ClCH₂COOH > HCOOH > CH₃COOH",
-            "HCOOH > CCl₃COOH"
+            "acidic",
+            "neutral",
+            "basic",
+            "strongly acidic"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Acetate ions accept protons from water."
         },
         {
-          "id": 25,
-          "question": "Basicity order of amines in gas phase:",
+          "question": "A solution of ammonium chloride, NH₄Cl, is:",
           "options": [
-            "NH₃ > 1° > 2° > 3°",
-            "3° > 2° > 1° > NH₃ (follows +I)",
-            "All equal",
-            "2° > 3° > 1°"
+            "acidic",
+            "basic",
+            "neutral",
+            "strongly basic"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Ammonium ions donate protons to water."
+        },
+        {
+          "question": "A solution of sodium carbonate, Na₂CO₃, is:",
+          "options": [
+            "acidic",
+            "neutral",
+            "strongly acidic",
+            "basic"
+          ],
+          "answer": "D",
+          "explanation": "Carbonate ions hydrolyse to give OH⁻."
+        },
+        {
+          "question": "Ammonium acetate gives a nearly neutral solution because:",
+          "options": [
+            "it does not dissolve in water at all",
+            "Ka of acetic acid and Kb of ammonia are nearly equal",
+            "neither of its ions reacts with water",
+            "it is formed from a strong acid and base"
+          ],
+          "answer": "B",
+          "explanation": "Both ions hydrolyse to a similar extent."
+        },
+        {
+          "question": "A weak electrolyte is one that in solution:",
+          "options": [
+            "is completely ionised",
+            "does not dissolve at all",
+            "conducts better than a strong one",
+            "is only partly ionised"
+          ],
+          "answer": "D",
+          "explanation": "Acetic acid and ammonia are examples."
+        },
+        {
+          "question": "At 298 K, pKa + pKb for a conjugate acid–base pair equals:",
+          "options": [
+            "7",
+            "14",
+            "0",
+            "1"
+          ],
+          "answer": "B",
+          "explanation": "From Ka × Kb = 10⁻¹⁴."
+        },
+        {
+          "question": "Ammonia, NH₃, has Kb = 1.8 × 10⁻⁵, which shows it is:",
+          "options": [
+            "a weak base",
+            "a strong base",
+            "a strong acid",
+            "a neutral salt"
+          ],
+          "answer": "A",
+          "explanation": "It is only partly protonated in water."
+        },
+        {
+          "question": "An acid with pKa 3 compared with an acid with pKa 5 is:",
+          "options": [
+            "weaker",
+            "equally strong",
+            "stronger",
+            "not an acid"
+          ],
+          "answer": "C",
+          "explanation": "Lower pKa means larger Ka."
+        },
+        {
+          "question": "The extent to which a weak acid ionises depends on its Ka and its:",
+          "options": [
+            "concentration",
+            "colour",
+            "container",
+            "mass number"
+          ],
+          "answer": "A",
+          "explanation": "Dilution increases ionisation."
+        },
+        {
+          "question": "Salts of a strong base and a weak acid give solutions with a pH that is:",
+          "options": [
+            "below 7",
+            "exactly 7",
+            "exactly 0",
+            "above 7"
+          ],
+          "answer": "D",
+          "explanation": "The anion produces OH⁻ ions."
         }
       ]
     },
     {
       "week": 28,
-      "topic": "Organic Chemistry – Types of Reactions (Substitution, Addition, Elimination)",
+      "topic": "Equilibrium – Buffer Solutions, Solubility Product and the Common Ion Effect",
       "questions": [
         {
-          "id": 1,
-          "question": "Substitution reaction involves:",
+          "question": "A buffer solution is one that:",
           "options": [
-            "Replacement of an atom/group by another",
-            "Addition of atoms",
-            "Removal to form π-bond",
-            "Rearrangement only"
+            "changes pH sharply when any acid is added",
+            "resists pH change when a little acid or base is added",
+            "always has a pH of exactly 7 at 298 K",
+            "contains only a strong acid and water"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Blood is an important buffer system."
         },
         {
-          "id": 2,
-          "question": "SN1 reaction proceeds via:",
+          "question": "A mixture of acetic acid and sodium acetate forms:",
           "options": [
-            "Free radical",
-            "Single step",
-            "Carbanion",
-            "Carbocation intermediate, two steps"
+            "a basic buffer",
+            "a neutral salt solution",
+            "a strong acid",
+            "an acidic buffer"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A weak acid plus its salt with a strong base."
         },
         {
-          "id": 3,
-          "question": "SN2 reaction is:",
+          "question": "A mixture of ammonia solution and ammonium chloride forms:",
           "options": [
-            "One-step, bimolecular, backside attack with inversion",
-            "Two-step",
-            "Unimolecular",
-            "Free-radical"
+            "an acidic buffer",
+            "a strong base",
+            "a basic buffer",
+            "a neutral solution"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A weak base plus its salt with a strong acid."
         },
         {
-          "id": 4,
-          "question": "SN1 is favoured by:",
+          "question": "The pH of an acidic buffer is given by:",
           "options": [
-            "Non-polar solvents",
-            "1° substrates",
-            "3° substrates, polar protic solvents",
-            "Low T"
+            "pH = pKa + log([A⁻]/[HA])",
+            "pH = pKa − log([A⁻]/[HA])",
+            "pH = pKa × [A⁻]/[HA]",
+            "pH = 14 − pKa"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This is the Henderson–Hasselbalch equation."
         },
         {
-          "id": 5,
-          "question": "SN2 is favoured by:",
+          "question": "When the concentrations of a weak acid and its salt are equal, the buffer pH equals:",
           "options": [
-            "3° substrates",
-            "1° substrates, polar aprotic solvents, strong nucleophile",
-            "Carbocation stability",
-            "Heat alone"
+            "7",
+            "pKa",
+            "pKb",
+            "14 − pKa"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "log(1) = 0."
         },
         {
-          "id": 6,
-          "question": "Walden inversion is observed in:",
+          "question": "A buffer has pKa = 4.76 and [salt]/[acid] = 10. Its pH is:",
           "options": [
-            "SN2 reactions",
-            "SN1",
-            "E1",
-            "E2"
+            "3.76",
+            "4.76",
+            "14.76",
+            "5.76"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "4.76 + log 10."
         },
         {
-          "id": 7,
-          "question": "Racemisation occurs in:",
+          "question": "Human blood is kept at a pH near 7.4 mainly by the buffer system of:",
           "options": [
-            "SN2",
-            "SN1 reactions (planar carbocation attacked from both sides)",
-            "E1",
-            "E2"
+            "carbonic acid and hydrogencarbonate",
+            "sodium chloride and water",
+            "hydrochloric acid and chloride",
+            "sodium hydroxide and water"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "H₂CO₃ / HCO₃⁻."
         },
         {
-          "id": 8,
-          "question": "Addition reaction is characteristic of:",
+          "question": "A buffer is most effective at resisting pH changes when:",
           "options": [
-            "Alcohols",
-            "Alkanes",
-            "Aromatics",
-            "Unsaturated compounds (alkenes, alkynes, carbonyls)"
+            "pH is far above pKa",
+            "only the acid is present",
+            "pH is close to pKa",
+            "only the salt is present"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Both components are then present in similar amounts."
         },
         {
-          "id": 9,
-          "question": "Electrophilic addition to alkene (HBr) gives:",
+          "question": "The solubility product Ksp applies to:",
           "options": [
-            "Radical addition",
-            "Anti-Markovnikov",
-            "Markovnikov product (H to less-sub C, Br to more-sub C)",
-            "No reaction"
+            "a dilute solution of a very soluble salt",
+            "a pure liquid with no solute",
+            "a saturated solution of a sparingly soluble salt",
+            "a gas dissolved in water"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is the equilibrium constant for dissolving."
         },
         {
-          "id": 10,
-          "question": "Nucleophilic addition occurs in:",
+          "question": "For AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq), Ksp is:",
           "options": [
-            "Alkanes",
-            "Alkenes",
-            "Carbonyl compounds (aldehydes/ketones)",
-            "Aromatics"
+            "[Ag⁺][Cl⁻]",
+            "[AgCl]",
+            "[Ag⁺] + [Cl⁻]",
+            "[Ag⁺]²[Cl⁻]"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The solid is not included."
         },
         {
-          "id": 11,
-          "question": "Free radical addition occurs with:",
+          "question": "A salt AB has Ksp = 1.0 × 10⁻¹⁰. Its molar solubility s is:",
           "options": [
-            "All acids",
-            "HCl + peroxide",
-            "HI + peroxide",
-            "HBr + peroxide (anti-Markovnikov, Kharasch effect)"
+            "1.0 × 10⁻¹⁰ M",
+            "1.0 × 10⁻²⁰ M",
+            "1.0 × 10⁻⁵ M²",
+            "1.0 × 10⁻⁵ M"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Ksp = s², so s = √Ksp."
         },
         {
-          "id": 12,
-          "question": "Elimination E1 involves:",
+          "question": "For CaF₂ with molar solubility s, Ksp equals:",
           "options": [
-            "Carbocation, two steps",
-            "Single step concerted",
-            "Carbanion",
-            "Radical"
+            "s²",
+            "4s³",
+            "2s²",
+            "s³"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "[Ca²⁺] = s and [F⁻] = 2s."
         },
         {
-          "id": 13,
-          "question": "Elimination E2 is:",
+          "question": "A precipitate forms when the ionic product of a salt:",
           "options": [
-            "Two-step",
-            "One-step, bimolecular, anti-periplanar",
-            "Carbanion mechanism",
-            "Radical mechanism"
+            "is less than its Ksp",
+            "equals zero",
+            "is negative",
+            "exceeds its Ksp"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The solution is then supersaturated."
         },
         {
-          "id": 14,
-          "question": "Saytzeff rule states:",
+          "question": "Adding sodium chloride to a saturated solution of silver chloride:",
           "options": [
-            "Less substituted alkene is major",
-            "More substituted alkene is major product",
-            "Equal amounts",
-            "Only cis"
+            "increases the solubility of AgCl",
+            "decreases the solubility of AgCl",
+            "has no effect on AgCl",
+            "dissolves all the AgCl"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is the common ion effect."
         },
         {
-          "id": 15,
-          "question": "Hofmann rule gives:",
+          "question": "The common ion effect is the:",
           "options": [
-            "Less substituted alkene (with bulky base)",
-            "More substituted",
-            "Equal amounts",
-            "Only trans"
+            "suppression of ionisation by adding an ion already present",
+            "increase in ionisation caused by heating the solution",
+            "effect of adding a catalyst on the equilibrium",
+            "loss of ions from the solution into the air"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The equilibrium shifts to remove the added ion."
         },
         {
-          "id": 16,
-          "question": "Electrophiles are:",
+          "question": "Adding sodium acetate to a solution of acetic acid:",
           "options": [
-            "Neutral",
-            "Electron-rich",
-            "Electron-deficient species (Lewis acids)",
-            "Radicals"
+            "increases the ionisation of acetic acid",
+            "has no effect on acetic acid",
+            "suppresses the ionisation of acetic acid",
+            "turns acetic acid into a strong acid"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Extra acetate ions shift the equilibrium left."
         },
         {
-          "id": 17,
-          "question": "Nucleophiles are:",
+          "question": "Passing HCl gas into a saturated solution of impure sodium chloride causes:",
           "options": [
-            "Radicals",
-            "Electron-deficient",
-            "Neutral",
-            "Electron-rich species (Lewis bases)"
+            "pure sodium chloride to crystallise out",
+            "the sodium chloride to dissolve further",
+            "chlorine gas to bubble off",
+            "the solution to become basic"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The added Cl⁻ is a common ion."
         },
         {
-          "id": 18,
-          "question": "Example of electrophile:",
+          "question": "Barium sulfate can be swallowed safely for X-ray imaging because:",
           "options": [
-            "OH⁻, NH₃",
-            "NO₂⁺, H⁺, Cl⁺",
-            "H₂O",
-            "RO⁻"
+            "it is highly soluble in hydrochloric acid in the stomach",
+            "barium ions are harmless in any amount at all",
+            "it is quickly broken down by enzymes in the gut",
+            "its very low Ksp means very few Ba²⁺ ions dissolve"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its Ksp is about 1.1 × 10⁻¹⁰."
         },
         {
-          "id": 19,
-          "question": "Example of nucleophile:",
+          "question": "The units of Ksp for AgCl are:",
           "options": [
-            "AlCl₃",
-            "H⁺, NO₂⁺",
-            "OH⁻, CN⁻, NH₃, H₂O",
-            "Br⁺"
+            "mol L⁻¹",
+            "mol² L⁻²",
+            "mol³ L⁻³",
+            "no units"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Two concentration terms are multiplied."
         },
         {
-          "id": 20,
-          "question": "Rearrangement reactions typically form:",
+          "question": "Solubilities of salts can be compared directly from their Ksp values only if the salts:",
           "options": [
-            "More stable carbocation",
-            "Less stable carbocation",
-            "Same",
-            "No effect"
+            "have the same colour",
+            "contain the same metal",
+            "have the same formula type",
+            "have the same molar mass"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "For example, AgCl and AgBr are both of type AB."
         },
         {
-          "id": 21,
-          "question": "1,2-hydride shift occurs in:",
+          "question": "Adding a few drops of strong acid to an acetic acid–acetate buffer causes little pH change because:",
           "options": [
-            "Radical",
-            "SN2",
-            "E2",
-            "SN1/E1 reactions to give more stable carbocation"
+            "acetic acid reacts with the added H⁺",
+            "acetate ions react with the added H⁺",
+            "water absorbs all the added acid",
+            "the acid evaporates at once"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It forms more acetic acid."
         },
         {
-          "id": 22,
-          "question": "Homolytic bond cleavage gives:",
+          "question": "Adding a few drops of strong base to an acetic acid–acetate buffer causes little pH change because:",
           "options": [
-            "One radical and one ion",
-            "Two ions",
-            "Two free radicals",
-            "Nothing"
+            "acetic acid reacts with the added OH⁻",
+            "acetate ions react with the added OH⁻",
+            "the base is a weak electrolyte",
+            "sodium ions remove the OH⁻"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It forms more acetate and water."
         },
         {
-          "id": 23,
-          "question": "Heterolytic bond cleavage gives:",
+          "question": "For a sparingly soluble salt A₂B with molar solubility s, Ksp is:",
           "options": [
-            "Two radicals",
-            "Cation and anion",
-            "Two cations",
-            "Two anions"
+            "s²",
+            "2s³",
+            "s³",
+            "4s³"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "[A⁺] = 2s and [B²⁻] = s."
         },
         {
-          "id": 24,
-          "question": "Condensation reaction releases:",
+          "question": "A basic buffer of equal concentrations of NH₃ and NH₄Cl (pKb = 4.75) has a pH at 298 K of about:",
           "options": [
-            "Small molecule (H₂O, HCl, NH₃)",
-            "Hydrogen gas only",
-            "CO₂ only",
-            "Nothing"
+            "4.75",
+            "7.00",
+            "9.25",
+            "11.25"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "pOH = pKb = 4.75, so pH = 14 − 4.75."
         },
         {
-          "id": 25,
-          "question": "Aldol condensation forms:",
+          "question": "Increasing the temperature usually changes Ksp because:",
           "options": [
-            "Alcohol only",
-            "Ester",
-            "Ether",
-            "β-hydroxy aldehyde/ketone (later α,β-unsaturated)"
+            "Ksp is an equilibrium constant",
+            "Ksp depends on the container",
+            "ions disappear when heated",
+            "solids evaporate when warmed"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Like all K values, it depends on temperature."
         }
       ]
     },
