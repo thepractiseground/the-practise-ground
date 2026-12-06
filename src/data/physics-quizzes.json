@@ -16864,1075 +16864,1125 @@
     },
     {
       "week": 9,
-      "topic": "Current Electricity - Kirchhoff's Laws, Wheatstone Bridge",
+      "topic": "Current Electricity – Kirchhoff's Rules and the Wheatstone Bridge",
       "questions": [
         {
-          "id": "p12-w9-q1",
-          "question": "Kirchhoff's junction rule (current law) states:",
+          "question": "Kirchhoff's junction rule is based on conservation of:",
           "options": [
-            "Current is zero",
-            "Sum of voltages = 0",
-            "Sum of currents in = sum of currents out",
-            "Voltage is zero"
+            "energy",
+            "momentum",
+            "mass",
+            "charge"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Charge cannot build up at a junction in a steady state."
         },
         {
-          "id": "p12-w9-q2",
-          "question": "Junction rule is based on:",
+          "question": "Kirchhoff's loop rule is based on conservation of:",
           "options": [
-            "Ohm's law",
-            "Conservation of energy",
-            "Conservation of charge",
-            "Gauss's law"
+            "charge",
+            "energy",
+            "momentum",
+            "mass"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Going round a closed loop brings a charge back to the same potential."
         },
         {
-          "id": "p12-w9-q3",
-          "question": "Kirchhoff's loop rule (voltage law):",
+          "question": "The junction rule states that the sum of currents entering a junction equals:",
           "options": [
-            "Power conservation",
-            "Sum of currents = 0",
-            "Nothing",
-            "Sum of EMFs and potential drops around loop = 0"
+            "twice the currents leaving",
+            "the product of currents leaving",
+            "the sum of currents leaving it",
+            "the total emf in the loop"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Σ I_in = Σ I_out."
         },
         {
-          "id": "p12-w9-q4",
-          "question": "Loop rule is based on:",
+          "question": "At a junction, 3 A and 2 A flow in, and one wire carries 4 A out. The fourth wire carries:",
           "options": [
-            "Conservation of charge",
-            "Conservation of energy",
-            "Momentum",
-            "Force"
+            "1 A in",
+            "1 A out",
+            "9 A out",
+            "5 A out"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "5 A in must equal 4 A + 1 A out."
         },
         {
-          "id": "p12-w9-q5",
-          "question": "For Wheatstone bridge balance: P/Q = :",
+          "question": "Currents of 5 A and 2 A enter a junction and 4 A leaves along a third wire. The fourth wire carries:",
           "options": [
-            "R/S",
-            "S/R",
-            "P·Q",
-            "R+S"
+            "3 A out",
+            "3 A in",
+            "11 A out",
+            "1 A in"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "7 A in = 4 A + 3 A out."
         },
         {
-          "id": "p12-w9-q6",
-          "question": "At bridge balance, galvanometer current = :",
+          "question": "The junction rule holds because, in a steady state, charge does not:",
           "options": [
-            "Zero",
-            "Maximum",
-            "I/2",
-            "Infinite"
+            "flow through a junction",
+            "exist inside metal wires",
+            "move in steady current",
+            "accumulate at a junction"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "What flows in must flow out."
         },
         {
-          "id": "p12-w9-q7",
-          "question": "Wheatstone bridge is used to measure:",
+          "question": "Around any closed loop, the algebraic sum of the changes in potential is:",
           "options": [
-            "Current",
-            "Voltage",
-            "Unknown resistance accurately",
-            "EMF only"
+            "at its maximum",
+            "equal to one emf",
+            "zero",
+            "infinite"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is Kirchhoff's loop rule."
         },
         {
-          "id": "p12-w9-q8",
-          "question": "Meter bridge is based on:",
+          "question": "Going through a resistor R in the direction of the current I, the potential:",
           "options": [
-            "Potentiometer",
-            "Wheatstone bridge principle",
-            "Ohm's law only",
-            "Kirchhoff current law"
+            "falls by IR",
+            "rises by IR",
+            "does not change",
+            "falls by I/R"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Current flows from higher to lower potential in a resistor."
         },
         {
-          "id": "p12-w9-q9",
-          "question": "In a meter bridge, balance condition: l₁/l₂ = :",
+          "question": "Going through an ideal cell of emf ε from its − terminal to its + terminal, the potential:",
           "options": [
-            "R-S",
-            "R·S",
-            "R+S",
-            "R/S (known/unknown)"
+            "falls by ε",
+            "rises by ε",
+            "does not change",
+            "doubles"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The reverse direction gives a fall of ε."
         },
         {
-          "id": "p12-w9-q10",
-          "question": "Potentiometer is used to measure:",
+          "question": "For a loop containing a cell of emf ε, internal resistance r and a resistor R, the loop rule gives:",
           "options": [
-            "EMF of a cell accurately (without drawing current)",
-            "Resistance only",
-            "Capacitance",
-            "Frequency"
+            "ε = IR − Ir",
+            "ε = I/(R + r)",
+            "ε = IRr",
+            "ε = I(R + r)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The emf equals the total potential drop."
         },
         {
-          "id": "p12-w9-q11",
-          "question": "At null point on potentiometer, current from cell is:",
+          "question": "A 12 V cell of negligible internal resistance drives current through 2 Ω and 4 Ω in series. The current is:",
           "options": [
-            "Maximum",
-            "Zero",
-            "Half",
-            "Reversed"
+            "3 A",
+            "6 A",
+            "2 A",
+            "0.5 A"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "12 = I(2 + 4)."
         },
         {
-          "id": "p12-w9-q12",
-          "question": "Potential gradient of potentiometer wire:",
+          "question": "Cells of 6 V and 2 V are connected so their emfs oppose, in a loop of total resistance 4 Ω. The current is:",
           "options": [
-            "Resistance per length",
-            "Voltage only",
-            "Current per length",
-            "Potential difference per unit length"
+            "1 A",
+            "2 A",
+            "0.5 A",
+            "8 A"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Net emf = 6 − 2 = 4 V; I = 4 ÷ 4."
         },
         {
-          "id": "p12-w9-q13",
-          "question": "Potentiometer vs voltmeter:",
+          "question": "If a current found using Kirchhoff's rules comes out negative, it means:",
           "options": [
-            "Same",
-            "Voltmeter is more accurate",
-            "Potentiometer is more accurate (no current drawn at balance)",
-            "Potentiometer draws more"
+            "a mistake in the loop rule",
+            "its direction was assumed wrongly",
+            "the cell is short-circuited",
+            "the resistor is non-ohmic"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The size is correct; it simply flows the other way."
         },
         {
-          "id": "p12-w9-q14",
-          "question": "In a Wheatstone bridge with P=3, Q=6, R=9, balanced S = :",
+          "question": "Kirchhoff's loop rule can be applied to:",
           "options": [
-            "27",
-            "4.5",
-            "2",
-            "18"
+            "only simple loops",
+            "only loops with one cell",
+            "only loops without cells",
+            "any closed loop"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It works for every closed path in a circuit."
         },
         {
-          "id": "p12-w9-q15",
-          "question": "Heat generated in resistor (Joule's law): H = :",
+          "question": "In a single loop with no junctions, which quantity is the same in every resistor?",
           "options": [
-            "I/R²t",
-            "I²Rt",
-            "V/R",
-            "IR"
+            "the current",
+            "the voltage",
+            "the power",
+            "the resistance"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "With no junctions, there is only one path for the charge."
         },
         {
-          "id": "p12-w9-q16",
-          "question": "Electric energy (kWh): 1 unit = :",
+          "question": "Resistors of 3 Ω and 6 Ω are each connected directly across a 6 V cell. The cell supplies a total current of:",
           "options": [
-            "3.6 × 10⁶ J",
-            "10⁶ J",
-            "1000 J",
-            "36 kJ"
+            "1 A",
+            "2 A",
+            "3 A",
+            "9 A"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The currents are 2 A and 1 A; the junction rule gives 3 A."
         },
         {
-          "id": "p12-w9-q17",
-          "question": "Two resistors 6 Ω and 12 Ω in parallel:",
+          "question": "A Wheatstone bridge with resistors P, Q, R and S is balanced when:",
           "options": [
-            "2 Ω",
-            "18 Ω",
-            "4 Ω",
-            "72 Ω"
+            "PQ = RS",
+            "P + Q = R + S",
+            "P/Q = R/S",
+            "P/Q = S/R"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is equivalent to PS = QR."
         },
         {
-          "id": "p12-w9-q18",
-          "question": "EMF of cell with terminal V = 1.4 V, current 0.2 A, r = 0.5 Ω: EMF = :",
+          "question": "When a Wheatstone bridge is balanced, the current through the galvanometer is:",
           "options": [
-            "1.4 V",
-            "1.5 V",
-            "1.3 V",
-            "1.6 V"
+            "zero",
+            "at its maximum",
+            "equal to the cell current",
+            "half the cell current"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The two ends of the galvanometer are at the same potential."
         },
         {
-          "id": "p12-w9-q19",
-          "question": "Galvanometer can be converted to ammeter by:",
+          "question": "In a balanced Wheatstone bridge, the potentials at the two ends of the galvanometer are:",
           "options": [
-            "Connecting low-resistance shunt in parallel",
-            "High-resistance in series",
-            "Capacitor",
-            "Diode"
+            "opposite in sign",
+            "both zero",
+            "in the ratio P/Q",
+            "equal"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "That is why no current flows through it."
         },
         {
-          "id": "p12-w9-q20",
-          "question": "Galvanometer converted to voltmeter by:",
+          "question": "A Wheatstone bridge balances with P = 10 Ω, Q = 20 Ω and R = 15 Ω. The resistance S is:",
           "options": [
-            "Inductor",
-            "Low resistance in parallel",
-            "Capacitor",
-            "Connecting high resistance in series"
+            "7.5 Ω",
+            "30 Ω",
+            "15 Ω",
+            "45 Ω"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "S = RQ/P = 15 × 20 ÷ 10."
         },
         {
-          "id": "p12-w9-q21",
-          "question": "Ideal ammeter has:",
+          "question": "A bridge balances with P = 100 Ω, Q = 10 Ω and S = 5 Ω. The unknown R is:",
           "options": [
-            "High resistance",
-            "Infinite resistance",
-            "Zero resistance",
-            "1 Ω"
+            "0.5 Ω",
+            "500 Ω",
+            "5 Ω",
+            "50 Ω"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "R = PS/Q = 100 × 5 ÷ 10."
         },
         {
-          "id": "p12-w9-q22",
-          "question": "Ideal voltmeter has:",
+          "question": "In a bridge, P = 2 Ω, Q = 3 Ω, R = 4 Ω and S = 6 Ω. The galvanometer shows:",
           "options": [
-            "1 Ω",
-            "Zero resistance",
-            "Low resistance",
-            "Infinite resistance"
+            "full deflection",
+            "no deflection",
+            "deflection to the left",
+            "deflection to the right"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "2/3 = 4/6, so the bridge is balanced."
         },
         {
-          "id": "p12-w9-q23",
-          "question": "A 100 W bulb at 220 V running for 5 h uses energy:",
+          "question": "The Wheatstone bridge is mainly used to:",
           "options": [
-            "100 J",
-            "0.5 kWh",
-            "1000 J",
-            "5 kWh"
+            "find an unknown resistance",
+            "measure a cell's emf",
+            "store electric charge",
+            "step up a voltage"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It compares the unknown with known resistances."
         },
         {
-          "id": "p12-w9-q24",
-          "question": "Internal resistance of typical AA battery ≈ :",
+          "question": "The balance condition of a Wheatstone bridge does NOT depend on:",
           "options": [
-            "1000 Ω",
-            "100 Ω",
-            "Less than 1 Ω",
-            "Zero"
+            "the four resistances",
+            "the ratio P/Q",
+            "the emf of the cell",
+            "the value of S"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Only the ratios of the resistances matter."
         },
         {
-          "id": "p12-w9-q25",
-          "question": "Grouping cells of EMF ε and internal r: n cells in series give terminal V (no load):",
+          "question": "In a balanced bridge where P, Q, R and S are each 10 Ω, the resistance between the cell's connection points is:",
           "options": [
-            "nε",
-            "ε/n",
-            "ε",
-            "ε²"
+            "10 Ω",
+            "40 Ω",
+            "20 Ω",
+            "5 Ω"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "No current flows in the galvanometer, so two 20 Ω paths are in parallel."
         }
       ]
     },
     {
       "week": 10,
-      "topic": "Current Electricity - Meter Bridge, Potentiometer",
+      "topic": "Moving Charges and Magnetism – Magnetic Force, Lorentz Force and Motion in a Magnetic Field",
       "questions": [
         {
-          "id": "p12-w10-q1",
-          "question": "Meter bridge is used to find:",
+          "question": "Who first showed that an electric current deflects a nearby compass needle?",
           "options": [
-            "Unknown resistance",
-            "Current",
-            "Voltage",
-            "EMF"
+            "Hans Christian Oersted",
+            "Michael Faraday",
+            "André-Marie Ampère",
+            "Jean-Baptiste Biot"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "He observed it in 1820, linking electricity and magnetism."
         },
         {
-          "id": "p12-w10-q2",
-          "question": "The balancing length in meter bridge is determined by:",
+          "question": "The magnetic force on a charge q moving with velocity v in a field B is:",
           "options": [
-            "Galvanometer showing null deflection",
-            "Max deflection",
-            "Half deflection",
-            "Any deflection"
+            "q(v · B)",
+            "q(v × B)",
+            "qvB²",
+            "qB/v"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is perpendicular to both v and B."
         },
         {
-          "id": "p12-w10-q3",
-          "question": "Meter bridge wire is typically made of:",
+          "question": "The Lorentz force on a charge in both an electric field E and a magnetic field B is:",
           "options": [
-            "Silver",
-            "Manganin or constantan (uniform resistivity)",
-            "Iron",
-            "Gold"
+            "q[E − v × B]",
+            "qE × (v × B)",
+            "q(E · B)",
+            "q[E + v × B]"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It combines the electric and magnetic forces."
         },
         {
-          "id": "p12-w10-q4",
-          "question": "If balancing length is 60 cm with known R=20 Ω in left, unknown S = :",
+          "question": "The magnetic force on a stationary charge is:",
           "options": [
-            "120 Ω",
-            "60 Ω",
-            "13.3 Ω (using R/S = l₁/(100 − l₁))",
-            "100 Ω"
+            "qB",
+            "at its maximum",
+            "zero",
+            "qvB"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Only moving charges feel a magnetic force."
         },
         {
-          "id": "p12-w10-q5",
-          "question": "In meter bridge, why is galvanometer placed between C and D (jockey):",
+          "question": "The magnetic force on a moving charge is zero when its velocity is:",
           "options": [
-            "To cancel EMF",
-            "To measure current",
-            "To measure voltage",
-            "To detect null deflection across the bridge"
+            "parallel to B",
+            "perpendicular to B",
+            "at 45° to B",
+            "very large"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "F = qvB sin θ, and sin 0° = 0."
         },
         {
-          "id": "p12-w10-q6",
-          "question": "Potentiometer wire is selected to have:",
+          "question": "The SI unit of magnetic field is the:",
           "options": [
-            "Varying thickness",
-            "Uniform cross-section and constant resistance per unit length",
-            "High resistance spots",
-            "No resistance"
+            "weber (Wb)",
+            "tesla (T)",
+            "henry (H)",
+            "gauss (G)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The gauss is a smaller, non-SI unit."
         },
         {
-          "id": "p12-w10-q7",
-          "question": "Potentiometer can compare:",
+          "question": "One tesla is equal to:",
           "options": [
-            "EMFs of two cells",
-            "Only one EMF",
-            "Currents only",
-            "Resistances only"
+            "1 N C⁻¹ s⁻¹",
+            "1 C m s⁻¹ N⁻¹",
+            "1 N A m s⁻¹",
+            "1 N s C⁻¹ m⁻¹"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "From F = qvB; it can also be written as 1 N A⁻¹ m⁻¹."
         },
         {
-          "id": "p12-w10-q8",
-          "question": "Sensitivity of potentiometer increases with:",
+          "question": "One gauss is equal to:",
           "options": [
-            "High current",
-            "Shorter wire",
-            "High gradient",
-            "Longer wire (smaller gradient)"
+            "10⁻⁴ T",
+            "10⁴ T",
+            "10⁻² T",
+            "1 T"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The Earth's field is about 0.4 gauss, or 4 × 10⁻⁵ T."
         },
         {
-          "id": "p12-w10-q9",
-          "question": "If potentiometer wire resistance is made smaller, gradient:",
+          "question": "A magnetic force does no work on a moving charge because it is always:",
           "options": [
-            "Unchanged",
-            "Increases",
-            "Decreases",
-            "Zero"
+            "parallel to the velocity",
+            "extremely small",
+            "perpendicular to the velocity",
+            "independent of charge"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It changes the direction of motion but not the speed."
         },
         {
-          "id": "p12-w10-q10",
-          "question": "Internal resistance of cell found by potentiometer using:",
+          "question": "A charged particle moving perpendicular to a uniform magnetic field follows:",
           "options": [
-            "Direct measurement",
-            "Comparison with and without external load",
-            "Only one reading",
-            "Ohm's law on load"
+            "a straight line",
+            "a parabola",
+            "a circle",
+            "a helix"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The magnetic force provides the centripetal force."
         },
         {
-          "id": "p12-w10-q11",
-          "question": "In potentiometer, driver cell must have:",
+          "question": "The radius of the circle for a charge q of mass m moving at v perpendicular to B is:",
           "options": [
-            "No EMF",
-            "EMF smaller",
-            "EMF equal",
-            "EMF greater than cell being measured"
+            "r = mv/(qB)",
+            "r = qB/(mv)",
+            "r = mvqB",
+            "r = m/(qvB)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "From qvB = mv²/r."
         },
         {
-          "id": "p12-w10-q12",
-          "question": "Length l₁ balances EMF ε₁, l₂ balances ε₂. Ratio ε₁/ε₂ = :",
+          "question": "The angular frequency of a charge moving in a circle in a uniform field B is:",
           "options": [
-            "l₁·l₂",
-            "l₂/l₁",
-            "l₁/l₂",
-            "l₁ - l₂"
+            "ω = m/(qB)",
+            "ω = qBm",
+            "ω = qv/m",
+            "ω = qB/m"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "ω = v/r = qB/m."
         },
         {
-          "id": "p12-w10-q13",
-          "question": "For internal resistance, balance length with open circuit l₁ and with resistance R l₂:",
+          "question": "The time period of circular motion of a charge in a uniform magnetic field does NOT depend on its:",
           "options": [
-            "r = R(l₁ - l₂)/l₂",
-            "r = R·l₂",
-            "r = l₁ - R",
-            "r = R/l₁"
+            "mass",
+            "speed",
+            "charge",
+            "field strength"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "T = 2πm/(qB); faster particles move in bigger circles."
         },
         {
-          "id": "p12-w10-q14",
-          "question": "Precautions in potentiometer experiment include:",
+          "question": "A charge entering a uniform magnetic field at an angle between 0° and 90° moves in:",
           "options": [
-            "Clean connections, avoid parallax, same polarity",
-            "Loose connections",
-            "Random polarity",
-            "Variable length"
+            "a circle",
+            "a straight line",
+            "a parabola",
+            "a helix"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The parallel component of velocity is unchanged while the perpendicular part goes round."
         },
         {
-          "id": "p12-w10-q15",
-          "question": "Why is potentiometer called an ideal voltmeter?",
+          "question": "An electron moving at 3 × 10⁷ m s⁻¹ perpendicular to a field of 6 × 10⁻⁴ T moves in a circle of radius about:",
           "options": [
-            "It uses battery",
-            "It has low resistance",
-            "It measures only current",
-            "It draws no current at balance"
+            "2.8 cm",
+            "28 cm",
+            "2.8 m",
+            "28 m"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "r = (9 × 10⁻³¹ × 3 × 10⁷) ÷ (1.6 × 10⁻¹⁹ × 6 × 10⁻⁴) ≈ 0.28 m."
         },
         {
-          "id": "p12-w10-q16",
-          "question": "In meter bridge, end corrections are needed because:",
+          "question": "The frequency of revolution of that electron is about:",
           "options": [
-            "Wire is not uniform",
-            "Small extra resistances at ends affect accuracy",
-            "Galvanometer drift",
-            "Battery variation"
+            "17 MHz",
+            "1.7 MHz",
+            "170 MHz",
+            "17 kHz"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "ν = qB/(2πm) ≈ 1.7 × 10⁷ Hz."
         },
         {
-          "id": "p12-w10-q17",
-          "question": "Slide wire resistance per unit length is called:",
+          "question": "A proton and an electron enter the same uniform field at the same speed, perpendicular to B. The proton's path has a radius that is:",
           "options": [
-            "Current density",
-            "Resistivity",
-            "Resistance per cm / potential gradient",
-            "Magnetic field"
+            "smaller",
+            "the same",
+            "larger",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "r = mv/(qB) and the proton is much more massive."
         },
         {
-          "id": "p12-w10-q18",
-          "question": "In meter bridge with wire of 100 cm and balance at 40 cm, R=4 Ω, S = :",
+          "question": "If the speed of a charge in a uniform magnetic field is doubled, the radius of its circular path:",
           "options": [
-            "10 Ω",
-            "6 Ω",
-            "2 Ω",
-            "40 Ω"
+            "doubles",
+            "halves",
+            "stays the same",
+            "quadruples"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "r ∝ v."
         },
         {
-          "id": "p12-w10-q19",
-          "question": "If jockey presses the wire firmly:",
+          "question": "If the magnetic field is doubled, the period of circular motion of a charge:",
           "options": [
-            "No effect",
-            "Better reading",
-            "Damage and uneven resistance",
-            "Shorter wire"
+            "doubles",
+            "stays the same",
+            "quadruples",
+            "halves"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "T = 2πm/(qB)."
         },
         {
-          "id": "p12-w10-q20",
-          "question": "Meter bridge is less accurate when unknown resistance is:",
+          "question": "A positive charge moves east in a magnetic field that points north. The force on it is:",
           "options": [
-            "Negative",
-            "Moderate",
-            "Equal to known",
-            "Very small or very large (balance near ends)"
+            "vertically downward",
+            "vertically upward",
+            "towards the west",
+            "towards the south"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "east × north = up, using F = q(v × B)."
         },
         {
-          "id": "p12-w10-q21",
-          "question": "A galvanometer can be used as a null detector in:",
+          "question": "An electron moves east in a magnetic field that points north. The force on it is:",
           "options": [
-            "Both potentiometer and Wheatstone bridge",
-            "Only ammeter",
-            "Only voltmeter",
-            "Rheostat"
+            "vertically upward",
+            "towards the west",
+            "vertically downward",
+            "towards the south"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The negative charge reverses the direction of q(v × B)."
         },
         {
-          "id": "p12-w10-q22",
-          "question": "The standard cell used in potentiometer is:",
+          "question": "The force on a straight conductor of length l carrying current I in a uniform field B is:",
           "options": [
-            "Weston cadmium cell (constant EMF)",
-            "Leclanche cell",
-            "Daniell cell",
-            "Lithium ion"
+            "I(l · B)",
+            "I(l × B)",
+            "IlB²",
+            "B/(Il)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its magnitude is IlB sin θ."
         },
         {
-          "id": "p12-w10-q23",
-          "question": "EMF of Weston cadmium cell ≈ :",
+          "question": "A 2 m wire carrying 3 A lies perpendicular to a 0.5 T field. The force on it is:",
           "options": [
-            "1.5 V",
-            "1.0186 V",
-            "2 V",
-            "9 V"
+            "3 N",
+            "12 N",
+            "0.75 N",
+            "1.5 N"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "F = IlB = 3 × 2 × 0.5."
         },
         {
-          "id": "p12-w10-q24",
-          "question": "Specific resistance (resistivity) of meter bridge wire is best:",
+          "question": "If that wire is turned to lie parallel to the field, the force on it becomes:",
           "options": [
-            "Zero",
-            "Low and variable",
-            "High and constant with T",
-            "Infinite"
+            "3 N",
+            "1.5 N",
+            "6 N",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "sin 0° = 0."
         },
         {
-          "id": "p12-w10-q25",
-          "question": "The meter bridge uses which resistance combination principle?",
+          "question": "A straight 1.5 m wire of mass 200 g carrying 2 A is held up in mid-air by a horizontal magnetic field. The field is about:",
           "options": [
-            "Kirchhoff junction",
-            "Series only",
-            "Parallel only",
-            "Wheatstone balance with two ratios of lengths"
+            "0.065 T",
+            "6.5 T",
+            "0.65 T",
+            "0.15 T"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "IlB = mg, so B = (0.2 × 9.8) ÷ (2 × 1.5)."
         }
       ]
     },
     {
       "week": 11,
-      "topic": "Moving Charges and Magnetism - Biot-Savart Law",
+      "topic": "Moving Charges and Magnetism – Biot–Savart Law, Circular Loop, Ampère's Law and the Solenoid",
       "questions": [
         {
-          "question": "The Biot–Savart law gives the magnetic field produced by:",
+          "question": "By the Biot–Savart law, the field dB of a current element I dl is proportional to:",
           "options": [
-            "A small current element",
-            "A point charge at rest",
-            "A permanent magnet only",
-            "A uniform electric field"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "According to the Biot–Savart law, the magnitude dB is proportional to:",
-          "options": [
+            "I dl sin θ / r²",
             "I dl / r",
-            "I r² / dl",
-            "I dl cos θ / r³",
-            "I dl sin θ / r²"
+            "I dl cos θ / r²",
+            "I² dl / r³"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "dB = (μ₀/4π) I dl sin θ / r²."
         },
         {
-          "question": "The value of μ₀ (permeability of free space) is:",
+          "question": "The permeability of free space μ₀ is:",
           "options": [
             "4π × 10⁷ T m A⁻¹",
-            "9 × 10⁹ N m² C⁻²",
-            "8.85 × 10⁻¹² C² N⁻¹ m⁻²",
-            "4π × 10⁻⁷ T m A⁻¹"
+            "8.85 × 10⁻¹² T m A⁻¹",
+            "4π × 10⁻⁷ T m A⁻¹",
+            "9 × 10⁹ T m A⁻¹"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It appears in all formulae for magnetic fields of currents."
         },
         {
-          "question": "The SI unit of magnetic field B is:",
+          "question": "The unit of μ₀ can also be written as:",
           "options": [
-            "Weber (Wb)",
-            "Henry (H)",
-            "Tesla (T)",
-            "Ampere-metre (A m)"
+            "N A²",
+            "C² N⁻¹ m⁻²",
+            "N A⁻²",
+            "N m² C⁻²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "T m A⁻¹ = N A⁻²."
         },
         {
-          "question": "1 tesla is equal to:",
+          "question": "The field due to a current element is zero at points that lie:",
           "options": [
-            "1 N A m",
-            "1 N A⁻¹ m⁻¹",
-            "1 J A⁻¹",
-            "1 V m⁻¹"
+            "along the line of the element",
+            "perpendicular to the element",
+            "at a large distance away",
+            "very close to the element"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "θ = 0° there, so sin θ = 0."
         },
         {
-          "question": "1 tesla equals how many gauss?",
+          "question": "Unlike the electric field of a point charge, the magnetic field of a current element is:",
           "options": [
-            "10⁴ G",
-            "10² G",
-            "10⁻⁴ G",
-            "10⁶ G"
+            "along the line joining them",
+            "parallel to the element dl",
+            "always radially outward",
+            "perpendicular to dl and r"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "dB is along dl × r."
         },
         {
-          "question": "The field due to a current element is zero at points lying:",
-          "options": [
-            "Perpendicular to the element",
-            "At unit distance from it",
-            "Everywhere around it",
-            "Along the line of the element (θ = 0°)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the Biot–Savart law, the direction of dB is along:",
-          "options": [
-            "dl × r",
-            "r · dl",
-            "The direction of r",
-            "The direction of dl"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The magnetic field at the centre of a circular loop of radius R carrying current I is:",
+          "question": "The field at the centre of a circular loop of radius R carrying current I is:",
           "options": [
             "μ₀I/2πR",
-            "μ₀I/4πR",
             "μ₀I/2R",
+            "μ₀I/4πR",
             "μ₀IR/2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "For N turns it is μ₀NI/2R."
         },
         {
-          "question": "The field at the centre of a circular coil of N turns, radius R and current I is:",
+          "question": "A coil of 100 turns and radius 10 cm carries 1 A. The field at its centre is:",
           "options": [
-            "μ₀I/2NR",
-            "μ₀NI/2πR",
-            "μ₀NI/2R",
-            "μ₀N²I/2R"
+            "6.28 × 10⁻² T",
+            "3.14 × 10⁻⁴ T",
+            "1.26 × 10⁻⁴ T",
+            "6.28 × 10⁻⁴ T"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "B = 4π × 10⁻⁷ × 100 × 1 ÷ 0.2."
         },
         {
-          "question": "The magnetic field at distance r from a long straight wire carrying current I is:",
+          "question": "The direction of the field at the centre of a current loop can be found with:",
           "options": [
-            "μ₀I/2πr",
+            "Fleming's left-hand rule",
+            "the right-hand thumb rule",
+            "Lenz's law",
+            "Kirchhoff's loop rule"
+          ],
+          "answer": "B",
+          "explanation": "Curl the fingers along the current; the thumb gives the field."
+        },
+        {
+          "question": "On the axis of a circular loop, at distance x from its centre, the field is:",
+          "options": [
+            "μ₀IR²/[2(x² + R²)^(3/2)]",
+            "μ₀IR²/[2(x² + R²)]",
+            "μ₀IR/[2(x² + R²)^(1/2)]",
+            "μ₀Ix²/[2(x² + R²)^(3/2)]"
+          ],
+          "answer": "A",
+          "explanation": "At x = 0 this gives μ₀I/2R."
+        },
+        {
+          "question": "Far along the axis of a current loop (x ≫ R), the field falls off as:",
+          "options": [
+            "1/x²",
+            "1/x",
+            "1/x³",
+            "1/x⁴"
+          ],
+          "answer": "C",
+          "explanation": "This is the field of a magnetic dipole."
+        },
+        {
+          "question": "Ampère's circuital law states that:",
+          "options": [
+            "∮B·dl = μ₀I",
+            "∮B·dl = I/μ₀",
+            "∮E·dl = μ₀I",
+            "∮B·dA = μ₀I"
+          ],
+          "answer": "A",
+          "explanation": "I is the net current passing through the closed loop."
+        },
+        {
+          "question": "The current I in Ampère's circuital law is:",
+          "options": [
+            "the current outside the loop",
+            "the charge on the loop",
+            "the emf around the loop",
+            "the net current through the loop"
+          ],
+          "answer": "D",
+          "explanation": "Currents outside the loop do not contribute."
+        },
+        {
+          "question": "The closed path used to apply Ampère's law is called an:",
+          "options": [
+            "Gaussian surface",
+            "Amperian loop",
+            "equipotential loop",
+            "current element"
+          ],
+          "answer": "B",
+          "explanation": "It is chosen to match the symmetry of the current."
+        },
+        {
+          "question": "Ampère's law is most useful for finding fields when:",
+          "options": [
+            "no current flows at all",
+            "the field varies wildly",
+            "the current has symmetry",
+            "all charges are at rest"
+          ],
+          "answer": "C",
+          "explanation": "Symmetry makes B constant along parts of the loop."
+        },
+        {
+          "question": "The field of a long straight wire carrying current I, at distance r, is:",
+          "options": [
             "μ₀I/2r",
+            "μ₀I/2πr",
             "μ₀I/4πr²",
             "μ₀Ir/2π"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It follows from Ampère's law with a circular loop."
         },
         {
-          "question": "A long straight wire carries 10 A. The magnetic field 0.1 m from it is:",
+          "question": "The magnetic field lines around a long straight current are:",
+          "options": [
+            "concentric circles",
+            "radial lines",
+            "parallel lines",
+            "ellipses"
+          ],
+          "answer": "A",
+          "explanation": "They lie in planes perpendicular to the wire."
+        },
+        {
+          "question": "The field 5 cm from a long straight wire carrying 10 A is:",
           "options": [
             "2 × 10⁻⁵ T",
-            "2 × 10⁻⁷ T",
-            "2 × 10⁻⁴ T",
-            "6.28 × 10⁻⁵ T"
+            "4 × 10⁻³ T",
+            "1.3 × 10⁻⁴ T",
+            "4 × 10⁻⁵ T"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "B = 2 × 10⁻⁷ × 10 ÷ 0.05."
         },
         {
-          "question": "If the distance from a long straight current-carrying wire is doubled, the magnetic field becomes:",
+          "question": "The magnetic field of a long straight current varies with distance r as:",
           "options": [
-            "Double",
-            "Half",
-            "One-fourth",
-            "Unchanged"
+            "1/r²",
+            "1/r³",
+            "1/r",
+            "r"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "B = μ₀I/2πr."
         },
         {
-          "question": "A circular loop of radius 0.1 m carries 1 A. The magnetic field at its centre is:",
+          "question": "The field inside a long solenoid is:",
           "options": [
-            "2 × 10⁻⁶ T",
-            "2π × 10⁻⁶ T",
-            "4π × 10⁻⁶ T",
-            "π × 10⁻⁶ T"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The direction of the magnetic field around a straight current-carrying wire is given by:",
-          "options": [
-            "Right-hand thumb rule",
-            "Fleming's left-hand rule",
-            "Lenz's law",
-            "Coulomb's law"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Magnetic field lines around a long straight current-carrying wire are:",
-          "options": [
-            "Straight lines parallel to the wire",
-            "Radial lines from the wire",
-            "Ellipses along the wire",
-            "Concentric circles around the wire"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The field on the axis of a circular loop (radius R) at distance x from its centre is:",
-          "options": [
-            "μ₀I / [2(R² + x²)]",
-            "μ₀IR² / [2(R² + x²)^(3/2)]",
-            "μ₀IR / 2x²",
-            "μ₀Ix / 2R²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Far from a current loop (x ≫ R), the field on its axis varies as:",
-          "options": [
-            "1/x",
-            "1/x²",
-            "1/x³",
-            "x"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The magnetic field at the centre of a semicircular wire of radius R carrying current I is:",
-          "options": [
-            "μ₀I/4R",
+            "μ₀nI",
             "μ₀I/2R",
-            "μ₀I/πR",
-            "μ₀I/8R"
+            "μ₀nI/2",
+            "μ₀I/n"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is found using a rectangular Amperian loop."
         },
         {
-          "question": "The Biot–Savart law in magnetism is analogous to which law in electrostatics?",
+          "question": "In B = μ₀nI for a solenoid, n is the:",
           "options": [
-            "Ohm's law",
-            "Faraday's law",
-            "Coulomb's law",
-            "Lenz's law"
+            "total number of turns in all",
+            "number of turns per unit length",
+            "radius of each turn of the coil",
+            "current carried by each turn"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "n = N/L."
         },
         {
-          "question": "A small current-carrying loop behaves like a:",
+          "question": "A solenoid 0.5 m long has 500 turns and carries 5 A. The field inside it is about:",
           "options": [
-            "Electric dipole",
-            "Magnetic dipole",
-            "Magnetic monopole",
-            "Capacitor"
+            "3.14 × 10⁻³ T",
+            "6.28 × 10⁻⁶ T",
+            "1.26 × 10⁻² T",
+            "6.28 × 10⁻³ T"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "n = 1,000 m⁻¹; B = 4π × 10⁻⁷ × 1,000 × 5."
         },
         {
-          "question": "The magnetic moment of a coil of N turns, area A and current I is:",
+          "question": "Well inside a long solenoid, away from its ends, the field is:",
+          "options": [
+            "zero",
+            "radial",
+            "uniform",
+            "circular"
+          ],
+          "answer": "C",
+          "explanation": "The field lines are straight and parallel to the axis."
+        },
+        {
+          "question": "Just outside a long solenoid, away from its ends, the field is:",
+          "options": [
+            "nearly zero",
+            "μ₀nI",
+            "μ₀nI/2",
+            "very large"
+          ],
+          "answer": "A",
+          "explanation": "The fields of the turns cancel outside."
+        },
+        {
+          "question": "If the current in a solenoid is doubled, the field inside it:",
+          "options": [
+            "halves",
+            "doubles",
+            "quadruples",
+            "is unchanged"
+          ],
+          "answer": "B",
+          "explanation": "B ∝ I."
+        },
+        {
+          "question": "The magnetic field pattern of a current-carrying solenoid resembles that of a:",
+          "options": [
+            "straight wire",
+            "point charge",
+            "single charged ring",
+            "bar magnet"
+          ],
+          "answer": "D",
+          "explanation": "One end behaves as a north pole and the other as a south pole."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "topic": "Moving Charges and Magnetism – Force Between Currents, Torque on a Loop and the Galvanometer",
+      "questions": [
+        {
+          "question": "Two long parallel wires carrying currents in the same direction:",
+          "options": [
+            "repel",
+            "attract",
+            "do not interact",
+            "twist"
+          ],
+          "answer": "B",
+          "explanation": "Each wire is in the field of the other."
+        },
+        {
+          "question": "Two long parallel wires carrying currents in opposite directions:",
+          "options": [
+            "repel",
+            "attract",
+            "do not interact",
+            "cancel"
+          ],
+          "answer": "A",
+          "explanation": "Unlike charges, opposite currents repel."
+        },
+        {
+          "question": "The force per unit length between two long parallel currents I₁ and I₂ a distance d apart is:",
+          "options": [
+            "μ₀I₁I₂/2d",
+            "μ₀I₁I₂/4πd²",
+            "μ₀I₁I₂/2πd",
+            "μ₀I₁I₂d/2π"
+          ],
+          "answer": "C",
+          "explanation": "It follows from B = μ₀I/2πd and F = IlB."
+        },
+        {
+          "question": "Two long wires 1 m apart in vacuum each carry 1 A. The force on each metre of wire is:",
+          "options": [
+            "2 × 10⁻⁷ N m⁻¹",
+            "1 × 10⁻⁷ N m⁻¹",
+            "4π × 10⁻⁷ N m⁻¹",
+            "2 × 10⁻⁵ N m⁻¹"
+          ],
+          "answer": "A",
+          "explanation": "This was the old definition of the ampere; since 2019 the ampere is defined by fixing e."
+        },
+        {
+          "question": "Two long wires 10 cm apart carry 5 A and 10 A. The force per metre between them is:",
+          "options": [
+            "1 × 10⁻⁵ N m⁻¹",
+            "5 × 10⁻⁵ N m⁻¹",
+            "1 × 10⁻³ N m⁻¹",
+            "1 × 10⁻⁴ N m⁻¹"
+          ],
+          "answer": "D",
+          "explanation": "F/l = 2 × 10⁻⁷ × 5 × 10 ÷ 0.1."
+        },
+        {
+          "question": "The net force on a closed current loop in a uniform magnetic field is:",
+          "options": [
+            "NIAB",
+            "zero",
+            "IlB",
+            "infinite"
+          ],
+          "answer": "B",
+          "explanation": "Forces on opposite sides cancel, but there can be a torque."
+        },
+        {
+          "question": "The torque on a current loop of magnetic moment m in a uniform field B is:",
+          "options": [
+            "τ = m · B",
+            "τ = mB²",
+            "τ = m × B",
+            "τ = B/m"
+          ],
+          "answer": "C",
+          "explanation": "Its magnitude is mB sin θ."
+        },
+        {
+          "question": "The magnetic moment of a coil of N turns, area A, carrying current I is:",
           "options": [
             "NI/A",
             "NIA",
             "IA/N",
             "NIA²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Its direction is given by the right-hand rule."
         },
         {
-          "question": "Looking at a loop in which current flows anticlockwise, the face you see behaves as a:",
+          "question": "The SI unit of magnetic moment is:",
           "options": [
-            "South pole",
-            "Neutral face with no pole",
-            "North pole and south pole at once",
-            "North pole"
+            "A m²",
+            "A m⁻²",
+            "T m²",
+            "N A⁻¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Current × area."
         },
         {
-          "question": "In the Biot–Savart law, dB depends on the distance r from the current element as:",
+          "question": "The direction of the magnetic moment of a current loop is given by:",
           "options": [
-            "1/r",
-            "1/r³",
-            "1/r²",
-            "It is independent of r"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A coil of 100 turns and radius 10 cm carries 1 A. The magnetic field at its centre is:",
-          "options": [
-            "6.28 × 10⁻⁶ T",
-            "3.14 × 10⁻⁴ T",
-            "2 × 10⁻⁴ T",
-            "6.28 × 10⁻⁴ T"
-          ],
-          "answer": "D"
-        }
-      ]
-    },
-    {
-      "week": 12,
-      "topic": "Moving Charges and Magnetism - Ampere's Law, Solenoid",
-      "questions": [
-        {
-          "question": "Ampère's circuital law states that ∮B·dl equals:",
-          "options": [
-            "ε₀ I(enclosed)",
-            "μ₀ / I(enclosed)",
-            "I(enclosed) / μ₀",
-            "μ₀ I(enclosed)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Ampère's circuital law is most useful for finding B when the current distribution has:",
-          "options": [
-            "High symmetry",
-            "No symmetry",
-            "Zero current",
-            "Only moving point charges"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The magnetic field inside a long solenoid is:",
-          "options": [
-            "μ₀I/2R",
-            "μ₀nI/2",
-            "μ₀I/2πr",
-            "μ₀nI"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the formula B = μ₀nI for a solenoid, n stands for:",
-          "options": [
-            "Total number of turns",
-            "Number of turns per unit length",
-            "Radius of the solenoid",
-            "Refractive index of the core"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The magnetic field outside an ideal long solenoid is:",
-          "options": [
-            "Nearly zero",
-            "μ₀nI",
-            "Twice the field inside",
-            "Infinite"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The field at the end of a long solenoid, compared with that at its centre, is:",
-          "options": [
-            "The same",
-            "Double",
-            "Half",
-            "Zero"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A solenoid 0.5 m long has 500 turns and carries 2 A. The field inside it is about:",
-          "options": [
-            "1.26 × 10⁻³ T",
-            "2.51 × 10⁻³ T",
-            "5.03 × 10⁻³ T",
-            "2.51 × 10⁻⁵ T"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The magnetic field inside the core of a toroid with N turns and mean radius r is:",
-          "options": [
-            "μ₀NI/2πr",
-            "μ₀NI/2r",
-            "μ₀NI",
-            "Zero"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The magnetic field in the open space enclosed by a toroid (not inside its windings) is:",
-          "options": [
-            "Zero",
-            "μ₀nI",
-            "μ₀NI/2πr",
-            "Infinite"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Magnetic field lines inside a long solenoid are:",
-          "options": [
-            "Concentric circles",
-            "Radial lines",
-            "Straight and parallel to the axis",
-            "Randomly directed"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A current-carrying solenoid behaves like a:",
-          "options": [
-            "Capacitor",
-            "Resistor only",
-            "Bar magnet",
-            "Electric dipole"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a long straight wire of radius a carrying uniform current I, the field at distance r < a from the axis is:",
-          "options": [
-            "μ₀I / 2πr",
-            "Zero",
-            "μ₀Ir / 2πa²",
-            "μ₀I / 2a"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a long straight wire of radius a carrying current I, the field at its surface is:",
-          "options": [
-            "Zero",
-            "μ₀I / 2πa",
-            "μ₀I / a²",
-            "Infinite"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The magnetic field inside a thin-walled hollow cylindrical conductor carrying current along its length is:",
-          "options": [
-            "μ₀I/2πr",
-            "Zero",
-            "μ₀nI",
-            "Maximum at the axis"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If the number of turns per unit length of a solenoid is doubled (same current), the field inside becomes:",
-          "options": [
-            "Double",
-            "Half",
-            "Four times",
-            "Unchanged"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Inserting a soft-iron core into a current-carrying solenoid:",
-          "options": [
-            "Decreases the magnetic field",
-            "Greatly increases the magnetic field",
-            "Makes the field zero",
-            "Has no effect on the field"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Ampère's circuital law in the form ∮B·dl = μ₀I applies to:",
-          "options": [
-            "Only alternating currents",
-            "Only charges at rest",
-            "Steady currents",
-            "Only superconductors"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The line integral ∮B·dl around a closed loop that encloses no current is:",
-          "options": [
-            "μ₀I",
-            "Infinite",
-            "Different for every loop shape",
-            "Zero"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "An Amperian loop encloses two wires carrying 3 A and 5 A in opposite directions. ∮B·dl equals:",
-          "options": [
-            "2μ₀",
-            "8μ₀",
-            "15μ₀",
-            "Zero"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A toroid has 1000 turns, mean radius 0.1 m and carries 1 A. The field in its core is:",
-          "options": [
-            "2 × 10⁻⁵ T",
-            "4π × 10⁻³ T",
-            "1 × 10⁻³ T",
-            "2 × 10⁻³ T"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The magnetic field outside the windings of an ideal toroid is:",
-          "options": [
-            "μ₀NI/2πr",
-            "Zero",
-            "Maximum",
-            "Equal to the field inside"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The direction of the field inside a current-carrying solenoid is given by:",
-          "options": [
-            "Fleming's left-hand rule",
             "Lenz's law",
-            "The right-hand rule (fingers along the current, thumb gives the field)",
-            "Snell's law"
+            "Kirchhoff's rule",
+            "Coulomb's law",
+            "the right-hand rule"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Curl the fingers along the current; the thumb points along m."
         },
         {
-          "question": "A long solenoid has 2000 turns per metre. The current needed for a field of 4π × 10⁻³ T inside it is:",
+          "question": "The torque on a current loop is greatest when the plane of the loop is:",
           "options": [
-            "0.5 A",
-            "50 A",
-            "2 A",
-            "5 A"
+            "perpendicular to B",
+            "at 30° to B",
+            "parallel to B",
+            "rotating"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Then m is perpendicular to B and sin θ = 1."
         },
         {
-          "question": "Ampère's circuital law plays a role in magnetism similar to which law in electrostatics?",
+          "question": "A 100-turn coil of area 10⁻³ m² carries 2 A, with its plane parallel to a 0.5 T field. The torque is:",
           "options": [
-            "Gauss's law",
-            "Ohm's law",
-            "Kirchhoff's voltage law",
-            "Faraday's law"
+            "0.1 N m",
+            "1 N m",
+            "0.01 N m",
+            "10 N m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "τ = NIAB = 100 × 2 × 10⁻³ × 0.5."
         },
         {
-          "question": "Magnetic field lines always:",
+          "question": "A small current loop behaves like a:",
           "options": [
-            "Start at north poles and end at south poles with gaps",
-            "Are straight lines",
-            "Cross each other at poles",
-            "Form closed loops"
+            "electric dipole",
+            "magnetic dipole",
+            "point charge",
+            "single monopole"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Its field far away matches that of a small bar magnet."
+        },
+        {
+          "question": "Far along the axis of a magnetic dipole of moment m, at distance x, the field is:",
+          "options": [
+            "μ₀m/(4πx³)",
+            "μ₀m/(2πx²)",
+            "μ₀m/(4πx²)",
+            "μ₀m/(2πx³)"
+          ],
+          "answer": "D",
+          "explanation": "This matches the electric dipole formula with μ₀/4π in place of 1/4πε₀."
+        },
+        {
+          "question": "In a moving coil galvanometer, a radial magnetic field makes sure that:",
+          "options": [
+            "no torque acts on the coil",
+            "the spring is not needed",
+            "deflection is proportional to I",
+            "the current is always zero"
+          ],
+          "answer": "C",
+          "explanation": "The plane of the coil always stays parallel to B, so the torque is always NIAB."
+        },
+        {
+          "question": "In a moving coil galvanometer, the restoring torque comes from:",
+          "options": [
+            "a spring",
+            "the magnet",
+            "gravity",
+            "the current"
+          ],
+          "answer": "A",
+          "explanation": "At equilibrium kφ = NIAB."
+        },
+        {
+          "question": "The current sensitivity of a moving coil galvanometer is:",
+          "options": [
+            "φ/I = k/(NAB)",
+            "φ/I = NAB/k",
+            "φ/I = NABk",
+            "φ/I = NA/(Bk)"
+          ],
+          "answer": "B",
+          "explanation": "k is the torsional constant of the spring."
+        },
+        {
+          "question": "Doubling the number of turns of a galvanometer coil doubles current sensitivity, but voltage sensitivity:",
+          "options": [
+            "always doubles",
+            "always halves",
+            "becomes zero",
+            "may stay the same"
+          ],
+          "answer": "D",
+          "explanation": "The coil's resistance also roughly doubles."
+        },
+        {
+          "question": "To convert a galvanometer into an ammeter, we connect:",
+          "options": [
+            "a small resistance in parallel",
+            "a large resistance in series",
+            "a large resistance in parallel",
+            "a small resistance in series"
+          ],
+          "answer": "A",
+          "explanation": "Most of the current then bypasses the coil."
+        },
+        {
+          "question": "To convert a galvanometer into a voltmeter, we connect:",
+          "options": [
+            "a small resistance in parallel",
+            "a small resistance in series",
+            "a large resistance in series",
+            "a large resistance in parallel"
+          ],
+          "answer": "C",
+          "explanation": "The voltmeter then draws very little current."
+        },
+        {
+          "question": "The small resistance connected in parallel with a galvanometer is called a:",
+          "options": [
+            "rheostat",
+            "choke",
+            "shunt",
+            "fuse"
+          ],
+          "answer": "C",
+          "explanation": "It carries most of the current."
+        },
+        {
+          "question": "An ideal ammeter has a resistance of:",
+          "options": [
+            "zero",
+            "infinity",
+            "a very large value",
+            "the load's value"
+          ],
+          "answer": "A",
+          "explanation": "It should not change the current it measures."
+        },
+        {
+          "question": "An ideal voltmeter has a resistance of:",
+          "options": [
+            "zero",
+            "a very small value",
+            "the load's value",
+            "infinity"
+          ],
+          "answer": "D",
+          "explanation": "It should draw no current from the circuit."
+        },
+        {
+          "question": "A galvanometer of resistance G and full-scale current I_g becomes a voltmeter of range V with a series resistance of:",
+          "options": [
+            "V/I_g + G",
+            "V/I_g − G",
+            "I_g/V − G",
+            "G − V/I_g"
+          ],
+          "answer": "B",
+          "explanation": "Total resistance must be V/I_g."
+        },
+        {
+          "question": "A galvanometer of resistance 12 Ω gives full-scale deflection at 3 mA. The series resistance needed for an 18 V voltmeter is:",
+          "options": [
+            "6,012 Ω",
+            "6,000 Ω",
+            "5,400 Ω",
+            "5,988 Ω"
+          ],
+          "answer": "D",
+          "explanation": "R = 18 ÷ 0.003 − 12."
         }
       ]
     },
