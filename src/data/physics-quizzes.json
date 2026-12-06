@@ -14833,7 +14833,7 @@
             "are always attractive",
             "depend on the masses",
             "act only on contact",
-            "follow an inverse-square law"
+            "obey an inverse-square law"
           ],
           "answer": "D",
           "explanation": "Gravity is always attractive, but electric forces can attract or repel."
@@ -15740,1125 +15740,1125 @@
     },
     {
       "week": 5,
-      "topic": "Electrostatic Potential - Equipotential Surfaces, Capacitors",
+      "topic": "Electrostatic Potential and Capacitance – Potential Energy, Conductors and Dielectrics",
       "questions": [
         {
-          "id": "p12-w5-q1",
-          "question": "An equipotential surface is one on which:",
+          "question": "The potential energy of two point charges q₁ and q₂ separated by r is:",
           "options": [
-            "V is constant",
-            "E is constant",
-            "Both V and E constant",
-            "Neither"
+            "kq₁q₂/r",
+            "kq₁q₂/r²",
+            "kq₁/r",
+            "k(q₁ + q₂)/r"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "k = 1/(4πε₀)."
         },
         {
-          "id": "p12-w5-q2",
-          "question": "Electric field is always:",
+          "question": "Charges of +7 μC and −2 μC are 18 cm apart. The potential energy of the system is:",
           "options": [
-            "Along them",
-            "Parallel to them",
-            "Perpendicular to equipotential surfaces",
-            "Random"
+            "+0.7 J",
+            "−0.07 J",
+            "−0.7 J",
+            "−7 J"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "U = 9 × 10⁹ × (7 × 10⁻⁶)(−2 × 10⁻⁶) ÷ 0.18 = −0.7 J."
         },
         {
-          "id": "p12-w5-q3",
-          "question": "Equipotential surfaces for point charge are:",
+          "question": "How much work must be done to separate those two charges to infinity?",
           "options": [
-            "Random curves",
-            "Parallel planes",
-            "Cylinders",
-            "Concentric spheres"
+            "0.7 J",
+            "−0.7 J",
+            "zero",
+            "1.4 J"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Work done = 0 − (−0.7 J)."
         },
         {
-          "id": "p12-w5-q4",
-          "question": "Equipotential surfaces for uniform field are:",
+          "question": "The potential energy of a pair of charges is positive when:",
           "options": [
-            "Spheres",
-            "Parallel planes",
-            "Cylinders",
-            "Circles"
+            "the charges are unlike",
+            "they attract strongly",
+            "one charge is zero",
+            "the charges are alike"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "q₁q₂ > 0 for like charges, which repel."
         },
         {
-          "id": "p12-w5-q5",
-          "question": "Work done in moving a charge on equipotential surface:",
+          "question": "The potential energy of a charge q at a point where an external potential is V is:",
           "options": [
-            "Zero",
-            "Positive",
-            "Negative",
-            "Depends on path"
+            "V/q",
+            "qV",
+            "q/V",
+            "q²V"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "This is the work done in bringing q from infinity to that point."
         },
         {
-          "id": "p12-w5-q6",
-          "question": "Two equipotential surfaces cannot:",
+          "question": "For a system of three charges, the total potential energy is the sum of the energies of:",
           "options": [
-            "Close",
-            "Be parallel",
-            "Intersect each other",
-            "Be spherical"
+            "the largest pair",
+            "each charge alone",
+            "each pair",
+            "the two nearest"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "U = U₁₂ + U₁₃ + U₂₃."
         },
         {
-          "id": "p12-w5-q7",
-          "question": "Capacitor stores:",
+          "question": "The potential energy of a dipole p at angle θ to a uniform field E is:",
           "options": [
-            "Resistance",
-            "Only current",
-            "Only voltage",
-            "Charge and electrical energy"
+            "pE sin θ",
+            "−pE cos θ",
+            "−pE sin θ",
+            "pE tan θ"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "U = −p · E."
         },
         {
-          "id": "p12-w5-q8",
-          "question": "Capacitance C = :",
+          "question": "A dipole in a uniform field has its lowest potential energy when p is:",
           "options": [
-            "Q/V",
-            "V/Q",
-            "QV",
-            "Q²V"
+            "parallel to E",
+            "antiparallel to E",
+            "perpendicular to E",
+            "at 45° to E"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is its position of stable equilibrium."
         },
         {
-          "id": "p12-w5-q9",
-          "question": "SI unit of capacitance:",
+          "question": "Inside a conductor in electrostatic equilibrium, the electric field is:",
           "options": [
-            "Coulomb",
-            "Farad (F)",
-            "Volt",
-            "Ohm"
+            "at its maximum",
+            "uniform and non-zero",
+            "radially outward",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Free electrons move until the field inside vanishes."
         },
         {
-          "id": "p12-w5-q10",
-          "question": "1 Farad = :",
+          "question": "Just outside a charged conductor, the electric field is:",
           "options": [
-            "1 C/V",
-            "1 V/C",
-            "1 C·V",
-            "1 J/C"
+            "tangential to the surface",
+            "zero everywhere",
+            "normal to the surface",
+            "at 45° to the surface"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A tangential component would make charges move along the surface."
         },
         {
-          "id": "p12-w5-q11",
-          "question": "Capacitance of parallel-plate capacitor (vacuum): C = :",
+          "question": "Every point of a conductor in electrostatic equilibrium is:",
           "options": [
-            "4πε₀d",
-            "A/(ε₀d)",
-            "ε₀·d/A",
-            "ε₀A/d"
+            "at one constant potential",
+            "at zero potential always",
+            "at a rising potential",
+            "at different potentials"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "No work is done moving a charge inside or on the surface."
         },
         {
-          "id": "p12-w5-q12",
-          "question": "If plate area doubles, capacitance:",
+          "question": "The field just outside a charged conductor with surface charge density σ is:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Unchanged",
-            "Quadruples"
+            "σ/2ε₀",
+            "σ/ε₀",
+            "2σ/ε₀",
+            "σ/4πε₀"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is twice the field of an isolated plane sheet with the same σ."
         },
         {
-          "id": "p12-w5-q13",
-          "question": "If plate separation doubles (vacuum), capacitance:",
+          "question": "Inside an empty cavity in a conductor, the electric field is:",
           "options": [
-            "Unchanged",
-            "Doubles",
-            "Halves",
-            "Quadruples"
+            "equal to the outside field",
+            "doubled",
+            "σ/ε₀",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is electrostatic shielding: the cavity is shielded from outside fields."
         },
         {
-          "id": "p12-w5-q14",
-          "question": "Energy stored in capacitor: U = :",
+          "question": "During a thunderstorm, sitting inside a car is safer than standing under a tree mainly because:",
           "options": [
-            "CV",
-            "½CV²",
-            "CV²",
-            "V²/C"
+            "rubber tyres insulate it",
+            "glass windows block charge",
+            "its metal body shields the inside",
+            "the engine absorbs charge"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The metal body acts as a shield; charge stays on the outside."
         },
         {
-          "id": "p12-w5-q15",
-          "question": "Also U = :",
+          "question": "When placed in an electric field, the free electrons in a metal:",
           "options": [
-            "C/Q²",
-            "2CV",
-            "CQ²",
-            "Q²/(2C)"
+            "move until E inside is zero",
+            "stay perfectly still",
+            "leave the metal at once",
+            "move until E is maximum"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The induced charges set up a field that cancels the external field inside."
         },
         {
-          "id": "p12-w5-q16",
-          "question": "For capacitors in series: 1/C = :",
+          "question": "Dielectrics are:",
           "options": [
-            "1/C₁ + 1/C₂ + ...",
-            "C₁ + C₂",
-            "C₁C₂",
-            "C₁ - C₂"
+            "good conductors of electricity",
+            "non-conducting substances",
+            "magnetic materials",
+            "superconductors only"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "They have no (or very few) free charge carriers."
         },
         {
-          "id": "p12-w5-q17",
-          "question": "For capacitors in parallel: C = :",
+          "question": "When a dielectric is placed in an external field, it becomes:",
           "options": [
-            "C₁·C₂",
-            "1/C₁ + 1/C₂",
-            "C₁ + C₂ + ...",
-            "C₁ - C₂"
+            "magnetised",
+            "ionised",
+            "neutralised",
+            "polarised"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Its molecules develop or align dipole moments."
         },
         {
-          "id": "p12-w5-q18",
-          "question": "Series combination of 2 equal capacitors C gives:",
+          "question": "Polarisation P of a dielectric is defined as:",
           "options": [
-            "C",
-            "2C",
-            "C/2",
-            "4C"
+            "dipole moment per unit volume",
+            "charge per unit surface area",
+            "field per unit test charge",
+            "energy per unit volume"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "For a linear isotropic dielectric, P = ε₀χₑE."
         },
         {
-          "id": "p12-w5-q19",
-          "question": "Parallel combination of 2 equal capacitors C gives:",
+          "question": "In P = ε₀χₑE, the quantity χₑ is the:",
           "options": [
-            "2C",
-            "C/2",
-            "C",
-            "4C"
+            "dielectric strength",
+            "permittivity of free space",
+            "electric susceptibility",
+            "dipole moment"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It describes how easily the dielectric is polarised."
         },
         {
-          "id": "p12-w5-q20",
-          "question": "Dielectric between plates increases capacitance by factor:",
+          "question": "The dielectric constant K is related to the susceptibility χₑ by:",
           "options": [
-            "1/κ",
-            "κ (dielectric constant)",
-            "κ²",
-            "No change"
+            "K = χₑ",
+            "K = 1 − χₑ",
+            "K = 1 + χₑ",
+            "K = χₑ²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "K is also called the relative permittivity."
         },
         {
-          "id": "p12-w5-q21",
-          "question": "With dielectric K, capacitance = :",
+          "question": "The field inside a dielectric slab placed in an external field is:",
           "options": [
-            "ε₀/Ad",
-            "ε₀A/d",
-            "Aε₀/κd",
-            "κε₀A/d"
+            "reduced",
+            "increased",
+            "unchanged",
+            "reversed"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The surface charges due to polarisation produce a field opposing the external field."
         },
         {
-          "id": "p12-w5-q22",
-          "question": "Energy density in electric field: u = :",
+          "question": "In a non-polar molecule, an external electric field:",
           "options": [
-            "ε₀E",
-            "½E²",
-            "½ε₀E²",
-            "E²"
+            "removes all its charge",
+            "creates new protons",
+            "has no effect at all",
+            "induces a dipole moment"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It pulls the positive and negative charge centres apart."
         },
         {
-          "id": "p12-w5-q23",
-          "question": "Charge on each capacitor in series is:",
+          "question": "Without an external field, a dielectric made of polar molecules has net polarisation:",
           "options": [
-            "Sum of all",
-            "Different",
-            "Zero",
-            "Same"
+            "at its maximum",
+            "zero",
+            "infinite",
+            "negative"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The molecular dipoles point in random directions because of thermal motion."
         },
         {
-          "id": "p12-w5-q24",
-          "question": "Voltage across each capacitor in parallel is:",
+          "question": "The charges that appear on the surfaces of a polarised dielectric are called:",
           "options": [
-            "Different",
-            "Same",
-            "Zero",
-            "Sum of all"
+            "free charges",
+            "magnetic poles",
+            "test charges",
+            "bound charges"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "They cannot move freely through the material."
         },
         {
-          "id": "p12-w5-q25",
-          "question": "In dielectric, E inside material:",
+          "question": "An electron accelerated from rest through a potential difference of 100 V gains kinetic energy of:",
           "options": [
-            "Decreases by factor κ",
-            "Increases",
-            "Unchanged",
-            "Zero"
+            "1 eV",
+            "100 eV",
+            "100 J",
+            "1.6 eV"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Kinetic energy gained = eV = 100 eV = 1.6 × 10⁻¹⁷ J."
         }
       ]
     },
     {
       "week": 6,
-      "topic": "Capacitance - Combinations, Dielectrics, Energy Stored",
+      "topic": "Electrostatic Potential and Capacitance – Capacitors, Combinations and Energy Stored",
       "questions": [
         {
-          "id": "p12-w6-q1",
-          "question": "A dielectric is inserted to:",
+          "question": "A capacitor consists of two conductors separated by:",
           "options": [
-            "Increase capacitance",
-            "Decrease capacitance",
-            "Remove charge",
-            "Heat the capacitor"
+            "an insulator",
+            "a magnet",
+            "a resistor",
+            "a battery"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The conductors carry equal and opposite charges."
         },
         {
-          "id": "p12-w6-q2",
-          "question": "Dielectric constant of vacuum κ = :",
+          "question": "Capacitance is defined as:",
           "options": [
-            "8.85 × 10⁻¹²",
-            "0",
-            "1",
-            "9 × 10⁹"
+            "V/Q",
+            "QV",
+            "Q²/V",
+            "Q/V"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "C = Q/V, the charge stored per volt."
         },
         {
-          "id": "p12-w6-q3",
-          "question": "Dielectric constant of water ≈ :",
+          "question": "The SI unit of capacitance is the:",
           "options": [
-            "1",
-            "80",
-            "2",
-            "10"
+            "henry (H)",
+            "ohm (Ω)",
+            "farad (F)",
+            "tesla (T)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Practical capacitors are usually in μF, nF or pF."
         },
         {
-          "id": "p12-w6-q4",
-          "question": "Polar dielectrics have:",
+          "question": "One farad is equal to:",
           "options": [
-            "Free ions",
-            "No dipoles",
-            "Free electrons",
-            "Permanent electric dipoles"
+            "1 C V⁻¹",
+            "1 V C⁻¹",
+            "1 J C⁻¹",
+            "1 C s⁻¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1 C s⁻¹ is an ampere."
         },
         {
-          "id": "p12-w6-q5",
-          "question": "Non-polar dielectrics develop:",
+          "question": "The capacitance of a parallel plate capacitor with air between the plates is:",
           "options": [
-            "Induced dipoles in external field",
-            "Permanent dipoles",
-            "Free charges",
-            "No response"
+            "ε₀d/A",
+            "ε₀A/d",
+            "A/(ε₀d)",
+            "ε₀Ad"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A is the plate area and d the separation."
         },
         {
-          "id": "p12-w6-q6",
-          "question": "Polarization P is:",
+          "question": "A parallel plate air capacitor has plates of area 1 m² separated by 1 mm. Its capacitance is about:",
           "options": [
-            "Force per charge",
-            "Charge per area",
-            "Dipole moment per unit volume",
-            "Field per charge"
+            "8.85 × 10⁻¹² F",
+            "8.85 × 10⁻⁶ F",
+            "1.13 × 10⁸ F",
+            "8.85 × 10⁻⁹ F"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "C = 8.85 × 10⁻¹² × 1 ÷ 10⁻³; a 1 F capacitor would need enormous plates."
         },
         {
-          "id": "p12-w6-q7",
-          "question": "Bound charges appear on:",
+          "question": "Doubling the separation of the plates of a parallel plate capacitor:",
           "options": [
-            "Dielectric surfaces facing plates",
-            "Conductors only",
-            "Wires",
-            "Air only"
+            "doubles C",
+            "quarters C",
+            "halves C",
+            "leaves C unchanged"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "C ∝ 1/d."
         },
         {
-          "id": "p12-w6-q8",
-          "question": "If charge Q on plates is held constant, inserting dielectric:",
+          "question": "Filling the space between the plates with a dielectric of constant K:",
           "options": [
-            "Removes charge",
-            "Increases V",
-            "Unchanged",
-            "Decreases V and energy"
+            "multiplies C by K",
+            "divides C by K",
+            "makes C zero",
+            "leaves C unchanged"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "C = Kε₀A/d."
         },
         {
-          "id": "p12-w6-q9",
-          "question": "If V is held constant, inserting dielectric:",
+          "question": "The field between the plates of a charged parallel plate capacitor is:",
           "options": [
-            "Decreases Q",
-            "Increases Q and energy",
-            "Unchanged",
-            "Removes voltage"
+            "σ/2ε₀",
+            "σ/ε₀",
+            "zero",
+            "2σ/ε₀"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The fields of the two plates add between them."
         },
         {
-          "id": "p12-w6-q10",
-          "question": "Work done on dielectric when inserted at constant V:",
+          "question": "For an ideal parallel plate capacitor, the field outside the plates is:",
           "options": [
-            "Infinite",
-            "Positive (must be pushed)",
-            "Zero",
-            "Negative (it's pulled in)"
+            "σ/ε₀",
+            "σ/2ε₀",
+            "2σ/ε₀",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The fields of the two plates cancel outside."
         },
         {
-          "id": "p12-w6-q11",
-          "question": "Capacitor of capacitance 2 μF charged to 100 V. Charge = :",
+          "question": "For capacitors in series, the equivalent capacitance C is given by:",
           "options": [
-            "100 μC",
-            "50 μC",
-            "200 μC",
-            "2 μC"
+            "1/C = 1/C₁ + 1/C₂ + …",
+            "C = C₁ + C₂ + …",
+            "C = C₁ × C₂ × …",
+            "1/C = C₁ + C₂ + …"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The equivalent is smaller than the smallest capacitor."
         },
         {
-          "id": "p12-w6-q12",
-          "question": "Same capacitor: Energy stored = :",
+          "question": "For capacitors in parallel, the equivalent capacitance C is:",
           "options": [
-            "100 J",
-            "0.01 J",
-            "200 J",
-            "0.1 J"
+            "1/C = 1/C₁ + 1/C₂ + …",
+            "C = C₁ × C₂ × …",
+            "C = C₁ + C₂ + …",
+            "C = 1/C₁ + 1/C₂ + …"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Parallel plates effectively add their areas."
         },
         {
-          "id": "p12-w6-q13",
-          "question": "Two capacitors 2 μF each in series: equivalent capacitance:",
+          "question": "Capacitors connected in series all carry the same:",
           "options": [
-            "1 μF",
-            "4 μF",
-            "2 μF",
-            "0.5 μF"
+            "potential difference",
+            "capacitance",
+            "charge",
+            "energy"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Charge is conserved on each isolated pair of plates."
         },
         {
-          "id": "p12-w6-q14",
-          "question": "Two capacitors 2 μF each in parallel: equivalent capacitance:",
+          "question": "Capacitors connected in parallel all have the same:",
           "options": [
-            "1 μF",
-            "4 μF",
+            "potential difference",
+            "charge on each one",
+            "capacitance value",
+            "energy stored in each"
+          ],
+          "answer": "A",
+          "explanation": "Each is connected directly across the supply."
+        },
+        {
+          "question": "Two 6 μF capacitors are connected in series. The equivalent capacitance is:",
+          "options": [
+            "12 μF",
+            "6 μF",
+            "36 μF",
+            "3 μF"
+          ],
+          "answer": "D",
+          "explanation": "1/C = 1/6 + 1/6, so C = 3 μF."
+        },
+        {
+          "question": "Three 2 μF capacitors are connected in parallel. The equivalent capacitance is:",
+          "options": [
+            "2/3 μF",
+            "6 μF",
             "2 μF",
             "8 μF"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "C = 2 + 2 + 2."
         },
         {
-          "id": "p12-w6-q15",
-          "question": "Energy conservation on charge sharing between two capacitors:",
+          "question": "Four 10 μF capacitors are connected in series. The equivalent capacitance is:",
           "options": [
-            "Nothing",
-            "Energy conserved",
-            "Charge not conserved",
-            "Some energy is lost as heat/radiation"
+            "40 μF",
+            "10 μF",
+            "0.4 μF",
+            "2.5 μF"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1/C = 4/10, so C = 2.5 μF."
         },
         {
-          "id": "p12-w6-q16",
-          "question": "Van de Graaff generator produces:",
+          "question": "The energy stored in a capacitor of capacitance C charged to voltage V is:",
           "options": [
-            "High voltage static electricity",
-            "Current",
-            "Magnetic field",
-            "Heat"
+            "CV²",
+            "½CV²",
+            "½QV²",
+            "Q²C/2"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is stored in the electric field between the plates."
         },
         {
-          "id": "p12-w6-q17",
-          "question": "Breakdown voltage of air ≈ :",
+          "question": "The energy stored in a capacitor can also be written as:",
           "options": [
-            "9 × 10⁹ V/m",
-            "100 V/m",
-            "3 × 10⁶ V/m",
-            "1 V/m"
+            "Q²/2C",
+            "Q²C/2",
+            "QC/2",
+            "2Q/C"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Using Q = CV in ½CV²."
         },
         {
-          "id": "p12-w6-q18",
-          "question": "Applications of capacitors:",
+          "question": "A 4 μF capacitor is charged to 100 V. The energy stored is:",
           "options": [
-            "None",
-            "Resistors replacement",
-            "Magnetic storage",
-            "Filter circuits, timing, energy storage"
+            "0.04 J",
+            "2 J",
+            "0.02 J",
+            "4 × 10⁻⁴ J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "U = ½ × 4 × 10⁻⁶ × 100²."
         },
         {
-          "id": "p12-w6-q19",
-          "question": "In capacitor circuits, DC cannot pass through a capacitor in:",
+          "question": "The energy density (energy per unit volume) of an electric field E in vacuum is:",
           "options": [
-            "Steady state",
-            "Initial state",
-            "Ever",
-            "Always"
+            "½ε₀E²",
+            "ε₀E²",
+            "½ε₀E",
+            "2ε₀E²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This result holds for any electric field."
         },
         {
-          "id": "p12-w6-q20",
-          "question": "A capacitor acts as:",
+          "question": "A dielectric slab (K = 3) fills a capacitor that stays connected to a battery. The charge on the plates:",
           "options": [
-            "Short circuit",
-            "Open circuit to DC at steady state",
-            "Resistor",
-            "Inductor"
+            "falls to one-third",
+            "stays the same",
+            "doubles",
+            "triples"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "V is fixed by the battery and C triples, so Q = CV triples."
         },
         {
-          "id": "p12-w6-q21",
-          "question": "Spherical capacitor of inner radius a, outer b: C = :",
+          "question": "A charged capacitor is disconnected from its battery and then filled with a dielectric of constant K. Its voltage:",
           "options": [
-            "4πε₀/ab",
-            "4πε₀(b-a)",
-            "4πε₀ ab/(b-a)",
-            "ε₀/(a+b)"
+            "rises to KV",
+            "falls to V/K",
+            "stays at V",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Q is fixed and C becomes KC, so V = Q/C falls by K."
         },
         {
-          "id": "p12-w6-q22",
-          "question": "Isolated sphere capacitance: C = :",
+          "question": "The dielectric strength of a material is:",
           "options": [
-            "R/ε₀",
-            "ε₀/R",
-            "4π R",
-            "4πε₀R"
+            "the field inside a conductor",
+            "the charge per unit volume",
+            "the maximum field before breakdown",
+            "its dipole moment per volume"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Beyond it, the material starts to conduct."
         },
         {
-          "id": "p12-w6-q23",
-          "question": "Cylindrical capacitor (length L, radii a < b): C = :",
+          "question": "The dielectric strength of dry air is about:",
           "options": [
-            "2πε₀L / ln(b/a)",
-            "ε₀L ab",
-            "πL/ε₀",
-            "ε₀/ln(b/a)"
+            "3 × 10³ V m⁻¹",
+            "3 × 10⁶ V m⁻¹",
+            "3 × 10⁹ V m⁻¹",
+            "3 V m⁻¹"
           ],
-          "answer": "A"
-        },
-        {
-          "id": "p12-w6-q24",
-          "question": "Increasing dielectric κ by factor 5 (at constant V) increases Q by:",
-          "options": [
-            "1/5",
-            "5",
-            "25",
-            "√5"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "p12-w6-q25",
-          "question": "A parallel-plate capacitor with area A, separation d, filled with two dielectrics κ₁ and κ₂ in series (each half):",
-          "options": [
-            "C = ε₀Aκ₁κ₂/d",
-            "C = ε₀A(κ₁+κ₂)/2d",
-            "C = 2ε₀A/(d(1/κ₁ + 1/κ₂))",
-            "Ambiguous"
-          ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Above this field, air breaks down and sparks occur."
         }
       ]
     },
     {
       "week": 7,
-      "topic": "Current Electricity - Ohm's Law, Drift Velocity",
+      "topic": "Current Electricity – Electric Current, Ohm's Law, Drift Velocity and Mobility",
       "questions": [
         {
-          "id": "p12-w7-q1",
-          "question": "Electric current is defined as:",
+          "question": "Electric current is the:",
           "options": [
-            "Voltage per resistance only",
-            "Charge times time",
-            "Rate of flow of charge",
-            "Charge per volt"
+            "rate of flow of charge",
+            "charge times the time",
+            "energy per unit charge",
+            "force per unit charge"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "I = q/t."
         },
         {
-          "id": "p12-w7-q2",
-          "question": "SI unit of current:",
+          "question": "One ampere is equal to:",
           "options": [
-            "Volt",
-            "Coulomb",
-            "Ampere (A)",
-            "Ohm"
+            "1 J s⁻¹",
+            "1 C s⁻¹",
+            "1 V Ω",
+            "1 C V⁻¹"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1 J s⁻¹ is a watt."
         },
         {
-          "id": "p12-w7-q3",
-          "question": "1 A = :",
+          "question": "A steady current of 2 A flows for 5 s. The charge that passes is:",
           "options": [
-            "1 s/C",
-            "1 C/s",
-            "1 J/C",
-            "1 V/Ω"
+            "2.5 C",
+            "0.4 C",
+            "7 C",
+            "10 C"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "q = It = 2 × 5."
         },
         {
-          "id": "p12-w7-q4",
-          "question": "Ohm's law: V = :",
+          "question": "The direction of conventional current in a wire is:",
           "options": [
-            "IR",
-            "I/R",
-            "I²R",
-            "I+R"
+            "opposite to electron flow",
+            "the same as electron flow",
+            "from − to + outside a cell",
+            "perpendicular to the field"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is the direction in which positive charges would move."
         },
         {
-          "id": "p12-w7-q5",
-          "question": "SI unit of resistance:",
+          "question": "Ohm's law states that, at constant temperature:",
           "options": [
-            "Farad",
-            "Volt",
-            "Ampere",
-            "Ohm (Ω)"
+            "V = I/R",
+            "V = R/I",
+            "V = IR",
+            "V = I²R"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Current through a conductor is proportional to the potential difference across it."
         },
         {
-          "id": "p12-w7-q6",
-          "question": "1 Ω = :",
+          "question": "The SI unit of resistance is the:",
           "options": [
-            "1 V/A",
-            "1 A/V",
-            "1 C/V",
-            "1 V·A"
+            "siemens (S)",
+            "volt (V)",
+            "ohm (Ω)",
+            "farad (F)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The siemens is the unit of conductance, the reciprocal of resistance."
         },
         {
-          "id": "p12-w7-q7",
-          "question": "Ohm's law is obeyed by:",
+          "question": "If the length of a wire is doubled with the same cross-section, its resistance:",
           "options": [
-            "All materials",
-            "Ohmic conductors (like metals at constant T)",
-            "Only semiconductors",
-            "Only insulators"
+            "doubles",
+            "halves",
+            "quarters",
+            "stays unchanged"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "R = ρl/A, so R ∝ l."
         },
         {
-          "id": "p12-w7-q8",
-          "question": "Current direction (conventional) is:",
+          "question": "A wire is stretched to twice its length, keeping its volume constant. Its resistance becomes:",
           "options": [
-            "Random",
-            "Same as electron flow",
-            "Opposite to electron flow",
-            "Perpendicular"
+            "twice",
+            "half",
+            "unchanged",
+            "four times"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Length doubles and area halves, so R = ρl/A increases by 2 × 2."
         },
         {
-          "id": "p12-w7-q9",
-          "question": "Drift velocity: v_d = :",
+          "question": "Current density j is the:",
           "options": [
-            "I·e·A",
-            "IA/n",
-            "nAe·I",
-            "I/(nAe)"
+            "charge per unit volume",
+            "current per unit area",
+            "current per unit length",
+            "field per unit area"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Its SI unit is A m⁻²."
         },
         {
-          "id": "p12-w7-q10",
-          "question": "n in drift velocity formula is:",
+          "question": "The vector form of Ohm's law is:",
           "options": [
-            "Total number",
-            "Number of free electrons per unit volume",
-            "Charge",
-            "Area"
+            "j = ρE",
+            "E = σj",
+            "j = E/σ²",
+            "j = σE"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "σ is the conductivity of the material."
         },
         {
-          "id": "p12-w7-q11",
-          "question": "Drift velocity in typical copper wire is approximately:",
+          "question": "Conductivity σ is related to resistivity ρ by:",
           "options": [
-            "Millimetres per second",
-            "Speed of light",
-            "100 m/s",
-            "Sound speed"
+            "σ = ρ",
+            "σ = 1/ρ",
+            "σ = ρ²",
+            "σ = 2ρ"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its unit is S m⁻¹ (or Ω⁻¹ m⁻¹)."
         },
         {
-          "id": "p12-w7-q12",
-          "question": "Mobility μ = :",
+          "question": "A current of 2 A flows through a wire of cross-section 1 mm². The current density is:",
           "options": [
-            "E/v_d",
-            "v_d·E",
-            "v_d + E",
-            "v_d/E"
+            "2 × 10⁶ A m⁻²",
+            "2 × 10⁻⁶ A m⁻²",
+            "2 × 10³ A m⁻²",
+            "2 A m⁻²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "j = 2 ÷ 10⁻⁶."
         },
         {
-          "id": "p12-w7-q13",
-          "question": "SI unit of mobility:",
+          "question": "A wire of resistivity 1.7 × 10⁻⁸ Ω m is 10 m long with cross-section 1 mm². Its resistance is:",
           "options": [
-            "V/m",
-            "m/s",
-            "m²/(V·s)",
-            "Ω·m"
+            "1.7 Ω",
+            "0.017 Ω",
+            "0.17 Ω",
+            "17 Ω"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "R = 1.7 × 10⁻⁸ × 10 ÷ 10⁻⁶."
         },
         {
-          "id": "p12-w7-q14",
-          "question": "Current density J = :",
+          "question": "The resistivity of a conductor depends on:",
           "options": [
-            "I/A",
-            "I·A",
-            "A/I",
-            "I²A"
+            "the material and temperature",
+            "the length of the wire",
+            "the area of cross-section",
+            "the current flowing in it"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Resistance depends on dimensions; resistivity does not."
         },
         {
-          "id": "p12-w7-q15",
-          "question": "J vector relates to E: J = :",
+          "question": "Drift velocity is the:",
           "options": [
-            "σ + E",
-            "σ/E",
-            "E·σ²",
-            "σE (where σ is conductivity)"
+            "thermal speed of the electrons",
+            "speed of light in the wire",
+            "speed of the signal along it",
+            "average electron velocity due to E"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is superimposed on the random thermal motion."
         },
         {
-          "id": "p12-w7-q16",
-          "question": "SI unit of conductivity:",
+          "question": "With no electric field applied, the average velocity of the free electrons in a metal is:",
           "options": [
-            "V/m",
-            "Ω·m",
-            "S/m (or Ω⁻¹·m⁻¹)",
-            "A/V"
+            "the drift speed",
+            "zero",
+            "very large",
+            "the speed of light"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Their random motions cancel out on average."
         },
         {
-          "id": "p12-w7-q17",
-          "question": "Resistance R of uniform wire = :",
+          "question": "Typical drift speeds of electrons in copper wires are of the order of:",
           "options": [
-            "ρ/(LA)",
-            "ρL/A",
-            "ρA/L",
-            "ρL·A"
+            "3 × 10⁸ m s⁻¹",
+            "10⁵ m s⁻¹",
+            "10⁻³ m s⁻¹",
+            "10³ m s⁻¹"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "That is around a millimetre per second."
         },
         {
-          "id": "p12-w7-q18",
-          "question": "ρ (resistivity) SI unit:",
+          "question": "The relaxation time τ of electrons in a metal is the:",
           "options": [
-            "Ω·m",
-            "Ω/m",
-            "S",
-            "V·A"
+            "time taken to cross the wire",
+            "average time between collisions",
+            "time for current to switch on",
+            "time for one full oscillation"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is about 10⁻¹⁴ s in metals."
         },
         {
-          "id": "p12-w7-q19",
-          "question": "Conductivity σ = :",
+          "question": "The drift velocity of electrons in a field E is:",
           "options": [
-            "ρ",
-            "1/ρ",
-            "ρ²",
-            "R·A/L"
+            "v_d = −eEτ/m",
+            "v_d = eE/(mτ)",
+            "v_d = mτ/(eE)",
+            "v_d = −eEm/τ"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The minus sign shows that electrons drift opposite to E."
         },
         {
-          "id": "p12-w7-q20",
-          "question": "If length of wire doubles (same A), resistance:",
+          "question": "In the relation I = neAv_d, if the current through a wire doubles, the drift velocity:",
           "options": [
-            "Unchanged",
-            "Halves",
-            "Doubles",
-            "Quadruples"
+            "halves",
+            "stays the same",
+            "quadruples",
+            "doubles"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "n, e and A are fixed for the wire."
         },
         {
-          "id": "p12-w7-q21",
-          "question": "If cross-section area doubles (same L), resistance:",
+          "question": "In terms of microscopic quantities, the resistivity of a metal is:",
           "options": [
-            "Quadruples",
-            "Doubles",
-            "Unchanged",
-            "Halves"
+            "ρ = ne²τ/m",
+            "ρ = m/(neτ)",
+            "ρ = m/(ne²τ)",
+            "ρ = neτ/m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "More electrons or longer relaxation time means lower resistivity."
         },
         {
-          "id": "p12-w7-q22",
-          "question": "Temperature coefficient of resistance α is positive for:",
+          "question": "Mobility of a charge carrier is defined as its:",
           "options": [
-            "Insulators",
-            "Semiconductors",
-            "Metals",
-            "Superconductors"
+            "drift velocity per unit field",
+            "field per unit drift velocity",
+            "charge per unit mass",
+            "current per unit area"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "μ = v_d/E."
         },
         {
-          "id": "p12-w7-q23",
-          "question": "For semiconductors, resistance with temperature:",
+          "question": "The SI unit of mobility is:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Unchanged",
-            "Becomes negative"
+            "m V⁻¹ s⁻²",
+            "m² V⁻¹ s⁻¹",
+            "V m⁻² s⁻¹",
+            "m² V s⁻¹"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Drift velocity (m s⁻¹) divided by field (V m⁻¹)."
         },
         {
-          "id": "p12-w7-q24",
-          "question": "For superconductors below T_c, resistance is:",
+          "question": "Drift speed is tiny, yet a bulb lights almost as soon as it is switched on because:",
           "options": [
-            "Maximum",
-            "Zero",
-            "Infinite",
-            "Linear in T"
+            "electrons move at light speed",
+            "the bulb stores some charge",
+            "drift speed is actually huge",
+            "the field is set up almost at once"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Electrons everywhere in the circuit start drifting together."
         },
         {
-          "id": "p12-w7-q25",
-          "question": "Power dissipated in resistor: P = :",
+          "question": "Ohm's law is NOT obeyed by:",
           "options": [
-            "V/I",
-            "I/R",
-            "V²R",
-            "I²R (also VI, V²/R)"
+            "a copper wire at a steady temperature",
+            "a nichrome wire kept cool",
+            "a semiconductor diode",
+            "a silver wire at room temperature"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Devices such as diodes are non-ohmic."
         }
       ]
     },
     {
       "week": 8,
-      "topic": "Current Electricity - Resistivity, Color Code, Combinations",
+      "topic": "Current Electricity – Resistivity of Materials, Electrical Power, Cells and Internal Resistance",
       "questions": [
         {
-          "id": "p12-w8-q1",
-          "question": "Resistivity depends on:",
+          "question": "Which of these has the lowest resistivity?",
           "options": [
-            "Voltage only",
-            "Length and area",
-            "Only current",
-            "Material and temperature"
+            "nichrome",
+            "glass",
+            "germanium",
+            "silver"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Silver is the best conductor; glass is an insulator and germanium a semiconductor."
         },
         {
-          "id": "p12-w8-q2",
-          "question": "Resistivity of pure metals with temperature:",
+          "question": "Nichrome is used for heating elements because it has:",
           "options": [
-            "Oscillates",
-            "Decreases",
-            "Unchanged",
-            "Increases"
+            "very low resistivity",
+            "high resistivity",
+            "a low melting point",
+            "zero resistance"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It also resists oxidation when hot."
         },
         {
-          "id": "p12-w8-q3",
-          "question": "Resistivity of alloys like manganin, constantan:",
+          "question": "As the temperature of a metal rises, its resistivity:",
           "options": [
-            "Very weakly temperature-dependent",
-            "Strongly decreasing",
-            "Zero",
-            "Infinite"
+            "decreases",
+            "stays constant",
+            "becomes zero",
+            "increases"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "ρ_T = ρ₀[1 + α(T − T₀)] for metals."
         },
         {
-          "id": "p12-w8-q4",
-          "question": "Resistors in series: R = :",
+          "question": "In ρ_T = ρ₀[1 + α(T − T₀)], the quantity α is the:",
           "options": [
-            "1/R₁ + 1/R₂",
-            "R₁ + R₂ + ...",
-            "R₁·R₂",
-            "R₁ - R₂"
+            "coefficient of linear expansion",
+            "temperature coefficient of resistivity",
+            "specific heat capacity",
+            "thermal conductivity"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "For metals α is positive."
         },
         {
-          "id": "p12-w8-q5",
-          "question": "Resistors in parallel: 1/R = :",
+          "question": "As the temperature of a semiconductor rises, its resistivity:",
           "options": [
-            "R₁R₂",
-            "R₁ + R₂",
-            "1/R₁ + 1/R₂ + ...",
-            "R₁/R₂"
+            "decreases",
+            "increases",
+            "stays constant",
+            "becomes infinite"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "More charge carriers are freed at higher temperature."
         },
         {
-          "id": "p12-w8-q6",
-          "question": "Two equal 10 Ω resistors in series:",
+          "question": "The resistivity of a metal rises with temperature mainly because:",
           "options": [
-            "100 Ω",
-            "5 Ω",
-            "10 Ω",
-            "20 Ω"
+            "fewer free electrons exist",
+            "electrons get heavier",
+            "electrons collide more often",
+            "atoms stop vibrating"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Stronger lattice vibrations shorten the relaxation time τ."
         },
         {
-          "id": "p12-w8-q7",
-          "question": "Two equal 10 Ω resistors in parallel:",
+          "question": "Manganin and constantan are used for standard resistors because their:",
           "options": [
-            "5 Ω",
-            "20 Ω",
-            "10 Ω",
-            "0.5 Ω"
+            "resistance hardly varies with T",
+            "resistance is exactly zero",
+            "atoms are cheap insulators",
+            "heat conduction is very high"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Their temperature coefficient is very small."
         },
         {
-          "id": "p12-w8-q8",
-          "question": "Current through series resistors is:",
+          "question": "The power dissipated in a resistor R carrying current I is:",
           "options": [
-            "Zero",
-            "Different",
-            "Same",
-            "Sum"
+            "IR²",
+            "I/R",
+            "R/I²",
+            "I²R"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "P = VI = I²R."
         },
         {
-          "id": "p12-w8-q9",
-          "question": "Voltage across parallel resistors is:",
+          "question": "The power dissipated in a resistor can also be written as:",
           "options": [
-            "Different",
-            "Same",
-            "Zero",
-            "Sum"
+            "VR²",
+            "V²/R",
+            "R/V²",
+            "V/R²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Using I = V/R in P = VI."
         },
         {
-          "id": "p12-w8-q10",
-          "question": "Resistor color code: 1st band yellow, 2nd violet, 3rd red, 4th gold:",
+          "question": "A 60 W bulb works on a 220 V supply. The current it draws is about:",
           "options": [
-            "47 Ω ± 1%",
-            "47 Ω",
-            "470 kΩ",
-            "4700 Ω ± 5%"
+            "3.7 A",
+            "2.7 A",
+            "0.27 A",
+            "0.027 A"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "I = P/V = 60 ÷ 220."
         },
         {
-          "id": "p12-w8-q11",
-          "question": "Colors in code: Black = :",
+          "question": "The resistance of that 60 W, 220 V bulb when lit is about:",
           "options": [
-            "9",
-            "1",
-            "0",
-            "-1"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "p12-w8-q12",
-          "question": "Red in color code = :",
-          "options": [
-            "3",
-            "2",
-            "4",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "p12-w8-q13",
-          "question": "Gold tolerance band = :",
-          "options": [
-            "±5%",
-            "±10%",
-            "±1%",
-            "±20%"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "p12-w8-q14",
-          "question": "Silver tolerance band = :",
-          "options": [
-            "±1%",
-            "±5%",
-            "±10%",
-            "±20%"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "p12-w8-q15",
-          "question": "No color (tolerance) = :",
-          "options": [
-            "±10%",
-            "±20%",
-            "±5%",
-            "±1%"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "p12-w8-q16",
-          "question": "In a household circuit, appliances are typically connected in:",
-          "options": [
-            "Star only",
-            "Series",
-            "Series-parallel",
-            "Parallel"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "p12-w8-q17",
-          "question": "A 60 W bulb at 220 V has resistance ≈ :",
-          "options": [
+            "3.7 Ω",
             "807 Ω",
-            "60 Ω",
-            "220 Ω",
-            "13,200 Ω"
+            "80 Ω",
+            "8,070 Ω"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "R = V²/P = 48,400 ÷ 60."
         },
         {
-          "id": "p12-w8-q18",
-          "question": "Power rating P = V²/R, so at lower V the bulb:",
+          "question": "A transmission line of resistance 5 Ω carries 10 A. The power lost as heat is:",
           "options": [
-            "No current flows",
-            "Consumes same power",
-            "Consumes more power",
-            "Consumes less power"
+            "500 W",
+            "50 W",
+            "2 W",
+            "250 W"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "P = I²R = 100 × 5."
         },
         {
-          "id": "p12-w8-q19",
-          "question": "Fuse wire is made of:",
+          "question": "Power is transmitted over long distances at very high voltage in order to:",
           "options": [
-            "Iron",
-            "Copper",
-            "Low melting point alloy",
-            "Gold"
+            "increase the current",
+            "increase the resistance",
+            "make cables thinner and hotter",
+            "reduce I²R losses"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "For the same power, higher voltage means lower current."
         },
         {
-          "id": "p12-w8-q20",
-          "question": "A fuse melts when:",
+          "question": "The emf of a cell is:",
           "options": [
-            "Current exceeds rating",
-            "Voltage is low",
-            "Power is low",
-            "Resistance is low"
+            "the current it can supply",
+            "its internal resistance",
+            "its terminal p.d. with no current",
+            "its terminal p.d. on full load"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is the maximum potential difference the cell can provide."
         },
         {
-          "id": "p12-w8-q21",
-          "question": "EMF and potential difference differ because:",
+          "question": "When a cell of emf ε and internal resistance r supplies current I, its terminal voltage is:",
           "options": [
-            "They are same always",
-            "EMF is total energy per charge from source, V is across external",
-            "V > EMF always",
-            "No difference"
+            "V = ε − Ir",
+            "V = ε + Ir",
+            "V = Ir − ε",
+            "V = ε/(Ir)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Some potential is 'lost' inside the cell."
         },
         {
-          "id": "p12-w8-q22",
-          "question": "Terminal voltage V = :",
+          "question": "A cell of emf 2 V and internal resistance 0.5 Ω is connected to a 3.5 Ω resistor. The current is:",
           "options": [
-            "EMF × I",
-            "EMF + Ir",
-            "EMF - Ir",
-            "EMF/r"
+            "0.57 A",
+            "0.5 A",
+            "4 A",
+            "2 A"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "I = ε/(R + r) = 2 ÷ 4."
         },
         {
-          "id": "p12-w8-q23",
-          "question": "Internal resistance r is due to:",
+          "question": "In that circuit, the terminal voltage of the cell is:",
           "options": [
-            "Field only",
-            "External wire",
-            "Capacitor",
-            "Material of electrolyte/battery"
+            "2 V",
+            "0.25 V",
+            "1.5 V",
+            "1.75 V"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "V = ε − Ir = 2 − 0.5 × 0.5."
         },
         {
-          "id": "p12-w8-q24",
-          "question": "Two cells of EMF ε₁, ε₂ in series: total EMF = :",
+          "question": "The largest current a cell can supply, when its terminals are joined by a wire of zero resistance, is:",
           "options": [
-            "ε₁·ε₂",
-            "ε₁ + ε₂",
-            "ε₁ - ε₂",
-            "(ε₁ + ε₂)/2"
+            "εr",
+            "r/ε",
+            "ε/r",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "With R = 0, I = ε/r."
         },
         {
-          "id": "p12-w8-q25",
-          "question": "Two identical cells EMF ε in parallel: total EMF = :",
+          "question": "A 12 V battery has an internal resistance of 0.4 Ω. The maximum current it can supply is:",
           "options": [
+            "30 A",
+            "4.8 A",
+            "3 A",
+            "120 A"
+          ],
+          "answer": "A",
+          "explanation": "I = 12 ÷ 0.4."
+        },
+        {
+          "question": "While a cell is being charged by a current I, its terminal voltage is:",
+          "options": [
+            "V = ε − Ir",
+            "V = ε + Ir",
+            "V = ε",
+            "V = Ir"
+          ],
+          "answer": "B",
+          "explanation": "The current flows into the positive terminal."
+        },
+        {
+          "question": "Two cells of emf ε₁ and ε₂ are joined in series, both facing the same way. The total emf is:",
+          "options": [
+            "ε₁ − ε₂",
+            "ε₁ε₂",
+            "(ε₁ + ε₂)/2",
+            "ε₁ + ε₂"
+          ],
+          "answer": "D",
+          "explanation": "If one were reversed, the total would be ε₁ − ε₂."
+        },
+        {
+          "question": "Two cells with internal resistances r₁ and r₂ in series have a total internal resistance of:",
+          "options": [
+            "r₁ + r₂",
+            "r₁r₂/(r₁ + r₂)",
+            "r₁ − r₂",
+            "(r₁ + r₂)/2"
+          ],
+          "answer": "A",
+          "explanation": "Series resistances add."
+        },
+        {
+          "question": "n identical cells of emf ε are connected in parallel. The equivalent emf is:",
+          "options": [
+            "nε",
+            "ε/n",
             "ε",
-            "2ε",
-            "ε/2",
-            "ε²"
+            "n²ε"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Parallel cells do not add emf, but they can supply more current."
+        },
+        {
+          "question": "n identical cells, each with internal resistance r, are connected in parallel. The equivalent internal resistance is:",
+          "options": [
+            "nr",
+            "r",
+            "r/n",
+            "n²r"
+          ],
+          "answer": "C",
+          "explanation": "The cells' internal resistances are in parallel."
+        },
+        {
+          "question": "The heating of a resistor by a current, H = I²Rt, is called:",
+          "options": [
+            "Joule heating",
+            "the Peltier effect",
+            "the Seebeck effect",
+            "the Hall effect"
+          ],
+          "answer": "A",
+          "explanation": "Electrical energy is converted into heat."
         }
       ]
     },
