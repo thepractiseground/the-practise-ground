@@ -1126,1125 +1126,1125 @@
     },
     {
       "week": 5,
-      "topic": "Structure of Atom – Bohr's Model, Quantum Numbers, Orbitals",
+      "topic": "Some Basic Concepts of Chemistry – Stoichiometry, Limiting Reagent and Concentration",
       "questions": [
         {
-          "id": "c11-w5-q1",
-          "question": "Bohr's first postulate: electron revolves in:",
+          "question": "The coefficients in a balanced chemical equation give the:",
           "options": [
-            "Stationary orbits",
-            "Random paths",
-            "Elliptical paths",
-            "Straight lines"
+            "ratio of moles of reactants and products",
+            "ratio of masses of reactants and products",
+            "temperature needed for the reaction",
+            "speed at which the reaction happens"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "They are stoichiometric coefficients."
         },
         {
-          "id": "c11-w5-q2",
-          "question": "Angular momentum of electron in Bohr orbit is:",
+          "question": "In 2H₂ + O₂ → 2H₂O, the number of moles of water formed from 4 mol of H₂ is:",
           "options": [
-            "h/2π",
-            "nh/2π",
-            "nh",
-            "n²h"
+            "2",
+            "8",
+            "4",
+            "1"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The ratio H₂ : H₂O is 1 : 1."
         },
         {
-          "id": "c11-w5-q3",
-          "question": "Energy of electron in nth Bohr orbit of H-atom:",
+          "question": "The mass of water formed when 4 g of hydrogen burns in excess oxygen is:",
           "options": [
-            "−13.6/n² eV",
-            "−13.6 × n² eV",
-            "−13.6 eV",
-            "−13.6/n eV"
+            "36 g",
+            "18 g",
+            "32 g",
+            "4 g"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "4 g H₂ = 2 mol, giving 2 mol (36 g) of water."
         },
         {
-          "id": "c11-w5-q4",
-          "question": "Radius of first Bohr orbit of H-atom is:",
-          "options": [
-            "1 Å",
-            "5.29 Å",
-            "0.0529 Å",
-            "0.529 Å"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w5-q5",
-          "question": "Radius of nth Bohr orbit: rₙ =",
-          "options": [
-            "0.529/n² Å",
-            "0.529 × n Å",
-            "0.529 × n² Å",
-            "0.529/n Å"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w5-q6",
-          "question": "Lyman series of H-spectrum lies in:",
-          "options": [
-            "UV region",
-            "Visible",
-            "IR",
-            "Microwave"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w5-q7",
-          "question": "Balmer series lies in:",
-          "options": [
-            "UV",
-            "Visible region",
-            "IR",
-            "Radio"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w5-q8",
-          "question": "Rydberg formula for H-atom: 1/λ =",
-          "options": [
-            "R/(n₁ + n₂)",
-            "R(n₁² − n₂²)",
-            "Rn₁n₂",
-            "R(1/n₁² − 1/n₂²)"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w5-q9",
-          "question": "Value of Rydberg constant R_H:",
-          "options": [
-            "3 × 10⁸ m⁻¹",
-            "6.626 × 10⁻³⁴ m⁻¹",
-            "1.097 × 10⁷ m⁻¹",
-            "9.11 × 10⁻³¹ m⁻¹"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w5-q10",
-          "question": "de Broglie wavelength: λ =",
-          "options": [
-            "h/v",
-            "mv/h",
-            "hv/m",
-            "h/mv"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w5-q11",
-          "question": "Heisenberg's uncertainty principle: Δx·Δp ≥",
-          "options": [
-            "h",
-            "h/2π",
-            "h/4π",
-            "2πh"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w5-q12",
-          "question": "Principal quantum number n determines:",
-          "options": [
-            "Shape",
-            "Size and energy of orbital",
-            "Orientation",
-            "Spin"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w5-q13",
-          "question": "Azimuthal quantum number l determines:",
-          "options": [
-            "Shape of orbital",
-            "Size",
-            "Orientation",
-            "Spin"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w5-q14",
-          "question": "For n = 3, allowed values of l are:",
-          "options": [
-            "1, 2, 3",
-            "0, 1, 2, 3",
-            "0, 1, 2",
-            "0, 1"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w5-q15",
-          "question": "Magnetic quantum number m_l determines:",
-          "options": [
-            "Spin",
-            "Shape",
-            "Size",
-            "Orientation of orbital"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w5-q16",
-          "question": "For l = 2 (d-orbital), number of m_l values:",
-          "options": [
-            "5",
-            "3",
-            "7",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w5-q17",
-          "question": "Spin quantum number m_s values:",
-          "options": [
-            "0 and 1",
-            "+½ and −½",
-            "+1 and −1",
-            "±2"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w5-q18",
-          "question": "Shape of s-orbital is:",
-          "options": [
-            "Double dumbbell",
-            "Dumbbell",
-            "Spherical",
-            "Tetrahedral"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w5-q19",
-          "question": "Shape of p-orbital is:",
-          "options": [
-            "Spherical",
-            "Dumbbell",
-            "Clover leaf",
-            "Cubic"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w5-q20",
-          "question": "Number of orbitals in d-subshell:",
+          "question": "In CH₄ + 2O₂ → CO₂ + 2H₂O, the moles of oxygen needed to burn 1 mol of methane are:",
           "options": [
             "1",
-            "3",
-            "7",
-            "5"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w5-q21",
-          "question": "Maximum electrons in n=3 shell:",
-          "options": [
-            "18",
-            "8",
-            "10",
-            "32"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w5-q22",
-          "question": "Maximum electrons in 4f subshell:",
-          "options": [
-            "10",
-            "14",
-            "6",
+            "4",
+            "0.5",
             "2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Read the mole ratio from the equation."
         },
         {
-          "id": "c11-w5-q23",
-          "question": "Nodal surface where ψ = 0 is called:",
+          "question": "The mass of carbon dioxide formed when 16 g of methane burns completely is:",
           "options": [
-            "Orbit",
-            "Orbital",
-            "Shell",
-            "Node"
+            "16 g",
+            "44 g",
+            "22 g",
+            "88 g"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "16 g CH₄ = 1 mol, giving 1 mol of CO₂."
         },
         {
-          "id": "c11-w5-q24",
-          "question": "Number of radial nodes = ",
+          "question": "Heating 50 g of calcium carbonate (CaCO₃ → CaO + CO₂) produces carbon dioxide of mass:",
           "options": [
-            "n − l − 1",
-            "n − l",
-            "l",
-            "n"
+            "44 g",
+            "28 g",
+            "22 g",
+            "50 g"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "50 g is 0.5 mol, giving 0.5 mol of CO₂."
         },
         {
-          "id": "c11-w5-q25",
-          "question": "Number of angular nodes = ",
+          "question": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, the mass of iron obtained from 160 g of Fe₂O₃ is:",
           "options": [
-            "n − l",
-            "n",
-            "l",
-            "m"
+            "56 g",
+            "112 g",
+            "160 g",
+            "224 g"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1 mol Fe₂O₃ gives 2 mol Fe."
+        },
+        {
+          "question": "The limiting reagent in a reaction is the reactant that:",
+          "options": [
+            "is used up first and limits the product",
+            "is present in the largest mass",
+            "is left over at the end",
+            "speeds up the reaction"
+          ],
+          "answer": "A",
+          "explanation": "The other reactant is in excess."
+        },
+        {
+          "question": "2 mol of H₂ react with 2 mol of O₂ in 2H₂ + O₂ → 2H₂O. The limiting reagent is:",
+          "options": [
+            "oxygen",
+            "water",
+            "neither",
+            "hydrogen"
+          ],
+          "answer": "D",
+          "explanation": "2 mol of H₂ needs only 1 mol of O₂."
+        },
+        {
+          "question": "In that reaction (2 mol H₂ with 2 mol O₂), the oxygen left unreacted is:",
+          "options": [
+            "2 mol",
+            "0.5 mol",
+            "1 mol",
+            "none"
+          ],
+          "answer": "C",
+          "explanation": "Only 1 mol of O₂ is used."
+        },
+        {
+          "question": "28 g of N₂ reacts with 3 g of H₂ (N₂ + 3H₂ → 2NH₃). The mass of ammonia formed is:",
+          "options": [
+            "17 g",
+            "34 g",
+            "31 g",
+            "8.5 g"
+          ],
+          "answer": "A",
+          "explanation": "1.5 mol H₂ is limiting and gives 1 mol NH₃."
+        },
+        {
+          "question": "10 g of a solute dissolved in 90 g of water gives a solution with a mass percent of:",
+          "options": [
+            "11.1%",
+            "10%",
+            "90%",
+            "1%"
+          ],
+          "answer": "B",
+          "explanation": "10 ÷ 100 × 100."
+        },
+        {
+          "question": "Molarity is defined as the number of moles of solute per:",
+          "options": [
+            "kilogram of solvent",
+            "litre of solvent",
+            "kilogram of solution",
+            "litre of solution"
+          ],
+          "answer": "D",
+          "explanation": "Its unit is mol L⁻¹ (M)."
+        },
+        {
+          "question": "Molality is defined as the number of moles of solute per:",
+          "options": [
+            "litre of solution",
+            "litre of solvent",
+            "kilogram of solvent",
+            "kilogram of solution"
+          ],
+          "answer": "C",
+          "explanation": "Its unit is mol kg⁻¹ (m)."
+        },
+        {
+          "question": "4 g of NaOH (molar mass 40 g/mol) is dissolved to make 250 mL of solution. Its molarity is:",
+          "options": [
+            "0.4 M",
+            "0.1 M",
+            "1.6 M",
+            "0.016 M"
+          ],
+          "answer": "A",
+          "explanation": "0.1 mol ÷ 0.25 L."
+        },
+        {
+          "question": "The number of moles of solute in 500 mL of a 0.2 M solution is:",
+          "options": [
+            "0.4 mol",
+            "0.1 mol",
+            "100 mol",
+            "1 mol"
+          ],
+          "answer": "B",
+          "explanation": "0.2 × 0.5."
+        },
+        {
+          "question": "The mass of NaCl needed to make 1 L of a 0.1 M solution is:",
+          "options": [
+            "58.5 g",
+            "0.585 g",
+            "11.7 g",
+            "5.85 g"
+          ],
+          "answer": "D",
+          "explanation": "0.1 mol × 58.5 g/mol."
+        },
+        {
+          "question": "100 mL of a 2 M solution is diluted to 400 mL. The new concentration is:",
+          "options": [
+            "0.5 M",
+            "8 M",
+            "1 M",
+            "0.25 M"
+          ],
+          "answer": "A",
+          "explanation": "M₁V₁ = M₂V₂."
+        },
+        {
+          "question": "18 g of glucose (molar mass 180 g/mol) is dissolved in 1 kg of water. The molality is:",
+          "options": [
+            "1 mol/kg",
+            "0.18 mol/kg",
+            "0.1 mol/kg",
+            "10 mol/kg"
+          ],
+          "answer": "C",
+          "explanation": "0.1 mol ÷ 1 kg."
+        },
+        {
+          "question": "A solution contains 1 mol of solute and 9 mol of water. The mole fraction of the solute is:",
+          "options": [
+            "0.9",
+            "0.11",
+            "0.1",
+            "9"
+          ],
+          "answer": "C",
+          "explanation": "1 ÷ (1 + 9)."
+        },
+        {
+          "question": "The mole fractions of all the components of a solution add up to:",
+          "options": [
+            "1",
+            "0",
+            "100",
+            "the molarity"
+          ],
+          "answer": "A",
+          "explanation": "Each is a fraction of the total moles."
+        },
+        {
+          "question": "Molality is preferred to molarity when temperature changes because molality:",
+          "options": [
+            "depends strongly on temperature",
+            "uses volume, which never changes",
+            "is always equal to zero",
+            "does not depend on temperature"
+          ],
+          "answer": "D",
+          "explanation": "Mass does not change with temperature; volume does."
+        },
+        {
+          "question": "A balanced equation must have equal numbers of each type of atom on both sides because of the law of:",
+          "options": [
+            "multiple proportions",
+            "conservation of mass",
+            "gaseous volumes",
+            "definite proportions"
+          ],
+          "answer": "B",
+          "explanation": "Atoms are neither created nor destroyed."
+        },
+        {
+          "question": "The reactant left over when a reaction is complete is called the:",
+          "options": [
+            "limiting reagent",
+            "catalyst",
+            "product",
+            "excess reagent"
+          ],
+          "answer": "D",
+          "explanation": "Not all of it is needed."
+        },
+        {
+          "question": "A 1 molal solution contains 1 mol of solute in:",
+          "options": [
+            "1 L of solution",
+            "1 kg of solvent",
+            "1 L of solvent",
+            "1 kg of solution"
+          ],
+          "answer": "B",
+          "explanation": "Molality uses the mass of the solvent."
         }
       ]
     },
     {
       "week": 6,
-      "topic": "Structure of Atom – Aufbau, Pauli, Hund's Rules, Electronic Configuration",
+      "topic": "Structure of Atom – Subatomic Particles and Early Atomic Models",
       "questions": [
         {
-          "id": "c11-w6-q1",
-          "question": "Aufbau principle states electrons fill:",
+          "question": "The electron was discovered by J. J. Thomson using:",
           "options": [
-            "s orbitals only",
-            "Higher first",
-            "Lower energy orbitals first",
-            "Randomly"
+            "cathode ray tubes",
+            "gold foil and alpha particles",
+            "oil drops in an electric field",
+            "beryllium and alpha particles"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Cathode rays are streams of electrons."
         },
         {
-          "id": "c11-w6-q2",
-          "question": "Order of filling: 4s vs 3d:",
+          "question": "Cathode rays travel from the:",
           "options": [
-            "Same energy",
-            "3d before 4s",
-            "4s fills before 3d",
-            "Never fills"
+            "anode to the cathode",
+            "glass wall to the anode",
+            "anode in a circle",
+            "cathode to the anode"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "They are negatively charged."
         },
         {
-          "id": "c11-w6-q3",
-          "question": "Pauli's exclusion principle states:",
+          "question": "The properties of cathode rays do not depend on the:",
           "options": [
-            "Same spin only",
-            "Electrons fill singly",
-            "Two electrons per orbital",
-            "No two electrons have same 4 quantum numbers"
+            "voltage applied across the two electrodes",
+            "presence of a nearby electric field",
+            "gas in the tube or the electrode material",
+            "presence of a nearby magnetic field"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This showed electrons are present in all atoms."
         },
         {
-          "id": "c11-w6-q4",
-          "question": "Maximum electrons per orbital:",
+          "question": "Thomson measured the electron's:",
           "options": [
-            "1",
-            "2",
-            "3",
-            "4"
+            "charge-to-mass ratio, e/m",
+            "charge alone, in coulombs",
+            "mass alone, in kilograms",
+            "radius, in picometres"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "e/m is about 1.76 × 10¹¹ C/kg."
         },
         {
-          "id": "c11-w6-q5",
-          "question": "Hund's rule of maximum multiplicity:",
+          "question": "Millikan's oil drop experiment measured the:",
           "options": [
-            "Orbitals of same subshell filled singly first",
-            "Paired first",
-            "Random",
-            "Lowest energy only"
+            "mass of the proton",
+            "charge of the electron",
+            "size of the nucleus",
+            "speed of light"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is about 1.6 × 10⁻¹⁹ C."
         },
         {
-          "id": "c11-w6-q6",
-          "question": "Electronic configuration of N (Z=7):",
+          "question": "The mass of an electron is about:",
           "options": [
-            "1s² 2s² 2p³",
-            "1s² 2s² 2p⁴",
-            "1s² 2s² 2p²",
-            "1s² 2p⁵"
+            "1.67 × 10⁻²⁷ kg",
+            "1.6 × 10⁻¹⁹ kg",
+            "9.1 × 10⁻²⁷ kg",
+            "9.1 × 10⁻³¹ kg"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1.67 × 10⁻²⁷ kg is the mass of a proton."
         },
         {
-          "id": "c11-w6-q7",
-          "question": "Electronic configuration of O (Z=8):",
+          "question": "Protons were identified through the study of:",
           "options": [
-            "1s² 2s² 2p³",
-            "1s² 2s² 2p⁵",
-            "1s² 2s² 2p⁴",
-            "1s² 2s² 2p⁶"
+            "cathode rays from a tube",
+            "X-rays from a metal target",
+            "canal rays (anode rays)",
+            "gamma rays from radium"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Their charge-to-mass ratio depends on the gas used."
         },
         {
-          "id": "c11-w6-q8",
-          "question": "Electronic configuration of Na (Z=11):",
+          "question": "A proton's mass is about how many times that of an electron?",
           "options": [
-            "[Ar] 3s¹",
-            "1s² 2s² 2p⁵ 3s²",
-            "[Ne] 3s²",
-            "1s² 2s² 2p⁶ 3s¹"
+            "1,836",
+            "18",
+            "183,600",
+            "1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Nearly all of an atom's mass is in the nucleus."
         },
         {
-          "id": "c11-w6-q9",
-          "question": "Electronic configuration of Cr (Z=24) (actual):",
+          "question": "The neutron was discovered in 1932 by:",
           "options": [
-            "[Ar] 3d⁴ 4s²",
-            "[Ar] 3d⁵ 4s¹",
-            "[Ar] 3d⁶ 4s⁰",
-            "[Ne] 3d⁵"
+            "Ernest Rutherford",
+            "James Chadwick",
+            "J. J. Thomson",
+            "Niels Bohr"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "He bombarded beryllium with alpha particles."
         },
         {
-          "id": "c11-w6-q10",
-          "question": "Electronic configuration of Cu (Z=29) (actual):",
+          "question": "Thomson's model pictured the atom as:",
           "options": [
-            "[Ar] 3d¹⁰ 4s¹",
-            "[Ar] 3d⁹ 4s²",
-            "[Ar] 3d⁸ 4s³",
-            "[Ar] 3d¹⁰ 4s²"
+            "a tiny nucleus with electrons in orbits",
+            "a solid indivisible ball",
+            "electrons in fixed energy shells",
+            "a positive sphere with electrons embedded in it"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is often called the plum pudding model."
         },
         {
-          "id": "c11-w6-q11",
-          "question": "Why is [Ar] 3d⁵ 4s¹ more stable than [Ar] 3d⁴ 4s²:",
+          "question": "In Rutherford's experiment, most alpha particles passed straight through the gold foil, showing that:",
           "options": [
-            "Higher energy",
-            "Fully filled",
-            "Half-filled stability",
-            "Aufbau"
+            "most of the atom is empty space",
+            "the atom is a solid sphere",
+            "gold atoms have no nucleus",
+            "alpha particles have no charge"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Only a few were deflected."
         },
         {
-          "id": "c11-w6-q12",
-          "question": "Cu: 3d¹⁰4s¹ is more stable due to:",
+          "question": "A very few alpha particles bounced back from the gold foil, showing that:",
           "options": [
-            "Random",
-            "Half-filled",
-            "Paired s",
-            "Fully-filled d subshell"
+            "electrons are very heavy particles",
+            "the atom is uniformly positive",
+            "the atom has a tiny, dense, positive nucleus",
+            "gold atoms are negatively charged"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Strong repulsion needs concentrated positive charge."
         },
         {
-          "id": "c11-w6-q13",
-          "question": "Fe (Z=26) configuration:",
+          "question": "The radius of a nucleus is about 10⁻¹⁵ m, while the radius of an atom is about:",
           "options": [
-            "[Ar] 3d⁸ 4s⁰",
-            "[Ar] 3d⁶ 4s²",
-            "[Ar] 3d⁷ 4s¹",
-            "[Ar] 3d⁵ 4s³"
+            "10⁻¹⁵ m",
+            "10⁻²⁰ m",
+            "10⁻¹⁰ m",
+            "10⁻³ m"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The atom is about 100,000 times larger."
         },
         {
-          "id": "c11-w6-q14",
-          "question": "Zn (Z=30) configuration:",
+          "question": "A major weakness of Rutherford's model was that:",
           "options": [
-            "[Ar] 3d⁹ 4s¹",
-            "[Ar] 3d¹⁰ 4s²",
-            "[Kr] 3d¹⁰",
-            "[Ar] 4s² 3d⁸"
+            "orbiting electrons should radiate and spiral in",
+            "it had no nucleus of any kind at all",
+            "it placed all the electrons in the nucleus",
+            "it claimed that atoms are indivisible"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Classical physics predicted the atom would collapse."
         },
         {
-          "id": "c11-w6-q15",
-          "question": "Number of unpaired electrons in Fe²⁺ ([Ar] 3d⁶):",
+          "question": "The atomic number Z of an element equals the number of:",
           "options": [
-            "4",
-            "6",
-            "2",
-            "0"
+            "neutrons in the nucleus",
+            "protons plus neutrons",
+            "electron shells",
+            "protons in the nucleus"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It defines the element."
         },
         {
-          "id": "c11-w6-q16",
-          "question": "Number of unpaired electrons in Mn²⁺ ([Ar] 3d⁵):",
+          "question": "The mass number A of an atom equals the number of:",
           "options": [
-            "2",
-            "3",
-            "1",
-            "5"
+            "protons only",
+            "protons plus neutrons",
+            "neutrons only",
+            "electrons plus protons"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Protons and neutrons are nucleons."
         },
         {
-          "id": "c11-w6-q17",
-          "question": "Ground state configuration of carbon (Z=6):",
+          "question": "An atom of ³⁵₁₇Cl contains how many neutrons?",
           "options": [
-            "1s² 2s⁴",
-            "1s² 2p⁴",
-            "1s² 2s² 2p²",
-            "1s² 2s² 2p¹ 2p¹"
+            "17",
+            "35",
+            "52",
+            "18"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "35 − 17."
         },
         {
-          "id": "c11-w6-q18",
-          "question": "Stability order: half-filled, fully-filled subshells are:",
+          "question": "A sodium ion, Na⁺ (Z = 11), contains how many electrons?",
           "options": [
-            "Less stable",
-            "More stable",
-            "Equally stable",
-            "Unstable"
+            "11",
+            "10",
+            "12",
+            "23"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It has lost one electron."
         },
         {
-          "id": "c11-w6-q19",
-          "question": "Electron spin generates:",
+          "question": "A chloride ion, Cl⁻ (Z = 17), contains how many electrons?",
           "options": [
-            "Magnetic moment",
-            "Gravity",
-            "Electric force",
-            "Mass"
+            "18",
+            "17",
+            "16",
+            "35"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It has gained one electron."
         },
         {
-          "id": "c11-w6-q20",
-          "question": "Magnetic moment μ = √[n(n+2)] BM, where n is:",
+          "question": "Isotopes are atoms of the same element with different:",
           "options": [
-            "Protons",
-            "Total electrons",
-            "Unpaired electrons",
-            "Neutrons"
+            "numbers of protons",
+            "numbers of electrons in the neutral atom",
+            "numbers of neutrons",
+            "atomic numbers"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "They have the same Z but different A."
         },
         {
-          "id": "c11-w6-q21",
-          "question": "(n+l) rule: 4s and 3d — which has lower (n+l)?",
+          "question": "Isobars are atoms with the same:",
           "options": [
-            "Neither",
-            "3d lower",
-            "Equal",
-            "4s [(4+0)=4] lower than 3d [(3+2)=5]"
+            "mass number but different atomic numbers",
+            "atomic number but different mass numbers",
+            "number of neutrons only",
+            "chemical properties"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "¹⁴C and ¹⁴N are isobars."
         },
         {
-          "id": "c11-w6-q22",
-          "question": "A paramagnetic species has:",
+          "question": "Tritium, an isotope of hydrogen, contains:",
           "options": [
-            "Positive charge",
-            "All paired",
-            "Zero electrons",
-            "Unpaired electrons"
+            "1 proton and 1 neutron",
+            "1 proton and no neutrons",
+            "2 protons and 1 neutron",
+            "1 proton and 2 neutrons"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Deuterium has 1 neutron and protium has none."
         },
         {
-          "id": "c11-w6-q23",
-          "question": "Diamagnetic species have:",
+          "question": "Isotopes of an element have very similar chemical properties because they have the same:",
           "options": [
-            "Unpaired electrons",
-            "All electrons paired",
-            "Net spin",
-            "Magnetic moment"
+            "number of neutrons",
+            "number of electrons",
+            "mass number",
+            "nuclear mass"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Chemistry depends on electrons."
         },
         {
-          "id": "c11-w6-q24",
-          "question": "Noble gas configuration of Ar:",
+          "question": "The charge on a neutron is:",
           "options": [
-            "[Ne] 3s² 3p⁴",
-            "1s² 2s² 2p⁶",
-            "1s² 2s² 2p⁶ 3s² 3p⁶",
-            "[Kr]"
+            "+1",
+            "−1",
+            "zero",
+            "+2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its mass is slightly greater than a proton's."
         },
         {
-          "id": "c11-w6-q25",
-          "question": "Shorthand (core) notation uses the:",
+          "question": "¹⁴₆C and ¹⁴₇N are:",
           "options": [
-            "Previous noble gas",
-            "Next noble gas",
-            "Hydrogen",
-            "Carbon"
+            "isotopes",
+            "isobars",
+            "identical atoms",
+            "ions"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "They share A = 14 but differ in Z."
         }
       ]
     },
     {
       "week": 7,
-      "topic": "Classification of Elements – Genesis, Mendeleev's, Modern Periodic Table",
+      "topic": "Structure of Atom – Electromagnetic Radiation, Quantum Theory and Spectra",
       "questions": [
         {
-          "id": "c11-w7-q1",
-          "question": "Dobereiner's triads are based on:",
+          "question": "The speed of electromagnetic radiation in a vacuum is about:",
           "options": [
-            "Density",
-            "Atomic numbers",
-            "Atomic masses (middle = average)",
-            "Color"
+            "3.0 × 10⁸ m/s",
+            "3.0 × 10⁵ m/s",
+            "340 m/s",
+            "3.0 × 10¹⁰ m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is the same for all wavelengths."
         },
         {
-          "id": "c11-w7-q2",
-          "question": "Newland's law of octaves applied to:",
+          "question": "Frequency ν and wavelength λ of light are related by:",
           "options": [
-            "Valency",
-            "Atomic number",
-            "Density",
-            "Elements arranged by atomic mass"
+            "c = ν/λ",
+            "c = νλ",
+            "c = λ/ν",
+            "c = ν + λ"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Higher frequency means shorter wavelength."
         },
         {
-          "id": "c11-w7-q3",
-          "question": "Mendeleev's periodic law states properties are periodic function of:",
+          "question": "Light of wavelength 600 nm has a frequency of:",
           "options": [
-            "Density",
-            "Atomic number",
-            "Atomic mass",
-            "Valency"
+            "5.0 × 10⁸ Hz",
+            "1.8 × 10¹⁷ Hz",
+            "2.0 × 10⁻¹⁵ Hz",
+            "5.0 × 10¹⁴ Hz"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "3.0 × 10⁸ ÷ 6.0 × 10⁻⁷."
         },
         {
-          "id": "c11-w7-q4",
-          "question": "Modern periodic law states properties are periodic function of:",
+          "question": "Wavenumber is defined as:",
           "options": [
-            "Atomic mass",
-            "Atomic number",
-            "Electrons",
-            "Protons only"
+            "the number of wavelengths per unit length",
+            "the number of waves passing each second",
+            "the energy carried by one photon",
+            "the speed of the wave through space"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It equals 1/λ, often in cm⁻¹."
         },
         {
-          "id": "c11-w7-q5",
-          "question": "Modern periodic law was given by:",
+          "question": "Which list is in order of increasing wavelength?",
           "options": [
-            "Lothar Meyer",
-            "Mendeleev",
-            "Newland",
-            "Moseley"
+            "infrared, visible, ultraviolet, X-rays",
+            "visible, X-rays, infrared, ultraviolet",
+            "X-rays, ultraviolet, visible, infrared",
+            "ultraviolet, X-rays, infrared, visible"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Radio waves have the longest wavelengths."
         },
         {
-          "id": "c11-w7-q6",
-          "question": "Moseley's work was based on:",
+          "question": "Visible light has wavelengths of roughly:",
           "options": [
-            "X-ray spectra",
-            "Density",
-            "Atomic mass",
-            "Melting point"
+            "4 nm to 75 nm",
+            "4 mm to 75 mm",
+            "400 nm to 750 nm",
+            "400 m to 750 m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Violet is near 400 nm and red near 750 nm."
         },
         {
-          "id": "c11-w7-q7",
-          "question": "Number of periods in modern periodic table:",
+          "question": "Planck's quantum theory states that energy is emitted or absorbed in:",
           "options": [
-            "8",
-            "7",
-            "6",
-            "9"
+            "discrete packets called quanta",
+            "a perfectly continuous stream",
+            "random amounts with no pattern",
+            "amounts that depend on the mass"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A quantum of light is a photon."
         },
         {
-          "id": "c11-w7-q8",
-          "question": "Number of groups in modern periodic table:",
+          "question": "The energy of a photon is given by:",
           "options": [
-            "8",
-            "7",
-            "18",
-            "16"
+            "E = h/ν",
+            "E = hλ",
+            "E = mc",
+            "E = hν"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "h is Planck's constant."
         },
         {
-          "id": "c11-w7-q9",
-          "question": "The IUPAC name for element with Z=119 is:",
+          "question": "The value of Planck's constant is about:",
           "options": [
-            "Flerovium",
-            "Ununseptium",
-            "Ununennium",
-            "Oganesson"
+            "6.022 × 10²³ J s",
+            "6.626 × 10⁻³⁴ J s",
+            "1.6 × 10⁻¹⁹ J s",
+            "3.0 × 10⁸ J s"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is a fundamental constant of nature."
         },
         {
-          "id": "c11-w7-q10",
-          "question": "Group 1 elements are called:",
+          "question": "A photon of frequency 5.0 × 10¹⁴ Hz has an energy of about:",
           "options": [
-            "Alkaline earth",
-            "Alkali metals",
-            "Halogens",
-            "Noble gases"
+            "3.3 × 10⁻³⁴ J",
+            "7.5 × 10⁴⁷ J",
+            "1.3 × 10⁻⁴⁸ J",
+            "3.3 × 10⁻¹⁹ J"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "6.626 × 10⁻³⁴ × 5.0 × 10¹⁴."
         },
         {
-          "id": "c11-w7-q11",
-          "question": "Group 2 elements are called:",
+          "question": "A photon of blue light, compared with a photon of red light, has:",
           "options": [
-            "Alkaline earth metals",
-            "Alkali metals",
-            "Chalcogens",
-            "Pnictogens"
+            "less energy",
+            "more energy",
+            "the same energy",
+            "no energy"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Blue light has a higher frequency."
         },
         {
-          "id": "c11-w7-q12",
-          "question": "Group 17 elements are called:",
+          "question": "Planck's quantum theory was first proposed to explain:",
           "options": [
-            "Alkali metals",
-            "Chalcogens",
-            "Noble gases",
-            "Halogens"
+            "black-body radiation",
+            "the discovery of the neutron",
+            "Rutherford's gold foil results",
+            "the mass of the electron"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Classical theory could not explain the observed spectrum."
         },
         {
-          "id": "c11-w7-q13",
-          "question": "Group 18 elements are called:",
+          "question": "The photoelectric effect is the emission of electrons from a metal when:",
           "options": [
-            "Halogens",
-            "Noble gases",
-            "Alkaline earth",
-            "Transition"
+            "it is heated to a very high temperature",
+            "it is placed in a magnetic field",
+            "light of high enough frequency falls on it",
+            "it is dissolved in an acid"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Einstein explained it in 1905."
         },
         {
-          "id": "c11-w7-q14",
-          "question": "d-block elements are in groups:",
+          "question": "Below the threshold frequency, no photoelectrons are emitted:",
           "options": [
-            "3–12",
-            "1–2",
-            "13–18",
-            "1–7"
+            "however bright the light is",
+            "unless the light is very dim",
+            "unless the metal is cold",
+            "only for alkali metals"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Each photon must have enough energy on its own."
         },
         {
-          "id": "c11-w7-q15",
-          "question": "f-block elements include:",
+          "question": "Increasing the intensity of light above the threshold frequency increases the:",
           "options": [
-            "Only actinides",
-            "Only lanthanides",
-            "Lanthanides and actinides",
-            "Noble gases"
+            "kinetic energy of each electron",
+            "threshold frequency of the metal",
+            "work function of the metal",
+            "number of electrons emitted"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "More photons eject more electrons."
         },
         {
-          "id": "c11-w7-q16",
-          "question": "s-block contains groups:",
+          "question": "Increasing the frequency of light above the threshold increases the:",
           "options": [
-            "1 and 2",
-            "3–12",
-            "13–17",
-            "18"
+            "number of emitted electrons only",
+            "kinetic energy of the emitted electrons",
+            "work function of the metal",
+            "threshold frequency of the metal"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "hν = hν₀ + ½mv²."
         },
         {
-          "id": "c11-w7-q17",
-          "question": "p-block contains groups:",
+          "question": "A photon of energy 3.3 × 10⁻¹⁹ J strikes a metal with a work function of 2.0 × 10⁻¹⁹ J. The maximum kinetic energy of the electron is:",
           "options": [
-            "f-block",
-            "1–2",
-            "3–12",
-            "13–18"
+            "5.3 × 10⁻¹⁹ J",
+            "3.3 × 10⁻¹⁹ J",
+            "1.3 × 10⁻¹⁹ J",
+            "2.0 × 10⁻¹⁹ J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "3.3 − 2.0."
         },
         {
-          "id": "c11-w7-q18",
-          "question": "Element with Z=11 belongs to period/group:",
+          "question": "Caesium is used in photoelectric cells because it has a:",
           "options": [
-            "Period 3, Group 1",
-            "Period 2, Group 1",
-            "Period 3, Group 11",
-            "Period 4, Group 1"
+            "high work function",
+            "low work function",
+            "high melting point",
+            "large nucleus"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Visible light can eject its electrons."
         },
         {
-          "id": "c11-w7-q19",
-          "question": "Element with configuration [Ar] 3d⁷ 4s² is:",
+          "question": "The photoelectric effect provides evidence that light behaves as:",
           "options": [
-            "Ni (Z=28)",
-            "Fe (Z=26)",
-            "Co (Z=27)",
-            "Mn (Z=25)"
+            "particles (photons)",
+            "waves only",
+            "sound waves",
+            "a stream of electrons"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Light shows dual behaviour."
         },
         {
-          "id": "c11-w7-q20",
-          "question": "Lanthanide contraction is due to:",
+          "question": "The spectrum of white light from a hot filament is:",
           "options": [
-            "Hund's rule",
-            "Fully filled s",
-            "Small nuclei",
-            "Poor shielding by 4f electrons"
+            "a line spectrum",
+            "an absorption line spectrum only",
+            "a single bright line",
+            "a continuous spectrum"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "All visible wavelengths are present."
         },
         {
-          "id": "c11-w7-q21",
-          "question": "Cause of periodicity in properties:",
+          "question": "When an element's atoms are excited, they emit:",
           "options": [
-            "Same mass",
-            "Recurrence of similar configuration",
-            "Same density",
-            "Random"
+            "a continuous rainbow of colours",
+            "only infrared radiation",
+            "a line spectrum unique to that element",
+            "the same lines as every other element"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Line spectra act like fingerprints."
         },
         {
-          "id": "c11-w7-q22",
-          "question": "Eka-aluminium predicted by Mendeleev was later identified as:",
+          "question": "Dark lines in a continuous spectrum, caused by atoms absorbing particular wavelengths, form:",
           "options": [
-            "Germanium",
-            "Gallium",
-            "Scandium",
-            "Technetium"
+            "an absorption spectrum",
+            "an emission spectrum",
+            "a continuous spectrum",
+            "a black-body spectrum"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The dark lines match the bright lines of the emission spectrum."
         },
         {
-          "id": "c11-w7-q23",
-          "question": "Which pair has same group but different periods:",
+          "question": "The element helium was first detected in the:",
           "options": [
-            "Na, Al",
-            "Na, Mg",
-            "Na, K",
-            "Na, Cl"
+            "air of a city",
+            "spectrum of the Sun",
+            "rocks of the Earth's crust",
+            "water of the sea"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Its name comes from the Greek word for the Sun."
         },
         {
-          "id": "c11-w7-q24",
-          "question": "Element in Period 4, Group 17 is:",
+          "question": "Electromagnetic radiation is described as having dual behaviour because it shows:",
           "options": [
-            "F",
-            "Cl",
-            "I",
-            "Br"
+            "two different speeds in a vacuum",
+            "both positive and negative charge",
+            "both mass and volume",
+            "both wave and particle properties"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Interference shows wave nature; the photoelectric effect shows particle nature."
         },
         {
-          "id": "c11-w7-q25",
-          "question": "Transuranic elements have Z:",
+          "question": "Microwaves have wavelengths that are:",
           "options": [
-            "> 92",
-            "< 92",
-            "= 92",
-            "= 118 only"
+            "shorter than X-rays",
+            "shorter than ultraviolet",
+            "longer than infrared",
+            "equal to visible light"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Only radio waves are longer."
         }
       ]
     },
     {
       "week": 8,
-      "topic": "Classification of Elements – Periodic Trends (Atomic Radius, IE, EA, EN)",
+      "topic": "Structure of Atom – Bohr's Model and the Hydrogen Spectrum",
       "questions": [
         {
-          "id": "c11-w8-q1",
-          "question": "Atomic radius along a period (left to right):",
+          "question": "The series of hydrogen lines in the visible region is the:",
           "options": [
-            "Constant",
-            "Increases",
-            "Decreases",
-            "Zigzag"
+            "Lyman series",
+            "Paschen series",
+            "Brackett series",
+            "Balmer series"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It ends on n = 2."
         },
         {
-          "id": "c11-w8-q2",
-          "question": "Atomic radius down a group:",
+          "question": "The Lyman series of hydrogen lies in the:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Constant",
-            "Random"
+            "visible region",
+            "ultraviolet region",
+            "infrared region",
+            "radio region"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It ends on n = 1."
         },
         {
-          "id": "c11-w8-q3",
-          "question": "Reason for decrease in radius along period:",
+          "question": "The Paschen series of hydrogen ends on the level:",
           "options": [
-            "More shells",
-            "Increase in Z_eff",
-            "Shielding",
-            "Mass"
+            "n = 1",
+            "n = 2",
+            "n = 4",
+            "n = 3"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It lies in the infrared."
         },
         {
-          "id": "c11-w8-q4",
-          "question": "Reason for increase in radius down a group:",
+          "question": "The Rydberg formula for hydrogen gives the wavenumber as:",
           "options": [
-            "Fewer electrons",
-            "Higher Z_eff",
-            "More shells",
-            "Less shielding"
+            "109,677 (1/n₁ − 1/n₂) cm⁻¹",
+            "109,677 (1/n₁² − 1/n₂²) cm⁻¹",
+            "109,677 (n₂² − n₁²) cm⁻¹",
+            "109,677 (n₁ + n₂) cm⁻¹"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "n₂ is greater than n₁."
         },
         {
-          "id": "c11-w8-q5",
-          "question": "Cation is ___ than parent atom:",
+          "question": "Bohr proposed that an electron moves in fixed circular orbits called:",
           "options": [
-            "Double",
-            "Larger",
-            "Same",
-            "Smaller"
+            "stationary states",
+            "random clouds",
+            "nuclear shells",
+            "photon paths"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each has a definite energy."
         },
         {
-          "id": "c11-w8-q6",
-          "question": "Anion is ___ than parent atom:",
+          "question": "In Bohr's model, an electron in a stationary state:",
           "options": [
-            "Same",
-            "Smaller",
-            "Larger",
-            "Half"
+            "radiates energy all the time",
+            "slowly spirals into the nucleus",
+            "does not radiate energy",
+            "has zero energy"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This avoided the collapse problem."
         },
         {
-          "id": "c11-w8-q7",
-          "question": "Order of radii: Na⁺, Mg²⁺, Al³⁺ (isoelectronic):",
+          "question": "Bohr proposed that the angular momentum of the electron is:",
           "options": [
-            "Al³⁺ > Mg²⁺ > Na⁺",
-            "Na⁺ > Mg²⁺ > Al³⁺",
-            "All equal",
-            "Mg²⁺ largest"
+            "a whole-number multiple of h/2π",
+            "any value at all, without limit",
+            "always exactly equal to zero",
+            "a whole-number multiple of 2πh"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "mvr = nh/2π."
         },
         {
-          "id": "c11-w8-q8",
-          "question": "First ionization enthalpy (IE₁) is:",
+          "question": "An electron absorbs energy and moves from a lower to a higher orbit. The energy absorbed equals:",
           "options": [
-            "Energy to remove 1 outermost electron",
-            "Energy to add electron",
-            "Energy to form bond",
-            "Heat of formation"
+            "the total energy of the higher orbit",
+            "the total energy of the lower orbit",
+            "zero, as no energy is needed",
+            "the energy difference between the orbits"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "ΔE = hν."
         },
         {
-          "id": "c11-w8-q9",
-          "question": "IE along a period:",
+          "question": "The energy of the electron in the nth orbit of hydrogen is:",
           "options": [
-            "Alternates",
-            "Decreases",
-            "Constant",
-            "Increases"
+            "+2.18 × 10⁻¹⁸ (1/n²) J",
+            "−2.18 × 10⁻¹⁸ (1/n²) J",
+            "−2.18 × 10⁻¹⁸ n² J",
+            "−2.18 × 10⁻¹⁸ (1/n) J"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The energy is negative because the electron is bound."
         },
         {
-          "id": "c11-w8-q10",
-          "question": "IE down a group:",
+          "question": "The energy of an electron far from the nucleus (n = ∞) is taken as:",
           "options": [
-            "Zigzag",
-            "Increases",
-            "Constant",
-            "Decreases"
+            "−2.18 × 10⁻¹⁸ J",
+            "infinite",
+            "zero",
+            "+2.18 × 10⁻¹⁸ J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Bound states have negative energies."
         },
         {
-          "id": "c11-w8-q11",
-          "question": "IE order: Li, Be, B, C:",
+          "question": "The ionisation energy of a hydrogen atom in its ground state is about:",
           "options": [
-            "Li > B > Be > C",
-            "Li < Be < B < C",
-            "Li < B < Be < C",
-            "Li > Be > B > C"
+            "1.09 × 10⁻¹⁸ J",
+            "2.18 × 10⁻¹⁸ J",
+            "5.45 × 10⁻¹⁹ J",
+            "13.6 J"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This is about 13.6 eV per atom."
         },
         {
-          "id": "c11-w8-q12",
-          "question": "IE of Be > B because:",
+          "question": "The energy released when a hydrogen electron falls from n = 2 to n = 1 is about:",
           "options": [
-            "2s² is more stable",
-            "B has more electrons",
-            "Be has more protons",
-            "Random"
+            "1.64 × 10⁻¹⁸ J",
+            "2.18 × 10⁻¹⁸ J",
+            "5.45 × 10⁻¹⁹ J",
+            "0.55 × 10⁻¹⁸ J"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "2.18 × 10⁻¹⁸ × (1 − 1/4)."
         },
         {
-          "id": "c11-w8-q13",
-          "question": "IE of N > O because:",
+          "question": "The radius of the first Bohr orbit of hydrogen is about:",
           "options": [
-            "O is larger",
-            "Half-filled 2p³ stability of N",
-            "N is heavier",
-            "Random"
+            "5.29 pm",
+            "529 pm",
+            "0.529 pm",
+            "52.9 pm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "r_n = 52.9 n² pm."
         },
         {
-          "id": "c11-w8-q14",
-          "question": "Successive ionization energies:",
+          "question": "The radius of the second Bohr orbit of hydrogen is about:",
           "options": [
-            "Random",
-            "IE₁ > IE₂",
-            "All equal",
-            "IE₁ < IE₂ < IE₃ ..."
+            "105.8 pm",
+            "52.9 pm",
+            "211.6 pm",
+            "476.1 pm"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "52.9 × 4."
         },
         {
-          "id": "c11-w8-q15",
-          "question": "Element with highest IE₁ in period 2:",
+          "question": "As n increases, the energy levels of hydrogen get:",
           "options": [
-            "Li",
-            "Ne",
-            "F",
-            "O"
+            "closer together",
+            "further apart",
+            "equally spaced",
+            "more negative"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They converge towards n = ∞."
         },
         {
-          "id": "c11-w8-q16",
-          "question": "Electron gain enthalpy (ΔH_eg) is:",
+          "question": "The red line at 656 nm in the hydrogen spectrum comes from a transition from:",
           "options": [
-            "Energy change on adding e⁻",
-            "Energy to remove",
-            "Bond energy",
-            "Heat of ionization"
+            "n = 2 to n = 1",
+            "n = 3 to n = 2",
+            "n = 4 to n = 3",
+            "n = 3 to n = 1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is the first line of the Balmer series."
         },
         {
-          "id": "c11-w8-q17",
-          "question": "ΔH_eg of halogens is:",
+          "question": "The maximum number of spectral lines when electrons fall from n = 4 to the ground state is:",
           "options": [
-            "Zero",
-            "Most positive",
-            "Most negative",
-            "Very small"
+            "3",
+            "4",
+            "10",
+            "6"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "n(n − 1)/2 = 4 × 3 ÷ 2."
         },
         {
-          "id": "c11-w8-q18",
-          "question": "ΔH_eg of noble gases:",
+          "question": "Bohr's model applies only to:",
           "options": [
-            "Large negative",
-            "Most negative",
-            "Zero",
-            "Positive (absorbs energy)"
+            "all atoms and all molecules",
+            "metal atoms, but no others",
+            "hydrogen and hydrogen-like ions",
+            "noble gas atoms, but no others"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Examples include He⁺ and Li²⁺."
         },
         {
-          "id": "c11-w8-q19",
-          "question": "Which has more negative ΔH_eg: Cl or F?",
+          "question": "For hydrogen-like ions, the energy of an orbit is proportional to:",
           "options": [
-            "F (more negative)",
-            "Cl (more negative)",
-            "Equal",
-            "Neither"
+            "Z²",
+            "Z",
+            "1/Z",
+            "1/Z²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Z is the atomic number."
         },
         {
-          "id": "c11-w8-q20",
-          "question": "Electronegativity (EN) is:",
+          "question": "The ground-state energy of He⁺ compared with H is:",
           "options": [
-            "Tendency to attract bonded electrons",
-            "To lose electrons",
-            "To form cation",
-            "Mass"
+            "twice as negative",
+            "four times as negative",
+            "the same",
+            "half as negative"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Z = 2, so Z² = 4."
         },
         {
-          "id": "c11-w8-q21",
-          "question": "Pauling's scale max EN is for:",
+          "question": "Bohr's model could not explain:",
           "options": [
-            "Chlorine",
-            "Oxygen",
-            "Fluorine (4.0)",
-            "Nitrogen"
+            "the spectrum of hydrogen",
+            "the stability of hydrogen",
+            "the ionisation energy of hydrogen",
+            "the spectra of atoms with many electrons"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It also could not explain splitting of lines in fields."
         },
         {
-          "id": "c11-w8-q22",
-          "question": "EN order: F, Cl, Br, I:",
+          "question": "The splitting of spectral lines in a magnetic field is called the:",
           "options": [
-            "Cl > F",
-            "I > Br > Cl > F",
-            "All equal",
-            "F > Cl > Br > I"
+            "Zeeman effect",
+            "Stark effect",
+            "photoelectric effect",
+            "Compton effect"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The Stark effect is splitting in an electric field."
         },
         {
-          "id": "c11-w8-q23",
-          "question": "Metallic character along a period:",
+          "question": "A limitation of Bohr's model is that it ignores the:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Constant",
-            "Zigzag"
+            "charge of the electron",
+            "existence of the nucleus",
+            "wave nature of the electron",
+            "mass of the electron"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It treats the electron as a particle in a fixed path."
         },
         {
-          "id": "c11-w8-q24",
-          "question": "Metallic character down a group:",
+          "question": "Line spectra provide evidence that energy levels in atoms are:",
           "options": [
-            "Constant",
-            "Decreases",
-            "Increases",
-            "Random"
+            "continuous",
+            "all equal",
+            "quantised",
+            "infinite"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Only specific energy changes are possible."
         },
         {
-          "id": "c11-w8-q25",
-          "question": "Most metallic element is:",
+          "question": "When an electron moves to an orbit further from the nucleus, its energy:",
           "options": [
-            "Francium (Fr)",
-            "Cesium (Cs)",
-            "Sodium",
-            "Fluorine"
+            "increases (becomes less negative)",
+            "decreases (becomes more negative)",
+            "stays the same",
+            "becomes infinitely negative"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Energy must be absorbed."
         }
       ]
     },
