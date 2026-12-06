@@ -21304,9 +21304,9 @@
         {
           "question": "Light inside glass (n = 1.5) strikes the glass–air surface at 60°. It:",
           "options": [
-            "refracts at about 35°",
-            "refracts at about 60°",
-            "passes straight through",
+            "refracts out at about 35°",
+            "refracts out at about 60°",
+            "passes straight out undeviated",
             "is totally internally reflected"
           ],
           "answer": "D",
@@ -21315,10 +21315,10 @@
         {
           "question": "Optical fibres work on the principle of:",
           "options": [
-            "refraction only",
+            "refraction at the core only",
             "total internal reflection",
-            "diffraction",
-            "dispersion"
+            "diffraction at the cladding",
+            "dispersion of white light"
           ],
           "answer": "B",
           "explanation": "Light is trapped inside the core."
@@ -21360,1025 +21360,1125 @@
     },
     {
       "week": 25,
-      "topic": "Wave Optics - Huygens Principle, Interference",
+      "topic": "Ray Optics and Optical Instruments – Spherical Surfaces, Lenses and Power",
       "questions": [
         {
-          "question": "Huygens' principle states that every point on a wavefront:",
+          "question": "For refraction at a spherical surface from medium n₁ into medium n₂, the relation is:",
           "options": [
-            "Acts as a source of secondary wavelets",
-            "Absorbs all the light falling on it",
-            "Moves faster than the wave",
-            "Emits particles of light"
+            "n₂/u − n₁/v = (n₂ − n₁)/R",
+            "n₂/v − n₁/u = (n₂ − n₁)/R",
+            "n₁/v − n₂/u = (n₁ + n₂)/R",
+            "n₂/v + n₁/u = (n₂ − n₁)/R"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "u, v and R follow the Cartesian sign convention."
         },
         {
-          "question": "A wavefront is the locus of points that vibrate:",
+          "question": "Parallel light in air falls on a convex glass surface (n = 1.5) of radius 10 cm. The image forms:",
           "options": [
-            "In opposite phases",
-            "With different frequencies",
-            "With zero amplitude",
-            "In the same phase"
+            "10 cm inside the glass",
+            "20 cm inside the glass",
+            "15 cm inside the glass",
+            "30 cm inside the glass"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1.5/v = 0.5/10, so v = 30 cm."
         },
         {
-          "question": "The wavefront from a point source close by is:",
+          "question": "The lens maker's formula is:",
           "options": [
-            "Plane",
-            "Cylindrical",
-            "Spherical",
-            "Conical"
+            "1/f = (n₂₁ − 1)(1/R₁ − 1/R₂)",
+            "1/f = (n₂₁ + 1)(1/R₁ − 1/R₂)",
+            "1/f = n₂₁(1/R₁ − 1/R₂)",
+            "f = (n₂₁ − 1)(R₁ − R₂)"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "n₂₁ is the refractive index of the lens relative to the surrounding medium."
         },
         {
-          "question": "Light from a very distant source such as the Sun reaches Earth as a:",
+          "question": "The lens maker's formula assumes that the lens is:",
           "options": [
-            "Spherical wavefront",
-            "Cylindrical wavefront",
-            "Plane wavefront",
-            "Point"
+            "thick",
+            "spherical",
+            "thin",
+            "coloured"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its thickness is small compared with the radii."
         },
         {
-          "question": "The wavefront from a linear source such as an illuminated slit is:",
+          "question": "A double convex lens has both radii equal to 10 cm and n = 1.5. Its focal length is:",
           "options": [
-            "Spherical",
-            "Plane",
-            "Cylindrical",
-            "Conical"
+            "20 cm",
+            "5 cm",
+            "10 cm",
+            "15 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1/f = 0.5 × (1/10 + 1/10)."
         },
         {
-          "question": "A light ray is always:",
+          "question": "A convex glass lens (n = 1.5) is placed in water (n = 1.33). Its focal length:",
           "options": [
-            "Parallel to the wavefront",
-            "Perpendicular to the wavefront",
-            "At 45° to the wavefront",
-            "Inside the wavefront"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes negative"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "n₂₁ falls to about 1.13, so (n₂₁ − 1) is much smaller."
         },
         {
-          "question": "Huygens' principle can be used to derive the:",
+          "question": "A glass lens (n = 1.5) is placed in a liquid that also has n = 1.5. The lens:",
           "options": [
-            "Photoelectric equation",
-            "Law of radioactive decay",
-            "Bohr energy levels",
-            "Laws of reflection and refraction"
+            "becomes a stronger lens",
+            "becomes a diverging lens",
+            "doubles its focal length",
+            "behaves like a plane sheet"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "n₂₁ = 1, so 1/f = 0."
         },
         {
-          "question": "When light enters a denser medium, its wavelength:",
+          "question": "The thin lens formula is:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Stays the same",
-            "Becomes zero"
+            "1/v + 1/u = 1/f",
+            "1/v − 1/u = 1/f",
+            "v − u = f",
+            "1/u − 1/v = 1/f"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Note the minus sign, unlike the mirror formula."
         },
         {
-          "question": "Two sources are coherent when they have:",
+          "question": "The magnification produced by a thin lens is:",
           "options": [
-            "Different frequencies",
-            "Randomly changing phase difference",
-            "The same frequency and a constant phase difference",
-            "Different speeds"
+            "m = −v/u",
+            "m = u/v",
+            "m = −u/v",
+            "m = v/u"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "For a mirror it is −v/u."
         },
         {
-          "question": "Two separate light bulbs cannot act as coherent sources because:",
+          "question": "Using the Cartesian sign convention, the focal length of a convex lens is:",
           "options": [
-            "Their light is too dim",
-            "They are too far apart",
-            "They emit only one colour",
-            "Their phase difference changes randomly"
+            "negative",
+            "positive",
+            "zero",
+            "infinite"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "A concave lens has a negative focal length."
         },
         {
-          "question": "Constructive interference occurs when the path difference is:",
+          "question": "A convex lens is also called a:",
           "options": [
-            "nλ",
-            "(2n + 1)λ/2",
-            "λ/4",
-            "(2n + 1)λ"
+            "converging lens",
+            "diverging lens",
+            "plane lens",
+            "cylindrical lens"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It brings parallel rays together at its focus."
         },
         {
-          "question": "Destructive interference occurs when the path difference is:",
+          "question": "An object is 30 cm in front of a convex lens of focal length 20 cm. The image forms:",
           "options": [
-            "nλ",
-            "2nλ",
-            "Zero",
-            "(2n + 1)λ/2"
+            "12 cm on the other side",
+            "60 cm on the same side",
+            "60 cm on the other side",
+            "12 cm on the same side"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "1/v = 1/20 − 1/30 = 1/60."
         },
         {
-          "question": "Two coherent waves, each of intensity I₀, meet in phase. The resultant intensity is:",
+          "question": "The magnification produced by the convex lens in that case is:",
           "options": [
-            "2I₀",
-            "I₀",
-            "4I₀",
-            "Zero"
+            "−2",
+            "+2",
+            "−0.5",
+            "+0.5"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "m = v/u = 60/(−30): the image is real, inverted and twice the size."
         },
         {
-          "question": "The resultant intensity of two coherent waves of intensities I₁ and I₂ with phase difference φ is:",
+          "question": "An object at 2F in front of a convex lens forms an image that is:",
           "options": [
-            "I₁ + I₂",
-            "(I₁ + I₂) cos φ",
-            "I₁I₂ cos φ",
-            "I₁ + I₂ + 2√(I₁I₂) cos φ"
+            "at F, diminished, inverted",
+            "at infinity, magnified",
+            "at 2F, same size, erect",
+            "at 2F, same size, inverted"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This is the basis of the u = v = 2f method."
         },
         {
-          "question": "Two coherent waves have amplitudes a and 2a. The ratio of maximum to minimum intensity is:",
+          "question": "An object closer to a convex lens than its focal length gives an image that is:",
           "options": [
-            "4 : 1",
-            "3 : 1",
-            "9 : 1",
-            "2 : 1"
+            "real, inverted and magnified",
+            "virtual, erect and magnified",
+            "real, inverted and diminished",
+            "virtual, erect and diminished"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This is how a magnifying glass works."
         },
         {
-          "question": "Two coherent sources have intensities in the ratio 9 : 1. The ratio Imax : Imin in their interference pattern is:",
+          "question": "A concave lens of focal length 20 cm has an object 20 cm in front of it. The image is:",
           "options": [
-            "9 : 1",
-            "4 : 1",
-            "3 : 1",
-            "81 : 1"
+            "10 cm away, on the other side",
+            "20 cm away, on the object's side",
+            "10 cm away, on the object's side",
+            "at infinity"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "1/v = −1/20 − 1/20, so v = −10 cm."
         },
         {
-          "question": "A path difference of λ/2 corresponds to a phase difference of:",
+          "question": "If the lower half of a convex lens is covered, the image is:",
           "options": [
-            "π/2",
-            "π",
-            "2π",
-            "0"
+            "only the upper half",
+            "complete but dimmer",
+            "only the lower half",
+            "not formed at all"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Every part of the lens forms the whole image."
         },
         {
-          "question": "Phase difference φ and path difference Δx are related by:",
+          "question": "The power of a lens is:",
           "options": [
-            "φ = (λ/2π)Δx",
-            "φ = 2πλΔx",
-            "φ = Δx/λ²",
-            "φ = (2π/λ)Δx"
+            "P = 1/f, with f in metres",
+            "P = f, with f in metres",
+            "P = 1/f, with f in cm",
+            "P = f², with f in metres"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Converging lenses have positive power."
         },
         {
-          "question": "A path difference of λ/4 corresponds to a phase difference of:",
+          "question": "The SI unit of the power of a lens is the:",
           "options": [
-            "π/2",
-            "π",
-            "π/4",
-            "2π"
+            "watt (W)",
+            "joule (J)",
+            "lux (lx)",
+            "dioptre (D)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 D = 1 m⁻¹."
         },
         {
-          "question": "In an interference pattern, energy is:",
+          "question": "A lens of focal length −25 cm has a power of:",
           "options": [
-            "Destroyed at the dark fringes",
-            "Redistributed, and total energy is conserved",
-            "Created at the bright fringes",
-            "Lost completely"
+            "+4 D",
+            "−0.04 D",
+            "−4 D",
+            "−25 D"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "P = 1 ÷ (−0.25 m)."
         },
         {
-          "question": "In Young's double-slit experiment, coherent sources are obtained by:",
+          "question": "A lens of power +2.5 D has a focal length of:",
           "options": [
-            "Dividing the wavefront from a single source with two slits",
-            "Using two separate bulbs",
-            "Using two different lasers",
-            "Using sunlight and a bulb together"
+            "+40 cm",
+            "+25 cm",
+            "−40 cm",
+            "+2.5 cm"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "f = 1 ÷ 2.5 m."
         },
         {
-          "question": "According to Huygens' wave theory, the speed of light in a denser medium is:",
+          "question": "The power of two thin lenses in contact is:",
           "options": [
-            "More than in a rarer medium",
-            "Less than in a rarer medium",
-            "The same as in a rarer medium",
-            "Zero"
+            "P = P₁P₂",
+            "P = P₁ + P₂",
+            "1/P = 1/P₁ + 1/P₂",
+            "P = P₁ − P₂"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Equivalently, 1/f = 1/f₁ + 1/f₂."
         },
         {
-          "question": "Light from a galaxy moving away from us shows:",
+          "question": "Lenses of focal lengths +10 cm and −20 cm are placed in contact. The combination has a focal length of:",
           "options": [
-            "Red shift (wavelength increases)",
-            "Blue shift (wavelength decreases)",
-            "No change in wavelength",
-            "Polarisation only"
+            "−20 cm",
+            "+6.7 cm",
+            "−10 cm",
+            "+20 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1/f = 1/10 − 1/20 = 1/20."
         },
         {
-          "question": "The colours seen in a soap bubble or an oil film on water are due to:",
+          "question": "For a combination of lenses, the total magnification is:",
           "options": [
-            "Interference",
-            "Dispersion",
-            "Diffraction",
-            "Polarisation"
+            "m = m₁ + m₂",
+            "m = m₁/m₂",
+            "m = m₁m₂",
+            "m = m₁ − m₂"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Each lens magnifies the image of the one before."
         },
         {
-          "question": "When light is refracted from air into water, its frequency:",
+          "question": "A concave lens always forms images of real objects that are:",
           "options": [
-            "Stays the same",
-            "Increases",
-            "Decreases",
-            "Becomes zero"
+            "virtual, erect and diminished",
+            "real, inverted and magnified",
+            "real, erect and diminished",
+            "virtual, inverted and large"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is a diverging lens."
         }
       ]
     },
     {
       "week": 26,
-      "topic": "Wave Optics - Young's Double Slit, Diffraction, Polarisation",
+      "topic": "Ray Optics and Optical Instruments – The Prism and the Simple Microscope",
       "questions": [
         {
-          "question": "The fringe width in Young's double-slit experiment is:",
+          "question": "For a ray passing through a prism of angle A, the deviation δ satisfies:",
           "options": [
-            "β = λd/D",
-            "β = dD/λ",
-            "β = λD/d",
-            "β = λ/(dD)"
+            "A + δ = i − e",
+            "A + δ = i + e",
+            "A + δ = r₁ + r₂",
+            "A + δ = 2i"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "i is the angle of incidence and e the angle of emergence."
         },
         {
-          "question": "In Young's experiment, λ = 600 nm, D = 1 m and d = 1 mm. The fringe width is:",
+          "question": "Inside a prism of angle A, the angles of refraction at the two faces satisfy:",
           "options": [
-            "6 mm",
-            "0.06 mm",
-            "60 mm",
-            "0.6 mm"
+            "r₁ + r₂ = δ",
+            "r₁ + r₂ = i + e",
+            "r₁ + r₂ = 2A",
+            "r₁ + r₂ = A"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This comes from the geometry of the prism."
         },
         {
-          "question": "In Young's experiment, if the slit separation d is doubled, the fringe width:",
+          "question": "A graph of deviation against angle of incidence for a prism shows:",
           "options": [
-            "Doubles",
-            "Stays the same",
-            "Halves",
-            "Becomes four times"
+            "deviation rising steadily",
+            "a minimum value of deviation",
+            "deviation falling to zero",
+            "deviation staying constant"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This smallest deviation is D_m."
         },
         {
-          "question": "Young's double-slit apparatus is immersed in water (n = 4/3). The fringe width:",
+          "question": "At minimum deviation, the angle of incidence i and angle of emergence e are:",
           "options": [
-            "Becomes 3/4 of its value in air",
-            "Increases",
-            "Stays the same",
-            "Becomes zero"
+            "equal",
+            "in the ratio 2 : 1",
+            "both zero",
+            "both 90°"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Also r₁ = r₂."
         },
         {
-          "question": "The central fringe in Young's double-slit experiment (equal path lengths) is:",
+          "question": "At minimum deviation, the angle of refraction inside the prism is:",
           "options": [
-            "Bright",
-            "Dark",
-            "Absent",
-            "Always red"
+            "A",
+            "2A",
+            "A/2",
+            "A/3"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "r₁ = r₂ and r₁ + r₂ = A."
         },
         {
-          "question": "In Young's experiment with white light, the central fringe is white and the others are:",
+          "question": "At minimum deviation in an equilateral prism, the ray inside the prism is:",
           "options": [
-            "All white",
-            "Coloured",
-            "All dark",
-            "All red"
+            "parallel to the base",
+            "perpendicular to the base",
+            "along one face",
+            "totally reflected"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The path is symmetrical."
         },
         {
-          "question": "For single-slit diffraction (slit width a), the minima occur at:",
+          "question": "The refractive index of a prism in terms of A and D_m is:",
           "options": [
-            "a sin θ = (n + ½)λ",
-            "a cos θ = nλ",
-            "a sin θ = nλ",
-            "a = nλ sin θ"
+            "n = sin(A/2) / sin[(A + D_m)/2]",
+            "n = sin(A + D_m) / sin A",
+            "n = sin[(A − D_m)/2] / sin(A/2)",
+            "n = sin[(A + D_m)/2] / sin(A/2)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is the prism formula."
         },
         {
-          "question": "The width of the central maximum in single-slit diffraction (screen at distance D) is:",
+          "question": "A prism of angle 60° has a minimum deviation of 30°. Its refractive index is:",
           "options": [
-            "λD/a",
-            "2λD/a",
-            "λD/2a",
-            "2aD/λ"
+            "1.73",
+            "√2 ≈ 1.41",
+            "1.5",
+            "2"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "n = sin 45° ÷ sin 30°."
         },
         {
-          "question": "If the slit in a single-slit diffraction experiment is made narrower, the central maximum:",
-          "options": [
-            "Becomes narrower",
-            "Stays the same",
-            "Becomes wider",
-            "Disappears"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Diffraction is noticeable when the size of the obstacle or aperture is:",
-          "options": [
-            "Much larger than the wavelength",
-            "Comparable to the wavelength",
-            "Infinitely large",
-            "Zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Sound diffracts around buildings more easily than light because sound has a:",
-          "options": [
-            "Higher speed",
-            "Higher frequency",
-            "Transverse nature",
-            "Much longer wavelength"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Polarisation of light shows that light is a:",
-          "options": [
-            "Longitudinal wave",
-            "Stream of neutral particles",
-            "Sound wave",
-            "Transverse wave"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Sound waves in air cannot be polarised because they are:",
-          "options": [
-            "Longitudinal",
-            "Transverse",
-            "Too slow",
-            "Too loud"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Malus' law gives the transmitted intensity through an analyser as:",
-          "options": [
-            "I = I₀ cos θ",
-            "I = I₀ sin²θ",
-            "I = I₀/θ",
-            "I = I₀ cos²θ"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Unpolarised light of intensity I₀ passes through one polaroid. The transmitted intensity is:",
-          "options": [
-            "I₀",
-            "I₀/2",
-            "Zero",
-            "I₀/4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Unpolarised light passes through two polaroids whose axes are at 90°. The transmitted intensity is:",
-          "options": [
-            "I₀/2",
-            "I₀",
-            "I₀/4",
-            "Zero"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Unpolarised light of intensity I₀ passes through two polaroids with axes at 60°. The final intensity is:",
-          "options": [
-            "I₀/8",
-            "I₀/4",
-            "I₀/2",
-            "3I₀/8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Brewster's law states that at the polarising angle θ_B:",
-          "options": [
-            "sin θ_B = n",
-            "cos θ_B = n",
-            "tan θ_B = n",
-            "tan θ_B = 1/n"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "At Brewster's angle, the reflected and refracted rays are at an angle of:",
-          "options": [
-            "90°",
-            "0°",
-            "45°",
-            "180°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The Brewster angle for a medium of refractive index √3 is:",
+          "question": "An equilateral prism has refractive index √3. Its angle of minimum deviation is:",
           "options": [
             "30°",
             "45°",
             "60°",
             "90°"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "sin[(60° + D_m)/2] = √3 × 0.5, so (60° + D_m)/2 = 60°."
         },
         {
-          "question": "Light reflected at Brewster's angle is:",
+          "question": "For a thin prism of small angle A, the deviation is:",
           "options": [
-            "Completely plane polarised",
-            "Unpolarised",
-            "Absorbed completely",
-            "Unchanged in every way"
+            "δ = nA",
+            "δ = (n − 1)A",
+            "δ = (n + 1)A",
+            "δ = A/(n − 1)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Valid for small angles of incidence too."
         },
         {
-          "question": "Polaroid sunglasses are useful because they reduce:",
+          "question": "A thin prism of angle 5° is made of glass with n = 1.5. The deviation it produces is:",
           "options": [
-            "All ultraviolet light only",
-            "The infrared from the Sun",
-            "The speed of light",
-            "Glare from light reflected off surfaces"
+            "2.5°",
+            "7.5°",
+            "5°",
+            "10°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "δ = 0.5 × 5°."
         },
         {
-          "question": "In Young's experiment, the nth bright fringe is at a distance from the centre of:",
+          "question": "For a thin prism, the deviation is nearly independent of the:",
           "options": [
-            "y = (n + ½)λD/d",
-            "y = nλD/d",
-            "y = nλd/D",
-            "y = nD/λd"
+            "refractive index",
+            "prism angle",
+            "colour of light",
+            "angle of incidence"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "δ = (n − 1)A for small angles."
         },
         {
-          "question": "In Young's experiment, the fringe width is 0.5 mm. The distance of the 5th bright fringe from the central fringe is:",
+          "question": "In glass, which colour has the highest refractive index?",
           "options": [
-            "2.5 mm",
-            "0.1 mm",
-            "5 mm",
-            "2 mm"
+            "red",
+            "yellow",
+            "violet",
+            "green"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Violet light travels slowest in glass."
         },
         {
-          "question": "The resolving power of a telescope increases when its objective:",
+          "question": "A glass prism deviates violet light:",
           "options": [
-            "Has a smaller aperture",
-            "Has a larger aperture",
-            "Is used with longer wavelengths",
-            "Is made of coloured glass"
+            "more than red light",
+            "less than red light",
+            "the same as red light",
+            "not at all"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The refractive index is larger for violet."
+        },
+        {
+          "question": "The splitting of white light into its colours by a prism is called:",
+          "options": [
+            "diffraction",
+            "dispersion",
+            "polarisation",
+            "reflection"
+          ],
+          "answer": "B",
+          "explanation": "It happens because n depends on wavelength."
+        },
+        {
+          "question": "A prism splits white light into a spectrum because:",
+          "options": [
+            "glass adds colours to light",
+            "the prism absorbs white light",
+            "light reflects inside it",
+            "n depends on wavelength"
+          ],
+          "answer": "D",
+          "explanation": "Each colour is deviated by a different amount."
+        },
+        {
+          "question": "A simple microscope is:",
+          "options": [
+            "a concave lens of long focal length",
+            "a plane mirror and a prism",
+            "a convex lens of short focal length",
+            "two concave mirrors facing"
+          ],
+          "answer": "C",
+          "explanation": "It is also called a magnifying glass."
+        },
+        {
+          "question": "To use a simple microscope, the object is placed:",
+          "options": [
+            "within the focal length",
+            "beyond 2F",
+            "exactly at 2F",
+            "exactly at the focus"
+          ],
+          "answer": "A",
+          "explanation": "The lens then forms a virtual, magnified image."
+        },
+        {
+          "question": "The image formed by a simple microscope is:",
+          "options": [
+            "real, inverted and magnified",
+            "virtual, erect and magnified",
+            "real, erect and diminished",
+            "virtual, inverted and small"
+          ],
+          "answer": "B",
+          "explanation": "It is seen by looking through the lens."
+        },
+        {
+          "question": "The least distance of distinct vision D for a normal eye is about:",
+          "options": [
+            "2.5 cm",
+            "2.5 m",
+            "infinity",
+            "25 cm"
+          ],
+          "answer": "D",
+          "explanation": "It is also called the near point."
+        },
+        {
+          "question": "The magnification of a simple microscope when the image is at the near point D is:",
+          "options": [
+            "m = 1 + D/f",
+            "m = D/f − 1",
+            "m = f/D",
+            "m = 1 + f/D"
+          ],
+          "answer": "A",
+          "explanation": "This gives the largest magnification."
+        },
+        {
+          "question": "The magnification of a simple microscope when the image is at infinity is:",
+          "options": [
+            "m = f/D",
+            "m = 1 + D/f",
+            "m = D/f",
+            "m = D − f"
+          ],
+          "answer": "C",
+          "explanation": "This is more relaxing for the eye."
+        },
+        {
+          "question": "A simple microscope of focal length 5 cm forms an image at 25 cm. Its magnification is:",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "30"
+          ],
+          "answer": "C",
+          "explanation": "m = 1 + 25/5."
+        },
+        {
+          "question": "The angular magnification of an optical instrument is the ratio of the:",
+          "options": [
+            "angles subtended by image and object",
+            "image distance to object distance",
+            "focal length to the near point",
+            "object size to image size"
+          ],
+          "answer": "A",
+          "explanation": "It compares how large things look to the eye."
+        },
+        {
+          "question": "The magnifying power of a simple microscope increases when its focal length:",
+          "options": [
+            "increases",
+            "is doubled",
+            "equals D",
+            "decreases"
+          ],
+          "answer": "D",
+          "explanation": "m = D/f."
         }
       ]
     },
     {
       "week": 27,
-      "topic": "Dual Nature of Radiation - Photoelectric Effect",
+      "topic": "Ray Optics and Optical Instruments – The Compound Microscope and Telescopes",
       "questions": [
         {
-          "question": "The photoelectric effect is the emission of electrons from a metal surface when:",
+          "question": "In a compound microscope, the objective lens has:",
           "options": [
-            "It is heated strongly",
-            "Light of suitable frequency falls on it",
-            "It is placed in a magnetic field",
-            "It is cooled to low temperature"
+            "a very long focal length",
+            "a very short focal length",
+            "a negative focal length",
+            "no focal length at all"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It forms a real, magnified image of a tiny object."
         },
         {
-          "question": "The photoelectric effect was explained by Einstein using the idea of:",
+          "question": "The image formed by the objective of a compound microscope is:",
           "options": [
-            "Light as a continuous wave",
-            "Photons (quanta of light)",
-            "Sound waves",
-            "Magnetic monopoles"
+            "virtual, erect and magnified",
+            "real, erect and diminished",
+            "real, inverted and magnified",
+            "virtual, inverted and small"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The eyepiece then magnifies this image further."
         },
         {
-          "question": "The threshold frequency of a metal is the:",
+          "question": "In a compound microscope, the eyepiece acts as a:",
           "options": [
-            "Maximum frequency it can absorb",
-            "Frequency of its emitted electrons",
-            "Minimum frequency of light that can emit electrons from it",
-            "Frequency at which it melts"
+            "concave mirror",
+            "simple microscope",
+            "prism",
+            "diverging lens"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It produces a virtual, magnified final image."
         },
         {
-          "question": "If the light frequency is below the threshold frequency, increasing its intensity:",
+          "question": "Compared with the object, the final image in a compound microscope is:",
           "options": [
-            "Still produces no photoelectrons",
-            "Produces more photoelectrons",
-            "Produces faster photoelectrons",
-            "Lowers the threshold frequency"
+            "virtual and inverted",
+            "real and erect",
+            "virtual and erect",
+            "real and inverted"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The objective inverts it; the eyepiece does not turn it back."
         },
         {
-          "question": "For light above the threshold frequency, the photoelectric current is proportional to the:",
+          "question": "The magnification of a compound microscope with the final image at infinity is:",
           "options": [
-            "Intensity of light",
-            "Frequency of light",
-            "Wavelength of light",
-            "Work function of the metal"
+            "m = f_o/f_e",
+            "m = (f_o/L)(f_e/D)",
+            "m = L + D",
+            "m = (L/f_o)(D/f_e)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "L is the tube length."
         },
         {
-          "question": "The maximum kinetic energy of photoelectrons depends on the:",
+          "question": "In that formula, L is the:",
           "options": [
-            "Frequency of the light, not its intensity",
-            "Intensity of the light only",
-            "Area of the metal surface",
-            "Distance from the light source"
+            "least distance of vision",
+            "eyepiece focal length",
+            "tube length",
+            "object distance"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is the distance between the second focal point of the objective and the first focal point of the eyepiece."
         },
         {
-          "question": "The stopping potential depends on the:",
+          "question": "A microscope has f_o = 1 cm, f_e = 2 cm and L = 20 cm. With D = 25 cm and the image at infinity, its magnification is:",
           "options": [
-            "Intensity of the light",
-            "Size of the metal plate",
-            "Time of exposure",
-            "Frequency of the light and the work function of the metal"
+            "250",
+            "50",
+            "500",
+            "25"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "m = (20/1) × (25/2)."
         },
         {
-          "question": "Photoelectric emission begins:",
+          "question": "The magnification of an eyepiece forming its image at the near point is:",
           "options": [
-            "After several seconds",
-            "After several minutes",
-            "Almost instantly (within about 10⁻⁹ s)",
-            "Only after the metal heats up"
+            "D/f_e − 1",
+            "1 + D/f_e",
+            "f_e/D",
+            "1 + f_e/D"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It acts as a simple microscope."
         },
         {
-          "question": "The work function of a metal is the:",
+          "question": "The magnification of a compound microscope increases with a:",
           "options": [
-            "Minimum energy needed to remove an electron from its surface",
-            "Energy of the incident photon",
-            "Kinetic energy of a photoelectron",
-            "Energy needed to melt the metal"
+            "shorter tube, longer focal lengths",
+            "shorter tube, shorter focal lengths",
+            "longer tube, longer focal lengths",
+            "longer tube, shorter focal lengths"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "m = (L/f_o)(D/f_e)."
         },
         {
-          "question": "The work function of a metal is commonly expressed in:",
+          "question": "In a refracting telescope, the objective lens has:",
           "options": [
-            "Watts",
-            "Electron volts (eV)",
-            "Volts per metre",
-            "Newtons"
+            "a short focal length",
+            "a negative focal length",
+            "a long focal length",
+            "zero aperture"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The eyepiece has a short focal length."
         },
         {
-          "question": "1 electron volt (eV) is equal to:",
+          "question": "The magnification of a refracting telescope in normal adjustment is:",
           "options": [
-            "1.6 × 10¹⁹ J",
-            "9.1 × 10⁻³¹ J",
-            "6.63 × 10⁻³⁴ J",
-            "1.6 × 10⁻¹⁹ J"
+            "f_o/f_e",
+            "f_e/f_o",
+            "f_o × f_e",
+            "f_o + f_e"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The final image is at infinity."
         },
         {
-          "question": "At a fixed frequency above threshold, the saturation photocurrent increases when the:",
+          "question": "In normal adjustment, the length of a refracting telescope's tube is:",
           "options": [
-            "Frequency of light decreases",
-            "Stopping potential increases",
-            "Work function increases",
-            "Intensity of light increases"
+            "f_o − f_e",
+            "f_o + f_e",
+            "f_o/f_e",
+            "f_o × f_e"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The focal points of the two lenses coincide."
         },
         {
-          "question": "The stopping potential for a metal is 2 V. The maximum kinetic energy of the photoelectrons is:",
+          "question": "A telescope has f_o = 100 cm and f_e = 1 cm. In normal adjustment its magnification is:",
           "options": [
-            "2 eV",
-            "1 eV",
-            "4 eV",
-            "0.5 eV"
+            "101",
+            "99",
+            "0.01",
+            "100"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "m = 100/1."
         },
         {
-          "question": "The wave theory of light cannot explain the:",
+          "question": "The length of that telescope in normal adjustment is:",
           "options": [
-            "Interference of light",
-            "Existence of a threshold frequency in the photoelectric effect",
-            "Diffraction of light",
-            "Polarisation of light"
+            "101 cm",
+            "99 cm",
+            "100 cm",
+            "1 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "L = 100 + 1."
         },
         {
-          "question": "The photoelectric effect is evidence for the:",
+          "question": "A telescope has an objective of focal length 15 m and an eyepiece of 1 cm. Its magnification is:",
           "options": [
-            "Wave nature of light only",
-            "Longitudinal nature of light",
-            "Existence of the nucleus",
-            "Particle nature of light"
+            "150",
+            "15",
+            "1,500",
+            "15,000"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "15 m = 1,500 cm."
         },
         {
-          "question": "Photocells are used in:",
+          "question": "Using that 15 m objective, the image of the Moon (diameter 3.48 × 10⁶ m, distance 3.8 × 10⁸ m) has a diameter of about:",
           "options": [
-            "Automatic doors and burglar alarms",
-            "Electric heaters",
-            "Transformers",
-            "Magnetic compasses"
+            "1.37 cm",
+            "137 cm",
+            "13.7 cm",
+            "0.137 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Image size = f_o × (3.48 × 10⁶ ÷ 3.8 × 10⁸)."
         },
         {
-          "question": "Caesium and other alkali metals emit photoelectrons even with visible light because they have:",
+          "question": "In normal adjustment, the final image of an astronomical telescope is at:",
           "options": [
-            "A low work function",
-            "A high work function",
-            "A high melting point",
-            "A large nucleus"
+            "infinity",
+            "the near point",
+            "the objective's focus",
+            "the eye lens"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This lets the eye view it relaxed."
         },
         {
-          "question": "A graph of stopping potential against frequency of light is a:",
+          "question": "The final image in an astronomical telescope is:",
           "options": [
-            "Parabola",
-            "Horizontal line",
-            "Straight line with slope h/e",
-            "Circle"
+            "erect",
+            "real at the eye",
+            "unmagnified",
+            "inverted"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Inversion does not matter for viewing stars."
         },
         {
-          "question": "On a graph of stopping potential against frequency, the intercept on the frequency axis gives the:",
+          "question": "A telescope mainly works by:",
           "options": [
-            "Planck constant",
-            "Work function in joules",
-            "Maximum kinetic energy",
-            "Threshold frequency"
+            "making the object physically bigger",
+            "increasing the angle subtended",
+            "bringing the object closer to us",
+            "reducing light from the object"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The object appears larger to the eye."
         },
         {
-          "question": "If the intensity of light is doubled at a fixed frequency above threshold:",
+          "question": "A larger objective aperture gives a telescope:",
           "options": [
-            "The maximum kinetic energy doubles",
-            "The photocurrent doubles and the maximum kinetic energy stays the same",
-            "The stopping potential doubles",
-            "Emission stops"
+            "less light-gathering power",
+            "a shorter tube length",
+            "a dimmer image",
+            "more light-gathering power"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Faint stars become visible."
         },
         {
-          "question": "The energy of a photon of frequency ν is:",
+          "question": "A short focal length eyepiece is used in a telescope to give:",
           "options": [
-            "E = h/ν",
-            "E = hλ",
-            "E = ν/h",
-            "E = hν"
+            "a much longer tube",
+            "higher magnification",
+            "a much dimmer image",
+            "a wider field of view"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "m = f_o/f_e."
         },
         {
-          "question": "The value of Planck's constant h is about:",
+          "question": "In a reflecting telescope, the objective is a:",
           "options": [
-            "6.63 × 10³⁴ J s",
-            "1.6 × 10⁻¹⁹ J s",
-            "6.63 × 10⁻³⁴ J s",
-            "3 × 10⁸ J s"
+            "concave mirror",
+            "convex lens",
+            "plane mirror",
+            "concave lens"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It collects and focuses the light."
         },
         {
-          "question": "The energy of a photon of frequency 6 × 10¹⁴ Hz is about:",
+          "question": "Large modern telescopes use mirrors rather than lenses partly because:",
           "options": [
-            "1.1 × 10⁻⁴⁸ J",
-            "4 × 10⁻²⁰ J",
-            "4 × 10⁻¹⁹ J",
-            "4 × 10⁻¹⁸ J"
+            "mirrors are always cheaper to make",
+            "lenses cannot focus starlight",
+            "mirrors have no chromatic aberration",
+            "mirrors magnify without any lens"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A large mirror can also be supported over its whole back."
         },
         {
-          "question": "Using E (in eV) ≈ 1240/λ (in nm), a photon of wavelength 620 nm has energy:",
+          "question": "A Cassegrain telescope uses a:",
           "options": [
-            "0.5 eV",
-            "1240 eV",
-            "2 eV",
-            "4 eV"
+            "concave primary, convex secondary",
+            "convex primary, concave secondary",
+            "pair of concave lenses only",
+            "single plane mirror only"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The secondary sends the light through a hole in the primary to the eyepiece."
         },
         {
-          "question": "Increasing the frequency of light (above threshold) at constant intensity:",
+          "question": "Compared with a large lens, a large telescope mirror is easier to build because:",
           "options": [
-            "Decreases the maximum kinetic energy",
-            "Increases the maximum kinetic energy of photoelectrons",
-            "Leaves the maximum kinetic energy unchanged",
-            "Stops photoemission"
+            "it needs no polishing at all",
+            "it is transparent to light",
+            "it has no weight to carry",
+            "it can be supported over its back"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A big lens can be held only at its rim and may sag."
         }
       ]
     },
     {
       "week": 28,
-      "topic": "Dual Nature of Radiation - Einstein's Equation, de Broglie",
+      "topic": "Wave Optics – Huygens' Principle",
       "questions": [
         {
-          "question": "Einstein's photoelectric equation is:",
+          "question": "A wavefront is a surface on which all points:",
           "options": [
-            "K_max = hν − φ₀",
-            "K_max = hν + φ₀",
-            "K_max = φ₀ − hν",
-            "K_max = hν/φ₀"
+            "have the same amplitude only",
+            "oscillate in the same phase",
+            "move at different speeds",
+            "are at rest at every instant"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is a surface of constant phase."
         },
         {
-          "question": "The work function φ₀ and threshold frequency ν₀ are related by:",
+          "question": "The energy of a light wave travels in a direction that is:",
           "options": [
-            "φ₀ = ν₀/h",
-            "φ₀ = h/ν₀",
-            "φ₀ = hν₀²",
-            "φ₀ = hν₀"
+            "parallel to the wavefront",
+            "at 45° to the wavefront",
+            "along the wavefront's edge",
+            "perpendicular to the wavefront"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Rays are normals to the wavefronts."
         },
         {
-          "question": "A metal has a work function of 2 eV. Photons of 5 eV fall on it. The maximum kinetic energy of photoelectrons is:",
+          "question": "A point source in a uniform medium produces wavefronts that are:",
           "options": [
-            "7 eV",
-            "3 eV",
-            "2.5 eV",
-            "10 eV"
+            "plane",
+            "cylindrical",
+            "spherical",
+            "conical"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The disturbance spreads equally in all directions."
         },
         {
-          "question": "Photons of 5 eV fall on a metal of work function 2 eV. The stopping potential is:",
+          "question": "Far from a point source, a small part of a spherical wavefront is nearly:",
           "options": [
-            "5 V",
-            "2 V",
-            "3 V",
-            "7 V"
+            "plane",
+            "cylindrical",
+            "conical",
+            "elliptical"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Light from the distant Sun arrives as plane wavefronts."
         },
         {
-          "question": "A metal has a work function of 2.48 eV. Using λ₀ (nm) ≈ 1240/φ₀ (eV), its threshold wavelength is:",
+          "question": "Light from a linear source such as a slit produces wavefronts that are:",
           "options": [
-            "248 nm",
-            "1240 nm",
-            "500 nm",
-            "400 nm"
+            "spherical",
+            "cylindrical",
+            "plane",
+            "conical"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Points at the same distance from the line lie on a cylinder."
         },
         {
-          "question": "A metal has a work function of 4.14 eV. Its threshold frequency is about:",
+          "question": "According to Huygens' principle, each point on a wavefront acts as a source of:",
           "options": [
-            "1 × 10¹⁴ Hz",
-            "4.14 × 10¹⁵ Hz",
-            "6.6 × 10¹⁴ Hz",
-            "1 × 10¹⁵ Hz"
+            "primary rays",
+            "electric charges",
+            "standing waves",
+            "secondary wavelets"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "These wavelets spread out in all directions with the wave's speed."
         },
         {
-          "question": "The de Broglie wavelength of a particle of momentum p is:",
+          "question": "The new wavefront after a time t is the:",
           "options": [
-            "λ = p/h",
-            "λ = h/p",
-            "λ = hp",
-            "λ = h/p²"
+            "forward envelope of the wavelets",
+            "backward envelope of the wavelets",
+            "centre of each wavelet",
+            "first wavelet only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is the common tangent surface drawn in the forward direction."
         },
         {
-          "question": "If the speed of a particle is doubled, its de Broglie wavelength:",
+          "question": "In a medium where light travels at speed v, a secondary wavelet's radius after time τ is:",
           "options": [
-            "Doubles",
-            "Halves",
-            "Stays the same",
-            "Becomes four times"
+            "v/τ",
+            "τ/v",
+            "vτ",
+            "v²τ"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Distance = speed × time."
         },
         {
-          "question": "The de Broglie wavelength of an electron accelerated through V volts is about:",
+          "question": "Huygens' construction ignores the backwave because:",
           "options": [
-            "1.227√V nm",
-            "12.27/V nm",
-            "1.227/√V nm",
-            "1.227V nm"
+            "it moves faster than light",
+            "it is always absorbed",
+            "its amplitude is zero",
+            "it has no frequency"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is the usual explanation for no backward wave."
         },
         {
-          "question": "An electron is accelerated through 100 V. Its de Broglie wavelength is about:",
+          "question": "Using Huygens' principle, the law of reflection follows because:",
           "options": [
-            "1.227 nm",
-            "12.27 nm",
-            "0.1227 nm",
-            "0.01227 nm"
+            "the wave speed is unchanged",
+            "the wave speed doubles",
+            "the frequency halves",
+            "the wavelength becomes zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Incident and reflected wavelets travel in the same medium."
         },
         {
-          "question": "The Davisson–Germer experiment confirmed the:",
+          "question": "By Huygens' principle, the angle of reflection is:",
           "options": [
-            "Wave nature of electrons",
-            "Particle nature of light",
-            "Existence of the nucleus",
-            "Existence of neutrons"
+            "greater than the angle of incidence",
+            "less than the angle of incidence",
+            "always 90°",
+            "equal to the angle of incidence"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The triangles in the construction are congruent."
         },
         {
-          "question": "A proton and an electron have the same kinetic energy. Which has the longer de Broglie wavelength?",
+          "question": "When light refracts, the ratio sin i / sin r equals:",
           "options": [
-            "The proton",
-            "The electron",
-            "Both have equal wavelengths",
-            "Neither has a wavelength"
+            "v₂/v₁",
+            "v₁/v₂",
+            "v₁v₂",
+            "v₁ − v₂"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This follows directly from the wavefront construction."
         },
         {
-          "question": "A proton and an electron have the same momentum. Their de Broglie wavelengths are:",
+          "question": "Huygens' theory predicts that light bends towards the normal entering a denser medium because:",
           "options": [
-            "Longer for the electron",
-            "Longer for the proton",
-            "Equal",
-            "Both zero"
+            "it travels faster there",
+            "its frequency rises there",
+            "it gains energy there",
+            "it travels slower there"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This was later confirmed by experiment."
         },
         {
-          "question": "The de Broglie wavelength of a particle of mass m and kinetic energy K is:",
+          "question": "When light passes from air into glass, its frequency:",
           "options": [
-            "λ = h√(2mK)",
-            "λ = √(2mK)/h",
-            "λ = h/(2mK)",
-            "λ = h/√(2mK)"
+            "increases",
+            "stays the same",
+            "decreases",
+            "becomes zero"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The frequency is set by the source."
         },
         {
-          "question": "We do not notice the wave nature of a moving cricket ball because its de Broglie wavelength is:",
+          "question": "Light of wavelength λ in vacuum enters a medium of refractive index n. Its wavelength becomes:",
           "options": [
-            "Far too large",
-            "Exactly zero",
-            "Equal to its size",
-            "Far too small"
+            "λ/n",
+            "nλ",
+            "λ + n",
+            "λ"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Speed falls by n while frequency stays fixed."
         },
         {
-          "question": "The momentum of a photon of wavelength λ is:",
+          "question": "The refractive index n of a medium in terms of the speed of light is:",
           "options": [
-            "p = hλ",
-            "p = λ/h",
-            "p = hc/λ",
-            "p = h/λ"
+            "n = v/c",
+            "n = cv",
+            "n = c/v",
+            "n = c − v"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "c is the speed of light in vacuum."
         },
         {
-          "question": "Matter waves (de Broglie waves) are associated with:",
+          "question": "The relation n₁ sin i = n₂ sin r is known as:",
           "options": [
-            "Any moving particle",
-            "Only charged particles",
-            "Only photons",
-            "Only particles at rest"
+            "Snell's law",
+            "Huygens' law",
+            "Brewster's law",
+            "Malus's law"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It can be derived from Huygens' construction."
         },
         {
-          "question": "An electron microscope has better resolution than an optical microscope because electrons have:",
+          "question": "Light travels at 2.25 × 10⁸ m s⁻¹ in water. The refractive index of water is about:",
           "options": [
-            "A much smaller wavelength",
-            "A much larger wavelength",
-            "No charge",
-            "No mass"
+            "1.5",
+            "0.75",
+            "2.25",
+            "1.33"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "n = 3 × 10⁸ ÷ 2.25 × 10⁸."
         },
         {
-          "question": "The rest mass of a photon is:",
+          "question": "Light passes from glass (n = 1.5) into water (n = 1.33). Its speed:",
           "options": [
-            "9.1 × 10⁻³¹ kg",
-            "Zero",
-            "1.67 × 10⁻²⁷ kg",
-            "1 u"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Water has a lower refractive index."
         },
         {
-          "question": "Photons of 4 eV fall on a metal of work function 2.5 eV. The maximum kinetic energy of the photoelectrons is:",
+          "question": "Light passes from a denser medium into a rarer one. The refracted wavefront:",
           "options": [
-            "1.5 eV",
-            "6.5 eV",
-            "4 eV",
-            "2.5 eV"
+            "bends towards the normal",
+            "travels straight on",
+            "bends away from the normal",
+            "reflects back totally"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The wavelets move faster in the rarer medium."
         },
         {
-          "question": "In terms of the stopping potential V₀, Einstein's equation can be written as:",
+          "question": "A plane wavefront passes through a thin convex lens. It emerges as a:",
           "options": [
-            "eV₀ = hν + φ₀",
-            "V₀ = hν",
-            "eV₀ = φ₀ − hν",
-            "eV₀ = hν − φ₀"
+            "diverging spherical wavefront",
+            "converging spherical wavefront",
+            "plane wavefront",
+            "cylindrical wavefront"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The centre of the lens is thickest, so the central part is delayed most."
         },
         {
-          "question": "The slope of the graph of stopping potential V₀ against frequency ν is:",
+          "question": "A plane wavefront passes through a thin prism. It emerges as a:",
           "options": [
-            "e/h",
-            "h/e",
-            "h",
-            "φ₀"
+            "tilted plane wavefront",
+            "converging spherical wavefront",
+            "diverging spherical wavefront",
+            "cylindrical wavefront"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The thicker base delays the lower part."
         },
         {
-          "question": "If the kinetic energy of an electron becomes four times, its de Broglie wavelength becomes:",
+          "question": "A plane wavefront reflects from a concave mirror. It becomes a:",
           "options": [
-            "Half",
-            "Double",
-            "One-fourth",
-            "Unchanged"
+            "diverging spherical wavefront",
+            "plane wavefront",
+            "cylindrical wavefront",
+            "converging spherical wavefront"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It converges to the focus."
         },
         {
-          "question": "The de Broglie wavelength of a 1 kg mass moving at 1 m/s is about:",
+          "question": "The time taken by light to travel from one wavefront to the next along any ray is:",
           "options": [
-            "1 m",
-            "6.63 × 10³⁴ m",
-            "6.63 × 10⁻³⁴ m",
-            "Zero"
+            "greatest for the central ray",
+            "least for the central ray",
+            "the same for all rays",
+            "zero for every ray"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is why lenses form sharp images."
         },
         {
-          "question": "Light is said to have a dual nature because it:",
+          "question": "Huygens' principle treats light as a:",
           "options": [
-            "Shows wave behaviour (interference) and particle behaviour (photoelectric effect)",
-            "Has two colours",
-            "Travels at two different speeds",
-            "Is both a sound and a light wave"
+            "wave",
+            "stream of particles",
+            "beam of electrons",
+            "set of charges"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Newton's corpuscular model predicted light speeds up in water, which experiment disproved."
         }
       ]
     },
