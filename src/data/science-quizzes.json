@@ -82863,1025 +82863,1125 @@
     },
     {
       "week": 37,
-      "topic": "Ecology and Environment — Advanced",
+      "topic": "Electricity – Ohm's Law, Resistance and Resistivity",
       "questions": [
         {
-          "question": "An ecological pyramid shows energy flow. At each trophic level, energy is approximately:",
+          "question": "Ohm's law states that, at constant temperature, the current through a conductor is:",
           "options": [
-            "10% of the previous level (90% lost)",
-            "50% of previous level",
-            "Same as previous level",
-            "More than previous level"
+            "inversely proportional to the potential difference",
+            "directly proportional to the potential difference",
+            "independent of the potential difference",
+            "proportional to the square of the voltage"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "V = IR, where R is constant."
         },
         {
-          "question": "In a pyramid of biomass, secondary consumers have:",
+          "question": "The SI unit of resistance is the:",
           "options": [
-            "No biomass",
-            "More biomass than producers",
-            "Equal biomass to primary consumers",
-            "Less total biomass than primary consumers"
+            "ohm (Ω)",
+            "ampere (A)",
+            "volt (V)",
+            "watt (W)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1 Ω = 1 V/A."
         },
         {
-          "question": "Ecological succession is the process of:",
+          "question": "A 12 V battery is connected to a 3 Ω resistor. The current is:",
           "options": [
-            "Communities changing over time toward a stable state",
-            "Organisms dying",
-            "Evolution of species",
-            "Extinction events"
+            "36 A",
+            "0.25 A",
+            "4 A",
+            "15 A"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "I = V ÷ R = 12 ÷ 3."
         },
         {
-          "question": "Primary succession occurs on:",
+          "question": "A current of 0.5 A flows through a 20 Ω resistor. The potential difference across it is:",
           "options": [
-            "Developed land",
-            "Disturbed areas (previous organisms existed)",
-            "Bare rock or newly formed habitat (no previous organisms)",
-            "Deep ocean"
+            "10 V",
+            "40 V",
+            "0.025 V",
+            "20.5 V"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "V = IR = 0.5 × 20."
         },
         {
-          "question": "Secondary succession occurs after:",
+          "question": "An electric heater draws 4 A from a 220 V supply. Its resistance is:",
           "options": [
-            "First colonization",
-            "Disturbance like forest fire or cultivation",
-            "Climate change",
-            "Geological changes"
+            "880 Ω",
+            "0.018 Ω",
+            "224 Ω",
+            "55 Ω"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "R = V ÷ I = 220 ÷ 4."
         },
         {
-          "question": "Pioneer species in primary succession are typically:",
+          "question": "For an ohmic conductor, a graph of V against I is:",
           "options": [
-            "Agricultural crops",
-            "Large trees",
-            "Animals",
-            "Lichens and mosses (hardy, no soil needed)"
+            "a curve that rises very steeply",
+            "a straight line through the origin",
+            "a horizontal straight line",
+            "a circle centred on the origin"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The gradient gives the resistance."
         },
         {
-          "question": "Biodiversity includes:",
+          "question": "If the potential difference across a fixed resistor is doubled, the current:",
           "options": [
-            "Only large organisms",
-            "Only species count",
-            "Genetic diversity, species diversity, and ecosystem diversity",
-            "Only plants"
+            "halves",
+            "stays the same",
+            "doubles",
+            "becomes four times as large"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Current is proportional to voltage."
         },
         {
-          "question": "Hotspots are regions with:",
+          "question": "A component used to vary the current in a circuit by changing resistance is a:",
           "options": [
-            "High species diversity and endemism (found nowhere else)",
-            "High temperature",
-            "High rainfall",
-            "Recently discovered species"
+            "fuse",
+            "rheostat",
+            "voltmeter",
+            "cell"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is a variable resistor."
         },
         {
-          "question": "Conservation strategies include:",
+          "question": "The resistance of a wire increases if its length is:",
           "options": [
-            "Only hunting bans",
-            "Protected areas, legal protection, habitat restoration, captive breeding",
-            "Only breeding in zoos",
-            "Preventing all human activity"
+            "increased",
+            "decreased",
+            "kept the same",
+            "painted"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "R is proportional to length."
         },
         {
-          "question": "The biosphere is divided into:",
+          "question": "The resistance of a wire decreases if its cross-sectional area is:",
           "options": [
-            "Mountain ranges",
-            "Only continents",
-            "Countries",
-            "Biomes (large geographic regions with characteristic climate and organisms)"
+            "decreased",
+            "kept the same",
+            "coated in plastic",
+            "increased"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "R is inversely proportional to area."
         },
         {
-          "question": "Sustainable development aims to:",
+          "question": "A wire has a resistance of 10 Ω. A wire of the same material and thickness but twice as long has resistance:",
           "options": [
-            "Maximize short-term profit",
-            "Meet present needs without compromising future generations",
-            "Prevent all economic growth",
-            "Focus only on environment"
+            "5 Ω",
+            "10 Ω",
+            "20 Ω",
+            "40 Ω"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Resistance doubles with length."
         },
         {
-          "question": "An ecosystem consists of:",
+          "question": "A wire's diameter is doubled while its length stays the same. Its resistance becomes:",
           "options": [
-            "Only plants",
-            "Only animals",
-            "Living organisms and their physical environment",
-            "Only microorganisms"
+            "one quarter",
+            "one half",
+            "double",
+            "four times"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Doubling the diameter makes the area four times larger."
         },
         {
-          "question": "Nitrogen cycle involves conversion of:",
+          "question": "Resistivity (ρ) is related to resistance by:",
           "options": [
-            "N₂ to NO₃⁻ and back through decomposition",
-            "O₂ to N₂",
-            "NH₃ to O₂",
-            "N₂ to NH₂"
+            "R = ρA/L",
+            "R = ρL/A",
+            "R = ρLA",
+            "R = L/(ρA)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "L is length and A is cross-sectional area."
         },
         {
-          "question": "Carbon cycle includes processes like:",
+          "question": "The SI unit of resistivity is the:",
           "options": [
-            "Only combustion",
-            "Only photosynthesis",
-            "Only respiration",
-            "Photosynthesis, respiration, combustion, fossilization"
+            "ohm per metre (Ω/m)",
+            "ohm (Ω)",
+            "volt metre (V m)",
+            "ohm metre (Ω m)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Resistivity is a property of the material."
         },
         {
-          "question": "Phosphorus cycle differs from carbon and nitrogen cycles because:",
+          "question": "Resistivity depends on:",
           "options": [
-            "Phosphorus is more abundant",
-            "P doesn't have atmospheric form; it's primarily in rocks and water",
-            "Plants cannot use phosphorus",
-            "Phosphorus cycles very quickly"
+            "the length of the wire only",
+            "the thickness of the wire only",
+            "the material and its temperature",
+            "the current through the wire"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It does not depend on the wire's shape or size."
         },
         {
-          "question": "Sustainable Development Goals (SDGs) include:",
+          "question": "Copper is used for connecting wires because it has:",
           "options": [
-            "17 goals covering environmental, social, and economic dimensions",
-            "Only environmental goals",
-            "Only economic goals",
-            "Only poverty reduction"
+            "a very low resistivity",
+            "a very high resistivity",
+            "a very low melting point",
+            "no free electrons at all"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Its resistivity is about 1.7 × 10⁻⁸ Ω m."
         },
         {
-          "question": "In energy pyramid, tertiary consumers represent approximately:",
+          "question": "Heating elements in toasters and irons are often made of nichrome because it:",
           "options": [
-            "50% of producer's energy",
-            "10% of producer's energy",
-            "0.1% of producer's energy",
-            "100% of producer's energy"
+            "has very low resistivity and melts easily",
+            "has high resistivity and does not oxidise easily",
+            "is an insulator that carries no current",
+            "is cheaper than any other material"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Nichrome is an alloy of nickel and chromium."
         },
         {
-          "question": "Climax community is:",
+          "question": "Materials with a very high resistivity, such as glass and rubber, are:",
           "options": [
-            "Most diverse community",
-            "First community to colonize",
-            "Final stable community after succession",
-            "Fastest-growing community"
+            "conductors",
+            "superconductors",
+            "alloys",
+            "insulators"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "They are used to cover wires for safety."
         },
         {
-          "question": "Endemic species are:",
+          "question": "Alloys generally have a resistivity that is:",
           "options": [
-            "Found everywhere",
-            "Found naturally in only one location",
-            "Recently discovered species",
-            "Extinct species"
+            "higher than that of their constituent metals",
+            "lower than that of their constituent metals",
+            "exactly zero in all conditions",
+            "the same as that of pure copper"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This makes them useful for resistors and heating elements."
         },
         {
-          "question": "Habitat fragmentation threatens biodiversity by:",
+          "question": "The resistance of most metal wires increases when their temperature:",
           "options": [
-            "Isolating populations, reducing gene flow, increasing extinction risk",
-            "Increasing habitat area",
-            "Improving connectivity",
-            "Reducing predation"
+            "falls",
+            "stays the same",
+            "rises",
+            "is measured"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The atoms vibrate more and obstruct electrons."
         },
         {
-          "question": "Invasive species are problematic because they:",
+          "question": "A wire 2 m long with area 1 × 10⁻⁶ m² is made of copper (ρ = 1.7 × 10⁻⁸ Ω m). Its resistance is:",
           "options": [
-            "Cannot reproduce",
-            "Are always large animals",
-            "Only affect plants",
-            "Outcompete native species, disrupt ecosystems, lack natural predators"
+            "0.017 Ω",
+            "3.4 Ω",
+            "0.034 Ω",
+            "34 Ω"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "R = (1.7 × 10⁻⁸ × 2) ÷ (1 × 10⁻⁶)."
         },
         {
-          "question": "Protected areas like national parks serve to:",
+          "question": "Ohm's law is named after:",
           "options": [
-            "Conserve biodiversity, prevent habitat loss, allow sustainable use",
-            "Eliminate all human activity",
-            "Only protect endangered species",
-            "Only protect plants"
+            "Georg Simon Ohm",
+            "Alessandro Volta",
+            "André-Marie Ampère",
+            "Michael Faraday"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "He published his results in 1827."
         },
         {
-          "question": "Trophic levels in an ecosystem are determined by:",
+          "question": "A torch bulb has a resistance of 6 Ω and a current of 0.5 A. The voltage of its battery is:",
           "options": [
-            "Size of organism",
-            "Geographic location",
-            "How organisms obtain energy (producer, consumer, decomposer)",
-            "Evolutionary history"
+            "12 V",
+            "1.5 V",
+            "6.5 V",
+            "3 V"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "V = 0.5 × 6."
         },
         {
-          "question": "Succession on abandoned agricultural land is classified as:",
+          "question": "Thicker cables are used for high-current appliances, such as cookers, because they:",
           "options": [
-            "Primary succession",
-            "Secondary succession",
-            "No succession occurs",
-            "Ecological regression"
+            "have higher resistance and heat up more",
+            "have lower resistance and heat up less",
+            "carry no current at all",
+            "make the appliance much lighter"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Thin wires could overheat."
         },
         {
-          "question": "The 10% rule in ecology states that:",
+          "question": "Two wires of the same material have the same length. Wire A is thicker. Wire A has:",
           "options": [
-            "10% of mutations are beneficial",
-            "10% of organisms are producers",
-            "10% of species are endangered",
-            "Only ~10% of energy transfers to the next trophic level"
+            "higher resistance",
+            "the same resistance",
+            "no resistance",
+            "lower resistance"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Greater area means lower resistance."
         }
       ]
     },
     {
       "week": 38,
-      "topic": "Science and Society",
+      "topic": "Electricity – Resistors in Series and Parallel",
       "questions": [
         {
-          "question": "Biotechnology is the use of:",
+          "question": "In a series circuit, the current through each resistor is:",
           "options": [
-            "Only medical treatments",
-            "Only chemicals",
-            "Living organisms and their products to solve problems and improve life",
-            "Only agriculture"
+            "different in each one",
+            "the same",
+            "zero in the last one",
+            "largest in the first one"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "There is only one path for the charge."
         },
         {
-          "question": "Genetic engineering involves:",
+          "question": "The total resistance of resistors in series is:",
           "options": [
-            "Natural mutation",
-            "Selective breeding only",
-            "Manipulating DNA to introduce desired traits into organisms",
-            "Environmental adaptation"
+            "R₁ + R₂ + R₃",
+            "1/R₁ + 1/R₂ + 1/R₃",
+            "R₁ × R₂ × R₃",
+            "the smallest resistance"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Resistances in series simply add."
         },
         {
-          "question": "Genetically Modified (GM) crops are developed to:",
+          "question": "Resistors of 5 Ω, 10 Ω and 15 Ω are connected in series. Their total resistance is:",
           "options": [
-            "Only increase profit",
-            "Improve yield, pest resistance, herbicide tolerance, nutritional value",
-            "Reduce diversity",
-            "Harm the environment"
+            "2.7 Ω",
+            "15 Ω",
+            "750 Ω",
+            "30 Ω"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "5 + 10 + 15 = 30 Ω."
         },
         {
-          "question": "A concern with GM crops is:",
+          "question": "Those three series resistors (30 Ω) are connected to a 12 V battery. The current is:",
           "options": [
-            "Potential long-term ecological and health impacts (requires careful testing)",
-            "They always fail",
-            "They are illegal everywhere",
-            "They reduce all diseases"
+            "2.5 A",
+            "360 A",
+            "0.4 A",
+            "4 A"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "I = 12 ÷ 30."
         },
         {
-          "question": "Cloning technology creates:",
+          "question": "In a series circuit, the potential difference of the supply is:",
           "options": [
-            "Sterile individuals always",
-            "Always harmful organisms",
-            "Organisms with only one chromosome",
-            "Genetically identical organisms"
+            "shared between the resistors",
+            "the same across each resistor",
+            "zero across every resistor",
+            "doubled across each resistor"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The pds across the resistors add up to the supply voltage."
         },
         {
-          "question": "Dolly the sheep (first cloned mammal) was created using:",
+          "question": "A 2 Ω and a 4 Ω resistor are connected in series to a 6 V battery. The pd across the 4 Ω resistor is:",
           "options": [
-            "Sexual reproduction",
-            "Somatic cell nuclear transfer (SCNT)",
-            "Parthenogenesis",
-            "Binary fission"
+            "2 V",
+            "4 V",
+            "6 V",
+            "1 V"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "I = 6 ÷ 6 = 1 A, so V = 1 × 4 = 4 V."
         },
         {
-          "question": "Therapeutic cloning aims to:",
+          "question": "In a parallel circuit, the potential difference across each branch is:",
           "options": [
-            "Replace reproductive cloning",
-            "Create identical animals for farming",
-            "Create new species",
-            "Create tissues and organs for medical treatment"
+            "shared between the branches",
+            "zero in every branch",
+            "largest in the thinnest branch",
+            "the same as the supply"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Each branch connects directly across the supply."
         },
         {
-          "question": "Reproductive cloning is:",
+          "question": "For resistors in parallel, the total resistance is found using:",
           "options": [
-            "Sexual reproduction",
-            "Using embryonic stem cells for tissue",
-            "Creating a genetically identical organism (cloned individual)",
-            "Asexual reproduction in plants"
+            "R = R₁ + R₂ + R₃ (simple sum)",
+            "R = R₁ × R₂ × R₃ (product)",
+            "1/R = 1/R₁ + 1/R₂ + 1/R₃",
+            "1/R = 1/R₁ − 1/R₂ − 1/R₃"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Add the reciprocals, then take the reciprocal."
         },
         {
-          "question": "Stem cells are important in medicine because they:",
+          "question": "A 6 Ω and a 3 Ω resistor are connected in parallel. Their total resistance is:",
           "options": [
-            "Can differentiate into various cell types (potential to replace damaged tissues)",
-            "Are already specialized",
-            "Cannot divide",
-            "Only found in animals"
+            "2 Ω",
+            "9 Ω",
+            "4.5 Ω",
+            "18 Ω"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1/R = 1/6 + 2/6 = 3/6, so R = 2 Ω."
         },
         {
-          "question": "Embryonic stem cells are considered ethically controversial because:",
+          "question": "Two 10 Ω resistors are connected in parallel. Their total resistance is:",
           "options": [
-            "They are easy to obtain",
-            "Their use involves destruction of embryos (raises ethical concerns)",
-            "They cannot differentiate",
-            "They cause no controversy"
+            "20 Ω",
+            "5 Ω",
+            "10 Ω",
+            "100 Ω"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Two equal resistors in parallel give half the resistance."
         },
         {
-          "question": "Adult/somatic stem cells are an alternative to embryonic stem cells because they:",
+          "question": "Three 30 Ω resistors are connected in parallel. Their total resistance is:",
           "options": [
-            "Avoid ethical concerns but are more limited in differentiation potential",
-            "Are easier to grow in labs",
-            "Are always more effective",
-            "Have no limitations"
+            "90 Ω",
+            "30 Ω",
+            "3 Ω",
+            "10 Ω"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1/R = 3/30, so R = 10 Ω."
         },
         {
-          "question": "CRISPR-Cas9 technology allows for:",
+          "question": "The total resistance of resistors in parallel is always:",
           "options": [
-            "Eliminating all mutations",
-            "Only observing genes",
-            "Creating new elements",
-            "Precise gene editing (cutting and modifying specific DNA sequences)"
+            "less than the smallest resistance",
+            "more than the largest resistance",
+            "equal to the largest resistance",
+            "the sum of all the resistances"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Adding branches gives charge more paths."
         },
         {
-          "question": "Science in everyday life includes:",
+          "question": "A 6 Ω and a 3 Ω resistor in parallel (total 2 Ω) are connected to 12 V. The total current is:",
           "options": [
-            "Only theoretical",
-            "Only in laboratories",
-            "Medicines, materials, energy sources, information technology",
-            "No practical applications"
+            "1.3 A",
+            "24 A",
+            "6 A",
+            "0.17 A"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "I = 12 ÷ 2."
         },
         {
-          "question": "Antibiotic resistance develops when:",
+          "question": "In that parallel circuit (12 V), the current through the 3 Ω resistor is:",
           "options": [
-            "Humans become immune to treatment",
-            "Antibiotics are never used",
-            "Bacteria survive antibiotic treatment and reproduce (overuse accelerates this)",
-            "Bacteria become helpful"
+            "2 A",
+            "6 A",
+            "4 A",
+            "36 A"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "I = 12 ÷ 3; the 6 Ω branch takes 2 A."
         },
         {
-          "question": "Vaccines work by:",
+          "question": "In a parallel circuit, the total current is:",
           "options": [
-            "Preventing all infections permanently",
-            "Causing the disease directly",
-            "Eliminating all microorganisms",
-            "Training immune system to recognize pathogens (without causing disease)"
+            "the sum of the branch currents",
+            "the same in every branch",
+            "equal to the smallest branch current",
+            "always zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Current splits at a junction and rejoins later."
         },
         {
-          "question": "Nanotechnology involves:",
+          "question": "Household appliances are connected in parallel so that:",
           "options": [
-            "Manipulating matter at atomic and molecular scale (1-100 nm)",
-            "Very large machines",
-            "Only computers",
-            "Medical imaging only"
+            "all of them switch on and off together at once",
+            "the current through each appliance is the same",
+            "the total resistance of the house is increased",
+            "each gets the full voltage and can be switched on its own"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "If one appliance fails, the others keep working."
         },
         {
-          "question": "Renewable energy sources include:",
+          "question": "In an old set of decorative lights wired in series, if one bulb breaks:",
           "options": [
-            "Only fossil fuels",
-            "Solar, wind, hydro, geothermal, biomass (sustainable and replenishable)",
-            "Only nuclear power",
-            "Only coal"
+            "only that bulb goes out",
+            "all the bulbs go out",
+            "the others get brighter",
+            "nothing changes"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The single path is broken."
         },
         {
-          "question": "Fossil fuels are problematic because they:",
+          "question": "Adding another resistor in series to a circuit makes the current:",
           "options": [
-            "Release CO₂ and other pollutants, contribute to climate change and air pollution",
-            "Are always renewable",
-            "Produce no emissions",
-            "Cost less than renewable sources always"
+            "increase",
+            "stay the same",
+            "become infinite",
+            "decrease"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The total resistance goes up."
         },
         {
-          "question": "Gene therapy uses:",
+          "question": "Adding another resistor in parallel to a circuit makes the total current:",
           "options": [
-            "Only surgery",
-            "Only drugs",
-            "Modified genes to treat genetic diseases and cancers",
-            "Only radiation"
+            "decrease",
+            "increase",
+            "stay the same",
+            "become zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The total resistance goes down."
         },
         {
-          "question": "Personalized medicine involves:",
+          "question": "A 4 Ω resistor and a 12 Ω resistor are connected in parallel. Their total resistance is:",
           "options": [
-            "Only preventive care",
-            "One treatment for all patients",
-            "Ignoring genetic differences",
-            "Tailoring medical treatment based on individual genetic profiles"
+            "3 Ω",
+            "16 Ω",
+            "8 Ω",
+            "48 Ω"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1/R = 3/12 + 1/12 = 4/12."
         },
         {
-          "question": "The ethical framework for biotechnology includes:",
+          "question": "A voltmeter is connected across one of two identical bulbs in series with a 6 V battery. It reads:",
           "options": [
-            "Only profit maximization",
-            "Safety, efficacy, equity, environmental impact, consent",
-            "Only speed of development",
-            "No ethical considerations"
+            "6 V",
+            "12 V",
+            "3 V",
+            "0 V"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The supply pd is shared equally."
         },
         {
-          "question": "Circular economy in manufacturing aims to:",
+          "question": "Two identical bulbs in parallel each glow:",
           "options": [
-            "Use only new materials",
-            "Maximize waste production",
-            "Eliminate recycling",
-            "Minimize waste by reusing, recycling, and reducing resource consumption"
+            "as brightly as one bulb alone on that supply",
+            "half as brightly as one bulb alone",
+            "not at all, because they share current",
+            "only when connected in a series loop"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each has the full supply voltage across it."
         },
         {
-          "question": "Climate change is primarily caused by:",
+          "question": "A 10 Ω resistor in series with a parallel pair of 10 Ω resistors gives a total resistance of:",
           "options": [
-            "Solar radiation alone",
-            "Increased greenhouse gas emissions (CO₂, CH₄, N₂O)",
-            "Volcanic activity alone",
-            "Ocean currents only"
+            "30 Ω",
+            "20 Ω",
+            "3.3 Ω",
+            "15 Ω"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The parallel pair is 5 Ω; 10 + 5 = 15 Ω."
         },
         {
-          "question": "Mitigation of climate change includes:",
+          "question": "If a single bulb is removed from a parallel circuit, the other bulbs:",
           "options": [
-            "Reducing emissions, renewable energy, forest conservation, energy efficiency",
-            "Only adaptation measures",
-            "Only reducing population",
-            "Doing nothing"
+            "all go out",
+            "stay lit",
+            "flicker and stop",
+            "become very dim"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Their branches are still complete."
         },
         {
-          "question": "Science communication to the public is important because it:",
+          "question": "To connect several resistors so that the total resistance is as large as possible, you should connect them:",
           "options": [
-            "Confuses people",
-            "Makes science less accurate",
-            "Builds informed citizens, enables better policy decisions, increases scientific literacy",
-            "Is not necessary"
+            "in parallel",
+            "half in series, half in parallel",
+            "in series",
+            "across a voltmeter"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Series resistances add up."
         }
       ]
     },
     {
       "week": 39,
-      "topic": "Practical Science and Experimental Skills",
+      "topic": "Electricity – Heating Effect and Electric Power",
       "questions": [
         {
-          "question": "In a chemistry lab, the most important safety measure is:",
+          "question": "The heat produced in a resistor is given by Joule's law:",
           "options": [
-            "Using appropriate personal protective equipment (goggles, gloves, apron)",
-            "Working quickly",
-            "Ignoring warnings",
-            "Eating while working"
+            "H = IRt²",
+            "H = VIt²",
+            "H = I²Rt",
+            "H = I/Rt"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "I is current, R is resistance and t is time."
         },
         {
-          "question": "Distillation is used to:",
+          "question": "A current of 2 A flows through a 10 Ω resistor for 30 s. The heat produced is:",
           "options": [
-            "Filter solids",
-            "Separate solids from solutions",
-            "Separate liquids based on different boiling points",
-            "Identify unknown compounds"
+            "1,200 J",
+            "600 J",
+            "60 J",
+            "20 J"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "H = 2² × 10 × 30."
         },
         {
-          "question": "Crystallization is a technique to:",
+          "question": "If the current through a resistor doubles, the heat produced each second becomes:",
           "options": [
-            "Obtain pure solid from a solution",
-            "Separate gases",
-            "Filter particles",
-            "Measure pH"
+            "twice as large",
+            "four times as large",
+            "exactly the same",
+            "half as large as before"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Heat depends on current squared."
         },
         {
-          "question": "Flame test is used to identify:",
+          "question": "Electric power is the rate at which:",
           "options": [
-            "Non-metals",
-            "Metal ions based on characteristic flame colors",
-            "Anions",
-            "Organic compounds"
+            "charge is created in a cell",
+            "resistance builds up in a wire",
+            "current is stored in a battery",
+            "electrical energy is transferred"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its unit is the watt."
         },
         {
-          "question": "In a flame test, sodium produces a:",
+          "question": "Electric power can be calculated as:",
           "options": [
-            "Colorless flame",
-            "Blue flame",
-            "Green flame",
-            "Yellow/orange flame"
+            "P = VI",
+            "P = V/I",
+            "P = I/V",
+            "P = V + I"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1 W = 1 V × 1 A."
         },
         {
-          "question": "Gas test for CO₂ uses:",
+          "question": "A bulb works at 220 V and draws 0.5 A. Its power is:",
           "options": [
-            "Lime water (turns milky white)",
-            "Chlorine water",
-            "Oxygen",
-            "Indicator paper"
+            "440 W",
+            "220.5 W",
+            "110 W",
+            "0.0023 W"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "P = 220 × 0.5."
         },
         {
-          "question": "Limewater turns milky because:",
+          "question": "Power can also be written as:",
           "options": [
-            "It absorbs light",
-            "It oxidizes gases",
-            "CO₂ reacts with Ca(OH)₂ to form CaCO₃ (white precipitate)",
-            "Temperature changes"
+            "P = IR² or P = R²/V",
+            "P = I/R or P = R/V",
+            "P = I²R or P = V²/R",
+            "P = V²R or P = IR"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "These come from combining P = VI with V = IR."
         },
         {
-          "question": "Gas test for hydrogen uses:",
+          "question": "A bulb is rated 100 W, 220 V. Its resistance when lit is:",
           "options": [
-            "Limewater",
-            "Lit splint (burns with a pop sound)",
-            "Bromine water",
-            "KMnO₄"
+            "484 Ω",
+            "2.2 Ω",
+            "22,000 Ω",
+            "0.45 Ω"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "R = V²/P = 48,400 ÷ 100."
         },
         {
-          "question": "Test for chlorine gas uses:",
+          "question": "A 1,000 W heater is used on a 220 V supply. The current it draws is about:",
           "options": [
-            "Universal indicator",
-            "Limewater",
-            "Bromine water",
-            "Moist starch-KI paper (turns blue-black)"
+            "220 A",
+            "0.22 A",
+            "45 A",
+            "4.5 A"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "I = P ÷ V = 1,000 ÷ 220."
         },
         {
-          "question": "In microscopy, the eyepiece (ocular) and objective lens together determine:",
+          "question": "The commercial unit of electrical energy is the:",
           "options": [
-            "Only eyepiece power",
-            "Only objective power",
-            "Total magnification (product of both magnifications)",
-            "Illumination"
+            "kilowatt (kW)",
+            "kilowatt-hour (kWh)",
+            "joule per second",
+            "volt-ampere"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is often called one 'unit' of electricity."
         },
         {
-          "question": "If eyepiece magnification is 10× and objective is 40×, total magnification is:",
+          "question": "1 kWh is equal to:",
           "options": [
-            "50×",
-            "400×",
-            "4×",
-            "400 cm"
+            "3.6 × 10³ J",
+            "1,000 J",
+            "60,000 J",
+            "3.6 × 10⁶ J"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1,000 W × 3,600 s."
         },
         {
-          "question": "When observing cells under microscope, to avoid damage, start with:",
+          "question": "A 2 kW heater is used for 3 hours. The energy used is:",
           "options": [
-            "Lower magnification, then increase gradually",
-            "Highest magnification immediately",
-            "No magnification",
-            "Same magnification always"
+            "1.5 kWh",
+            "6 kWh",
+            "5 kWh",
+            "0.67 kWh"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2 × 3 = 6 kWh."
         },
         {
-          "question": "In an electrical circuit experiment, an ammeter is connected in:",
+          "question": "A 60 W bulb is used for 5 hours a day for 30 days. The energy used is:",
           "options": [
-            "Across the source",
-            "Parallel",
-            "Perpendicular",
-            "Series (in line with the circuit)"
+            "9 kWh",
+            "9,000 kWh",
+            "1.8 kWh",
+            "300 kWh"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "0.06 kW × 150 h."
         },
         {
-          "question": "A voltmeter is connected in:",
+          "question": "The filament of an incandescent bulb is made of tungsten because it has:",
           "options": [
-            "Series",
-            "Parallel (across the component to measure voltage)",
-            "Perpendicular",
-            "At the source only"
+            "a very low melting point",
+            "almost no resistance",
+            "a very high melting point",
+            "a low resistivity"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Tungsten melts at about 3,380 °C."
         },
         {
-          "question": "Control variables in an experiment are:",
+          "question": "Incandescent bulbs are filled with an unreactive gas such as argon to:",
           "options": [
-            "Results observed",
-            "Variables measured",
-            "The hypothesis",
-            "Factors kept constant to ensure fair testing"
+            "stop the filament burning away",
+            "make the bulb glow in colour",
+            "cool the filament down quickly",
+            "increase its electrical power"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Oxygen would react with the hot filament."
         },
         {
-          "question": "The independent variable is:",
+          "question": "A fuse protects a circuit by:",
           "options": [
-            "The variable being changed/manipulated by the experimenter",
-            "The variable measured",
-            "The hypothesis",
-            "The conclusion"
+            "increasing the current when it is low",
+            "storing charge for later use",
+            "changing AC into DC",
+            "melting when the current is too large"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This breaks the circuit."
         },
         {
-          "question": "The dependent variable is:",
+          "question": "A fuse is made of a material with a:",
           "options": [
-            "The control",
-            "The variable changed",
-            "The variable measured/observed (outcome of the experiment)",
-            "The prediction"
+            "high melting point",
+            "low melting point",
+            "zero resistance",
+            "magnetic core"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It must melt before the wiring overheats."
         },
         {
-          "question": "Graph axes should be labeled with:",
+          "question": "A fuse is connected:",
           "options": [
-            "Only numbers",
-            "Quantity, unit, and scale",
-            "Only variable names",
-            "No labels needed"
+            "in parallel with the appliance",
+            "across the earth wire only",
+            "in series with the appliance",
+            "inside the plug socket only"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "All the current must pass through it."
         },
         {
-          "question": "Linear graphs show:",
+          "question": "A suitable fuse for a 2 kW kettle on a 230 V supply would be rated at:",
           "options": [
-            "No relationship",
-            "Curved relationship",
-            "Constant relationship between variables (straight line)",
-            "Random points"
+            "1 A",
+            "13 A",
+            "3 A",
+            "100 A"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The kettle draws about 8.7 A, so 13 A is the next standard rating."
         },
         {
-          "question": "The slope of a graph represents:",
+          "question": "Which appliance uses the heating effect of current as its main purpose?",
           "options": [
-            "Rate of change (rise/run)",
-            "The y-intercept",
-            "The magnitude",
-            "The accuracy"
+            "An electric iron",
+            "An electric fan",
+            "A mobile phone",
+            "A television"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Toasters, kettles and heaters also do."
         },
         {
-          "question": "Accuracy in measurements refers to:",
+          "question": "Wasted heat in wires and devices is reduced by using:",
           "options": [
-            "Speed of measurement",
-            "How close repeated measurements are to each other",
-            "Equipment sensitivity",
-            "How close a measurement is to true/accepted value"
+            "high-resistance wires",
+            "very long thin wires",
+            "wires with no insulation",
+            "low-resistance wires"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Less resistance means less heating."
         },
         {
-          "question": "Precision in measurements refers to:",
+          "question": "Two appliances are rated 1,500 W and 500 W. Used for the same time, the 1,500 W appliance uses:",
           "options": [
-            "Number of trials",
-            "Closeness to true value",
-            "Equipment size",
-            "How close repeated measurements are to each other (consistency)"
+            "one third as much energy",
+            "the same amount of energy",
+            "three times as much energy",
+            "nine times as much energy"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Energy = power × time."
         },
         {
-          "question": "Significant figures in 0.0045 L are:",
+          "question": "A 4 Ω resistor is connected to a 12 V supply. The power transferred is:",
           "options": [
-            "1 (only 5)",
-            "4 (all digits)",
-            "2 (only 45)",
-            "3 (0, 4, 5)"
+            "36 W",
+            "3 W",
+            "48 W",
+            "576 W"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "P = V²/R = 144 ÷ 4."
         },
         {
-          "question": "Calibration of instruments is important because it:",
+          "question": "LED lamps waste less energy than filament bulbs because they:",
           "options": [
-            "Ensures accurate and consistent measurements",
-            "Increases speed",
-            "Makes equipment expensive",
-            "Has no impact on results"
+            "produce more heat for the same light",
+            "produce far less heat for the same light",
+            "need much higher voltages",
+            "use more current for the same light"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Most of a filament bulb's energy becomes heat."
         },
         {
-          "question": "When recording observations in a science experiment, data must be:",
+          "question": "The power rating of an appliance tells you:",
           "options": [
-            "Approximate",
-            "Accurate, complete, and organized (recorded immediately and clearly)",
-            "Only final results",
-            "Unnecessary if results are obvious"
+            "how long it will last before failing",
+            "how heavy the appliance is",
+            "the voltage it produces",
+            "how much energy it uses each second"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A 2,000 W heater uses 2,000 J every second."
         }
       ]
     },
     {
       "week": 40,
-      "topic": "Board Exam Practice — Chemical Reactions and Equations",
+      "topic": "Magnetic Effects of Electric Current – Magnets and Magnetic Field Lines",
       "questions": [
         {
-          "question": "Which of the following is a redox reaction?",
+          "question": "Like magnetic poles:",
           "options": [
-            "CuSO₄ + 2NaOH → Cu(OH)₂ + Na₂SO₄",
-            "AgNO₃ + NaCl → AgCl + NaNO₃",
-            "HCl + NaOH → NaCl + H₂O",
-            "Cu + 2H₂SO₄(conc.) → CuSO₄ + SO₂ + 2H₂O"
+            "repel each other",
+            "attract each other",
+            "have no effect",
+            "cancel each other"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Two north poles push apart."
         },
         {
-          "question": "In the reaction 2Fe₂O₃ + 3C → 4Fe + 3CO₂, carbon acts as:",
+          "question": "Unlike magnetic poles:",
           "options": [
-            "An oxidizing agent only",
-            "Both oxidizing and reducing agent",
-            "A reducing agent only",
-            "Neither oxidizing nor reducing agent"
+            "repel each other",
+            "have no effect",
+            "turn into one pole",
+            "attract each other"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A north pole attracts a south pole."
         },
         {
-          "question": "What is the oxidation state of S in H₂SO₄?",
+          "question": "The region around a magnet where its force can be felt is the:",
           "options": [
-            "+6",
-            "+4",
-            "+2",
-            "+8"
+            "electric field",
+            "magnetic field",
+            "gravitational field",
+            "pole"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Magnetic fields act without contact."
         },
         {
-          "question": "Which statement is correct for the reaction: Zn + CuSO₄ → ZnSO₄ + Cu?",
+          "question": "A compass needle is:",
           "options": [
-            "Both are reduced",
-            "Zn is reduced, Cu is oxidized",
-            "Both are oxidized",
-            "Cu is reduced, Zn is oxidized"
+            "a piece of copper",
+            "a charged plastic rod",
+            "a small electric cell",
+            "a small bar magnet"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It lines up with the magnetic field."
         },
         {
-          "question": "How many moles of O₂ are required to completely burn 2 moles of C₂H₆?",
+          "question": "The north pole of a compass needle points towards the Earth's geographic north because:",
           "options": [
-            "3.5 moles",
-            "7 moles",
-            "5 moles",
-            "14 moles"
+            "the North Pole is made of iron",
+            "the Earth behaves like a giant magnet",
+            "the Sun pulls the needle north",
+            "the needle is electrically charged"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The Earth's magnetic south pole lies near its geographic North Pole."
         },
         {
-          "question": "The balanced equation for the reaction of Fe with Cl₂ is:",
+          "question": "Outside a bar magnet, magnetic field lines go:",
           "options": [
-            "Fe + Cl₂ → FeCl₂",
-            "3Fe + 4Cl₂ → 3FeCl₄",
-            "Fe + Cl → FeCl",
-            "2Fe + 3Cl₂ → 2FeCl₃"
+            "from the north pole to the south pole",
+            "from the south pole to the north pole",
+            "in straight lines away from both poles",
+            "only around the middle of the magnet"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is the direction a compass's north pole points."
         },
         {
-          "question": "What type of reaction is: CaCO₃ → CaO + CO₂?",
+          "question": "Inside a bar magnet, field lines run:",
           "options": [
-            "Combination",
-            "Displacement",
-            "Decomposition",
-            "Double displacement"
+            "from the north pole to the south pole",
+            "nowhere, as there is no field",
+            "from the south pole to the north pole",
+            "around the outside only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Field lines form closed loops."
         },
         {
-          "question": "In the reaction Na + ½O₂ → Na₂O, sodium acts as:",
+          "question": "Where magnetic field lines are closer together, the field is:",
           "options": [
-            "Oxidizing agent",
-            "Reducing agent",
-            "Catalyst",
-            "Intermediate"
+            "stronger",
+            "weaker",
+            "zero",
+            "reversed"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Field lines are crowded near the poles."
         },
         {
-          "question": "The oxidation state of N in NH₄⁺ is:",
+          "question": "Two magnetic field lines never cross because:",
           "options": [
-            "-3",
-            "-2",
-            "-1",
-            "-4"
+            "field lines are made of tiny pieces of iron",
+            "the field between any two lines is zero",
+            "every magnet has only one pole at a time",
+            "a compass can point in only one direction at a point"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Crossing would mean two directions at once."
         },
         {
-          "question": "Which is NOT a chemical reaction?",
+          "question": "A magnetic field has:",
           "options": [
-            "Rusting of iron",
-            "Melting of ice",
-            "Burning of candle",
-            "Decomposition of hydrogen peroxide"
+            "size only",
+            "both size and direction",
+            "direction only",
+            "neither size nor direction"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is a vector quantity."
         },
         {
-          "question": "How many grams of CO₂ are produced when 50g of CaCO₃ completely decomposes? (Ca=40, C=12, O=16)",
+          "question": "Iron filings sprinkled around a magnet show:",
           "options": [
-            "12g",
-            "30g",
-            "44g",
-            "22g"
+            "the electric charge on the magnet",
+            "the temperature of the magnet",
+            "the pattern of the field lines",
+            "the mass of the magnet"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Each filing becomes a tiny magnet."
         },
         {
-          "question": "The molecular weight of Fe₂O₃ is: (Fe=56, O=16)",
+          "question": "The Danish scientist who found in 1820 that a current deflects a compass needle was:",
           "options": [
-            "112",
-            "144",
-            "160",
-            "240"
+            "Michael Faraday",
+            "Hans Christian Ørsted",
+            "Alessandro Volta",
+            "André-Marie Ampère"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This showed that electricity and magnetism are linked."
         },
         {
-          "question": "In the reaction 3Fe + 4H₂O → Fe₃O₄ + 4H₂, which is the reducing agent?",
+          "question": "Ørsted's discovery showed that an electric current:",
           "options": [
-            "Fe",
-            "H₂O",
-            "H₂",
-            "Fe₃O₄"
+            "produces a magnetic field",
+            "produces no effect on magnets",
+            "is a type of light wave",
+            "can only flow in magnets"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This led to electric motors and generators."
         },
         {
-          "question": "What is the coefficient of O₂ when the equation C₂H₅OH + O₂ → CO₂ + H₂O is balanced?",
+          "question": "When the current in a wire is switched off, a nearby compass needle:",
           "options": [
-            "2",
-            "3",
-            "4",
-            "5"
+            "keeps pointing at the wire",
+            "spins without stopping",
+            "loses its magnetism",
+            "returns to point north"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The magnetic field from the current disappears."
         },
         {
-          "question": "Which reaction represents a decomposition reaction?",
+          "question": "The unit of magnetic field strength is named after Ørsted in the:",
           "options": [
-            "AgNO₃ + NaCl → AgCl + NaNO₃",
-            "H₂ + Cl₂ → 2HCl",
-            "2H₂O → 2H₂ + O₂",
-            "Fe + S → FeS"
+            "SI system (the newton)",
+            "SI system (the volt)",
+            "CGS system (the oersted)",
+            "imperial system (the foot)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "In SI units, magnetic field is measured in tesla."
         },
         {
-          "question": "The oxidation state of Cr in K₂Cr₂O₇ is:",
+          "question": "The SI unit of magnetic field (magnetic flux density) is the:",
           "options": [
-            "+6",
-            "+4",
-            "+5",
-            "+3"
+            "tesla (T)",
+            "ohm (Ω)",
+            "watt (W)",
+            "pascal (Pa)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is named after Nikola Tesla."
         },
         {
-          "question": "In a redox reaction, the substance that loses electrons is:",
+          "question": "A bar magnet is cut in half. Each half has:",
           "options": [
-            "Hydrogenated",
-            "Reduced",
-            "Neutralized",
-            "Oxidized"
+            "only a north pole at one end",
+            "both a north and a south pole",
+            "only a south pole at one end",
+            "no magnetic poles at all"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Magnetic poles always come in pairs."
         },
         {
-          "question": "What happens to the oxidation state of carbon when CH₄ is converted to CO₂?",
+          "question": "Which material is strongly attracted by a magnet?",
           "options": [
-            "Decreases from -4 to +4",
-            "Remains the same",
-            "Increases from -4 to +4",
-            "Increases from +2 to +4"
+            "Copper",
+            "Aluminium",
+            "Wood",
+            "Iron"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Nickel and cobalt are also magnetic."
         },
         {
-          "question": "In the reaction: Mg + 2HCl → MgCl₂ + H₂, what is the role of Mg?",
+          "question": "The magnetic field is strongest:",
           "options": [
-            "Oxidizing agent",
-            "Reducing agent",
-            "Catalyst",
-            "Spectator ion"
+            "at the very centre of a magnet",
+            "far away from the magnet",
+            "near the poles of a magnet",
+            "the same everywhere around it"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The field lines are most crowded there."
         },
         {
-          "question": "The balanced equation for combustion of CH₄ is:",
+          "question": "A compass placed near a magnet points:",
           "options": [
-            "CH₄ + 3O₂ → CO₂ + 3H₂O",
-            "CH₄ + O₂ → CO + H₂O",
-            "C + 4H + O₂ → CO₂ + H₂O",
-            "CH₄ + 2O₂ → CO₂ + 2H₂O"
+            "along the magnetic field line at that point",
+            "always towards the geographic South Pole",
+            "straight up into the air above it",
+            "at right angles to every field line"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This lets us plot field lines."
         },
         {
-          "question": "If 48g of Mg reacts completely with O₂ to form MgO, how many grams of MgO are formed? (Mg=24, O=16)",
+          "question": "Field lines are drawn as closed curves because:",
           "options": [
-            "80 g",
-            "64 g",
-            "40 g",
-            "96 g"
+            "magnets are always circular",
+            "magnetic poles always come in pairs",
+            "the Earth is round",
+            "electric charge is conserved"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "No isolated magnetic pole has ever been found."
         },
         {
-          "question": "Which of the following statements is true about exothermic reactions?",
+          "question": "Birds such as robins may use the Earth's magnetic field to:",
           "options": [
-            "Heat is absorbed",
-            "Temperature of surroundings decreases",
-            "Heat is released",
-            "No energy change occurs"
+            "digest their food",
+            "keep warm at night",
+            "find water underground",
+            "navigate during migration"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Many animals can sense magnetic fields."
         },
         {
-          "question": "The oxidation state of P in H₃PO₄ is:",
+          "question": "Steel is used for permanent magnets because it:",
           "options": [
-            "+5",
-            "+4",
-            "+3",
-            "+6"
+            "keeps its magnetism for a long time",
+            "loses its magnetism straight away",
+            "is not attracted by magnets",
+            "conducts no electricity at all"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Soft iron loses its magnetism easily."
         },
         {
-          "question": "In the reaction C + 2H₂SO₄(conc.) → CO₂ + 2SO₂ + 2H₂O, which element is oxidized?",
+          "question": "The magnetic field around a bar magnet is:",
           "options": [
-            "O",
-            "H",
-            "S",
-            "C"
+            "only in a flat plane",
+            "only at the poles",
+            "three-dimensional",
+            "only inside the magnet"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Diagrams show it in two dimensions."
         },
         {
-          "question": "What is the limiting reactant when 24g of Fe reacts with 6g of O₂ to form Fe₃O₄? (Fe=56, O=16)",
+          "question": "A magnetic field is produced by:",
           "options": [
-            "Fe",
-            "O₂",
-            "Both equally",
-            "Fe₃O₄"
+            "only by charges that are standing still",
+            "only by the Earth and nothing else",
+            "magnets and moving electric charges",
+            "only by heat sources such as fires"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "A current is a flow of moving charges."
         }
       ]
     },
