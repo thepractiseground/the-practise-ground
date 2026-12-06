@@ -423,7 +423,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 4, topic: "Narration (Reported Speech)", quizPath: "/quiz/10/4" },
           { subject: "Maths", quizWeek: 5, topic: "Polynomials — Zeroes", quizPath: "/quiz/maths/10/5" },
-          { subject: "Science", quizWeek: 2, topic: "Acids, Bases and Salts", quizPath: "/quiz/science/10/2" },
+          { subject: "Science", quizWeek: 4, topic: "Acids, Bases and Salts", quizPath: "/quiz/science/10/4" },
         ],
       },
       {
@@ -432,7 +432,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 6, topic: "Editing & Omission", quizPath: "/quiz/10/6" },
           { subject: "Maths", quizWeek: 9, topic: "Linear Equations — Graphical", quizPath: "/quiz/maths/10/9" },
-          { subject: "Science", quizWeek: 6, topic: "Life Processes — Nutrition", quizPath: "/quiz/science/10/6" },
+          { subject: "Science", quizWeek: 16, topic: "Life Processes — Nutrition", quizPath: "/quiz/science/10/16" },
         ],
       },
       {
@@ -441,7 +441,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 7, topic: "Gap-Filling / Cloze", quizPath: "/quiz/10/7" },
           { subject: "Maths", quizWeek: 13, topic: "Quadratic Equations — Factorisation", quizPath: "/quiz/maths/10/13" },
-          { subject: "Science", quizWeek: 10, topic: "Control and Coordination — Nervous System", quizPath: "/quiz/science/10/10" },
+          { subject: "Science", quizWeek: 21, topic: "Control and Coordination — Nervous System", quizPath: "/quiz/science/10/21" },
         ],
       },
       {
@@ -450,7 +450,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 12, topic: "Reading Comprehension & Inference", quizPath: "/quiz/10/12" },
           { subject: "Maths", quizWeek: 29, topic: "Trigonometry — Ratios", quizPath: "/quiz/maths/10/29" },
-          { subject: "Science", quizWeek: 17, topic: "Light — Reflection", quizPath: "/quiz/science/10/17" },
+          { subject: "Science", quizWeek: 30, topic: "Light — Reflection", quizPath: "/quiz/science/10/30" },
         ],
       },
       {
@@ -459,7 +459,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 18, topic: "Discourse Markers & Cohesion", quizPath: "/quiz/10/18" },
           { subject: "Maths", quizWeek: 25, topic: "Triangles — Similarity", quizPath: "/quiz/maths/10/25" },
-          { subject: "Science", quizWeek: 21, topic: "Electricity — Current and Circuits", quizPath: "/quiz/science/10/21" },
+          { subject: "Science", quizWeek: 36, topic: "Electricity — Current and Circuits", quizPath: "/quiz/science/10/36" },
         ],
       },
       {
@@ -468,7 +468,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 13, topic: "Vocabulary in Context & Word Formation", quizPath: "/quiz/10/13" },
           { subject: "Maths", quizWeek: 45, topic: "Statistics — Mean (Grouped Data)", quizPath: "/quiz/maths/10/45" },
-          { subject: "Science", quizWeek: 14, topic: "Heredity and Evolution", quizPath: "/quiz/science/10/14" },
+          { subject: "Science", quizWeek: 27, topic: "Heredity", quizPath: "/quiz/science/10/27" },
         ],
       },
       {
@@ -477,7 +477,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 25, topic: "Integrated Grammar Review", quizPath: "/quiz/10/25" },
           { subject: "Maths", quizWeek: 49, topic: "Probability — Classical", quizPath: "/quiz/maths/10/49" },
-          { subject: "Science", quizWeek: 25, topic: "Our Environment", quizPath: "/quiz/science/10/25" },
+          { subject: "Science", quizWeek: 43, topic: "Our Environment", quizPath: "/quiz/science/10/43" },
         ],
       },
     ],
