@@ -2250,1125 +2250,1125 @@
     },
     {
       "week": 9,
-      "topic": "Chemical Bonding – Ionic Bond, Lattice Energy, Born-Haber Cycle",
+      "topic": "Structure of Atom – Quantum Mechanical Model, Quantum Numbers and Orbitals",
       "questions": [
         {
-          "id": "c11-w9-q1",
-          "question": "Ionic bond is formed by:",
+          "question": "De Broglie proposed that a moving particle has a wavelength given by:",
           "options": [
-            "Sharing",
-            "Transfer of electrons",
-            "Overlapping",
-            "Resonance"
+            "λ = mv/h",
+            "λ = hmv",
+            "λ = h/m",
+            "λ = h/mv"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Small, fast particles have noticeable wavelengths."
         },
         {
-          "id": "c11-w9-q2",
-          "question": "Ionic compounds are formed between:",
+          "question": "An electron (m = 9.1 × 10⁻³¹ kg) moving at 1.0 × 10⁶ m/s has a de Broglie wavelength of about:",
           "options": [
-            "Noble gases",
-            "Two non-metals",
-            "Two metals",
-            "Metal and non-metal"
+            "7.3 × 10⁻⁴ m",
+            "7.3 × 10⁻¹⁰ m",
+            "1.4 × 10⁻²⁰ m",
+            "6.6 × 10⁻³⁴ m"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "6.626 × 10⁻³⁴ ÷ (9.1 × 10⁻³¹ × 10⁶)."
         },
         {
-          "id": "c11-w9-q3",
-          "question": "Favorable conditions for ionic bond:",
+          "question": "The de Broglie wavelength of a moving cricket ball cannot be detected because:",
           "options": [
-            "Low IE of metal, high EA of non-metal",
-            "High IE, low EA",
-            "Both high",
-            "Both low"
+            "the ball has no momentum",
+            "only charged particles have wavelengths",
+            "its large mass makes it extremely small",
+            "it is too slow to have a wavelength"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "λ is inversely proportional to mass."
         },
         {
-          "id": "c11-w9-q4",
-          "question": "Lattice energy is defined as energy:",
+          "question": "The wave nature of electrons is used in the:",
           "options": [
-            "To break covalent bond",
-            "Absorbed in melting",
-            "Released when 1 mol ionic solid forms from gaseous ions",
-            "Heat of formation"
+            "optical telescope",
+            "electron microscope",
+            "mercury thermometer",
+            "magnifying glass"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Electron diffraction confirmed de Broglie's idea."
         },
         {
-          "id": "c11-w9-q5",
-          "question": "Lattice energy depends on:",
+          "question": "Heisenberg's uncertainty principle can be written as:",
           "options": [
-            "Temperature only",
-            "Charge and size of ions",
-            "Color",
-            "Density"
+            "Δx · Δp ≥ h/4π",
+            "Δx · Δp = 0",
+            "Δx + Δp ≥ h",
+            "Δx / Δp ≥ h/4π"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Position and momentum cannot both be known exactly."
         },
         {
-          "id": "c11-w9-q6",
-          "question": "Lattice energy is higher for ions with:",
+          "question": "An important consequence of the uncertainty principle is that:",
           "options": [
-            "Lower charge, larger size",
-            "Higher charge, smaller size",
-            "Same charge",
-            "Equal size"
+            "electrons must move in perfect circles",
+            "atoms must always be uncharged",
+            "the nucleus must be very large",
+            "electrons cannot have fixed, exact orbits"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This ruled out Bohr's precise paths."
         },
         {
-          "id": "c11-w9-q7",
-          "question": "Born-Haber cycle is used to calculate:",
+          "question": "In the quantum mechanical model, ψ² at a point gives the:",
           "options": [
-            "Lattice energy",
-            "Bond energy",
-            "IE",
-            "EA"
+            "exact position of the electron at that time",
+            "speed of the electron at that point",
+            "probability density of finding the electron",
+            "charge of the nucleus felt at that point"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "ψ is the wave function from Schrödinger's equation."
         },
         {
-          "id": "c11-w9-q8",
-          "question": "In Born-Haber cycle for NaCl, sublimation refers to:",
+          "question": "An atomic orbital is best described as a:",
           "options": [
-            "Na → Na⁺",
-            "Cl₂ → 2Cl",
-            "Na(s) → Na(g)",
-            "NaCl(s) formation"
+            "region where an electron is likely to be found",
+            "fixed circular path that an electron follows",
+            "small particle found inside the nucleus",
+            "single fixed point in space near the nucleus"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is a three-dimensional probability region."
         },
         {
-          "id": "c11-w9-q9",
-          "question": "Ionization energy step in Born-Haber:",
+          "question": "The principal quantum number n mainly determines an orbital's:",
           "options": [
-            "Na⁺ + Cl⁻ → NaCl",
-            "Na(s) → Na(g)",
-            "Cl → Cl⁻",
-            "Na(g) → Na⁺(g) + e⁻"
+            "shape alone",
+            "size and energy",
+            "orientation in space",
+            "spin direction"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It identifies the shell."
         },
         {
-          "id": "c11-w9-q10",
-          "question": "Bond dissociation step for Cl₂:",
+          "question": "For n = 3, the possible values of the azimuthal quantum number l are:",
           "options": [
-            "Cl → Cl⁺",
-            "Cl⁻ → Cl",
-            "Cl₂ → 2Cl⁻",
-            "½Cl₂(g) → Cl(g)"
+            "1, 2 and 3",
+            "0, 1, 2 and 3",
+            "only 3",
+            "0, 1 and 2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "l runs from 0 to n − 1."
         },
         {
-          "id": "c11-w9-q11",
-          "question": "Electron gain step:",
+          "question": "The values l = 0, 1, 2 and 3 correspond to:",
           "options": [
-            "Cl → Cl⁺",
-            "Na → Na⁺",
-            "Cl(g) + e⁻ → Cl⁻(g)",
-            "Cl⁻ → Cl"
+            "p, s, f and d subshells",
+            "K, L, M and N shells",
+            "s, p, d and f subshells",
+            "1s, 2s, 3s and 4s"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "l determines the shape of the orbital."
         },
         {
-          "id": "c11-w9-q12",
-          "question": "Lattice formation enthalpy U of NaCl is:",
+          "question": "For l = 2, the magnetic quantum number mₗ can take:",
           "options": [
-            "Positive",
-            "Large negative (−787 kJ/mol)",
-            "Zero",
-            "Small positive"
+            "5 values, from −2 to +2",
+            "3 values, from −1 to +1",
+            "2 values, +2 and −2",
+            "7 values, from −3 to +3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "There are 2l + 1 values."
         },
         {
-          "id": "c11-w9-q13",
-          "question": "High melting point of ionic compounds is due to:",
+          "question": "The magnetic quantum number describes an orbital's:",
           "options": [
-            "Strong electrostatic forces",
-            "Weak vdW",
-            "Covalent bonds",
-            "Metallic bond"
+            "overall size and extent",
+            "orientation in space",
+            "energy, and nothing else",
+            "direction of electron spin"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Each value is a different orbital."
         },
         {
-          "id": "c11-w9-q14",
-          "question": "Ionic compounds are soluble in:",
+          "question": "The spin quantum number mₛ can have values of:",
           "options": [
-            "Non-polar solvents",
-            "Polar solvents (water)",
-            "Benzene",
-            "CCl₄"
+            "0 or 1",
+            "+1 or −1",
+            "any whole number",
+            "+½ or −½"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It describes the electron's spin."
         },
         {
-          "id": "c11-w9-q15",
-          "question": "Ionic compounds conduct electricity when:",
+          "question": "The number of orbitals in the shell with n = 3 is:",
           "options": [
-            "Molten or dissolved",
-            "Solid",
-            "Never",
-            "As gas"
+            "9",
+            "3",
+            "6",
+            "18"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "n² = 9."
         },
         {
-          "id": "c11-w9-q16",
-          "question": "Fajan's rules predict:",
+          "question": "The maximum number of electrons in the shell with n = 4 is:",
           "options": [
-            "IE",
-            "Bond length",
-            "Covalent character in ionic bonds",
-            "EA"
+            "16",
+            "8",
+            "32",
+            "18"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2n² = 32."
         },
         {
-          "id": "c11-w9-q17",
-          "question": "Covalent character increases with:",
+          "question": "Which subshell does not exist?",
           "options": [
-            "Low charge",
-            "Large cation, small anion",
-            "Same size",
-            "Small cation, large anion, high charge"
+            "3d",
+            "4f",
+            "2d",
+            "2p"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "For n = 2, l can only be 0 or 1."
         },
         {
-          "id": "c11-w9-q18",
-          "question": "Which compound is most covalent: NaCl, MgCl₂, AlCl₃:",
+          "question": "An orbital with n = 4 and l = 2 is a:",
           "options": [
-            "AlCl₃",
-            "NaCl",
-            "MgCl₂",
-            "All same"
+            "4d orbital",
+            "4p orbital",
+            "4f orbital",
+            "2d orbital"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "l = 2 means d."
         },
         {
-          "id": "c11-w9-q19",
-          "question": "Polarizing power of cation depends on:",
+          "question": "The number of orbitals in a d subshell is:",
           "options": [
-            "Volume only",
-            "Color",
-            "Mass",
-            "Charge and size"
+            "3",
+            "7",
+            "1",
+            "5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "2l + 1 with l = 2."
         },
         {
-          "id": "c11-w9-q20",
-          "question": "Polarizability of anion is higher for:",
+          "question": "An s orbital is:",
           "options": [
-            "Smaller anions",
-            "Larger anions",
-            "Neutral",
-            "Cations"
+            "dumbbell-shaped",
+            "spherical",
+            "cloverleaf-shaped",
+            "ring-shaped"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Its probability depends only on distance from the nucleus."
         },
         {
-          "id": "c11-w9-q21",
-          "question": "Crystal structure of NaCl is:",
+          "question": "A p orbital is:",
           "options": [
-            "Hexagonal",
-            "Body-centered cubic",
-            "Face-centered cubic",
-            "Triclinic"
+            "spherical",
+            "cloverleaf-shaped",
+            "flat and square",
+            "dumbbell-shaped"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "There are three, along the x, y and z axes."
         },
         {
-          "id": "c11-w9-q22",
-          "question": "Coordination number in NaCl:",
+          "question": "The number of radial nodes in a 3p orbital is:",
           "options": [
-            "4:4",
-            "6:6",
-            "8:8",
-            "12:12"
+            "0",
+            "1",
+            "2",
+            "3"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Radial nodes = n − l − 1 = 3 − 1 − 1."
         },
         {
-          "id": "c11-w9-q23",
-          "question": "Coordination number in CsCl:",
+          "question": "The number of angular nodes in a d orbital is:",
           "options": [
-            "8:8",
-            "6:6",
-            "4:4",
-            "12:12"
+            "2",
+            "0",
+            "1",
+            "3"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Angular nodes = l."
         },
         {
-          "id": "c11-w9-q24",
-          "question": "Coordination number in ZnS (zinc blende):",
+          "question": "The total number of nodes in a 4s orbital is:",
           "options": [
-            "8:8",
-            "6:6",
-            "4:4",
-            "3:3"
+            "4",
+            "0",
+            "3",
+            "1"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Total nodes = n − 1."
         },
         {
-          "id": "c11-w9-q25",
-          "question": "Bond energy of ionic bond is typically:",
+          "question": "A set of quantum numbers that is not allowed is:",
           "options": [
-            "Less than vdW",
-            "10 kJ/mol",
-            "Negative always",
-            "400–4000 kJ/mol"
+            "n = 2, l = 2, mₗ = 0",
+            "n = 2, l = 1, mₗ = −1",
+            "n = 3, l = 0, mₗ = 0",
+            "n = 3, l = 2, mₗ = +2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "l must be less than n."
         }
       ]
     },
     {
       "week": 10,
-      "topic": "Chemical Bonding – Covalent Bond, Lewis Structures, Formal Charge",
+      "topic": "Structure of Atom – Electronic Configuration of Atoms",
       "questions": [
         {
-          "id": "c11-w10-q1",
-          "question": "Covalent bond is formed by:",
+          "question": "The Aufbau principle states that electrons occupy:",
           "options": [
-            "Metallic",
-            "Transfer",
-            "Electrostatic",
-            "Sharing of electrons"
+            "the lowest-energy orbitals available first",
+            "the highest-energy orbitals first",
+            "orbitals in a random order",
+            "only s orbitals in every atom"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Aufbau means 'building up'."
         },
         {
-          "id": "c11-w10-q2",
-          "question": "Octet rule states atoms tend to have:",
+          "question": "According to the (n + l) rule, the orbital filled first is the one with:",
           "options": [
-            "2 electrons",
-            "8 electrons in valence shell",
-            "10 electrons",
-            "18 electrons"
+            "the higher value of n + l",
+            "the lower value of n + l",
+            "the higher value of n alone",
+            "the higher value of l alone"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "If n + l is equal, the lower n fills first."
         },
         {
-          "id": "c11-w10-q3",
-          "question": "Lewis symbol shows:",
+          "question": "The 4s orbital fills before 3d because:",
           "options": [
-            "Valence electrons as dots",
-            "All electrons",
-            "Protons",
-            "Nucleus"
+            "4s has a higher n + l value",
+            "3d does not exist",
+            "4s has a larger l value",
+            "4s has a lower n + l value"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "4s gives 4 + 0 = 4; 3d gives 3 + 2 = 5."
         },
         {
-          "id": "c11-w10-q4",
-          "question": "Number of valence electrons in N:",
+          "question": "The correct filling order is:",
           "options": [
-            "2",
-            "3",
-            "7",
-            "5"
+            "1s, 2s, 2p, 3s, 3p, 3d, 4s, 4p",
+            "1s, 2s, 3s, 2p, 3p, 4s, 3d, 4p",
+            "1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p",
+            "1s, 2p, 2s, 3p, 3s, 3d, 4s, 4p"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This follows the (n + l) rule."
         },
         {
-          "id": "c11-w10-q5",
-          "question": "Lewis structure of H₂O has:",
+          "question": "Pauli's exclusion principle states that no two electrons in an atom can have:",
           "options": [
-            "1 lone pair",
-            "4 bond pairs",
-            "2 bond pairs, 2 lone pairs on O",
-            "3 bond pairs"
+            "the same four quantum numbers",
+            "the same principal quantum number",
+            "the same spin",
+            "the same orbital shape"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "So each orbital holds at most two electrons, with opposite spins."
         },
         {
-          "id": "c11-w10-q6",
-          "question": "Lewis structure of NH₃ has:",
+          "question": "The maximum number of electrons an orbital can hold is:",
           "options": [
-            "4 bond pairs",
-            "3 bond pairs, 1 lone pair on N",
-            "0 lone pairs",
-            "2 lone pairs"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w10-q7",
-          "question": "Number of covalent bonds in CO₂:",
-          "options": [
-            "3",
+            "1",
             "2",
             "6",
-            "4 (two double bonds)"
+            "8"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "They must have opposite spins."
         },
         {
-          "id": "c11-w10-q8",
-          "question": "Number of bonds in N₂:",
+          "question": "Hund's rule states that in orbitals of equal energy, electrons:",
           "options": [
-            "2",
-            "1",
-            "3 (triple bond)",
-            "4"
+            "pair up before filling other orbitals",
+            "fill only one orbital at a time",
+            "always have opposite spins",
+            "occupy each orbital singly before pairing"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Singly occupied orbitals have parallel spins."
         },
         {
-          "id": "c11-w10-q9",
-          "question": "Single bond consists of:",
+          "question": "Orbitals that have the same energy are described as:",
           "options": [
-            "One σ bond",
-            "One π bond",
-            "σ + π",
-            "Two σ"
+            "degenerate",
+            "excited",
+            "ionised",
+            "isotopic"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The three 2p orbitals are degenerate."
         },
         {
-          "id": "c11-w10-q10",
-          "question": "Double bond consists of:",
+          "question": "The electronic configuration of nitrogen (Z = 7) is:",
           "options": [
-            "2σ",
-            "1σ + 1π",
-            "2π",
-            "1σ + 2π"
+            "1s² 2s³ 2p²",
+            "1s² 2p⁵",
+            "1s² 2s² 2p³",
+            "1s² 2s² 2p⁴"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It has three unpaired 2p electrons."
         },
         {
-          "id": "c11-w10-q11",
-          "question": "Triple bond consists of:",
-          "options": [
-            "3π",
-            "3σ",
-            "2σ + 1π",
-            "1σ + 2π"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w10-q12",
-          "question": "Bond order for N₂:",
-          "options": [
-            "1",
-            "2",
-            "3",
-            "4"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w10-q13",
-          "question": "Formal charge formula: FC =",
-          "options": [
-            "(Valence e⁻) − (lone pair e⁻) − ½(bond pair e⁻)",
-            "Valence − shared",
-            "Lone − bonded",
-            "Total e⁻"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w10-q14",
-          "question": "Formal charge on C in CO₂ is:",
-          "options": [
-            "−1",
-            "+1",
-            "0",
-            "+2"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w10-q15",
-          "question": "Formal charge on O in ozone O₃ central atom:",
+          "question": "The number of unpaired electrons in an oxygen atom (Z = 8) is:",
           "options": [
             "0",
-            "+1",
-            "−1",
-            "+2"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w10-q16",
-          "question": "Exception to octet rule — incomplete octet:",
-          "options": [
-            "BF₃ (6 e⁻ around B)",
-            "PCl₅",
-            "SF₆",
-            "CO₂"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w10-q17",
-          "question": "Exception — expanded octet:",
-          "options": [
-            "CH₄",
-            "H₂O",
-            "NH₃",
-            "SF₆ (12 e⁻ around S)"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w10-q18",
-          "question": "Exception — odd electron species:",
-          "options": [
-            "NO (11 valence e⁻)",
-            "CO₂",
-            "N₂",
-            "CH₄"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w10-q19",
-          "question": "Resonance structures differ only in:",
-          "options": [
-            "Position of atoms",
-            "Position of electrons",
-            "Formula",
-            "Both"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w10-q20",
-          "question": "Resonance hybrid is:",
-          "options": [
-            "Does not exist",
-            "Less stable",
-            "Same as average",
-            "More stable than any contributor"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w10-q21",
-          "question": "Resonance in benzene gives it:",
-          "options": [
-            "Ionic character",
-            "Localized bonds",
-            "Delocalized π electrons",
-            "No stability"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w10-q22",
-          "question": "Number of resonance structures of CO₃²⁻:",
-          "options": [
             "4",
             "2",
-            "3",
             "1"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2p⁴: one pair and two single electrons."
         },
         {
-          "id": "c11-w10-q23",
-          "question": "Bond length order: C−C, C=C, C≡C:",
+          "question": "The electronic configuration of potassium (Z = 19) is:",
           "options": [
-            "C=C longest",
-            "C≡C > C=C > C−C",
-            "Equal",
-            "C−C > C=C > C≡C"
+            "[Ar] 4s¹",
+            "[Ar] 3d¹",
+            "[Ne] 3s¹",
+            "[Ar] 4p¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "4s fills before 3d."
         },
         {
-          "id": "c11-w10-q24",
-          "question": "Bond energy order: C−C, C=C, C≡C:",
+          "question": "The electronic configuration of chromium (Z = 24) is:",
           "options": [
-            "C≡C > C=C > C−C",
-            "C−C > C=C > C≡C",
-            "Equal",
-            "C=C highest"
+            "[Ar] 3d⁴ 4s²",
+            "[Ar] 3d⁶",
+            "[Ar] 4s² 4p⁴",
+            "[Ar] 3d⁵ 4s¹"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "A half-filled d subshell is extra stable."
         },
         {
-          "id": "c11-w10-q25",
-          "question": "A coordinate (dative) bond is:",
+          "question": "The electronic configuration of copper (Z = 29) is:",
           "options": [
-            "One from each",
-            "Both electrons from one atom",
-            "Ionic",
-            "Metallic"
+            "[Ar] 3d⁹ 4s²",
+            "[Ar] 3d¹⁰ 4s¹",
+            "[Ar] 3d⁸ 4s² 4p¹",
+            "[Kr] 4s¹"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A completely filled d subshell is extra stable."
+        },
+        {
+          "question": "Half-filled and completely filled subshells are extra stable because of:",
+          "options": [
+            "their larger nuclear charge",
+            "their larger number of neutrons",
+            "their higher principal quantum number",
+            "symmetry and greater exchange energy"
+          ],
+          "answer": "D",
+          "explanation": "Exchange energy increases with parallel spins."
+        },
+        {
+          "question": "The electronic configuration of iron (Z = 26) is:",
+          "options": [
+            "[Ar] 3d⁸",
+            "[Ar] 3d⁶ 4s²",
+            "[Ar] 3d⁵ 4s¹ 4p²",
+            "[Ar] 4s² 4p⁶"
+          ],
+          "answer": "B",
+          "explanation": "It has four unpaired d electrons."
+        },
+        {
+          "question": "The electronic configuration of Fe³⁺ is:",
+          "options": [
+            "[Ar] 3d⁵",
+            "[Ar] 3d³ 4s²",
+            "[Ar] 3d⁶ 4s²",
+            "[Ar] 3d⁴ 4s¹"
+          ],
+          "answer": "A",
+          "explanation": "Electrons are removed from 4s first, then 3d."
+        },
+        {
+          "question": "When transition metal atoms form ions, electrons are lost first from the:",
+          "options": [
+            "3d orbitals",
+            "3p orbitals",
+            "4s orbital",
+            "1s orbital"
+          ],
+          "answer": "C",
+          "explanation": "4s is the outermost shell once 3d is occupied."
+        },
+        {
+          "question": "The electronic configuration of Zn²⁺ (Z = 30) is:",
+          "options": [
+            "[Ar] 3d¹⁰",
+            "[Ar] 3d⁸ 4s²",
+            "[Ar] 3d¹⁰ 4s²",
+            "[Ar] 4s² 3d⁸"
+          ],
+          "answer": "A",
+          "explanation": "Both 4s electrons are lost."
+        },
+        {
+          "question": "The element with configuration 1s² 2s² 2p⁶ 3s² 3p⁶ is:",
+          "options": [
+            "neon",
+            "chlorine",
+            "potassium",
+            "argon"
+          ],
+          "answer": "D",
+          "explanation": "It has 18 electrons."
+        },
+        {
+          "question": "The number of electrons with l = 1 in a neon atom is:",
+          "options": [
+            "2",
+            "6",
+            "8",
+            "10"
+          ],
+          "answer": "B",
+          "explanation": "l = 1 means p; neon has 2p⁶."
+        },
+        {
+          "question": "The number of valence electrons in sulfur (Z = 16) is:",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "16"
+          ],
+          "answer": "C",
+          "explanation": "3s² 3p⁴."
+        },
+        {
+          "question": "In a hydrogen atom, the energies of 3s, 3p and 3d orbitals are:",
+          "options": [
+            "3s < 3p < 3d",
+            "equal",
+            "3s > 3p > 3d",
+            "3p < 3s < 3d"
+          ],
+          "answer": "B",
+          "explanation": "In hydrogen, energy depends only on n."
+        },
+        {
+          "question": "In atoms with many electrons, orbital energy depends on:",
+          "options": [
+            "both n and l",
+            "n only",
+            "l only",
+            "mₗ only"
+          ],
+          "answer": "A",
+          "explanation": "Shielding makes s lower than p, and p lower than d."
+        },
+        {
+          "question": "A 2s electron is held more strongly than a 2p electron because the 2s electron:",
+          "options": [
+            "has a higher principal quantum number",
+            "is further from the nucleus on average",
+            "has no wave properties",
+            "penetrates closer to the nucleus"
+          ],
+          "answer": "D",
+          "explanation": "It feels a higher effective nuclear charge."
+        },
+        {
+          "question": "The number of unpaired electrons in Fe³⁺ is:",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "C",
+          "explanation": "Each of the five 3d orbitals holds one electron."
         }
       ]
     },
     {
       "week": 11,
-      "topic": "Chemical Bonding – VSEPR Theory, Molecular Geometry",
+      "topic": "Classification of Elements and Periodicity – Development and Structure of the Periodic Table",
       "questions": [
         {
-          "id": "c11-w11-q1",
-          "question": "VSEPR stands for:",
+          "question": "Döbereiner noticed groups of three similar elements, called triads, in which the middle element's atomic mass was:",
           "options": [
-            "Voltage Electron Pair",
-            "Valence Shell Exchange",
-            "Valence Shell Electron Pair Repulsion",
-            "Vibrational Spectrum"
+            "about the average of the other two",
+            "always twice that of the first",
+            "always the largest of the three",
+            "unrelated to the other two"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Lithium, sodium and potassium form one triad."
         },
         {
-          "id": "c11-w11-q2",
-          "question": "VSEPR theory was given by:",
+          "question": "Newlands' law of octaves stated that every eighth element:",
           "options": [
-            "Lewis",
-            "Bohr",
-            "Sidgwick & Powell (Gillespie & Nyholm)",
-            "Pauling"
+            "was always an unreactive noble gas",
+            "had twice the first one's atomic mass",
+            "had properties similar to the first",
+            "was always a radioactive element"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It worked well only for lighter elements."
         },
         {
-          "id": "c11-w11-q3",
-          "question": "Repulsion order (maximum first):",
+          "question": "Mendeleev arranged the elements mainly in order of increasing:",
           "options": [
-            "lp-bp > lp-lp",
-            "bp-bp > lp-bp",
-            "All equal",
-            "lp-lp > lp-bp > bp-bp"
+            "atomic number",
+            "number of neutrons",
+            "atomic mass",
+            "density"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "He also grouped elements by similar properties."
         },
         {
-          "id": "c11-w11-q4",
-          "question": "Shape of BeCl₂ (AB₂, no lp):",
+          "question": "A great strength of Mendeleev's table was that he:",
           "options": [
-            "Linear",
-            "Bent",
-            "Trigonal",
-            "Tetrahedral"
+            "left gaps and predicted undiscovered elements",
+            "placed all elements in order of atomic number",
+            "included all the noble gases",
+            "used electronic configurations"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Gallium and germanium were found later."
         },
         {
-          "id": "c11-w11-q5",
-          "question": "Bond angle in BeCl₂:",
+          "question": "Mendeleev's 'eka-aluminium' was later discovered and named:",
           "options": [
-            "120°",
-            "180°",
-            "109.5°",
-            "90°"
+            "germanium",
+            "scandium",
+            "aluminium",
+            "gallium"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its properties matched his predictions closely."
         },
         {
-          "id": "c11-w11-q6",
-          "question": "Shape of BF₃ (AB₃):",
+          "question": "Moseley showed that the frequency of X-rays from an element depends on its:",
           "options": [
-            "Tetrahedral",
-            "Pyramidal",
-            "Bent",
-            "Trigonal planar"
+            "atomic mass",
+            "atomic number",
+            "density",
+            "melting point"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This led to the modern periodic law."
         },
         {
-          "id": "c11-w11-q7",
-          "question": "Bond angle in BF₃:",
+          "question": "The modern periodic law states that the properties of elements are a periodic function of their:",
           "options": [
-            "90°",
-            "109.5°",
-            "120°",
-            "180°"
+            "atomic masses",
+            "densities",
+            "neutron numbers",
+            "atomic numbers"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Elements are now ordered by atomic number."
         },
         {
-          "id": "c11-w11-q8",
-          "question": "Shape of CH₄ (AB₄):",
+          "question": "The long form of the periodic table has:",
           "options": [
-            "Tetrahedral",
-            "Square planar",
-            "Pyramidal",
-            "Linear"
+            "8 groups and 7 periods",
+            "18 groups and 7 periods",
+            "18 groups and 9 periods",
+            "7 groups and 18 periods"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Groups are vertical; periods are horizontal."
         },
         {
-          "id": "c11-w11-q9",
-          "question": "Bond angle in CH₄:",
+          "question": "The period number of an element equals the:",
           "options": [
-            "120°",
-            "109.5°",
-            "90°",
-            "104.5°"
+            "principal quantum number of its valence shell",
+            "number of valence electrons it has",
+            "number of neutrons in its nucleus",
+            "number of unpaired electrons it has"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Sodium, with outer shell n = 3, is in period 3."
         },
         {
-          "id": "c11-w11-q10",
-          "question": "Shape of NH₃ (AB₃E, 1 lp):",
+          "question": "The IUPAC temporary name for element 120 is:",
           "options": [
-            "Trigonal pyramidal",
-            "Trigonal planar",
-            "Tetrahedral",
-            "Bent"
+            "unbiunium (Ubu)",
+            "binilnilium (Bnn)",
+            "unbinilium (Ubn)",
+            "unnilbium (Unb)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "1 = un, 2 = bi, 0 = nil."
         },
         {
-          "id": "c11-w11-q11",
-          "question": "Bond angle in NH₃:",
+          "question": "The IUPAC temporary name for element 101 was:",
           "options": [
-            "120°",
-            "109.5°",
-            "107°",
-            "104.5°"
+            "unnilunium (Unu)",
+            "ununnilium (Uun)",
+            "unnilnilium (Unn)",
+            "ununium (Uu)"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is now called mendelevium."
         },
         {
-          "id": "c11-w11-q12",
-          "question": "Shape of H₂O (AB₂E₂, 2 lp):",
+          "question": "Elements in groups 1 and 2 belong to the:",
           "options": [
-            "Linear",
-            "Bent (angular)",
-            "Tetrahedral",
-            "T-shape"
+            "p-block",
+            "d-block",
+            "f-block",
+            "s-block"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Their last electron enters an s orbital."
         },
         {
-          "id": "c11-w11-q13",
-          "question": "Bond angle in H₂O:",
+          "question": "Elements in groups 13 to 18 belong to the:",
           "options": [
-            "180°",
-            "109.5°",
-            "120°",
-            "104.5°"
+            "s-block",
+            "p-block",
+            "d-block",
+            "f-block"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Their outer configuration is ns² np¹⁻⁶."
         },
         {
-          "id": "c11-w11-q14",
-          "question": "Bond angle decreases NH₃ (107°) to H₂O (104.5°) because:",
+          "question": "Transition elements belong to the:",
           "options": [
-            "More lone pairs",
-            "Less repulsion",
-            "Bigger atom",
-            "Random"
+            "s-block",
+            "p-block",
+            "d-block",
+            "f-block"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "They are in groups 3 to 12."
         },
         {
-          "id": "c11-w11-q15",
-          "question": "Shape of PCl₅ (AB₅):",
+          "question": "Lanthanoids and actinoids belong to the:",
           "options": [
-            "Tetrahedral",
-            "Square pyramidal",
-            "Octahedral",
-            "Trigonal bipyramidal"
+            "d-block",
+            "f-block",
+            "p-block",
+            "s-block"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "They are called inner transition elements."
         },
         {
-          "id": "c11-w11-q16",
-          "question": "Axial bond angle in PCl₅:",
+          "question": "The general outer configuration of the d-block elements is:",
           "options": [
-            "120°",
-            "90° (axial-equatorial)",
-            "109.5°",
-            "180°"
+            "(n − 1)d¹⁻¹⁰ ns⁰⁻²",
+            "ns¹⁻² only",
+            "ns² np¹⁻⁶",
+            "(n − 2)f¹⁻¹⁴ ns²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "There are some exceptions, such as chromium and copper."
         },
         {
-          "id": "c11-w11-q17",
-          "question": "Shape of SF₆ (AB₆):",
+          "question": "An element with configuration [Ne] 3s² 3p⁴ is in:",
           "options": [
-            "Tetrahedral",
-            "Trigonal bipyramidal",
-            "Octahedral",
-            "Cubic"
+            "period 3, group 14",
+            "period 4, group 16",
+            "period 2, group 6",
+            "period 3, group 16"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is sulfur."
         },
         {
-          "id": "c11-w11-q18",
-          "question": "Bond angle in SF₆:",
+          "question": "Potassium (Z = 19) is in:",
           "options": [
-            "120°",
-            "109.5°",
-            "90° (all)",
-            "60°"
+            "period 3, group 1",
+            "period 4, group 2",
+            "period 4, group 1",
+            "period 1, group 19"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its outer electron is in 4s."
         },
         {
-          "id": "c11-w11-q19",
-          "question": "Shape of SF₄ (AB₄E):",
+          "question": "The number of elements in period 4 is:",
           "options": [
-            "Square planar",
-            "See-saw",
-            "Tetrahedral",
-            "Linear"
+            "18",
+            "8",
+            "32",
+            "2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It includes the first transition series."
         },
         {
-          "id": "c11-w11-q20",
-          "question": "Shape of ClF₃ (AB₃E₂):",
+          "question": "The number of elements in period 6 is:",
           "options": [
-            "Bent",
-            "Trigonal planar",
-            "Linear",
-            "T-shape"
+            "18",
+            "32",
+            "8",
+            "2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It includes the lanthanoids."
         },
         {
-          "id": "c11-w11-q21",
-          "question": "Shape of XeF₂ (AB₂E₃):",
+          "question": "Metalloids, such as silicon and germanium, are found:",
           "options": [
-            "Linear",
-            "Bent",
-            "T-shape",
-            "Trigonal"
+            "only at the far left of the periodic table",
+            "only in group 18 with the noble gases",
+            "only among the f-block inner transition elements",
+            "along the zigzag line between metals and non-metals"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "They have properties between metals and non-metals."
         },
         {
-          "id": "c11-w11-q22",
-          "question": "Shape of XeF₄ (AB₄E₂):",
+          "question": "Most non-metals are found in the:",
           "options": [
-            "Tetrahedral",
-            "Square planar",
-            "See-saw",
-            "Octahedral"
+            "lower left of the periodic table",
+            "d-block",
+            "upper right of the periodic table",
+            "f-block"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Metallic character decreases across a period."
         },
         {
-          "id": "c11-w11-q23",
-          "question": "Shape of BrF₅ (AB₅E):",
+          "question": "Metallic character in a group generally:",
           "options": [
-            "T-shape",
-            "Trigonal bipyramidal",
-            "Octahedral",
-            "Square pyramidal"
+            "increases down the group",
+            "decreases down the group",
+            "stays the same down the group",
+            "is absent in every group"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Outer electrons are lost more easily lower down."
         },
         {
-          "id": "c11-w11-q24",
-          "question": "Total electron pairs in SO₄²⁻:",
+          "question": "The s- and p-block elements together are called the:",
           "options": [
-            "4 (tetrahedral)",
-            "3",
-            "5",
-            "6"
+            "transition elements of groups 3–12",
+            "representative (main group) elements",
+            "inner transition elements",
+            "lanthanoids and actinoids"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Their properties follow regular trends."
         },
         {
-          "id": "c11-w11-q25",
-          "question": "Polar molecule among CO₂, H₂O, CH₄:",
+          "question": "Noble gases have the general outer configuration ns² np⁶, except for:",
           "options": [
-            "CH₄",
-            "CO₂",
-            "H₂O",
-            "None"
+            "neon, which is 2s²",
+            "argon, which is 3s² 3p⁴",
+            "xenon, which is 5s¹",
+            "helium, which is 1s²"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Helium has only two electrons."
         }
       ]
     },
     {
       "week": 12,
-      "topic": "Chemical Bonding – Hybridization (sp, sp², sp³, sp³d, sp³d²)",
+      "topic": "Classification of Elements and Periodicity – Atomic Radius and Ionisation Enthalpy",
       "questions": [
         {
-          "id": "c11-w12-q1",
-          "question": "Hybridization is mixing of:",
+          "question": "Across a period from left to right, atomic radius generally:",
           "options": [
-            "Atomic orbitals of similar energy",
-            "Different shells",
-            "Nuclei",
-            "Electrons only"
+            "increases",
+            "decreases",
+            "stays the same",
+            "first increases then decreases"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Effective nuclear charge increases while electrons enter the same shell."
         },
         {
-          "id": "c11-w12-q2",
-          "question": "Hybridization in BeCl₂:",
+          "question": "Down a group, atomic radius generally:",
           "options": [
-            "sp",
-            "sp²",
-            "sp³",
-            "sp³d"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A new shell is added in each period."
         },
         {
-          "id": "c11-w12-q3",
-          "question": "Hybridization in BF₃:",
+          "question": "The largest atom in period 3 is:",
           "options": [
-            "sp³",
-            "sp",
-            "sp²",
-            "sp³d²"
+            "chlorine",
+            "argon",
+            "sodium",
+            "aluminium"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is at the start of the period."
         },
         {
-          "id": "c11-w12-q4",
-          "question": "Hybridization in CH₄:",
+          "question": "A cation is smaller than its parent atom because it:",
           "options": [
-            "sp³d",
-            "sp²",
-            "sp",
-            "sp³"
+            "has fewer electrons held by the same nuclear charge",
+            "has more electrons than its parent atom",
+            "has a larger nucleus than its parent atom",
+            "has gained an extra electron shell"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Often a whole outer shell is lost too."
         },
         {
-          "id": "c11-w12-q5",
-          "question": "Hybridization in NH₃:",
+          "question": "An anion is larger than its parent atom because:",
           "options": [
-            "sp²",
-            "sp³",
-            "sp",
-            "dsp²"
+            "its nucleus gains extra protons",
+            "some of its electrons are removed",
+            "its number of shells decreases",
+            "added electrons increase repulsion"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The same nuclear charge holds more electrons."
         },
         {
-          "id": "c11-w12-q6",
-          "question": "Hybridization in H₂O:",
+          "question": "Isoelectronic species have the same:",
           "options": [
-            "d²sp",
-            "sp²",
-            "sp",
-            "sp³"
+            "number of protons",
+            "number of electrons",
+            "number of neutrons",
+            "mass number"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "O²⁻, F⁻, Na⁺ and Mg²⁺ all have 10 electrons."
         },
         {
-          "id": "c11-w12-q7",
-          "question": "Hybridization in C₂H₄ (each C):",
+          "question": "Among O²⁻, F⁻, Na⁺ and Mg²⁺, the largest is:",
           "options": [
-            "sp²",
-            "sp³",
-            "sp",
-            "dsp²"
+            "F⁻",
+            "Na⁺",
+            "O²⁻",
+            "Mg²⁺"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It has the fewest protons for 10 electrons."
         },
         {
-          "id": "c11-w12-q8",
-          "question": "Hybridization in C₂H₂ (each C):",
+          "question": "Among O²⁻, F⁻, Na⁺ and Mg²⁺, the smallest is:",
           "options": [
-            "sp²",
-            "sp",
-            "sp³",
-            "sp³d"
+            "Na⁺",
+            "Mg²⁺",
+            "F⁻",
+            "O²⁻"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It has the most protons for 10 electrons."
         },
         {
-          "id": "c11-w12-q9",
-          "question": "Hybridization in PCl₅:",
+          "question": "Ionisation enthalpy is the energy needed to remove an electron from:",
           "options": [
-            "sp³d²",
-            "sp³",
-            "sp³d",
-            "sp²"
+            "an isolated gaseous atom in its ground state",
+            "a block of solid metal at room temperature",
+            "an atom dissolved in an aqueous solution",
+            "a molecule in a liquid at its boiling point"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is measured in kJ mol⁻¹."
         },
         {
-          "id": "c11-w12-q10",
-          "question": "Hybridization in SF₆:",
+          "question": "Across a period, first ionisation enthalpy generally:",
           "options": [
-            "sp³d²",
-            "sp³d",
-            "sp³",
-            "d²sp³"
+            "decreases",
+            "stays the same",
+            "falls to zero",
+            "increases"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Electrons are held more tightly."
         },
         {
-          "id": "c11-w12-q11",
-          "question": "sp hybrid orbital angle:",
+          "question": "Down a group, first ionisation enthalpy generally:",
           "options": [
-            "109.5°",
-            "120°",
-            "180°",
-            "90°"
+            "increases",
+            "stays the same",
+            "decreases",
+            "doubles"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Outer electrons are further from the nucleus and better shielded."
         },
         {
-          "id": "c11-w12-q12",
-          "question": "sp² hybrid orbital angle:",
+          "question": "The element with the highest first ionisation enthalpy is:",
           "options": [
-            "90°",
-            "180°",
-            "109.5°",
-            "120°"
+            "helium",
+            "hydrogen",
+            "neon",
+            "fluorine"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Its electrons are close to the nucleus and form a stable pair."
         },
         {
-          "id": "c11-w12-q13",
-          "question": "sp³ hybrid orbital angle:",
+          "question": "In each period, the elements with the lowest first ionisation enthalpy are the:",
           "options": [
-            "120°",
-            "109.5°",
-            "90°",
-            "180°"
+            "noble gases",
+            "alkali metals",
+            "halogens",
+            "alkaline earth metals"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They readily lose one electron."
         },
         {
-          "id": "c11-w12-q14",
-          "question": "Number of hybrid orbitals formed from sp³:",
+          "question": "The second ionisation enthalpy of an element is always:",
           "options": [
-            "3",
-            "4",
-            "2",
-            "5"
+            "lower than the first",
+            "equal to the first",
+            "zero",
+            "higher than the first"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is harder to remove an electron from a positive ion."
         },
         {
-          "id": "c11-w12-q15",
-          "question": "% s-character in sp hybrid:",
+          "question": "Sodium shows a very large jump between its:",
           "options": [
-            "25%",
-            "33%",
-            "50%",
-            "100%"
+            "second and third ionisation enthalpies",
+            "third and fourth ionisation enthalpies",
+            "first and second ionisation enthalpies",
+            "first and third electron affinities"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The second electron comes from a stable inner shell."
         },
         {
-          "id": "c11-w12-q16",
-          "question": "% s-character in sp² hybrid:",
+          "question": "Magnesium shows a very large jump between its:",
           "options": [
-            "75%",
-            "50%",
-            "25%",
-            "33.3%"
+            "second and third ionisation enthalpies",
+            "first and second ionisation enthalpies",
+            "third and fourth ionisation enthalpies",
+            "fourth and fifth ionisation enthalpies"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It has two valence electrons."
         },
         {
-          "id": "c11-w12-q17",
-          "question": "% s-character in sp³ hybrid:",
+          "question": "Boron has a lower first ionisation enthalpy than beryllium because boron's outer electron:",
           "options": [
-            "25%",
-            "50%",
-            "33%",
-            "75%"
+            "is in a 2s orbital closer to the nucleus",
+            "is in a 2p orbital, shielded by 2s electrons",
+            "is held by a smaller nuclear charge",
+            "is part of a filled subshell"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2p electrons penetrate less than 2s electrons."
         },
         {
-          "id": "c11-w12-q18",
-          "question": "Bond length order: C−C in CH₄, C₂H₄, C₂H₂:",
+          "question": "Oxygen has a lower first ionisation enthalpy than nitrogen because:",
           "options": [
-            "CH₄ < C₂H₂",
-            "C₂H₂ > C₂H₄ > CH₄",
-            "All equal",
-            "CH₄ > C₂H₄ > C₂H₂"
+            "oxygen has fewer protons than nitrogen",
+            "nitrogen has a larger atomic radius",
+            "oxygen's electron is in a 3s orbital",
+            "removing a paired 2p electron relieves repulsion"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Nitrogen's half-filled 2p subshell is also extra stable."
         },
         {
-          "id": "c11-w12-q19",
-          "question": "Hybridization in NO₃⁻:",
+          "question": "Magnesium has a higher first ionisation enthalpy than aluminium because aluminium's outer electron:",
           "options": [
-            "sp",
-            "sp³",
-            "sp² (trigonal planar)",
-            "sp³d"
+            "is a 3p electron, which is easier to remove",
+            "is a 3s electron, which is harder to remove",
+            "is held by more protons",
+            "is in a smaller shell"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This is like the Be/B anomaly."
         },
         {
-          "id": "c11-w12-q20",
-          "question": "Hybridization in SO₃:",
+          "question": "The reduction in nuclear attraction on outer electrons caused by inner electrons is called:",
           "options": [
-            "sp²",
-            "sp³",
-            "sp³d",
-            "sp"
+            "ionisation",
+            "electronegativity",
+            "shielding (screening)",
+            "electron affinity"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It lowers the effective nuclear charge."
         },
         {
-          "id": "c11-w12-q21",
-          "question": "Hybridization in XeF₂:",
+          "question": "The ionic radius of group 1 ions, from Li⁺ to Cs⁺:",
           "options": [
-            "sp³",
-            "sp³d",
-            "sp³d²",
-            "sp²"
+            "decreases",
+            "stays the same",
+            "increases",
+            "is zero for all"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Each has one more shell than the one above."
         },
         {
-          "id": "c11-w12-q22",
-          "question": "Hybridization in XeF₄:",
+          "question": "The smallest atom in group 1 is:",
           "options": [
-            "sp³",
-            "sp³d",
-            "sp³d²",
-            "dsp²"
+            "lithium",
+            "sodium",
+            "potassium",
+            "caesium"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is at the top of the group."
         },
         {
-          "id": "c11-w12-q23",
-          "question": "Hybridization in XeF₆:",
+          "question": "Among the stable elements, the lowest first ionisation enthalpy belongs to:",
           "options": [
-            "sp³d²",
-            "sp³d³",
-            "sp³d",
-            "sp³"
+            "lithium",
+            "helium",
+            "fluorine",
+            "caesium"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Francium is radioactive and very rare."
         },
         {
-          "id": "c11-w12-q24",
-          "question": "Hybridization in benzene (each C):",
+          "question": "The covalent radius of an element is:",
           "options": [
-            "sp²",
-            "sp³",
-            "sp",
-            "sp³d"
+            "the full distance between two bonded nuclei",
+            "half the distance between two bonded nuclei",
+            "the radius of the nucleus of the atom alone",
+            "the distance to the atom's furthest electron"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is measured in covalent molecules such as Cl₂."
         },
         {
-          "id": "c11-w12-q25",
-          "question": "Hybridization in CO₃²⁻ central C:",
+          "question": "Noble gases have the highest first ionisation enthalpies in their periods because they have:",
           "options": [
-            "sp³d",
-            "sp³",
-            "sp",
-            "sp²"
+            "only one valence electron",
+            "very large atomic radii",
+            "no protons in the nucleus",
+            "stable, completely filled shells"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Their ns² np⁶ configuration is very stable."
         }
       ]
     },
