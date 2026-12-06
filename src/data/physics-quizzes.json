@@ -26980,1025 +26980,1125 @@
     },
     {
       "week": 45,
-      "topic": "Numerical Problems - Electrostatics & Current Electricity",
+      "topic": "Revision – Alternating Current",
       "questions": [
         {
-          "question": "Charges of +3 μC and −3 μC are 0.3 m apart in air. The force between them is:",
+          "question": "The rms voltage of the mains supply is 230 V. Its peak voltage is about:",
           "options": [
-            "0.9 N, repulsive",
-            "0.3 N, attractive",
-            "0.9 N, attractive",
-            "9 N, attractive"
+            "163 V",
+            "230 V",
+            "325 V",
+            "460 V"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "V₀ = √2 × V_rms."
         },
         {
-          "question": "The electric field 0.2 m from a 4 μC point charge is:",
+          "question": "The angular frequency of a 50 Hz supply is about:",
           "options": [
-            "9 × 10⁵ N/C",
-            "1.8 × 10⁵ N/C",
-            "9 × 10⁴ N/C",
-            "3.6 × 10⁶ N/C"
+            "50 rad s⁻¹",
+            "314 rad s⁻¹",
+            "100 rad s⁻¹",
+            "157 rad s⁻¹"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "ω = 2πf."
         },
         {
-          "question": "An electric dipole has charges ±2 nC separated by 1 cm. Its dipole moment is:",
+          "question": "In a purely resistive AC circuit, current and voltage are:",
           "options": [
-            "2 × 10⁻¹¹ C m",
-            "2 × 10⁻⁹ C m",
-            "2 × 10⁻⁷ C m",
-            "4 × 10⁻¹¹ C m"
+            "in phase",
+            "90° out of phase",
+            "180° out of phase",
+            "45° out of phase"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "They reach their peaks together."
         },
         {
-          "question": "A dipole of moment 2 × 10⁻¹¹ C m is at 30° to a field of 10⁵ N/C. The torque on it is:",
+          "question": "In a purely inductive AC circuit, the current:",
           "options": [
-            "2 × 10⁻⁶ N m",
-            "1.7 × 10⁻⁶ N m",
-            "2 × 10⁻¹⁶ N m",
-            "1 × 10⁻⁶ N m"
+            "leads the voltage by π/2",
+            "is in phase with voltage",
+            "lags the voltage by π",
+            "lags the voltage by π/2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The inductor opposes changes in current."
         },
         {
-          "question": "The work done in moving a 2 μC charge through a potential difference of 50 V is:",
+          "question": "In a purely capacitive AC circuit, the current:",
           "options": [
-            "25 J",
-            "100 J",
-            "4 × 10⁻⁸ J",
-            "1 × 10⁻⁴ J"
+            "lags the voltage by π/2",
+            "is in phase with voltage",
+            "leads the voltage by π/2",
+            "leads the voltage by π"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The capacitor must charge before its voltage rises."
         },
         {
-          "question": "An electron is accelerated through a potential difference of 1000 V. The energy it gains is:",
+          "question": "The reactance of a 0.1 H inductor on a 50 Hz supply is about:",
           "options": [
-            "1.6 × 10⁻¹⁶ J",
-            "1.6 × 10⁻¹⁹ J",
-            "1000 J",
-            "1.6 × 10⁻²² J"
+            "31.4 Ω",
+            "5 Ω",
+            "3.14 Ω",
+            "314 Ω"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "X_L = 2πfL."
         },
         {
-          "question": "A parallel-plate air capacitor has plate area 0.02 m² and separation 1 mm. Its capacitance is about:",
+          "question": "The reactance of a 10 μF capacitor on a 50 Hz supply is about:",
           "options": [
-            "17.7 pF",
-            "177 pF",
-            "1.77 nF",
-            "177 μF"
+            "31.8 Ω",
+            "318 Ω",
+            "3,180 Ω",
+            "3.18 Ω"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "X_C = 1/(2πfC)."
         },
         {
-          "question": "A 5 μF capacitor is connected to a 12 V battery. The charge on it is:",
+          "question": "If the supply frequency is doubled, the reactance of a capacitor:",
           "options": [
-            "2.4 μC",
-            "60 μC",
-            "0.42 μC",
-            "17 μC"
+            "doubles",
+            "stays the same",
+            "becomes four times",
+            "halves"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "X_C = 1/(ωC)."
         },
         {
-          "question": "Three 3 μF capacitors are connected in series. The equivalent capacitance is:",
+          "question": "A capacitor in a DC circuit, once charged, carries a current of:",
           "options": [
-            "9 μF",
-            "3 μF",
-            "1 μF",
-            "0.33 μF"
+            "its peak value",
+            "its rms value",
+            "zero",
+            "an infinite value"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "At zero frequency, X_C is infinite."
         },
         {
-          "question": "A 2 μF capacitor is charged to 200 V. The energy stored is:",
+          "question": "The average power used over a cycle by an ideal inductor is:",
           "options": [
-            "0.4 J",
-            "0.08 J",
-            "400 J",
-            "0.04 J"
+            "zero",
+            "V_rms I_rms",
+            "½V₀I₀",
+            "I²X_L"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Energy taken in one quarter-cycle is returned in the next."
         },
         {
-          "question": "A 4 μF capacitor is completely filled with a dielectric of constant 5. Its new capacitance is:",
+          "question": "A series LCR circuit has R = 30 Ω, X_L = 80 Ω and X_C = 40 Ω. Its impedance is:",
           "options": [
-            "20 μF",
-            "0.8 μF",
-            "9 μF",
-            "4 μF"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A charge q is at the centre of a cube. The electric flux through one face of the cube is:",
-          "options": [
-            "q/6ε₀",
-            "q/ε₀",
-            "6q/ε₀",
-            "q/4ε₀"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A sphere of radius 0.1 m carries a charge of 4π × 10⁻⁹ C spread uniformly over its surface. Its surface charge density is:",
-          "options": [
-            "4π × 10⁻⁷ C/m²",
-            "1 × 10⁻⁹ C/m²",
-            "1 × 10⁻⁷ C/m²",
-            "1 × 10⁻⁵ C/m²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If 10²⁰ electrons pass a point in a wire every second, the current is:",
-          "options": [
-            "16 A",
-            "1.6 A",
-            "10²⁰ A",
-            "160 A"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A copper wire of cross-section 1 mm² (n = 8.5 × 10²⁸ m⁻³) carries 1.5 A. The drift velocity is about:",
-          "options": [
-            "1.1 × 10⁻² m/s",
-            "1.1 m/s",
-            "1.1 × 10⁻⁷ m/s",
-            "1.1 × 10⁻⁴ m/s"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A wire 2 m long with cross-section 10⁻⁶ m² has a resistance of 4 Ω. Its resistivity is:",
-          "options": [
-            "8 × 10⁻⁶ Ω m",
-            "2 × 10⁻⁶ Ω m",
-            "5 × 10⁵ Ω m",
-            "2 × 10⁻³ Ω m"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A 10 Ω wire is cut into 5 equal parts, which are connected in parallel. The equivalent resistance is:",
-          "options": [
-            "2 Ω",
-            "0.4 Ω",
+            "150 Ω",
             "50 Ω",
+            "70 Ω",
             "10 Ω"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Z = √(30² + 40²)."
         },
         {
-          "question": "A cell of emf 1.5 V has a terminal voltage of 1.2 V when it supplies 0.6 A. Its internal resistance is:",
+          "question": "That circuit is connected to a 200 V rms supply. The rms current is:",
           "options": [
-            "2 Ω",
-            "0.2 Ω",
-            "0.5 Ω",
-            "2.5 Ω"
+            "2.5 A",
+            "6.7 A",
+            "1.3 A",
+            "4 A"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "I = V/Z."
         },
         {
-          "question": "A current of 3 A flows through a 5 Ω resistor. The power dissipated is:",
+          "question": "The power factor of that circuit is:",
           "options": [
-            "15 W",
-            "45 W",
-            "75 W",
-            "1.67 W"
+            "0.6",
+            "0.8",
+            "1.0",
+            "0.5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "cos φ = R/Z = 30/50."
         },
         {
-          "question": "In a meter bridge, the balance point is at 40 cm with the unknown X in the left gap and 30 Ω in the right gap. X is:",
+          "question": "The average power used by that circuit is:",
           "options": [
-            "45 Ω",
-            "12 Ω",
-            "30 Ω",
-            "20 Ω"
+            "800 W",
+            "640 W",
+            "480 W",
+            "320 W"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "P = V_rms I_rms cos φ = 200 × 4 × 0.6."
         },
         {
-          "question": "On a potentiometer, two cells balance at 300 cm and 200 cm. The ratio of their emfs is:",
+          "question": "In that circuit, since X_L > X_C, the current:",
           "options": [
-            "0.67",
-            "100",
-            "1.5",
-            "2.5"
+            "leads the voltage",
+            "is in phase",
+            "lags the voltage",
+            "is zero"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The circuit behaves inductively."
         },
         {
-          "question": "Four 4 Ω resistors are connected in parallel. The equivalent resistance is:",
+          "question": "A series LCR circuit has L = 0.1 H and C = 10 μF. Its resonant angular frequency is:",
           "options": [
-            "16 Ω",
-            "4 Ω",
-            "0.25 Ω",
-            "1 Ω"
+            "1,000 rad s⁻¹",
+            "100 rad s⁻¹",
+            "10,000 rad s⁻¹",
+            "10 rad s⁻¹"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "ω₀ = 1/√(LC) = 1/√(10⁻⁶)."
         },
         {
-          "question": "Three cells, each of emf 2 V and internal resistance 0.5 Ω, are in series with a 4.5 Ω resistor. The current is:",
+          "question": "At resonance in a series LCR circuit, the impedance is:",
           "options": [
-            "0.4 A",
-            "1 A",
-            "1.33 A",
-            "2 A"
+            "zero",
+            "infinite",
+            "equal to X_L + X_C",
+            "equal to R"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "X_L and X_C cancel."
         },
         {
-          "question": "A 6 Ω and a 3 Ω resistor in parallel are connected in series with a 4 Ω resistor. The total resistance is:",
+          "question": "At resonance in a series LCR circuit, the power factor is:",
           "options": [
-            "6 Ω",
-            "13 Ω",
-            "2.3 Ω",
-            "9 Ω"
+            "0",
+            "1",
+            "0.5",
+            "0.707"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Current and voltage are in phase."
         },
         {
-          "question": "A 2 kW heater runs for 3 hours. At ₹5 per kWh, the cost is:",
+          "question": "The current in an AC circuit that does no average work is called:",
           "options": [
-            "₹6",
-            "₹10",
-            "₹30",
-            "₹15"
+            "direct current",
+            "eddy current",
+            "leakage current",
+            "wattless current"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It occurs when the phase difference is 90°."
+        },
+        {
+          "question": "A transformer steps 230 V down to 11.5 V. Its primary has 1,000 turns. The secondary has:",
+          "options": [
+            "20 turns",
+            "50 turns",
+            "500 turns",
+            "20,000 turns"
+          ],
+          "answer": "B",
+          "explanation": "N_s = N_p × V_s/V_p."
+        },
+        {
+          "question": "For an ideal step-up transformer, the secondary current is:",
+          "options": [
+            "smaller than the primary current",
+            "larger than the primary current",
+            "equal to the primary current",
+            "zero"
+          ],
+          "answer": "A",
+          "explanation": "V_pI_p = V_sI_s."
+        },
+        {
+          "question": "A transformer cannot work on a steady DC supply because:",
+          "options": [
+            "DC is always too large",
+            "DC cannot flow in coils",
+            "there is no changing flux",
+            "the core would melt"
+          ],
+          "answer": "C",
+          "explanation": "Induction needs a changing flux."
+        },
+        {
+          "question": "Power is transmitted over long distances at high voltage in order to:",
+          "options": [
+            "reduce I²R losses",
+            "increase the current",
+            "raise the frequency",
+            "make the cables lighter only"
+          ],
+          "answer": "A",
+          "explanation": "For the same power, a higher voltage means a smaller current."
+        },
+        {
+          "question": "The rms value of an alternating current of peak 10 A is about:",
+          "options": [
+            "5 A",
+            "14.1 A",
+            "10 A",
+            "7.07 A"
+          ],
+          "answer": "D",
+          "explanation": "I_rms = I₀/√2."
+        },
+        {
+          "question": "In a phasor diagram, the length of a phasor represents the:",
+          "options": [
+            "frequency of the quantity",
+            "peak value of the quantity",
+            "phase angle only",
+            "time period"
+          ],
+          "answer": "B",
+          "explanation": "Phasors rotate at angular speed ω."
         }
       ]
     },
     {
       "week": 46,
-      "topic": "Numerical Problems - Magnetism & EMI",
+      "topic": "Revision – Electromagnetic Waves, Mirrors and Refraction",
       "questions": [
         {
-          "question": "A long straight wire carries 8 A. The magnetic field 4 cm from it is:",
+          "question": "Maxwell added displacement current to Ampère's law. It is given by:",
           "options": [
-            "4 × 10⁻⁵ T",
-            "4 × 10⁻⁷ T",
-            "2 × 10⁻⁵ T",
-            "8 × 10⁻⁵ T"
+            "μ₀ dΦ_B/dt",
+            "ε₀Φ_E",
+            "dQ/dV",
+            "ε₀ dΦ_E/dt"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It arises from a changing electric flux."
         },
         {
-          "question": "A circular coil of 50 turns and radius 5 cm carries 0.5 A. The field at its centre is about:",
+          "question": "In a travelling electromagnetic wave, the oscillating E and B fields are:",
           "options": [
-            "6.28 × 10⁻⁴ T",
-            "3.14 × 10⁻⁴ T",
-            "3.14 × 10⁻⁶ T",
-            "1.57 × 10⁻⁴ T"
+            "parallel to each other and both along the direction of travel",
+            "perpendicular to each other but along the direction",
+            "perpendicular to each other and to the direction of travel",
+            "parallel to each other but across the direction"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "EM waves are transverse."
         },
         {
-          "question": "A solenoid 40 cm long has 800 turns and carries 1.5 A. The field inside it is about:",
+          "question": "In terms of μ₀ and ε₀, electromagnetic waves travel through vacuum at a speed of:",
           "options": [
-            "1.88 × 10⁻³ T",
-            "7.54 × 10⁻³ T",
-            "3.77 × 10⁻⁵ T",
-            "3.77 × 10⁻³ T"
+            "1/√(μ₀ε₀)",
+            "√(μ₀ε₀)",
+            "μ₀/ε₀",
+            "1/(μ₀ε₀)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This equals about 3 × 10⁸ m s⁻¹."
         },
         {
-          "question": "An alpha particle (q = 3.2 × 10⁻¹⁹ C, m = 6.4 × 10⁻²⁷ kg) moves at 10⁶ m/s perpendicular to a 1 T field. The radius of its path is:",
+          "question": "An EM wave has a peak electric field of 30 V m⁻¹. Its peak magnetic field is:",
           "options": [
-            "2 cm",
-            "0.2 cm",
-            "20 cm",
-            "4 cm"
+            "9 × 10⁹ T",
+            "1 × 10⁻⁷ T",
+            "1 × 10⁻⁵ T",
+            "30 T"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "B₀ = E₀/c."
         },
         {
-          "question": "The cyclotron frequency of a proton (m = 1.67 × 10⁻²⁷ kg) in a 0.5 T field is about:",
+          "question": "An FM radio station broadcasts at 100 MHz. The wavelength is:",
           "options": [
-            "76 MHz",
-            "0.76 MHz",
-            "48 MHz",
-            "7.6 MHz"
+            "30 m",
+            "0.3 m",
+            "300 m",
+            "3 m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "λ = c/f."
         },
         {
-          "question": "A 0.2 m wire carrying 5 A makes 30° with a 0.6 T field. The force on it is:",
+          "question": "The source of every electromagnetic wave is ultimately:",
           "options": [
-            "0.6 N",
-            "0.52 N",
-            "0.15 N",
-            "0.3 N"
+            "accelerating charges",
+            "charges at rest",
+            "steady currents only",
+            "neutral atoms at rest"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "An oscillating charge radiates at its frequency."
         },
         {
-          "question": "Two long parallel wires 0.2 m apart carry 4 A and 6 A. The force per metre between them is:",
+          "question": "Which list is in order of increasing frequency?",
           "options": [
-            "1.2 × 10⁻⁵ N",
-            "4.8 × 10⁻⁵ N",
-            "2.4 × 10⁻⁵ N",
-            "2.4 × 10⁻⁷ N"
+            "ultraviolet, infrared, microwaves",
+            "infrared, microwaves, X-rays",
+            "microwaves, infrared, ultraviolet",
+            "X-rays, gamma rays, radio waves"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Radio, micro, IR, visible, UV, X-ray, gamma."
         },
         {
-          "question": "A galvanometer of resistance 50 Ω gives full-scale deflection at 2 mA. The shunt needed to make a 2 A ammeter is about:",
+          "question": "The layer of the atmosphere that absorbs most of the Sun's ultraviolet radiation is the:",
           "options": [
-            "0.5 Ω",
-            "5 Ω",
-            "50 Ω",
-            "0.05 Ω"
+            "troposphere",
+            "ionosphere",
+            "ozone layer",
+            "water vapour"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "UV can damage living cells."
         },
         {
-          "question": "A galvanometer of resistance 50 Ω gives full-scale deflection at 2 mA. The series resistance needed to make a 20 V voltmeter is:",
+          "question": "Infrared radiation is sometimes called heat waves because:",
           "options": [
-            "9950 Ω",
-            "10,000 Ω",
-            "9.95 Ω",
-            "1000 Ω"
+            "it readily raises the temperature of matter",
+            "it is always emitted by flames only",
+            "it travels faster than visible light",
+            "it carries more energy than X-rays"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Water molecules in most materials absorb it strongly."
         },
         {
-          "question": "A 100-turn coil of area 0.01 m² in a 0.2 T field turns from facing the field to edge-on in 0.1 s. The average emf is:",
+          "question": "A concave mirror of focal length 10 cm has an object 15 cm in front of it. The image distance v is:",
           "options": [
-            "0.2 V",
-            "20 V",
-            "2 V",
-            "0.02 V"
+            "−6 cm",
+            "+30 cm",
+            "+6 cm",
+            "−30 cm"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "1/v = −1/10 + 1/15 = −1/30."
         },
         {
-          "question": "A 100-turn coil of resistance 4 Ω has its flux per turn changed by 0.002 Wb. The total charge that flows is:",
+          "question": "The magnification produced by that concave mirror is:",
           "options": [
-            "0.2 C",
-            "0.5 C",
-            "0.05 C",
-            "0.005 C"
+            "+2",
+            "−2",
+            "−0.5",
+            "+0.5"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "m = −v/u = −(−30)/(−15)."
         },
         {
-          "question": "A solenoid has 1000 turns per metre, cross-section 10⁻³ m² and length 0.5 m. Its self-inductance is about:",
+          "question": "A spherical mirror has a radius of curvature of 40 cm. Its focal length is:",
           "options": [
-            "6.28 × 10⁻⁴ H",
-            "1.26 × 10⁻³ H",
-            "6.28 × 10⁻² H",
-            "3.14 × 10⁻⁴ H"
+            "40 cm",
+            "80 cm",
+            "10 cm",
+            "20 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "f = R/2."
         },
         {
-          "question": "The current in a coil rises steadily from 0 to 5 A in 0.1 s, inducing an emf of 50 V. Its self-inductance is:",
+          "question": "For a real object, the only mirror that can give a real image is a:",
           "options": [
-            "25 H",
-            "0.1 H",
-            "1 H",
-            "10 H"
+            "convex mirror",
+            "concave mirror",
+            "plane mirror",
+            "none of these"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Convex and plane mirrors always give virtual images."
         },
         {
-          "question": "A 1 H inductor carries 5 A. The energy stored in it is:",
+          "question": "As a car drives away from a convex rear-view mirror, the image of the car in the mirror becomes:",
           "options": [
-            "25 J",
-            "12.5 J",
-            "5 J",
-            "2.5 J"
+            "smaller",
+            "larger",
+            "inverted",
+            "real"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Images in convex mirrors shrink with distance."
         },
         {
-          "question": "A wheel with 0.5 m metal spokes rotates at 120 rpm where the vertical field is 4 × 10⁻⁵ T. The emf between the axle and the rim is about:",
+          "question": "Light travels at 1.875 × 10⁸ m s⁻¹ in a type of glass. Its refractive index is:",
           "options": [
-            "6.28 × 10⁻⁵ V",
-            "1.26 × 10⁻⁴ V",
-            "3.14 × 10⁻⁵ V",
-            "6.28 × 10⁻³ V"
+            "1.5",
+            "1.33",
+            "1.6",
+            "0.625"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "n = 3 × 10⁸ ÷ 1.875 × 10⁸."
         },
         {
-          "question": "A magnet of moment 5 A m² is placed in a 0.2 T field. The maximum torque on it is:",
+          "question": "A ray in air strikes glass (n = √3) at 60° to the normal. The angle of refraction is:",
           "options": [
-            "0.04 N m",
-            "25 N m",
-            "5.2 N m",
-            "1 N m"
+            "30°",
+            "60°",
+            "45°",
+            "35°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "sin r = sin 60° ÷ √3 = 0.5."
         },
         {
-          "question": "A magnet of moment 5 A m² lies parallel to a 0.2 T field. Its potential energy is:",
+          "question": "A tank holds water (n = 4/3) to a depth of 60 cm. Viewed from above, it appears to be:",
           "options": [
-            "+1 J",
-            "−1 J",
-            "0 J",
-            "−2 J"
+            "80 cm deep",
+            "60 cm deep",
+            "15 cm deep",
+            "45 cm deep"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Apparent depth = 60 ÷ (4/3)."
         },
         {
-          "question": "A magnet of moment 5 A m² in a 0.2 T field is turned from parallel to antiparallel. The work needed is:",
+          "question": "A medium has a refractive index of 2. Its critical angle is:",
           "options": [
-            "2 J",
-            "1 J",
-            "0 J",
-            "4 J"
+            "60°",
+            "30°",
+            "45°",
+            "90°"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "sin C = 1/2."
         },
         {
-          "question": "At a place, B_H = 3 × 10⁻⁵ T and the dip is 45°. Earth's total field there is about:",
+          "question": "For total internal reflection, light must travel from:",
           "options": [
-            "3 × 10⁻⁵ T",
-            "4.24 × 10⁻⁵ T",
-            "2.12 × 10⁻⁵ T",
-            "6 × 10⁻⁵ T"
+            "a rarer to a denser medium",
+            "vacuum into glass",
+            "a denser to a rarer medium",
+            "air into water"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The angle of incidence must also exceed the critical angle."
         },
         {
-          "question": "A 0.8 m rod moves at 5 m/s perpendicular to a 0.25 T field. The emf across it is:",
+          "question": "A higher refractive index gives a:",
           "options": [
-            "0.1 V",
-            "1 V",
-            "10 V",
-            "0.04 V"
+            "larger critical angle",
+            "smaller critical angle",
+            "critical angle of 90°",
+            "critical angle of 0°"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "sin C = 1/n."
         },
         {
-          "question": "A generator coil of 50 turns and area 0.05 m² rotates at 50 Hz in a 0.4 T field. Its peak emf is about:",
+          "question": "A glass prism with 45°–90°–45° angles is used to turn light through 90° because:",
           "options": [
-            "314 V",
-            "50 V",
-            "157 V",
-            "628 V"
+            "light is totally reflected at its face",
+            "light is refracted through 90°",
+            "the glass absorbs other colours",
+            "light is diffracted by its edge"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The angle of incidence, 45°, exceeds the critical angle for glass, about 42°."
         },
         {
-          "question": "A transformer has a turns ratio Np : Ns = 1 : 20. With 230 V on the primary, the secondary voltage is:",
+          "question": "Endoscopes used by doctors to see inside the body rely on:",
           "options": [
-            "11.5 V",
-            "4600 V",
-            "230 V",
-            "2300 V"
+            "diffraction of light",
+            "polarisation of light",
+            "dispersion of light",
+            "total internal reflection"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "They contain bundles of optical fibres."
         },
         {
-          "question": "The current in one coil rises from 0 to 4 A in 0.2 s and induces 1.6 V in a nearby coil. Their mutual inductance is:",
+          "question": "Light passes from water into glass. It bends:",
           "options": [
-            "0.32 H",
-            "3.2 H",
-            "0.08 H",
-            "0.8 H"
+            "away from the normal",
+            "along the surface",
+            "towards the normal",
+            "back into the water"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Glass is optically denser than water."
         },
         {
-          "question": "A 20-turn square coil of side 0.1 m carries 3 A in a 0.5 T field, with its normal perpendicular to the field. The torque on it is:",
+          "question": "When light passes from glass into air, the quantity that does not change is its:",
           "options": [
-            "3 N m",
-            "0.03 N m",
-            "0.3 N m",
-            "0.15 N m"
+            "frequency",
+            "wavelength",
+            "speed",
+            "direction in general"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Frequency is set by the source."
         },
         {
-          "question": "A proton moves at 2 × 10⁶ m/s perpendicular to a 0.2 T field. The radius of its path is about:",
+          "question": "The image formed by a plane mirror is:",
           "options": [
-            "1.04 cm",
-            "104 cm",
-            "5.2 cm",
-            "10.4 cm"
+            "real, inverted and the same size",
+            "virtual, erect and the same size",
+            "virtual, inverted and smaller",
+            "real, erect and larger"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is laterally inverted."
         }
       ]
     },
     {
       "week": 47,
-      "topic": "Numerical Problems - Optics",
+      "topic": "Revision – Lenses, Prisms and Optical Instruments",
       "questions": [
-        {
-          "question": "A concave mirror has R = 40 cm. An object is 30 cm in front of it. The image is at:",
-          "options": [
-            "v = −12 cm",
-            "v = +60 cm",
-            "v = −20 cm",
-            "v = −60 cm"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A concave mirror forms an image at v = −60 cm of an object at u = −30 cm. The magnification is:",
-          "options": [
-            "−2",
-            "+2",
-            "−0.5",
-            "+0.5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A convex mirror has R = 30 cm. An object is 15 cm in front of it. The image is:",
-          "options": [
-            "15 cm behind the mirror",
-            "7.5 cm behind the mirror",
-            "30 cm behind the mirror",
-            "At infinity"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The speed of light in glass of refractive index 1.6 is:",
-          "options": [
-            "4.8 × 10⁸ m/s",
-            "1.875 × 10⁸ m/s",
-            "1.6 × 10⁸ m/s",
-            "2.5 × 10⁸ m/s"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Light in air strikes glass (n = √3) at 60° incidence. The angle of refraction is:",
-          "options": [
-            "60°",
-            "45°",
-            "15°",
-            "30°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The critical angle for water (n = 4/3) is about:",
-          "options": [
-            "41.8°",
-            "36.9°",
-            "53.1°",
-            "48.6°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A swimming pool is 2 m deep (n = 4/3). Seen from directly above, it appears to be:",
-          "options": [
-            "2.67 m deep",
-            "1.5 m deep",
-            "2 m deep",
-            "1 m deep"
-          ],
-          "answer": "B"
-        },
         {
           "question": "An object is 10 cm from a convex lens of focal length 15 cm. The image is at:",
           "options": [
-            "v = −30 cm (virtual, same side)",
-            "v = +30 cm",
-            "v = +6 cm",
-            "v = −6 cm"
+            "30 cm on the other side",
+            "6 cm on the object's side",
+            "30 cm on the object's side",
+            "6 cm on the other side"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "1/v = 1/15 − 1/10 = −1/30."
         },
         {
-          "question": "A convex lens forms an image at v = −30 cm of an object at u = −10 cm. The magnification is:",
+          "question": "The magnification produced by the lens in that case is:",
           "options": [
-            "−3",
-            "+1/3",
             "+3",
-            "−1/3"
+            "−3",
+            "+0.33",
+            "−0.33"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "m = v/u = −30/−10: virtual, erect and enlarged."
         },
         {
-          "question": "A concave lens of focal length 20 cm has an object 20 cm in front of it. The magnification is:",
+          "question": "A plano-convex lens has a curved surface of radius 20 cm and n = 1.5. Its focal length is:",
           "options": [
-            "−0.5",
-            "+2",
-            "+0.5",
-            "+1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A lens has a power of −2.5 D. Its focal length is:",
-          "options": [
-            "+40 cm",
-            "−25 cm",
-            "−40 cm",
-            "−2.5 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A biconvex lens has R₁ = 15 cm, R₂ = −30 cm and n = 1.5. Its focal length is:",
-          "options": [
-            "30 cm",
             "20 cm",
             "10 cm",
-            "45 cm"
+            "60 cm",
+            "40 cm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1/f = 0.5 × (1/20 − 0)."
         },
         {
-          "question": "Lenses of focal lengths +10 cm and −15 cm are placed in contact. The combined focal length is:",
+          "question": "A convex glass lens (n = 1.5) is placed in a liquid with n = 1.7. It now acts as a:",
           "options": [
-            "−30 cm",
-            "+6 cm",
-            "+30 cm",
-            "+25 cm"
+            "stronger converging lens",
+            "diverging lens",
+            "plane sheet of glass",
+            "concave mirror"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "n₂₁ < 1, so the sign of 1/f reverses."
         },
         {
-          "question": "A prism with A = 60° has a minimum deviation of 30°. Its refractive index is:",
+          "question": "A lens has a focal length of +20 cm. Its power is:",
           "options": [
-            "1.5",
-            "√3 ≈ 1.73",
-            "√2 ≈ 1.41",
-            "1.33"
+            "+20 D",
+            "+0.05 D",
+            "−5 D",
+            "+5 D"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "P = 1/0.2 m."
         },
         {
-          "question": "A thin prism of angle 4° has n = 1.6. The deviation it produces is:",
+          "question": "Lenses of power +5 D and −2 D are placed in contact. The combination has a focal length of about:",
           "options": [
+            "+14 cm",
+            "+33 cm",
+            "−33 cm",
+            "+50 cm"
+          ],
+          "answer": "B",
+          "explanation": "P = +3 D, so f = 1/3 m."
+        },
+        {
+          "question": "A diverging lens has a power that is:",
+          "options": [
+            "negative",
+            "positive",
+            "zero",
+            "infinite"
+          ],
+          "answer": "A",
+          "explanation": "Its focal length is negative."
+        },
+        {
+          "question": "A concave lens forms an image of a real object that is always:",
+          "options": [
+            "beyond twice its focal length",
+            "on the far side of the lens",
+            "between the lens and its focus",
+            "at infinity"
+          ],
+          "answer": "C",
+          "explanation": "The image is virtual, erect and diminished."
+        },
+        {
+          "question": "A thin prism of angle 4° is made of glass with n = 1.6. The deviation it produces is:",
+          "options": [
+            "2.4°",
             "6.4°",
             "1.6°",
-            "4°",
-            "2.4°"
+            "4°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "δ = (n − 1)A."
         },
         {
-          "question": "A magnifying glass has f = 2.5 cm. With the image at the near point (25 cm), its magnifying power is:",
+          "question": "When white light passes through a prism, the colour deviated least is:",
+          "options": [
+            "violet",
+            "blue",
+            "green",
+            "red"
+          ],
+          "answer": "D",
+          "explanation": "Red has the smallest refractive index."
+        },
+        {
+          "question": "Minimum deviation through a prism happens when the ray inside the prism:",
+          "options": [
+            "travels along one of its faces",
+            "is symmetrical about the prism",
+            "is totally reflected at a face",
+            "meets the base at 90° exactly"
+          ],
+          "answer": "B",
+          "explanation": "Then i = e and r₁ = r₂ = A/2."
+        },
+        {
+          "question": "A prism of angle 60° has a refractive index of √2. Its angle of minimum deviation is:",
+          "options": [
+            "45°",
+            "60°",
+            "30°",
+            "15°"
+          ],
+          "answer": "C",
+          "explanation": "sin[(60° + D_m)/2] = √2 × 0.5, so (60° + D_m)/2 = 45°."
+        },
+        {
+          "question": "A magnifying glass has a focal length of 2.5 cm. With the image at 25 cm, its magnification is:",
           "options": [
             "10",
-            "9",
             "11",
-            "62.5"
+            "9",
+            "12.5"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "m = 1 + D/f = 1 + 10."
         },
         {
-          "question": "A magnifying glass of focal length 5 cm is used with the image at infinity (relaxed eye). Its magnifying power is:",
+          "question": "With its image at infinity, the same magnifying glass gives a magnification of:",
           "options": [
-            "5",
-            "6",
-            "4",
-            "125"
+            "10",
+            "11",
+            "9",
+            "2.5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "m = D/f."
         },
         {
-          "question": "A telescope has f_o = 200 cm and f_e = 4 cm. Its magnifying power in normal adjustment is:",
+          "question": "In a compound microscope, the focal length of the objective is:",
           "options": [
-            "50",
-            "204",
-            "196",
-            "800"
+            "longer than the eyepiece's",
+            "equal to the eyepiece's",
+            "negative",
+            "shorter than the eyepiece's"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Both lenses are converging."
         },
         {
-          "question": "In Young's experiment, d = 0.2 mm, D = 1 m and the fringe width is 3 mm. The wavelength is:",
+          "question": "A compound microscope has an objective magnification of 30 and an eyepiece magnification of 10. The total magnification is:",
           "options": [
-            "300 nm",
-            "600 nm",
-            "667 nm",
-            "1500 nm"
+            "40",
+            "3",
+            "300",
+            "20"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "m = m_o × m_e."
         },
         {
-          "question": "Light of 500 nm falls on a single slit 0.2 mm wide. The first minimum is at an angle of about:",
+          "question": "A telescope has f_o = 150 cm and f_e = 5 cm. In normal adjustment its magnification is:",
           "options": [
-            "2.5 × 10⁻³ rad",
-            "2.5 × 10⁻⁶ rad",
-            "4 × 10⁻² rad",
-            "0.25 rad"
+            "30",
+            "155",
+            "145",
+            "750"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "m = f_o/f_e."
         },
         {
-          "question": "Unpolarised light of intensity I₀ passes through two polaroids with axes at 45°. The final intensity is:",
+          "question": "In normal adjustment, the distance between the two lenses of that telescope is:",
           "options": [
-            "I₀/2",
-            "I₀/√2",
-            "I₀/8",
-            "I₀/4"
+            "145 cm",
+            "155 cm",
+            "150 cm",
+            "30 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "L = f_o + f_e."
         },
         {
-          "question": "A mark under a glass block 4.5 cm thick appears to be 3 cm below the top surface. The refractive index of the glass is:",
+          "question": "To get high magnification, an astronomical telescope needs:",
           "options": [
-            "1.5",
-            "1.33",
-            "0.67",
-            "1.6"
+            "a short f_o and a long f_e",
+            "equal f_o and f_e",
+            "two concave lenses",
+            "a long f_o and a short f_e"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "m = f_o/f_e."
         },
         {
-          "question": "A short-sighted person has a far point of 2 m. The lens needed has a power of:",
+          "question": "In a compound microscope, the object is placed:",
           "options": [
-            "−0.5 D",
-            "+0.5 D",
-            "−2 D",
-            "+2 D"
+            "within the focus of the eyepiece",
+            "at the focus of the eyepiece",
+            "just beyond the focus of the objective",
+            "at infinity"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The objective then forms a real, magnified image."
         },
         {
-          "question": "A long-sighted person has a near point of 50 cm and wants to read at 25 cm. The lens needed has a power of:",
+          "question": "The final image seen through an astronomical telescope in normal adjustment is:",
           "options": [
-            "−2 D",
-            "+2 D",
-            "+4 D",
-            "+0.5 D"
+            "inverted and at infinity",
+            "erect and at infinity",
+            "inverted and at the near point",
+            "erect and real"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Inversion does not matter for astronomy."
         },
         {
-          "question": "In a compound microscope, the objective magnifies 10 times and the eyepiece 5 times. The total magnification is:",
+          "question": "Compared with a refracting telescope, a reflecting telescope of the same size is:",
           "options": [
-            "15",
-            "2",
-            "5",
-            "50"
+            "unable to see faint stars",
+            "free of chromatic aberration",
+            "much heavier to support",
+            "only useful in daylight"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Mirrors reflect all colours equally."
+        },
+        {
+          "question": "The objective of a large telescope has a big aperture mainly to:",
+          "options": [
+            "reduce magnification",
+            "lengthen the tube",
+            "make images inverted",
+            "gather more light"
+          ],
+          "answer": "D",
+          "explanation": "Fainter objects become visible."
+        },
+        {
+          "question": "A convex lens forms an image the same size as the object when the object is at:",
+          "options": [
+            "2F",
+            "F",
+            "infinity",
+            "the optical centre"
+          ],
+          "answer": "A",
+          "explanation": "The image is also at 2F, real and inverted."
+        },
+        {
+          "question": "A lens forms a real image three times the size of the object. The magnification is:",
+          "options": [
+            "+3",
+            "−1/3",
+            "−3",
+            "+1/3"
+          ],
+          "answer": "C",
+          "explanation": "A real image formed by a single lens is inverted."
         }
       ]
     },
     {
       "week": 48,
-      "topic": "Numerical Problems - Modern Physics",
+      "topic": "Revision – Wave Optics",
       "questions": [
         {
-          "question": "A photon of wavelength 310 nm has energy (E ≈ 1240/λ eV, λ in nm) of:",
+          "question": "Light from a very distant star reaches Earth as:",
           "options": [
-            "3.1 eV",
-            "4 eV",
-            "2 eV",
-            "0.25 eV"
+            "spherical wavefronts",
+            "cylindrical wavefronts",
+            "plane wavefronts",
+            "conical wavefronts"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The sphere is so large that a small part looks flat."
         },
         {
-          "question": "Photons of 4 eV fall on a metal of work function 2.3 eV. The maximum kinetic energy of the photoelectrons is:",
+          "question": "In the wave picture, light bends towards the normal on entering glass because it:",
           "options": [
-            "6.3 eV",
-            "1.7 eV",
-            "2.3 eV",
-            "4 eV"
+            "slows down in the glass",
+            "speeds up in the glass",
+            "changes frequency in the glass",
+            "gains energy in the glass"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Wavelets in the glass cover less distance in the same time."
         },
         {
-          "question": "A metal has a threshold frequency of 5 × 10¹⁴ Hz. Its work function is about:",
+          "question": "Light of wavelength 450 nm in vacuum enters glass of refractive index 1.5. Its wavelength in the glass is:",
           "options": [
-            "3.3 eV",
-            "0.5 eV",
-            "20.7 eV",
-            "2.07 eV"
+            "675 nm",
+            "450 nm",
+            "225 nm",
+            "300 nm"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "λ = λ₀/n."
         },
         {
-          "question": "The stopping potential for a metal is 0.8 V. The maximum kinetic energy of photoelectrons is:",
+          "question": "A laser is useful in interference experiments mainly because its light is:",
           "options": [
-            "1.28 × 10⁻¹⁹ J",
-            "0.8 J",
-            "8 × 10⁻¹⁹ J",
-            "1.6 × 10⁻¹⁹ J"
+            "very hot",
+            "coherent",
+            "white",
+            "unpolarised"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its waves keep a fixed phase relationship."
         },
         {
-          "question": "An electron (m = 9.1 × 10⁻³¹ kg) moves at 10⁶ m/s. Its de Broglie wavelength is about:",
+          "question": "Two coherent waves meet with a phase difference of 3π. They interfere:",
           "options": [
-            "7.3 nm",
-            "0.073 nm",
-            "0.73 nm",
-            "73 nm"
+            "constructively",
+            "partly at random",
+            "destructively",
+            "not at all"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "An odd multiple of π gives a dark fringe."
         },
         {
-          "question": "An electron is accelerated through 400 V. Its de Broglie wavelength is about:",
+          "question": "Two coherent sources have amplitudes in the ratio 3 : 1. The ratio of maximum to minimum intensity is:",
           "options": [
-            "0.0031 nm",
-            "0.61 nm",
-            "0.123 nm",
-            "0.061 nm"
+            "3 : 1",
+            "4 : 1",
+            "9 : 1",
+            "16 : 1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "(3 + 1)² : (3 − 1)² = 16 : 4."
         },
         {
-          "question": "The momentum of a photon of wavelength 663 nm is:",
+          "question": "For two coherent sources each of intensity I₀, the resultant intensity at phase difference φ is:",
           "options": [
-            "1 × 10⁻³⁴ kg m/s",
-            "1 × 10⁻²⁷ kg m/s",
-            "4.4 × 10⁻⁴⁰ kg m/s",
-            "3 × 10⁻¹⁹ kg m/s"
+            "4I₀ cos²(φ/2)",
+            "2I₀ cos²(φ/2)",
+            "4I₀ sin²(φ/2)",
+            "I₀ cos φ"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It ranges from 0 to 4I₀."
         },
         {
-          "question": "The energy of one photon of a 1 MHz radio wave is:",
+          "question": "Using that formula, the intensity where the phase difference is π/2 is:",
           "options": [
-            "6.63 × 10⁻³⁴ J",
-            "6.63 × 10⁻²² J",
-            "6.63 × 10⁻²⁸ J",
-            "1.6 × 10⁻¹⁹ J"
+            "4I₀",
+            "zero",
+            "I₀",
+            "2I₀"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "4I₀ × cos² 45° = 4I₀ × ½."
         },
         {
-          "question": "A hydrogen electron falls from n = 3 to n = 1. The emitted photon has a wavelength of about:",
+          "question": "Light of wavelength 500 nm falls on two slits 0.5 mm apart, with the screen 1.5 m away. The fringe width is:",
           "options": [
-            "102.6 nm",
-            "121.6 nm",
-            "656 nm",
-            "91.2 nm"
+            "0.15 mm",
+            "15 mm",
+            "1.5 mm",
+            "0.75 mm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "β = 500 × 10⁻⁹ × 1.5 ÷ 0.5 × 10⁻³."
         },
         {
-          "question": "The Hβ line (n = 4 → 2) of hydrogen has a wavelength of about:",
+          "question": "In that experiment, the third bright fringe from the centre is at:",
           "options": [
-            "656 nm",
-            "434 nm",
-            "486 nm",
-            "365 nm"
+            "4.5 mm",
+            "3.75 mm",
+            "1.5 mm",
+            "3 mm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x = 3β."
         },
         {
-          "question": "The energy needed to ionise a hydrogen atom from the n = 3 level is:",
+          "question": "In that experiment, the first dark fringe from the centre is at:",
           "options": [
-            "13.6 eV",
-            "3.4 eV",
-            "1.51 eV",
-            "12.09 eV"
+            "1.5 mm",
+            "0.75 mm",
+            "3 mm",
+            "0.375 mm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "x = ½β."
         },
         {
-          "question": "The radius of the third Bohr orbit of hydrogen is about:",
+          "question": "At a dark fringe, the path difference between the two waves is:",
           "options": [
-            "4.77 Å",
-            "1.59 Å",
-            "0.53 Å",
-            "2.12 Å"
+            "a whole number of wavelengths",
+            "always exactly zero",
+            "an even number of half-wavelengths",
+            "an odd number of half-wavelengths"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "They arrive in antiphase."
         },
         {
-          "question": "The ground-state energy of Li²⁺ (Z = 3) is:",
+          "question": "In Young's experiment, the slit separation is halved and the screen distance doubled. The fringe width becomes:",
           "options": [
-            "−40.8 eV",
-            "−13.6 eV",
-            "−54.4 eV",
-            "−122.4 eV"
+            "twice as wide",
+            "the same as before",
+            "four times as wide",
+            "half as wide"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "β ∝ D/d."
         },
         {
-          "question": "80 g of a radioactive substance decays to 10 g in 15 days. Its half-life is:",
+          "question": "A thin transparent sheet is placed over one slit in Young's experiment. The fringe pattern:",
           "options": [
-            "5 days",
-            "7.5 days",
-            "3 days",
-            "15 days"
+            "shifts sideways",
+            "disappears",
+            "becomes wider",
+            "becomes narrower"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The sheet adds extra optical path to one wave."
         },
         {
-          "question": "A substance has a decay constant of 0.0231 per day. Its half-life is about:",
+          "question": "The central fringe in Young's experiment is equally distant from:",
           "options": [
-            "0.016 days",
-            "43 days",
-            "3 days",
-            "30 days"
+            "one slit only",
+            "both slits",
+            "the source only",
+            "neither slit"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Its path difference is zero."
         },
         {
-          "question": "A radioactive substance has a half-life of 6.93 h. Its mean life is:",
+          "question": "Light of wavelength 600 nm passes through a slit 0.2 mm wide. The first minimum is at an angle of about:",
           "options": [
-            "10 h",
-            "4.8 h",
-            "6.93 h",
-            "13.86 h"
+            "3 × 10⁻⁶ rad",
+            "0.3 rad",
+            "3 × 10⁻² rad",
+            "3 × 10⁻³ rad"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "θ = λ/a."
         },
         {
-          "question": "A sample has 10²⁰ nuclei with a decay constant of 10⁻¹⁰ s⁻¹. Its activity is:",
+          "question": "For that slit, with a screen 2 m away, the width of the central maximum is about:",
           "options": [
-            "10³⁰ Bq",
-            "10¹⁰ Bq",
-            "10⁻¹⁰ Bq",
-            "10¹⁰ Ci"
+            "12 mm",
+            "6 mm",
+            "3 mm",
+            "24 mm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "2 × (3 × 10⁻³ × 2 m)."
         },
         {
-          "question": "Helium-4 has a binding energy of 28.3 MeV. Its binding energy per nucleon is about:",
+          "question": "Increasing the slit width in a single-slit experiment makes the central maximum:",
           "options": [
-            "14.15 MeV",
-            "28.3 MeV",
-            "3.54 MeV",
-            "7.07 MeV"
+            "wider",
+            "the same",
+            "narrower",
+            "darker at its centre"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "θ = λ/a falls."
         },
         {
-          "question": "Two deuterons fuse into helium-4 with a mass decrease of 0.0256 u. The energy released is about:",
+          "question": "The intensity of the secondary maxima in single-slit diffraction:",
           "options": [
-            "2.38 MeV",
-            "238 MeV",
-            "0.0256 MeV",
-            "23.8 MeV"
+            "rises steadily with order",
+            "stays equal for every order",
+            "falls off quickly with order",
+            "is greater than the centre"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Most of the energy is in the central maximum."
         },
         {
-          "question": "Taking R₀ = 1.2 fm, the radius of a ⁶⁴Cu nucleus is:",
+          "question": "Interference fringes in Young's experiment and single-slit diffraction fringes differ because diffraction fringes:",
           "options": [
-            "76.8 fm",
-            "4.8 fm",
-            "9.6 fm",
-            "1.2 fm"
+            "have a much brighter centre",
+            "are all exactly equally bright",
+            "cannot occur with white light",
+            "need two separate sources"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Young's fringes are nearly equally bright."
         },
         {
-          "question": "Each fission of U-235 releases 200 MeV. The number of fissions per second needed to produce 1 W is about:",
+          "question": "Huygens' principle explains refraction by assuming light:",
           "options": [
-            "3.1 × 10¹³",
-            "5 × 10⁻³",
-            "3.1 × 10¹⁰",
-            "6.25 × 10¹⁸"
+            "travels faster in a denser medium",
+            "changes frequency when it refracts",
+            "is made of particles",
+            "travels slower in a denser medium"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Experiments confirm this."
         },
         {
-          "question": "If 1 kg of mass were completely converted into energy, the energy released would be:",
+          "question": "The phase difference between two waves with a path difference of λ/4 is:",
           "options": [
-            "9 × 10¹⁶ J",
-            "3 × 10⁸ J",
-            "9 × 10¹³ J",
-            "1.5 × 10¹⁰ J"
+            "π",
+            "π/2",
+            "2π",
+            "π/4"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Phase difference = (2π/λ) × λ/4."
         },
         {
-          "question": "An LED made of a semiconductor with a 2 eV band gap emits light of wavelength about:",
+          "question": "Two independent light bulbs shining on a screen produce:",
           "options": [
-            "620 nm",
-            "310 nm",
-            "1240 nm",
-            "400 nm"
+            "steady bright and dark fringes",
+            "a single dark spot",
+            "a sharp diffraction pattern",
+            "uniform illumination"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "They are incoherent, so intensities simply add."
         },
         {
-          "question": "In a transistor, I_E = 10 mA and I_C = 9.8 mA. The base current is:",
+          "question": "Interference shows that, at the dark fringes, light energy has been:",
           "options": [
-            "19.8 mA",
-            "9.8 mA",
-            "0.2 mA",
-            "2 mA"
+            "destroyed completely there",
+            "moved to the bright fringes",
+            "turned into heat in the air",
+            "turned into sound waves"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Energy is conserved overall."
         },
         {
-          "question": "A transistor has I_E = 10 mA and I_C = 9.8 mA. Its current gain β is:",
+          "question": "Diffraction of light is noticeable only with narrow slits because the wavelength of light is:",
           "options": [
-            "0.98",
-            "49",
-            "50",
-            "98"
+            "very short",
+            "very long",
+            "zero",
+            "variable in vacuum"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Diffraction is greatest when the opening is about the size of the wavelength."
         }
       ]
     },
