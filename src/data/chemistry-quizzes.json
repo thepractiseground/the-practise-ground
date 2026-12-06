@@ -14616,1025 +14616,1125 @@
   "12": [
     {
       "week": 1,
-      "topic": "Solid State - Crystal Lattices, Unit Cells",
+      "topic": "Solutions – Types of Solutions and Expressing Concentration",
       "questions": [
         {
-          "question": "Which type of crystal lattice has atoms at corners and body center of a cube?",
+          "question": "A solution is best described as a:",
           "options": [
-            "Face-centered cubic",
-            "Body-centered cubic",
-            "Simple cubic",
-            "Hexagonal close packing"
+            "heterogeneous mixture",
+            "homogeneous mixture",
+            "pure compound",
+            "suspension"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Its composition and properties are the same throughout."
         },
         {
-          "question": "In a face-centered cubic (FCC) unit cell, how many atoms are present per unit cell?",
+          "question": "In a binary solution, the component present in the larger amount is usually called the:",
           "options": [
-            "1",
-            "2",
-            "4",
-            "8"
+            "solute",
+            "precipitate",
+            "catalyst",
+            "solvent"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It also decides the physical state of the solution."
         },
         {
-          "question": "What is the coordination number for a simple cubic unit cell?",
+          "question": "Hydrogen dissolved in palladium is an example of a:",
           "options": [
-            "4",
-            "6",
-            "8",
-            "12"
+            "solid in a gas",
+            "gas in a solid",
+            "gas in a liquid",
+            "liquid in a solid"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Palladium can absorb large volumes of hydrogen."
         },
         {
-          "question": "Which crystal system has all edges equal and all angles equal to 90°?",
+          "question": "An amalgam of mercury with sodium is an example of a:",
           "options": [
-            "Triclinic",
-            "Cubic",
-            "Tetragonal",
-            "Orthorhombic"
+            "liquid in a solid",
+            "solid in a liquid",
+            "gas in a solid",
+            "liquid in a gas"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Mercury is the liquid solute."
         },
         {
-          "question": "The edge length of a cubic unit cell is 'a'. The distance between nearest neighbors in BCC is:",
+          "question": "Copper dissolved in gold is an example of a:",
           "options": [
-            "a/2",
-            "a√2/2",
-            "a√3/2",
-            "a√3"
+            "solid in a liquid",
+            "liquid in a solid",
+            "solid in a solid",
+            "gas in a solid"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Many alloys are solid solutions."
         },
         {
-          "question": "In body-centered cubic packing, the packing efficiency is approximately:",
+          "question": "Oxygen dissolved in water is an example of a:",
           "options": [
-            "52.4%",
-            "68%",
-            "74%",
-            "90%"
+            "gas in a liquid",
+            "liquid in a gas",
+            "gas in a gas",
+            "liquid in a liquid"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Aquatic life depends on it."
         },
         {
-          "question": "What is the formula for the number of atoms in a BCC unit cell?",
+          "question": "10 g of glucose is dissolved in 90 g of water. The mass percentage of glucose is:",
           "options": [
-            "8 × 1/8 + 1",
-            "8 × 1/8 + 2",
-            "6 × 1/2 + 1",
-            "12 × 1/4 + 1"
+            "11.1%",
+            "9%",
+            "90%",
+            "10%"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "10 ÷ (10 + 90) × 100."
         },
         {
-          "question": "Which type of lattice has the highest coordination number?",
+          "question": "10 mL of ethanol is mixed with water to make 100 mL of solution. Its volume percentage of ethanol is:",
           "options": [
-            "Simple cubic",
-            "Body-centered cubic",
-            "Face-centered cubic",
-            "Diamond cubic"
+            "9.1%",
+            "10%",
+            "11.1%",
+            "1%"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Volume of ethanol ÷ total volume × 100."
         },
         {
-          "question": "The density of a crystal is given by the formula:",
+          "question": "Parts per million (ppm) is used mainly for:",
           "options": [
-            "Z × M / (a³ × Nₐ)",
-            "a³ × Nₐ / (Z × M)",
-            "Z × M × Nₐ / a³",
-            "a³ / (Z × M × Nₐ)"
+            "very concentrated solutions",
+            "pure solvents",
+            "very dilute solutions",
+            "solid crystals only"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "For example, pollutants in water."
         },
         {
-          "question": "What is the relationship between edge length 'a' and atomic radius 'r' in FCC?",
+          "question": "A 1,000 kg sample of water contains 0.015 kg of a dissolved salt. Its concentration is:",
           "options": [
-            "a = 2r",
-            "a = r√2",
-            "a = 2r√2",
-            "a = r√3"
+            "1.5 ppm",
+            "15 ppm",
+            "150 ppm",
+            "0.015 ppm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "0.015 ÷ 1,000 × 10⁶."
         },
         {
-          "question": "In a primitive cubic unit cell, the atoms touch along which direction?",
+          "question": "The mole fraction of a component in a solution is the:",
           "options": [
-            "Face diagonal",
-            "Body diagonal",
-            "Edge",
-            "None of these"
+            "moles of it ÷ total moles",
+            "mass of it ÷ total mass",
+            "moles of it ÷ solvent volume",
+            "moles of it per kg of solvent"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x = n_i ÷ Σn."
         },
         {
-          "question": "The Miller indices (100) represent a plane that cuts the x-axis at 1 unit and is:",
+          "question": "In any solution, the mole fractions of all its components add up to:",
           "options": [
-            "Parallel to the x-axis",
-            "Perpendicular to the y-axis",
-            "Parallel to the xy-plane",
-            "Parallel to the y- and z-axes"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "What is the packing efficiency of FCC?",
-          "options": [
-            "52.4%",
-            "68%",
-            "74%",
-            "90%"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In hexagonal close packing (HCP), the coordination number is:",
-          "options": [
-            "6",
-            "8",
-            "12",
-            "4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The lattice parameter 'a' in terms of radius 'r' for BCC is:",
-          "options": [
-            "a = 2r",
-            "a = 4r/√3",
-            "a = 2r√2",
-            "a = r√3"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which crystal system has two equal edges and angles of 90°?",
-          "options": [
-            "Cubic",
-            "Tetragonal",
-            "Orthorhombic",
-            "Hexagonal"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The number of atoms per unit cell in a simple cubic lattice is:",
-          "options": [
-            "1",
-            "2",
-            "4",
-            "8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "What is the space diagonal of a cubic unit cell with edge length 'a'?",
-          "options": [
-            "a√2",
-            "a√3",
-            "2a",
-            "a√4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In cubic crystal system, axial angles (α, β, γ) are:",
-          "options": [
-            "All 60°",
-            "All 90°",
-            "60°, 90°, 120°",
-            "Variable"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The atoms at edges of a unit cell contribute what fraction each to the cell?",
-          "options": [
-            "1/8",
-            "1/4",
-            "1/2",
+            "100",
+            "0",
+            "the number of components",
             "1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Each mole fraction is a fraction of the whole."
         },
         {
-          "question": "Which of the following statements about FCC is correct?",
+          "question": "46 g of ethanol (1 mol) is mixed with 36 g of water (2 mol). The mole fraction of ethanol is:",
           "options": [
-            "Coordination number is 6",
-            "Packing efficiency is 68%",
-            "Z = 4",
-            "Atoms touch along face diagonal"
+            "0.5",
+            "0.67",
+            "0.33",
+            "0.56"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1 ÷ (1 + 2)."
         },
         {
-          "question": "The relationship between lattice parameter and atomic radius in simple cubic is:",
+          "question": "Molarity is defined as the number of moles of solute per:",
           "options": [
-            "a = 2r",
-            "a = r√2",
-            "a = 2r√2",
-            "a = 4r"
+            "litre of solution",
+            "kilogram of solvent",
+            "litre of solvent",
+            "kilogram of solution"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Its unit is mol L⁻¹, written M."
         },
         {
-          "question": "What is the packing efficiency of simple cubic unit cell?",
+          "question": "4 g of NaOH (molar mass 40 g mol⁻¹) is dissolved to make 250 mL of solution. Its molarity is:",
           "options": [
-            "52.4%",
-            "68%",
-            "74%",
-            "90%"
+            "0.1 M",
+            "0.4 M",
+            "1.6 M",
+            "0.016 M"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "0.1 mol ÷ 0.25 L."
         },
         {
-          "question": "In a tetragonal crystal system:",
+          "question": "Molality is defined as the number of moles of solute per:",
           "options": [
-            "a = b ≠ c",
-            "a = b = c",
-            "a ≠ b ≠ c",
-            "All edges are equal"
+            "litre of solution",
+            "litre of solvent",
+            "kilogram of solution",
+            "kilogram of solvent"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Its unit is mol kg⁻¹, written m."
         },
         {
-          "question": "The coordination number in HCP is:",
+          "question": "1 mol of a solute is dissolved in 500 g of water. The molality of the solution is:",
           "options": [
-            "6",
-            "8",
-            "12",
-            "4"
+            "0.5 m",
+            "1 m",
+            "2 m",
+            "0.002 m"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1 mol ÷ 0.5 kg."
+        },
+        {
+          "question": "Molarity changes with temperature because:",
+          "options": [
+            "the solution's volume changes",
+            "the solute's mass changes",
+            "moles of solute change",
+            "the solvent's mass changes"
+          ],
+          "answer": "A",
+          "explanation": "Liquids expand when heated."
+        },
+        {
+          "question": "Molality does not change with temperature because it depends only on:",
+          "options": [
+            "solution volumes",
+            "masses and moles",
+            "solution density",
+            "external pressure"
+          ],
+          "answer": "B",
+          "explanation": "Mass is unaffected by temperature."
+        },
+        {
+          "question": "100 mL of a 1 M solution is diluted with water to 500 mL. The new molarity is:",
+          "options": [
+            "5 M",
+            "0.5 M",
+            "0.02 M",
+            "0.2 M"
+          ],
+          "answer": "D",
+          "explanation": "M₁V₁ = M₂V₂."
+        },
+        {
+          "question": "A 0.5 M solution of glucose contains in 2 L of solution:",
+          "options": [
+            "1 mol of glucose",
+            "0.25 mol of glucose",
+            "2.5 mol of glucose",
+            "4 mol of glucose"
+          ],
+          "answer": "A",
+          "explanation": "n = MV."
+        },
+        {
+          "question": "Normal saline, used in hospitals, is a 0.9% solution of:",
+          "options": [
+            "glucose",
+            "potassium nitrate",
+            "sodium chloride",
+            "urea"
+          ],
+          "answer": "C",
+          "explanation": "It is 0.9 g per 100 mL of solution."
+        },
+        {
+          "question": "A mixture of oxygen and nitrogen gases is an example of a:",
+          "options": [
+            "gas in a liquid",
+            "liquid in a gas",
+            "gas in a gas",
+            "solid in a gas"
+          ],
+          "answer": "C",
+          "explanation": "Air is a gaseous solution."
+        },
+        {
+          "question": "Camphor vapour mixed with nitrogen gas is an example of a:",
+          "options": [
+            "solid in a gas",
+            "gas in a solid",
+            "solid in a liquid",
+            "liquid in a gas"
+          ],
+          "answer": "A",
+          "explanation": "The solute is a solid that sublimes."
+        },
+        {
+          "question": "Which of these concentration terms has no unit?",
+          "options": [
+            "molarity",
+            "molality",
+            "mass per volume",
+            "mole fraction"
+          ],
+          "answer": "D",
+          "explanation": "It is a ratio of moles to moles."
         }
       ]
     },
     {
       "week": 2,
-      "topic": "Solid State - Packing, Voids, Defects",
+      "topic": "Solutions – Solubility, Henry's Law and Raoult's Law",
       "questions": [
         {
-          "question": "What is the maximum number of octahedral voids in a FCC unit cell?",
+          "question": "The guideline that polar solutes dissolve in polar solvents is summed up as:",
           "options": [
-            "1",
-            "2",
-            "8",
-            "4"
+            "opposites always mix",
+            "like dissolves like",
+            "heat dissolves all",
+            "mass decides solubility"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Similar intermolecular forces favour mixing."
         },
         {
-          "question": "In a closest packing arrangement, octahedral voids are located at:",
+          "question": "Common salt dissolves well in water but hardly at all in benzene because:",
           "options": [
-            "Edge centers only",
-            "Face centers only",
-            "Corners only",
-            "Edge centers and body center"
+            "benzene is polar and water is not",
+            "salt reacts with benzene",
+            "water is polar and benzene is not",
+            "benzene is too dense"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Ionic solids dissolve in polar solvents."
         },
         {
-          "question": "The radius ratio (r⁺/r⁻) for octahedral coordination is:",
+          "question": "A solution in which no more solute can dissolve at a given temperature is:",
           "options": [
-            "0.225 - 0.414",
-            "0.414 - 0.732",
-            "0.732 - 1.0",
-            "1.0 - 2.0"
+            "unsaturated",
+            "saturated",
+            "dilute",
+            "ideal"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Dissolved and undissolved solute are in dynamic equilibrium."
         },
         {
-          "question": "Tetrahedral voids in FCC are located at:",
+          "question": "If dissolving a solid is endothermic, raising the temperature makes its solubility:",
           "options": [
-            "1/4 position along body diagonal",
-            "1/4 of edge length from corners",
-            "Face centers",
-            "Edge centers"
+            "increase",
+            "decrease",
+            "stay the same",
+            "drop to zero"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "By Le Chatelier's principle, the equilibrium shifts to absorb heat."
         },
         {
-          "question": "The maximum number of tetrahedral voids in a FCC unit cell is:",
+          "question": "Pressure has little effect on the solubility of solids in liquids because:",
           "options": [
-            "4",
-            "8",
-            "12",
-            "6"
+            "solids always react with water",
+            "pressure only affects gases' colours",
+            "solids have no vapour pressure",
+            "solids and liquids are nearly incompressible"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Volume hardly changes with pressure."
         },
         {
-          "question": "What is the relationship between octahedral and tetrahedral voids in close packing?",
+          "question": "Henry's law states that the partial pressure of a gas over a solution is:",
           "options": [
-            "1:1",
-            "2:1",
-            "1:2",
-            "1:3"
+            "inversely proportional to its solubility",
+            "independent of its mole fraction",
+            "proportional to its mole fraction there",
+            "equal to the solvent's vapour pressure"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "p = K_H x."
         },
         {
-          "question": "Schottky defect involves:",
+          "question": "For gases at the same temperature, a larger Henry's law constant K_H means:",
           "options": [
-            "Missing one cation",
-            "Extra atom in lattice",
-            "Displaced atom",
-            "Missing cation and anion in equal number"
+            "lower solubility",
+            "higher solubility",
+            "the same solubility",
+            "no solubility at all"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x = p/K_H."
         },
         {
-          "question": "Frenkel defect occurs when:",
+          "question": "The solubility of gases in liquids as temperature rises usually:",
           "options": [
-            "An ion leaves its position and occupies interstitial site",
-            "Ions are missing from lattice",
-            "An impurity is present",
-            "There is vacancy at corners"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes infinite"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Dissolving a gas is generally exothermic."
         },
         {
-          "question": "Which defect increases the density of crystal?",
+          "question": "Fish and other aquatic animals are more comfortable in cold water than warm water because cold water:",
           "options": [
-            "Interstitial defect",
-            "Frenkel defect",
-            "Schottky defect",
-            "Substitutional defect"
+            "holds less dissolved oxygen",
+            "contains more salt",
+            "has a lower density",
+            "holds more dissolved oxygen"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Gas solubility falls with temperature."
         },
         {
-          "question": "Which defect decreases the density of crystal?",
+          "question": "Soft drink bottles are sealed under high pressure to:",
           "options": [
-            "Interstitial defect",
-            "Frenkel defect",
-            "Schottky defect",
-            "None of these"
+            "decrease the solubility of CO₂",
+            "stop the drink freezing",
+            "increase the solubility of CO₂",
+            "keep oxygen in the drink"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Henry's law: higher pressure, more dissolved gas."
         },
         {
-          "question": "In impurity defect, if Ca²⁺ replaces Na⁺ in NaCl, it is called:",
+          "question": "Deep-sea divers can suffer the bends because, as they rise, dissolved:",
           "options": [
-            "Frenkel defect",
-            "Substitutional defect",
-            "Divalent impurity",
-            "Schottky defect"
+            "nitrogen forms bubbles in the blood",
+            "oxygen turns into ozone",
+            "carbon dioxide freezes in the blood",
+            "helium reacts with iron"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Gas solubility falls as pressure falls."
         },
         {
-          "question": "Color centers (F-centers) are formed due to:",
+          "question": "To reduce the risk of the bends, divers' tanks contain air diluted with:",
           "options": [
-            "Cation deficiency",
-            "Interstitial atoms",
-            "Anion deficiency",
-            "Foreign atoms"
+            "hydrogen",
+            "helium",
+            "chlorine",
+            "carbon monoxide"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Helium is much less soluble in blood."
         },
         {
-          "question": "The number of tetrahedral voids per atom in HCP is:",
+          "question": "At high altitudes, low oxygen levels in the blood can cause:",
           "options": [
-            "1",
-            "4",
-            "3",
-            "2"
+            "the bends",
+            "hypertension",
+            "anaemia only",
+            "anoxia"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The partial pressure of oxygen is low there."
         },
         {
-          "question": "The number of octahedral voids per atom in HCP is:",
+          "question": "The vapour pressure of a liquid:",
           "options": [
-            "0.5",
-            "1",
-            "1.5",
-            "2"
+            "increases with temperature",
+            "decreases with temperature",
+            "does not depend on temperature",
+            "is zero at room temperature"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "More molecules have enough energy to escape."
         },
         {
-          "question": "For a cation to fit into tetrahedral void without distorting the structure, the radius ratio should be:",
+          "question": "Raoult's law states that, for a solution of volatile liquids, each component's partial vapour pressure is:",
           "options": [
-            "0.732 - 1.0",
-            "0.414 - 0.732",
-            "0.225 - 0.414",
-            "Less than 0.225"
+            "inversely proportional to its mole fraction",
+            "equal to the total pressure",
+            "proportional to its mole fraction",
+            "independent of composition"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "p₁ = p₁°x₁."
         },
         {
-          "question": "Which type of defect is responsible for electrical conductivity in AgBr?",
+          "question": "Liquids A (p° = 450 mm Hg) and B (p° = 700 mm Hg) form an ideal solution with x_A = 0.4. The total vapour pressure is:",
           "options": [
-            "Frenkel defect",
-            "Schottky defect",
-            "Interstitial defect",
-            "Substitutional defect"
+            "575 mm Hg",
+            "1,150 mm Hg",
+            "600 mm Hg",
+            "520 mm Hg"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "0.4 × 450 + 0.6 × 700."
         },
         {
-          "question": "In ionic compounds, Frenkel defects are more common in:",
+          "question": "In that solution, the mole fraction of A in the vapour is:",
           "options": [
-            "Compounds with large cations and small anions",
-            "Compounds with small cations and large anions",
-            "All compounds equally",
-            "Compounds where size difference is large"
+            "0.3",
+            "0.4",
+            "0.6",
+            "0.7"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "y_A = 180 ÷ 600."
         },
         {
-          "question": "The radius ratio for linear coordination is:",
+          "question": "Compared with the liquid, the vapour above a solution of two volatile liquids is richer in the:",
           "options": [
-            "0.225 - 0.414",
-            "Less than 0.155",
-            "Greater than 0.732",
-            "0.732 - 1.0"
+            "less volatile component",
+            "denser component",
+            "heavier component",
+            "more volatile component"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It has the higher vapour pressure."
         },
         {
-          "question": "In a crystal with vacancies, the density:",
+          "question": "Raoult's law becomes a special case of Henry's law when K_H equals:",
           "options": [
-            "Increases",
-            "Remains same",
-            "Decreases",
-            "Depends on temperature"
+            "the total pressure above the solution",
+            "the pure component's vapour pressure",
+            "zero for every component",
+            "the boiling point of the solution"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Both say p is proportional to x."
         },
         {
-          "question": "Non-stoichiometric compounds exhibit:",
+          "question": "Adding a non-volatile solute to a solvent makes the solvent's vapour pressure:",
           "options": [
-            "Both Schottky and Frenkel defects",
-            "Frenkel defects",
-            "Schottky defects",
-            "No defects"
+            "rise",
+            "stay the same",
+            "double",
+            "fall"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Fewer solvent molecules are at the surface."
         },
         {
-          "question": "When an atom is displaced to an interstitial position, creating a vacancy, it is:",
+          "question": "For a solution of a non-volatile solute, Raoult's law gives the vapour pressure as:",
           "options": [
-            "Schottky defect",
-            "Dislocation",
-            "Antisite defect",
-            "Frenkel defect"
+            "p₁ = p₁°x₂",
+            "p₁ = p₁°x₁",
+            "p₁ = p₁°/x₁",
+            "p₁ = p₁° + x₁"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x₁ is the mole fraction of the solvent."
         },
         {
-          "question": "The number of octahedral voids in a simple cubic unit cell is:",
+          "question": "A graph of total vapour pressure against mole fraction for an ideal solution of two liquids is a:",
           "options": [
-            "1",
-            "2",
-            "4",
-            "6"
+            "straight line",
+            "parabola",
+            "curve with a maximum",
+            "curve with a minimum"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "p_total = p₁° + (p₂° − p₁°)x₂."
         },
         {
-          "question": "Dislocations in crystals lead to:",
+          "question": "Pure water has a vapour pressure of 23.8 mm Hg at 25 °C. With a non-volatile solute at x_water = 0.9, the vapour pressure is about:",
           "options": [
-            "Brittleness",
-            "Hardness",
-            "Ductility",
-            "Melting"
+            "2.4 mm Hg",
+            "26.4 mm Hg",
+            "21.4 mm Hg",
+            "23.8 mm Hg"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "23.8 × 0.9."
         },
         {
-          "question": "Which defect is observed in AgCl crystal?",
+          "question": "The solubility of a gas in a liquid increases when its partial pressure:",
           "options": [
-            "Frenkel defect",
-            "Schottky defect",
-            "Both equally",
-            "Neither"
+            "increases",
+            "decreases",
+            "is zero",
+            "is halved"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Henry's law."
         },
         {
-          "question": "The radius ratio for linear coordination is:",
+          "question": "The unit of the Henry's law constant K_H is the same as the unit of:",
           "options": [
-            "0.414-0.732",
-            "0.155-0.225",
-            "0.225-0.414",
-            "Less than 0.155"
+            "temperature",
+            "concentration",
+            "volume",
+            "pressure"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "p = K_H x, and x has no unit."
         }
       ]
     },
     {
       "week": 3,
-      "topic": "Solutions - Types, Concentration Units",
+      "topic": "Solutions – Ideal and Non-ideal Solutions, Lowering of Vapour Pressure and Boiling Point Elevation",
       "questions": [
         {
-          "question": "What is molarity of a solution containing 0.5 mol solute in 500 mL solution?",
+          "question": "An ideal solution obeys Raoult's law:",
           "options": [
-            "0.5 M",
-            "1 M",
-            "2 M",
-            "0.25 M"
+            "only when very concentrated",
+            "at all concentrations",
+            "only at its boiling point",
+            "only for gases"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Real solutions approach this only in special cases."
         },
         {
-          "question": "Molality is defined as:",
+          "question": "For an ideal solution, the enthalpy of mixing is:",
           "options": [
-            "Moles of solute per liter of solution",
-            "Moles of solute per 1000 g of solvent",
-            "Moles of solute per kg of solvent",
-            "Grams of solute per liter of solution"
+            "always positive",
+            "always negative",
+            "infinite",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "ΔmixV is also zero."
         },
         {
-          "question": "A 40% (w/w) NaCl solution contains:",
+          "question": "Which pair forms a nearly ideal solution?",
           "options": [
-            "40 g NaCl in 60 g solution",
-            "40 g NaCl in 100 g solvent",
-            "40 g NaCl in 100 mL solution",
-            "40 mL NaCl in 100 mL solution"
+            "acetone and chloroform",
+            "phenol and aniline",
+            "n-hexane and n-heptane",
+            "ethanol and acetone"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Their intermolecular forces are almost identical."
         },
         {
-          "question": "What is the molarity of a solution prepared by dissolving 58.5 g NaCl in water and making up to 1 L?",
+          "question": "A solution shows positive deviation from Raoult's law when A–B attractions are:",
           "options": [
-            "0.5 M",
-            "1 M",
-            "1.5 M",
-            "2 M"
+            "weaker than A–A and B–B",
+            "stronger than A–A and B–B",
+            "equal to A–A and B–B",
+            "absent from the mixture"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Molecules escape more easily, so vapour pressure is higher."
         },
         {
-          "question": "The relationship between molarity (M) and molality (m) is:",
+          "question": "For a solution showing positive deviation, the enthalpy of mixing is:",
           "options": [
-            "M = m",
-            "M = m × ρ",
-            "M = m × 1000 / (M₀ × ρ)",
-            "M > m always"
+            "negative",
+            "positive",
+            "zero",
+            "always 1 kJ mol⁻¹"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Heat is absorbed to break the stronger like–like attractions."
         },
         {
-          "question": "Which concentration unit is temperature dependent?",
+          "question": "A mixture of ethanol and acetone shows:",
           "options": [
-            "Molality",
-            "Mole fraction",
-            "Molarity",
-            "PPM"
+            "negative deviation",
+            "ideal behaviour",
+            "no vapour pressure",
+            "positive deviation"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Acetone breaks some hydrogen bonds between ethanol molecules."
         },
         {
-          "question": "A solution is called unsaturated if:",
+          "question": "A mixture of chloroform and acetone shows negative deviation because:",
           "options": [
-            "It contains dissolved solute at saturation",
-            "It can dissolve more solute at given temperature",
-            "All solute is precipitated",
-            "Solute and solvent are immiscible"
+            "they form hydrogen bonds",
+            "they repel each other",
+            "they are both non-polar",
+            "acetone has no oxygen"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "New hydrogen bonds make A–B attractions stronger."
         },
         {
-          "question": "What is the normality of 0.1 M H₂SO₄ solution?",
+          "question": "For a solution showing negative deviation, the volume of mixing is:",
           "options": [
-            "0.1 N",
-            "0.2 N",
-            "0.05 N",
-            "0.4 N"
+            "positive",
+            "zero",
+            "negative",
+            "infinite"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Stronger attractions pull molecules closer."
         },
         {
-          "question": "Mole fraction of solute in a solution containing 1 mol solute and 99 mol solvent is:",
+          "question": "A mixture that boils at a constant temperature with the same composition in liquid and vapour is an:",
           "options": [
-            "0.01",
-            "0.001",
-            "0.1",
-            "0.99"
+            "ideal solution",
+            "emulsion",
+            "azeotrope",
+            "isotonic solution"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It cannot be separated by fractional distillation."
         },
         {
-          "question": "PPM (parts per million) is used for:",
+          "question": "Solutions showing large positive deviation form a:",
           "options": [
-            "Dilute solutions",
-            "Concentrated solutions",
-            "All solutions",
-            "Pure solvents"
+            "minimum-boiling azeotrope",
+            "maximum-boiling azeotrope",
+            "supersaturated solution",
+            "solid solution"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Their high vapour pressure lowers the boiling point."
         },
         {
-          "question": "If 10 g solute is dissolved in 90 g solvent, the mass percentage is:",
+          "question": "Ethanol and water form a minimum-boiling azeotrope at about:",
           "options": [
-            "10%",
-            "11.1%",
-            "9.1%",
-            "90%"
+            "5% ethanol by volume",
+            "50% ethanol by volume",
+            "68% ethanol by mass",
+            "95% ethanol by volume"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Pure ethanol cannot be obtained by simple distillation."
         },
         {
-          "question": "A supersaturated solution is formed by:",
+          "question": "Nitric acid and water form a maximum-boiling azeotrope containing about:",
           "options": [
-            "Cooling saturated solution slowly",
-            "Adding solute to saturated solution",
-            "Heating saturated solution",
-            "Mixing two solutions"
+            "95% nitric acid by mass",
+            "68% nitric acid by mass",
+            "10% nitric acid by mass",
+            "32% nitric acid by mass"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It boils at about 393.5 K."
         },
         {
-          "question": "The molality of pure water is approximately:",
+          "question": "Properties that depend only on the number of solute particles, not their nature, are called:",
           "options": [
-            "0",
-            "55.5",
-            "18",
-            "1000"
+            "intensive properties",
+            "chemical properties",
+            "optical properties",
+            "colligative properties"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "They include lowering of vapour pressure and osmotic pressure."
         },
         {
-          "question": "What is the mole fraction of solvent in a 1 M NaCl solution (density = 1.04 g/mL)?",
+          "question": "For a non-volatile solute, the relative lowering of vapour pressure equals the:",
           "options": [
-            "0.98",
-            "0.02",
-            "0.982",
-            "0.018"
+            "mole fraction of the solvent",
+            "mole fraction of the solute",
+            "molality of the solution",
+            "molarity of the solution"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "(p₁° − p₁)/p₁° = x₂."
         },
         {
-          "question": "Aqueous solutions with different solutes but same molality will have:",
+          "question": "The vapour pressure of a solvent falls from 100 mm Hg to 95 mm Hg on adding a non-volatile solute. The mole fraction of the solute is:",
           "options": [
-            "Same boiling point",
-            "Different boiling points",
-            "Same vapor pressure",
-            "Same molarity"
+            "0.05",
+            "0.95",
+            "0.5",
+            "5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(100 − 95) ÷ 100."
         },
         {
-          "question": "The molarity of a dilute solution is always:",
+          "question": "A solution of a non-volatile solute boils at a higher temperature than the pure solvent because its:",
           "options": [
-            "Greater than molality",
-            "Less than molality",
-            "Equal to molality",
-            "Depends on solute"
+            "vapour pressure is higher",
+            "density is lower",
+            "vapour pressure is lower",
+            "volume is larger"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It must be heated more to reach atmospheric pressure."
         },
         {
-          "question": "A solution containing 10 mL solute in 100 mL solution has % (v/v) of:",
+          "question": "The elevation of boiling point is given by:",
           "options": [
-            "10%",
-            "9.09%",
-            "11.1%",
-            "90%"
+            "ΔT_b = K_b m",
+            "ΔT_b = K_b/m",
+            "ΔT_b = K_b + m",
+            "ΔT_b = m/K_b"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "m is the molality."
         },
         {
-          "question": "The normality of a solution is:",
+          "question": "K_b, the boiling point elevation constant, is also called the:",
           "options": [
-            "Molarity",
-            "Molarity × n factor",
-            "Molality × n factor",
-            "Molarity / volume"
+            "cryoscopic constant",
+            "Henry's constant",
+            "rate constant",
+            "ebullioscopic constant"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its unit is K kg mol⁻¹."
         },
         {
-          "question": "Which is NOT a colligative property?",
+          "question": "The ebullioscopic constant of water is about:",
           "options": [
-            "Boiling point elevation",
-            "Freezing point depression",
-            "Color of solution",
-            "Osmotic pressure"
+            "1.86 K kg mol⁻¹",
+            "0.52 K kg mol⁻¹",
+            "5.12 K kg mol⁻¹",
+            "0.052 K kg mol⁻¹"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "K_f for water is 1.86 K kg mol⁻¹."
         },
         {
-          "question": "A solution prepared by dissolving 2 mol salt in 1 kg water has molality of:",
+          "question": "18 g of glucose (0.1 mol) is dissolved in 1 kg of water. The elevation of boiling point is:",
           "options": [
-            "1 m",
-            "2 m",
-            "0.5 m",
-            "2000 m"
+            "0.52 K",
+            "0.186 K",
+            "0.052 K",
+            "5.2 K"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "0.52 × 0.1."
         },
         {
-          "question": "The density of a NaCl solution increases with:",
+          "question": "A 1 molal aqueous solution of sucrose boils higher than pure water by about:",
           "options": [
-            "Decrease in concentration",
-            "Increase in concentration",
-            "Increase in temperature",
-            "Decrease in temperature"
+            "1.86 K",
+            "0.52 K",
+            "0.052 K",
+            "5.2 K"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "ΔT_b = K_b × 1 mol kg⁻¹."
         },
         {
-          "question": "PPM can be defined as:",
+          "question": "A solute's molar mass M₂ can be found from boiling point elevation using:",
           "options": [
-            "mg solute per 1 L solution",
-            "mg solute per 100 mL solution",
-            "mg solute per 1 mL solution",
-            "grams solute per 1 L solution"
+            "M₂ = K_b w₂ × 1000/(ΔT_b w₁)",
+            "M₂ = ΔT_b w₁/(K_b w₂ × 1000)",
+            "M₂ = K_b ΔT_b w₁ w₂",
+            "M₂ = K_b w₁ × 1000/(ΔT_b w₂)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "w₂ is the solute's mass and w₁ the solvent's mass in grams."
         },
         {
-          "question": "A homogeneous mixture of two or more substances is called:",
+          "question": "Colligative properties are most reliable for finding molar masses when the solution is:",
           "options": [
-            "Compound",
-            "Colloid",
-            "Solution",
-            "Suspension"
+            "concentrated",
+            "saturated",
+            "supersaturated",
+            "dilute"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The relations hold best at low concentration."
         },
         {
-          "question": "The van't Hoff factor (i) for a non-electrolyte is:",
+          "question": "Two solutions of different non-volatile solutes have the same molality in the same solvent. Their boiling point elevations are:",
           "options": [
-            "0",
-            "1",
-            "Greater than 1",
-            "Less than 1"
+            "different",
+            "zero",
+            "equal",
+            "in the ratio of their masses"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Only the number of particles matters, for non-electrolytes."
         },
         {
-          "question": "The osmotic pressure of 0.1 M solution at 298 K is:",
+          "question": "Benzene and toluene form a nearly ideal solution because:",
           "options": [
-            "2.46 atm",
-            "0.246 atm",
-            "24.6 atm",
-            "0.024 atm"
+            "their molecules are very similar",
+            "they react with each other",
+            "toluene is ionic",
+            "benzene is polar"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A–B attractions match A–A and B–B attractions."
         }
       ]
     },
     {
       "week": 4,
-      "topic": "Solutions - Colligative Properties (RLVP, Elevation, Depression, Osmotic Pressure)",
+      "topic": "Solutions – Freezing Point Depression, Osmotic Pressure and the van't Hoff Factor",
       "questions": [
         {
-          "question": "Relative lowering of vapour pressure (ΔP/P₀) equals:",
+          "question": "Adding a non-volatile solute to a solvent makes its freezing point:",
           "options": [
-            "Mole fraction of the solvent",
-            "Molality of the solution",
-            "Molarity of the solution",
-            "Mole fraction of the solute"
+            "higher",
+            "unchanged",
+            "lower",
+            "equal to its boiling point"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The solution's vapour pressure equals that of the solid at a lower temperature."
         },
         {
-          "question": "Raoult's law applies to:",
+          "question": "Depression of freezing point is given by:",
           "options": [
-            "Only ideal solutions",
-            "All solutions",
-            "Only dilute solutions",
-            "Ideal and nearly ideal solutions"
+            "ΔT_f = K_f/m",
+            "ΔT_f = m/K_f",
+            "ΔT_f = K_f m",
+            "ΔT_f = K_f + m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "m is the molality."
         },
         {
-          "question": "A solution of glucose in water is an example of:",
+          "question": "K_f, the freezing point depression constant, is also called the:",
           "options": [
-            "Volatile solute",
-            "Non-volatile solute",
-            "Volatile solvent",
-            "None"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The boiling point elevation constant (Kb) for water is:",
-          "options": [
-            "0.51 K·kg/mol",
-            "1.86 K·kg/mol",
-            "1.01 K·kg/mol",
-            "0.28 K·kg/mol"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The freezing point depression constant (Kf) for water is:",
-          "options": [
-            "0.51 K·kg/mol",
-            "1.86 K·kg/mol",
-            "1.01 K·kg/mol",
-            "0.28 K·kg/mol"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Boiling point elevation (ΔTb) = i × Kb × m, where i is:",
-          "options": [
-            "van't Hoff factor",
-            "ionization constant",
+            "cryoscopic constant",
+            "ebullioscopic constant",
             "dissociation constant",
-            "equilibrium constant"
+            "Henry's constant"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "For water it is 1.86 K kg mol⁻¹."
         },
         {
-          "question": "The freezing point of a 1 m NaCl solution (i = 2) is approximately:",
+          "question": "A 0.5 m aqueous solution of urea freezes at about:",
           "options": [
-            "-1.86°C",
-            "-3.72°C",
-            "-0.93°C",
-            "-2.79°C"
+            "−1.86 °C",
+            "−0.26 °C",
+            "−0.5 °C",
+            "−0.93 °C"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "ΔT_f = 1.86 × 0.5."
         },
         {
-          "question": "Osmotic pressure (π) = i × n × R × T / V can also be written as:",
+          "question": "Ethylene glycol is added to car radiators in cold climates to:",
           "options": [
-            "π = i × M × R × T",
-            "π = i × m × R × T",
-            "π = i × χ × R × T",
-            "π = P₀ × i"
+            "raise the freezing point of water",
+            "lower the freezing point of water",
+            "stop the engine rusting only",
+            "increase the water's density"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It acts as an antifreeze."
         },
         {
-          "question": "Which property is independent of molecular weight?",
+          "question": "Salt is spread on icy roads because it:",
           "options": [
-            "Surface tension",
-            "Viscosity",
-            "Osmotic pressure",
-            "Boiling point elevation"
+            "raises the freezing point of water",
+            "absorbs sunlight strongly",
+            "reacts with the ice",
+            "lowers the freezing point of water"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The ice melts at a lower temperature."
         },
         {
-          "question": "Osmotic pressure at 25°C (298 K) for 0.1 M solution is approximately:",
+          "question": "Osmosis is the flow of solvent through a semipermeable membrane from:",
+          "options": [
+            "concentrated solution to dilute solution",
+            "dilute solution to concentrated solution",
+            "solute to solvent",
+            "high temperature to low"
+          ],
+          "answer": "B",
+          "explanation": "Solvent moves to equalise concentrations."
+        },
+        {
+          "question": "The pressure that must be applied to just stop osmosis is the:",
+          "options": [
+            "osmotic pressure",
+            "vapour pressure",
+            "atmospheric pressure",
+            "partial pressure"
+          ],
+          "answer": "A",
+          "explanation": "It is a colligative property."
+        },
+        {
+          "question": "For a dilute solution, the osmotic pressure is given by:",
+          "options": [
+            "π = C/RT",
+            "π = RT/C",
+            "π = CRT",
+            "π = CR/T"
+          ],
+          "answer": "C",
+          "explanation": "C is the molar concentration."
+        },
+        {
+          "question": "A 0.1 M solution of a non-electrolyte at 300 K (R = 0.0821 L atm K⁻¹ mol⁻¹) has an osmotic pressure of about:",
           "options": [
             "2.46 atm",
-            "0.246 atm",
+            "0.25 atm",
             "24.6 atm",
-            "0.0246 atm"
+            "8.21 atm"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "0.1 × 0.0821 × 300."
         },
         {
-          "question": "A 0.1 M NaCl solution will have higher boiling point than:",
+          "question": "Osmotic pressure is preferred for finding the molar masses of proteins because:",
           "options": [
-            "0.1 M glucose solution",
-            "0.05 M NaCl solution",
-            "Pure water",
-            "0.2 M NaCl solution"
+            "proteins boil easily",
+            "it needs no solvent",
+            "it depends on the protein's colour",
+            "it is large and measured at room temperature"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Biomolecules can be damaged by heat."
         },
         {
-          "question": "The boiling point of a solution is always:",
+          "question": "Two solutions with the same osmotic pressure at the same temperature are:",
           "options": [
-            "Lower than pure solvent",
-            "Higher than pure solvent",
-            "Equal to pure solvent",
-            "Independent of solvent"
+            "hypertonic",
+            "isotonic",
+            "hypotonic",
+            "saturated"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "No osmosis occurs between them."
         },
         {
-          "question": "The freezing point of a solution is always:",
+          "question": "A 0.9% (mass/volume) sodium chloride solution is isotonic with:",
           "options": [
-            "Lower than pure solvent",
-            "Higher than pure solvent",
-            "Equal to pure solvent",
-            "Independent of solvent"
+            "pure water",
+            "sea water",
+            "fluid inside blood cells",
+            "concentrated sugar syrup"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is called normal saline."
         },
         {
-          "question": "Determination of molar mass using colligative property is most accurate using:",
+          "question": "Red blood cells placed in a solution more concentrated than their contents will:",
           "options": [
-            "Boiling point elevation",
-            "Freezing point depression",
-            "Vapor pressure lowering",
-            "Osmotic pressure"
+            "swell and burst",
+            "shrink",
+            "stay the same",
+            "divide"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Water leaves the cells by osmosis."
         },
         {
-          "question": "The osmotic pressure is least affected by:",
+          "question": "Red blood cells placed in pure water will:",
           "options": [
-            "Temperature",
-            "Concentration",
-            "Nature of solute",
-            "Molecular weight of solute"
+            "swell and may burst",
+            "shrink",
+            "stay the same",
+            "turn into plasma"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Water enters the cells by osmosis."
         },
         {
-          "question": "For a 1 M solution, the order of colligative effects is:",
+          "question": "Applying pressure greater than the osmotic pressure to a solution forces solvent out through the membrane. This is:",
           "options": [
-            "ΔTb > ΔTf > π",
-            "π > ΔTb > ΔTf",
-            "π > ΔTf > ΔTb",
-            "ΔTf > π > ΔTb"
+            "simple diffusion",
+            "fractional distillation",
+            "electrolysis",
+            "reverse osmosis"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is used to make fresh water from sea water."
         },
         {
-          "question": "Isotonic solutions have:",
+          "question": "Raw mangoes shrivel when placed in concentrated brine because:",
           "options": [
-            "Same osmotic pressure",
-            "Same boiling point",
-            "Same freezing point",
-            "Same vapor pressure"
+            "salt enters and dries them",
+            "the brine heats them",
+            "water leaves them by osmosis",
+            "they react with chloride ions"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This is why salting preserves food."
         },
         {
-          "question": "A hypertonic solution will cause a cell to:",
+          "question": "A molar mass found from a colligative property that differs from the expected value is called:",
           "options": [
-            "Swell",
-            "Shrink",
-            "Remain unchanged",
-            "Burst"
+            "abnormal",
+            "ideal",
+            "standard",
+            "relative"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Dissociation or association changes the number of particles."
         },
         {
-          "question": "The elevation in boiling point for 0.5 m solution of CaCl₃ (i ≈ 3) is:",
+          "question": "The van't Hoff factor i is defined as:",
           "options": [
-            "0.51°C",
-            "1.02°C",
-            "1.53°C",
-            "0.255°C"
+            "abnormal molar mass ÷ normal molar mass",
+            "normal molar mass ÷ abnormal molar mass",
+            "moles of solvent ÷ moles of solute",
+            "observed pressure ÷ vapour pressure"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It also equals observed colligative property ÷ calculated value."
         },
         {
-          "question": "Which shows maximum boiling point elevation for 0.1 m aqueous solution?",
+          "question": "For sodium chloride fully dissociated in water, the van't Hoff factor is about:",
           "options": [
-            "Glucose",
-            "NaCl (i=2)",
-            "CaCl₂ (i=3)",
-            "Na₂SO₄ (i≈2)"
+            "1",
+            "3",
+            "0.5",
+            "2"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "NaCl → Na⁺ + Cl⁻."
         },
         {
-          "question": "The depression in freezing point for 0.1 m NaCl (i = 2) is:",
+          "question": "For K₂SO₄ fully dissociated in water, the van't Hoff factor is:",
           "options": [
-            "0.186°C",
-            "0.0186°C",
-            "0.372°C",
-            "0.093°C"
+            "2",
+            "1",
+            "3",
+            "7"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Two K⁺ ions and one SO₄²⁻ ion."
         },
         {
-          "question": "Vapor pressure of water lowering at 25°C due to dissolution of 1 mol NaCl in 100 mol water is:",
+          "question": "Ethanoic acid dimerises in benzene. Its van't Hoff factor is close to:",
           "options": [
-            "0.01 atm",
-            "0.001 atm",
-            "0.1 atm",
-            "0.2 atm"
+            "0.5",
+            "2",
+            "1",
+            "3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Pairs of molecules hydrogen-bond together, halving the particles."
         },
         {
-          "question": "The molar volume of solvent changes, but ΔP/P remains constant due to:",
+          "question": "For an electrolyte, the depression of freezing point is:",
           "options": [
-            "Raoult's law",
-            "Henry's law",
-            "Dalton's law",
-            "Le Chatelier's principle"
+            "ΔT_f = K_f m/i",
+            "ΔT_f = iK_f m",
+            "ΔT_f = iK_f/m",
+            "ΔT_f = K_f m − i"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "i corrects for the extra particles."
         },
         {
-          "question": "An ideal solution follows:",
+          "question": "A 0.1 m aqueous NaCl solution, fully dissociated, freezes at about:",
           "options": [
-            "Raoult's law",
-            "Henry's law",
-            "Both Raoult's and Henry's law",
-            "Neither"
+            "−0.186 °C",
+            "−0.558 °C",
+            "−1.86 °C",
+            "−0.372 °C"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "2 × 1.86 × 0.1."
         },
         {
-          "question": "For two volatile components following Raoult's law, total pressure P =:",
+          "question": "Of these 0.1 m aqueous solutions, the one with the lowest freezing point is:",
           "options": [
-            "P₁° + P₂°",
-            "χ₁P₁° + χ₂P₂°",
-            "P₁° × χ₁ + P₂° × χ₂",
-            "χ₁ × χ₂ × (P₁° + P₂°)"
+            "calcium chloride",
+            "sodium chloride",
+            "glucose",
+            "urea"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "CaCl₂ gives three ions, so i is largest."
         }
       ]
     },
