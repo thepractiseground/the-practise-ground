@@ -16864,1025 +16864,1125 @@
     },
     {
       "week": 9,
-      "topic": "Chemical Kinetics - Rate of Reaction, Rate Law",
+      "topic": "Chemical Kinetics – Rate of a Reaction and the Rate Law",
       "questions": [
         {
-          "question": "Rate of reaction is defined as change in:",
+          "question": "The rate of a reaction is the change in concentration of a reactant or product per unit:",
           "options": [
-            "Mass per unit time",
-            "Concentration per unit time",
-            "Volume per unit time",
-            "Energy per unit time"
+            "volume",
+            "mass",
+            "temperature",
+            "time"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its unit is usually mol L⁻¹ s⁻¹."
         },
         {
-          "question": "The rate of reaction is expressed as:",
+          "question": "The usual unit of reaction rate is:",
           "options": [
-            "dC/dt",
-            "ΔC/Δt",
-            "−d[reactant]/dt",
-            "All of above"
+            "mol L s⁻¹",
+            "mol L⁻¹ s⁻¹",
+            "L mol⁻¹ s⁻¹",
+            "s⁻¹ only"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Concentration per unit time."
         },
         {
-          "question": "The rate law expression for a reaction aA + bB → products is:",
+          "question": "The rate of reaction at one particular moment is called the:",
           "options": [
-            "Rate = k[A]^a[B]^b",
-            "Rate = k[A][B]",
-            "Rate = k([A] + [B])",
-            "Rate = k[A]^b[B]^a"
+            "average rate",
+            "initial concentration",
+            "instantaneous rate",
+            "rate constant"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is the slope of the tangent to the concentration–time curve."
         },
         {
-          "question": "The rate constant (k) has units that depend on:",
+          "question": "A reactant's concentration falls from 0.03 M to 0.02 M in 25 minutes. The average rate is:",
           "options": [
-            "Pressure",
-            "Temperature",
-            "Order of reaction",
-            "Concentration"
+            "4 × 10⁻² mol L⁻¹ min⁻¹",
+            "4 × 10⁻⁴ mol L⁻¹ min⁻¹",
+            "2.5 × 10³ mol L⁻¹ min⁻¹",
+            "1 × 10⁻² mol L⁻¹ min⁻¹"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "0.01 M ÷ 25 min."
         },
         {
-          "question": "For a zero-order reaction, the units of k are:",
+          "question": "Rate in terms of a reactant is written with a minus sign because:",
           "options": [
-            "M/s",
-            "s⁻¹",
-            "M⁻¹s⁻¹",
-            "M⁻¹"
+            "its concentration decreases",
+            "it is always negative",
+            "it is a product",
+            "time runs backwards"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The minus sign makes the rate positive."
         },
         {
-          "question": "For a first-order reaction, the units of k are:",
+          "question": "For 2HI → H₂ + I₂, the rate of reaction equals:",
           "options": [
-            "M/s",
-            "s⁻¹",
-            "M⁻¹s⁻¹",
-            "M"
+            "−2 d[HI]/dt",
+            "−d[HI]/dt",
+            "+d[HI]/dt",
+            "−½ d[HI]/dt"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Divide by the stoichiometric coefficient."
         },
         {
-          "question": "For a second-order reaction, the units of k are:",
+          "question": "For N₂ + 3H₂ → 2NH₃, if NH₃ forms at 2 × 10⁻⁴ mol L⁻¹ s⁻¹, N₂ is used up at:",
           "options": [
-            "M/s",
-            "s⁻¹",
-            "M⁻¹s⁻¹",
-            "M⁻²s⁻¹"
+            "2 × 10⁻⁴ mol L⁻¹ s⁻¹",
+            "4 × 10⁻⁴ mol L⁻¹ s⁻¹",
+            "1 × 10⁻⁴ mol L⁻¹ s⁻¹",
+            "6 × 10⁻⁴ mol L⁻¹ s⁻¹"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "−d[N₂]/dt = ½ d[NH₃]/dt."
         },
         {
-          "question": "The reaction order is determined by:",
+          "question": "For N₂ + 3H₂ → 2NH₃, H₂ is used up at a rate that is:",
           "options": [
-            "Experimental rate law",
-            "Stoichiometry of reaction",
-            "Molecular weight of reactants",
-            "Temperature"
+            "three times the rate for N₂",
+            "one-third of the rate for N₂",
+            "equal to the rate for N₂",
+            "twice the rate for NH₃"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Three moles of H₂ react per mole of N₂."
         },
         {
-          "question": "Molecularity of a reaction is:",
+          "question": "Which reaction is very fast?",
           "options": [
-            "Number of atoms in reactants",
-            "Order of reaction",
-            "Total number of reactants",
-            "Number of molecules involved in elementary step"
+            "rusting of iron in moist air",
+            "precipitating AgCl from AgNO₃ and NaCl",
+            "weathering of rocks by rainwater",
+            "fermentation of sugar by yeast"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Reactions between ions in solution are often almost instantaneous."
         },
         {
-          "question": "Molecularity can be:",
+          "question": "As a reaction proceeds at constant temperature, its rate generally:",
           "options": [
-            "Fractional",
-            "Greater than 3",
-            "Only 1 or 2",
-            "1, 2, or 3"
+            "increases",
+            "stays constant",
+            "becomes negative",
+            "decreases"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The reactant concentrations fall."
         },
         {
-          "question": "The relationship between order and molecularity is:",
+          "question": "Which change usually increases the rate of a reaction?",
           "options": [
-            "Always equal",
-            "Order ≤ Molecularity",
-            "No fixed relationship",
-            "Order = Molecularity + 1"
+            "lowering the concentration",
+            "using larger lumps of solid",
+            "raising the temperature",
+            "removing the catalyst"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Concentration, surface area and catalysts also matter."
         },
         {
-          "question": "A unimolecular reaction has molecularity =:",
+          "question": "The equation that links rate to the concentrations of reactants is the:",
           "options": [
-            "0",
-            "1",
-            "2",
-            "3"
+            "rate law",
+            "Nernst equation",
+            "ideal gas law",
+            "Raoult's law"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Rate = k[A]ˣ[B]ʸ."
         },
         {
-          "question": "A bimolecular reaction has molecularity =:",
+          "question": "The powers x and y in a rate law rate = k[A]ˣ[B]ʸ are found:",
           "options": [
-            "1",
-            "2",
-            "3",
-            "Variable"
+            "from the balanced equation",
+            "by experiment",
+            "from molar masses",
+            "from the colours of reactants"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They need not equal the stoichiometric coefficients."
         },
         {
-          "question": "For an elementary reaction, order = molecularity. This is:",
+          "question": "The constant k in a rate law is called the:",
           "options": [
-            "True for fast reactions",
-            "Sometimes true",
-            "Never true",
-            "Always true"
+            "equilibrium constant",
+            "gas constant",
+            "Faraday constant",
+            "rate constant"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is also called the specific reaction rate."
         },
         {
-          "question": "The rate-determining step is:",
+          "question": "The rate constant k equals the rate of reaction when:",
           "options": [
-            "Fastest step",
-            "First step",
-            "Slowest step",
-            "Last step"
+            "all concentrations are 1 mol L⁻¹",
+            "all concentrations are zero",
+            "the reaction is complete",
+            "the temperature is 0 K"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Then rate = k × 1 × 1."
         },
         {
-          "question": "The overall order of a multi-step reaction is determined by:",
+          "question": "The rate constant of a reaction depends on:",
           "options": [
-            "Rate-determining step",
-            "Sum of all orders",
-            "First step",
-            "Last step"
+            "reactant concentration",
+            "time elapsed",
+            "temperature",
+            "volume of the vessel"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is constant at a fixed temperature."
         },
         {
-          "question": "For the reaction 2NO + O₂ → 2NO₂, if Rate = k[NO]²[O₂], the overall order is:",
+          "question": "For rate = k[A][B]², doubling [B] alone makes the rate:",
           "options": [
-            "1",
-            "3",
-            "2",
-            "4"
+            "twice as large",
+            "eight times as large",
+            "four times as large",
+            "unchanged"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "2² = 4."
         },
         {
-          "question": "The rate constant increases with:",
+          "question": "For rate = k[A][B]², doubling both [A] and [B] makes the rate:",
           "options": [
-            "Increase in temperature",
-            "Increase in pressure",
-            "Decrease in temperature",
-            "Increase in concentration"
+            "eight times as large",
+            "four times as large",
+            "twice as large",
+            "sixteen times as large"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "2 × 2² = 8."
         },
         {
-          "question": "The rate constant is independent of:",
+          "question": "For rate = k[A]²[B], halving [A] alone makes the rate:",
           "options": [
-            "Concentration of reactants",
-            "Temperature",
-            "Presence of catalyst",
-            "Activation energy"
+            "half as large",
+            "twice as large",
+            "unchanged",
+            "a quarter as large"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "(½)² = ¼."
         },
         {
-          "question": "A catalyst increases the rate of reaction by:",
+          "question": "A method that compares the starting rates of several experiments to find the rate law is the:",
           "options": [
-            "Increasing temperature",
-            "Increasing pressure",
-            "Lowering activation energy",
-            "Decreasing concentration"
+            "half-life method",
+            "initial rate method",
+            "titration method",
+            "calorimetry method"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "One concentration is changed at a time."
         },
         {
-          "question": "Which of the following best describes what a catalyst is?",
+          "question": "Powdered calcium carbonate reacts faster with acid than lumps because powder has a:",
           "options": [
-            "Consumed in reaction",
-            "Produced in reaction",
-            "Produced and then consumed",
-            "Not consumed and not produced"
+            "higher temperature",
+            "lower mass",
+            "different formula",
+            "larger surface area"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "More particles are exposed to collisions."
         },
         {
-          "question": "The relationship between rate (v) and rate constant (k) is:",
+          "question": "The slope of the tangent to a concentration–time curve at a point gives the:",
           "options": [
-            "v = k always",
-            "v and k are independent",
-            "v = 1/k",
-            "v ∝ k"
+            "overall average rate",
+            "instantaneous rate",
+            "total time elapsed",
+            "half-life of reactant"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Rate = −d[R]/dt."
         },
         {
-          "question": "The initial rate method is used to determine:",
+          "question": "If doubling [A] has no effect on the rate, the reaction is:",
           "options": [
-            "Order of reaction",
-            "Rate constant",
-            "Activation energy",
-            "Half-life"
+            "zero order in A",
+            "first order in A",
+            "second order in A",
+            "third order in A"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Rate does not depend on [A]."
         },
         {
-          "question": "If doubling [A] increases rate by 4 times, the order with respect to A is:",
+          "question": "If doubling [A] makes the rate four times as large, the reaction is:",
           "options": [
-            "0",
-            "1",
-            "2",
-            "0.5"
+            "first order in A",
+            "zero order in A",
+            "second order in A",
+            "fourth order in A"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2² = 4."
         },
         {
-          "question": "The rate of reaction depends on:",
+          "question": "Rusting of iron and weathering of rocks are examples of reactions that are:",
           "options": [
-            "Temperature only",
-            "Both and other factors",
-            "Concentration only",
-            "Pressure only"
+            "very slow",
+            "very fast",
+            "explosive",
+            "instantaneous"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They take months or years."
         }
       ]
     },
     {
       "week": 10,
-      "topic": "Chemical Kinetics - Order, Molecularity, Integrated Rate Equations",
+      "topic": "Chemical Kinetics – Order, Molecularity and Units of the Rate Constant",
       "questions": [
         {
-          "question": "For a first-order reaction, the integrated rate equation is:",
+          "question": "The order of a reaction is the:",
           "options": [
-            "[A] = [A]₀ − kt",
-            "ln[A] = ln[A]₀ − kt",
-            "1/[A] = 1/[A]₀ + kt",
-            "[A]²/[A]₀² = kt"
+            "sum of powers in the rate law",
+            "number of molecules colliding",
+            "sum of coefficients in the equation",
+            "number of products formed"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "For rate = k[A]ˣ[B]ʸ, order = x + y."
         },
         {
-          "question": "For a zero-order reaction, the integrated rate equation is:",
+          "question": "For rate = k[A]^½[B]^(3/2), the overall order is:",
           "options": [
-            "[A] = [A]₀ − kt",
-            "ln[A] = ln[A]₀ − kt",
-            "1/[A] = 1/[A]₀ + kt",
-            "[A]² = [A]₀² − 2kt"
+            "1",
+            "2",
+            "1.5",
+            "3"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "½ + 3/2 = 2."
         },
         {
-          "question": "For a second-order reaction, the integrated rate equation is:",
+          "question": "For CHCl₃ + Cl₂ → CCl₄ + HCl, rate = k[CHCl₃][Cl₂]^½. The overall order is:",
           "options": [
-            "[A] = [A]₀ − kt",
-            "ln[A] = ln[A]₀ − kt",
-            "1/[A] = 1/[A]₀ + kt",
-            "[A]² − [A]₀² = 2kt"
+            "2",
+            "1",
+            "0.5",
+            "1.5"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "1 + ½."
         },
         {
-          "question": "The half-life (t₁/₂) for a first-order reaction is:",
+          "question": "The order of a reaction can be:",
           "options": [
-            "0.693/k",
-            "1/(k[A]₀)",
-            "1/(2k[A]₀²)",
-            "k/0.693"
+            "only a whole number",
+            "only one or two",
+            "zero or a fraction",
+            "never zero"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is found by experiment."
         },
         {
-          "question": "The half-life for a zero-order reaction is:",
+          "question": "Molecularity is the number of reacting species that:",
           "options": [
-            "0.693/k",
-            "[A]₀/(2k)",
-            "1/(k[A]₀)",
-            "2[A]₀/k"
+            "collide in an elementary step",
+            "appear in the rate law",
+            "form as products",
+            "dissolve in the solvent"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It applies only to elementary reactions."
         },
         {
-          "question": "The half-life for a second-order reaction is:",
+          "question": "Molecularity can never be:",
           "options": [
-            "0.693/k",
-            "1/(k[A]₀)",
-            "1/(2k[A]₀²)",
-            "k/0.693"
+            "equal to one",
+            "zero or a fraction",
+            "equal to two",
+            "equal to three"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Whole numbers of particles must collide."
         },
         {
-          "question": "For a first-order reaction, half-life is:",
+          "question": "Reactions with molecularity greater than three are very rare because:",
           "options": [
-            "Dependent on initial concentration",
-            "Independent of initial concentration",
-            "Equal to initial concentration",
-            "Proportional to initial concentration"
+            "such reactions are explosive",
+            "they need a catalyst",
+            "they have zero rate",
+            "many-body collisions are unlikely"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Three or more particles rarely meet at once."
         },
         {
-          "question": "A straight line plot of ln[A] vs t indicates:",
+          "question": "The decomposition NH₄NO₂ → N₂ + 2H₂O is:",
           "options": [
-            "Zero-order reaction",
-            "First-order reaction",
-            "Second-order reaction",
-            "Third-order reaction"
+            "unimolecular",
+            "bimolecular",
+            "trimolecular",
+            "zero molecular"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "One species breaks down."
         },
         {
-          "question": "A straight line plot of 1/[A] vs t indicates:",
+          "question": "The reaction 2HI → H₂ + I₂ as an elementary step is:",
           "options": [
-            "Zero-order reaction",
-            "First-order reaction",
-            "Second-order reaction",
-            "Third-order reaction"
+            "unimolecular",
+            "trimolecular",
+            "bimolecular",
+            "zero molecular"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Two HI molecules collide."
         },
         {
-          "question": "A straight line plot of [A] vs t indicates:",
+          "question": "The reaction 2NO + O₂ → 2NO₂ as an elementary step is:",
           "options": [
-            "Zero-order reaction",
-            "First-order reaction",
-            "Second-order reaction",
-            "Third-order reaction"
+            "bimolecular",
+            "unimolecular",
+            "trimolecular",
+            "tetramolecular"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Three molecules collide."
         },
         {
-          "question": "For first-order reaction, if [A]₀ = 0.1 M and k = 0.01 s⁻¹, after 69.3 s, [A] =:",
+          "question": "In a reaction with several steps, the overall rate is controlled by the:",
           "options": [
-            "0.05 M",
-            "0.025 M",
-            "0.01 M",
-            "0.1 M"
+            "slowest step",
+            "fastest step",
+            "first step always",
+            "last step always"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is the rate-determining step."
         },
         {
-          "question": "For the reaction A → B + C, if initial [A] = 1 M and after 100 s, [A] = 0.25 M, the order if k = 0.00173 is:",
+          "question": "Order of reaction applies to:",
           "options": [
-            "Zero",
-            "First",
-            "Second",
-            "Third"
+            "elementary reactions only, never complex",
+            "complex reactions only, never elementary",
+            "nuclear reactions only, never chemical",
+            "both elementary and complex reactions"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Molecularity applies only to elementary steps."
         },
         {
-          "question": "The average rate of reaction is calculated as:",
+          "question": "For a complex reaction, molecularity:",
           "options": [
-            "−Δ[A]/Δt",
-            "Δ[B]/Δt",
-            "−Δ[A]/(Δt)",
-            "All of above"
+            "equals the overall order",
+            "has no meaning overall",
+            "is always one",
+            "is always zero"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Each elementary step has its own molecularity."
         },
         {
-          "question": "The instantaneous rate is obtained from:",
+          "question": "The decomposition of H₂O₂ catalysed by iodide ions has rate = k[H₂O₂][I⁻]. Its overall order is:",
           "options": [
-            "The average of the rates over the reaction",
-            "The total change in concentration divided by total time",
-            "The initial concentration divided by time",
-            "The slope of the tangent to the concentration–time curve at time t"
+            "1",
+            "3",
+            "0",
+            "2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "First order in each."
         },
         {
-          "question": "For consecutive first-order reactions A → B → C, the maximum [B] occurs at:",
+          "question": "That H₂O₂ reaction is first order in H₂O₂ even though the balanced equation has 2H₂O₂ because:",
           "options": [
-            "t = 0",
-            "t = 1/(k₁ − k₂) ln(k₁/k₂)",
-            "t = ∞",
-            "t = 0.693/k₁"
+            "iodide ions are products",
+            "it proceeds in two steps",
+            "water is a catalyst",
+            "oxygen is a reactant"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The slow step involves one H₂O₂ and one I⁻."
         },
         {
-          "question": "A reaction is said to have fractional order when:",
+          "question": "The unit of the rate constant for a zero-order reaction is:",
           "options": [
-            "The order equals the stoichiometric coefficient",
-            "The reaction is elementary",
-            "The rate is independent of concentration",
-            "The experimentally determined order is not a whole number"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For a reaction with rate law Rate = k[A]^1.5, the units of k are:",
-          "options": [
-            "M/s",
+            "mol L⁻¹ s⁻¹",
             "s⁻¹",
-            "M⁻⁰·⁵s⁻¹",
-            "M⁰·⁵s⁻¹"
+            "L mol⁻¹ s⁻¹",
+            "L² mol⁻² s⁻¹"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Rate = k."
         },
         {
-          "question": "The integrated form helps in determining:",
+          "question": "The unit of the rate constant for a first-order reaction is:",
           "options": [
-            "Rate constant",
-            "Order of reaction",
-            "Both",
-            "Half-life"
+            "mol L⁻¹ s⁻¹",
+            "L mol⁻¹ s⁻¹",
+            "s⁻¹",
+            "mol⁻¹ s⁻¹"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "k = rate/[A]."
         },
         {
-          "question": "If a reaction is 50% complete in 20 minutes and 75% complete in 40 minutes, the order is:",
+          "question": "The unit of the rate constant for a second-order reaction is:",
           "options": [
-            "Zero",
-            "First",
-            "Second",
-            "Third"
+            "L mol⁻¹ s⁻¹",
+            "s⁻¹",
+            "mol L⁻¹ s⁻¹",
+            "mol² L⁻² s⁻¹"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "k = rate/[A]²."
         },
         {
-          "question": "For a first-order reaction, the time taken for [A] to become [A]₀/4 is:",
+          "question": "A rate constant has units of L mol⁻¹ s⁻¹. The reaction is:",
           "options": [
-            "t₁/₂",
-            "2 × t₁/₂",
-            "4 × t₁/₂",
-            "[A]₀/(4k)"
+            "zero order",
+            "first order",
+            "third order",
+            "second order"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(mol L⁻¹)^(1 − n) s⁻¹ with n = 2."
         },
         {
-          "question": "The shelf life of a drug depends on:",
+          "question": "A rate constant has units of s⁻¹. The reaction is:",
           "options": [
-            "Order of reaction",
-            "Rate constant",
-            "Storage temperature",
-            "All of above"
+            "zero order",
+            "first order",
+            "second order",
+            "third order"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "(mol L⁻¹)⁰ s⁻¹."
         },
         {
-          "question": "For reaction aA → products, if [A] changes from 1 M to 0.75 M in 10 s, and from 0.75 M to 0.5625 M in next 10 s, order is:",
+          "question": "The general unit of a rate constant for order n is:",
           "options": [
-            "Zero",
-            "First",
-            "Second",
-            "Fractional"
+            "(mol L⁻¹)^(n − 1) s⁻¹",
+            "(mol L⁻¹)ⁿ s⁻¹",
+            "(mol L⁻¹)^(1 − n) s⁻¹",
+            "(mol L⁻¹)^(1 + n) s"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Check with n = 0, 1 and 2."
         },
         {
-          "question": "The rate of reaction at any time can be found from:",
+          "question": "The order of a reaction cannot be predicted reliably from the balanced equation because:",
           "options": [
-            "Rate law",
-            "Integrated equation",
-            "Initial concentration",
-            "Stoichiometry"
+            "chemical equations are never balanced",
+            "most reactions occur in several steps",
+            "coefficients in equations are always one",
+            "products always affect the rate"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The rate law must be found by experiment."
         },
         {
-          "question": "For first and second order reactions, the order can be determined by:",
+          "question": "Order and molecularity are always equal for:",
           "options": [
-            "Half-life method",
-            "Integrated rate equation",
-            "Initial rate method",
-            "All of above"
+            "elementary reactions",
+            "complex reactions",
+            "all reactions",
+            "no reactions"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "For an elementary step, the rate law follows from the collision."
         },
         {
-          "question": "A reaction that shows zero-order kinetics is:",
+          "question": "Increasing [A] by a factor of 3 increases the rate by a factor of 9. The order with respect to A is:",
           "options": [
-            "Surface catalyzed reaction",
-            "First-order reaction",
-            "Enzymatic reaction",
-            "All reactions"
+            "3",
+            "1",
+            "9",
+            "2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "3² = 9."
+        },
+        {
+          "question": "The overall order of a reaction with rate = k is:",
+          "options": [
+            "one",
+            "two",
+            "zero",
+            "undefined"
+          ],
+          "answer": "C",
+          "explanation": "Rate does not depend on any concentration."
         }
       ]
     },
     {
       "week": 11,
-      "topic": "Chemical Kinetics - Half-life, Activation Energy, Arrhenius Equation",
+      "topic": "Chemical Kinetics – Integrated Rate Equations and Half-life",
       "questions": [
         {
-          "question": "The Arrhenius equation is:",
+          "question": "The integrated rate equation for a zero-order reaction is:",
           "options": [
-            "k = A e^(Ea/RT)",
-            "k = A e^(−RT/Ea)",
-            "k = Ea e^(−A/RT)",
-            "k = A e^(−Ea/RT)"
+            "[R] = [R]₀ − kt",
+            "[R] = [R]₀e^(−kt)",
+            "[R] = [R]₀ + kt",
+            "ln[R] = kt"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Concentration falls linearly with time."
         },
         {
-          "question": "In Arrhenius equation, A is the:",
+          "question": "For a zero-order reaction, a graph of [R] against time is a straight line with slope:",
           "options": [
-            "Activation energy",
-            "Rate constant",
-            "Pre-exponential factor",
-            "Temperature"
+            "+k",
+            "−k/2.303",
+            "−k",
+            "1/k"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The intercept is [R]₀."
         },
         {
-          "question": "Ea in Arrhenius equation is:",
+          "question": "The half-life of a zero-order reaction is:",
           "options": [
-            "Minimum energy required for reaction",
-            "Energy of reactants",
-            "Energy of products",
-            "Difference between products and reactants"
+            "0.693/k",
+            "2k/[R]₀",
+            "[R]₀/2k",
+            "k/[R]₀"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is proportional to the initial concentration."
         },
         {
-          "question": "A plot of ln k vs 1/T gives:",
+          "question": "The decomposition of ammonia on a hot platinum surface at high pressure is:",
           "options": [
-            "Curved line",
-            "Straight line with slope = −Ea/R",
-            "Slope = Ea/R",
-            "Straight line with slope = A"
+            "zero order",
+            "first order",
+            "second order",
+            "third order"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The metal surface is saturated with gas."
         },
         {
-          "question": "From Arrhenius plot, the y-intercept gives:",
+          "question": "The integrated rate equation for a first-order reaction is:",
           "options": [
-            "Ea",
-            "A",
-            "ln A",
-            "k"
+            "k = (2.303/t) log([R]/[R]₀)",
+            "k = ([R]₀ − [R])/t",
+            "k = t log([R]₀/[R])",
+            "k = (2.303/t) log([R]₀/[R])"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Also written ln[R] = ln[R]₀ − kt."
         },
         {
-          "question": "The effect of temperature on rate constant is given by:",
+          "question": "For a first-order reaction, a graph of ln[R] against time is a straight line with slope:",
           "options": [
-            "k₂/k₁ = e^[Ea/R(T₂−T₁)/T₁T₂]",
-            "k₂/k₁ = e^[Ea/R(T₁−T₂)/T₁T₂]",
-            "k₂/k₁ = (T₂/T₁)^n",
-            "k = k₀ + αT"
+            "+k",
+            "−k",
+            "−1/k",
+            "k/2.303"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "For log[R] against t, the slope is −k/2.303."
         },
         {
-          "question": "The activation energy is measured in:",
+          "question": "The half-life of a first-order reaction is:",
           "options": [
-            "J/mol",
-            "kJ/mol",
-            "cal/mol",
-            "All of above"
+            "[R]₀/2k",
+            "k/0.693",
+            "1/(k[R]₀)",
+            "0.693/k"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It does not depend on the initial concentration."
         },
         {
-          "question": "A reaction with high Ea will have rate that:",
+          "question": "A first-order reaction has k = 0.0693 min⁻¹. Its half-life is:",
           "options": [
-            "Decreases with temperature",
-            "Increases sharply with temperature",
-            "Is independent of temperature",
-            "Becomes zero"
+            "0.1 min",
+            "10 min",
+            "100 min",
+            "6.93 min"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "t½ = 0.693 ÷ 0.0693."
         },
         {
-          "question": "A catalyst changes Ea by:",
-          "options": [
-            "Increasing Ea",
-            "Keeping Ea constant",
-            "Decreasing Ea",
-            "Making Ea negative"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A catalyst does NOT change:",
-          "options": [
-            "Rate of forward reaction",
-            "Rate of reverse reaction",
-            "ΔG of reaction",
-            "All of above"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The half-life concept is most useful for:",
-          "options": [
-            "Zero-order reactions",
-            "First-order reactions",
-            "Second-order reactions",
-            "All reactions equally"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For radioactive decay (first-order), after 3 half-lives, the fraction remaining is:",
+          "question": "After three half-lives of a first-order reaction, the fraction of reactant left is:",
           "options": [
             "1/8",
-            "1/4",
-            "1/2",
-            "1/16"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The relationship between t₁/₂ and Ea is:",
-          "options": [
-            "Direct",
-            "Indirect",
-            "Exponential",
-            "No relationship"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The time constant (τ) for first-order reaction is related to k by:",
-          "options": [
-            "τ = 1/k",
-            "τ = k",
-            "τ = ln 2/k",
-            "τ = 2.303/k"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For a first-order reaction, after time t = 3τ (τ = mean life), the fraction remaining is:",
-          "options": [
             "1/3",
-            "1/8",
-            "1/9",
-            "e^(−3)"
+            "1/6",
+            "1/9"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "(½)³."
         },
         {
-          "question": "The temperature coefficient (Q₁₀) indicates how much rate increases for:",
+          "question": "A first-order reaction is 75% complete in 40 minutes. Its half-life is:",
           "options": [
-            "1°C increase",
-            "10 fold increase",
-            "10°C increase",
-            "2-fold increase"
+            "40 min",
+            "10 min",
+            "20 min",
+            "30 min"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "75% complete means two half-lives have passed."
         },
         {
-          "question": "The Q₁₀ value for most reactions is between:",
+          "question": "The time for 99.9% completion of a first-order reaction is about:",
           "options": [
-            "1-2",
-            "4-10",
-            "2-4",
-            "10-20"
+            "10 half-lives",
+            "3 half-lives",
+            "100 half-lives",
+            "2 half-lives"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "t = (2.303/k) log 1000 ≈ 6.9/k."
         },
         {
-          "question": "The collision theory explains rate by considering:",
+          "question": "Doubling the initial concentration of a first-order reactant makes its half-life:",
           "options": [
-            "Frequency of collision",
-            "Fraction of collisions with Ea ≥ Ea(threshold)",
-            "Orientation factor",
-            "All of above"
+            "double",
+            "halve",
+            "become four times",
+            "stay the same"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "t½ = 0.693/k."
         },
         {
-          "question": "The steric factor (p) in collision theory accounts for:",
+          "question": "Doubling the initial concentration of a zero-order reactant makes its half-life:",
           "options": [
-            "Concentration",
-            "Activation energy",
-            "Temperature",
-            "Proper orientation of molecules"
+            "stay the same",
+            "double",
+            "halve",
+            "become zero"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "t½ = [R]₀/2k."
         },
         {
-          "question": "The energy diagram shows that:",
+          "question": "The decomposition of N₂O₅ in the gas phase is a:",
           "options": [
-            "Products are always more stable",
-            "Relative stability depends on reaction",
-            "Reactants are always more stable",
-            "ΔE = 0 for all reactions"
+            "zero-order reaction",
+            "second-order reaction",
+            "first-order reaction",
+            "third-order reaction"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Its rate is proportional to [N₂O₅]."
         },
         {
-          "question": "In an exothermic reaction, Ea is usually:",
+          "question": "Natural radioactive decay always follows:",
           "options": [
-            "Moderate",
-            "Very large",
-            "Very small",
-            "Cannot be determined"
+            "zero-order kinetics",
+            "first-order kinetics",
+            "second-order kinetics",
+            "no rate law at all"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Each nucleus decays independently."
         },
         {
-          "question": "In an endothermic reaction, Ea is usually:",
+          "question": "The hydrogenation of ethene, C₂H₄ + H₂ → C₂H₆, has rate = k[C₂H₄]. It is:",
           "options": [
-            "Smaller than exothermic",
-            "Very large",
-            "Equal to ΔH",
-            "Cannot be determined"
+            "first order",
+            "second order",
+            "zero order",
+            "third order"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Its order is found from the rate law, not the equation."
         },
         {
-          "question": "The relationship between Ea and ΔH is:",
+          "question": "A reaction that is truly of higher order but behaves as first order because one reactant is in large excess is:",
           "options": [
-            "Ea = ΔH",
-            "Ea = −ΔH",
-            "Ea can be < or > ΔH",
-            "Ea > ΔH (forward)"
+            "zero-order",
+            "truly second-order",
+            "an elementary reaction",
+            "pseudo first-order"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The excess reactant's concentration hardly changes."
         },
         {
-          "question": "Using Arrhenius equation, if k increases from 0.01 to 0.1 s⁻¹ when T increases from 300 K to 310 K, Ea ≈:",
+          "question": "The acid hydrolysis of ethyl ethanoate in a large excess of water is:",
           "options": [
-            "50 kJ/mol",
-            "100 kJ/mol",
-            "150 kJ/mol",
-            "200 kJ/mol"
+            "zero-order",
+            "third-order",
+            "pseudo first-order",
+            "truly second-order"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Rate = k′[CH₃COOC₂H₅]."
         },
         {
-          "question": "The temperature dependence of reaction rate is captured by:",
+          "question": "The inversion of cane sugar in acid solution is an example of a:",
           "options": [
-            "Concentration dependence",
-            "Rate law",
-            "Arrhenius equation",
-            "Stoichiometry"
+            "pseudo first-order reaction",
+            "zero-order reaction",
+            "second-order reaction",
+            "reaction with no rate law"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Water is in large excess."
+        },
+        {
+          "question": "A first-order reaction has a rate constant of 0.01 s⁻¹. Its half-life is about:",
+          "options": [
+            "6.93 s",
+            "69.3 s",
+            "693 s",
+            "100 s"
+          ],
+          "answer": "B",
+          "explanation": "0.693 ÷ 0.01."
+        },
+        {
+          "question": "The concentration of a first-order reactant falls from 0.8 M to 0.1 M. This took:",
+          "options": [
+            "two half-lives",
+            "eight half-lives",
+            "four half-lives",
+            "three half-lives"
+          ],
+          "answer": "D",
+          "explanation": "0.8 → 0.4 → 0.2 → 0.1."
+        },
+        {
+          "question": "For a first-order reaction, a graph of log[R] against t has a slope of:",
+          "options": [
+            "−k",
+            "+2.303k",
+            "−k/2.303",
+            "−2.303/k"
+          ],
+          "answer": "C",
+          "explanation": "log[R] = log[R]₀ − kt/2.303."
+        },
+        {
+          "question": "For a zero-order reaction, the reaction stops when t equals:",
+          "options": [
+            "[R]₀/k",
+            "0.693/k",
+            "2.303/k",
+            "k/[R]₀"
+          ],
+          "answer": "A",
+          "explanation": "All reactant is used up when [R] = 0."
+        },
+        {
+          "question": "A first-order reaction has a half-life of 30 minutes. Its rate constant is about:",
+          "options": [
+            "0.0333 min⁻¹",
+            "0.0231 min⁻¹",
+            "20.8 min⁻¹",
+            "0.693 min⁻¹"
+          ],
+          "answer": "B",
+          "explanation": "k = 0.693 ÷ 30."
+        },
+        {
+          "question": "The thermal decomposition of HI on a gold surface is an example of a:",
+          "options": [
+            "first-order reaction",
+            "second-order reaction",
+            "pseudo first-order reaction",
+            "zero-order reaction"
+          ],
+          "answer": "D",
+          "explanation": "As with ammonia on platinum, the surface is saturated."
         }
       ]
     },
     {
       "week": 12,
-      "topic": "Surface Chemistry - Adsorption, Catalysis",
+      "topic": "Chemical Kinetics – Temperature, Activation Energy, Catalysts and Collision Theory",
       "questions": [
         {
-          "question": "Adsorption is the process where:",
+          "question": "For many reactions, a 10 K rise in temperature makes the rate roughly:",
           "options": [
-            "Gas dissolves in liquid",
-            "Solid dissolves in liquid",
-            "Gas/liquid/solid adhere to surface",
-            "Molecules penetrate into bulk"
+            "halve",
+            "double",
+            "ten times larger",
+            "stay the same"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The temperature coefficient is often 2 to 3."
         },
         {
-          "question": "Physical adsorption is due to:",
+          "question": "The Arrhenius equation is:",
           "options": [
-            "Covalent bonds",
-            "Van der Waals forces",
-            "Ionic bonds",
-            "Hydrogen bonds"
+            "k = A e^(−Ea/RT)",
+            "k = A e^(Ea/RT)",
+            "k = Ea e^(−A/RT)",
+            "k = A e^(−RT/Ea)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A is the frequency or pre-exponential factor."
         },
         {
-          "question": "Chemical adsorption involves:",
+          "question": "A graph of ln k against 1/T is a straight line with slope:",
           "options": [
-            "Weak forces",
-            "Covalent bonding",
-            "Physical forces",
-            "No bonding"
+            "+Ea/R",
+            "−R/Ea",
+            "−Ea/R",
+            "−EaR"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "ln k = ln A − Ea/RT."
         },
         {
-          "question": "Physical adsorption is:",
+          "question": "The energy that reactant molecules need to form the activated complex is the:",
           "options": [
-            "Reversible",
-            "Irreversible",
-            "Permanent",
-            "Temperature-independent"
+            "activation energy",
+            "enthalpy of reaction",
+            "lattice energy",
+            "ionisation energy"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Reactants must climb this energy barrier."
         },
         {
-          "question": "Chemical adsorption is:",
+          "question": "The unstable arrangement of atoms at the top of the energy barrier is the:",
           "options": [
-            "Always reversible",
-            "Irreversible",
-            "Can be reversible or irreversible",
-            "Very weak"
+            "product",
+            "catalyst",
+            "free radical always",
+            "activated complex"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It can go on to products or back to reactants."
         },
         {
-          "question": "The heat of adsorption for physisorption is typically:",
+          "question": "The factor e^(−Ea/RT) represents the fraction of molecules with energy:",
           "options": [
-            "100-1000 kJ/mol",
-            "10-100 kJ/mol",
-            "Less than 40 kJ/mol",
-            "Greater than 400 kJ/mol"
+            "less than Ea",
+            "at least equal to Ea",
+            "exactly zero",
+            "equal to RT only"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Only these can react on collision."
         },
         {
-          "question": "The heat of adsorption for chemisorption is typically:",
+          "question": "When temperature rises, the Maxwell–Boltzmann distribution curve:",
           "options": [
-            "Less than 40 kJ/mol",
-            "40-400 kJ/mol",
-            "Greater than 400 kJ/mol",
-            "Temperature-dependent"
+            "becomes taller and much narrower",
+            "shifts to lower kinetic energies",
+            "flattens and shifts to higher energy",
+            "stays exactly the same as before"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The area under the curve stays constant."
         },
         {
-          "question": "Freundlich adsorption isotherm is:",
+          "question": "Raising the temperature speeds up a reaction mainly because:",
           "options": [
-            "x/m = kP^(1/n)",
-            "x/m = kP",
-            "Pv = nRT",
-            "ΔG = ΔH − TΔS"
+            "the activation energy falls sharply",
+            "more molecules exceed the activation energy",
+            "the equilibrium constant always rises",
+            "the molecules become smaller in size"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Collision frequency also rises, but less."
         },
         {
-          "question": "Langmuir adsorption isotherm assumes:",
+          "question": "The rate constant of a reaction doubles from 298 K to 308 K. Its activation energy is about:",
           "options": [
-            "Heterogeneous surface",
-            "Multilayer adsorption",
-            "Monolayer adsorption on homogeneous surface",
-            "Chemical reactions"
+            "52.9 kJ mol⁻¹",
+            "5.29 kJ mol⁻¹",
+            "529 kJ mol⁻¹",
+            "25.7 kJ mol⁻¹"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "log 2 = (Ea/2.303R)(10/(298 × 308))."
         },
         {
-          "question": "Langmuir adsorption isotherm is:",
+          "question": "The two-temperature form of the Arrhenius equation is:",
           "options": [
-            "θ = kP/(1+kP)",
-            "x/m = kP^(1/n)",
-            "PV = nRT",
-            "E = mc²"
+            "log(k₂/k₁) = (Ea/2.303R)(T₂ − T₁)",
+            "log(k₂/k₁) = (2.303R/Ea)[(T₂ − T₁)/(T₁T₂)]",
+            "log(k₁/k₂) = (Ea/R)(T₁T₂)",
+            "log(k₂/k₁) = (Ea/2.303R)[(T₂ − T₁)/(T₁T₂)]"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Use it to find Ea from two measurements."
         },
         {
-          "question": "BET adsorption involves:",
+          "question": "If a reaction had zero activation energy, its rate constant would be:",
           "options": [
-            "Monolayer adsorption",
-            "Multilayer adsorption",
-            "Single layer and multilayer",
-            "Three-body interactions"
+            "zero at all temperatures",
+            "infinite at all temperatures",
+            "independent of temperature",
+            "doubled per kelvin"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "k = A."
         },
         {
-          "question": "A catalyst is a substance that:",
+          "question": "A catalyst increases the rate of a reaction by:",
           "options": [
-            "Increases activation energy",
-            "Provides energy to reaction",
-            "Provides alternative pathway",
-            "Is consumed in reaction"
+            "providing a path of lower activation energy",
+            "raising the activation energy of the path",
+            "raising the temperature of the mixture",
+            "changing the products that are formed"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "More molecules then have enough energy to react."
         },
         {
-          "question": "A catalyst increases the rate of reaction by:",
+          "question": "A catalyst does not change the:",
           "options": [
-            "Decreasing Ea",
-            "Increasing concentration",
-            "Increasing temperature",
-            "Changing ΔG"
+            "rate of reaction",
+            "equilibrium constant",
+            "activation energy",
+            "time to reach equilibrium"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It speeds up the forward and reverse reactions equally."
         },
         {
-          "question": "A positive catalyst:",
+          "question": "A catalyst does not change the Gibbs energy change ΔG of a reaction, so it:",
           "options": [
-            "Increases rate of forward reaction",
-            "Increases rate of backward reaction",
-            "Both forward and backward",
-            "Decreases overall rate"
+            "makes every reaction spontaneous",
+            "always reverses the reaction",
+            "changes the products",
+            "cannot make a non-spontaneous reaction go"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It only speeds up reactions that are already feasible."
         },
         {
-          "question": "A negative catalyst (inhibitor):",
+          "question": "At the end of a reaction, the catalyst is:",
           "options": [
-            "Increases rate",
-            "Decreases rate",
-            "Does not affect rate",
-            "Changes ΔG"
+            "completely used up",
+            "turned into product",
+            "chemically unchanged",
+            "always a gas"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It may change physically, for example in particle size."
         },
         {
-          "question": "Homogeneous catalysts are:",
+          "question": "According to collision theory, reactant molecules must collide with enough energy and:",
           "options": [
-            "In same phase as reactants",
-            "In different phase from reactants",
-            "Always solid",
-            "Always liquid"
+            "proper orientation",
+            "the same mass",
+            "opposite charges",
+            "zero speed"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Collisions meeting both conditions are effective collisions."
         },
         {
-          "question": "Heterogeneous catalysts are:",
+          "question": "In collision theory, the number of collisions per second per unit volume is the:",
           "options": [
-            "In same phase as reactants",
-            "In different phase from reactants",
-            "Always catalyze gas reactions",
-            "Always organic"
+            "activation energy, Ea",
+            "collision frequency, Z",
+            "rate constant, k",
+            "steric factor, P"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Rate = PZ_AB e^(−Ea/RT)."
         },
         {
-          "question": "Enzyme catalysis involves:",
+          "question": "The probability or steric factor P in collision theory accounts for:",
           "options": [
-            "Formation of enzyme-substrate complex",
-            "Lowering activation energy",
-            "Formation of ES and ESB complexes",
-            "All of above"
+            "the activation energy needed",
+            "the temperature of the gas only",
+            "the number of products formed",
+            "correct orientation of molecules"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Not every energetic collision has the right geometry."
         },
         {
-          "question": "Enzymes are mostly:",
+          "question": "Collisions that lead to the formation of products are called:",
           "options": [
-            "Inorganic compounds",
-            "Proteins",
-            "Metals",
-            "Vitamins"
+            "effective collisions",
+            "elastic collisions",
+            "random collisions",
+            "ineffective collisions"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They have sufficient energy and proper orientation."
         },
         {
-          "question": "The active site of enzyme has:",
+          "question": "An increase in temperature from 300 K to 310 K increases the fraction of molecules able to react because the Maxwell–Boltzmann curve:",
           "options": [
-            "Specific shape",
-            "Specific chemical environment",
-            "Specificity for substrate",
-            "All of above"
+            "has less area beyond Ea",
+            "has a lower total area",
+            "has more area beyond Ea",
+            "moves Ea to the left"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Ea itself does not change."
         },
         {
-          "question": "Enzyme shows maximum activity at:",
+          "question": "In the Arrhenius equation, the factor A is called the:",
           "options": [
-            "Specific pH",
-            "Specific temperature",
-            "Specific substrate concentration",
-            "All of above"
+            "activation factor",
+            "equilibrium factor",
+            "pre-exponential factor",
+            "steric hindrance"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is related to collision frequency."
         },
         {
-          "question": "Enzyme inhibition can be:",
+          "question": "A catalyst that speeds up a forward reaction also:",
           "options": [
-            "Competitive",
-            "Non-competitive",
-            "Irreversible",
-            "All of above"
+            "speeds up the reverse reaction",
+            "slows down the reverse reaction",
+            "stops the reverse reaction",
+            "has no effect on the reverse reaction"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Both share the same lowered energy barrier."
         },
         {
-          "question": "Surface area increases adsorption capacity because:",
+          "question": "A large activation energy means a reaction is usually:",
           "options": [
-            "More sites available",
-            "Molecules can approach surface",
-            "Heat of adsorption increases",
-            "Temperature increases"
+            "fast at room temperature",
+            "explosive at all temperatures",
+            "independent of temperature",
+            "slow at room temperature"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Few molecules have enough energy."
         },
         {
-          "question": "Activated charcoal is used for adsorption because:",
+          "question": "Only a small amount of catalyst is needed because it:",
           "options": [
-            "Its high molecular weight",
-            "Its high density",
-            "Its electrical conductivity",
-            "Its large surface area due to its porous structure"
+            "is consumed very slowly",
+            "is regenerated during the reaction",
+            "changes the equilibrium position",
+            "adds energy to the system"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It takes part and is then released again."
         },
         {
-          "question": "The rate of adsorption is highest at:",
+          "question": "A graph of log k against 1/T is a straight line with slope:",
           "options": [
-            "High temperature",
-            "Low temperature",
-            "Zero concentration",
-            "Equilibrium"
+            "−Ea/R",
+            "+2.303Ea/R",
+            "−R/2.303Ea",
+            "−Ea/2.303R"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "log k = log A − Ea/(2.303RT)."
         }
       ]
     },
