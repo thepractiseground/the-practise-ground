@@ -3374,1025 +3374,1125 @@
     },
     {
       "week": 13,
-      "topic": "Laws of Motion – Friction (Static, Kinetic, Rolling)",
+      "topic": "Work, Energy and Power – Scalar Product and Work Done by a Force",
       "questions": [
         {
-          "question": "Friction opposes:",
+          "question": "The scalar product of vectors A and B is:",
           "options": [
-            "Gravity",
-            "Relative motion or tendency of motion",
-            "Normal force",
-            "Inertia"
+            "AB sin θ",
+            "AB cos θ",
+            "A + B",
+            "AB tan θ"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "θ is the angle between them; the result is a scalar."
         },
         {
-          "question": "Coefficient of static friction μ_s compared to kinetic μ_k is generally:",
+          "question": "The value of î · î is:",
           "options": [
-            "μ_s < μ_k",
-            "μ_s = μ_k",
-            "μ_s > μ_k",
-            "Depends only on surfaces"
+            "1",
+            "0",
+            "−1",
+            "î"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A unit vector dotted with itself gives 1."
         },
         {
-          "question": "Maximum static friction equals:",
+          "question": "The value of î · ĵ is:",
           "options": [
-            "μ_s·mg",
-            "μ_s·N",
-            "μ_k·N",
-            "N"
+            "1",
+            "−1",
+            "k̂",
+            "0"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Perpendicular vectors have zero scalar product."
         },
         {
-          "question": "Kinetic friction equals:",
+          "question": "(2î + 3ĵ) · (î − ĵ) equals:",
           "options": [
-            "μ_s·N",
-            "μ_k·N",
-            "μ_k·mg",
-            "μ_r·N"
+            "5",
+            "1",
+            "−1",
+            "−5"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "2 × 1 + 3 × (−1)."
         },
         {
-          "question": "A block of mass 5 kg rests on a surface with μ_s=0.4. Minimum force to just move it (g=10):",
+          "question": "If A · B = 0 and neither vector is zero, the angle between them is:",
           "options": [
-            "10 N",
-            "15 N",
-            "20 N",
-            "25 N"
+            "90°",
+            "0°",
+            "45°",
+            "180°"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "cos 90° = 0."
         },
         {
-          "question": "Rolling friction is generally:",
+          "question": "Work done by a constant force F over displacement d is:",
           "options": [
-            "Largest",
-            "Between static and kinetic",
-            "Smallest",
-            "Same as kinetic"
+            "W = F × d (vector product)",
+            "W = F · d",
+            "W = F/d",
+            "W = F + d"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "W = Fd cos θ."
         },
         {
-          "question": "Angle of friction θ and coefficient of friction μ satisfy:",
+          "question": "A force F = (3î + 4ĵ) N moves a body through d = 2î m. The work done is:",
           "options": [
-            "μ = sinθ",
-            "μ = cosθ",
-            "μ = tanθ",
-            "μ = secθ"
+            "14 J",
+            "10 J",
+            "8 J",
+            "6 J"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "F · d = 3 × 2 + 4 × 0."
         },
         {
-          "question": "Angle of repose α of a rough incline where μ is the coefficient of friction satisfies:",
+          "question": "A 10 N force acts at 60° to a displacement of 5 m. The work done is:",
           "options": [
-            "μ = tanα",
-            "μ = sinα",
-            "μ = cosα",
-            "μ = cotα"
+            "50 J",
+            "43 J",
+            "25 J",
+            "2.5 J"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "10 × 5 × cos 60°."
         },
         {
-          "question": "On a rough incline with angle θ greater than angle of repose, the block:",
+          "question": "A crate is pulled 10 m along a floor by a 50 N force at 37° above the horizontal (cos 37° = 0.8). The work done by the force is:",
           "options": [
-            "Stays at rest",
-            "Slides down",
-            "Moves up",
-            "Hovers"
+            "400 J",
+            "500 J",
+            "300 J",
+            "625 J"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "50 × 10 × 0.8."
         },
         {
-          "question": "A 2 kg block on a horizontal surface with μ_k=0.2 is given push with 6 N (g=10). Acceleration:",
+          "question": "Kinetic friction on a sliding block does work that is:",
           "options": [
-            "0.5 m/s²",
-            "1 m/s²",
-            "2 m/s²",
-            "3 m/s²"
+            "positive",
+            "negative",
+            "zero",
+            "infinite"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It acts opposite to the displacement."
         },
         {
-          "question": "Friction force when a 2 kg block is pushed with 3 N on a surface with μ_s=0.5 (g=10):",
+          "question": "As a ball rises after being thrown up, the work done on it by gravity is:",
           "options": [
-            "3 N",
-            "5 N",
-            "10 N",
-            "Zero"
+            "positive",
+            "zero",
+            "equal to its kinetic energy",
+            "negative"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Gravity acts opposite to its upward displacement."
         },
         {
-          "question": "If applied force on a stationary block is less than μ_s·N, friction is:",
+          "question": "A 2 kg stone falls 5 m (g = 10 m/s²). The work done on it by gravity is:",
           "options": [
-            "Maximum static",
-            "Kinetic",
-            "Equal to applied force",
-            "Zero"
+            "100 J",
+            "10 J",
+            "50 J",
+            "−100 J"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "W = mgh, positive because force and displacement are both downwards."
         },
         {
-          "question": "Friction depends on:",
+          "question": "The work done by the centripetal force on a body in uniform circular motion is:",
           "options": [
-            "Area of contact only",
-            "Nature of surfaces and normal force",
-            "Mass only",
-            "Gravity only"
+            "positive",
+            "negative",
+            "zero",
+            "mv²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The force is always perpendicular to the motion."
         },
         {
-          "question": "When skidding brakes are used, friction is primarily:",
+          "question": "The normal force on a box sliding along a level floor does:",
           "options": [
-            "Static",
-            "Kinetic",
-            "Rolling",
-            "Fluid"
+            "positive work",
+            "negative work",
+            "no work",
+            "work equal to its weight"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It is perpendicular to the displacement."
         },
         {
-          "question": "Advantages of friction include:",
+          "question": "The tension in a simple pendulum's string does work on the bob that is:",
           "options": [
-            "Walking, writing, braking",
-            "Wear and tear only",
-            "Heat generation only",
-            "Energy loss only"
+            "zero",
+            "positive",
+            "negative",
+            "equal to mgL"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The string is always perpendicular to the bob's motion."
         },
         {
-          "question": "To reduce friction, we can use:",
+          "question": "A 5 kg load is lifted 2 m at constant speed (g = 9.8 m/s²). The work done by the lifting force is:",
           "options": [
-            "Lubricants and ball bearings",
-            "Rough surfaces",
-            "Higher normal force",
-            "Adhesives"
+            "10 J",
+            "49 J",
+            "196 J",
+            "98 J"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "W = mgh = 5 × 9.8 × 2."
         },
         {
-          "question": "A body of mass 10 kg is pulled on a rough horizontal surface (μ=0.1) with force 30 N (g=10). Acceleration:",
+          "question": "A 2 kg block slides 5 m along a floor with μₖ = 0.2 (g = 10 m/s²). The work done by friction is:",
           "options": [
-            "0.5 m/s²",
-            "1 m/s²",
-            "2 m/s²",
-            "3 m/s²"
+            "20 J",
+            "−20 J",
+            "−10 J",
+            "−100 J"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "f = 0.2 × 20 = 4 N; W = −4 × 5."
         },
         {
-          "question": "Coefficient of rolling friction is typically:",
+          "question": "The work done by a variable force is equal to the:",
           "options": [
-            "0.5",
-            "Larger than 0.5",
-            "Much smaller than sliding friction (about 0.001–0.01)",
-            "1"
+            "slope of the force–displacement graph",
+            "force at the end multiplied by time",
+            "maximum force divided by displacement",
+            "area under the force–displacement graph"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "W = ∫F dx."
         },
         {
-          "question": "A block just slides on incline when tanθ equals:",
+          "question": "A force rises steadily from 0 to 10 N over a displacement of 4 m. The work done is:",
           "options": [
-            "μ_s",
-            "μ_k",
-            "sinθ",
-            "cosθ"
+            "40 J",
+            "20 J",
+            "10 J",
+            "2.5 J"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Area of triangle = ½ × 4 × 10."
         },
         {
-          "question": "A box slides down a 37° incline with μ_k=0.5 (g=10). Acceleration (sin37=0.6, cos37=0.8):",
+          "question": "One electronvolt (eV), used in atomic physics, is equal to:",
           "options": [
-            "1 m/s²",
-            "2 m/s²",
-            "4 m/s²",
-            "6 m/s²"
+            "1.6 × 10⁻¹⁹ J",
+            "1 J",
+            "9.1 × 10⁻³¹ J",
+            "1.6 × 10¹⁹ J"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is the energy gained by an electron through 1 V."
         },
         {
-          "question": "A car of mass 1000 kg moving at 10 m/s stops in 5 s on friction alone. Friction force:",
+          "question": "A porter walks along a level platform carrying a suitcase on his head. The work he does against gravity on the suitcase is:",
           "options": [
-            "500 N",
-            "1000 N",
-            "2000 N",
-            "5000 N"
+            "mgh",
+            "positive and large",
+            "zero",
+            "negative"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The suitcase's height does not change."
         },
         {
-          "question": "In the above, μ_k is (g=10):",
+          "question": "Work done can be:",
           "options": [
-            "0.1",
-            "0.2",
-            "0.5",
-            "1"
+            "positive, negative or zero",
+            "only ever positive",
+            "only ever negative",
+            "only ever zero"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It depends on the angle between force and displacement."
         },
         {
-          "question": "Limiting friction is:",
+          "question": "The scalar product is commutative, which means:",
           "options": [
-            "Kinetic friction",
-            "Max static friction",
-            "Rolling friction",
-            "Always zero"
+            "A · B = −B · A",
+            "A · B = A × B",
+            "A · B = 0 always",
+            "A · B = B · A"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The order does not matter."
         },
         {
-          "question": "For a wheel rolling without slipping, any friction at the point of contact is:",
+          "question": "The component of A along the direction of B is given by:",
           "options": [
-            "Static friction (the contact point is momentarily at rest)",
-            "Kinetic friction",
-            "Fluid friction",
-            "Always equal to μ_k·N"
+            "A · B × |B|",
+            "A · B ÷ |B|",
+            "|A| × |B|",
+            "A × B ÷ |A|"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A cos θ."
         },
         {
-          "question": "A 5 kg block is pushed horizontally on a rough surface with μ_s=0.3, μ_k=0.2 (g=10). A force of 12 N:",
+          "question": "A person holds a heavy bag stationary for a minute. The work done on the bag is:",
           "options": [
-            "Does not move the block (static friction of 12 N balances it)",
-            "Moves the block with 0.4 m/s² acceleration",
-            "Moves with 1 m/s²",
-            "Moves with 2 m/s²"
+            "large and positive",
+            "negative",
+            "zero",
+            "equal to the bag's weight"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "There is no displacement."
         }
       ]
     },
     {
       "week": 14,
-      "topic": "Laws of Motion – Circular Motion Dynamics, Banking of Roads",
+      "topic": "Work, Energy and Power – Kinetic Energy and the Work–Energy Theorem",
       "questions": [
         {
-          "question": "Centripetal force needed for circular motion is provided on a level road by:",
+          "question": "The kinetic energy of a body of mass m moving at speed v is:",
           "options": [
-            "Tension",
-            "Normal reaction",
-            "Friction",
-            "Gravity"
+            "mv²",
+            "mv",
+            "½mv²",
+            "½mv"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is a scalar and never negative."
         },
         {
-          "question": "Maximum speed on a level circular road with friction coefficient μ and radius r (g=10):",
+          "question": "A 4 kg body moving at 5 m/s has kinetic energy of:",
           "options": [
-            "√(rg/μ)",
-            "μrg",
-            "μ/rg",
-            "√(μrg)"
+            "50 J",
+            "20 J",
+            "100 J",
+            "10 J"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "½ × 4 × 25."
         },
         {
-          "question": "Banking of road helps by:",
+          "question": "A body of mass 2 kg has 100 J of kinetic energy. Its speed is:",
           "options": [
-            "Increasing friction",
-            "Reducing weight",
-            "Providing component of normal to act as centripetal force",
-            "Changing mass"
+            "50 m/s",
+            "10 m/s",
+            "100 m/s",
+            "5 m/s"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "v² = 2K/m = 100."
         },
         {
-          "question": "Angle of banking θ for speed v and radius r (no friction) satisfies:",
+          "question": "If a body's speed doubles, its kinetic energy:",
           "options": [
-            "tanθ = v²/rg",
-            "tanθ = v/rg",
-            "tanθ = rg/v²",
-            "tanθ = v²r/g"
+            "becomes twice as large",
+            "stays the same",
+            "becomes half as large",
+            "becomes four times as large"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "K ∝ v²."
         },
         {
-          "question": "For maximum safe speed on a banked road (no friction) with radius 50 m and banking angle 30° (g=10):",
+          "question": "Kinetic energy K and momentum p are related by:",
           "options": [
-            "√(50·10)",
-            "√(50·10·tan30°)",
-            "Same as level road",
-            "50·tan30°"
+            "K = p²/2m",
+            "K = p/2m",
+            "K = 2mp²",
+            "K = p²m/2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Substitute v = p/m into ½mv²."
         },
         {
-          "question": "On a rough banked road, maximum safe speed is:",
+          "question": "A 2 kg body has 16 J of kinetic energy. Its momentum is:",
           "options": [
-            "Larger than no friction case",
-            "Smaller than no friction case",
-            "Same as no friction",
-            "Independent of θ"
+            "32 kg m/s",
+            "4 kg m/s",
+            "8 kg m/s",
+            "16 kg m/s"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "p = √(2mK) = √64."
         },
         {
-          "question": "Conical pendulum: tension T provides:",
+          "question": "Two bodies have the same momentum. The one with the greater kinetic energy is the:",
           "options": [
-            "Only weight",
-            "Only centripetal",
-            "Horizontal centripetal and vertical weight components",
-            "Zero"
+            "heavier body",
+            "body moving more slowly",
+            "lighter body",
+            "neither; they are equal"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "K = p²/2m, so smaller m means larger K."
         },
         {
-          "question": "In vertical circle, minimum speed at top of loop (radius r, g=10) for string taut:",
+          "question": "If a body's kinetic energy increases by 44%, its momentum increases by:",
           "options": [
-            "√(2rg)",
-            "√(rg)",
-            "√(3rg)",
-            "√(5rg)"
+            "20%",
+            "44%",
+            "12%",
+            "88%"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "p ∝ √K and √1.44 = 1.2."
         },
         {
-          "question": "Minimum speed at bottom of loop for completing full vertical circle:",
+          "question": "The work–energy theorem states that the work done by the net force on a body equals its:",
           "options": [
-            "√(2rg)",
-            "√(3rg)",
-            "√(rg)",
-            "√(5rg)"
+            "change in potential energy",
+            "total mechanical energy",
+            "change in momentum",
+            "change in kinetic energy"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "W_net = K_f − K_i."
         },
         {
-          "question": "Difference in tension at top and bottom of a vertical loop equals:",
+          "question": "A 0.5 kg ball speeds up from 10 m/s to 20 m/s. The net work done on it is:",
           "options": [
-            "2mg",
-            "4mg",
-            "8mg",
-            "6mg"
+            "25 J",
+            "75 J",
+            "100 J",
+            "2.5 J"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "½ × 0.5 × (400 − 100)."
         },
         {
-          "question": "A car rounding a curve on a banked road needs:",
+          "question": "A 10 g bullet moving at 400 m/s has kinetic energy of:",
           "options": [
-            "Larger μ if banking is sufficient",
-            "No friction if banked for design speed",
-            "More fuel",
-            "Nothing"
+            "4 J",
+            "2,000 J",
+            "8 J",
+            "800 J"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "½ × 0.01 × 400²."
         },
         {
-          "question": "For a motorcyclist on a circular track, lean angle θ for speed v and radius r:",
+          "question": "That bullet (800 J) stops after penetrating 0.1 m into a wooden block. The average resistive force is:",
           "options": [
-            "tanθ = v/rg",
-            "tanθ = rg/v²",
-            "tanθ = v²/rg",
-            "tanθ = v·r·g"
+            "80 N",
+            "8,000 N",
+            "800 N",
+            "80,000 N"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "F = K ÷ d."
         },
         {
-          "question": "A 1000 kg car moves at 20 m/s round a curve of radius 100 m. Centripetal force:",
+          "question": "A 1,000 kg car at 20 m/s is stopped by a braking force of 5,000 N. Its stopping distance is:",
           "options": [
-            "4000 N",
-            "2000 N",
-            "1000 N",
-            "8000 N"
+            "40 m",
+            "4 m",
+            "80 m",
+            "400 m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "½ × 1,000 × 400 = 200,000 J; 200,000 ÷ 5,000."
         },
         {
-          "question": "In above case, coefficient of friction required (g=10):",
+          "question": "If the speed of that car doubles (same braking force), the stopping distance becomes:",
           "options": [
-            "0.4",
-            "0.2",
-            "0.1",
-            "0.8"
+            "twice as long",
+            "exactly the same",
+            "four times as long",
+            "half as long as before"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Stopping distance ∝ v² for a fixed force."
         },
         {
-          "question": "The outer rail of a curved railway track is:",
+          "question": "A body moves at constant speed in a straight line. The net work done on it is:",
           "options": [
-            "Lower",
-            "Removed",
-            "Same level",
-            "Higher"
+            "zero",
+            "positive",
+            "negative",
+            "equal to its kinetic energy"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Its kinetic energy does not change."
         },
         {
-          "question": "A stone tied to a string of length 1 m is whirled in a vertical circle. Minimum speed at top (g=10):",
+          "question": "A raindrop falls at its terminal velocity. Which statement is true?",
           "options": [
+            "Gravity does no work on it",
+            "Air resistance does positive work",
+            "Its kinetic energy increases",
+            "The total work done on it is zero"
+          ],
+          "answer": "D",
+          "explanation": "Gravity's positive work is cancelled by the negative work of drag."
+        },
+        {
+          "question": "Kinetic energy can never be:",
+          "options": [
+            "zero",
+            "negative",
+            "large",
+            "measured in joules"
+          ],
+          "answer": "B",
+          "explanation": "m and v² are both positive or zero."
+        },
+        {
+          "question": "A force does −30 J of work on a body with 50 J of kinetic energy. Its new kinetic energy is:",
+          "options": [
+            "80 J",
+            "30 J",
+            "20 J",
+            "−30 J"
+          ],
+          "answer": "C",
+          "explanation": "50 − 30."
+        },
+        {
+          "question": "When brakes stop a car, its kinetic energy is mainly converted into:",
+          "options": [
+            "potential energy",
+            "heat in the brakes",
+            "chemical energy",
+            "sound only"
+          ],
+          "answer": "B",
+          "explanation": "Friction converts kinetic energy into thermal energy."
+        },
+        {
+          "question": "A 3 kg body at rest is pushed by a net force of 6 N over 4 m. Its final kinetic energy is:",
+          "options": [
+            "24 J",
+            "12 J",
+            "72 J",
+            "8 J"
+          ],
+          "answer": "A",
+          "explanation": "W = 6 × 4 = ΔK."
+        },
+        {
+          "question": "That body (3 kg, 24 J) has a final speed of:",
+          "options": [
+            "8 m/s",
+            "16 m/s",
             "2 m/s",
-            "√10 m/s",
-            "5 m/s",
-            "10 m/s"
+            "4 m/s"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "v² = 2 × 24 ÷ 3 = 16."
         },
         {
-          "question": "Minimum speed at bottom in above case:",
+          "question": "Kinetic energy is a:",
           "options": [
-            "√10 m/s",
-            "√30 m/s",
-            "√50 m/s",
-            "10 m/s"
+            "vector quantity",
+            "dimensionless quantity",
+            "scalar quantity",
+            "type of momentum"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It has no direction."
         },
         {
-          "question": "Maximum speed on a level road of μ=0.5, r=20 m (g=10):",
+          "question": "A truck and a car have the same kinetic energy. The truck has more:",
           "options": [
-            "5 m/s",
-            "√50 m/s",
-            "20 m/s",
-            "10 m/s"
+            "momentum",
+            "speed",
+            "acceleration",
+            "kinetic energy"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "p = √(2mK), so larger m gives larger p."
         },
         {
-          "question": "A car moves on a banked track at design speed. Friction required is:",
+          "question": "For a body falling from rest under gravity alone, the work–energy theorem gives its speed after falling h as:",
           "options": [
-            "Maximum",
-            "Equal to weight",
-            "Zero",
-            "μ·N"
+            "2gh",
+            "√(2gh)",
+            "√(gh)",
+            "gh/2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "mgh = ½mv²."
         },
         {
-          "question": "Period of a conical pendulum of length L and half-angle θ:",
+          "question": "The SI unit of kinetic energy is the:",
           "options": [
-            "2π√(L cosθ/g)",
-            "2π√(L/g)",
-            "2π√(L sinθ/g)",
-            "2π√(g/L)"
+            "watt",
+            "newton",
+            "kilogram metre per second",
+            "joule"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "In uniform circular motion on a rough banked curve with angle θ and coefficient μ, max speed is:",
-          "options": [
-            "√(rg tanθ)",
-            "√[rg(tanθ+μ)/(1−μ tanθ)]",
-            "√(rg μ)",
-            "√(rg)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A cyclist goes round a curve of radius 10 m at 5 m/s. Lean angle (g=10):",
-          "options": [
-            "tan⁻¹(1)",
-            "tan⁻¹(1/2)",
-            "tan⁻¹(1/4)",
-            "45°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For circular motion, external centripetal force must be provided by:",
-          "options": [
-            "Normal force alone",
-            "Gravity only",
-            "Friction only",
-            "Component of some real force toward centre"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A car moving at 15 m/s on a flat curve of radius 45 m needs a minimum μ of (g=10):",
-          "options": [
-            "0.25",
-            "0.5",
-            "0.75",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If a car enters a curve too fast on a banked road (v > v_design) without friction, it will tend to:",
-          "options": [
-            "Slide outward",
-            "Slide inward",
-            "Stop",
-            "Stay fine"
-          ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 J = 1 kg m² s⁻²."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Work, Energy and Power – Work Done, Kinetic Energy, Work-Energy Theorem",
+      "topic": "Work, Energy and Power – Potential Energy, Springs and Conservation of Energy",
       "questions": [
         {
-          "question": "Work done by a force is defined as:",
+          "question": "A force is conservative if the work it does:",
           "options": [
-            "Force × distance",
-            "Force × displacement in direction of force",
-            "Force × time",
-            "Force / displacement"
+            "depends only on the start and end points",
+            "depends on the path taken between them",
+            "is always positive for any path",
+            "is always zero on every open path"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Gravity and spring forces are conservative."
         },
         {
-          "question": "The SI unit of work is:",
+          "question": "The work done by a conservative force around a closed path is:",
           "options": [
-            "Newton",
-            "Watt",
-            "Joule",
-            "Pascal"
+            "always positive",
+            "always negative",
+            "infinite",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The body returns to the same potential energy."
         },
         {
-          "question": "1 joule equals:",
+          "question": "Which of these is a non-conservative force?",
           "options": [
-            "1 kg·m/s",
-            "1 N·m",
-            "1 N/m",
-            "1 kg·m²/s"
+            "Gravity",
+            "Kinetic friction",
+            "Spring force",
+            "Electrostatic force"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The work done by friction depends on the path length."
         },
         {
-          "question": "Work done by a force of 10 N moving a body through 5 m along the force is:",
+          "question": "For a conservative force in one dimension, F is related to potential energy V by:",
           "options": [
-            "50 J",
-            "25 J",
+            "F = dV/dx",
+            "F = V·x",
+            "F = −V/x",
+            "F = −dV/dx"
+          ],
+          "answer": "D",
+          "explanation": "The force points towards lower potential energy."
+        },
+        {
+          "question": "The zero of gravitational potential energy:",
+          "options": [
+            "must be at the centre of the Earth",
+            "can be chosen anywhere convenient",
+            "must be at sea level",
+            "must be at infinity in every problem"
+          ],
+          "answer": "B",
+          "explanation": "Only changes in potential energy matter."
+        },
+        {
+          "question": "A spring obeys F = −kx. The constant k is called the:",
+          "options": [
+            "spring constant",
+            "coefficient of friction",
+            "Young's modulus",
+            "gravitational constant"
+          ],
+          "answer": "A",
+          "explanation": "Its SI unit is N/m."
+        },
+        {
+          "question": "The potential energy stored in a spring stretched by x is:",
+          "options": [
+            "kx",
+            "kx²",
+            "½kx²",
+            "½kx"
+          ],
+          "answer": "C",
+          "explanation": "It is the area under the force–extension graph."
+        },
+        {
+          "question": "A spring with k = 200 N/m is stretched by 0.1 m. The energy stored is:",
+          "options": [
+            "1 J",
+            "10 J",
+            "20 J",
+            "2 J"
+          ],
+          "answer": "A",
+          "explanation": "½ × 200 × 0.01."
+        },
+        {
+          "question": "A spring with k = 100 N/m is stretched from 0.1 m to 0.2 m. The work done is:",
+          "options": [
+            "0.5 J",
             "2 J",
-            "100 J"
+            "1 J",
+            "1.5 J"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "½ × 100 × (0.04 − 0.01)."
         },
         {
-          "question": "Work done by a non-zero force on a moving body is zero when the force and displacement are:",
+          "question": "The potential energy of a spring compressed by x is:",
           "options": [
-            "In the same direction",
-            "In opposite directions",
-            "At 45° to each other",
-            "Perpendicular to each other"
+            "negative, equal to −½kx²",
+            "positive, equal to ½kx²",
+            "zero",
+            "equal to kx"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x² is positive whether x is positive or negative."
         },
         {
-          "question": "The work-energy theorem states:",
+          "question": "The total mechanical energy of a system stays constant when:",
           "options": [
-            "W = F·t",
-            "W = ΔPE",
-            "W = KE + PE",
-            "W = ΔKE"
+            "friction is large",
+            "the body is at rest",
+            "only conservative forces do work",
+            "a non-conservative force acts"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Kinetic energy + potential energy stays constant."
         },
         {
-          "question": "Kinetic energy of a body of mass m moving with velocity v is:",
+          "question": "A pendulum bob is released from 0.2 m above its lowest point (g = 10 m/s²). Its speed at the bottom is:",
           "options": [
-            "mv",
-            "mv²",
-            "½mv²",
-            "2mv²"
+            "4 m/s",
+            "2 m/s",
+            "1.4 m/s",
+            "0.2 m/s"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "v = √(2gh) = √4."
         },
         {
-          "question": "If momentum is doubled, kinetic energy becomes:",
+          "question": "A roller-coaster car starts from rest 20 m above the lowest point (g = 10 m/s², no friction). Its speed at the bottom is:",
           "options": [
-            "Doubled",
-            "Four times",
-            "Halved",
-            "Same"
+            "20 m/s",
+            "200 m/s",
+            "14 m/s",
+            "40 m/s"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "v = √(2 × 10 × 20)."
         },
         {
-          "question": "Work done by gravity on a body falling freely through height h is:",
+          "question": "A block slides from rest down a frictionless slope of height 5 m (g = 10 m/s²). Its speed at the bottom:",
           "options": [
-            "mgh (positive)",
-            "mgh (negative)",
-            "Zero",
-            "½mgh"
+            "depends on the angle of the slope",
+            "is 5 m/s on a steep slope only",
+            "is 50 m/s on any slope at all",
+            "is 10 m/s whatever the slope angle"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Only the height fallen matters."
         },
         {
-          "question": "The work done by friction on a body:",
+          "question": "A 1 kg block moving at 2 m/s hits a spring with k = 100 N/m. The spring's maximum compression is:",
           "options": [
-            "Is always negative",
-            "Can be negative, positive or zero depending on the situation",
-            "Is always positive",
-            "Is always zero"
+            "0.02 m",
+            "2 m",
+            "0.2 m",
+            "0.4 m"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "½kx² = ½mv² gives x = v√(m/k) = 2 × 0.1."
         },
         {
-          "question": "Dimensions of work are:",
+          "question": "A ball is dropped from 5 m (g = 10 m/s²). Just before landing, its speed is:",
           "options": [
-            "[MLT⁻¹]",
-            "[MLT⁻²]",
-            "[ML²T⁻²]",
-            "[ML²T⁻¹]"
+            "10 m/s",
+            "5 m/s",
+            "50 m/s",
+            "100 m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "v² = 2gh = 100."
         },
         {
-          "question": "1 erg equals:",
+          "question": "When friction acts, mechanical energy:",
           "options": [
-            "10³ J",
-            "10⁷ J",
-            "10⁻³ J",
-            "10⁻⁷ J"
+            "is created",
+            "is converted partly into heat",
+            "stays exactly constant",
+            "becomes potential energy only"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Total energy is still conserved."
         },
         {
-          "question": "A body of mass 2 kg moves with velocity 4 m/s. Its KE is:",
+          "question": "According to Einstein, the energy equivalent of 1 kg of mass is about:",
           "options": [
-            "16 J",
-            "8 J",
-            "32 J",
-            "4 J"
+            "3 × 10⁸ J",
+            "9 × 10⁸ J",
+            "1 J",
+            "9 × 10¹⁶ J"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "E = mc² = 1 × (3 × 10⁸)²."
         },
         {
-          "question": "If KE of a body is quadrupled, its momentum becomes:",
+          "question": "The law of conservation of energy states that energy:",
           "options": [
-            "Unchanged",
-            "Quadrupled",
-            "Halved",
-            "Doubled"
+            "is always lost as heat in every process",
+            "can be created by machines",
+            "cannot be created or destroyed, only transformed",
+            "is conserved only in collisions"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The total energy of an isolated system stays constant."
         },
         {
-          "question": "Work done in lifting a 5 kg mass by 2 m (g=10 m/s²) is:",
+          "question": "At the lowest point of a swinging pendulum, its:",
+          "options": [
+            "kinetic energy is greatest",
+            "potential energy is greatest",
+            "speed is zero",
+            "energy is zero"
+          ],
+          "answer": "A",
+          "explanation": "It has fallen through its greatest height."
+        },
+        {
+          "question": "Which form of energy is stored in a stretched catapult?",
+          "options": [
+            "Kinetic energy of motion",
+            "Elastic potential energy",
+            "Nuclear energy in its atoms",
+            "Thermal energy as heat"
+          ],
+          "answer": "B",
+          "explanation": "It is released as the catapult returns to shape."
+        },
+        {
+          "question": "The area under a spring's force–extension graph gives the:",
+          "options": [
+            "spring constant of the spring",
+            "extension of the spring",
+            "speed of the spring when released",
+            "work done in stretching it"
+          ],
+          "answer": "D",
+          "explanation": "The area of the triangle is ½kx²."
+        },
+        {
+          "question": "A 2 kg ball is raised 3 m (g = 10 m/s²). Its gravitational potential energy increases by:",
+          "options": [
+            "60 J",
+            "6 J",
+            "30 J",
+            "600 J"
+          ],
+          "answer": "A",
+          "explanation": "mgh = 2 × 10 × 3."
+        },
+        {
+          "question": "A ball rolls down a slope and its potential energy falls by 50 J. If 10 J is lost to friction, its kinetic energy rises by:",
           "options": [
             "50 J",
-            "100 J",
-            "25 J",
+            "60 J",
+            "40 J",
             "10 J"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "50 − 10 = 40 J."
         },
         {
-          "question": "Work is a:",
+          "question": "When a spring is cut into two equal halves, the spring constant of each half is:",
           "options": [
-            "Scalar quantity",
-            "Vector quantity",
-            "Tensor",
-            "Pseudo-vector"
+            "half the original",
+            "the same as the original",
+            "twice the original",
+            "four times the original"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "Work done by centripetal force in circular motion is:",
-          "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Maximum"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "W = F·d·cosθ. Work is maximum when θ equals:",
-          "options": [
-            "180°",
-            "90°",
-            "0°",
-            "45°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If a force of 20 N acts at 60° to displacement of 10 m, work done is:",
-          "options": [
-            "50 J",
-            "200 J",
-            "173 J",
-            "100 J"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The area under a force-displacement graph represents:",
-          "options": [
-            "Work",
-            "Power",
-            "Impulse",
-            "Momentum"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A variable force F = 2x N acts on a body. Work done from x=0 to x=3 m is:",
-          "options": [
-            "6 J",
-            "9 J",
-            "18 J",
-            "3 J"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Relation between KE and momentum p is:",
-          "options": [
-            "KE = 2pm",
-            "KE = p/2m",
-            "KE = p²/2m",
-            "KE = p²m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A body at rest has KE:",
-          "options": [
-            "mgh",
-            "Infinite",
-            "Maximum",
-            "Zero"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If velocity is doubled, KE becomes:",
-          "options": [
-            "Doubled",
-            "Four times",
-            "Halved",
-            "Same"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Two bodies of equal mass have KE in ratio 1:4. Ratio of velocities is:",
-          "options": [
-            "1:2",
-            "1:4",
-            "2:1",
-            "1:16"
-          ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A shorter spring is stiffer."
         }
       ]
     },
     {
       "week": 16,
-      "topic": "Work, Energy and Power – Potential Energy, Conservation of Energy",
+      "topic": "Work, Energy and Power – Power and Collisions",
       "questions": [
         {
-          "question": "Potential energy is energy due to:",
+          "question": "Power is defined as the:",
           "options": [
-            "Motion",
-            "Mass",
-            "Temperature",
-            "Position or configuration"
+            "rate of doing work",
+            "total work done",
+            "work done per unit distance",
+            "force per unit time"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "P = dW/dt."
         },
         {
-          "question": "Gravitational PE near Earth's surface is:",
+          "question": "Instantaneous power can be written as:",
           "options": [
-            "mgh",
-            "½mv²",
-            "mgR",
-            "½kx²"
+            "P = F · d",
+            "P = m · v",
+            "P = F/v",
+            "P = F · v"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Force times velocity."
         },
         {
-          "question": "Spring PE for extension x is:",
+          "question": "A car engine provides a forward force of 2,000 N at a steady 25 m/s. Its power output is:",
           "options": [
-            "kx",
-            "½kx²",
-            "½kx",
-            "kx²"
+            "80 kW",
+            "50 kW",
+            "5 kW",
+            "500 kW"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "P = 2,000 × 25 = 50,000 W."
         },
         {
-          "question": "Law of conservation of energy states:",
+          "question": "A 1,000 kg lift rises at a steady 2 m/s (g = 10 m/s²). The minimum power needed is:",
           "options": [
-            "PE is always conserved",
-            "KE is always conserved",
-            "Energy cannot be created or destroyed",
-            "Mass and energy are interchangeable only"
+            "2 kW",
+            "10 kW",
+            "20 kW",
+            "200 kW"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "P = mgv = 10,000 × 2."
         },
         {
-          "question": "A ball dropped from height h has maximum KE:",
+          "question": "A pump lifts 100 kg of water through 10 m every minute (g = 10 m/s²). Its useful power is about:",
           "options": [
-            "At top",
-            "At midpoint",
-            "Same everywhere",
-            "Just before striking ground"
+            "10 kW",
+            "167 W",
+            "1,000 W",
+            "60 W"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "10,000 J ÷ 60 s."
         },
         {
-          "question": "Work done by a conservative force in a closed path is:",
+          "question": "One horsepower (hp) is about:",
           "options": [
-            "Positive",
-            "Zero",
-            "Negative",
-            "Infinite"
+            "746 W",
+            "100 W",
+            "1,000 W",
+            "550 W"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Engines are still sometimes rated in horsepower."
         },
         {
-          "question": "Example of non-conservative force:",
+          "question": "In every collision between two bodies with no external force, the quantity always conserved is:",
           "options": [
-            "Friction",
-            "Spring force",
-            "Gravity",
-            "Electrostatic force"
+            "total kinetic energy",
+            "each body's speed",
+            "each body's momentum",
+            "total momentum"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Kinetic energy is conserved only in elastic collisions."
         },
         {
-          "question": "For a conservative force F, relation with PE U is:",
+          "question": "In an elastic collision:",
           "options": [
-            "F = U/x",
-            "F = dU/dx",
-            "F = U·x",
-            "F = -dU/dx"
+            "only kinetic energy is conserved, not momentum",
+            "only momentum is conserved, not kinetic energy",
+            "both momentum and kinetic energy are conserved",
+            "neither momentum nor kinetic energy is conserved"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Collisions between gas molecules are nearly elastic."
         },
         {
-          "question": "A spring of constant 200 N/m is stretched 10 cm. PE stored is:",
+          "question": "In a perfectly inelastic collision, the bodies:",
           "options": [
-            "0.5 J",
-            "2 J",
-            "1 J",
-            "10 J"
+            "stick together after colliding",
+            "bounce apart with no energy loss",
+            "stop completely in every case",
+            "swap their velocities"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The maximum possible kinetic energy is lost."
         },
         {
-          "question": "Total mechanical energy of a freely falling body is:",
+          "question": "A 2 kg ball at 4 m/s sticks to a stationary 2 kg ball. Their common velocity is:",
           "options": [
-            "Constant",
-            "Decreasing",
-            "Increasing",
-            "Zero"
+            "4 m/s",
+            "2 m/s",
+            "1 m/s",
+            "8 m/s"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2 × 4 = 4 × v."
         },
         {
-          "question": "Escape from a system's conservative force corresponds to energy:",
+          "question": "In that collision (2 kg at 4 m/s sticks to 2 kg at rest), the kinetic energy lost is:",
           "options": [
-            "Positive total",
-            "Negative total",
-            "Zero total",
-            "Any"
+            "16 J",
+            "4 J",
+            "0 J",
+            "8 J"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "16 J before, 8 J after."
         },
         {
-          "question": "The PE at natural length of spring is:",
+          "question": "In a head-on elastic collision between equal masses, with one initially at rest, the bodies:",
           "options": [
-            "½kx²",
-            "Zero",
-            "Maximum",
-            "Negative"
+            "stick together",
+            "both stop",
+            "exchange velocities",
+            "move off together at half speed"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The moving body stops and the other moves off with its velocity."
         },
         {
-          "question": "Einstein's mass-energy equivalence is:",
+          "question": "A very heavy ball collides elastically head-on with a light ball at rest. The light ball moves off at about:",
           "options": [
-            "E = ½mc²",
-            "E = mc",
-            "E = mv²",
-            "E = mc²"
+            "twice the heavy ball's speed",
+            "the same speed as the heavy ball",
+            "half the heavy ball's speed",
+            "zero speed"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This follows from the elastic collision equations."
         },
         {
-          "question": "If 1 kg mass is fully converted to energy, energy released is about:",
+          "question": "A light ball hits a massive wall head-on in an elastic collision. It rebounds:",
           "options": [
-            "9 × 10⁸ J",
-            "3 × 10⁸ J",
-            "9 × 10¹⁶ J",
-            "3 × 10¹⁶ J"
+            "with twice the speed",
+            "with the same speed",
+            "with zero speed",
+            "with half the speed"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The wall barely moves."
         },
         {
-          "question": "A simple pendulum has maximum KE at:",
+          "question": "In a collision in two dimensions, momentum is conserved:",
           "options": [
-            "Extreme position",
-            "Mean position",
-            "Midway",
-            "Nowhere"
+            "only along the original direction",
+            "only in the vertical direction",
+            "only if the collision is elastic",
+            "separately along each direction"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Momentum is a vector."
         },
         {
-          "question": "A simple pendulum has maximum PE at:",
+          "question": "A 10 g bullet at 200 m/s embeds itself in a 1.99 kg block at rest. The block and bullet move off at:",
           "options": [
-            "Extreme position",
-            "Mean position",
-            "Midway",
-            "Bottom"
+            "1 m/s",
+            "2 m/s",
+            "0.5 m/s",
+            "200 m/s"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "0.01 × 200 = 2.00 × v."
         },
         {
-          "question": "Energy stored in a stretched wire is:",
+          "question": "That block (moving at 1 m/s on a string, as a ballistic pendulum) rises to a height of (g = 10 m/s²):",
           "options": [
-            "Young's modulus × volume",
-            "stress × strain",
-            "½ × stress × volume",
-            "½ × stress × strain × volume"
+            "0.5 m",
+            "0.1 m",
+            "0.05 m",
+            "1 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "h = v²/(2g) = 1 ÷ 20."
         },
         {
-          "question": "Unit of spring constant k:",
+          "question": "In an inelastic collision, the 'lost' kinetic energy is converted mainly into:",
           "options": [
-            "N/m",
-            "N·m",
-            "N·s",
-            "N/m²"
+            "extra momentum",
+            "nuclear energy",
+            "heat, sound and deformation",
+            "potential energy of position"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Total energy is still conserved."
         },
         {
-          "question": "Two springs k₁ and k₂ in series have equivalent:",
+          "question": "Two machines do the same work. Machine A takes 10 s and machine B takes 20 s. Machine A has:",
           "options": [
-            "k₁+k₂",
-            "k₁-k₂",
-            "k₁k₂/(k₁+k₂)",
-            "(k₁+k₂)/2"
+            "twice the power of B",
+            "half the power of B",
+            "the same power as B",
+            "four times the power of B"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "P = W/t."
         },
         {
-          "question": "Two springs k₁ and k₂ in parallel have equivalent:",
+          "question": "Average power over a time interval is:",
           "options": [
-            "(k₁+k₂)/2",
-            "k₁k₂/(k₁+k₂)",
-            "k₁-k₂",
-            "k₁+k₂"
+            "force × displacement",
+            "the largest power reached",
+            "energy × time",
+            "total work ÷ total time"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Instantaneous power may vary during the interval."
         },
         {
-          "question": "PE of a body at height h above Earth's surface (h<<R):",
+          "question": "A 60 kg student climbs 5 m of stairs in 6 s (g = 10 m/s²). Her average power is:",
           "options": [
-            "-GMm/R",
-            "mgh",
-            "mgR",
-            "GMm/(R+h)"
+            "300 W",
+            "500 W",
+            "50 W",
+            "1,800 W"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "3,000 J ÷ 6 s."
         },
         {
-          "question": "A body of mass 1 kg is at height 10 m. Its PE (g=10):",
+          "question": "The kilowatt-hour is a unit of:",
           "options": [
-            "1000 J",
-            "50 J",
-            "10 J",
-            "100 J"
+            "power",
+            "force",
+            "momentum",
+            "energy"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1 kWh = 3.6 × 10⁶ J."
         },
         {
-          "question": "Which has more PE: 2 kg at 5 m or 1 kg at 10 m?",
+          "question": "A perfectly elastic collision is an idealisation because:",
           "options": [
-            "1 kg at 10 m",
-            "2 kg at 5 m",
-            "Equal",
-            "Cannot say"
+            "momentum is never conserved in reality",
+            "real collisions always lose some kinetic energy",
+            "bodies always stick together in reality",
+            "kinetic energy always increases"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Some energy is usually lost as heat or sound."
         },
         {
-          "question": "The potential well represents:",
+          "question": "A car moving at 10 m/s needs 20 kW to overcome resistive forces. The total resistive force is:",
           "options": [
-            "Unstable equilibrium",
-            "Region of stable equilibrium",
-            "No equilibrium",
-            "Infinite PE"
+            "2,000 N",
+            "200 N",
+            "20,000 N",
+            "500 N"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "F = P ÷ v."
         },
         {
-          "question": "Energy conservation is obeyed in:",
+          "question": "In a collision, the total kinetic energy after the collision can be greater than before only if:",
           "options": [
-            "All physical processes",
-            "Only mechanical",
-            "Only thermal",
-            "Only electrical"
+            "the collision is perfectly inelastic",
+            "the bodies stick together on impact",
+            "energy is released, for example by an explosion",
+            "momentum is not conserved in the collision"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Stored energy is converted to kinetic energy."
         }
       ]
     },
