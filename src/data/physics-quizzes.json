@@ -17988,1025 +17988,1125 @@
     },
     {
       "week": 13,
-      "topic": "Moving Charges and Magnetism - Force on Current-Carrying Conductor",
+      "topic": "Magnetism and Matter – The Bar Magnet, Field Lines and Gauss's Law for Magnetism",
       "questions": [
         {
-          "question": "The magnetic force on a charge q moving with velocity v in a magnetic field B is:",
+          "question": "Magnetic field lines of a bar magnet:",
           "options": [
-            "q(v × B)",
-            "q(v · B)",
-            "qvB²",
-            "qB/v"
+            "begin and end on the poles",
+            "form closed loops",
+            "never leave the magnet",
+            "are straight radial lines"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Unlike electric field lines, they have no start or end."
         },
         {
-          "question": "The magnetic force on a charge moving parallel to the magnetic field is:",
+          "question": "Outside a bar magnet, the field lines run from:",
           "options": [
-            "qvB",
-            "Zero",
-            "Maximum",
-            "Infinite"
+            "north pole to south pole",
+            "south pole to north pole",
+            "east side to west side",
+            "the centre outwards"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They complete the loop inside the magnet."
         },
         {
-          "question": "The work done by a magnetic force on a moving charged particle is:",
+          "question": "Inside a bar magnet, the field lines run from:",
           "options": [
-            "Zero",
-            "qvB",
-            "Always positive",
-            "Always negative"
+            "north pole to south pole",
+            "the ends to the centre",
+            "nowhere; B is zero",
+            "south pole to north pole"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This completes each closed loop."
         },
         {
-          "question": "A charged particle moving perpendicular to a uniform magnetic field follows a:",
+          "question": "The tangent to a magnetic field line at a point gives:",
           "options": [
-            "Circular path",
-            "Straight line",
-            "Parabolic path",
-            "Helical path"
+            "the strength of B there",
+            "the direction of current",
+            "the direction of B there",
+            "the speed of charges"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The density of field lines shows the strength."
         },
         {
-          "question": "The radius of the circular path of a charge q (mass m, speed v) in a field B is:",
+          "question": "The number of field lines crossing unit area at right angles shows:",
           "options": [
-            "qB/mv",
-            "mv/qB",
-            "mvqB",
-            "m/qvB"
+            "the field strength",
+            "the field direction",
+            "the pole strength",
+            "the magnet's mass"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Lines are crowded where B is strong."
         },
         {
-          "question": "A charge enters a uniform magnetic field with its velocity at an angle (other than 0° or 90°) to B. Its path is a:",
+          "question": "Around a bar magnet, the field lines are most crowded:",
           "options": [
-            "Circle",
-            "Straight line",
-            "Parabola",
-            "Helix"
+            "midway along its sides",
+            "near its poles",
+            "far away from it",
+            "at equal distances everywhere"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The field is strongest near the poles."
         },
         {
-          "question": "The cyclotron frequency of a charged particle in a magnetic field is:",
+          "question": "Iron filings sprinkled around a bar magnet show:",
           "options": [
-            "2πm/qB",
-            "qB/2πm",
-            "qBm",
-            "mv/qB"
+            "the strength of gravity",
+            "the electric field lines",
+            "the direction of current",
+            "the pattern of field lines"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Each filing acts like a tiny compass needle."
         },
         {
-          "question": "The cyclotron frequency of a particle does NOT depend on its:",
+          "question": "If a bar magnet is cut in half, we get:",
           "options": [
-            "Charge",
-            "Mass",
-            "Speed",
-            "The magnetic field"
+            "a separate N and S pole",
+            "two unmagnetised pieces",
+            "two smaller magnets",
+            "one magnet and one pole"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Each piece has its own north and south poles."
         },
         {
-          "question": "The Lorentz force on a charge q in electric field E and magnetic field B is:",
+          "question": "Isolated magnetic poles (monopoles):",
           "options": [
-            "qE only",
-            "q(v × E)",
-            "qB only",
-            "q(E + v × B)"
+            "have never been found",
+            "are found in all magnets",
+            "exist in iron filings",
+            "make up the Earth's core"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Magnetic poles always occur in N–S pairs."
         },
         {
-          "question": "The force on a straight conductor of length L carrying current I in a uniform field B is:",
+          "question": "Two bar magnets placed side by side with like poles together:",
           "options": [
-            "I(L × B)",
-            "IL/B",
-            "ILB²",
-            "I/(LB)"
+            "attract",
+            "repel",
+            "do not interact",
+            "become demagnetised"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Like poles repel; unlike poles attract."
         },
         {
-          "question": "A 0.5 m wire carrying 2 A is perpendicular to a field of 0.4 T. The force on it is:",
+          "question": "A bar magnet produces a field very similar to that of:",
           "options": [
-            "0.8 N",
-            "0.2 N",
-            "0.4 N",
-            "1.6 N"
+            "a single point charge",
+            "a straight current wire",
+            "a charged metal sphere",
+            "a current-carrying solenoid"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Both act as magnetic dipoles."
         },
         {
-          "question": "The direction of force on a current-carrying conductor in a magnetic field is given by:",
+          "question": "A solenoid carrying current behaves like a bar magnet whose magnetic moment is:",
           "options": [
-            "Right-hand thumb rule",
-            "Lenz's law",
-            "Snell's law",
-            "Fleming's left-hand rule"
+            "NIA along its axis",
+            "NI/A along its axis",
+            "NIA across its axis",
+            "zero along its axis"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "N is the number of turns and A the cross-sectional area."
         },
         {
-          "question": "Two long parallel wires carry currents in the same direction. They:",
+          "question": "The magnetic moment of a bar magnet points:",
           "options": [
-            "Repel each other",
-            "Attract each other",
-            "Exert no force on each other",
-            "Rotate about each other"
+            "from its N pole to its S pole",
+            "perpendicular to its axis",
+            "from its S pole to its N pole",
+            "towards the Earth's north"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Like an electric dipole, which points from −q to +q."
         },
         {
-          "question": "The force per unit length between two long parallel wires (currents I₁, I₂, separation d) is:",
+          "question": "The SI unit of magnetic moment can also be written as:",
           "options": [
-            "μ₀I₁I₂/2πd",
-            "μ₀I₁I₂/d²",
-            "μ₀I₁I₂/4πd",
-            "μ₀(I₁ + I₂)/2πd"
+            "T J⁻¹",
+            "J T",
+            "J T⁻¹",
+            "N T⁻¹"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is equivalent to A m²."
         },
         {
-          "question": "In the classical definition of the ampere, two parallel wires 1 m apart carrying 1 A each exert a force per metre of:",
+          "question": "Far along the axis of a bar magnet, its field varies with distance r as:",
           "options": [
-            "2 × 10⁻⁷ N",
-            "1 N",
-            "4π × 10⁻⁷ N",
-            "9 × 10⁹ N"
+            "1/r³",
+            "1/r²",
+            "1/r",
+            "1/r⁴"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is typical of a dipole field."
         },
         {
-          "question": "The torque on a coil (N turns, area A, current I) in field B, with θ the angle between the coil's normal and B, is:",
+          "question": "A bar magnet in a uniform magnetic field experiences:",
           "options": [
-            "NIAB cos θ",
-            "NIA/B",
-            "NIAB sin θ",
-            "NIB/A"
+            "a net force but no torque",
+            "neither force nor torque",
+            "both a force and a torque",
+            "a torque but no net force"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The forces on its two poles are equal and opposite."
         },
         {
-          "question": "The torque on a current-carrying coil in a uniform magnetic field is maximum when the plane of the coil is:",
+          "question": "A bar magnet of moment 0.32 J T⁻¹ makes 30° with a uniform 0.15 T field. The torque on it is:",
           "options": [
-            "Perpendicular to B",
-            "At 45° to B",
-            "Parallel to B",
-            "Any orientation; the torque is constant"
+            "0.048 N m",
+            "0.024 N m",
+            "0.042 N m",
+            "0.24 N m"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "A moving-coil galvanometer works on the principle of:",
-          "options": [
-            "Torque on a current loop in a magnetic field",
-            "The heating effect of current",
-            "Electromagnetic induction",
-            "The chemical effect of current"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The radial magnetic field in a moving-coil galvanometer makes the:",
-          "options": [
-            "Torque zero",
-            "Friction maximum",
-            "Deflection proportional to the current",
-            "Coil stay fixed"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A galvanometer is converted into an ammeter by connecting a:",
-          "options": [
-            "High resistance in series",
-            "Low resistance in series",
-            "High resistance in parallel",
-            "Low resistance in parallel (shunt)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A galvanometer is converted into a voltmeter by connecting a:",
-          "options": [
-            "Low resistance in parallel",
-            "High resistance in series",
-            "High resistance in parallel",
-            "Low resistance in series"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A galvanometer of resistance 100 Ω gives full-scale deflection at 1 mA. The shunt needed to read up to 1 A is about:",
-          "options": [
-            "100 Ω",
-            "10 Ω",
-            "1 Ω",
-            "0.1 Ω"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A galvanometer of resistance 100 Ω gives full-scale deflection at 1 mA. The series resistance needed to read up to 10 V is:",
-          "options": [
-            "10000 Ω",
-            "9900 Ω",
-            "100 Ω",
-            "9.9 Ω"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A proton (charge 1.6 × 10⁻¹⁹ C) moves at 10⁶ m/s perpendicular to a 1 T field. The force on it is:",
-          "options": [
-            "1.6 × 10⁻¹⁹ N",
-            "1.6 × 10⁻²⁵ N",
-            "1.6 × 10⁻⁷ N",
-            "1.6 × 10⁻¹³ N"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The current sensitivity of a galvanometer is:",
-          "options": [
-            "Current per unit deflection",
-            "Resistance per unit current",
-            "Deflection per unit current (NAB/k)",
-            "Voltage per unit deflection"
-          ],
-          "answer": "C"
-        }
-      ]
-    },
-    {
-      "week": 14,
-      "topic": "Magnetism and Matter - Bar Magnet, Magnetic Field Lines",
-      "questions": [
-        {
-          "question": "Outside a bar magnet, magnetic field lines go from:",
-          "options": [
-            "South pole to north pole",
-            "The centre outwards",
-            "North pole to south pole",
-            "Nowhere; there are no lines outside"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Inside a bar magnet, magnetic field lines go from:",
-          "options": [
-            "North pole to south pole",
-            "The centre outwards",
-            "Nowhere; there are no lines inside",
-            "South pole to north pole"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The magnetic dipole moment of a bar magnet points:",
-          "options": [
-            "From its south pole to its north pole",
-            "From its north pole to its south pole",
-            "Perpendicular to its axis",
-            "In no particular direction"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The SI unit of magnetic dipole moment is:",
-          "options": [
-            "A m",
-            "T m",
-            "Wb",
-            "A m²"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The field on the axial line of a short bar magnet (moment m) at distance r is:",
-          "options": [
-            "μ₀m/4πr³",
-            "μ₀(2m)/4πr³",
-            "μ₀m/4πr²",
-            "μ₀(2m)/4πr²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The field on the equatorial line of a short bar magnet (moment m) at distance r is:",
-          "options": [
-            "μ₀(2m)/4πr³",
-            "μ₀m/4πr³",
-            "μ₀m/4πr²",
-            "Zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For a short bar magnet, the ratio of axial field to equatorial field at the same distance is:",
-          "options": [
-            "2 : 1",
-            "1 : 2",
-            "1 : 1",
-            "4 : 1"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The torque on a magnetic dipole m in a uniform field B is:",
-          "options": [
-            "m · B",
-            "m × B",
-            "mB²",
-            "m/B"
-          ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "τ = mB sin θ = 0.32 × 0.15 × 0.5."
         },
         {
           "question": "The potential energy of a magnetic dipole m in a uniform field B is:",
           "options": [
             "m × B",
-            "mB²/2",
-            "+mB in every orientation",
+            "−mB sin θ",
+            "m · B²",
             "−m · B"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "U = −mB cos θ."
         },
         {
-          "question": "A magnetic dipole is in stable equilibrium when its moment is:",
+          "question": "A compass needle is in stable equilibrium when its magnetic moment is:",
           "options": [
-            "Parallel to B",
-            "Antiparallel to B",
-            "Perpendicular to B",
-            "At 45° to B"
+            "antiparallel to B",
+            "parallel to B",
+            "perpendicular to B",
+            "at 45° to B"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its potential energy is then lowest."
         },
         {
-          "question": "The work done in rotating a magnetic dipole from θ = 0° to θ = 180° in a field B is:",
+          "question": "A magnet of moment 2 A m² points opposite to a 0.1 T field. Its potential energy is:",
           "options": [
-            "mB",
-            "Zero",
-            "2mB",
-            "4mB"
+            "+0.2 J",
+            "−0.2 J",
+            "zero",
+            "+0.02 J"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "U = −mB cos 180° = +mB."
         },
         {
-          "question": "The net force on a magnetic dipole in a uniform magnetic field is:",
+          "question": "The work needed to turn that magnet from parallel to antiparallel to the field is:",
           "options": [
-            "mB",
-            "Zero",
-            "2mB",
-            "Infinite"
+            "0.2 J",
+            "zero",
+            "0.4 J",
+            "0.8 J"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "ΔU = mB − (−mB) = 2mB."
         },
         {
-          "question": "If a bar magnet is cut into two pieces perpendicular to its length, each piece:",
+          "question": "Gauss's law for magnetism states that the net magnetic flux through any closed surface is:",
           "options": [
-            "Has only a north pole",
-            "Has only a south pole",
-            "Becomes a complete magnet with north and south poles",
-            "Loses its magnetism"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Isolated magnetic poles (monopoles):",
-          "options": [
-            "Are found in every bar magnet",
-            "Are electrons",
-            "Have not been observed",
-            "Are common in iron"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Gauss's law for magnetism states that ∮B·dA over a closed surface equals:",
-          "options": [
-            "0",
+            "zero",
             "μ₀I",
             "q/ε₀",
-            "1"
+            "infinite"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "As many field lines leave a closed surface as enter it."
         },
         {
-          "question": "Magnetic field lines never:",
+          "question": "Gauss's law for magnetism shows that:",
           "options": [
-            "Form closed loops",
-            "Leave from a north pole",
-            "Intersect each other",
-            "Enter a south pole"
+            "field lines start on N poles",
+            "magnetic flux is always large",
+            "B is zero inside magnets",
+            "magnetic monopoles do not exist"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "There is no magnetic 'charge' to enclose."
         },
         {
-          "question": "Where magnetic field lines are crowded together, the field is:",
+          "question": "A freely suspended bar magnet comes to rest pointing roughly:",
           "options": [
-            "Weaker",
-            "Zero",
-            "Exactly uniform",
-            "Stronger"
+            "east–west",
+            "north–south",
+            "upward",
+            "in any direction"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is how a compass works."
         },
         {
-          "question": "A bar magnet of moment 2 A m² makes 30° with a field of 0.5 T. The torque on it is:",
+          "question": "The magnetic field B at a point is a:",
           "options": [
-            "1 N m",
-            "0.87 N m",
-            "0.25 N m",
-            "0.5 N m"
+            "scalar quantity",
+            "unit-less number",
+            "vector quantity",
+            "type of charge"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It has both magnitude and direction."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "topic": "Magnetism and Matter – Magnetisation and Magnetic Properties of Materials",
+      "questions": [
+        {
+          "question": "Magnetisation M of a material is its:",
+          "options": [
+            "magnetic moment per unit mass",
+            "field per unit current",
+            "net magnetic moment per unit volume",
+            "flux per unit area"
+          ],
+          "answer": "C",
+          "explanation": "It describes how strongly the material is magnetised."
         },
         {
-          "question": "The time period of a freely suspended magnet (moment of inertia I, moment m) oscillating in field B is:",
+          "question": "The SI unit of magnetisation is:",
           "options": [
-            "2π√(mB/I)",
-            "2π√(I/mB)",
-            "2π√(ImB)",
-            "π√(I/mB)"
+            "A m⁻¹",
+            "A m²",
+            "T",
+            "Wb"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Magnetic moment (A m²) per volume (m³)."
         },
         {
-          "question": "The field pattern of a current-carrying solenoid is:",
+          "question": "B, H and M are related by:",
           "options": [
-            "Similar to that of a bar magnet",
-            "Completely unlike that of a bar magnet",
-            "Absent outside and inside",
-            "Made of radial lines"
+            "B = μ₀H − M",
+            "B = μ₀(H + M)",
+            "B = H + μ₀M",
+            "B = μ₀HM"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "H is the magnetic intensity due to external currents."
         },
         {
-          "question": "Pole strength multiplied by magnetic length gives the:",
+          "question": "Magnetic intensity H has the same SI unit as:",
           "options": [
-            "Magnetic field",
-            "Magnetic flux",
-            "Magnetic dipole moment",
-            "Torque on the magnet"
+            "magnetic field B",
+            "magnetic flux",
+            "magnetic moment",
+            "magnetisation M"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Both are measured in A m⁻¹."
         },
         {
-          "question": "A neutral point near a magnet is a point where:",
+          "question": "Magnetic susceptibility χ is defined by:",
           "options": [
-            "The field is maximum",
-            "The north pole lies",
-            "The field lines start",
-            "The net magnetic field is zero"
+            "M = χH",
+            "H = χM",
+            "B = χH",
+            "M = χB"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is a dimensionless number."
         },
         {
-          "question": "The field of a short bar magnet at large distance r varies as:",
+          "question": "Relative permeability μᵣ is related to susceptibility χ by:",
           "options": [
-            "1/r³",
-            "1/r²",
-            "1/r",
-            "r"
+            "μᵣ = 1 − χ",
+            "μᵣ = χ",
+            "μᵣ = 1 + χ",
+            "μᵣ = χ²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "B = μ₀μᵣH."
         },
         {
-          "question": "The SI unit of magnetic flux is the:",
+          "question": "In B = μH, the permeability μ of a material equals:",
           "options": [
-            "Weber (Wb)",
-            "Tesla (T)",
-            "Henry (H)",
-            "A m²"
+            "μ₀/μᵣ",
+            "μᵣ/μ₀",
+            "μ₀μᵣ",
+            "μ₀ + μᵣ"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "μᵣ is the relative permeability."
         },
         {
-          "question": "A small compass needle placed near a magnet points along the:",
+          "question": "Diamagnetic substances have a susceptibility that is:",
           "options": [
-            "Direction of the electric field",
-            "Direction of the local magnetic field",
-            "Geographic north exactly",
-            "Direction of gravity"
+            "small and negative",
+            "small and positive",
+            "large and positive",
+            "always exactly zero"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They are magnetised weakly opposite to the applied field."
+        },
+        {
+          "question": "A diamagnetic substance in a non-uniform field tends to move:",
+          "options": [
+            "from weaker to stronger field",
+            "along field lines only",
+            "not at all",
+            "from stronger to weaker field"
+          ],
+          "answer": "D",
+          "explanation": "It is weakly repelled by a magnet."
+        },
+        {
+          "question": "Which of these is diamagnetic?",
+          "options": [
+            "aluminium",
+            "bismuth",
+            "iron",
+            "cobalt"
+          ],
+          "answer": "B",
+          "explanation": "Copper, water and lead are also diamagnetic."
+        },
+        {
+          "question": "Which of these substances is repelled, weakly, by a strong magnet?",
+          "options": [
+            "aluminium",
+            "nickel",
+            "iron",
+            "water"
+          ],
+          "answer": "D",
+          "explanation": "Water is diamagnetic."
+        },
+        {
+          "question": "Diamagnetism arises because:",
+          "options": [
+            "unpaired electrons align with it",
+            "electron orbits oppose the field",
+            "domains line up with the field",
+            "nuclei repel the applied field"
+          ],
+          "answer": "B",
+          "explanation": "The induced magnetic moments oppose the applied field, as Lenz's law suggests."
+        },
+        {
+          "question": "A superconductor shows perfect diamagnetism, so its susceptibility is:",
+          "options": [
+            "−1",
+            "0",
+            "+1",
+            "infinite"
+          ],
+          "answer": "A",
+          "explanation": "The field inside is completely expelled."
+        },
+        {
+          "question": "The expulsion of a magnetic field from a superconductor is called the:",
+          "options": [
+            "Hall effect",
+            "Doppler effect",
+            "Meissner effect",
+            "Zeeman effect"
+          ],
+          "answer": "C",
+          "explanation": "It allows superconducting magnets to levitate objects."
+        },
+        {
+          "question": "Paramagnetic substances:",
+          "options": [
+            "are weakly attracted by magnets",
+            "are strongly attracted by magnets",
+            "are weakly repelled by magnets",
+            "are not affected by magnets"
+          ],
+          "answer": "A",
+          "explanation": "They move from weaker to stronger field regions."
+        },
+        {
+          "question": "Which of these is paramagnetic?",
+          "options": [
+            "bismuth",
+            "copper",
+            "iron",
+            "aluminium"
+          ],
+          "answer": "D",
+          "explanation": "Sodium, calcium and oxygen are also paramagnetic."
+        },
+        {
+          "question": "The atoms of a paramagnetic material have:",
+          "options": [
+            "no magnetic moment at all",
+            "permanent dipole moments",
+            "only induced moments",
+            "only paired electrons"
+          ],
+          "answer": "B",
+          "explanation": "Thermal motion keeps them mostly randomly oriented."
+        },
+        {
+          "question": "Field lines inside a paramagnetic material, compared with outside it, are:",
+          "options": [
+            "slightly less concentrated",
+            "completely expelled",
+            "slightly more concentrated",
+            "reversed in direction"
+          ],
+          "answer": "C",
+          "explanation": "In a diamagnetic material they are slightly less concentrated."
+        },
+        {
+          "question": "Ferromagnetic substances have a susceptibility that is:",
+          "options": [
+            "small and negative",
+            "large and positive",
+            "small and positive",
+            "always exactly zero"
+          ],
+          "answer": "B",
+          "explanation": "They are strongly attracted by magnets."
+        },
+        {
+          "question": "Which group of elements is ferromagnetic?",
+          "options": [
+            "iron, cobalt and nickel",
+            "copper, silver and gold",
+            "bismuth and antimony",
+            "aluminium and sodium"
+          ],
+          "answer": "A",
+          "explanation": "Gadolinium is another example."
+        },
+        {
+          "question": "Ferromagnetism is explained by:",
+          "options": [
+            "free electrons in the metal",
+            "induced electric dipoles",
+            "the nuclei spinning fast",
+            "domains of aligned atomic moments"
+          ],
+          "answer": "D",
+          "explanation": "Within each domain, atomic moments point the same way."
+        },
+        {
+          "question": "A typical magnetic domain is about:",
+          "options": [
+            "1 nm across",
+            "1 m across",
+            "1 mm across",
+            "1 km across"
+          ],
+          "answer": "C",
+          "explanation": "It contains about 10¹¹ atoms."
+        },
+        {
+          "question": "When a ferromagnetic material is placed in a strong field, its domains:",
+          "options": [
+            "align with the field and grow",
+            "shrink and vanish completely",
+            "turn at right angles to it",
+            "stay randomly arranged"
+          ],
+          "answer": "A",
+          "explanation": "The material becomes strongly magnetised."
+        },
+        {
+          "question": "Soft iron is pulled towards the region of stronger field because it is:",
+          "options": [
+            "diamagnetic",
+            "ferromagnetic",
+            "superconducting",
+            "non-magnetic"
+          ],
+          "answer": "B",
+          "explanation": "Ferromagnets move strongly from weaker to stronger field."
+        },
+        {
+          "question": "A material has a magnetic susceptibility of −2.6 × 10⁻⁵. It is:",
+          "options": [
+            "paramagnetic",
+            "ferromagnetic",
+            "superconducting",
+            "diamagnetic"
+          ],
+          "answer": "D",
+          "explanation": "Small and negative χ indicates diamagnetism."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Magnetism and Matter - Earth's Magnetism, Magnetic Properties",
+      "topic": "Electromagnetic Induction – Magnetic Flux, Faraday's Law and Lenz's Law",
       "questions": [
         {
-          "question": "The angle between the geographic meridian and the magnetic meridian at a place is called:",
+          "question": "Electromagnetic induction was discovered through the experiments of:",
           "options": [
-            "Declination",
-            "Dip (inclination)",
-            "Latitude",
-            "Azimuth"
+            "Faraday and Henry",
+            "Oersted and Ampère",
+            "Coulomb and Gauss",
+            "Maxwell and Hertz"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "They worked independently in the 1830s."
         },
         {
-          "question": "The angle that Earth's total magnetic field makes with the horizontal is called:",
+          "question": "The magnetic flux through a flat area A in a uniform field B is:",
           "options": [
-            "Declination",
-            "Longitude",
-            "Elevation",
-            "Dip (inclination)"
+            "B × A",
+            "B/A",
+            "BA²",
+            "B · A"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Φ = BA cos θ."
         },
         {
-          "question": "At the magnetic equator, the angle of dip is:",
+          "question": "The SI unit of magnetic flux is the:",
           "options": [
-            "0°",
-            "90°",
-            "45°",
-            "180°"
+            "tesla (T)",
+            "weber (Wb)",
+            "henry (H)",
+            "gauss (G)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Flux = field × area."
         },
         {
-          "question": "At the magnetic poles, the angle of dip is:",
+          "question": "One weber is equal to:",
           "options": [
-            "0°",
-            "45°",
-            "30°",
-            "90°"
+            "1 T m⁻²",
+            "1 T m",
+            "1 T A",
+            "1 T m²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Tesla × square metre."
         },
         {
-          "question": "At Earth's magnetic poles, the horizontal component of Earth's field is:",
+          "question": "A loop of area 0.2 m² is in a 0.5 T field, with its normal at 60° to the field. The flux through it is:",
           "options": [
-            "Maximum",
-            "Equal to the total field",
-            "Zero",
-            "Half the total field"
+            "0.1 Wb",
+            "0.05 Wb",
+            "0.087 Wb",
+            "0.5 Wb"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Φ = BA cos 60° = 0.5 × 0.2 × 0.5."
         },
         {
-          "question": "At a place, B_H = 0.3 G and B_V = 0.3 G. The angle of dip is:",
+          "question": "Faraday's law gives the induced emf in a single loop as:",
           "options": [
-            "45°",
-            "30°",
-            "60°",
-            "0°"
+            "ε = −dΦ/dt",
+            "ε = −dt/dΦ",
+            "ε = −Φt",
+            "ε = Φ²/t"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The emf equals the rate of change of flux."
         },
         {
-          "question": "The angle of dip δ is related to the components of Earth's field by tan δ =",
+          "question": "For a coil of N closely wound turns, the induced emf is:",
           "options": [
-            "B_H / B_V",
-            "B_H × B_V",
-            "B / B_H",
-            "B_V / B_H"
+            "ε = −dΦ/(N dt)",
+            "ε = −N² dΦ/dt",
+            "ε = −N dΦ/dt",
+            "ε = N/(dΦ/dt)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Each turn contributes the same emf."
         },
         {
-          "question": "Earth's total field at a place is 0.5 G and the dip is 60°. The horizontal component is:",
+          "question": "The flux through each turn of a 100-turn coil falls from 0.5 Wb to 0.1 Wb in 0.2 s. The average induced emf is:",
           "options": [
-            "0.43 G",
-            "0.25 G",
-            "0.5 G",
-            "0.125 G"
+            "200 V",
+            "2 V",
+            "20 V",
+            "80 V"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "ε = 100 × 0.4 ÷ 0.2."
         },
         {
-          "question": "The geomagnetic pole located near the geographic north pole behaves as a:",
+          "question": "A loop of area 0.01 m² is perpendicular to a field increasing at 0.2 T s⁻¹. The induced emf is:",
           "options": [
-            "Magnetic north pole",
-            "Point with no magnetism",
-            "Magnetic south pole",
-            "Source of electric field"
+            "2 × 10⁻² V",
+            "0.2 V",
+            "5 × 10⁻² V",
+            "2 × 10⁻³ V"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "ε = A dB/dt = 0.01 × 0.2."
         },
         {
-          "question": "Magnetisation (M) of a material is its:",
+          "question": "The flux through a coil is Φ = 5t² mWb. The size of the induced emf at t = 2 s is:",
           "options": [
-            "Magnetic flux per unit area",
-            "Magnetic moment per unit mass",
-            "Magnetic moment per unit volume",
-            "Current per unit length"
+            "10 mV",
+            "20 mV",
+            "40 mV",
+            "5 mV"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "dΦ/dt = 10t mWb s⁻¹ = 20 mV at t = 2 s."
         },
         {
-          "question": "The magnetic susceptibility of a diamagnetic substance is:",
+          "question": "If the magnetic flux through a coil stays constant, the induced emf is:",
           "options": [
-            "Small and negative",
-            "Small and positive",
-            "Large and positive",
-            "Exactly zero"
+            "at its maximum",
+            "constant, non-zero",
+            "zero",
+            "infinite"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Only a change in flux induces an emf."
         },
         {
-          "question": "The magnetic susceptibility of a paramagnetic substance is:",
+          "question": "The induced emf in a coil depends on the:",
           "options": [
-            "Small and negative",
-            "Small and positive",
-            "Large and positive",
-            "Exactly zero"
+            "flux itself",
+            "rate of change of flux",
+            "resistance of the coil",
+            "material of the magnet"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A fast change gives a large emf."
         },
         {
-          "question": "The magnetic susceptibility of a ferromagnetic substance is:",
+          "question": "Which of these does NOT induce an emf in a coil?",
           "options": [
-            "Small and negative",
-            "Small and positive",
-            "Exactly zero",
-            "Large and positive"
+            "a steady magnet held still near it",
+            "moving the magnet towards it",
+            "rotating the coil in the field",
+            "changing current in a nearby coil"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "With no change in flux there is no induced emf."
         },
         {
-          "question": "Which of these is diamagnetic?",
+          "question": "Moving a magnet into a coil more quickly:",
           "options": [
-            "Bismuth",
-            "Iron",
-            "Aluminium",
-            "Nickel"
+            "decreases the induced emf",
+            "does not change the emf",
+            "reverses the emf's direction",
+            "increases the induced emf"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The flux changes faster."
         },
         {
-          "question": "Which of these is paramagnetic?",
+          "question": "When a current is switched on in one coil, a current is induced in a nearby coil:",
           "options": [
-            "Aluminium",
-            "Copper",
-            "Bismuth",
-            "Cobalt"
+            "for as long as current flows",
+            "only when it is steady",
+            "only while the current changes",
+            "never, in any situation"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A steady current gives a constant flux."
         },
         {
-          "question": "Which of these is ferromagnetic?",
+          "question": "Putting an iron rod inside two coils increases the induced emf because the iron:",
           "options": [
-            "Copper",
-            "Aluminium",
-            "Water",
-            "Iron"
+            "increases the magnetic flux",
+            "decreases the resistance",
+            "adds electric charge",
+            "cools the coils down"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Iron concentrates the field lines."
         },
         {
-          "question": "Relative permeability μr and susceptibility χ are related by:",
+          "question": "Lenz's law states that the induced current flows in a direction that:",
           "options": [
-            "μr = χ − 1",
-            "μr = 1/χ",
-            "μr = 1 + χ",
-            "μr = χ²"
+            "aids the change producing it",
+            "opposes the change producing it",
+            "is always clockwise",
+            "is always anticlockwise"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It opposes the change in flux, not the flux itself."
         },
         {
-          "question": "In a non-uniform magnetic field, a diamagnetic substance tends to move:",
+          "question": "Lenz's law is a consequence of the conservation of:",
           "options": [
-            "From the weaker to the stronger part of the field",
-            "Along the field lines towards the north pole",
-            "From the stronger to the weaker part of the field",
-            "Not at all"
+            "charge",
+            "momentum",
+            "mass",
+            "energy"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Otherwise we could get energy from nothing."
         },
         {
-          "question": "A superconductor is a perfect diamagnet with susceptibility χ =",
+          "question": "The minus sign in Faraday's law ε = −dΦ/dt expresses:",
           "options": [
-            "0",
-            "+1",
-            "−1",
-            "Infinity"
+            "Ohm's law",
+            "Gauss's law",
+            "Lenz's law",
+            "Ampère's law"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It gives the direction of the induced emf."
         },
         {
-          "question": "According to Curie's law, the susceptibility of a paramagnetic substance is proportional to:",
+          "question": "The north pole of a magnet is pushed towards a coil. The face of the coil nearest the magnet becomes:",
           "options": [
-            "T",
-            "T²",
-            "It is independent of T",
-            "1/T"
+            "a north pole",
+            "a south pole",
+            "neither pole",
+            "both poles"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It repels the approaching north pole."
         },
         {
-          "question": "Above its Curie temperature, a ferromagnetic substance becomes:",
+          "question": "The north pole of a magnet is pulled away from a coil. The face of the coil nearest the magnet becomes:",
           "options": [
-            "Diamagnetic",
-            "Paramagnetic",
-            "More strongly ferromagnetic",
-            "A superconductor"
+            "a north pole",
+            "a south pole",
+            "neither pole",
+            "both poles"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It attracts the retreating north pole."
         },
         {
-          "question": "The area of a hysteresis loop (B–H curve) represents the:",
+          "question": "Pushing a magnet into a closed coil needs extra work because:",
           "options": [
-            "Energy lost per cycle per unit volume",
-            "Retentivity",
-            "Coercivity",
-            "Susceptibility"
+            "gravity pulls the magnet back",
+            "the coil heats up the magnet",
+            "air resistance rises sharply",
+            "the induced current opposes it"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This work becomes electrical energy and then heat."
         },
         {
-          "question": "Retentivity of a ferromagnetic material is the:",
+          "question": "If the coil's circuit is open, moving a magnet near it produces:",
           "options": [
-            "Reverse field needed to demagnetise it",
-            "Magnetisation left when the magnetising field is reduced to zero",
-            "Maximum possible magnetisation",
-            "Energy lost per cycle"
+            "an emf but no current",
+            "a current but no emf",
+            "neither emf nor current",
+            "both emf and current"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "There is no closed path for current."
         },
         {
-          "question": "Coercivity of a ferromagnetic material is the:",
+          "question": "The induced current in a coil of resistance R with induced emf ε is:",
           "options": [
-            "Magnetisation left when the field is removed",
-            "Reverse magnetising field needed to reduce its magnetisation to zero",
-            "Area of the hysteresis loop",
-            "Saturation magnetisation"
+            "εR",
+            "R/ε",
+            "ε/R",
+            "ε²R"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Ohm's law applies to the circuit."
         },
         {
-          "question": "A material for making permanent magnets should have:",
+          "question": "A flux change ΔΦ in each of N turns of a coil of resistance R drives a total charge of:",
           "options": [
-            "High retentivity and low coercivity",
-            "High retentivity and high coercivity",
-            "Low retentivity and low coercivity",
-            "Low retentivity and high susceptibility only"
+            "NΔΦR",
+            "R/(NΔΦ)",
+            "NΔΦ/R",
+            "ΔΦ/(NR)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "q = ∫I dt; it does not depend on how fast the flux changes."
         }
       ]
     },
     {
       "week": 16,
-      "topic": "Electromagnetic Induction - Faraday's Law, Lenz's Law",
+      "topic": "Electromagnetic Induction – Motional EMF and Inductance",
       "questions": [
         {
-          "question": "The magnetic flux through an area A in a uniform field B (θ between B and the normal) is:",
+          "question": "A rod of length l moves with velocity v perpendicular to a uniform field B. The induced emf is:",
           "options": [
-            "BA sin θ",
-            "B/A",
-            "BA²",
-            "BA cos θ"
+            "Blv",
+            "Bl/v",
+            "Bv/l",
+            "B²lv"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is motional emf."
         },
         {
-          "question": "Faraday's law gives the induced emf in a circuit as:",
+          "question": "A 0.5 m rod moves at 4 m s⁻¹ perpendicular to a 0.2 T field. The induced emf is:",
           "options": [
-            "Φ × t",
-            "dB/dA",
-            "−dI/dΦ",
-            "−dΦ/dt"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The negative sign in Faraday's law of induction comes from:",
-          "options": [
-            "Lenz's law",
-            "Ohm's law",
-            "Coulomb's law",
-            "Ampère's law"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Lenz's law is a consequence of the conservation of:",
-          "options": [
-            "Charge",
-            "Energy",
-            "Mass",
-            "Momentum"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The flux through a coil falls from 5 Wb to 1 Wb in 0.2 s. The average induced emf is:",
-          "options": [
-            "20 V",
-            "0.8 V",
+            "1.6 V",
+            "0.1 V",
             "4 V",
-            "25 V"
+            "0.4 V"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "ε = 0.2 × 0.5 × 4."
         },
         {
-          "question": "The flux through each turn of a 100-turn coil changes by 0.02 Wb in 0.1 s. The average induced emf is:",
+          "question": "Motional emf in a moving rod arises from the:",
           "options": [
-            "0.2 V",
-            "2 V",
+            "Coulomb force between rods",
+            "Lorentz force on free charges",
+            "friction acting on the rod",
+            "heating of the rod's metal"
+          ],
+          "answer": "B",
+          "explanation": "The magnetic force pushes charges along the rod."
+        },
+        {
+          "question": "If a rod moves parallel to the magnetic field, the induced emf is:",
+          "options": [
+            "Blv",
+            "2Blv",
+            "zero",
+            "Blv/2"
+          ],
+          "answer": "C",
+          "explanation": "v × B = 0, so no force acts on the charges."
+        },
+        {
+          "question": "A 1 m metal rod rotates at 400 rad s⁻¹ about one end, perpendicular to a 0.5 T field. The emf between its ends is:",
+          "options": [
             "200 V",
-            "20 V"
+            "100 V",
+            "50 V",
+            "400 V"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "ε = ½Bωl² = ½ × 0.5 × 400 × 1²."
         },
         {
-          "question": "1 weber is equal to:",
+          "question": "A rod on rails is pulled at constant speed v through a field B, in a circuit of resistance R. The power needed is:",
           "options": [
-            "1 T m²",
-            "1 T/m²",
-            "1 V/s",
-            "1 A m²"
+            "B²l²v²/R",
+            "Blv/R",
+            "B²l²v/R",
+            "Blv²R"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "P = Fv, where F = IlB and I = Blv/R."
         },
         {
-          "question": "The north pole of a magnet is pushed towards a coil. The face of the coil nearest the magnet becomes a:",
+          "question": "In that case, the mechanical work done is converted into:",
           "options": [
-            "South pole",
-            "North pole",
-            "Face with no polarity",
-            "North and south pole alternately"
+            "kinetic energy of the rod",
+            "magnetic potential energy",
+            "chemical energy",
+            "Joule heat in the circuit"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Energy is conserved."
         },
         {
-          "question": "A strong magnet dropped through a vertical copper tube falls:",
+          "question": "The emf induced in coil 2 by a changing current in coil 1 is:",
           "options": [
-            "Faster than in free fall",
-            "At exactly the free-fall rate",
-            "Upwards out of the tube",
-            "More slowly than in free fall"
+            "ε₂ = −MI₁",
+            "ε₂ = −dI₁/(M dt)",
+            "ε₂ = −M dI₁/dt",
+            "ε₂ = −M² dI₁/dt"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "M is the mutual inductance."
         },
         {
-          "question": "The SI unit of self-inductance is the:",
+          "question": "The SI unit of inductance is the:",
           "options": [
-            "Weber (Wb)",
-            "Tesla (T)",
-            "Farad (F)",
-            "Henry (H)"
+            "henry (H)",
+            "weber (Wb)",
+            "tesla (T)",
+            "farad (F)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Named after Joseph Henry."
         },
         {
-          "question": "The emf induced in a coil of self-inductance L when its current changes is:",
+          "question": "One henry is equal to:",
           "options": [
-            "LI",
-            "L/I",
-            "−L dI/dt",
-            "−L dt/dI"
+            "1 V A s⁻¹",
+            "1 V s A⁻¹",
+            "1 A s V⁻¹",
+            "1 V A"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "From ε = L dI/dt."
         },
         {
-          "question": "A coil has L = 2 H. Its current changes by 4 A in 0.5 s. The magnitude of the induced emf is:",
+          "question": "The mutual inductance of two coils depends on:",
           "options": [
-            "4 V",
-            "16 V",
+            "the currents flowing in them",
+            "the rate of change of current",
+            "the emf of the battery",
+            "their geometry and the core"
+          ],
+          "answer": "D",
+          "explanation": "Number of turns, area, separation, orientation and core material all matter."
+        },
+        {
+          "question": "For two coils, the mutual inductances M₁₂ and M₂₁ are:",
+          "options": [
+            "unequal, M₁₂ larger",
+            "unequal, M₂₁ larger",
+            "equal",
+            "unrelated"
+          ],
+          "answer": "C",
+          "explanation": "M₁₂ = M₂₁ = M."
+        },
+        {
+          "question": "Two coils placed with their planes at right angles to each other have a mutual inductance that is:",
+          "options": [
+            "very small",
+            "very large",
+            "infinite",
+            "always negative"
+          ],
+          "answer": "A",
+          "explanation": "Little of one coil's flux passes through the other."
+        },
+        {
+          "question": "In self-induction, a changing current in a coil induces an emf in:",
+          "options": [
+            "a nearby coil only",
+            "the same coil",
+            "the battery",
+            "no coil at all"
+          ],
+          "answer": "B",
+          "explanation": "The coil's own flux changes."
+        },
+        {
+          "question": "The self-induced emf in a coil of inductance L is:",
+          "options": [
+            "ε = −LI",
+            "ε = −dI/(L dt)",
+            "ε = −L² dI/dt",
+            "ε = −L dI/dt"
+          ],
+          "answer": "D",
+          "explanation": "It opposes the change in current."
+        },
+        {
+          "question": "A self-induced emf, which opposes the change in current, is often called a:",
+          "options": [
+            "back emf",
+            "Hall voltage",
+            "terminal voltage",
+            "contact potential"
+          ],
+          "answer": "A",
+          "explanation": "It slows down changes in current."
+        },
+        {
+          "question": "Self-inductance equals the flux linkage of a coil per unit:",
+          "options": [
+            "voltage",
+            "resistance",
+            "current",
+            "time"
+          ],
+          "answer": "C",
+          "explanation": "NΦ = LI."
+        },
+        {
+          "question": "The self-inductance of a long solenoid of length l, area A and n turns per unit length is:",
+          "options": [
+            "μ₀nAl",
+            "μ₀n²A/l",
+            "μ₀n²Al",
+            "μ₀nI"
+          ],
+          "answer": "C",
+          "explanation": "With a core of relative permeability μᵣ, it is μᵣμ₀n²Al."
+        },
+        {
+          "question": "Doubling the number of turns per unit length of a solenoid (same size) makes its self-inductance:",
+          "options": [
+            "four times",
+            "twice",
+            "half",
+            "unchanged"
+          ],
+          "answer": "A",
+          "explanation": "L ∝ n²."
+        },
+        {
+          "question": "Inserting a soft iron core into a coil:",
+          "options": [
+            "decreases its self-inductance",
+            "makes its L zero",
+            "has no effect on L",
+            "increases its self-inductance"
+          ],
+          "answer": "D",
+          "explanation": "Iron has a large relative permeability."
+        },
+        {
+          "question": "The current in a 2 H coil rises steadily from 0 to 5 A in 0.1 s. The self-induced emf is:",
+          "options": [
+            "10 V",
+            "100 V",
             "1 V",
-            "8 V"
+            "1,000 V"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "The self-inductance of a long solenoid (n turns per unit length, area A, length l) is:",
-          "options": [
-            "μ₀nA",
-            "μ₀n²/(Al)",
-            "μ₀A/(nl)",
-            "μ₀n²Al"
-          ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "ε = L dI/dt = 2 × 50."
         },
         {
           "question": "The energy stored in an inductor L carrying current I is:",
           "options": [
-            "½LI²",
             "LI²",
-            "½LI",
-            "L²I"
+            "½L²I",
+            "LI/2",
+            "½LI²"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is stored in the magnetic field."
         },
         {
-          "question": "An inductor of 0.5 H carries a current of 4 A. The energy stored is:",
+          "question": "A 2 H inductor carries 3 A. The energy stored in it is:",
           "options": [
-            "8 J",
-            "4 J",
-            "2 J",
-            "1 J"
+            "18 J",
+            "9 J",
+            "6 J",
+            "3 J"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "U = ½ × 2 × 3²."
         },
         {
-          "question": "Mutual inductance relates the emf induced in one coil to the:",
+          "question": "Self-inductance plays a role in circuits similar to the role in mechanics of:",
           "options": [
-            "Resistance of the neighbouring coil",
-            "Rate of change of current in a neighbouring coil",
-            "Charge stored in the coil",
-            "Capacitance of the circuit"
+            "inertia",
+            "friction",
+            "elasticity",
+            "gravity"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It opposes changes in current, as mass opposes changes in velocity."
         },
         {
-          "question": "By Lenz's law, the induced current always flows in a direction that:",
+          "question": "Switching off the current in a large inductor quickly produces a large emf because:",
           "options": [
-            "Opposes the change in flux producing it",
-            "Helps the change in flux",
-            "Is unrelated to the flux",
-            "Keeps the flux doubling"
+            "L suddenly becomes zero",
+            "the resistance vanishes",
+            "dI/dt is very large",
+            "the flux stays constant"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "The flux through a flat coil in a uniform field is maximum when the plane of the coil is:",
-          "options": [
-            "Parallel to B",
-            "At 45° to B",
-            "Perpendicular to B",
-            "At any angle; flux is constant"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If the number of turns of a coil is doubled while the rate of change of flux per turn stays the same, the induced emf:",
-          "options": [
-            "Doubles",
-            "Halves",
-            "Stays the same",
-            "Becomes four times"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An emf is induced in a circuit whenever:",
-          "options": [
-            "A steady current flows in it",
-            "The magnetic flux linked with it changes",
-            "Charges in it are at rest",
-            "Its resistance is constant"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A 500-turn coil of area 0.01 m² is perpendicular to a field that rises from 0 to 0.2 T in 0.1 s. The average induced emf is:",
-          "options": [
-            "1 V",
-            "100 V",
-            "10 V",
-            "0.1 V"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The SI unit of induced emf is the:",
-          "options": [
-            "Weber",
-            "Tesla",
-            "Volt",
-            "Henry"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "1 henry is equal to:",
-          "options": [
-            "1 V s A⁻¹",
-            "1 V A s⁻¹",
-            "1 A s V⁻¹",
-            "1 Wb A"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The mutual inductance of two coils increases when:",
-          "options": [
-            "They are moved further apart",
-            "Their number of turns is reduced",
-            "A soft-iron core is placed in them",
-            "They are placed with axes perpendicular"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The current in a long straight wire is increasing. A conducting loop lies beside it in the same plane. The loop:",
-          "options": [
-            "Carries no current",
-            "Carries a current that helps the increase in flux",
-            "Carries an induced current that opposes the increase in flux",
-            "Is pushed towards the wire"
-          ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This can cause sparks at switches."
         }
       ]
     },
