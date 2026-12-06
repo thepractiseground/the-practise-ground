@@ -24732,1025 +24732,1125 @@
     },
     {
       "week": 37,
-      "topic": "Revision - Current Electricity",
+      "topic": "Semiconductor Electronics – Energy Bands, Intrinsic and Extrinsic Semiconductors",
       "questions": [
         {
-          "question": "Current I, number density of free electrons n, area A and drift velocity v_d are related by:",
+          "question": "Which pair are elemental semiconductors?",
           "options": [
-            "I = neAv_d",
-            "I = nAv_d/e",
-            "I = ne/Av_d",
-            "I = neA/v_d"
+            "copper and silver",
+            "silicon and germanium",
+            "gallium arsenide and CdS",
+            "carbon dioxide and neon"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "GaAs and CdS are compound semiconductors."
         },
         {
-          "question": "The resistance of a wire of resistivity ρ, length l and area A is:",
+          "question": "The resistivity of a semiconductor lies roughly between:",
           "options": [
-            "R = ρl/A",
-            "R = ρA/l",
-            "R = lA/ρ",
-            "R = ρlA"
+            "10⁻⁵ and 10⁶ Ω m",
+            "10⁻⁸ and 10⁻² Ω m",
+            "10¹¹ and 10¹⁹ Ω m",
+            "10²⁰ and 10³⁰ Ω m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Metals are lower and insulators higher."
         },
         {
-          "question": "A wire is stretched to twice its length (volume unchanged). Its resistance becomes:",
+          "question": "In a solid, the band of energies occupied by the valence electrons is the:",
           "options": [
-            "Twice",
-            "Half",
-            "Unchanged",
-            "Four times"
+            "conduction band",
+            "forbidden band",
+            "valence band",
+            "depletion band"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The next band above is the conduction band."
         },
         {
-          "question": "Resistors of 2 Ω, 3 Ω and 5 Ω are connected in series. The total resistance is:",
+          "question": "The gap between the top of the valence band and the bottom of the conduction band is the:",
           "options": [
-            "1 Ω",
-            "10 Ω",
-            "30 Ω",
-            "0.97 Ω"
+            "energy band gap",
+            "depletion layer",
+            "barrier potential",
+            "work function"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is written E_g."
         },
         {
-          "question": "Resistors of 3 Ω and 6 Ω are connected in parallel. The equivalent resistance is:",
+          "question": "In a metal, the conduction and valence bands:",
           "options": [
-            "9 Ω",
-            "2 Ω",
-            "18 Ω",
-            "4.5 Ω"
+            "are separated by over 3 eV",
+            "are separated by about 1 eV",
+            "do not exist at all",
+            "overlap or are partly filled"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Electrons can move freely, so metals conduct well."
         },
         {
-          "question": "A bulb is rated 100 W, 220 V. Its resistance is:",
+          "question": "An insulator such as diamond has a band gap of about:",
           "options": [
-            "2.2 Ω",
-            "22000 Ω",
-            "484 Ω",
-            "0.45 Ω"
+            "0.7 eV",
+            "5.4 eV",
+            "1.1 eV",
+            "0.01 eV"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Insulators have band gaps above about 3 eV."
         },
         {
-          "question": "Bulbs of 100 W and 60 W (both 220 V) are connected in parallel to 220 V. The brighter one is:",
+          "question": "The band gap of silicon is about:",
           "options": [
-            "The 60 W bulb",
-            "Both are equally bright",
-            "The 100 W bulb",
-            "Neither glows"
+            "5.4 eV",
+            "0.01 eV",
+            "1.1 eV",
+            "13.6 eV"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Germanium's is about 0.7 eV."
         },
         {
-          "question": "Bulbs of 100 W and 60 W (both 220 V) are connected in series to 220 V. The brighter one is:",
+          "question": "A pure semiconductor at 0 K behaves as:",
           "options": [
-            "The 100 W bulb",
-            "The 60 W bulb",
-            "Both are equally bright",
-            "Neither glows"
+            "a superconductor",
+            "an insulator",
+            "a metal",
+            "a magnet"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "No electrons have enough energy to reach the conduction band."
         },
         {
-          "question": "A cell of emf E and internal resistance r is connected to an external resistance R. The current is:",
+          "question": "As the temperature of a pure semiconductor rises, its resistivity:",
           "options": [
-            "E/R",
-            "E/(R − r)",
-            "E(R + r)",
-            "E/(R + r)"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes infinite"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "More electrons cross into the conduction band."
         },
         {
-          "question": "A cell of emf 12 V and internal resistance 1 Ω is connected to a 5 Ω resistor. The current is:",
+          "question": "A hole in a semiconductor behaves like:",
           "options": [
-            "2 A",
-            "12 A",
-            "2.4 A",
-            "3 A"
+            "a negative charge",
+            "a neutral atom",
+            "a free proton",
+            "a positive charge"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is a vacancy left by an electron in a bond."
         },
         {
-          "question": "A 12 V cell with internal resistance 1 Ω drives 2 A through a 5 Ω resistor. Its terminal voltage is:",
+          "question": "In an intrinsic semiconductor, the number of free electrons is:",
           "options": [
-            "12 V",
-            "2 V",
-            "14 V",
-            "10 V"
+            "greater than the number of holes",
+            "less than the number of holes",
+            "equal to the number of holes",
+            "always zero"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Each electron freed leaves one hole: n_e = n_h = n_i."
         },
         {
-          "question": "Kirchhoff's loop (voltage) law is based on conservation of:",
+          "question": "Adding a tiny amount of impurity to a semiconductor is called:",
           "options": [
-            "Energy",
-            "Charge",
-            "Momentum",
-            "Mass"
+            "doping",
+            "annealing",
+            "etching",
+            "biasing"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It can raise conductivity enormously."
         },
         {
-          "question": "Kirchhoff's junction (current) law is based on conservation of:",
+          "question": "Doping silicon with a pentavalent element such as arsenic produces:",
           "options": [
-            "Charge",
-            "Energy",
-            "Momentum",
-            "Mass"
+            "a p-type semiconductor",
+            "an n-type semiconductor",
+            "an intrinsic semiconductor",
+            "an insulator"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Each arsenic atom donates a free electron."
         },
         {
-          "question": "A Wheatstone bridge with resistances P, Q, R, S is balanced when:",
+          "question": "Doping silicon with a trivalent element such as indium produces:",
           "options": [
-            "P/Q = R/S",
-            "P + Q = R + S",
-            "PQ = RS + 1",
-            "P/R = S/Q"
+            "an n-type semiconductor",
+            "an intrinsic semiconductor",
+            "a metal",
+            "a p-type semiconductor"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Each indium atom creates a hole."
         },
         {
-          "question": "A Wheatstone bridge has P = 10 Ω, Q = 20 Ω and R = 15 Ω. For balance, S must be:",
+          "question": "A pentavalent impurity in silicon is called a:",
           "options": [
-            "7.5 Ω",
-            "45 Ω",
-            "30 Ω",
-            "15 Ω"
+            "acceptor",
+            "insulator",
+            "donor",
+            "hole"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It donates an electron to the conduction band."
         },
         {
-          "question": "The resistance of a metal conductor, when its temperature increases:",
+          "question": "A trivalent impurity in silicon is called an:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Stays the same",
-            "Becomes zero"
+            "acceptor",
+            "donor",
+            "isotope",
+            "electron"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It accepts an electron from a neighbouring bond."
         },
         {
-          "question": "A carbon resistor has bands brown, black, red. Its resistance is:",
+          "question": "Which of these would make silicon n-type?",
           "options": [
-            "10 Ω",
-            "100 Ω",
-            "102 Ω",
-            "1 kΩ"
+            "boron",
+            "phosphorus",
+            "aluminium",
+            "gallium"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Phosphorus has five valence electrons."
         },
         {
-          "question": "n identical cells (emf E, internal resistance r) are connected in series. The total emf and internal resistance are:",
+          "question": "Which of these would make silicon p-type?",
           "options": [
-            "E and r/n",
-            "nE and r/n",
-            "nE and nr",
-            "E and nr"
+            "antimony",
+            "arsenic",
+            "phosphorus",
+            "boron"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Boron has three valence electrons."
         },
         {
-          "question": "n identical cells (emf E, internal resistance r) are connected in parallel. The total emf and internal resistance are:",
+          "question": "In an n-type semiconductor, the majority carriers are:",
           "options": [
-            "nE and nr",
-            "nE and r/n",
-            "E and r/n",
-            "E and nr"
+            "electrons",
+            "holes",
+            "protons",
+            "positive ions"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Holes are the minority carriers."
         },
         {
-          "question": "1 kilowatt-hour (kWh) is equal to:",
+          "question": "In a p-type semiconductor, the majority carriers are:",
           "options": [
-            "3.6 × 10⁶ J",
-            "1000 J",
-            "3600 J",
-            "3.6 × 10³ J"
+            "electrons",
+            "neutrons",
+            "holes",
+            "negative ions"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Electrons are the minority carriers."
         },
         {
-          "question": "A 1 kW heater runs for 2 hours. The energy used is:",
+          "question": "Overall, an n-type semiconductor is:",
           "options": [
-            "0.5 kWh",
-            "2 kWh",
-            "2000 kWh",
-            "1 kWh"
+            "negatively charged",
+            "positively charged",
+            "electrically neutral",
+            "magnetised"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Each donor atom left behind is a positive ion, balancing the electron."
         },
         {
-          "question": "A current of 2 A flows through a 10 Ω resistor for 5 s. The heat produced is:",
+          "question": "In thermal equilibrium, the electron and hole densities in a semiconductor obey:",
           "options": [
-            "100 J",
-            "20 J",
-            "200 J",
-            "1000 J"
+            "n_e n_h = n_i²",
+            "n_e + n_h = n_i",
+            "n_e = n_h always",
+            "n_e/n_h = n_i"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "n_i is the intrinsic carrier density."
         },
         {
-          "question": "Electrical conductivity σ is related to resistivity ρ by:",
+          "question": "Silicon (n_i = 1.5 × 10¹⁶ m⁻³) is doped with 5 × 10²² m⁻³ arsenic atoms. The hole density is about:",
           "options": [
-            "σ = ρ",
-            "σ = ρ²",
-            "σ = 2ρ",
-            "σ = 1/ρ"
+            "1.5 × 10¹⁶ m⁻³",
+            "5 × 10²² m⁻³",
+            "3.3 × 10⁻⁷ m⁻³",
+            "4.5 × 10⁹ m⁻³"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "n_h = (1.5 × 10¹⁶)² ÷ 5 × 10²²."
         },
         {
-          "question": "The mobility of charge carriers is defined as:",
+          "question": "In an n-type semiconductor, the donor energy level lies:",
           "options": [
-            "Electric field per unit drift velocity",
-            "Current per unit area",
-            "Charge per unit time",
-            "Drift velocity per unit electric field"
+            "just above the valence band",
+            "just below the conduction band",
+            "in the middle of the gap",
+            "above the conduction band"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Little energy is needed to free the donor electron."
         },
         {
-          "question": "A potentiometer measures emf more accurately than a voltmeter because, at balance, it:",
+          "question": "In a p-type semiconductor, the acceptor energy level lies:",
           "options": [
-            "Draws a large current from the cell",
-            "Draws no current from the cell",
-            "Has zero resistance",
-            "Uses alternating current"
+            "just below the conduction band",
+            "in the middle of the gap",
+            "below the valence band",
+            "just above the valence band"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Electrons from the valence band easily fill it, leaving holes."
         }
       ]
     },
     {
       "week": 38,
-      "topic": "Revision - Magnetic Effects of Current",
+      "topic": "Semiconductor Electronics – The p-n Junction and the Diode",
       "questions": [
         {
-          "question": "A circular loop of radius 0.2 m carries 2 A. The magnetic field at its centre is:",
+          "question": "When a p-n junction forms, electrons move from the n-side to the p-side by:",
           "options": [
-            "3.14 × 10⁻⁶ T",
-            "1.26 × 10⁻⁵ T",
-            "6.28 × 10⁻⁴ T",
-            "6.28 × 10⁻⁶ T"
+            "drift",
+            "diffusion",
+            "conduction",
+            "induction"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "They move from high concentration to low concentration."
         },
         {
-          "question": "A long straight wire carries 5 A. The magnetic field 2 cm from it is:",
+          "question": "The region near the junction that has lost its free charge carriers is the:",
           "options": [
-            "5 × 10⁻⁷ T",
-            "2.5 × 10⁻⁵ T",
-            "5 × 10⁻⁵ T",
-            "1 × 10⁻⁴ T"
+            "depletion region",
+            "conduction band",
+            "valence band",
+            "doped region"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It contains only fixed ions."
         },
         {
-          "question": "A long solenoid has 1000 turns per metre and carries 0.5 A. The field inside it is about:",
+          "question": "On the n-side of the depletion region there is a layer of:",
           "options": [
-            "6.28 × 10⁻⁶ T",
-            "6.28 × 10⁻⁴ T",
-            "1.26 × 10⁻³ T",
-            "3.14 × 10⁻⁴ T"
+            "negative acceptor ions",
+            "free electrons",
+            "free holes",
+            "positive donor ions"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The donors have lost their electrons."
         },
         {
-          "question": "An electron (m = 9.1 × 10⁻³¹ kg) moves at 3 × 10⁶ m/s perpendicular to a field of 10⁻³ T. The radius of its path is about:",
+          "question": "The electric field in the depletion region points from:",
           "options": [
-            "17 cm",
-            "1.7 cm",
-            "0.17 cm",
-            "1.7 m"
+            "the p-side to the n-side",
+            "the junction outwards",
+            "the n-side to the p-side",
+            "nowhere: it is zero"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "From the positive ions to the negative ions."
         },
         {
-          "question": "Two long parallel wires 10 cm apart each carry 2 A. The force per metre between them is:",
+          "question": "Movement of charge carriers due to the junction's electric field is called:",
           "options": [
-            "8 × 10⁻⁷ N",
-            "4 × 10⁻⁶ N",
-            "8 × 10⁻⁵ N",
-            "8 × 10⁻⁶ N"
+            "drift",
+            "diffusion",
+            "doping",
+            "recombination"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "In equilibrium, diffusion and drift currents balance."
         },
         {
-          "question": "Two long parallel wires carry currents in opposite directions. They:",
+          "question": "The potential difference across the depletion region is the:",
           "options": [
-            "Attract each other",
-            "Repel each other",
-            "Exert no force",
-            "Twist about each other"
+            "stopping potential",
+            "barrier potential",
+            "breakdown voltage",
+            "threshold frequency"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It opposes further diffusion of majority carriers."
         },
         {
-          "question": "When a charged particle moves in a uniform magnetic field, its kinetic energy:",
+          "question": "The barrier potential of a silicon junction is about:",
           "options": [
-            "Increases steadily",
-            "Stays constant",
-            "Decreases steadily",
-            "Becomes zero"
+            "0.07 V",
+            "7 V",
+            "70 V",
+            "0.7 V"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "For germanium it is about 0.2 V."
         },
         {
-          "question": "A cyclotron is used to accelerate:",
+          "question": "A diode is forward-biased when its:",
           "options": [
-            "Neutrons",
-            "Charged particles such as protons",
-            "Photons",
-            "Neutral atoms"
+            "n-side is at higher potential",
+            "both sides are earthed",
+            "p-side is at higher potential",
+            "junction is heated"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The p-side is connected to the positive terminal."
         },
         {
-          "question": "In a velocity selector with crossed fields E and B, a charged particle passes undeflected if its speed is:",
+          "question": "Under forward bias, the depletion region:",
           "options": [
-            "v = E/B",
-            "v = B/E",
-            "v = EB",
-            "v = E²/B"
+            "becomes narrower",
+            "becomes wider",
+            "stays the same",
+            "becomes a conductor"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The applied voltage opposes the barrier."
         },
         {
-          "question": "In a velocity selector, E = 10⁴ V/m and B = 0.1 T. The speed of undeflected particles is:",
+          "question": "Under reverse bias, the depletion region:",
           "options": [
-            "10³ m/s",
-            "10⁵ m/s",
-            "10⁴ m/s",
-            "10⁶ m/s"
+            "becomes narrower",
+            "becomes wider",
+            "disappears",
+            "fills with holes"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The applied voltage adds to the barrier."
         },
         {
-          "question": "A coil of 50 turns and area 0.02 m² carries 2 A in a 0.5 T field, with its plane parallel to the field. The torque on it is:",
+          "question": "Under forward bias, the current through a diode is mainly due to:",
           "options": [
-            "1 N m",
-            "0.5 N m",
-            "2 N m",
-            "Zero"
+            "drift of minority carriers",
+            "movement of fixed ions",
+            "electrons in the valence band",
+            "diffusion of majority carriers"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The lowered barrier lets majority carriers cross."
         },
         {
-          "question": "A coil of 50 turns and area 0.02 m² carries a current of 2 A. Its magnetic moment is:",
+          "question": "Under reverse bias, the small current through a diode is due to:",
           "options": [
-            "2 A m²",
-            "1 A m²",
-            "0.04 A m²",
-            "100 A m²"
+            "drift of minority carriers",
+            "diffusion of majority carriers",
+            "movement of fixed ions",
+            "breakdown of the crystal"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This current is only microamperes."
         },
         {
-          "question": "An ammeter is a:",
+          "question": "The forward voltage above which current rises sharply in a silicon diode is the:",
           "options": [
-            "High-resistance device connected in series",
-            "Low-resistance device connected in parallel",
-            "High-resistance device connected in parallel",
-            "Low-resistance device connected in series"
+            "breakdown voltage",
+            "peak inverse voltage",
+            "threshold voltage",
+            "stopping voltage"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is also called the cut-in or knee voltage."
         },
         {
-          "question": "An ideal voltmeter has a resistance of:",
+          "question": "Under forward bias above the threshold, a diode's current:",
           "options": [
-            "Zero",
+            "falls to zero",
+            "stays constant",
+            "rises steeply",
+            "reverses direction"
+          ],
+          "answer": "C",
+          "explanation": "The V–I graph curves sharply upwards."
+        },
+        {
+          "question": "The reverse current of a diode stays nearly constant until the:",
+          "options": [
+            "breakdown voltage",
+            "threshold voltage",
+            "barrier potential",
+            "work function"
+          ],
+          "answer": "A",
+          "explanation": "At breakdown, the reverse current rises suddenly."
+        },
+        {
+          "question": "The reverse current of a silicon diode is typically measured in:",
+          "options": [
+            "kiloamperes",
+            "amperes",
+            "megaamperes",
+            "microamperes"
+          ],
+          "answer": "D",
+          "explanation": "Forward currents are usually milliamperes."
+        },
+        {
+          "question": "The dynamic resistance of a diode is:",
+          "options": [
+            "r_d = V/I²",
+            "r_d = ΔV/ΔI",
+            "r_d = ΔI/ΔV",
+            "r_d = V × I"
+          ],
+          "answer": "B",
+          "explanation": "It is the slope of the V–I graph, inverted."
+        },
+        {
+          "question": "A diode's current rises from 10 mA to 20 mA when its voltage rises from 0.7 V to 0.8 V. Its dynamic resistance is:",
+          "options": [
+            "100 Ω",
             "1 Ω",
-            "Infinity",
-            "1 kΩ"
+            "0.01 Ω",
+            "10 Ω"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "0.1 V ÷ 0.01 A."
         },
         {
-          "question": "The current sensitivity of a moving-coil galvanometer can be increased by:",
+          "question": "A diode's resistance is:",
           "options": [
-            "Decreasing the magnetic field",
-            "Using a stiffer suspension spring",
-            "Decreasing the area of the coil",
-            "Increasing the number of turns of the coil"
+            "high in forward bias, low in reverse",
+            "low in forward bias, high in reverse",
+            "the same in both directions",
+            "zero in both directions"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This makes it a one-way device."
         },
         {
-          "question": "An electron moves along +x in a magnetic field directed along +y. The magnetic force on it is along:",
+          "question": "The arrow in the circuit symbol for a diode points in the direction of:",
           "options": [
-            "+z",
-            "+y",
-            "−z",
-            "−x"
+            "conventional forward current",
+            "electron flow in forward bias",
+            "reverse current",
+            "the depletion field"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "From the p-side to the n-side."
         },
         {
-          "question": "A proton moves along +x in a magnetic field directed along +z. The magnetic force on it is along:",
+          "question": "An ideal diode in forward bias behaves like a:",
           "options": [
-            "−y",
-            "+y",
-            "+z",
-            "−x"
+            "open switch",
+            "large capacitor",
+            "closed switch",
+            "resistor of 1 MΩ"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Its resistance is zero."
         },
         {
-          "question": "The magnetic field inside a long, ideal solenoid is:",
+          "question": "An ideal diode in reverse bias behaves like an:",
           "options": [
-            "Uniform",
-            "Zero",
-            "Proportional to 1/r",
-            "Strongest next to the windings"
+            "open switch",
+            "closed switch",
+            "inductor",
+            "ammeter"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Its resistance is infinite."
         },
         {
-          "question": "The Bohr magneton (the natural unit of electron magnetic moment) is about:",
+          "question": "A silicon diode is connected in forward bias with a 2.7 V cell and a 1 kΩ resistor. The current is about:",
           "options": [
-            "1.6 × 10⁻¹⁹ J/T",
-            "6.63 × 10⁻³⁴ J/T",
-            "9.27 × 10⁻²⁴ J/T",
-            "9.1 × 10⁻³¹ J/T"
+            "2.7 mA",
+            "0.7 mA",
+            "20 mA",
+            "2 mA"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(2.7 − 0.7) V ÷ 1,000 Ω."
         },
         {
-          "question": "Diamagnetism is present in:",
+          "question": "A p-n junction diode cannot be made just by pressing a p-type slab against an n-type slab because:",
           "options": [
-            "Only metals",
-            "Only ferromagnets",
-            "Only gases",
-            "All materials"
+            "the slabs would repel each other",
+            "the contact would not be continuous",
+            "the charges would neutralise",
+            "the slabs would melt together"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Surface roughness would block the carrier flow; the junction must be formed within one crystal."
         },
         {
-          "question": "A paramagnetic substance placed in a magnetic field is:",
+          "question": "Under reverse bias, increasing the reverse voltage below breakdown makes the current:",
           "options": [
-            "Strongly attracted",
-            "Weakly repelled",
-            "Weakly attracted",
-            "Unaffected"
+            "rise steeply",
+            "fall to zero",
+            "nearly constant",
+            "change direction"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "Soft iron is used for transformer and electromagnet cores because it has:",
-          "options": [
-            "A narrow hysteresis loop (low hysteresis loss)",
-            "A very high coercivity",
-            "Zero permeability",
-            "A very wide hysteresis loop"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A charged particle at rest in a uniform magnetic field experiences:",
-          "options": [
-            "No magnetic force",
-            "A force along the field",
-            "A force perpendicular to the field",
-            "A force that makes it spin"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The time period of revolution of a charge q (mass m) in a uniform magnetic field B is:",
-          "options": [
-            "T = 2πqB/m",
-            "T = m/qB",
-            "T = qB/2πm",
-            "T = 2πm/qB"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The SI unit of magnetic moment can also be written as:",
-          "options": [
-            "T/J",
-            "J T",
-            "J/T",
-            "N/A"
-          ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is limited by the supply of minority carriers."
         }
       ]
     },
     {
       "week": 39,
-      "topic": "Revision - EMI and AC",
+      "topic": "Semiconductor Electronics – The Diode as a Rectifier",
       "questions": [
         {
-          "question": "A field of 0.4 T passes through an area of 0.5 m² at 60° to the normal. The flux is:",
+          "question": "Rectification is the conversion of:",
           "options": [
-            "0.2 Wb",
-            "0.17 Wb",
-            "0.4 Wb",
-            "0.1 Wb"
+            "DC into AC",
+            "low voltage into high",
+            "AC into DC",
+            "light into current"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Diodes are used because they conduct in one direction."
         },
         {
-          "question": "The flux through each turn of a 200-turn coil falls from 0.01 Wb to zero in 0.05 s. The average emf is:",
+          "question": "A diode can be used as a rectifier because it:",
           "options": [
-            "0.2 V",
-            "4 V",
-            "40 V",
-            "400 V"
+            "conducts in one direction only",
+            "stores large amounts of charge",
+            "amplifies the input signal",
+            "has a very high resistance always"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It blocks the reverse half of each cycle."
         },
         {
-          "question": "A 1 m rod moves at 5 m/s perpendicular to a 0.3 T field. The emf across its ends is:",
+          "question": "A half-wave rectifier uses:",
           "options": [
-            "0.06 V",
-            "15 V",
-            "16.7 V",
-            "1.5 V"
+            "two diodes",
+            "one diode",
+            "four diodes",
+            "no diodes"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The diode conducts only on alternate half-cycles."
         },
         {
-          "question": "A current of 2 A in a 50 mH inductor falls to zero in 0.01 s. The average induced emf is:",
+          "question": "In a half-wave rectifier, current flows through the load during:",
           "options": [
-            "1 V",
-            "100 V",
-            "0.1 V",
-            "10 V"
+            "both halves of each cycle",
+            "no part of the cycle",
+            "only at the peaks",
+            "one half of each cycle"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "During the other half, the diode is reverse-biased."
         },
         {
-          "question": "Two coils have a mutual inductance of 0.2 H. The current in one changes at 5 A/s. The emf induced in the other is:",
+          "question": "The output of a half-wave rectifier fed from a 50 Hz supply has a frequency of:",
           "options": [
-            "25 V",
-            "0.04 V",
-            "1 V",
-            "5.2 V"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A 0.2 H inductor carries 3 A. The energy stored in it is:",
-          "options": [
-            "0.6 J",
-            "1.8 J",
-            "0.3 J",
-            "0.9 J"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "An AC voltage has a peak value of 170 V. Its rms value is about:",
-          "options": [
-            "120 V",
-            "170 V",
-            "240 V",
-            "85 V"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An alternating current has an rms value of 10 A. Its peak value is about:",
-          "options": [
-            "7.07 A",
-            "10 A",
-            "14.1 A",
-            "20 A"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The reactance of a 10 μF capacitor at 50 Hz is about:",
-          "options": [
-            "318 Ω",
-            "3.14 Ω",
-            "31.8 Ω",
-            "3180 Ω"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The reactance of a 0.2 H inductor at 50 Hz is about:",
-          "options": [
-            "10 Ω",
-            "62.8 Ω",
-            "31.4 Ω",
-            "628 Ω"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A series circuit has R = 6 Ω and X_L = 8 Ω. Its impedance is:",
-          "options": [
-            "14 Ω",
-            "2 Ω",
-            "10 Ω",
-            "48 Ω"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A 220 V (rms) supply is connected to a circuit of impedance 10 Ω. The rms current is:",
-          "options": [
-            "22 A",
-            "2.2 A",
-            "220 A",
-            "31 A"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A series circuit has R = 6 Ω and X_L = 8 Ω. Its power factor is:",
-          "options": [
-            "0.6",
-            "0.8",
-            "0.75",
-            "1"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A series LC circuit has L = 0.1 H and C = 10 μF. Its resonant angular frequency is:",
-          "options": [
-            "1000 rad/s",
-            "100 rad/s",
-            "10 rad/s",
-            "10⁴ rad/s"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A series LC circuit has L = 0.1 H and C = 10 μF. Its resonant frequency is about:",
-          "options": [
-            "1000 Hz",
             "50 Hz",
-            "6.28 Hz",
-            "159 Hz"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A transformer steps 220 V up to 22,000 V. Its primary has 100 turns. The secondary has:",
-          "options": [
-            "1000 turns",
-            "10,000 turns",
-            "100 turns",
-            "1 turn"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A choke coil is preferred to a resistor for reducing AC current because it:",
-          "options": [
-            "Is always cheaper",
-            "Works with DC too",
-            "Increases the frequency",
-            "Wastes almost no power"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The south pole of a magnet is moved towards a coil. The face of the coil nearest the magnet becomes a:",
-          "options": [
-            "North pole",
-            "South pole",
-            "Face with no polarity",
-            "North pole and then a south pole"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The average power drawn by a pure capacitor connected to an AC supply is:",
-          "options": [
-            "V(rms) I(rms)",
-            "Zero",
-            "V₀I₀/2",
-            "Infinite"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The resonance curve of a series LCR circuit becomes sharper when:",
-          "options": [
-            "The resistance is reduced",
-            "The resistance is increased",
-            "The inductance is removed",
-            "The capacitor is shorted"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Induction cooktops heat metal vessels using:",
-          "options": [
-            "Hot coils touching the vessel",
-            "Eddy currents induced in the vessel",
-            "Infrared lamps",
-            "Microwaves"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For v = 200 sin(314t) volts, the rms voltage is about:",
-          "options": [
-            "200 V",
-            "314 V",
-            "141 V",
-            "100 V"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For v = 200 sin(314t) volts, the frequency is about:",
-          "options": [
-            "314 Hz",
             "100 Hz",
+            "25 Hz",
+            "0 Hz"
+          ],
+          "answer": "A",
+          "explanation": "There is one output pulse per input cycle."
+        },
+        {
+          "question": "The output of a rectifier without a filter is:",
+          "options": [
+            "pure DC",
+            "pure AC",
+            "pulsating DC",
+            "zero"
+          ],
+          "answer": "C",
+          "explanation": "It flows one way but varies in size."
+        },
+        {
+          "question": "A full-wave rectifier using a centre-tap transformer uses:",
+          "options": [
+            "one diode",
+            "three diodes",
+            "two diodes",
+            "no diodes"
+          ],
+          "answer": "C",
+          "explanation": "Each diode conducts during alternate half-cycles."
+        },
+        {
+          "question": "In a centre-tap full-wave rectifier, the centre tap of the secondary is used as the:",
+          "options": [
+            "common reference point",
+            "input to the primary",
+            "positive supply",
+            "earth for the primary"
+          ],
+          "answer": "A",
+          "explanation": "Each diode receives half the secondary voltage."
+        },
+        {
+          "question": "In a full-wave rectifier, current flows through the load during:",
+          "options": [
+            "one half of each cycle",
+            "no part of the cycle",
+            "only at zero crossing",
+            "both halves of each cycle"
+          ],
+          "answer": "D",
+          "explanation": "Current through the load is always in the same direction."
+        },
+        {
+          "question": "The output of a full-wave rectifier fed from a 50 Hz supply has a frequency of:",
+          "options": [
             "50 Hz",
+            "100 Hz",
+            "25 Hz",
             "200 Hz"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "There are two output pulses per input cycle."
         },
         {
-          "question": "In an AC generator, the emf is maximum when the plane of the coil is:",
+          "question": "Compared with a half-wave rectifier, a full-wave rectifier is:",
           "options": [
-            "Perpendicular to the magnetic field",
-            "Parallel to the magnetic field",
-            "At 45° to the field",
-            "Not rotating"
+            "less efficient",
+            "equally efficient",
+            "unable to work",
+            "more efficient"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It uses both halves of the AC input."
         },
         {
-          "question": "Self-inductance plays a role in electricity similar to that of:",
+          "question": "In a centre-tap full-wave rectifier, when one diode is forward-biased, the other is:",
           "options": [
-            "Mass (inertia) in mechanics",
-            "Friction in mechanics",
-            "Velocity in mechanics",
-            "Gravity in mechanics"
+            "also forward-biased",
+            "reverse-biased",
+            "short-circuited",
+            "removed"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The two ends of the secondary are in antiphase."
+        },
+        {
+          "question": "To smooth the output of a rectifier, a capacitor is connected:",
+          "options": [
+            "in parallel with the load",
+            "in series with the diode",
+            "across the primary coil",
+            "in series with the load"
+          ],
+          "answer": "A",
+          "explanation": "It charges at the peaks and discharges between them."
+        },
+        {
+          "question": "A filter capacitor reduces the:",
+          "options": [
+            "peak voltage greatly",
+            "frequency of the AC",
+            "ripple in the output",
+            "current in the primary"
+          ],
+          "answer": "C",
+          "explanation": "The output becomes closer to steady DC."
+        },
+        {
+          "question": "When the rectified voltage falls, the filter capacitor:",
+          "options": [
+            "discharges through the load",
+            "charges up further",
+            "blocks the load current",
+            "reverse-biases the source"
+          ],
+          "answer": "A",
+          "explanation": "It keeps the load voltage up."
+        },
+        {
+          "question": "For a smoother output, the product of C and R_L should be:",
+          "options": [
+            "small",
+            "zero",
+            "negative",
+            "large"
+          ],
+          "answer": "D",
+          "explanation": "A large time constant means slower discharge."
+        },
+        {
+          "question": "With a large filter capacitor, the DC output voltage is close to the:",
+          "options": [
+            "rms value of the AC supply voltage",
+            "peak value of the rectified voltage",
+            "zero value of the rectified voltage",
+            "average of the input over each cycle"
+          ],
+          "answer": "B",
+          "explanation": "The capacitor charges to the peak."
+        },
+        {
+          "question": "Full-wave rectified output is easier to smooth than half-wave because the:",
+          "options": [
+            "pulses are all much taller",
+            "frequency is lower",
+            "gaps between pulses are shorter",
+            "diodes are more efficient"
+          ],
+          "answer": "C",
+          "explanation": "The capacitor has less time to discharge."
+        },
+        {
+          "question": "A transformer is used before a rectifier mainly to:",
+          "options": [
+            "change the frequency",
+            "change the AC voltage",
+            "convert AC into DC",
+            "store energy"
+          ],
+          "answer": "B",
+          "explanation": "It steps the voltage up or down as needed."
+        },
+        {
+          "question": "In a half-wave rectifier, the diode is reverse-biased when the:",
+          "options": [
+            "anode is negative",
+            "anode is positive",
+            "load is disconnected",
+            "frequency is high"
+          ],
+          "answer": "A",
+          "explanation": "No current then flows through the load."
+        },
+        {
+          "question": "A battery charger needs DC from the AC mains. The key component for this is a:",
+          "options": [
+            "transformer only",
+            "capacitor only",
+            "resistor only",
+            "rectifier"
+          ],
+          "answer": "D",
+          "explanation": "Batteries can be charged only with direct current."
+        },
+        {
+          "question": "If one diode in a centre-tap full-wave rectifier fails open, the circuit acts as a:",
+          "options": [
+            "full-wave rectifier",
+            "short circuit",
+            "half-wave rectifier",
+            "transformer"
+          ],
+          "answer": "C",
+          "explanation": "Only one half of each cycle reaches the load."
+        },
+        {
+          "question": "The rectified output across the load in a half-wave rectifier has:",
+          "options": [
+            "only one polarity",
+            "both polarities",
+            "no polarity",
+            "random polarity"
+          ],
+          "answer": "A",
+          "explanation": "The current through the load is always in one direction."
+        },
+        {
+          "question": "A pulsating DC output can be thought of as:",
+          "options": [
+            "a pure sine wave",
+            "a steady DC plus AC ripple",
+            "a square AC wave",
+            "zero average current"
+          ],
+          "answer": "B",
+          "explanation": "The filter removes most of the ripple."
+        },
+        {
+          "question": "The diode used in a rectifier must withstand the:",
+          "options": [
+            "average forward current only",
+            "frequency of the supply only",
+            "power of the load only",
+            "peak reverse voltage"
+          ],
+          "answer": "D",
+          "explanation": "Otherwise it may break down in reverse bias."
         }
       ]
     },
     {
       "week": 40,
-      "topic": "Revision - EM Waves",
+      "topic": "Revision – Electric Charges, Fields and Gauss's Law",
       "questions": [
         {
-          "question": "While a capacitor is charging, the displacement current between its plates is:",
+          "question": "A body has a charge of −3.2 × 10⁻¹⁸ C. It has gained:",
           "options": [
-            "Equal to the conduction current in the wires",
-            "Zero",
-            "Greater than the conduction current",
-            "Opposite in sign and twice as large"
+            "20 electrons",
+            "2 electrons",
+            "200 electrons",
+            "32 electrons"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "n = 3.2 × 10⁻¹⁸ ÷ 1.6 × 10⁻¹⁹."
         },
         {
-          "question": "An EM wave travels along +x with its electric field along y. Its magnetic field is along:",
+          "question": "Rubbing a glass rod with silk leaves the rod:",
           "options": [
-            "x",
-            "z",
-            "y",
-            "It has no magnetic field"
+            "negatively charged",
+            "uncharged",
+            "magnetised",
+            "positively charged"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Electrons move from the glass to the silk."
         },
         {
-          "question": "In an electromagnetic wave, the energy is:",
+          "question": "When a glass rod and silk are rubbed together, the total charge of the pair:",
           "options": [
-            "Carried only by the electric field",
-            "Carried only by the magnetic field",
-            "Zero on average",
-            "Shared equally between the electric and magnetic fields"
+            "becomes positive",
+            "stays zero",
+            "becomes negative",
+            "doubles each time"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Charge is conserved."
         },
         {
-          "question": "The average total energy density of an EM wave with electric field amplitude E₀ is:",
+          "question": "Two charges of +2 μC and +8 μC are 0.3 m apart in air. The force between them is:",
           "options": [
-            "½ε₀E₀²",
-            "ε₀E₀²",
-            "¼ε₀E₀²",
-            "½μ₀E₀²"
+            "1.6 N, attractive",
+            "0.16 N, repulsive",
+            "16 N, repulsive",
+            "1.6 N, repulsive"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "F = 9 × 10⁹ × 2 × 10⁻⁶ × 8 × 10⁻⁶ ÷ 0.09."
         },
         {
-          "question": "A microwave of frequency 3 × 10¹⁰ Hz has a wavelength of:",
+          "question": "Both charges between two particles are doubled and their separation is halved. The force becomes:",
           "options": [
-            "1 m",
-            "10 cm",
-            "1 cm",
-            "1 mm"
+            "4 times as large",
+            "16 times as large",
+            "8 times as large",
+            "the same"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "F ∝ q₁q₂/r²: 4 × 4."
         },
         {
-          "question": "X-rays have wavelengths roughly in the range:",
+          "question": "The force between two charges in a medium of dielectric constant 5 is:",
           "options": [
-            "400 nm to 700 nm",
-            "1 mm to 1 m",
-            "0.01 nm to 10 nm",
-            "More than 1 m"
+            "one-fifth of that in vacuum",
+            "five times that in vacuum",
+            "the same as in vacuum",
+            "twenty-five times smaller"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "F_medium = F_vacuum/K."
         },
         {
-          "question": "Ultraviolet radiation has wavelengths roughly in the range:",
+          "question": "Three equal charges sit at the corners of an equilateral triangle. The net force on a charge at the centre is:",
           "options": [
-            "400 nm to 700 nm",
-            "1 mm to 1 m",
-            "0.001 nm to 0.01 nm",
-            "10 nm to 400 nm"
+            "three times one force",
+            "twice one force",
+            "zero",
+            "the sum of magnitudes"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The three equal forces at 120° cancel."
         },
         {
-          "question": "Radio waves are produced by:",
+          "question": "The electric field 0.2 m from a point charge of 4 nC is:",
           "options": [
-            "Oscillating charges (currents) in antennas",
-            "Nuclear decay",
-            "Fast electrons hitting a metal target",
-            "Hot bodies only"
+            "900 N C⁻¹",
+            "180 N C⁻¹",
+            "9,000 N C⁻¹",
+            "90 N C⁻¹"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "E = 9 × 10⁹ × 4 × 10⁻⁹ ÷ 0.04."
         },
         {
-          "question": "X-rays are produced when:",
+          "question": "An electron is placed in a uniform field of 2 × 10⁴ N C⁻¹. The force on it is:",
           "options": [
-            "Charges oscillate in an antenna",
-            "Fast electrons strike a metal target",
-            "Nuclei decay",
-            "Molecules rotate"
+            "3.2 × 10⁻²³ N",
+            "1.25 × 10²³ N",
+            "2 × 10⁴ N",
+            "3.2 × 10⁻¹⁵ N"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "F = eE."
         },
         {
-          "question": "Television remote controls usually use:",
+          "question": "A proton and an electron are placed in the same uniform field. The proton's acceleration is:",
           "options": [
-            "Ultraviolet radiation",
-            "Infrared radiation",
-            "X-rays",
-            "Gamma rays"
+            "much greater",
+            "much smaller",
+            "the same",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The forces are equal but the proton is about 1,836 times heavier."
         },
         {
-          "question": "Ultraviolet lamps are used to:",
+          "question": "Where electric field lines are close together, the field is:",
           "options": [
-            "Kill germs in water",
-            "Cook food",
-            "Send TV signals",
-            "Take X-ray images"
+            "weak",
+            "zero",
+            "strong",
+            "reversed"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Line density shows field strength."
         },
         {
-          "question": "Gamma rays are used in medicine to:",
+          "question": "Electric field lines meet a conductor's surface at:",
           "options": [
-            "Look through skin for broken bones only",
-            "Treat cancer (radiotherapy)",
-            "Warm the body",
-            "Carry phone signals"
+            "45°",
+            "right angles",
+            "a tangent",
+            "any random angle"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "There is no field component along the surface in equilibrium."
         },
         {
-          "question": "The greenhouse effect warms the Earth because greenhouse gases trap:",
+          "question": "An electric dipole has charges ±5 nC separated by 2 mm. Its dipole moment is:",
           "options": [
-            "Ultraviolet radiation",
-            "Radio waves",
-            "Infrared radiation",
-            "X-rays"
+            "1 × 10⁻¹¹ C m",
+            "1 × 10⁻⁸ C m",
+            "2.5 × 10⁻¹² C m",
+            "1 × 10⁻⁵ C m"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "p = q × 2a = 5 × 10⁻⁹ × 2 × 10⁻³."
         },
         {
-          "question": "Microwaves have frequencies roughly in the range:",
+          "question": "At a large distance r, the electric field of a dipole falls off as:",
           "options": [
-            "1 Hz to 100 Hz",
-            "10¹⁸ Hz to 10²⁰ Hz",
-            "1 GHz to 300 GHz",
-            "400 THz to 750 THz"
+            "1/r²",
+            "1/r",
+            "1/r⁴",
+            "1/r³"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is faster than for a point charge."
         },
         {
-          "question": "Which electromagnetic waves have the highest frequency?",
+          "question": "A dipole of moment p sits in a uniform field E at 90° to the field. The torque on it is:",
           "options": [
-            "Gamma rays",
-            "Microwaves",
-            "Infrared",
-            "Radio waves"
+            "zero",
+            "pE/2",
+            "pE",
+            "2pE"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "τ = pE sin θ."
         },
         {
-          "question": "The speed of electromagnetic waves in a medium of permeability μ and permittivity ε is:",
+          "question": "In a uniform field, the net force on an electric dipole is:",
           "options": [
-            "√(με)",
-            "με",
-            "1/√(με)",
-            "√(μ/ε)"
+            "zero",
+            "pE",
+            "qE",
+            "2qE"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The forces on its two charges are equal and opposite."
         },
         {
-          "question": "The refractive index of a medium is related to its relative permeability and permittivity by:",
+          "question": "A dipole is in stable equilibrium in a uniform field when it is:",
           "options": [
-            "n = √(μᵣεᵣ)",
-            "n = μᵣεᵣ",
-            "n = μᵣ/εᵣ",
-            "n = 1/(μᵣεᵣ)"
+            "antiparallel to the field",
+            "parallel to the field",
+            "perpendicular to the field",
+            "at 45° to the field"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A small turn then produces a restoring torque."
         },
         {
-          "question": "Which visible colour has the longest wavelength?",
+          "question": "A uniform field of 200 N C⁻¹ passes through a 0.05 m² surface at 60° to the surface's normal. The flux is:",
           "options": [
-            "Violet",
-            "Blue",
-            "Green",
-            "Red"
+            "10 N m² C⁻¹",
+            "8.7 N m² C⁻¹",
+            "0 N m² C⁻¹",
+            "5 N m² C⁻¹"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Φ = EA cos 60°."
         },
         {
-          "question": "Light of frequency 5 × 10¹⁴ Hz has a wavelength in vacuum of:",
+          "question": "A closed surface contains charges of +3 μC and −1 μC. The flux through it is:",
           "options": [
-            "1.67 nm",
-            "60 nm",
-            "6000 nm",
-            "600 nm"
+            "(4 × 10⁻⁶)/ε₀",
+            "zero",
+            "(2 × 10⁻⁶)/ε₀",
+            "(3 × 10⁻⁶)/ε₀"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Only the net enclosed charge counts."
         },
         {
-          "question": "Electromagnetic waves are not deflected by electric or magnetic fields because they:",
+          "question": "A charge outside a closed surface contributes a net flux of:",
           "options": [
-            "Move too fast",
-            "Have mass",
-            "Are longitudinal",
-            "Carry no charge"
+            "zero",
+            "q/ε₀",
+            "q/(2ε₀)",
+            "2q/ε₀"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Every line that enters also leaves."
         },
         {
-          "question": "Maxwell concluded that light is an electromagnetic wave because:",
+          "question": "The field of an infinite line of charge with linear density λ falls off as:",
           "options": [
-            "Light is deflected by magnets",
-            "The predicted speed of EM waves equals the speed of light",
-            "Light carries charge",
-            "Light needs a medium"
+            "1/r²",
+            "1/r",
+            "1/r³",
+            "it stays constant"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "E = λ/(2πε₀r)."
         },
         {
-          "question": "An EM wave in vacuum has B₀ = 2 × 10⁻⁸ T. Its E₀ is:",
+          "question": "The field just outside an infinite plane sheet of charge density σ is:",
           "options": [
-            "0.67 V/m",
-            "6 V/m",
-            "6 × 10⁸ V/m",
-            "1.5 × 10⁻¹⁶ V/m"
+            "σ/ε₀",
+            "2σ/ε₀",
+            "σ/(4ε₀)",
+            "σ/(2ε₀)"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It does not depend on distance from the sheet."
         },
         {
-          "question": "Microwaves in ovens and radar are generated by devices such as the:",
+          "question": "Outside a uniformly charged thin spherical shell, the field is as if:",
           "options": [
-            "Photodiode",
-            "Rectifier",
-            "Magnetron (or klystron)",
-            "Transformer"
+            "all charge were at the centre",
+            "the charge were zero",
+            "the shell were a line",
+            "the charge were doubled"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This follows from Gauss's law."
         },
         {
-          "question": "Welders wear special goggles mainly to protect their eyes from:",
+          "question": "At any point within the hollow of a charged thin spherical shell, the electric field is:",
           "options": [
-            "Ultraviolet radiation",
-            "Radio waves",
-            "Microwaves",
-            "Sound"
+            "maximum at the centre",
+            "the same as outside",
+            "zero",
+            "uniform but non-zero"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A Gaussian surface inside encloses no charge."
         },
         {
-          "question": "Night-vision cameras mainly detect:",
+          "question": "A point charge q sits at the centre of a cube. The flux through one face is:",
           "options": [
-            "Ultraviolet radiation",
-            "X-rays",
-            "Gamma rays",
-            "Infrared radiation"
+            "q/ε₀",
+            "q/(3ε₀)",
+            "q/(6ε₀)",
+            "6q/ε₀"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "By symmetry, each of the six faces has an equal share."
         }
       ]
     },
