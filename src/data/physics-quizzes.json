@@ -8994,1075 +8994,1125 @@
     },
     {
       "week": 33,
-      "topic": "Kinetic Theory of Gases – Ideal Gas Equation, Gas Laws",
+      "topic": "Thermodynamics – Thermodynamic Processes",
       "questions": [
         {
-          "question": "Ideal gas equation:",
+          "question": "A quasi-static process is one that happens:",
           "options": [
-            "PV² = nRT",
-            "PV = RT",
-            "P/V = nRT",
-            "PV = nRT"
+            "so quickly no heat can flow at all",
+            "only in a perfectly sealed container",
+            "only at absolute zero temperature",
+            "so slowly the system stays in equilibrium"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is an idealisation used in thermodynamics."
         },
         {
-          "question": "Universal gas constant R value:",
+          "question": "In an isothermal process, the quantity kept constant is:",
           "options": [
-            "8.314 J/(mol·K)",
-            "1.38 × 10⁻²³",
-            "6.67 × 10⁻¹¹",
-            "3 × 10⁸"
+            "pressure",
+            "temperature",
+            "volume",
+            "heat"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "'Iso' means equal; 'thermal' refers to temperature."
         },
         {
-          "question": "Boltzmann constant k_B:",
+          "question": "For an ideal gas in an isothermal process, the change in internal energy is:",
           "options": [
-            "6.022 × 10²³",
-            "1.38 × 10⁻²³ J/K",
-            "8.314 J/(mol·K)",
-            "9.8"
+            "equal to the heat supplied",
+            "equal to the work done",
+            "always negative",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "U depends only on temperature."
         },
         {
-          "question": "Avogadro's number N_A:",
+          "question": "In an isothermal expansion of an ideal gas, the heat absorbed equals the:",
           "options": [
-            "1.38 × 10⁻²³",
-            "8.314",
-            "6.022 × 10²³",
-            "3 × 10⁸"
+            "change in internal energy",
+            "work done by the gas",
+            "increase in temperature",
+            "decrease in pressure"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "ΔU = 0, so ΔQ = ΔW."
         },
         {
-          "question": "R = :",
+          "question": "An ideal gas at 2 atm is compressed isothermally from 4 L to 2 L. Its new pressure is:",
           "options": [
-            "1/(N_A·k_B)",
-            "N_A / k_B",
-            "k_B / N_A",
-            "N_A · k_B"
+            "4 atm",
+            "1 atm",
+            "2 atm",
+            "8 atm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "PV is constant (Boyle's law)."
         },
         {
-          "question": "Boyle's law: at constant T:",
+          "question": "In an adiabatic process:",
           "options": [
-            "V/T = constant",
-            "PV = constant",
-            "P/T = constant",
-            "V = constant"
+            "the temperature stays constant",
+            "the volume stays constant",
+            "no heat enters or leaves the system",
+            "the pressure stays constant"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "ΔQ = 0."
         },
         {
-          "question": "Charles's law: at constant P:",
+          "question": "For an adiabatic process in an ideal gas:",
           "options": [
-            "V·P = T",
+            "PV^γ = constant",
             "PV = constant",
             "P/T = constant",
             "V/T = constant"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "γ = Cp/Cv."
         },
         {
-          "question": "Gay-Lussac's law: at constant V:",
+          "question": "When a gas expands adiabatically, its temperature:",
           "options": [
-            "V/T = constant",
-            "PV = constant",
-            "P/T = constant",
-            "PT = constant"
+            "rises",
+            "stays the same",
+            "doubles",
+            "falls"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It does work at the expense of its internal energy."
         },
         {
-          "question": "Avogadro's law: at same P and T, equal volumes of gases contain:",
+          "question": "In an adiabatic process, the first law becomes:",
           "options": [
-            "Equal number of molecules",
-            "Equal mass",
-            "Equal atoms",
-            "Equal density"
+            "ΔU = ΔQ",
+            "ΔU = −ΔW",
+            "ΔQ = ΔW",
+            "ΔU = 0"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Since ΔQ = 0."
         },
         {
-          "question": "Dalton's law of partial pressures:",
+          "question": "On a P–V diagram through the same point, an adiabatic curve is:",
           "options": [
-            "P is constant",
-            "Total P = sum of partial pressures",
-            "P = 1 atm",
-            "P varies linearly"
+            "less steep than an isothermal curve",
+            "identical to an isothermal curve",
+            "steeper than an isothermal curve",
+            "a horizontal straight line"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "γ > 1, so pressure changes faster."
         },
         {
-          "question": "At STP, 1 mole of ideal gas occupies:",
+          "question": "In an isochoric process, the quantity kept constant is:",
           "options": [
-            "11.2 L",
-            "1 L",
-            "22.4 L",
-            "24 L"
+            "pressure",
+            "volume",
+            "temperature",
+            "heat"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "'Choric' refers to space or volume."
         },
         {
-          "question": "At STP, T and P are:",
+          "question": "In an isochoric process, the work done by the gas is:",
           "options": [
-            "273.15 K and 1 atm",
-            "0 K and 1 atm",
-            "300 K and 1 atm",
-            "273 K and 0.1 atm"
+            "zero",
+            "PΔV",
+            "equal to the heat supplied",
+            "negative"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The volume does not change."
         },
         {
-          "question": "PV = nRT, T is in:",
+          "question": "In an isochoric process, the heat supplied to a gas goes entirely into:",
           "options": [
-            "Any unit",
-            "Celsius",
-            "Fahrenheit",
-            "Kelvin"
+            "doing work on the surroundings",
+            "expanding the gas",
+            "reducing its temperature",
+            "increasing its internal energy"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "ΔW = 0, so ΔQ = ΔU."
         },
         {
-          "question": "For real gases, ideal gas law holds best at:",
+          "question": "In an isobaric process, the quantity kept constant is:",
           "options": [
-            "Low pressure and high temperature",
-            "High pressure and low temperature",
-            "All conditions",
-            "Neither"
+            "volume",
+            "temperature",
+            "pressure",
+            "heat"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "'Baric' refers to pressure."
         },
         {
-          "question": "Van der Waals equation corrects for:",
+          "question": "Heat supplied to μ moles of an ideal gas in an isobaric process is:",
           "options": [
-            "Pressure only",
-            "Temperature",
-            "Molecular size and intermolecular forces",
-            "Volume only"
+            "μCpΔT",
+            "μCvΔT",
+            "μRΔT",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Part of it does work PΔV."
         },
         {
-          "question": "Van der Waals equation: (P + a/V²)(V - b) = :",
+          "question": "For a monatomic ideal gas, γ = Cp/Cv equals:",
           "options": [
-            "constant",
-            "nR",
-            "PV",
-            "nRT (per mole: RT)"
+            "7/5",
+            "5/3",
+            "4/3",
+            "1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Cv = (3/2)R and Cp = (5/2)R."
         },
         {
-          "question": "Gas at constant V: if T doubles, P:",
+          "question": "For a rigid diatomic ideal gas, γ equals:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Same",
-            "Quadruples"
+            "5/3",
+            "4/3",
+            "9/7",
+            "7/5"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Cv = (5/2)R and Cp = (7/2)R."
         },
         {
-          "question": "Gas at constant P: if T doubles, V:",
+          "question": "Air rushing out of a burst tyre feels cool because it:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Same",
-            "Quadruples"
+            "is compressed isothermally",
+            "absorbs heat from the rubber",
+            "expands adiabatically and cools",
+            "is heated at constant volume"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The expansion is too fast for heat to flow in."
         },
         {
-          "question": "Gas at constant T: if V doubles, P:",
+          "question": "A gas expands isothermally. To keep its temperature constant, it must:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Same",
-            "Quadruples"
+            "absorb heat from the surroundings",
+            "lose heat to the surroundings",
+            "be kept perfectly insulated",
+            "have its volume held fixed"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The heat supplies the work it does."
         },
         {
-          "question": "n in PV=nRT stands for:",
+          "question": "The work done by an ideal gas in an isothermal expansion from V₁ to V₂ is:",
           "options": [
-            "Avogadro's number",
-            "Number of molecules",
-            "Molar mass",
-            "Number of moles"
+            "μRT (V₂ − V₁)",
+            "μRT ln(V₂/V₁)",
+            "μR (V₂ − V₁)/T",
+            "P (V₁ − V₂)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It comes from integrating P dV with P = μRT/V."
         },
         {
-          "question": "PV = Nk_B T where N is:",
+          "question": "Work done by μ moles of ideal gas in an adiabatic change from T₁ to T₂ is:",
           "options": [
-            "Molar mass",
-            "Number of moles",
-            "Number of molecules",
-            "Mass"
+            "μR(T₂ − T₁)/(γ + 1)",
+            "μRT₁ ln(T₂/T₁)",
+            "μCp(T₁ − T₂)",
+            "μR(T₁ − T₂)/(γ − 1)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It equals the fall in internal energy."
         },
         {
-          "question": "Number density n = N/V; then P = :",
+          "question": "Fast compression of air in a diesel engine cylinder causes its temperature to:",
           "options": [
-            "NT",
-            "nk_B T",
-            "V/N",
-            "k_B/T"
+            "rise enough to ignite the fuel",
+            "fall below the freezing point",
+            "stay exactly the same as before",
+            "drop to absolute zero"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The compression is nearly adiabatic."
         },
         {
-          "question": "Ideal gas molecules exert no force on each other except during:",
+          "question": "A process in which a gas is heated in a rigid sealed container is:",
           "options": [
-            "Always",
-            "Free flight",
-            "Collisions (instantaneous)",
-            "Never"
+            "isobaric",
+            "isothermal",
+            "isochoric",
+            "adiabatic"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The volume cannot change."
         },
         {
-          "question": "Gas laws imply that at T=0 K:",
+          "question": "Water boiling in an open pan at sea level is close to:",
           "options": [
-            "Pressure or volume would be zero (linear extrapolation)",
-            "Gas becomes liquid",
-            "Nothing happens",
-            "Pressure is infinite"
+            "an isochoric process",
+            "an adiabatic process",
+            "an isobaric process",
+            "a process with no heat"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is at constant atmospheric pressure."
         },
         {
-          "question": "Molar mass M is related by: PV = (m/M)RT, where m is:",
+          "question": "Which process could not be represented by a single point moving on a P–V diagram?",
           "options": [
-            "Volume",
-            "Moles",
-            "Molecules",
-            "Mass of gas"
+            "A very rapid, non-equilibrium change",
+            "A slow, steady isothermal expansion",
+            "A slow, steady isobaric expansion",
+            "A slow, steady isochoric heating"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Only equilibrium states have defined P and V."
         }
       ]
     },
     {
       "week": 34,
-      "topic": "Kinetic Theory – Kinetic Energy & Temperature, Degrees of Freedom, Specific Heats",
+      "topic": "Thermodynamics – Heat Engines, Refrigerators and the Second Law",
       "questions": [
         {
-          "question": "Kinetic theory relates pressure to:",
+          "question": "A heat engine is a device that:",
           "options": [
-            "Temperature directly only",
-            "Mean squared speed",
-            "Density only",
-            "Volume only"
+            "converts work into heat in a cycle",
+            "moves heat from cold to hot",
+            "creates energy from nothing",
+            "converts heat into work in a cycle"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It takes heat from a hot reservoir and rejects some to a cold one."
         },
         {
-          "question": "P = (1/3)ρ<v²> where <v²> is:",
+          "question": "The efficiency of a heat engine taking in Q₁ and rejecting Q₂ is:",
           "options": [
-            "Mean squared speed",
-            "Average speed squared",
-            "RMS speed",
-            "Most probable speed"
+            "η = 1 + Q₂/Q₁",
+            "η = 1 − Q₂/Q₁",
+            "η = Q₂/Q₁",
+            "η = Q₁/Q₂ − 1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "W = Q₁ − Q₂ and η = W/Q₁."
         },
         {
-          "question": "Average translational KE per molecule at T:",
+          "question": "An engine absorbs 1,000 J and rejects 600 J each cycle. Its efficiency is:",
           "options": [
-            "(5/2)k_B T",
-            "k_B T",
-            "(1/2)k_B T",
-            "(3/2)k_B T"
+            "60%",
+            "167%",
+            "40%",
+            "1.67%"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "W = 400 J; 400 ÷ 1,000."
         },
         {
-          "question": "RMS speed v_rms = :",
+          "question": "That engine (1,000 J in, 600 J out) does work per cycle of:",
           "options": [
-            "√(2k_B T/m)",
-            "√(3k_B T/m)",
-            "√(k_B T/m)",
-            "k_B T/m"
+            "1,600 J",
+            "400 J",
+            "600 J",
+            "1,000 J"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "W = Q₁ − Q₂."
         },
         {
-          "question": "v_rms also = :",
+          "question": "The Kelvin–Planck statement says no process is possible whose sole result is:",
           "options": [
-            "√(2RT/M)",
-            "√(RT/M)",
-            "√(3RT/M)",
-            "RT/M"
+            "converting heat from a reservoir fully into work",
+            "transferring heat from a hot body to a cold one",
+            "converting work completely into heat",
+            "an increase in internal energy"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Some heat must always be rejected."
         },
         {
-          "question": "Most probable speed v_p = :",
+          "question": "The Clausius statement says no process is possible whose sole result is:",
           "options": [
-            "√(k_B T/m)",
-            "√(3k_B T/m)",
-            "√(2k_B T/m)",
-            "√(8k_B T/(πm))"
+            "transferring heat from a hotter to a colder body",
+            "converting work completely into heat",
+            "a gas expanding into a vacuum",
+            "transferring heat from a colder to a hotter body"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A refrigerator needs work to do this."
         },
         {
-          "question": "Mean speed v_avg = :",
+          "question": "A refrigerator works by:",
           "options": [
-            "√(8k_B T/(πm))",
-            "√(3k_B T/m)",
-            "√(2k_B T/m)",
-            "k_B T/m"
+            "moving heat from hot to cold with no work",
+            "creating cold energy inside",
+            "using work to move heat from cold to hot",
+            "destroying heat inside the cabinet"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is a heat engine run in reverse."
         },
         {
-          "question": "Order of speeds: v_p, v_avg, v_rms:",
+          "question": "The coefficient of performance of a refrigerator is:",
           "options": [
-            "v_rms < v_avg < v_p",
-            "v_p < v_avg < v_rms",
-            "All equal",
-            "v_avg > v_rms"
+            "α = Q₂/W",
+            "α = W/Q₂",
+            "α = Q₁/Q₂",
+            "α = 1 − Q₂/Q₁"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Q₂ is the heat extracted from the cold space."
         },
         {
-          "question": "Degree of freedom for monatomic gas:",
+          "question": "A refrigerator removes 600 J from its cold space using 200 J of work. Its coefficient of performance is:",
           "options": [
-            "7",
-            "5",
-            "6",
-            "3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Degree of freedom for diatomic gas at room T:",
-          "options": [
-            "5 (3 trans + 2 rot)",
+            "0.33",
             "3",
-            "7",
-            "6"
+            "4",
+            "800"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "600 ÷ 200."
         },
         {
-          "question": "Degree of freedom for nonlinear polyatomic gas:",
+          "question": "That refrigerator (600 J removed, 200 J work) releases heat to the kitchen of:",
           "options": [
-            "7",
-            "5",
-            "6 (3+3)",
-            "3"
+            "400 J",
+            "600 J",
+            "200 J",
+            "800 J"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Q₁ = Q₂ + W."
         },
         {
-          "question": "Energy per molecule per degree of freedom:",
+          "question": "The coefficient of performance of a refrigerator:",
           "options": [
-            "k_B T",
-            "(1/2)k_B T",
-            "(3/2)k_B T",
-            "R·T"
+            "can never be greater than 1",
+            "is always exactly 1",
+            "can be greater than 1",
+            "is always zero"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Unlike efficiency, it is not limited to 1."
         },
         {
-          "question": "Internal energy per mole U = :",
+          "question": "A reversible process is one that:",
           "options": [
-            "(5/2)RT",
-            "(3/2)RT",
-            "RT",
-            "(f/2)RT"
+            "can be undone, restoring system and surroundings",
+            "happens quickly with a lot of friction",
+            "can only ever go in one direction",
+            "always involves a free expansion of gas"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It must be quasi-static and free of dissipation."
         },
         {
-          "question": "For monatomic gas, C_v = :",
+          "question": "Real processes are irreversible mainly because of:",
           "options": [
-            "(5/2)R+R",
-            "(5/2)R",
-            "(3)R",
-            "(3/2)R"
+            "the first law of thermodynamics",
+            "friction and other dissipative effects",
+            "the lack of any heat transfer",
+            "the use of ideal gases only"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Free expansion and heat flow across finite temperature differences are also irreversible."
         },
         {
-          "question": "For monatomic gas, C_p = :",
+          "question": "A Carnot cycle consists of:",
           "options": [
-            "(3/2)R",
-            "(5/2)R",
-            "(7/2)R",
-            "R"
+            "two isochoric and two isobaric processes",
+            "four isothermal processes in a row",
+            "four adiabatic processes in a row",
+            "two isothermal and two adiabatic processes"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is a reversible cycle."
         },
         {
-          "question": "For diatomic gas at room T, C_v = :",
+          "question": "The efficiency of a Carnot engine working between T₁ and T₂ is:",
           "options": [
-            "(5/2)R",
-            "(3/2)R",
-            "(7/2)R",
-            "R"
+            "1 − T₂/T₁",
+            "1 − T₁/T₂",
+            "T₂/T₁",
+            "1 + T₂/T₁"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Temperatures must be in kelvin."
         },
         {
-          "question": "For diatomic gas at room T, γ = :",
+          "question": "A Carnot engine works between 500 K and 300 K. Its efficiency is:",
           "options": [
-            "4/3",
-            "5/3",
-            "7/5 = 1.4",
-            "2"
+            "60%",
+            "167%",
+            "40%",
+            "20%"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1 − 300/500."
         },
         {
-          "question": "Law of equipartition of energy says each DOF has energy:",
+          "question": "A Carnot engine working between 127 °C and 27 °C has an efficiency of:",
           "options": [
-            "(1/2)k_B T",
-            "k_B T",
-            "(3/2)k_B T",
-            "R·T"
+            "79%",
+            "21%",
+            "25%",
+            "75%"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "1 − 300/400."
         },
         {
-          "question": "For nonlinear polyatomic gas γ ≈ :",
+          "question": "Carnot's theorem states that no engine working between two temperatures can be:",
           "options": [
-            "7/5",
-            "4/3",
-            "5/3",
-            "2"
+            "more efficient than a Carnot engine",
+            "less efficient than a Carnot engine",
+            "reversible in any way",
+            "used to do work"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "All reversible engines between them have the same efficiency."
         },
         {
-          "question": "Mean free path λ = :",
+          "question": "A heat engine could only be 100% efficient if its cold reservoir were at:",
           "options": [
-            "d/n",
-            "1/(nd²)",
-            "1/(√2 π d² n)",
-            "π d² n"
+            "0 °C",
+            "the same temperature as the hot one",
+            "100 °C",
+            "0 K"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is impossible to reach."
         },
         {
-          "question": "As T increases at constant V, mean free path:",
+          "question": "The efficiency of a Carnot engine can be increased by:",
           "options": [
-            "Zero",
-            "Increases",
-            "Decreases",
-            "Unchanged (for ideal gas at fixed n)"
+            "raising the cold reservoir's temperature",
+            "lowering the cold reservoir's temperature",
+            "lowering the hot reservoir's temperature",
+            "using a less ideal working gas"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The ratio T₂/T₁ gets smaller."
         },
         {
-          "question": "As P increases at constant T, mean free path:",
+          "question": "A heat pump used to warm a house works like a:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Unchanged",
-            "Infinite"
+            "heat engine with no cold reservoir",
+            "Carnot engine run forwards as usual",
+            "simple electric resistance heater",
+            "refrigerator whose hot side is the house"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It moves heat from the cold outdoors into the house."
         },
         {
-          "question": "Brownian motion is due to:",
+          "question": "A gas expanding freely into a vacuum is an example of:",
           "options": [
-            "Electromagnetic forces",
-            "Gravity",
-            "Random molecular collisions",
-            "Nuclear forces"
+            "a reversible process",
+            "an irreversible process",
+            "a quasi-static process",
+            "an isobaric process"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It does not pass through equilibrium states."
         },
         {
-          "question": "If RMS speed is v at T, at 4T it is:",
+          "question": "A car petrol engine is an example of:",
           "options": [
-            "16v",
-            "4v",
-            "v/2",
-            "2v"
+            "an internal combustion engine",
+            "an external combustion engine",
+            "a refrigerator",
+            "a Carnot engine"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The fuel burns inside the cylinder."
         },
         {
-          "question": "Temperature is a measure of:",
+          "question": "Leaving a refrigerator door open in a closed room will, over time:",
           "options": [
-            "Mass",
-            "Average KE of molecules",
-            "Volume",
-            "Density"
+            "make the room much cooler",
+            "keep the room's temperature unchanged",
+            "make the room slightly warmer",
+            "turn the room into a freezer"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The work done by the motor also ends up as heat."
+        },
+        {
+          "question": "A steam turbine in a power station is a heat engine whose cold reservoir is usually:",
+          "options": [
+            "the cooling water or air",
+            "the boiler furnace",
+            "the turbine blades",
+            "the electricity grid"
+          ],
+          "answer": "A",
+          "explanation": "This is why power stations are often near rivers or the sea."
         }
       ]
     },
     {
       "week": 35,
-      "topic": "Oscillations – Simple Harmonic Motion (SHM), Displacement, Velocity, Acceleration",
+      "topic": "Kinetic Theory – Gas Laws and the Pressure of an Ideal Gas",
       "questions": [
         {
-          "id": "p11-w35-q1",
-          "question": "A motion that repeats itself at regular intervals of time is called:",
+          "question": "The number of particles in one mole of a substance is about:",
           "options": [
-            "Rotational motion",
-            "Periodic motion",
-            "Translational motion",
-            "Random motion"
+            "6.02 × 10²³",
+            "6.02 × 10⁻²³",
+            "1.38 × 10²³",
+            "8.31 × 10²³"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This is Avogadro's number."
         },
         {
-          "id": "p11-w35-q2",
-          "question": "The motion of a particle in SHM is characterized by:",
+          "question": "The ideal gas equation written in terms of the number of molecules N is:",
           "options": [
-            "Constant velocity",
-            "Constant acceleration",
-            "Acceleration ∝ displacement (opposite direction)",
-            "Zero acceleration"
+            "PV = Nk_B/T",
+            "PV = Nk_BT",
+            "PV = NRT",
+            "P = Nk_BTV"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "k_B is Boltzmann's constant."
         },
         {
-          "id": "p11-w35-q3",
-          "question": "The general equation of SHM is x(t) = :",
+          "question": "Boltzmann's constant k_B is about:",
           "options": [
-            "At + B",
-            "A sin(ωt + φ)",
-            "A e^(ωt)",
-            "A/t"
+            "8.31 J/K",
+            "6.02 × 10²³ J/K",
+            "6.63 × 10⁻³⁴ J/K",
+            "1.38 × 10⁻²³ J/K"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "k_B = R/N_A."
         },
         {
-          "id": "p11-w35-q4",
-          "question": "In SHM, A denotes:",
+          "question": "At standard temperature and pressure (273 K, 1 atm), one mole of an ideal gas occupies about:",
           "options": [
-            "Angular frequency",
-            "Period",
-            "Phase",
-            "Amplitude"
+            "2.24 L",
+            "224 L",
+            "22.4 L",
+            "1 L"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This is the molar volume at STP."
         },
         {
-          "id": "p11-w35-q5",
-          "question": "The angular frequency ω relates to time period T by:",
+          "question": "Boyle's law states that, for a fixed mass of gas at constant temperature:",
           "options": [
-            "ω = 2π/T",
-            "ω = T/2π",
-            "ω = πT",
-            "ω = T²"
+            "PV is constant",
+            "P/V is constant",
+            "V/T is constant",
+            "P/T is constant"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Pressure and volume are inversely proportional."
         },
         {
-          "id": "p11-w35-q6",
-          "question": "Frequency f and time period T are related by:",
+          "question": "Charles's law states that, for a fixed mass of gas at constant pressure:",
           "options": [
-            "f = 2T",
-            "f = T",
-            "f = T²",
-            "f = 1/T"
+            "V ∝ 1/T",
+            "V ∝ T",
+            "P ∝ V",
+            "PV ∝ 1/T"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "T must be in kelvin."
         },
         {
-          "id": "p11-w35-q7",
-          "question": "The SI unit of angular frequency is:",
+          "question": "A gas occupies 2 L at 300 K. At constant pressure, at 600 K it occupies:",
           "options": [
-            "rad/s",
-            "Hz",
-            "s",
-            "m/s"
+            "1 L",
+            "2 L",
+            "8 L",
+            "4 L"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "V doubles when absolute temperature doubles."
         },
         {
-          "id": "p11-w35-q8",
-          "question": "In SHM, the velocity at displacement x from mean position is v = :",
+          "question": "Avogadro's hypothesis states that equal volumes of all gases at the same temperature and pressure contain:",
           "options": [
-            "ωA",
-            "ω√(A² - x²)",
-            "ωx",
-            "ω/A"
+            "equal numbers of molecules",
+            "equal masses of gas",
+            "equal numbers of atoms in total",
+            "equal amounts of energy"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It follows from PV = Nk_BT."
         },
         {
-          "id": "p11-w35-q9",
-          "question": "The maximum velocity in SHM occurs at:",
+          "question": "Dalton's law of partial pressures states that the total pressure of a gas mixture is:",
           "options": [
-            "Extreme position",
-            "Quarter amplitude",
-            "Mean position",
-            "Anywhere"
+            "the product of the partial pressures",
+            "the largest of the partial pressures",
+            "the sum of the partial pressures",
+            "the average of the partial pressures"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Each gas behaves as if alone."
         },
         {
-          "id": "p11-w35-q10",
-          "question": "The maximum velocity v_max in SHM = :",
+          "question": "Air is about 78% nitrogen. At sea level (101 kPa), the partial pressure of nitrogen is about:",
           "options": [
-            "A/ω",
-            "ω²A",
-            "ωA²",
-            "ωA"
+            "101 kPa",
+            "21 kPa",
+            "79 kPa",
+            "7.8 kPa"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "0.78 × 101."
         },
         {
-          "id": "p11-w35-q11",
-          "question": "The acceleration in SHM is a = :",
+          "question": "Real gases behave most like ideal gases at:",
           "options": [
-            "-ω²x",
-            "-ωx",
-            "ω²x",
-            "-x"
+            "low pressure and high temperature",
+            "high pressure and low temperature",
+            "high pressure and high temperature",
+            "very low temperature only"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Molecules are then far apart and fast."
         },
         {
-          "id": "p11-w35-q12",
-          "question": "The maximum acceleration a_max in SHM = :",
+          "question": "One assumption of the kinetic theory of gases is that collisions between molecules are:",
           "options": [
-            "ωA",
-            "ω²A",
-            "ω²A²",
-            "A/ω"
+            "perfectly inelastic",
+            "very rare",
+            "impossible",
+            "perfectly elastic"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Kinetic energy is conserved in each collision."
         },
         {
-          "id": "p11-w35-q13",
-          "question": "At the mean position in SHM, acceleration is:",
+          "question": "Kinetic theory assumes that, apart from during collisions, the forces between gas molecules are:",
           "options": [
-            "Maximum",
-            "Half of maximum",
-            "Zero",
-            "Infinite"
+            "very large",
+            "negligible",
+            "always attractive",
+            "always repulsive"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Molecules move in straight lines between collisions."
         },
         {
-          "id": "p11-w35-q14",
-          "question": "At extreme positions in SHM, velocity is:",
+          "question": "Gas pressure on the walls of a container is caused by:",
           "options": [
-            "Maximum",
-            "Zero",
-            "Half of maximum",
-            "Infinite"
+            "molecules sticking to the walls",
+            "the weight of the container",
+            "the walls attracting the molecules",
+            "molecules colliding with the walls"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Each collision transfers momentum."
         },
         {
-          "id": "p11-w35-q15",
-          "question": "The phase (ωt + φ) of SHM determines:",
+          "question": "The pressure of an ideal gas is given by:",
           "options": [
-            "Amplitude only",
-            "Time period",
-            "State of the particle at time t",
-            "Frequency"
+            "P = 3nm(v²)avg",
+            "P = (1/3)nm(v²)avg",
+            "P = (1/3)nmv",
+            "P = nm/(v²)avg"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "n is the number of molecules per unit volume."
         },
         {
-          "id": "p11-w35-q16",
-          "question": "In SHM, displacement and acceleration are:",
+          "question": "In terms of density ρ, the pressure of an ideal gas is:",
           "options": [
-            "Out of phase by π",
-            "In same phase",
-            "Out of phase by π/2",
-            "Unrelated"
+            "P = (1/3)ρv_rms²",
+            "P = 3ρv_rms²",
+            "P = ρv_rms",
+            "P = (1/3)ρ/v_rms²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "ρ = nm."
         },
         {
-          "id": "p11-w35-q17",
-          "question": "In SHM, velocity and displacement differ in phase by:",
+          "question": "44 g of carbon dioxide (molar mass 44 g/mol) contains:",
           "options": [
-            "0",
-            "2π",
-            "π",
-            "π/2"
+            "44 moles of molecules",
+            "2 moles of molecules",
+            "1 mole of molecules",
+            "0.5 mole of molecules"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "n = mass ÷ molar mass."
         },
         {
-          "id": "p11-w35-q18",
-          "question": "SHM is a special case of:",
+          "question": "2 moles of a gas contain about:",
           "options": [
-            "Linear motion",
-            "Rotational motion",
-            "Uniform circular motion projected on a diameter",
-            "Projectile motion"
+            "1.2 × 10²⁴ molecules",
+            "6.0 × 10²³ molecules",
+            "3.0 × 10²³ molecules",
+            "12 × 10²⁴ molecules"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "2 × 6.02 × 10²³."
         },
         {
-          "id": "p11-w35-q19",
-          "question": "If x = A cos(ωt), the particle starts from:",
+          "question": "The random zigzag motion of tiny particles suspended in a fluid, which supports kinetic theory, is called:",
           "options": [
-            "Mean position",
-            "Extreme position",
-            "Quarter amplitude",
-            "3A/4"
+            "Newtonian motion",
+            "projectile motion",
+            "uniform motion",
+            "Brownian motion"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is caused by uneven molecular impacts."
         },
         {
-          "id": "p11-w35-q20",
-          "question": "If x = A sin(ωt), the particle at t=0 is at:",
+          "question": "If the volume of a gas is halved at constant temperature, the pressure doubles because:",
           "options": [
-            "Mean position moving towards +A",
-            "Extreme position",
-            "Quarter amplitude",
-            "3A/4"
+            "molecules move twice as fast",
+            "molecules hit the walls more often",
+            "molecules become heavier",
+            "the temperature also doubles"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "There are more molecules per unit volume."
         },
         {
-          "id": "p11-w35-q21",
-          "question": "The time period T of SHM is independent of:",
+          "question": "If a gas is heated in a sealed rigid container, its pressure rises because molecules:",
           "options": [
-            "Length",
-            "Mass",
-            "Spring constant",
-            "Amplitude"
+            "become larger in size as they warm",
+            "stick together in bigger groups",
+            "hit the walls faster and more often",
+            "lose some of their kinetic energy"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Their average speed increases."
         },
         {
-          "id": "p11-w35-q22",
-          "question": "Two SHMs are said to be in phase if their phase difference is:",
+          "question": "The ideal gas equation in terms of moles is:",
           "options": [
-            "π",
-            "0 or 2π",
-            "π/2",
-            "π/4"
+            "PV = μR/T",
+            "PV = μRT",
+            "P = μRTV",
+            "PV = μk_B"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "R = N_A k_B."
         },
         {
-          "id": "p11-w35-q23",
-          "question": "The phase constant φ in SHM depends on:",
+          "question": "A gas at 300 K and 1 atm is heated to 600 K in a sealed rigid container. Its pressure becomes:",
           "options": [
-            "Amplitude",
-            "Frequency",
-            "Initial conditions of motion",
-            "Mass"
+            "2 atm",
+            "0.5 atm",
+            "1 atm",
+            "4 atm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "P ∝ T at constant volume."
         },
         {
-          "id": "p11-w35-q24",
-          "question": "A particle executes SHM with amplitude 5 cm and frequency 2 Hz. Max velocity = :",
+          "question": "Gases can be compressed much more than liquids because:",
           "options": [
-            "2π cm/s",
-            "10 cm/s",
-            "5π cm/s",
-            "20π cm/s"
+            "their molecules are very large",
+            "their molecules do not move",
+            "they have no mass",
+            "their molecules are far apart"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Most of a gas's volume is empty space."
         },
         {
-          "id": "p11-w35-q25",
-          "question": "Dimensions of angular frequency are:",
+          "question": "The size of a molecule is of the order of:",
           "options": [
-            "[T⁻¹]",
-            "[LT⁻¹]",
-            "[T]",
-            "[MLT⁻²]"
+            "10⁻³ m",
+            "10⁻⁶ m",
+            "10⁻¹⁰ m",
+            "10⁻²⁰ m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "That is about 1 ångström."
         }
       ]
     },
     {
       "week": 36,
-      "topic": "Oscillations – Energy in SHM, Time Period of Spring & Pendulum",
+      "topic": "Kinetic Theory – Temperature, Equipartition and Mean Free Path",
       "questions": [
         {
-          "id": "p11-w36-q1",
-          "question": "The kinetic energy in SHM at displacement x is:",
+          "question": "The average translational kinetic energy of a gas molecule is:",
           "options": [
-            "mω²A²",
-            "½mω²A²",
-            "½mω²x²",
-            "½mω²(A² - x²)"
+            "(3/2)k_BT",
+            "(1/2)k_BT",
+            "3k_BT",
+            "(5/2)k_BT"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It depends only on temperature."
         },
         {
-          "id": "p11-w36-q2",
-          "question": "The potential energy in SHM at displacement x is:",
+          "question": "At 300 K, the average translational kinetic energy of a gas molecule is about:",
           "options": [
-            "mω²x",
-            "½mω²A²",
-            "½mω²(A² - x²)",
-            "½mω²x²"
+            "6.2 × 10⁻²³ J",
+            "4.1 × 10⁻²¹ J",
+            "6.2 × 10⁻²¹ J",
+            "6.2 × 10²¹ J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "1.5 × 1.38 × 10⁻²³ × 300."
         },
         {
-          "id": "p11-w36-q3",
-          "question": "The total mechanical energy in SHM is:",
+          "question": "Absolute temperature is proportional to the:",
           "options": [
-            "mω²A",
-            "½mω²x²",
-            "½mω²A²",
-            "zero"
+            "total mass of all the molecules",
+            "average size of the gas molecules",
+            "average kinetic energy of the molecules",
+            "number of molecules in the gas"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is the kinetic interpretation of temperature."
         },
         {
-          "id": "p11-w36-q4",
-          "question": "In SHM, total energy is:",
+          "question": "The root mean square speed of gas molecules is:",
           "options": [
-            "Conserved",
-            "Increasing",
-            "Decreasing",
-            "Zero"
+            "v_rms = √(3RT/M)",
+            "v_rms = √(RT/3M)",
+            "v_rms = 3RT/M",
+            "v_rms = √(3M/RT)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "M is the molar mass in kg/mol."
         },
         {
-          "id": "p11-w36-q5",
-          "question": "Maximum KE in SHM occurs at:",
+          "question": "If the absolute temperature of a gas is made four times as large, v_rms becomes:",
           "options": [
-            "Extreme position",
-            "Mean position",
-            "Quarter amplitude",
-            "Anywhere"
+            "four times as large",
+            "sixteen times as large",
+            "half as large",
+            "twice as large"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "v_rms ∝ √T."
         },
         {
-          "id": "p11-w36-q6",
-          "question": "Maximum PE in SHM occurs at:",
+          "question": "At the same temperature, hydrogen (M = 2) and oxygen (M = 32) molecules have v_rms in the ratio:",
           "options": [
-            "Quarter amplitude",
-            "Mean position",
-            "Extreme position",
-            "Anywhere"
+            "1 : 4",
+            "4 : 1",
+            "16 : 1",
+            "1 : 16"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "v_rms ∝ 1/√M."
         },
         {
-          "id": "p11-w36-q7",
-          "question": "At mean position, PE is:",
+          "question": "At the same temperature, hydrogen and oxygen molecules have average kinetic energies that are:",
           "options": [
-            "Zero",
-            "Maximum",
-            "Half of total",
-            "Equal to KE"
+            "in the ratio 16 : 1",
+            "in the ratio 4 : 1",
+            "in the ratio 1 : 16",
+            "equal"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Average KE depends only on T."
         },
         {
-          "id": "p11-w36-q8",
-          "question": "At x = A/√2, KE equals:",
+          "question": "The Moon has almost no atmosphere mainly because:",
           "options": [
-            "Twice PE",
-            "PE",
-            "Half of PE",
-            "Zero"
+            "the Moon is too cold for gases to exist",
+            "gas molecules there can exceed its escape speed",
+            "the Moon has no gravity at all",
+            "sunlight destroys all gases there"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Its escape speed is only about 2.4 km/s."
         },
         {
-          "id": "p11-w36-q9",
-          "question": "The frequency of KE oscillation in SHM compared to displacement is:",
+          "question": "A degree of freedom is:",
           "options": [
-            "Quadruple",
-            "Same",
-            "Half",
-            "Double"
+            "an independent way a molecule can store energy",
+            "the total number of atoms in a molecule",
+            "the speed of a molecule in one direction",
+            "the space a molecule takes up"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Examples are translation, rotation and vibration."
         },
         {
-          "id": "p11-w36-q10",
-          "question": "The time period of a spring-mass system is T = :",
+          "question": "A monatomic gas molecule, such as helium, has:",
           "options": [
-            "√(m/k)",
-            "2π√(k/m)",
-            "π√(m/k)",
-            "2π√(m/k)"
+            "5 translational degrees of freedom",
+            "3 rotational degrees of freedom",
+            "3 translational degrees of freedom",
+            "no degrees of freedom"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It can move along x, y and z."
         },
         {
-          "id": "p11-w36-q11",
-          "question": "The frequency of a spring-mass system is f = :",
+          "question": "A rigid diatomic molecule, such as nitrogen, has:",
           "options": [
-            "√(k/m)",
-            "2π√(k/m)",
-            "(1/2π)√(k/m)",
-            "(1/2π)√(m/k)"
+            "5 degrees of freedom",
+            "3 degrees of freedom",
+            "6 degrees of freedom",
+            "7 degrees of freedom"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "3 translational and 2 rotational."
         },
         {
-          "id": "p11-w36-q12",
-          "question": "If mass is doubled in spring-mass system, time period becomes:",
+          "question": "The law of equipartition of energy states that each degree of freedom has an average energy of:",
           "options": [
-            "√2 times",
-            "2 times",
-            "½ times",
-            "unchanged"
+            "(3/2)k_BT",
+            "k_BT",
+            "2k_BT",
+            "(1/2)k_BT"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This holds in thermal equilibrium."
         },
         {
-          "id": "p11-w36-q13",
-          "question": "If spring constant is quadrupled, time period:",
+          "question": "The molar specific heat at constant volume of a monatomic ideal gas is:",
           "options": [
-            "Doubles",
-            "Halves",
-            "Quadruples",
-            "Unchanged"
+            "(5/2)R",
+            "(3/2)R",
+            "3R",
+            "(7/2)R"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "U = (3/2)RT per mole."
         },
         {
-          "id": "p11-w36-q14",
-          "question": "Two identical springs in parallel have effective k = :",
+          "question": "The molar specific heat at constant volume of a rigid diatomic gas is:",
           "options": [
-            "k",
-            "k/2",
-            "2k",
-            "4k"
+            "(3/2)R",
+            "(7/2)R",
+            "(5/2)R",
+            "3R"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It has 5 degrees of freedom."
         },
         {
-          "id": "p11-w36-q15",
-          "question": "Two identical springs in series have effective k = :",
+          "question": "If a diatomic molecule also vibrates, its Cv becomes:",
           "options": [
-            "2k",
-            "k/2",
-            "k",
-            "4k"
+            "(5/2)R",
+            "(7/2)R",
+            "(3/2)R",
+            "R"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Vibration adds kinetic and potential energy terms."
         },
         {
-          "id": "p11-w36-q16",
-          "question": "Time period of simple pendulum T = :",
+          "question": "The molar specific heat of most solids at room temperature is about:",
           "options": [
-            "2π√(L/g)",
-            "2π√(g/L)",
-            "π√(L/g)",
-            "√(L/g)"
+            "3R",
+            "(3/2)R",
+            "R/2",
+            "6R"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is the Dulong–Petit law."
         },
         {
-          "id": "p11-w36-q17",
-          "question": "The period of pendulum is independent of:",
+          "question": "For a monatomic ideal gas, Cp is:",
           "options": [
-            "Amplitude for small angles",
-            "Length",
-            "g",
-            "Mass of bob"
+            "(3/2)R",
+            "(7/2)R",
+            "3R",
+            "(5/2)R"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Cp = Cv + R."
         },
         {
-          "id": "p11-w36-q18",
-          "question": "If length of pendulum is quadrupled, its time period:",
+          "question": "The total translational kinetic energy of 1 mole of a monatomic ideal gas at 300 K is about:",
           "options": [
-            "Unchanged",
-            "Halves",
-            "Quadruples",
-            "Doubles"
+            "370 J",
+            "37,000 J",
+            "3,700 J",
+            "2,500 J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "(3/2) × 8.31 × 300 ≈ 3,740 J."
         },
         {
-          "id": "p11-w36-q19",
-          "question": "On the Moon (g_moon = g/6), pendulum period compared to Earth:",
+          "question": "To double v_rms of a gas initially at 300 K, its temperature must be raised to:",
           "options": [
-            "6 times",
-            "√6 times",
-            "1/√6 times",
-            "Same"
+            "1,200 K",
+            "600 K",
+            "900 K",
+            "2,400 K"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "v_rms ∝ √T, so T must be four times as large."
         },
         {
-          "id": "p11-w36-q20",
-          "question": "A second's pendulum has time period:",
+          "question": "The mean free path of a gas molecule is the:",
           "options": [
-            "0.5 s",
-            "1 s",
-            "2 s",
-            "4 s"
+            "total distance it travels each second",
+            "average distance it travels between collisions",
+            "diameter of the molecule itself",
+            "distance between the container walls"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is typically about 10⁻⁷ m in air at room conditions."
         },
         {
-          "id": "p11-w36-q21",
-          "question": "Length of second's pendulum on Earth ≈ :",
+          "question": "The mean free path is given by:",
           "options": [
-            "99.4 cm",
-            "100 cm",
-            "50 cm",
-            "25 cm"
+            "l = √2 nπd²",
+            "l = √2/(nπd²)",
+            "l = 1/(√2 nd)",
+            "l = 1/(√2 nπd²)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "n is the number density and d the molecular diameter."
         },
         {
-          "id": "p11-w36-q22",
-          "question": "A pendulum at equator vs poles:",
+          "question": "If the number density of a gas is reduced, the mean free path:",
           "options": [
-            "Same period",
-            "Shorter period at equator",
-            "Longer period at equator",
-            "Stops"
+            "decreases",
+            "stays the same",
+            "increases",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "There are fewer molecules to collide with."
         },
         {
-          "id": "p11-w36-q23",
-          "question": "The SHM assumption for pendulum requires:",
+          "question": "Molecules with a larger diameter have a:",
           "options": [
-            "Small angular displacement",
-            "Large amplitude",
-            "Constant tension",
-            "Frictionless string"
+            "shorter mean free path",
+            "longer mean free path",
+            "mean free path that is unchanged",
+            "mean free path of zero"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "l ∝ 1/d²."
         },
         {
-          "id": "p11-w36-q24",
-          "question": "Spring potential energy at extension x is:",
+          "question": "A gas smell spreads across a room more slowly than molecular speeds suggest because molecules:",
           "options": [
-            "kx",
-            "½kx²",
-            "kx²",
-            "½k x"
+            "move very slowly at room temperature",
+            "collide very often and change direction",
+            "stick to each other in the air",
+            "travel only upwards"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Their mean free path is very short."
         },
         {
-          "id": "p11-w36-q25",
-          "question": "A 2 kg mass on spring of k = 200 N/m. Frequency ≈ :",
+          "question": "Monatomic gases have a higher γ than diatomic gases because they have:",
           "options": [
-            "2π Hz",
-            "10 Hz",
-            "20 Hz",
-            "(1/2π) × 10 Hz"
+            "more degrees of freedom",
+            "heavier molecules",
+            "stronger intermolecular forces",
+            "fewer degrees of freedom"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "γ = 1 + 2/f, where f is the number of degrees of freedom."
         }
       ]
     },
