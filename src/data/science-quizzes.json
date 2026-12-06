@@ -72747,1025 +72747,1125 @@
   "10": [
     {
       "week": 1,
-      "topic": "Chemical Reactions and Equations",
+      "topic": "Chemical Reactions and Equations – Writing and Balancing Equations",
       "questions": [
         {
-          "question": "Which of the following is an example of a combination reaction?",
+          "question": "Which observation shows that a chemical reaction has taken place?",
           "options": [
-            "2H₂ + O₂ → 2H₂O",
-            "CaCO₃ → CaO + CO₂",
-            "Zn + CuSO₄ → ZnSO₄ + Cu",
-            "Na₂CO₃ + HCl → NaCl + H₂O + CO₂"
+            "ice melts into water",
+            "a gas is given off",
+            "sugar dissolves in tea",
+            "a glass bottle breaks"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Other signs include a colour change, a temperature change and a precipitate forming."
         },
         {
-          "question": "In the reaction 2Fe + 3Cl₂ → 2FeCl₃, what is the coefficient of Cl₂?",
+          "question": "When magnesium ribbon burns in air, it:",
           "options": [
-            "1",
+            "burns with a dull red flame",
+            "melts without changing at all",
+            "turns into a shiny liquid metal",
+            "burns with a dazzling white flame"
+          ],
+          "answer": "D",
+          "explanation": "Never look directly at the flame, as it can harm your eyes."
+        },
+        {
+          "question": "Burning magnesium forms a white powder of:",
+          "options": [
+            "magnesium chloride",
+            "magnesium oxide",
+            "magnesium carbonate",
+            "magnesium hydroxide"
+          ],
+          "answer": "B",
+          "explanation": "2Mg + O₂ → 2MgO."
+        },
+        {
+          "question": "A chemical equation is balanced so that it obeys the law of:",
+          "options": [
+            "conservation of mass",
+            "constant proportions",
+            "conservation of energy",
+            "multiple proportions"
+          ],
+          "answer": "A",
+          "explanation": "Atoms are neither created nor destroyed in a reaction."
+        },
+        {
+          "question": "To balance Fe + H₂O → Fe₃O₄ + H₂, the numbers in front of each substance should be:",
+          "options": [
+            "1, 1, 1, 1",
+            "3, 2, 1, 2",
+            "3, 4, 1, 4",
+            "2, 4, 1, 4"
+          ],
+          "answer": "C",
+          "explanation": "3Fe + 4H₂O → Fe₃O₄ + 4H₂."
+        },
+        {
+          "question": "In a chemical equation, the state symbol (aq) means:",
+          "options": [
+            "dissolved in water",
+            "a pure liquid substance",
+            "a gas bubbling off",
+            "a solid precipitate"
+          ],
+          "answer": "A",
+          "explanation": "'aq' is short for aqueous. The others are (l), (g) and (s)."
+        },
+        {
+          "question": "In Zn + H₂SO₄ → ZnSO₄ + H₂, the gas produced is:",
+          "options": [
+            "oxygen",
+            "chlorine",
+            "carbon dioxide",
+            "hydrogen"
+          ],
+          "answer": "D",
+          "explanation": "Zinc displaces hydrogen from the acid."
+        },
+        {
+          "question": "In 2H₂ + O₂ → 2H₂O, the number of oxygen molecules that react with 4 hydrogen molecules is:",
+          "options": [
+            "4",
             "2",
+            "1",
+            "8"
+          ],
+          "answer": "B",
+          "explanation": "The ratio of H₂ to O₂ is 2 : 1."
+        },
+        {
+          "question": "The balanced equation for methane burning in oxygen is:",
+          "options": [
+            "CH₄ + O₂ → CO₂ + H₂O",
+            "CH₄ + 2O₂ → CO₂ + H₂O",
+            "CH₄ + 2O₂ → CO₂ + 2H₂O",
+            "CH₄ + O₂ → CO₂ + 2H₂O"
+          ],
+          "answer": "C",
+          "explanation": "Each side has 1 C, 4 H and 4 O."
+        },
+        {
+          "question": "Writing 'heat' or Δ above the arrow in an equation shows that:",
+          "options": [
+            "the reaction gives out heat",
+            "heat is needed for the reaction",
+            "the products are very hot",
+            "the reaction cannot happen"
+          ],
+          "answer": "B",
+          "explanation": "Other conditions, such as a catalyst or sunlight, can also be written there."
+        },
+        {
+          "question": "State symbols are included in equations because they:",
+          "options": [
+            "give more information about the reaction",
+            "change how many atoms there are",
+            "make the equation balanced",
+            "show the colour of each substance"
+          ],
+          "answer": "A",
+          "explanation": "They show whether each substance is solid, liquid, gas or dissolved."
+        },
+        {
+          "question": "Mixing lead nitrate and potassium iodide solutions gives a yellow precipitate of:",
+          "options": [
+            "potassium nitrate",
+            "lead nitrate",
+            "potassium iodide",
+            "lead iodide"
+          ],
+          "answer": "D",
+          "explanation": "Potassium nitrate stays dissolved."
+        },
+        {
+          "question": "When dilute hydrochloric acid is added to zinc granules, the test tube:",
+          "options": [
+            "becomes cold and turns blue",
+            "stays the same temperature",
+            "becomes warm and bubbles form",
+            "turns milky white at once"
+          ],
+          "answer": "C",
+          "explanation": "Hydrogen gas is given off and heat is released."
+        },
+        {
+          "question": "The balanced equation for sodium reacting with chlorine is:",
+          "options": [
+            "2Na + Cl₂ → 2NaCl",
+            "Na + Cl₂ → NaCl₂",
+            "Na + Cl₂ → 2NaCl",
+            "2Na + 2Cl₂ → 2NaCl"
+          ],
+          "answer": "A",
+          "explanation": "Chlorine exists as Cl₂ molecules."
+        },
+        {
+          "question": "To balance Al + O₂ → Al₂O₃, the numbers in front of each substance should be:",
+          "options": [
+            "2, 3, 1",
+            "4, 3, 2",
+            "4, 2, 2",
+            "2, 2, 1"
+          ],
+          "answer": "B",
+          "explanation": "4Al + 3O₂ → 2Al₂O₃ gives 4 Al and 6 O on each side."
+        },
+        {
+          "question": "In the balanced equation for propane burning, C₃H₈ + ?O₂ → 3CO₂ + 4H₂O, the number in front of O₂ is:",
+          "options": [
             "3",
+            "4",
+            "10",
+            "5"
+          ],
+          "answer": "D",
+          "explanation": "The right side has 6 + 4 = 10 oxygen atoms, so 5 O₂ are needed."
+        },
+        {
+          "question": "A skeletal chemical equation is one that:",
+          "options": [
+            "has no products at all",
+            "shows only the states",
+            "is not yet balanced",
+            "uses words, not formulae"
+          ],
+          "answer": "C",
+          "explanation": "It shows the correct formulae, but the atoms are not yet equal on both sides."
+        },
+        {
+          "question": "Which change is a chemical change?",
+          "options": [
+            "milk turning sour",
+            "water boiling",
+            "wax melting",
+            "salt dissolving"
+          ],
+          "answer": "A",
+          "explanation": "Souring forms new substances, such as lactic acid."
+        },
+        {
+          "question": "Cooking an egg is a chemical change because:",
+          "options": [
+            "it can be easily reversed",
+            "new substances are formed",
+            "only the shape changes",
+            "no energy is involved"
+          ],
+          "answer": "B",
+          "explanation": "The proteins change permanently."
+        },
+        {
+          "question": "Respiration in our cells is a chemical reaction in which glucose reacts with:",
+          "options": [
+            "nitrogen",
+            "carbon dioxide",
+            "water",
+            "oxygen"
+          ],
+          "answer": "D",
+          "explanation": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, releasing energy."
+        },
+        {
+          "question": "In the equation CaCO₃(s) → CaO(s) + CO₂(g), the reactant is:",
+          "options": [
+            "calcium carbonate",
+            "calcium oxide",
+            "carbon dioxide",
+            "calcium and oxygen"
+          ],
+          "answer": "A",
+          "explanation": "Reactants are written on the left of the arrow."
+        },
+        {
+          "question": "Which of these is NOT usually a sign of a chemical reaction?",
+          "options": [
+            "a change of colour",
+            "a gas being given off",
+            "a change of shape",
+            "a precipitate forming"
+          ],
+          "answer": "C",
+          "explanation": "Changing shape, such as bending a wire, is a physical change."
+        },
+        {
+          "question": "Fireworks show that chemical reactions can release:",
+          "options": [
+            "only colourless gases",
+            "new atoms of metal",
+            "light, heat and sound",
+            "no energy at all"
+          ],
+          "answer": "C",
+          "explanation": "Different metal compounds give different colours."
+        },
+        {
+          "question": "In 2Mg + O₂ → 2MgO, the total number of atoms on each side is:",
+          "options": [
+            "4",
+            "3",
+            "2",
             "6"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "2 magnesium atoms and 2 oxygen atoms."
         },
         {
-          "question": "Which type of reaction involves the exchange of ions between two compounds?",
+          "question": "Lavoisier showed that, in a sealed container, the total mass during a reaction:",
           "options": [
-            "Combination",
-            "Decomposition",
-            "Double displacement",
-            "Displacement"
+            "always increases",
+            "always decreases",
+            "becomes zero",
+            "stays the same"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "What is the oxidation state of carbon in CO₂?",
-          "options": [
-            "+2",
-            "+4",
-            "-4",
-            "-2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A reaction in which a compound breaks down into simpler substances is called:",
-          "options": [
-            "Synthesis",
-            "Decomposition",
-            "Substitution",
-            "Neutralisation"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which reaction is endothermic?",
-          "options": [
-            "Combustion of fuel",
-            "Neutralisation of acid and base",
-            "Decomposition of ammonium chloride",
-            "Burning of coal"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Balance the equation: Fe + O₂ → Fe₂O₃. What are the coefficients?",
-          "options": [
-            "1, 1, 1",
-            "2, 2, 2",
-            "4, 3, 2",
-            "3, 2, 1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Rusting of iron is an example of:",
-          "options": [
-            "Physical change",
-            "Reversible change",
-            "Corrosion",
-            "Combustion"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In a redox reaction, which element loses electrons?",
-          "options": [
-            "Oxidising agent",
-            "Reducing agent",
-            "Catalyst",
-            "Product"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which of these is a displacement reaction?",
-          "options": [
-            "H₂ + Cl₂ → 2HCl",
-            "Zn + H₂SO₄ → ZnSO₄ + H₂",
-            "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂",
-            "2H₂O → 2H₂ + O₂"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "What does the symbol '→' indicate in a chemical equation?",
-          "options": [
-            "Reversible reaction",
-            "Irreversible reaction",
-            "No reaction occurs",
-            "Reaction rate is slow"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Rancidity is the process of:",
-          "options": [
-            "Oxidation of fats and oils",
-            "Rusting of metals",
-            "Neutralisation of acids",
-            "Photosynthesis"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Which reaction releases heat energy?",
-          "options": [
-            "Endothermic",
-            "Exothermic",
-            "Reversible",
-            "Slow"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In the reaction Mg + 2HCl → MgCl₂ + H₂, which element is oxidised?",
-          "options": [
-            "Mg",
-            "H (in HCl)",
-            "H (in H₂)",
-            "Cl"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Which of the following is NOT a type of chemical reaction?",
-          "options": [
-            "Combination",
-            "Displacement",
-            "Decomposition",
-            "Vaporisation"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Complete and balance: 2Na + 2H₂O → 2NaOH + ?",
-          "options": [
-            "O₂",
-            "H₂",
-            "H₂O₂",
-            "Na₂O"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The process of iron combining with oxygen to form rust is:",
-          "options": [
-            "Reduction",
-            "Oxidation",
-            "Decomposition",
-            "Displacement"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which statement about exothermic reactions is true?",
-          "options": [
-            "Energy is absorbed",
-            "Energy is released",
-            "Temperature decreases",
-            "No heat change occurs"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In the reaction: CaCO₃ → CaO + CO₂, what type of reaction is this?",
-          "options": [
-            "Combination",
-            "Displacement",
-            "Decomposition",
-            "Double displacement"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Which of the following pairs will undergo a displacement reaction?",
-          "options": [
-            "Fe + CuSO₄",
-            "Cu + ZnSO₄",
-            "Ag + NaCl",
-            "Pb + CaCl₂"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The substance that prevents or delays corrosion is called:",
-          "options": [
-            "Inhibitor",
-            "Catalyst",
-            "Accelerator",
-            "Promoter"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In the equation 2H₂O₂ → 2H₂O + O₂, the oxygen in H₂O has an oxidation state of:",
-          "options": [
-            "+2",
-            "-1",
-            "-2",
-            "+1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Which of these reactions is both a decomposition and an endothermic reaction?",
-          "options": [
-            "Combustion",
-            "Rusting",
-            "Thermal decomposition of limestone",
-            "Burning of magnesium"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "What happens to the mass of a substance during a chemical reaction?",
-          "options": [
-            "Always increases",
-            "Always decreases",
-            "Remains the same",
-            "Varies unpredictably"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In the reaction Cl₂ + 2KBr → 2KCl + Br₂, which element is the oxidising agent?",
-          "options": [
-            "K",
-            "Br",
-            "Cl₂",
-            "KCl"
-          ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is the law of conservation of mass."
         }
       ]
     },
     {
       "week": 2,
-      "topic": "Acids, Bases and Salts",
+      "topic": "Chemical Reactions and Equations – Types of Reactions",
       "questions": [
         {
-          "question": "What is the pH of a neutral solution at 25°C?",
+          "question": "A reaction in which two or more substances form a single product is a:",
           "options": [
-            "0",
-            "7",
-            "14",
-            "1"
+            "decomposition reaction",
+            "combination reaction",
+            "displacement reaction",
+            "double displacement reaction"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "For example, C + O₂ → CO₂."
         },
         {
-          "question": "Which of the following is a property of bases?",
+          "question": "CaO + H₂O → Ca(OH)₂ is an example of a:",
           "options": [
-            "Sour taste",
-            "Slippery feel",
-            "Corrosive to skin",
-            "Turn blue litmus red"
+            "decomposition reaction",
+            "precipitation reaction",
+            "combination reaction",
+            "displacement reaction"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Quicklime and water combine to form slaked lime."
         },
         {
-          "question": "Phenolphthalein turns what colour in acidic solution?",
+          "question": "Adding water to quicklime (calcium oxide) is a reaction that is:",
           "options": [
-            "Pink",
-            "Blue",
-            "Yellow",
-            "Colourless"
+            "endothermic",
+            "exothermic",
+            "photolytic",
+            "electrolytic"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It releases a large amount of heat."
         },
         {
-          "question": "The process of neutralisation produces:",
+          "question": "Heating calcium carbonate to form calcium oxide and carbon dioxide is:",
           "options": [
-            "Salt + Water",
-            "Salt + Acid",
-            "Acid + Base",
-            "Water only"
+            "thermal decomposition",
+            "a combination reaction",
+            "a displacement reaction",
+            "neutralisation"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is how quicklime is made from limestone."
         },
         {
-          "question": "Which salt is used as an antacid to relieve indigestion?",
+          "question": "Passing electricity through water to split it into hydrogen and oxygen is:",
           "options": [
-            "NaCl",
-            "CaSO₄",
-            "NaHCO₃",
-            "Na₂SO₄"
+            "thermal decomposition",
+            "a combination reaction",
+            "precipitation",
+            "electrolytic decomposition"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This process is called electrolysis."
         },
         {
-          "question": "What is the chemical name of common salt?",
+          "question": "In the electrolysis of water, the volume of hydrogen collected is:",
           "options": [
-            "Sodium sulphate",
-            "Sodium chloride",
-            "Potassium chloride",
-            "Magnesium chloride"
+            "half the volume of oxygen",
+            "equal to the volume of oxygen",
+            "twice the volume of oxygen",
+            "four times the volume of oxygen"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Water is H₂O: two hydrogen atoms for every oxygen atom."
         },
         {
-          "question": "Washing soda is used for:",
+          "question": "Silver chloride turns grey in sunlight. This is:",
           "options": [
-            "Making plaster casts",
-            "Use as an antacid",
-            "Cleaning clothes and softening hard water",
-            "Bleaching clothes"
+            "photolytic decomposition",
+            "thermal decomposition",
+            "a combination reaction",
+            "neutralisation"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Light splits it into silver and chlorine."
         },
         {
-          "question": "The pH scale ranges from:",
+          "question": "An iron nail placed in copper sulfate solution becomes coated in brown copper because:",
           "options": [
-            "0 to 14",
-            "0 to 7",
-            "1 to 14",
-            "6 to 8"
+            "copper displaces iron from the nail",
+            "iron displaces copper from the solution",
+            "the nail dissolves completely",
+            "the solution turns into rust"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Iron is more reactive than copper."
         },
         {
-          "question": "Which of the following is a strong acid?",
+          "question": "In that reaction, the blue colour of the copper sulfate solution:",
           "options": [
-            "Acetic acid",
-            "Citric acid",
-            "Carbonic acid",
-            "Hydrochloric acid"
+            "becomes a much deeper blue",
+            "turns bright red at once",
+            "does not change at all",
+            "fades as iron sulfate forms"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Iron(II) sulfate solution is pale green."
         },
         {
-          "question": "Plaster of Paris is the hemihydrate of:",
+          "question": "A displacement reaction shows that a more reactive metal:",
           "options": [
-            "CaCO₃",
-            "Ca(OH)₂",
-            "CaSO₄·2H₂O",
-            "CaCl₂"
+            "is pushed out by a less reactive one",
+            "never reacts with salt solutions",
+            "pushes out a less reactive one",
+            "always forms a gas"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It takes the place of the less reactive metal in its compound."
         },
         {
-          "question": "Blue litmus paper turns red in:",
+          "question": "Which reaction will NOT happen?",
           "options": [
-            "Salt solution",
-            "Basic solution",
-            "Neutral solution",
-            "Acidic solution"
+            "Cu + FeSO₄ → CuSO₄ + Fe",
+            "Zn + CuSO₄ → ZnSO₄ + Cu",
+            "Fe + CuSO₄ → FeSO₄ + Cu",
+            "Mg + CuSO₄ → MgSO₄ + Cu"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Copper is less reactive than iron, so it cannot displace it."
         },
         {
-          "question": "Which of these gives a basic solution when dissolved in water?",
+          "question": "Mixing sodium sulfate and barium chloride solutions forms a white precipitate of:",
           "options": [
-            "Na₂CO₃",
-            "NH₄Cl",
-            "NaCl",
-            "FeCl₃"
+            "sodium chloride",
+            "barium sulfate",
+            "barium chloride",
+            "sodium sulfate"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Sodium chloride stays dissolved."
         },
         {
-          "question": "The reaction between an acid and a base is called:",
+          "question": "A reaction in which ions are exchanged between two compounds is a:",
           "options": [
-            "Displacement",
-            "Neutralisation",
-            "Oxidation",
-            "Combustion"
+            "single displacement reaction",
+            "combination reaction",
+            "decomposition reaction",
+            "double displacement reaction"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "AB + CD → AD + CB."
         },
         {
-          "question": "Which indicator is used to test for the presence of starch?",
+          "question": "An insoluble solid formed when two solutions are mixed is called a:",
           "options": [
-            "Methyl orange",
-            "Iodine",
-            "Phenolphthalein",
-            "Turmeric"
+            "precipitate",
+            "solvent",
+            "filtrate",
+            "solute"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Reactions that form one are called precipitation reactions."
         },
         {
-          "question": "What is the chemical formula for washing soda?",
+          "question": "Reactions that give out heat are called:",
           "options": [
-            "Na₂CO₃·10H₂O",
-            "NaHCO₃",
-            "CaCO₃",
-            "Na₂SO₄·10H₂O"
+            "endothermic",
+            "photolytic",
+            "exothermic",
+            "reversible"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Burning and respiration are exothermic."
         },
         {
-          "question": "A salt formed by the complete neutralisation of an acid by a base is:",
+          "question": "Which process is endothermic?",
           "options": [
-            "Basic salt",
-            "Acidic salt",
-            "Normal salt",
-            "Complex salt"
+            "burning natural gas",
+            "respiration in cells",
+            "photosynthesis in leaves",
+            "slaking of quicklime"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Photosynthesis absorbs energy from sunlight."
         },
         {
-          "question": "Which of the following has a pH greater than 7?",
+          "question": "Respiration is described as exothermic because it:",
           "options": [
-            "Vinegar",
-            "Lemon juice",
-            "Hydrochloric acid",
-            "Baking soda solution"
+            "releases energy",
+            "absorbs energy",
+            "needs sunlight",
+            "produces oxygen"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This energy keeps our cells working."
         },
         {
-          "question": "Turmeric is used as a natural indicator because it turns:",
+          "question": "Burning natural gas, CH₄ + 2O₂ → CO₂ + 2H₂O, is an example of:",
           "options": [
-            "Red in acid",
-            "Purple in neutral solution",
-            "Blue in base",
-            "Yellow in acid and brown in base"
+            "decomposition",
+            "precipitation",
+            "displacement",
+            "combustion"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Combustion is a reaction with oxygen that releases heat and light."
         },
         {
-          "question": "The chemical formula of baking soda is:",
+          "question": "Heating lead nitrate produces brown fumes of:",
           "options": [
-            "NaCl",
-            "Na₂CO₃",
-            "NaHCO₃",
-            "Na₂SO₄"
+            "chlorine gas",
+            "nitrogen dioxide",
+            "carbon dioxide",
+            "hydrogen gas"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Lead oxide and oxygen are also formed."
         },
         {
-          "question": "Which of these salts is sparingly soluble in water?",
+          "question": "The reaction 2H₂ + O₂ → 2H₂O is an example of:",
           "options": [
-            "PbSO₄",
-            "KCl",
-            "NaCl",
-            "NH₄Cl"
+            "decomposition",
+            "displacement",
+            "double displacement",
+            "combination"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Two reactants form one product."
         },
         {
-          "question": "Metallic oxides are generally:",
+          "question": "Hydrogen peroxide breaking down into water and oxygen is a:",
           "options": [
-            "Acidic",
-            "Basic",
-            "Neutral",
-            "Amphoteric"
+            "combination reaction",
+            "decomposition reaction",
+            "displacement reaction",
+            "neutralisation reaction"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "2H₂O₂ → 2H₂O + O₂."
         },
         {
-          "question": "When an acid reacts with a metal carbonate, the gas produced is:",
+          "question": "A decomposition reaction usually starts with:",
           "options": [
-            "O₂",
-            "CO₂",
-            "H₂",
-            "NO₂"
+            "one reactant",
+            "two reactants",
+            "three reactants",
+            "no reactants"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "One substance breaks down into two or more."
         },
         {
-          "question": "The pH of 0.1 M HCl solution is approximately:",
+          "question": "Black-and-white photographic film once used silver bromide because it:",
           "options": [
-            "13",
-            "7",
-            "1",
-            "14"
+            "glows when exposed to light",
+            "dissolves in sunlight",
+            "decomposes when exposed to light",
+            "absorbs all colours equally"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Tiny grains of silver formed where light hit the film."
         },
         {
-          "question": "Sodium hydroxide (NaOH) is produced industrially by:",
+          "question": "Zinc + copper sulfate → zinc sulfate + copper is a:",
           "options": [
-            "Haber's process",
-            "Solvay process",
-            "Contact process",
-            "Electrolysis of NaCl solution"
+            "displacement reaction",
+            "combination reaction",
+            "decomposition reaction",
+            "double displacement reaction"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Zinc is more reactive than copper."
         },
         {
-          "question": "Which statement about salts is correct?",
+          "question": "Instant cold packs for sports injuries feel cold because the process inside is:",
           "options": [
-            "Some salts can be acidic or basic in nature",
-            "All salts are soluble in water",
-            "All salts are neutral in solution",
-            "Salts never conduct electricity"
+            "exothermic",
+            "explosive",
+            "photolytic",
+            "endothermic"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It takes in heat from the surroundings."
         }
       ]
     },
     {
       "week": 3,
-      "topic": "Metals and Non-Metals",
+      "topic": "Chemical Reactions and Equations – Oxidation, Reduction, Corrosion and Rancidity",
       "questions": [
         {
-          "question": "Which of the following is a physical property that distinguishes metals from non-metals?",
+          "question": "Oxidation can be defined as:",
           "options": [
-            "Reactivity",
-            "Electronegativity",
-            "Malleability",
-            "Tendency to form anions"
+            "loss of oxygen or gain of hydrogen",
+            "gain of oxygen or loss of hydrogen",
+            "gain of neutrons or protons",
+            "loss of mass in a reaction"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It can also be defined as loss of electrons."
         },
         {
-          "question": "The reactivity series of metals is arranged in order of their:",
+          "question": "Reduction can be defined as:",
           "options": [
-            "Density",
-            "Tendency to lose electrons",
-            "Melting point",
-            "Atomic mass"
+            "gain of oxygen or loss of hydrogen",
+            "loss of neutrons or protons",
+            "gain of mass in a reaction",
+            "loss of oxygen or gain of hydrogen"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It can also be defined as gain of electrons."
         },
         {
-          "question": "Which metal is the most reactive in the reactivity series?",
+          "question": "In CuO + H₂ → Cu + H₂O, copper oxide is:",
           "options": [
-            "Iron",
-            "Copper",
-            "Potassium",
-            "Silver"
+            "oxidised",
+            "neutralised",
+            "reduced",
+            "unchanged"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It loses oxygen."
         },
         {
-          "question": "Non-metals generally form bonds with other non-metals by:",
+          "question": "In CuO + H₂ → Cu + H₂O, hydrogen is:",
           "options": [
-            "Ionic bonding",
-            "Covalent bonding",
-            "Metallic bonding",
-            "Coordinate bonding"
+            "oxidised",
+            "reduced",
+            "neutralised",
+            "decomposed"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It gains oxygen to form water."
         },
         {
-          "question": "Which of these metals does not react with dilute HCl?",
+          "question": "A reaction in which oxidation and reduction happen together is a:",
           "options": [
-            "Mg",
-            "Zn",
-            "Fe",
-            "Cu"
+            "neutralisation reaction",
+            "redox reaction",
+            "combination reaction",
+            "precipitation reaction"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "'Redox' combines 'reduction' and 'oxidation'."
         },
         {
-          "question": "The process of extracting metals from their ores is called:",
+          "question": "Heating copper powder in air turns it black because it forms:",
           "options": [
-            "Metallurgy",
-            "Corrosion",
-            "Oxidation",
-            "Reduction"
+            "copper carbonate",
+            "copper sulfate",
+            "copper chloride",
+            "copper oxide"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "2Cu + O₂ → 2CuO."
         },
         {
-          "question": "Which metal is extracted by electrolytic reduction?",
+          "question": "In ZnO + C → Zn + CO, the substance that is oxidised is:",
           "options": [
-            "Iron",
-            "Copper",
-            "Aluminium",
-            "Lead"
+            "carbon",
+            "zinc oxide",
+            "zinc",
+            "carbon monoxide"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Carbon gains oxygen."
         },
         {
-          "question": "Corrosion of metals can be prevented by:",
+          "question": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, the reducing agent is:",
           "options": [
-            "Heating",
-            "Increasing moisture",
-            "Coating with paint or oil",
-            "Exposure to sunlight"
+            "iron(III) oxide",
+            "iron",
+            "carbon monoxide",
+            "carbon dioxide"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It removes oxygen from the iron oxide. This happens in a blast furnace."
         },
         {
-          "question": "Which of the following is a non-metallic element?",
+          "question": "An oxidising agent is a substance that:",
           "options": [
-            "Copper",
-            "Magnesium",
-            "Sodium",
-            "Oxygen"
+            "removes oxygen from another substance",
+            "gives hydrogen to another one",
+            "gives oxygen to another substance",
+            "is always a metal"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is itself reduced."
         },
         {
-          "question": "In ionic bonding, the metal atom becomes a:",
+          "question": "Corrosion is the:",
           "options": [
-            "Cation",
-            "Anion",
-            "Radical",
-            "Molecule"
+            "slow wearing away of metals",
+            "fast melting of metals",
+            "strengthening of metals",
+            "polishing of metal surfaces"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It happens when metals react with air, moisture or chemicals."
         },
         {
-          "question": "Which property is characteristic of non-metals?",
+          "question": "Rust is mainly:",
           "options": [
-            "Good conductors of electricity",
-            "Malleable",
-            "Ductile",
-            "Poor conductors of heat"
+            "anhydrous iron sulfide",
+            "iron carbonate crystals",
+            "pure metallic iron",
+            "hydrated iron(III) oxide"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is flaky and lets corrosion continue underneath."
         },
         {
-          "question": "The galvanic series helps predict:",
+          "question": "Rusting of iron needs:",
           "options": [
-            "Boiling points",
-            "Reactivity with acids",
-            "Electrochemical corrosion",
-            "Melting points"
+            "oxygen only",
+            "both oxygen and water",
+            "water only",
+            "neither oxygen nor water"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Salt water speeds up rusting."
         },
         {
-          "question": "When a metal displaces another metal from its salt, the displaced metal is:",
+          "question": "Copper vessels and roofs exposed to moist air develop a green coating of:",
           "options": [
-            "More reactive",
-            "Less reactive",
-            "Equally reactive",
-            "Non-reactive"
+            "black copper oxide",
+            "blue copper sulfate",
+            "pure copper metal",
+            "basic copper carbonate"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This green layer is often called a patina."
         },
         {
-          "question": "Which of these is an example of alloy?",
+          "question": "Silver articles turn black in air because silver reacts with:",
           "options": [
-            "Pure iron",
-            "Copper metal",
-            "Brass",
-            "Diamond"
+            "nitrogen gas in the air",
+            "sulfur compounds in the air",
+            "oxygen alone in the air",
+            "water vapour in the air"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A black layer of silver sulfide forms."
         },
         {
-          "question": "The phenomenon of expansion of metals on heating is used in:",
+          "question": "Painting, oiling and greasing prevent rusting because they:",
           "options": [
-            "Bimetallic strips and liquid thermometers",
-            "Electric motors",
-            "Magnetic compasses",
-            "Optical fibres"
+            "keep out air and moisture",
+            "add more iron to the surface",
+            "make the metal much heavier",
+            "react with rust to remove it"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Rusting starts again if the coating is damaged."
         },
         {
-          "question": "Metals conduct electricity because:",
+          "question": "Galvanising protects iron by coating it with:",
           "options": [
-            "They contain ions",
-            "They contain delocalized electrons",
-            "They are crystalline",
-            "They have low density"
+            "copper",
+            "tin",
+            "zinc",
+            "lead"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Galvanised steel is used for buckets, fences and roofing."
         },
         {
-          "question": "Which metal is used to prevent corrosion of iron by galvanisation?",
+          "question": "Galvanised iron stays protected even if the zinc coating is scratched because:",
           "options": [
-            "Copper",
-            "Zinc",
-            "Lead",
-            "Tin"
+            "zinc corrodes in preference to iron",
+            "iron is more reactive than zinc",
+            "scratches heal over by themselves",
+            "zinc stops all air from reaching it"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This is called sacrificial protection."
         },
         {
-          "question": "The ability of a metal to be drawn into thin wires is called:",
+          "question": "Rancidity is caused by the:",
           "options": [
-            "Malleability",
-            "Ductility",
-            "Elasticity",
-            "Plasticity"
+            "reduction of fats and oils",
+            "freezing of fats and oils",
+            "evaporation of water",
+            "oxidation of fats and oils"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Rancid food smells and tastes unpleasant."
         },
         {
-          "question": "Among the following, which is the least reactive metal?",
+          "question": "Crisp packets are filled with nitrogen to:",
           "options": [
-            "Sodium",
-            "Iron",
-            "Silver",
-            "Magnesium"
+            "add flavour to the crisps",
+            "prevent oxidation of the oils",
+            "make the packet heavier",
+            "keep the crisps warm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Nitrogen is unreactive and also cushions the crisps."
         },
         {
-          "question": "Which of these non-metals is a liquid at room temperature?",
+          "question": "Antioxidants are added to foods containing fat to:",
           "options": [
-            "Bromine",
-            "Fluorine",
-            "Chlorine",
-            "Iodine"
+            "speed up rancidity",
+            "add more calories",
+            "slow down rancidity",
+            "change the colour"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Vitamin E is a natural antioxidant."
         },
         {
-          "question": "Rusting is prevented in iron ships by attaching:",
+          "question": "Storing food in airtight containers in a fridge slows rancidity because:",
           "options": [
-            "Copper blocks",
-            "Zinc blocks",
-            "Aluminium foil",
-            "Lead plates"
+            "cold air adds oxygen to food",
+            "cold and less air slow oxidation",
+            "the fridge removes all fat",
+            "light speeds up oxidation"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Lower temperatures slow down chemical reactions."
         },
         {
-          "question": "In a metal, the valence electrons are:",
+          "question": "Alloying iron with chromium and nickel to make stainless steel:",
           "options": [
-            "Fixed to atoms",
-            "Localised",
-            "Delocalized and mobile",
-            "Lost"
+            "prevents it from rusting",
+            "makes it rust faster",
+            "turns it into a non-metal",
+            "makes it magnetic only"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Stainless steel is used for cutlery and sinks."
         },
         {
-          "question": "Which statement about metals is false?",
+          "question": "Burning fuels is an example of:",
           "options": [
-            "Metals are good conductors of heat",
-            "Metals are malleable",
-            "Metals are always solid at room temperature",
-            "Metals react with non-metals to form compounds"
+            "reduction",
+            "neutralisation",
+            "decomposition",
+            "oxidation"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Fuels combine with oxygen."
         },
         {
-          "question": "The extraction of iron from iron ore involves:",
+          "question": "In 2Mg + O₂ → 2MgO, magnesium is:",
           "options": [
-            "Oxidation",
-            "Reduction",
-            "Combustion",
-            "Decomposition"
+            "reduced",
+            "decomposed",
+            "oxidised",
+            "displaced"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It gains oxygen."
         },
         {
-          "question": "When zinc is placed in copper sulphate solution, the colour of the solution becomes:",
+          "question": "Tin is used to coat steel food cans because tin:",
           "options": [
-            "Darker blue",
-            "Lighter or colourless",
-            "Yellow",
-            "Green"
+            "is unreactive and non-toxic",
+            "is the cheapest of all metals",
+            "reacts quickly with food",
+            "is very reactive with air"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It protects the steel without contaminating the food."
         }
       ]
     },
     {
       "week": 4,
-      "topic": "Carbon and Its Compounds",
+      "topic": "Acids, Bases and Salts – Properties and Reactions",
       "questions": [
         {
-          "question": "The versatility of carbon is due to its:",
+          "question": "Acids generally taste:",
           "options": [
-            "High atomic mass",
-            "Ability to form four covalent bonds",
-            "Large size",
-            "High ionisation energy"
+            "bitter",
+            "sweet",
+            "sour",
+            "salty"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Never taste chemicals in a laboratory."
         },
         {
-          "question": "Which of the following bonds is present in carbon dioxide (CO₂)?",
+          "question": "Bases generally feel:",
           "options": [
-            "Only single bonds",
-            "Only triple bonds",
-            "Only double bonds",
-            "Mixed bonds"
+            "rough",
+            "sticky",
+            "soapy",
+            "gritty"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Strong bases can burn skin, so never touch them."
         },
         {
-          "question": "Compounds in a homologous series differ by:",
+          "question": "Blue litmus turns red in:",
           "options": [
-            "Vary irregularly",
-            "One carbon atom only",
-            "Two hydrogen atoms only",
-            "One carbon atom and two hydrogen atoms (CH₂)"
+            "an acid",
+            "a base",
+            "pure water",
+            "salt solution"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Litmus is extracted from lichens."
         },
         {
-          "question": "The general formula for alkanes is:",
+          "question": "Red litmus turns blue in:",
           "options": [
-            "CₙH₂ₙ",
-            "CₙHₙ",
-            "CₙH₂ₙ₋₂",
-            "CₙH₂ₙ₊₂"
+            "an acid",
+            "pure water",
+            "lemon juice",
+            "a base"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Neutral solutions do not change litmus."
         },
         {
-          "question": "Ethanol (C₂H₅OH) contains the functional group:",
+          "question": "Phenolphthalein in a basic solution is:",
           "options": [
-            "Carboxyl",
-            "Hydroxyl",
-            "Aldehyde",
-            "Ketone"
+            "colourless",
+            "pink",
+            "yellow",
+            "red"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is colourless in acidic and neutral solutions."
         },
         {
-          "question": "The molecular formula of acetic acid is:",
+          "question": "Methyl orange in an acidic solution turns:",
           "options": [
-            "CH₄O",
-            "C₂H₆O",
-            "C₂H₄O₂",
-            "CH₂O₂"
+            "yellow",
+            "blue",
+            "green",
+            "red"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is yellow in basic solutions."
         },
         {
-          "question": "Which property is characteristic of organic compounds?",
+          "question": "Onion and clove oil are olfactory indicators because:",
           "options": [
-            "Most contain carbon",
-            "Most are soluble in water",
-            "Most are ionic",
-            "All form ionic bonds"
+            "their colour changes in an acid",
+            "their smell changes in a base",
+            "they glow under ultraviolet light",
+            "they taste sweet in a base"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "'Olfactory' refers to the sense of smell."
         },
         {
-          "question": "Ethanoic acid is also known as:",
+          "question": "A turmeric stain turns reddish-brown when washed with soap because soap is:",
           "options": [
-            "Methanoic acid",
-            "Formic acid",
-            "Propionic acid",
-            "Acetic acid"
+            "basic",
+            "acidic",
+            "neutral",
+            "a metal"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Turmeric acts as a natural indicator."
         },
         {
-          "question": "In the IUPAC nomenclature, the suffix '-ol' represents:",
+          "question": "Acids react with reactive metals to produce a salt and:",
           "options": [
-            "Aldehyde",
-            "Alcohol",
-            "Ketone",
-            "Carboxylic acid"
+            "oxygen gas",
+            "carbon dioxide",
+            "hydrogen gas",
+            "chlorine gas"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Zn + 2HCl → ZnCl₂ + H₂."
         },
         {
-          "question": "Which of these is a saturated hydrocarbon?",
+          "question": "Hydrogen gas is identified by bringing a burning splint near it, which gives:",
           "options": [
-            "C₄H₁₀",
-            "C₃H₆",
-            "C₂H₄",
-            "C₂H₂"
+            "a pop sound",
+            "a green flame",
+            "a white smoke",
+            "a smell of eggs"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The hydrogen burns rapidly with oxygen."
         },
         {
-          "question": "Soaps are formed by the reaction of fat/oil with:",
+          "question": "Zinc reacts with hot sodium hydroxide solution to form sodium zincate and:",
           "options": [
-            "Acid",
-            "Water",
-            "Base",
-            "Alcohol"
+            "oxygen",
+            "water only",
+            "carbon dioxide",
+            "hydrogen"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Some metals, like zinc and aluminium, also react with strong bases."
         },
         {
-          "question": "The hydrophobic end of a soap molecule contains:",
+          "question": "Acids react with metal carbonates to give a salt, water and:",
           "options": [
-            "Carboxyl group",
-            "Amino group",
-            "Hydroxyl group",
-            "Long carbon chain"
+            "hydrogen gas",
+            "carbon dioxide",
+            "oxygen gas",
+            "chlorine gas"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂."
         },
         {
-          "question": "Detergents differ from soaps in that:",
+          "question": "Carbon dioxide turns limewater:",
           "options": [
-            "Detergents are more effective in hard water",
-            "Detergents are biodegradable",
-            "Detergents have no side effects",
-            "Detergents are made from vegetable oils only"
+            "blue",
+            "pink",
+            "milky",
+            "clear"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Insoluble calcium carbonate forms."
         },
         {
-          "question": "Which of the following is an unsaturated hydrocarbon?",
+          "question": "Passing excess carbon dioxide through milky limewater makes it clear again because:",
           "options": [
-            "Methane",
-            "Propene",
-            "Ethane",
-            "Butane"
+            "the calcium carbonate evaporates",
+            "soluble calcium hydrogencarbonate forms",
+            "the water boils away completely",
+            "limewater turns into an acid"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The same reaction slowly dissolves limestone in nature."
         },
         {
-          "question": "The functional group -COOH is present in:",
+          "question": "Baking soda fizzes with vinegar because:",
           "options": [
-            "Alcohols",
-            "Aldehydes",
-            "Carboxylic acids",
-            "Ethers"
+            "an acid reacts with a hydrogencarbonate",
+            "two bases react to form salt",
+            "vinegar boils at room temperature",
+            "baking soda is a metal"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Carbon dioxide gas is released."
         },
         {
-          "question": "Covalent bonding in organic compounds occurs because carbon:",
+          "question": "The reaction between an acid and a base is called:",
           "options": [
-            "Shares electrons to achieve stable configuration",
-            "Gains electrons easily",
-            "Loses electrons easily",
-            "Forms ions"
+            "oxidation",
+            "decomposition",
+            "precipitation",
+            "neutralisation"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is used to treat indigestion and acidic soil."
         },
         {
-          "question": "The process of saponification is:",
+          "question": "Acid + base →",
           "options": [
-            "Hydrolysis of fats/oils by acid",
-            "Hydrolysis of fats/oils by base",
-            "Oxidation of alcohols",
-            "Addition reaction of alkenes"
+            "salt + hydrogen",
+            "water + oxygen",
+            "salt + water",
+            "salt + carbon dioxide"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "For example, HCl + NaOH → NaCl + H₂O."
         },
         {
-          "question": "Which allotrope of carbon has the highest density?",
+          "question": "Metal oxides react with acids to form salt and water, so they are described as:",
           "options": [
-            "Diamond",
-            "Graphite",
-            "Coal",
-            "Charcoal"
+            "basic oxides",
+            "acidic oxides",
+            "neutral oxides",
+            "noble oxides"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "For example, CuO + 2HCl → CuCl₂ + H₂O."
         },
         {
-          "question": "In ethene (C₂H₄), the type of bond between carbon atoms is:",
+          "question": "Non-metal oxides such as carbon dioxide react with bases, so they are:",
           "options": [
-            "Single bond",
-            "Coordinate bond",
-            "Triple bond",
-            "Double bond"
+            "basic oxides",
+            "acidic oxides",
+            "neutral oxides",
+            "metal oxides"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O."
         },
         {
-          "question": "Structural isomers have the same:",
+          "question": "Black copper oxide dissolves in dilute hydrochloric acid to give a solution that is:",
           "options": [
-            "Molecular formula",
-            "Structural arrangement",
-            "Chemical properties",
-            "Boiling point"
+            "colourless",
+            "bright red",
+            "yellow",
+            "blue-green"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Copper chloride forms."
         },
         {
-          "question": "The sweetness of ethanol is due to:",
+          "question": "Acids conduct electricity in water because they produce:",
           "options": [
-            "Carboxyl group",
-            "Methyl group",
-            "Hydroxyl group",
-            "Ether group"
+            "hydroxide ions (OH⁻)",
+            "free electrons",
+            "hydrogen ions (H⁺)",
+            "neutral molecules"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "These ions carry charge through the solution."
         },
         {
-          "question": "Which compound is a disinfectant and preservative?",
+          "question": "Dry hydrogen chloride gas does not turn dry blue litmus red because:",
           "options": [
-            "Methanol",
-            "Ethanol",
-            "Propanol",
-            "Butanol"
+            "it forms H⁺ ions only in water",
+            "it is a base when it is dry",
+            "litmus only works in sunlight",
+            "the gas has no hydrogen in it"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Acidic behaviour needs water."
         },
         {
-          "question": "The general formula for alkynes is:",
+          "question": "Bases that dissolve in water are called:",
           "options": [
-            "CₙH₂ₙ₊₂",
-            "CₙH₂ₙ",
-            "CₙH₂ₙ₋₄",
-            "CₙH₂ₙ₋₂"
+            "acids",
+            "alkalis",
+            "salts",
+            "oxides"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Sodium hydroxide and potassium hydroxide are alkalis."
         },
         {
-          "question": "A molecule that can form multiple isomers must have:",
+          "question": "In water, alkalis produce:",
           "options": [
-            "At least 4 different atoms attached to one carbon",
-            "At least 5 carbon atoms",
-            "At least 3 different functional groups",
-            "At least 4 carbon atoms"
+            "hydrogen ions (H⁺)",
+            "chloride ions (Cl⁻)",
+            "oxide ions (O²⁻)",
+            "hydroxide ions (OH⁻)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "OH⁻ ions are responsible for basic properties."
         },
         {
-          "question": "Which of the following is the correct IUPAC name for CH₄?",
+          "question": "When diluting a concentrated acid, you should always add:",
           "options": [
-            "Methane",
-            "Methylene",
-            "Methyl",
-            "Methanoic"
+            "the acid slowly to water",
+            "water quickly to the acid",
+            "acid and water together quickly",
+            "the acid to hot oil"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Adding water to concentrated acid can cause it to boil and splash dangerously."
         }
       ]
     },
