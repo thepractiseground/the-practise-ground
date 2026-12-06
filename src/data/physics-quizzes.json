@@ -5622,1025 +5622,1125 @@
     },
     {
       "week": 21,
-      "topic": "Gravitation – Universal Law, Gravitational Constant, Acceleration due to Gravity",
+      "topic": "Gravitation – Kepler's Laws and Newton's Law of Universal Gravitation",
       "questions": [
         {
-          "question": "Newton's law of gravitation: F = :",
+          "question": "Kepler's first law states that planets move in:",
           "options": [
-            "Gm₁+m₂/r²",
-            "Gm₁m₂/r",
-            "Gm₁m₂·r²",
-            "Gm₁m₂/r²"
+            "circles with the Sun at the centre",
+            "ellipses with the Sun at the centre",
+            "straight lines past the Sun",
+            "ellipses with the Sun at one focus"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Most planetary orbits are close to circular."
         },
         {
-          "question": "Value of gravitational constant G:",
+          "question": "Kepler's second law states that the line joining a planet to the Sun:",
           "options": [
-            "1.6 × 10⁻¹⁹ C",
-            "9.8 m/s²",
-            "6.67 × 10⁻¹¹ N·m²/kg²",
-            "6.02 × 10²³"
+            "has the same length at all times",
+            "rotates at a constant angular speed",
+            "sweeps out equal areas in equal times",
+            "sweeps out larger areas near the Sun"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It follows from conservation of angular momentum."
         },
         {
-          "question": "Unit of G:",
+          "question": "By Kepler's second law, a planet moves fastest when it is:",
           "options": [
-            "N·m/kg²",
-            "N·m²/kg²",
-            "N/kg²",
-            "N·m/kg"
+            "closest to the Sun",
+            "furthest from the Sun",
+            "halfway round its orbit",
+            "moving at constant speed throughout"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The closest point is called perihelion."
         },
         {
-          "question": "Dimensions of G:",
+          "question": "Kepler's third law states that:",
           "options": [
-            "[M⁻¹L²T⁻¹]",
-            "[MLT⁻²]",
-            "[ML²T⁻²]",
-            "[M⁻¹L³T⁻²]"
+            "T ∝ a",
+            "T² ∝ a³",
+            "T³ ∝ a²",
+            "T ∝ a²"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "T is the period and a is the semi-major axis."
         },
         {
-          "question": "Gravitational force is always:",
+          "question": "A planet orbits at 4 AU from the Sun. Its orbital period is:",
           "options": [
-            "Attractive",
-            "Repulsive",
-            "Both",
-            "Zero"
+            "4 years",
+            "16 years",
+            "2 years",
+            "8 years"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "T² = 4³ = 64, so T = 8 years."
         },
         {
-          "question": "Acceleration due to gravity g at Earth's surface:",
+          "question": "If a planet's orbital radius were 4 times larger, its period would be:",
           "options": [
-            "GM/R²",
-            "GM/R",
-            "G/R²",
-            "GM·R"
+            "8 times longer",
+            "4 times longer",
+            "16 times longer",
+            "2 times longer"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "T ∝ a^(3/2)."
         },
         {
-          "question": "Value of g at Earth's surface (approx):",
+          "question": "Newton's law of gravitation states that the force between two masses is:",
           "options": [
-            "10⁻¹¹ m/s²",
-            "6.67 m/s²",
-            "32 m/s²",
-            "9.8 m/s²"
+            "F = Gm₁m₂/r",
+            "F = Gm₁m₂r²",
+            "F = Gm₁m₂/r²",
+            "F = G(m₁ + m₂)/r²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is an inverse-square law."
         },
         {
-          "question": "g at height h above surface (h<<R):",
+          "question": "The value of the gravitational constant G is about:",
           "options": [
-            "g(1 + 2h/R)",
-            "g(1 - 2h/R)",
-            "g(1 - h/R)",
-            "g(1 + h/R)"
+            "9.8 N m² kg⁻²",
+            "6.67 × 10¹¹ N m² kg⁻²",
+            "6.67 × 10⁻¹¹ N m² kg⁻²",
+            "3 × 10⁸ N m² kg⁻²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It is very small, so gravity between everyday objects is tiny."
         },
         {
-          "question": "g at depth d below surface:",
+          "question": "G was first measured in the laboratory by:",
           "options": [
-            "g(1 - d²/R²)",
-            "g(1 + d/R)",
-            "g(1 - d/R)",
-            "g·d/R"
+            "Henry Cavendish",
+            "Isaac Newton",
+            "Johannes Kepler",
+            "Galileo Galilei"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "He used a torsion balance in 1798."
         },
         {
-          "question": "g is maximum at:",
+          "question": "If the distance between two masses doubles, the gravitational force between them becomes:",
           "options": [
-            "Equator",
-            "Poles",
-            "Centre",
-            "Moon's surface"
+            "one half",
+            "twice as large",
+            "four times as large",
+            "one quarter"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "F ∝ 1/r²."
         },
         {
-          "question": "Variation of g at equator due to rotation:",
+          "question": "Two 1 kg masses 1 m apart attract each other with a force of about:",
           "options": [
-            "No change",
-            "Increases",
-            "Decreases",
-            "Zero"
+            "9.8 N",
+            "6.67 × 10⁻¹¹ N",
+            "1 N",
+            "6.67 × 10⁻⁵ N"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "F = G × 1 × 1 ÷ 1²."
         },
         {
-          "question": "Value of g at centre of Earth:",
+          "question": "Balls of 10 kg and 20 kg have centres 0.5 m apart. The gravitational force between them is about:",
           "options": [
-            "Zero",
-            "9.8 m/s²",
-            "Maximum",
-            "Infinite"
+            "1.3 × 10⁻⁸ N",
+            "2.7 × 10⁻⁸ N",
+            "5.3 × 10⁻¹¹ N",
+            "5.3 × 10⁻⁸ N"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "6.67 × 10⁻¹¹ × 200 ÷ 0.25."
         },
         {
-          "question": "If Earth shrinks to half radius keeping mass same, g becomes:",
+          "question": "Gravitational force between two bodies is always:",
           "options": [
-            "g/4",
-            "2g",
-            "g/2",
-            "4g"
+            "repulsive",
+            "attractive",
+            "zero",
+            "sometimes attractive and sometimes repulsive"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Unlike electric forces, it is never repulsive."
         },
         {
-          "question": "Gravitational force does not depend on:",
+          "question": "Of the four fundamental forces, gravity is the:",
           "options": [
-            "Masses",
-            "Distance",
-            "Medium between masses",
-            "None"
+            "weakest",
+            "strongest",
+            "shortest-ranged",
+            "only repulsive one"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It dominates on large scales because masses add up."
         },
         {
-          "question": "Kepler's period law: T² ∝ :",
+          "question": "A uniform spherical shell attracts a point mass outside it as if:",
           "options": [
-            "r",
-            "r³",
-            "r²",
-            "1/r"
+            "it had no mass at all",
+            "its mass were on the near side",
+            "all its mass were at its centre",
+            "its mass were spread to infinity"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is the shell theorem."
         },
         {
-          "question": "The Cavendish experiment measures:",
+          "question": "The gravitational force on a point mass inside a uniform spherical shell is:",
           "options": [
-            "G",
+            "zero",
+            "infinite",
+            "the same as outside",
+            "directed outwards"
+          ],
+          "answer": "A",
+          "explanation": "Pulls from different parts of the shell cancel."
+        },
+        {
+          "question": "The Moon is about 60 Earth radii from the Earth's centre. Its centripetal acceleration is about:",
+          "options": [
+            "g/60",
             "g",
-            "M_Earth",
-            "R_Earth"
+            "60g",
+            "g/3,600"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Gravity falls as 1/r², and 60² = 3,600."
         },
         {
-          "question": "A body's weight on Moon compared to Earth (approx):",
+          "question": "The Earth pulls an apple down with 1 N. The apple pulls the Earth with:",
           "options": [
-            "Same",
-            "1/3",
-            "6 times",
-            "1/6"
+            "almost 0 N",
+            "1 N",
+            "9.8 N",
+            "a force too small to define"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Newton's third law applies to gravity too."
         },
         {
-          "question": "Mass of an object in space is:",
+          "question": "The mass of the Earth can be found from:",
           "options": [
-            "Same as on Earth",
-            "Zero",
-            "Half",
-            "Doubled"
+            "M = gR/G",
+            "M = G/(gR²)",
+            "M = gR²/G",
+            "M = g²R/G"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "From g = GM/R²."
         },
         {
-          "question": "Weight of a body at centre of Earth is:",
+          "question": "Gravitational force is called a central force because it acts:",
           "options": [
-            "Maximum",
-            "Zero",
-            "Half",
-            "mg"
+            "at right angles to the line joining them",
+            "along the line joining the two bodies",
+            "only at the centre of the Earth",
+            "only inside a planet"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is why angular momentum is conserved in orbits."
         },
         {
-          "question": "Acceleration due to gravity at Moon's surface is about:",
+          "question": "The constant in Kepler's third law (T²/a³) for the planets depends on the:",
           "options": [
-            "3.7 m/s²",
-            "9.8 m/s²",
-            "1.62 m/s²",
-            "6.67 m/s²"
+            "mass of the Sun",
+            "mass of each planet",
+            "speed of each planet",
+            "radius of the Sun"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "T² = (4π²/GM_Sun) a³."
         },
         {
-          "question": "Inertial mass and gravitational mass are:",
+          "question": "Two satellites orbit the Earth. The one further away has:",
           "options": [
-            "Related by G",
-            "Different always",
-            "Equal only on Earth",
-            "Equal (equivalence principle)"
+            "the shorter period",
+            "the same period",
+            "no period",
+            "the longer period"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "T² ∝ r³."
         },
         {
-          "question": "Weight of body at poles vs equator:",
+          "question": "Newton realised that the force making an apple fall also:",
           "options": [
-            "Depends",
-            "More at equator",
-            "Same",
-            "More at poles"
+            "makes the Moon shine",
+            "causes the tides only",
+            "keeps the Moon in its orbit",
+            "pushes the planets away"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This unified the physics of Earth and the heavens."
         },
         {
-          "question": "A man jumps higher on Moon because:",
+          "question": "A planet's distance from the Sun is halved. The Sun's gravitational pull on it becomes:",
           "options": [
-            "g is less",
-            "Mass is less",
-            "Weight is same",
-            "Air resistance is zero"
+            "four times as large",
+            "twice as large",
+            "half as large",
+            "one quarter as large"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "F ∝ 1/r²."
         },
         {
-          "question": "If mass of Earth is doubled, keeping R same, g becomes:",
+          "question": "The dimensions of G are:",
           "options": [
-            "g/2",
-            "2g",
-            "4g",
-            "g"
+            "[M L³ T⁻²]",
+            "[M⁻¹ L³ T⁻²]",
+            "[M⁻¹ L² T⁻¹]",
+            "[M L T⁻²]"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Two bodies of masses m and 2m are separated by distance r. Force on m:",
-          "options": [
-            "Gm²/(2r²)",
-            "Gm²/r²",
-            "2Gm²/r²",
-            "G(2m)²/r²"
-          ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "From G = Fr²/(m₁m₂)."
         }
       ]
     },
     {
       "week": 22,
-      "topic": "Gravitation – Gravitational Potential Energy, Escape Velocity, Orbital Velocity",
+      "topic": "Gravitation – Acceleration Due to Gravity and Gravitational Potential Energy",
       "questions": [
         {
-          "question": "Gravitational PE of a body at distance r from Earth's centre:",
+          "question": "The acceleration due to gravity at the Earth's surface is given by:",
           "options": [
-            "-GMm/r",
+            "g = GM/R",
+            "g = GMR²",
+            "g = GM/R²",
+            "g = GR²/M"
+          ],
+          "answer": "C",
+          "explanation": "It is independent of the falling body's mass."
+        },
+        {
+          "question": "At a height equal to the Earth's radius above its surface, g becomes:",
+          "options": [
+            "g/4",
+            "g/2",
+            "zero",
+            "2g"
+          ],
+          "answer": "A",
+          "explanation": "The distance from the centre doubles."
+        },
+        {
+          "question": "For a small height h above the Earth's surface, g is approximately:",
+          "options": [
+            "g(1 − h/R)",
+            "g(1 + 2h/R)",
+            "g(1 − h²/R²)",
+            "g(1 − 2h/R)"
+          ],
+          "answer": "D",
+          "explanation": "g decreases with height."
+        },
+        {
+          "question": "At a depth d below the Earth's surface (uniform Earth), g becomes:",
+          "options": [
+            "g(1 − 2d/R)",
+            "g(1 − d/R)",
+            "g(1 + d/R)",
+            "g unchanged"
+          ],
+          "answer": "B",
+          "explanation": "Only the mass inside the radius (R − d) pulls."
+        },
+        {
+          "question": "At the centre of the Earth, the acceleration due to gravity is:",
+          "options": [
+            "9.8 m/s²",
+            "infinite",
+            "4.9 m/s²",
+            "zero"
+          ],
+          "answer": "D",
+          "explanation": "The pulls from all sides cancel."
+        },
+        {
+          "question": "At a depth of half the Earth's radius, g is:",
+          "options": [
+            "g/4",
+            "g/2",
+            "zero",
+            "2g"
+          ],
+          "answer": "B",
+          "explanation": "g(1 − ½) = g/2."
+        },
+        {
+          "question": "The height above the Earth (R = 6,400 km) at which g falls by 1% is about:",
+          "options": [
+            "32 km",
+            "64 km",
+            "6.4 km",
+            "320 km"
+          ],
+          "answer": "A",
+          "explanation": "2h/R = 0.01, so h = 0.005R."
+        },
+        {
+          "question": "A planet has twice the Earth's mass and twice its radius. Its surface gravity is:",
+          "options": [
+            "g",
+            "2g",
+            "g/2",
+            "g/4"
+          ],
+          "answer": "C",
+          "explanation": "g ∝ M/R² = 2/4."
+        },
+        {
+          "question": "A planet has the same density as the Earth but twice its radius. Its surface gravity is:",
+          "options": [
+            "2g",
+            "g",
+            "4g",
+            "g/2"
+          ],
+          "answer": "A",
+          "explanation": "For equal density, g ∝ R."
+        },
+        {
+          "question": "The Moon's surface gravity is about:",
+          "options": [
+            "one-half of the Earth's",
+            "the same as the Earth's",
+            "six times the Earth's",
+            "one-sixth of the Earth's"
+          ],
+          "answer": "D",
+          "explanation": "An astronaut weighs much less there."
+        },
+        {
+          "question": "An astronaut's mass on the Moon is:",
+          "options": [
+            "one-sixth of that on the Earth",
+            "the same as on the Earth",
+            "six times that on the Earth",
+            "zero"
+          ],
+          "answer": "B",
+          "explanation": "Mass does not depend on location; weight does."
+        },
+        {
+          "question": "A body weighs slightly more at the poles than at the equator because:",
+          "options": [
+            "the poles are colder than the equator",
+            "air is denser at the poles",
+            "the Earth is flattened and rotating",
+            "magnetism is stronger at the poles"
+          ],
+          "answer": "C",
+          "explanation": "g is about 9.83 m/s² at the poles and 9.78 m/s² at the equator."
+        },
+        {
+          "question": "The gravitational potential energy of mass m at distance r from the centre of mass M is:",
+          "options": [
             "GMm/r",
-            "mgh",
-            "½mv²"
+            "−GMm/r",
+            "−GMm/r²",
+            "mgr"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is zero at infinity and negative everywhere else."
         },
         {
-          "question": "Negative sign in gravitational PE indicates:",
+          "question": "Gravitational potential energy is taken as zero:",
           "options": [
-            "Nothing specific",
-            "Error",
-            "Repulsive",
-            "Attractive (bound) nature"
+            "at infinity",
+            "at the Earth's surface always",
+            "at the Earth's centre",
+            "at the top of the atmosphere"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is the usual choice for the formula −GMm/r."
         },
         {
-          "question": "PE of a body at infinity is:",
+          "question": "Negative gravitational potential energy means that the body is:",
           "options": [
-            "Negative",
-            "Infinite",
-            "Zero",
+            "repelled by the planet that it is near",
+            "moving faster than the speed of light",
+            "not affected by gravity in any way at all",
+            "bound by gravity and needs energy to escape"
+          ],
+          "answer": "D",
+          "explanation": "Work must be done to take it to infinity."
+        },
+        {
+          "question": "Gravitational potential at distance r from mass M is:",
+          "options": [
+            "−GM/r²",
+            "GMr",
+            "−GM/r",
+            "−GMr"
+          ],
+          "answer": "C",
+          "explanation": "It is the potential energy per unit mass."
+        },
+        {
+          "question": "The SI unit of gravitational potential is:",
+          "options": [
+            "J/kg",
+            "J",
+            "N/kg²",
+            "N m"
+          ],
+          "answer": "A",
+          "explanation": "It is energy per unit mass."
+        },
+        {
+          "question": "A mass m moves from the Earth's surface (r = R) to r = 2R. Its gravitational potential energy increases by:",
+          "options": [
+            "mgR",
+            "mgR/2",
+            "2mgR",
+            "mgR/4"
+          ],
+          "answer": "B",
+          "explanation": "ΔU = GMm/R − GMm/2R = GMm/2R = mgR/2."
+        },
+        {
+          "question": "For small heights, the increase in gravitational potential energy is well approximated by:",
+          "options": [
+            "GMm/h",
+            "−mgh",
+            "½mgh²",
             "mgh"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This applies when h is much less than R."
         },
         {
-          "question": "Escape velocity from Earth's surface:",
+          "question": "The value of g at the Earth's surface is about:",
           "options": [
-            "√(GM/R)",
-            "√(2GM/R)",
-            "√(GM·R)",
-            "GM/R"
+            "6.67 m/s²",
+            "1.6 m/s²",
+            "9.8 m/s²",
+            "98 m/s²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It varies slightly with location."
         },
         {
-          "question": "Value of escape velocity from Earth:",
+          "question": "If the Earth shrank to half its radius with the same mass, g at its surface would become:",
           "options": [
-            "7.9 km/s",
-            "11.2 km/s",
-            "9.8 km/s",
-            "15 km/s"
+            "4g",
+            "2g",
+            "g/2",
+            "g/4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "g ∝ 1/R²."
         },
         {
-          "question": "Escape velocity in terms of g and R:",
+          "question": "Using g = 9.8 m/s², R = 6.4 × 10⁶ m and G = 6.67 × 10⁻¹¹, the Earth's mass is about:",
           "options": [
-            "√(2gR)",
-            "√(gR)",
-            "√(gR/2)",
-            "g·R"
+            "6 × 10²⁰ kg",
+            "6 × 10²⁴ kg",
+            "6 × 10³⁰ kg",
+            "6 × 10¹⁸ kg"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "M = gR²/G."
         },
         {
-          "question": "Escape velocity depends on:",
+          "question": "The graph of g against distance r from the centre of a uniform Earth shows g:",
           "options": [
-            "Both",
-            "Mass of projectile",
-            "Mass and radius of planet",
-            "Direction"
+            "falling linearly inside and rising outside",
+            "constant inside and outside",
+            "zero at the surface",
+            "rising linearly inside and falling as 1/r² outside"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is greatest at the surface."
         },
         {
-          "question": "Escape velocity from Moon (approx):",
+          "question": "Weight is defined as the:",
           "options": [
-            "0.5 km/s",
-            "11.2 km/s",
-            "5 km/s",
-            "2.4 km/s"
+            "gravitational force on a body",
+            "amount of matter in a body",
+            "volume of a body",
+            "inertia of a body"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "W = mg."
         },
         {
-          "question": "Orbital velocity of a satellite at height h:",
+          "question": "Gravitational potential energy depends on:",
           "options": [
-            "√(GM/(R+h))",
-            "√(2GM/(R+h))",
-            "GM/(R+h)",
-            "√(gR)"
+            "only the speed of the bodies",
+            "only the mass of the smaller body",
+            "the masses and the distance between them",
+            "the colour of the bodies"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "Orbital velocity near Earth's surface:",
-          "options": [
-            "3.7 km/s",
-            "11.2 km/s",
-            "9.8 km/s",
-            "7.9 km/s"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Ratio of escape velocity to orbital velocity near surface:",
-          "options": [
-            "2",
-            "√2",
-            "½",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Orbital period T for satellite at radius r:",
-          "options": [
-            "2π·r/GM",
-            "2π√(r/GM)",
-            "2π√(r³/GM)",
-            "2π·r²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A satellite in orbit has KE equal to:",
-          "options": [
-            "2|PE|",
-            "|PE|",
-            "½|PE|",
-            "Zero"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Total energy of satellite in orbit:",
-          "options": [
-            "Zero",
-            "-GMm/r",
-            "GMm/(2r)",
-            "-GMm/(2r)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Binding energy of satellite at orbit = :",
-          "options": [
-            "KE",
-            "|Total energy|",
-            "PE",
-            "Zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Escape velocity is independent of:",
-          "options": [
-            "Direction",
-            "Planet's mass",
-            "Planet's radius",
-            "All of above"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If escape velocity from a planet is v_e and radius R, GM = :",
-          "options": [
-            "v_e²R/2",
-            "v_e·R",
-            "2v_e·R",
-            "v_e²/R"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Speed needed for a body at height h to escape:",
-          "options": [
-            "√(2GM/(R+h))",
-            "√(GM/(R+h))",
-            "√(2gR)",
-            "gR"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For a satellite closer to Earth, orbital speed is:",
-          "options": [
-            "Zero",
-            "Lower",
-            "Same",
-            "Higher"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "KE of satellite in orbit at radius r:",
-          "options": [
-            "GMm/r",
-            "GMm/(2r)",
-            "-GMm/r",
-            "Zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "PE of satellite in orbit at radius r:",
-          "options": [
-            "GMm/r",
-            "-GMm/(2r)",
-            "-GMm/r",
-            "Zero"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Total energy of satellite is negative because:",
-          "options": [
-            "It rotates",
-            "It is bound",
-            "It is in vacuum",
-            "Always"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For a satellite to go to infinity, its total energy must be:",
-          "options": [
-            "Zero only",
-            "< 0",
-            "≥ 0",
-            "Negative"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Escape speed at a height equal to Earth's radius (h=R):",
-          "options": [
-            "Zero",
-            "√(2GM/R)",
-            "2√(GM/R)",
-            "√(GM/R)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If orbital speed is v, escape speed is:",
-          "options": [
-            "v√2",
-            "v/√2",
-            "2v",
-            "v"
-          ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "U = −GMm/r."
         }
       ]
     },
     {
       "week": 23,
-      "topic": "Gravitation – Kepler's Laws, Satellites, Geostationary Orbits",
+      "topic": "Gravitation – Escape Speed, Orbital Speed and Satellites",
       "questions": [
         {
-          "question": "Kepler's first law (law of orbits):",
+          "question": "The escape speed from a planet of mass M and radius R is:",
           "options": [
-            "Orbits are circles",
-            "Planets move in ellipses with Sun at focus",
-            "Areal velocity is constant",
-            "T² ∝ a³"
+            "√(GM/R)",
+            "2GM/R",
+            "√(2GM/R)",
+            "√(GM/2R)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It can also be written √(2gR)."
         },
         {
-          "question": "Kepler's second law (law of areas):",
+          "question": "The escape speed from the Earth's surface is about:",
           "options": [
-            "T² ∝ a³",
-            "Areal velocity is constant",
-            "Equal times equal distances",
-            "Orbits are elliptical"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Kepler's third law (law of periods):",
-          "options": [
-            "T³ ∝ a²",
-            "T ∝ a",
-            "T² ∝ a²",
-            "T² ∝ a³"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Kepler's second law is a consequence of:",
-          "options": [
-            "Conservation of angular momentum",
-            "Conservation of energy",
-            "Newton's third law",
-            "Gravitational law"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In elliptical orbit, planet is fastest at:",
-          "options": [
-            "Midpoint",
-            "Aphelion",
-            "Perihelion",
-            "Same throughout"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Planet is slowest at:",
-          "options": [
-            "Aphelion",
-            "Perihelion",
-            "Midpoint",
-            "Everywhere same"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A geostationary satellite has orbital period:",
-          "options": [
-            "1 hour",
-            "12 hours",
-            "24 hours",
-            "365 days"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Height of geostationary satellite above Earth:",
-          "options": [
-            "≈ 3,60,000 km",
-            "≈ 300 km",
-            "≈ 3600 km",
-            "≈ 36,000 km"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Orbital radius of geostationary satellite (approx):",
-          "options": [
-            "36,000 km",
-            "42,000 km",
-            "6,400 km",
-            "1,00,000 km"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Geostationary satellite orbits in:",
-          "options": [
-            "Any plane",
-            "Polar plane",
-            "Equatorial plane",
-            "Inclined plane"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Direction of motion of geostationary satellite:",
-          "options": [
-            "East to West",
-            "West to East (with Earth)",
-            "North to South",
-            "Any"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Polar satellites have low heights and scan:",
-          "options": [
-            "One hemisphere",
-            "Only equator",
-            "Only poles",
-            "Entire Earth over time"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Uses of geostationary satellite:",
-          "options": [
-            "Communication, weather",
-            "GPS only",
-            "Military only",
-            "None"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A satellite's speed in orbit at radius r from Earth's centre:",
-          "options": [
-            "√(GM·r)",
-            "√(GM/r)",
-            "GM/r",
-            "r/GM"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Orbit at Earth's surface (ignoring atmosphere) is possible at:",
-          "options": [
-            "3.0 km/s",
             "11.2 km/s",
             "7.9 km/s",
-            "Not possible"
+            "3 km/s",
+            "340 m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This ignores air resistance."
         },
         {
-          "question": "Kepler's third law for two planets: T₁²/T₂² = :",
+          "question": "The escape speed of a body from the Earth:",
           "options": [
-            "√(r₁/r₂)",
-            "r₁/r₂",
-            "r₁²/r₂²",
-            "r₁³/r₂³"
+            "is greater for heavier bodies",
+            "is greater for lighter bodies",
+            "depends on its direction",
+            "does not depend on its mass"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Mass cancels from the energy equation."
         },
         {
-          "question": "A satellite revolves with T=2 hours at r=r₀. At r=4r₀, T is:",
+          "question": "The Moon has no atmosphere mainly because:",
           "options": [
-            "16 hours",
-            "8 hours",
-            "4 hours",
-            "2 hours"
+            "it is far too cold for any gas to exist",
+            "its escape speed is low, so gas molecules escape",
+            "its gravity is stronger than the Earth's",
+            "the Sun blows air towards it"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The Moon's escape speed is only about 2.4 km/s."
         },
         {
-          "question": "Planets move around Sun due to:",
+          "question": "The orbital speed of a satellite just above the Earth's surface is about:",
           "options": [
-            "Magnetic force",
-            "Electromagnetic force",
-            "Gravitational force",
-            "Nuclear force"
+            "11.2 km/s",
+            "3.1 km/s",
+            "7.9 km/s",
+            "1 km/s"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "v = √(gR)."
         },
         {
-          "question": "Areal velocity = dA/dt = :",
+          "question": "Escape speed and orbital speed near the Earth's surface are related by:",
           "options": [
-            "L/(2r)",
-            "L·m",
-            "L/m",
-            "L/(2m)"
+            "vₑ = 2v₀",
+            "vₑ = √2 v₀",
+            "vₑ = v₀",
+            "vₑ = v₀/√2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "√(2gR) ÷ √(gR) = √2."
         },
         {
-          "question": "Eccentricity of a circular orbit:",
+          "question": "The orbital speed of a satellite at distance r from the Earth's centre is:",
           "options": [
-            "Zero",
-            "1",
-            "Infinite",
-            "0.5"
+            "√(GM/r)",
+            "√(2GM/r)",
+            "GM/r²",
+            "√(GMr)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Gravity provides the centripetal force."
         },
         {
-          "question": "Eccentricity of parabolic orbit:",
+          "question": "If a satellite's orbital radius is made 4 times larger, its orbital speed:",
           "options": [
-            "0",
-            "1",
-            "0.5",
-            ">1"
+            "doubles",
+            "stays the same",
+            "becomes four times as large",
+            "halves"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "v ∝ 1/√r."
         },
         {
-          "question": "Bound orbits have total energy:",
+          "question": "The period of a satellite orbiting close to the Earth's surface is about:",
           "options": [
-            "Either",
-            "Positive",
-            "Zero",
-            "Negative"
+            "24 hours",
+            "10 minutes",
+            "85 minutes",
+            "27 days"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "T = 2πR/v₀ ≈ 2π × 6.4 × 10⁶ ÷ 7,900 s."
         },
         {
-          "question": "Unbound trajectories have total energy:",
+          "question": "A geostationary satellite has a period of:",
           "options": [
-            "Zero only",
-            "Negative",
-            "Positive",
-            "Infinite"
+            "24 hours",
+            "12 hours",
+            "85 minutes",
+            "365 days"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It stays above the same point on the equator."
         },
         {
-          "question": "Two satellites revolve at r₁ and r₂=2r₁. Ratio of periods T₁:T₂:",
+          "question": "A geostationary satellite orbits at a height above the Earth's surface of about:",
           "options": [
-            "1:2√2",
-            "1:2",
-            "1:4",
-            "1:8"
+            "600 km",
+            "36,000 km",
+            "6,400 km",
+            "384,000 km"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its orbital radius is about 42,000 km."
         },
         {
-          "question": "Kepler's laws apply to:",
+          "question": "A geostationary satellite must orbit:",
           "options": [
-            "Only planets",
-            "All gravitational two-body systems",
-            "Only satellites",
-            "Only stars"
+            "over the poles, from north to south",
+            "above the equator, against the Earth's rotation",
+            "at any height, in any plane",
+            "above the equator, in the direction of the Earth's rotation"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is used for communications and TV broadcasts."
+        },
+        {
+          "question": "Polar satellites are useful for mapping and weather observation because they:",
+          "options": [
+            "stay above one fixed point on the equator",
+            "orbit far beyond the Moon's distance",
+            "pass over different parts of the Earth on each orbit",
+            "never pass over the North or South Pole"
+          ],
+          "answer": "C",
+          "explanation": "They orbit at low heights of about 500–800 km."
+        },
+        {
+          "question": "The kinetic energy of a satellite of mass m in an orbit of radius r is:",
+          "options": [
+            "GMm/2r",
+            "−GMm/r",
+            "GMm/r",
+            "−GMm/2r"
+          ],
+          "answer": "A",
+          "explanation": "½mv² with v² = GM/r."
+        },
+        {
+          "question": "The total energy of a satellite in a circular orbit is:",
+          "options": [
+            "GMm/2r",
+            "−GMm/2r",
+            "−GMm/r",
+            "zero"
+          ],
+          "answer": "B",
+          "explanation": "It is negative because the satellite is bound."
+        },
+        {
+          "question": "To move a satellite to a higher orbit, its total energy must be:",
+          "options": [
+            "decreased",
+            "kept the same",
+            "made zero",
+            "increased"
+          ],
+          "answer": "D",
+          "explanation": "−GMm/2r becomes less negative as r increases."
+        },
+        {
+          "question": "Astronauts in an orbiting space station feel weightless because:",
+          "options": [
+            "they and the station are in free fall together",
+            "there is no gravity at that height",
+            "they are outside the solar system",
+            "the station's engines cancel gravity"
+          ],
+          "answer": "A",
+          "explanation": "Gravity at that height is still about 90% of its surface value."
+        },
+        {
+          "question": "A satellite's orbital period T depends on its orbital radius r as:",
+          "options": [
+            "T ∝ r",
+            "T² ∝ r",
+            "T² ∝ r³",
+            "T ∝ r³"
+          ],
+          "answer": "C",
+          "explanation": "This is Kepler's third law."
+        },
+        {
+          "question": "The energy needed to take a satellite out of its orbit to infinity is its:",
+          "options": [
+            "kinetic energy, GMm/r",
+            "potential energy, −GMm/r",
+            "binding energy, GMm/2r",
+            "zero energy"
+          ],
+          "answer": "C",
+          "explanation": "It is the negative of its total energy."
+        },
+        {
+          "question": "A satellite's orbital speed does not depend on its:",
+          "options": [
+            "own mass",
+            "orbital radius",
+            "planet's mass",
+            "distance from the planet"
+          ],
+          "answer": "A",
+          "explanation": "v = √(GM/r)."
+        },
+        {
+          "question": "The first artificial satellite, launched in 1957, was:",
+          "options": [
+            "Apollo 11",
+            "Aryabhata",
+            "Hubble",
+            "Sputnik 1"
+          ],
+          "answer": "D",
+          "explanation": "India's first satellite, Aryabhata, followed in 1975."
+        },
+        {
+          "question": "If gravity suddenly stopped acting on an orbiting satellite, it would:",
+          "options": [
+            "fall straight down to the Earth",
+            "move off along the tangent to its orbit",
+            "stop moving at once",
+            "spiral into the Earth"
+          ],
+          "answer": "B",
+          "explanation": "No centripetal force would act."
+        },
+        {
+          "question": "Using g = 10 m/s² and R = 6.4 × 10⁶ m, the escape speed from the Earth is about:",
+          "options": [
+            "8 km/s",
+            "16 km/s",
+            "5.7 km/s",
+            "11.3 km/s"
+          ],
+          "answer": "D",
+          "explanation": "√(2 × 10 × 6.4 × 10⁶) = √(1.28 × 10⁸)."
+        },
+        {
+          "question": "A body thrown upwards at more than the escape speed will:",
+          "options": [
+            "always return after a while",
+            "never return to the Earth",
+            "orbit the Earth at once",
+            "stop in mid-air"
+          ],
+          "answer": "B",
+          "explanation": "It has enough energy to reach infinity."
+        },
+        {
+          "question": "For a satellite in a circular orbit, the ratio of kinetic energy to the magnitude of potential energy is:",
+          "options": [
+            "1 : 2",
+            "1 : 1",
+            "2 : 1",
+            "1 : 4"
+          ],
+          "answer": "A",
+          "explanation": "GMm/2r against GMm/r."
         }
       ]
     },
     {
       "week": 24,
-      "topic": "Mechanical Properties of Solids – Stress, Strain, Hooke's Law, Young's Modulus",
+      "topic": "Mechanical Properties of Solids – Stress, Strain and Hooke's Law",
       "questions": [
+        {
+          "question": "The property of a body to regain its original shape when the deforming force is removed is:",
+          "options": [
+            "plasticity",
+            "viscosity",
+            "fluidity",
+            "elasticity"
+          ],
+          "answer": "D",
+          "explanation": "A steel spring is highly elastic."
+        },
+        {
+          "question": "A material that does not regain its shape after the force is removed, such as putty, is:",
+          "options": [
+            "elastic",
+            "brittle",
+            "plastic",
+            "ductile"
+          ],
+          "answer": "C",
+          "explanation": "Putty and clay are close to perfectly plastic."
+        },
         {
           "question": "Stress is defined as:",
           "options": [
-            "Force per unit length",
-            "Force times area",
-            "Force per unit area",
-            "Change in length"
+            "restoring force per unit area",
+            "change in length per unit length",
+            "force multiplied by area",
+            "force per unit length"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Its SI unit is the pascal (N/m²)."
         },
         {
-          "question": "SI unit of stress:",
+          "question": "Strain is defined as:",
           "options": [
-            "Newton",
-            "Pascal (N/m²)",
-            "kg/m²",
-            "N·m"
+            "force ÷ area",
+            "change in dimension ÷ original dimension",
+            "stress × area",
+            "original length ÷ change in length"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It has no units."
         },
         {
-          "question": "Strain is:",
+          "question": "A force of 100 N acts on a wire of cross-sectional area 1 mm². The stress is:",
           "options": [
-            "Change in length",
-            "Force / area",
-            "Stress / elasticity",
-            "Change in dimension / original dimension"
+            "10² Pa",
+            "10⁶ Pa",
+            "10⁴ Pa",
+            "10⁸ Pa"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "100 ÷ 10⁻⁶ m²."
         },
         {
-          "question": "Strain has units of:",
+          "question": "A 2 m wire stretches by 1 mm. The strain is:",
           "options": [
-            "Newton",
-            "Pascal",
-            "None (dimensionless)",
-            "Metre"
+            "2 × 10⁻³",
+            "5 × 10⁻³",
+            "5 × 10⁻⁴",
+            "1 × 10⁻³"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "0.001 ÷ 2."
         },
         {
-          "question": "Hooke's law states:",
+          "question": "Stress produced when a wire is stretched by forces at its ends is:",
           "options": [
-            "Stress = strain²",
-            "F=ma",
-            "PV=constant",
-            "Stress is proportional to strain within elastic limit"
+            "tensile stress",
+            "compressive stress",
+            "shearing stress",
+            "hydraulic stress"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It causes longitudinal strain."
         },
         {
-          "question": "Young's modulus is:",
+          "question": "Stress produced when a force acts parallel to a surface, sliding layers over each other, is:",
           "options": [
-            "Shear stress / shear strain",
-            "Longitudinal stress / longitudinal strain",
-            "Volume stress / volume strain",
-            "Force/area"
+            "tensile stress",
+            "shearing stress",
+            "compressive stress",
+            "hydraulic stress"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Pushing the top of a thick book sideways is an example."
         },
         {
-          "question": "SI unit of Young's modulus:",
+          "question": "A solid sphere placed deep in water is squeezed from all sides. The stress on it is:",
           "options": [
-            "Pascal",
-            "Newton",
-            "kg/m",
-            "N·m"
+            "tensile stress",
+            "shearing stress",
+            "longitudinal stress only",
+            "hydraulic (volume) stress"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It changes the volume but not the shape."
         },
         {
-          "question": "Bulk modulus relates:",
+          "question": "Hooke's law states that, within the elastic limit:",
           "options": [
-            "Stress to strain always",
-            "Force to area",
-            "Pressure change to fractional volume change",
-            "Shear stress to angle"
+            "stress is proportional to strain",
+            "stress is inversely proportional to strain",
+            "strain is independent of stress",
+            "stress equals strain"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The constant of proportionality is a modulus of elasticity."
         },
         {
-          "question": "Modulus of rigidity (shear modulus) is defined for:",
+          "question": "On a stress–strain curve, the point beyond which the material no longer returns to its original length is the:",
           "options": [
-            "Volumetric strain",
-            "Shear strain",
-            "Linear strain",
-            "Torsional"
+            "fracture point",
+            "origin",
+            "elastic limit (yield point)",
+            "proportional limit only"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Beyond it, deformation is permanent."
         },
         {
-          "question": "Poisson's ratio σ lies between:",
+          "question": "The maximum stress a material can withstand before it breaks is its:",
           "options": [
-            "-1 and 0.5",
-            "0 and 1",
-            "-0.5 and 1",
-            "1 and 2"
+            "elastic limit (yield)",
+            "proportional limit",
+            "ultimate tensile strength",
+            "Young's modulus of elasticity"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is the highest point of the stress–strain curve."
         },
         {
-          "question": "Material with largest Young's modulus among: steel, copper, rubber:",
+          "question": "A material with a large gap between its ultimate strength and fracture point, which can be drawn into wires, is:",
           "options": [
-            "Steel",
-            "Copper",
-            "Rubber",
-            "All same"
+            "ductile",
+            "brittle",
+            "plastic only",
+            "an elastomer"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Copper and aluminium are ductile."
         },
         {
-          "question": "Elastic limit is:",
+          "question": "A material that breaks soon after the elastic limit, such as glass, is:",
           "options": [
-            "Breaking point",
-            "Max force",
-            "Max length",
-            "Max stress beyond which permanent deformation occurs"
+            "ductile",
+            "elastic",
+            "malleable",
+            "brittle"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "There is little plastic deformation before fracture."
         },
         {
-          "question": "Breaking stress depends on:",
+          "question": "Materials such as rubber and the aorta, which can be stretched to large strains, are called:",
           "options": [
-            "Material only",
-            "Length only",
-            "Material and temperature",
-            "Area only"
+            "brittle solids",
+            "elastomers",
+            "ductile metals",
+            "rigid bodies"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Their stress–strain curves do not follow Hooke's law."
         },
         {
-          "question": "Dimensional formula of stress:",
+          "question": "The SI unit of stress is the:",
           "options": [
-            "[ML⁻¹T⁻²]",
-            "[MLT⁻²]",
-            "[M⁰L⁰T⁰]",
-            "[ML²T⁻²]"
+            "newton (N)",
+            "joule (J)",
+            "metre (m)",
+            "pascal (Pa)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The same unit as pressure."
         },
         {
-          "question": "Strain energy per unit volume = :",
+          "question": "Because it is a ratio of two similar quantities, strain:",
           "options": [
-            "stress/strain",
-            "stress × strain",
-            "½ × F × x",
-            "½ × stress × strain"
+            "is measured in pascals",
+            "has no units",
+            "is measured in newtons",
+            "is measured in metres"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is a ratio of two lengths or volumes."
         },
         {
-          "question": "A wire of length L, area A, stretched by force F. Extension x = :",
+          "question": "Hooke's law applies to the part of the stress–strain curve that is:",
           "options": [
-            "FA/(LY)",
-            "FL/(AY)",
-            "LY/(FA)",
-            "F/(AYL)"
+            "a straight line through the origin",
+            "curved beyond the yield point",
+            "near the fracture point",
+            "horizontal at the top"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This region ends at the proportional limit."
         },
         {
-          "question": "Two wires of same material, one thicker. Same force. Extension:",
+          "question": "Compared with rubber, steel is:",
           "options": [
-            "Same",
-            "More in thicker",
-            "Less in thicker",
-            "Zero in thicker"
+            "less elastic",
+            "equally elastic",
+            "more elastic",
+            "plastic"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Steel needs a much larger stress for the same strain."
         },
         {
-          "question": "Elastic potential energy in stretched wire:",
+          "question": "Compressive stress acts to:",
           "options": [
-            "stress × strain × volume",
-            "½ × stress × strain × volume",
-            "Force × length",
-            "stress × volume"
+            "shorten a body",
+            "lengthen a body",
+            "twist a body",
+            "make a body lighter"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The pillars of a building are under compressive stress."
         },
         {
-          "question": "Ratio Y:B:η for typical solid:",
+          "question": "When a wire is stretched within its elastic limit and released, it:",
           "options": [
-            "Y > B > η usually",
-            "All equal",
-            "η > B > Y",
-            "Depends"
+            "stays permanently longer",
+            "breaks immediately",
+            "becomes shorter than before",
+            "returns to its original length"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is elastic behaviour."
         },
         {
-          "question": "Compressibility = :",
+          "question": "Shearing strain is measured by the:",
           "options": [
-            "Shear modulus",
-            "Bulk modulus",
-            "Young's modulus",
-            "1/Bulk modulus"
+            "change in volume per unit volume",
+            "angle through which a face is displaced",
+            "change in length per unit length",
+            "force per unit area"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "For small angles, it equals the sideways displacement ÷ height."
         },
         {
-          "question": "A rubber band is:",
+          "question": "Volume strain is defined as:",
           "options": [
-            "Equally elastic",
-            "More elastic than steel",
-            "Less elastic than steel",
-            "Not elastic"
+            "change in length ÷ original length",
+            "force ÷ original volume",
+            "change in volume ÷ original volume",
+            "original volume ÷ change in volume"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is caused by hydraulic stress."
         },
         {
-          "question": "Stress-strain curve: yield point lies between:",
+          "question": "The restoring force inside a stretched wire arises from:",
           "options": [
-            "Elastic limit and ultimate stress",
-            "Origin and proportional limit",
-            "Ultimate stress and breaking",
-            "After breaking"
+            "gravity pulling the wire down",
+            "forces between neighbouring atoms",
+            "air pressure on the wire",
+            "magnetism in the wire"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Interatomic forces resist the change in spacing."
         },
         {
-          "question": "Proportional limit is:",
+          "question": "A stretched wire is loaded beyond its yield point and then unloaded. It will:",
           "options": [
-            "Breaking stress",
-            "Max stress where Hooke's law holds",
-            "Yield stress",
-            "Ultimate stress"
+            "keep some permanent extension",
+            "return exactly to its original length",
+            "become shorter than originally",
+            "immediately become brittle"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "A steel wire (Y=2×10¹¹ Pa), length 2 m, area 10⁻⁶ m², stretched by 0.1 mm. Force:",
-          "options": [
-            "1 N",
-            "100 N",
-            "10 N",
-            "1000 N"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Young's modulus of a perfectly rigid body is:",
-          "options": [
-            "Negative",
-            "Zero",
-            "1",
-            "Infinite"
-          ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is called permanent set."
         }
       ]
     },
