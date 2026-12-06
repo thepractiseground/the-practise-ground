@@ -21360,1025 +21360,1125 @@
     },
     {
       "week": 25,
-      "topic": "Haloalkanes and Haloarenes - Nomenclature, Properties",
+      "topic": "Haloalkanes – Physical Properties and Nucleophilic Substitution (SN1 and SN2)",
       "questions": [
         {
-          "question": "Haloalkanes are compounds where:",
+          "question": "For the same alkyl group, the boiling points of haloalkanes follow the order:",
           "options": [
-            "Halogen replaces H in alkene",
-            "Halogen replaces H in alkane",
-            "Halogen is attached to benzene",
-            "Halogen replaces C"
+            "RF > RCl > RBr > RI",
+            "RI > RBr > RCl > RF",
+            "RCl > RBr > RI > RF",
+            "RBr > RI > RF > RCl"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Larger, more polarisable halogens give stronger van der Waals forces."
         },
         {
-          "question": "Haloarenes are compounds where:",
+          "question": "Among isomeric haloalkanes, boiling point falls as branching increases because:",
           "options": [
-            "Halogen attached to benzene",
-            "Halogen attached to alkene",
-            "Halogen in aliphatic chain",
-            "Halogen replaces C"
+            "the molar mass falls",
+            "hydrogen bonding stops",
+            "the C–X bond breaks",
+            "surface area decreases"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1-Bromobutane boils higher than 2-bromo-2-methylpropane."
         },
         {
-          "question": "The IUPAC name for CH₃CH₂Cl is:",
+          "question": "Haloalkanes are only slightly soluble in water because:",
           "options": [
-            "1-chloroethane",
-            "Ethyl chloride",
-            "Chloroethane",
-            "All of above"
+            "new attractions are weaker than the H-bonds broken",
+            "they react completely with water at once",
+            "they exist as ionic solids in water",
+            "their molecules have no dipole moment"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Energy released by new haloalkane–water attractions is less."
         },
         {
-          "question": "The IUPAC name for (CH₃)₃CBr is:",
+          "question": "Bromo-, iodo- and polychloro-derivatives of hydrocarbons are:",
           "options": [
-            "2-bromo-2-methylpropane",
-            "tert-Butyl bromide",
-            "Bromopropane",
-            "Bromo-tert-butane"
+            "less dense than water",
+            "gases at room temperature",
+            "denser than water",
+            "soluble in all proportions"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "For example, CCl₄ and CHCl₃ sink in water."
         },
         {
-          "question": "Primary alkyl halides are those where X is on:",
+          "question": "p-Dichlorobenzene has a higher melting point than its ortho and meta isomers because it:",
           "options": [
-            "Any carbon",
-            "Internal carbon",
-            "Terminal carbon",
-            "Quaternary carbon"
+            "has a much higher molar mass",
+            "forms hydrogen bonds",
+            "packs better in the crystal",
+            "is an ionic compound"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its symmetry gives a closer-packed lattice."
         },
         {
-          "question": "Secondary alkyl halides are those where X is on:",
+          "question": "In nucleophilic substitution of a haloalkane, the nucleophile attacks the carbon because it is:",
           "options": [
-            "Terminal carbon",
-            "Carbon with one alkyl group",
-            "Quaternary carbon",
-            "Tertiary carbon"
+            "partially positive",
+            "partially negative",
+            "completely neutral",
+            "bonded to hydrogen only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The halogen pulls electron density away from it."
         },
         {
-          "question": "Tertiary alkyl halides are those where X is on:",
+          "question": "The rate of an SN2 reaction depends on the concentration of:",
           "options": [
-            "Carbon with two alkyl groups",
-            "Secondary carbon",
-            "Terminal carbon",
-            "Quaternary carbon"
+            "the haloalkane only, not the nucleophile",
+            "the nucleophile only, not the haloalkane",
+            "the solvent only, not the reactants",
+            "both the haloalkane and the nucleophile"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Rate = k[RX][Nu⁻]; it is second order."
         },
         {
-          "question": "Aryl halides have X attached to:",
+          "question": "In an SN2 reaction, the nucleophile attacks from the side:",
           "options": [
-            "sp³ carbon",
-            "sp² carbon",
-            "sp carbon",
-            "Heteroatom"
+            "same as the leaving halogen",
+            "opposite the leaving halogen",
+            "of any hydrogen atom",
+            "of the carbocation only"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This back-side attack gives inversion."
         },
         {
-          "question": "Alkyl halides are generally:",
+          "question": "An SN2 reaction at a chiral carbon gives a product with:",
           "options": [
-            "Both",
-            "Non-polar",
-            "Polar",
-            "Ionic"
+            "retained configuration",
+            "racemic configuration",
+            "no chiral centre at all",
+            "inverted configuration"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Like an umbrella turning inside out in the wind."
         },
         {
-          "question": "The dipole moment is highest in:",
+          "question": "The order of reactivity of haloalkanes in SN2 reactions is:",
           "options": [
-            "CH₃F",
-            "CH₃Cl",
-            "CH₃Br",
-            "CH₃I"
+            "3° > 2° > 1° > CH₃X",
+            "CH₃X > 1° > 2° > 3°",
+            "2° > 1° > 3° > CH₃X",
+            "1° > 3° > CH₃X > 2°"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Bulky groups hinder the approach of the nucleophile."
         },
         {
-          "question": "Boiling points of alkyl halides increase as:",
+          "question": "Tertiary haloalkanes react slowly by SN2 mainly because of:",
           "options": [
-            "Molecular weight increases",
-            "Intermolecular forces increase",
-            "Chain length increases",
-            "All of above"
+            "steric hindrance",
+            "very strong C–X bonds",
+            "lack of a halogen atom",
+            "hydrogen bonding with water"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Three alkyl groups crowd the carbon."
         },
         {
-          "question": "For same alkyl group, boiling point order is:",
+          "question": "An SN1 reaction takes place in:",
           "options": [
-            "F > Cl > Br > I",
-            "Cl > Br > I > F",
-            "I > Br > Cl > F",
-            "F > I > Br > Cl"
+            "one step with no intermediate",
+            "three steps through a radical",
+            "two steps through a carbocation",
+            "two steps through a carbanion"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The slow first step is ionisation of the C–X bond."
         },
         {
-          "question": "C-X bond in alkyl halides is:",
+          "question": "The rate of an SN1 reaction depends on the concentration of:",
           "options": [
-            "Non-polar covalent",
-            "Polar covalent",
-            "Ionic",
-            "Coordinate"
+            "the haloalkane only",
+            "the nucleophile only",
+            "both reactants equally",
+            "the solvent only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Rate = k[RX]; it is first order."
         },
         {
-          "question": "The electronegativity order of halogens is:",
+          "question": "The order of reactivity of haloalkanes in SN1 reactions is:",
           "options": [
-            "F > Cl > Br > I",
-            "Cl > F > Br > I",
-            "I > Br > Cl > F",
-            "F > Br > Cl > I"
+            "CH₃X > 1° > 2° > 3°",
+            "1° > 2° > 3° > CH₃X",
+            "2° > 3° > CH₃X > 1°",
+            "3° > 2° > 1° > CH₃X"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It follows the stability of the carbocation."
         },
         {
-          "question": "C-X bond strength decreases as:",
+          "question": "SN1 reactions are generally carried out in:",
           "options": [
-            "The size of the halogen atom increases (F → I)",
-            "The electronegativity of X increases",
-            "The size of the halogen atom decreases",
-            "The alkyl group becomes smaller"
+            "non-polar solvents",
+            "polar protic solvents",
+            "the gas phase only",
+            "liquid ammonia only"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Water and alcohols help stabilise the ions formed."
         },
         {
-          "question": "Alkyl halides are classified as:",
+          "question": "Allylic and benzylic halides react quickly by SN1 because their carbocations are:",
           "options": [
-            "Saturated halides",
-            "Unsaturated halides",
-            "Aromatic halides",
-            "All of above"
+            "destabilised by resonance",
+            "not formed at all",
+            "stabilised by resonance",
+            "always primary"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The positive charge is spread out."
         },
         {
-          "question": "Vinyl halides are those where X is on:",
+          "question": "When a chiral haloalkane reacts by SN1, the product is usually:",
           "options": [
-            "Sp³ carbon",
-            "Quaternary carbon",
-            "Aromatic carbon",
-            "sp² carbon of C=C"
+            "pure inverted isomer",
+            "a racemic mixture",
+            "pure retained isomer",
+            "an alkene only"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The planar carbocation can be attacked from either side."
         },
         {
-          "question": "Allylic halides are those where X is on:",
+          "question": "For a given alkyl group, the order of reactivity of the haloalkanes in substitution is:",
           "options": [
-            "sp carbon",
-            "Carbon adjacent to C=C",
-            "Carbon in C=C",
-            "Aromatic ring"
+            "R–I > R–Br > R–Cl > R–F",
+            "R–F > R–Cl > R–Br > R–I",
+            "R–Cl > R–F > R–I > R–Br",
+            "R–Br > R–Cl > R–I > R–F"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The C–I bond is the weakest, so I⁻ leaves most easily."
         },
         {
-          "question": "Benzylic halides are those where X is on:",
+          "question": "Haloalkanes react with KCN to give mainly:",
           "options": [
-            "Aromatic ring",
-            "Substituent on benzene",
-            "Carbon attached to aromatic ring",
-            "Heteroatom"
+            "alkyl isocyanides",
+            "nitroalkanes",
+            "alkyl nitrites",
+            "alkyl cyanides"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "KCN is ionic, so the carbon end of CN⁻ attacks."
         },
         {
-          "question": "The most common alkyl halides are:",
+          "question": "Haloalkanes react with AgCN to give mainly:",
           "options": [
-            "Alkyl iodides",
-            "Alkyl chlorides",
-            "Alkyl bromides",
-            "Alkyl fluorides"
+            "nitriles",
+            "alcohols",
+            "isocyanides",
+            "nitroalkanes"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "AgCN is mainly covalent, so the nitrogen end attacks."
         },
         {
-          "question": "Alkyl halides are used for:",
+          "question": "A nucleophile such as CN⁻ that can attack through two different atoms is called:",
           "options": [
-            "Preparation of other compounds",
-            "Solvents",
-            "Anesthetics",
-            "All of above"
+            "ambident",
+            "amphoteric",
+            "bidentate",
+            "chiral"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "NO₂⁻ is another example."
         },
         {
-          "question": "The density of alkyl halides is:",
+          "question": "A haloalkane reacts with AgNO₂ to give mainly a:",
           "options": [
-            "Generally more than water",
-            "Generally less than water",
-            "Equal to water",
-            "Variable"
+            "alkyl nitrite",
+            "nitroalkane",
+            "nitrile",
+            "alcohol"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "With KNO₂, the main product is an alkyl nitrite."
         },
         {
-          "question": "Alkyl halides are:",
+          "question": "Heating a haloalkane with aqueous KOH replaces the halogen by:",
           "options": [
-            "Miscible with water",
-            "Variable",
-            "Partially miscible",
-            "Immiscible with water"
+            "a –CN group",
+            "a –NH₂ group",
+            "an –OR group",
+            "an –OH group"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "An alcohol is formed."
         },
         {
-          "question": "Chlorofluorocarbons (CFCs) are:",
+          "question": "A haloalkane reacts with sodium ethoxide, C₂H₅ONa, to give:",
           "options": [
-            "Ozone-friendly",
-            "Inert",
-            "Ozone-depleting",
-            "Oxidizing"
+            "an alcohol",
+            "an aldehyde",
+            "an ether",
+            "an amine"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is Williamson's synthesis."
         },
         {
-          "question": "Aryl halides are less reactive towards nucleophilic substitution because:",
+          "question": "Haloalkanes react with ammonia to give:",
           "options": [
-            "X is ortho/para directing",
-            "The C–X bond is weaker than in alkyl halides",
-            "Aryl halides are ionic compounds",
-            "The C–X bond has partial double-bond character due to resonance"
+            "amines",
+            "alcohols",
+            "ethers",
+            "nitriles"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The NH₃ lone pair is the nucleophile."
         }
       ]
     },
     {
       "week": 26,
-      "topic": "Haloalkanes - SN1, SN2, Elimination Reactions",
+      "topic": "Haloalkanes – Optical Activity, Elimination and Reactions with Metals",
       "questions": [
         {
-          "question": "SN2 reaction is:",
+          "question": "A carbon atom bonded to four different groups is called:",
           "options": [
-            "Bimolecular",
-            "Unimolecular",
-            "Termolecular",
-            "Unimolecular-bimolecular"
+            "a symmetric carbon",
+            "a chiral carbon",
+            "a vinylic carbon",
+            "an aromatic carbon"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is also called a stereocentre."
         },
         {
-          "question": "SN2 reaction follows rate law:",
+          "question": "A compound that rotates the plane of plane-polarised light is:",
           "options": [
-            "Rate = k[RX]",
-            "Rate = k[RX]²",
-            "Rate = k[RX][Nu⁻]",
-            "Rate = k[Nu⁻]"
+            "optically inactive",
+            "racemic",
+            "achiral",
+            "optically active"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The rotation is measured with a polarimeter."
         },
         {
-          "question": "SN2 reaction involves:",
+          "question": "A compound that rotates plane-polarised light clockwise is called:",
           "options": [
-            "One transition state",
-            "Carbocation intermediate",
-            "Multiple intermediates",
-            "Carbene"
+            "laevorotatory",
+            "dextrorotatory",
+            "meso",
+            "racemic"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is given the sign (+)."
         },
         {
-          "question": "In SN2, the mechanism is:",
+          "question": "Non-superimposable mirror-image molecules are called:",
           "options": [
-            "Free radical",
-            "Multi-step",
-            "Carbocation formation",
-            "Concerted"
+            "enantiomers",
+            "conformers",
+            "homologues",
+            "tautomers"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "They rotate light equally in opposite directions."
         },
         {
-          "question": "SN2 reaction shows:",
+          "question": "Butan-2-ol is chiral because carbon-2 carries:",
           "options": [
-            "Retention of configuration",
-            "Inversion of configuration",
-            "Racemization",
-            "Formation of a carbocation"
+            "two identical CH₃ groups",
+            "two identical H atoms",
+            "H, OH, CH₃ and C₂H₅",
+            "two identical C₂H₅ groups"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "All four groups are different."
         },
         {
-          "question": "SN2 reaction is fastest with:",
+          "question": "A molecule that is superimposable on its mirror image is:",
           "options": [
-            "Secondary RX",
-            "Primary RX",
-            "Tertiary RX",
-            "Allylic RX"
+            "achiral",
+            "chiral",
+            "dextrorotatory",
+            "laevorotatory"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Propan-2-ol is an example."
         },
         {
-          "question": "SN2 reaction requires:",
+          "question": "A racemic mixture is optically inactive because:",
           "options": [
-            "Neutral nucleophile",
-            "Weak nucleophile",
-            "Strong nucleophile",
-            "Any nucleophile"
+            "it contains no chiral molecules",
+            "it does not absorb any light",
+            "it is always a gas",
+            "the rotations of the enantiomers cancel"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Equal amounts rotate light equally in opposite directions."
         },
         {
-          "question": "Good nucleophiles for SN2 are:",
+          "question": "Converting an enantiomer into a racemic mixture is called:",
           "options": [
-            "OH⁻, OR⁻, I⁻, RS⁻",
-            "H₂O, ROH",
-            "All",
-            "None"
+            "resolution",
+            "racemisation",
+            "isomerisation",
+            "polymerisation"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It occurs in SN1 reactions."
         },
         {
-          "question": "SN2 is favored by:",
+          "question": "If the spatial arrangement of bonds at a chiral centre is unchanged after a reaction, there is:",
           "options": [
-            "Polar aprotic solvent",
-            "Polar protic solvent",
-            "Non-polar solvent",
-            "Aprotic solvent"
+            "inversion of configuration",
+            "racemisation",
+            "retention of configuration",
+            "elimination"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "No bond to the stereocentre is broken."
         },
         {
-          "question": "SN1 reaction is:",
+          "question": "Heating a haloalkane with alcoholic KOH mainly gives:",
           "options": [
-            "Bimolecular",
-            "Unimolecular",
-            "Termolecular",
-            "Variable"
+            "an alcohol",
+            "an alkene",
+            "an ether",
+            "a nitrile"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is dehydrohalogenation."
         },
         {
-          "question": "SN1 rate law is:",
+          "question": "In dehydrohalogenation, the hydrogen removed comes from the:",
           "options": [
-            "Rate = k[Nu⁻]",
-            "Rate = k[RX][Nu⁻]",
-            "Rate = k[RX]²",
-            "Rate = k[RX]"
+            "β-carbon",
+            "α-carbon",
+            "halogen atom",
+            "γ-carbon only"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is called β-elimination."
         },
         {
-          "question": "SN1 reaction involves:",
+          "question": "Saytzeff's rule states that in dehydrohalogenation the preferred alkene is the one with:",
           "options": [
-            "No intermediate",
-            "Concerted mechanism",
-            "Carbocation intermediate",
-            "Carbene"
+            "fewer alkyl groups on the double bond",
+            "the double bond at the chain end",
+            "no alkyl groups on the double bond",
+            "more alkyl groups on the double bond"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The more substituted alkene is more stable."
         },
         {
-          "question": "SN1 mechanism steps are:",
+          "question": "The main product of heating 2-bromobutane with alcoholic KOH is:",
           "options": [
-            "Direct displacement",
-            "Ionization only",
-            "Ionization → Nucleophilic attack",
-            "Rearrangement"
+            "but-1-ene",
+            "butan-2-ol",
+            "but-2-ene",
+            "butane"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "But-2-ene is the more substituted alkene."
         },
         {
-          "question": "With respect to stereochemistry, SN1 shows which of the following?",
+          "question": "When a haloalkane reacts with a strong, bulky base, the main reaction is usually:",
           "options": [
-            "Complete inversion",
-            "Complete retention",
-            "Rearrangement",
-            "Racemization (partial)"
+            "elimination",
+            "substitution",
+            "addition",
+            "polymerisation"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Bulky bases find it hard to reach the carbon."
         },
         {
-          "question": "SN1 is fastest with:",
+          "question": "A tertiary haloalkane heated with alcoholic KOH tends to undergo:",
           "options": [
-            "Primary RX",
-            "Tertiary RX",
-            "Secondary RX",
-            "Allylic RX"
+            "SN2 substitution",
+            "elimination",
+            "reduction",
+            "no reaction"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Steric crowding favours removal of a β-hydrogen."
         },
         {
-          "question": "SN1 is favored by:",
+          "question": "Heating a haloalkane with sodium in dry ether gives:",
           "options": [
-            "Polar protic solvent",
-            "Polar aprotic solvent",
-            "Non-polar solvent",
-            "Gas phase"
+            "an alkene",
+            "an alcohol",
+            "a Grignard reagent",
+            "a higher alkane, R–R"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "2RX + 2Na → R–R + 2NaX."
         },
         {
-          "question": "Reactivity in SN1: 3° > 2° > 1° is due to:",
+          "question": "The coupling of two haloalkanes with sodium in dry ether is the:",
           "options": [
-            "Nucleophilicity",
-            "Solvent effects",
-            "Carbocation stability",
-            "Bond strength"
+            "Fittig reaction",
+            "Swarts reaction",
+            "Wurtz reaction",
+            "Sandmeyer reaction"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It gives a symmetrical alkane."
         },
         {
-          "question": "Elimination reaction is:",
+          "question": "A Grignard reagent is made by reacting a haloalkane with:",
           "options": [
-            "Opposite of addition",
-            "Both",
-            "Loss of HX",
-            "Formation of double bond"
+            "magnesium in dry ether",
+            "sodium in aqueous ethanol",
+            "zinc in dilute acid",
+            "iron powder in steam"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The product is RMgX."
         },
         {
-          "question": "E1 mechanism involves:",
+          "question": "In a Grignard reagent, the carbon–magnesium bond is:",
           "options": [
-            "Free radical",
-            "Direct removal of H",
-            "Concerted process",
-            "Carbocation formation"
+            "purely ionic, like NaCl",
+            "covalent but highly polar",
+            "completely non-polar",
+            "a weak hydrogen bond"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Carbon carries the partial negative charge."
         },
         {
-          "question": "E2 mechanism is:",
+          "question": "Grignard reagents must be prepared under anhydrous conditions because:",
           "options": [
-            "Bimolecular",
-            "Unimolecular",
-            "Termolecular",
-            "Stepwise"
+            "they react rapidly with dry ether",
+            "they explode on contact with dry air",
+            "water would dissolve the magnesium",
+            "they react with water to give alkanes"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "RMgX + H₂O → RH + Mg(OH)X."
         },
         {
-          "question": "For the reaction to proceed, E2 requires:",
+          "question": "CH₃MgBr reacts with water to give:",
           "options": [
-            "Weak base",
-            "Strong base",
-            "Nucleophile",
-            "Electrophile"
+            "methane",
+            "methanol",
+            "ethane",
+            "methanal"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The carbanion-like carbon takes a proton."
         },
         {
-          "question": "Which of the following best describes what E2 is?",
+          "question": "Ethanol cannot be used as the solvent when making a Grignard reagent because:",
           "options": [
-            "Both",
-            "Syn-periplanar",
-            "Anti-periplanar",
-            "Random"
+            "it is too viscous",
+            "it dissolves magnesium",
+            "it has an acidic hydrogen",
+            "it is non-polar"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Any proton source destroys the reagent."
         },
         {
-          "question": "Zaitsev's rule states:",
+          "question": "The (+) and (−) signs for an optically active compound show the:",
           "options": [
-            "More substituted alkene forms",
-            "Less substituted alkene forms",
-            "Equal amounts",
-            "Depends on conditions"
+            "number of chiral centres",
+            "molar mass",
+            "direction of rotation",
+            "boiling point"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "They do not show the arrangement in space."
         },
         {
-          "question": "Hofmann elimination gives:",
+          "question": "Two enantiomers have the same:",
           "options": [
-            "Zaitsev's product",
-            "Rearrangement product",
-            "Both equally",
-            "Hofmann product (less substituted)"
+            "boiling point",
+            "direction of rotation",
+            "sign of rotation",
+            "spatial arrangement"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "They differ only in how they rotate plane-polarised light (and in reactions with other chiral substances)."
         },
         {
-          "question": "SN2 vs E2 is determined by:",
+          "question": "The instrument used to measure the angle of rotation of plane-polarised light is a:",
           "options": [
-            "Substrate type",
-            "Nucleophile/base strength",
-            "Solvent",
-            "All of above"
+            "spectrometer",
+            "calorimeter",
+            "manometer",
+            "polarimeter"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The light first passes through a Nicol prism."
         }
       ]
     },
     {
       "week": 27,
-      "topic": "Haloarenes - Electrophilic Substitution, Grignard Reagent",
+      "topic": "Haloarenes – Reactions; Polyhalogen Compounds",
       "questions": [
         {
-          "question": "Haloarenes undergo:",
+          "question": "Aryl halides are much less reactive than haloalkanes towards nucleophilic substitution because the C–X bond:",
           "options": [
-            "Electrophilic aromatic substitution",
-            "SN2 easily",
-            "SN1 easily",
-            "Nucleophilic aromatic substitution"
+            "is purely ionic in character",
+            "has partial double-bond character",
+            "is longer than in haloalkanes",
+            "is completely non-polar in character"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Resonance with the ring makes the bond harder to break."
         },
         {
-          "question": "Which of the following best describes what halogens are?",
+          "question": "Another reason aryl halides resist nucleophilic substitution is that the carbon bearing X is:",
           "options": [
-            "Electron-withdrawing",
-            "Both",
-            "Electron-donating",
-            "Neutral"
+            "sp³ hybridised",
+            "sp hybridised",
+            "sp² hybridised",
+            "not hybridised"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "An sp² carbon holds electrons more tightly, so the bond is shorter."
         },
         {
-          "question": "Which of the following best describes what halogens are?",
+          "question": "A phenyl cation does not form easily from an aryl halide because it is:",
           "options": [
-            "Ortho/para directing",
-            "Meta directing",
-            "No directing effect",
-            "Variable"
+            "stabilised by resonance",
+            "not stabilised by resonance",
+            "a neutral molecule",
+            "too heavy to form"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "So SN1 is ruled out."
         },
         {
-          "question": "Ortho/para directivity of halogens is due to:",
+          "question": "Chlorobenzene is converted into phenol by heating with NaOH at about 623 K and 300 atm. This is the:",
           "options": [
-            "Inductive effect",
-            "Both",
-            "Resonance effect",
-            "Steric effect"
+            "Dow process",
+            "Mond process",
+            "Haber process",
+            "contact process"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The high temperature and pressure show how unreactive aryl halides are."
         },
         {
-          "question": "Chlorobenzene reacts with:",
+          "question": "A nitro group at the ortho or para position makes an aryl halide:",
           "options": [
-            "Nucleophile easily",
-            "Radical easily",
-            "Electrophile easily",
-            "Nothing"
+            "less reactive to nucleophiles",
+            "unable to react at all",
+            "a stronger base",
+            "more reactive to nucleophiles"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It withdraws electrons from the ring."
         },
         {
-          "question": "Grignard reagent (RMgX) is formed from:",
+          "question": "Of these, the one that reacts with water most easily to give a phenol is:",
           "options": [
-            "R-X + Li",
-            "R-X + Mg",
-            "R-X + Na",
-            "R-X + K"
+            "4-nitrochlorobenzene",
+            "2,4-dinitrochlorobenzene",
+            "2,4,6-trinitrochlorobenzene",
+            "chlorobenzene"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "More nitro groups at ortho and para positions mean faster reaction."
         },
         {
-          "question": "Grignard reagent is a:",
+          "question": "A nitro group at the meta position of chlorobenzene:",
           "options": [
-            "Carbanion source",
-            "Carbocation source",
-            "Free radical",
-            "Electrophile"
+            "has little effect on reactivity",
+            "greatly increases reactivity",
+            "makes it react like a haloalkane",
+            "makes it an aliphatic halide"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The negative charge cannot be delocalised onto the meta nitro group."
         },
         {
-          "question": "Grignard reagent is:",
+          "question": "In electrophilic substitution, a halogen on a benzene ring is:",
           "options": [
-            "Ionic",
-            "Polar covalent",
-            "Non-polar covalent",
-            "Hydrogen bonded"
+            "meta-directing",
+            "ortho- and para-directing",
+            "not directing at all",
+            "only ortho-directing"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Resonance places electron density at these positions."
         },
         {
-          "question": "Grignard reagents are used to prepare:",
+          "question": "Haloarenes undergo electrophilic substitution more slowly than benzene because the halogen:",
           "options": [
-            "Alcohols",
-            "Ketones",
-            "Aldehydes",
-            "All of above"
+            "donates electrons by the +I effect",
+            "has no lone pairs",
+            "is a metal",
+            "withdraws electrons by the −I effect"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The ring is slightly deactivated."
         },
         {
-          "question": "CH₃MgBr + H₂O gives:",
+          "question": "Chlorination of chlorobenzene with Cl₂ and anhydrous FeCl₃ gives mainly:",
           "options": [
-            "CH₃OH",
-            "CH₃-CH₃",
-            "CH₃MgOH",
-            "CH₄"
+            "1,3-dichlorobenzene only",
+            "hexachlorocyclohexane",
+            "1,2- and 1,4-dichlorobenzene",
+            "benzyl chloride"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Chlorine is ortho- and para-directing."
         },
         {
-          "question": "CH₃MgBr + CO₂ gives:",
+          "question": "Nitration of chlorobenzene with concentrated HNO₃ and H₂SO₄ gives mainly the:",
           "options": [
-            "CH₃COOH",
-            "CH₃CHO",
-            "CH₃CH₂OH",
-            "CH₃CH₂CH₃"
+            "para isomer",
+            "meta isomer",
+            "ortho isomer only",
+            "trinitro product"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1-Chloro-4-nitrobenzene is the major product."
         },
         {
-          "question": "Grignard reagents react with:",
+          "question": "Reacting chlorobenzene with CH₃Cl and anhydrous AlCl₃ is an example of:",
           "options": [
-            "Aldehydes",
-            "Ketones",
-            "Carboxylic acids",
-            "All of above"
+            "Wurtz–Fittig reaction",
+            "Friedel–Crafts alkylation",
+            "Swarts reaction",
+            "Sandmeyer reaction"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The main product is 1-chloro-4-methylbenzene."
         },
         {
-          "question": "CH₃MgBr + HCHO gives:",
+          "question": "Heating an aryl halide and an alkyl halide with sodium in dry ether is the:",
           "options": [
-            "CH₃OH",
-            "CH₄",
-            "CH₃CH₂OH",
-            "(CH₃)₂CHOH"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "CH₃MgBr + CH₃CHO gives:",
-          "options": [
-            "CH₃CH₂OH",
-            "CH₃CH₂CH₃",
-            "CH₃CH(OH)CH₃",
-            "CH₄"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Grignard reagents are stored in:",
-          "options": [
-            "Water",
-            "Acid",
-            "Alcohol",
-            "Ether"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The reaction of Grignard with RX is:",
-          "options": [
-            "SN2 displacement",
-            "Elimination",
-            "Coupling",
-            "Addition"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Wurtz reaction is between:",
-          "options": [
-            "RX + Mg",
-            "RX + Na",
-            "RX + Zn",
-            "RX + Cu"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Wurtz reaction gives:",
-          "options": [
-            "Coupled product R-R",
-            "Coupling of RX",
-            "Alcohol",
-            "Alkene"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Fittig reaction is:",
-          "options": [
-            "Grignard with haloarene",
+            "Fittig reaction",
             "Wurtz reaction",
-            "Coupling of aryl halides",
-            "Coupling of alkyl halides"
+            "Finkelstein reaction",
+            "Wurtz–Fittig reaction"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It gives an alkylarene such as toluene."
         },
         {
-          "question": "Nucleophilic aromatic substitution in haloarenes requires:",
+          "question": "Heating chlorobenzene with sodium in dry ether gives diphenyl in the:",
           "options": [
-            "No substituent",
-            "Electron-donating groups",
-            "Both",
-            "Electron-withdrawing groups"
+            "Fittig reaction",
+            "Wurtz–Fittig reaction",
+            "Swarts reaction",
+            "Dow process"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Two aryl groups are joined."
         },
         {
-          "question": "SNAr reaction is:",
+          "question": "Dichloromethane is widely used as a:",
           "options": [
-            "SN1 on aromatic ring",
-            "Addition-elimination",
-            "SN2 on aromatic ring",
-            "Elimination-addition"
+            "food preservative and sweetener",
+            "fertiliser for cereal crops",
+            "paint remover and solvent",
+            "fuel additive for engines"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Exposure can harm the central nervous system."
         },
         {
-          "question": "Reduction of haloarenes with Zn/HCl gives:",
+          "question": "Chloroform is stored in closed dark-coloured bottles, filled to the top, because in air and light it forms:",
           "options": [
-            "Phenol",
-            "Toluene",
-            "Cyclohexane",
-            "Benzene"
+            "ozone, a harmless gas",
+            "chlorine and water",
+            "phosgene, a poisonous gas",
+            "methane and HCl"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Phosgene is carbonyl chloride, COCl₂."
         },
         {
-          "question": "Coupling of aryl Grignard with Cu(I) gives:",
+          "question": "Iodoform was once used as an antiseptic because it:",
           "options": [
-            "Alkane",
-            "Alkene",
-            "Biaryl",
-            "Phenol"
+            "releases free iodine",
+            "absorbs oxygen",
+            "is a strong acid",
+            "has a pleasant smell"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Its unpleasant smell led to other iodine compounds replacing it."
         },
         {
-          "question": "Ullmann reaction is coupling of:",
+          "question": "Carbon tetrachloride released into the air is harmful because it:",
           "options": [
-            "Aryl halides with Cu",
-            "Alkyl halides with Cu",
-            "Both",
-            "Neither"
+            "increases ozone levels",
+            "is a fertiliser",
+            "removes carbon dioxide",
+            "depletes the ozone layer"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It also damages the liver."
         },
         {
-          "question": "Haloarenes are resistant to nucleophilic substitution because:",
+          "question": "Chlorofluorocarbons (freons), such as CCl₂F₂, were used mainly in:",
           "options": [
-            "sp² C-X bond",
-            "Both",
-            "Aromatic ring stability",
-            "High energy intermediate"
+            "fertilisers and crop pesticides",
+            "refrigeration and air conditioning",
+            "steel making and metal welding",
+            "dyes and paints for fabrics"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They are stable, non-toxic and non-flammable."
+        },
+        {
+          "question": "Freons are harmful to the environment because in the stratosphere they:",
+          "options": [
+            "absorb all incoming ultraviolet light",
+            "form a new protective ozone layer",
+            "turn into harmless water vapour",
+            "release Cl radicals that destroy ozone"
+          ],
+          "answer": "D",
+          "explanation": "Chlorine radicals start a chain reaction."
+        },
+        {
+          "question": "DDT was the first chlorinated organic:",
+          "options": [
+            "antiseptic",
+            "insecticide",
+            "anaesthetic",
+            "refrigerant"
+          ],
+          "answer": "B",
+          "explanation": "Paul Müller received the Nobel Prize in 1948 for discovering its effectiveness."
+        },
+        {
+          "question": "DDT was widely used to control mosquitoes that spread:",
+          "options": [
+            "malaria",
+            "cholera",
+            "tuberculosis",
+            "diabetes"
+          ],
+          "answer": "A",
+          "explanation": "It was also used against lice that carry typhus."
+        },
+        {
+          "question": "DDT causes problems in food chains because it:",
+          "options": [
+            "breaks down at once in water",
+            "is used up quickly by plants",
+            "builds up in fatty tissue",
+            "is only ever found in the air"
+          ],
+          "answer": "C",
+          "explanation": "Its concentration builds up up the food chain."
+        },
+        {
+          "question": "Chlorobenzene does not react with aqueous NaOH at room temperature because:",
+          "options": [
+            "the C–Cl bond is strengthened by resonance",
+            "it does not contain a halogen atom",
+            "NaOH is too weak to act as a nucleophile",
+            "chlorine leaves the ring far too easily"
+          ],
+          "answer": "A",
+          "explanation": "Very harsh conditions are needed."
+        },
+        {
+          "question": "The electron-rich benzene ring makes nucleophilic attack on aryl halides harder because of:",
+          "options": [
+            "attraction between the nucleophile and the ring",
+            "the absence of any electrons",
+            "hydrogen bonding with the nucleophile",
+            "repulsion between the nucleophile and the ring electrons"
+          ],
+          "answer": "D",
+          "explanation": "Nucleophiles are electron-rich too."
         }
       ]
     },
     {
       "week": 28,
-      "topic": "Alcohols, Phenols, Ethers - Classification, Nomenclature",
+      "topic": "Alcohols, Phenols and Ethers – Classification, Nomenclature and Structure",
       "questions": [
         {
-          "question": "Alcohols are classified based on:",
+          "question": "Ethane-1,2-diol is classified as a:",
           "options": [
-            "Number of OH groups",
-            "Position of OH on carbon chain",
-            "Primary/secondary/tertiary",
-            "All of above"
+            "monohydric alcohol",
+            "dihydric alcohol",
+            "trihydric alcohol",
+            "phenol"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It has two –OH groups."
         },
         {
-          "question": "Primary alcohols have OH on:",
+          "question": "Propane-1,2,3-triol (glycerol) is a:",
           "options": [
-            "Tertiary carbon",
-            "Secondary carbon",
-            "Terminal carbon",
-            "Any carbon"
+            "dihydric alcohol",
+            "monohydric alcohol",
+            "ether",
+            "trihydric alcohol"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It has three –OH groups."
         },
         {
-          "question": "Secondary alcohols have OH on:",
+          "question": "Propan-2-ol, (CH₃)₂CHOH, is a:",
           "options": [
-            "Carbon with one alkyl group",
-            "Terminal carbon",
-            "Carbon with two alkyl groups",
-            "Quaternary carbon"
+            "primary alcohol",
+            "tertiary alcohol",
+            "secondary alcohol",
+            "phenol"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The carbon bearing –OH is bonded to two other carbons."
         },
         {
-          "question": "Tertiary alcohols have OH on:",
+          "question": "2-Methylpropan-2-ol, (CH₃)₃COH, is a:",
           "options": [
-            "Terminal carbon",
-            "Secondary carbon",
-            "Carbon with three alkyl groups",
-            "Quaternary carbon"
+            "tertiary alcohol",
+            "primary alcohol",
+            "secondary alcohol",
+            "vinylic alcohol"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The carbon bearing –OH is bonded to three other carbons."
         },
         {
-          "question": "The IUPAC name of CH₃CH₂OH is:",
+          "question": "An alcohol in which –OH is on an sp³ carbon next to a C=C double bond is:",
           "options": [
-            "Ethyl alcohol",
-            "Ethanol",
-            "1-ethanol",
-            "Methanol"
+            "vinylic",
+            "allylic",
+            "benzylic",
+            "aryl"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Prop-2-en-1-ol is an example."
         },
         {
-          "question": "The IUPAC name of (CH₃)₂CHOH is:",
+          "question": "An alcohol in which –OH is on an sp³ carbon next to an aromatic ring is:",
           "options": [
-            "Isopropyl alcohol",
-            "Propan-2-ol",
-            "Propan-1-ol",
-            "Propanal"
+            "allylic",
+            "vinylic",
+            "phenolic",
+            "benzylic"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Phenylmethanol, C₆H₅CH₂OH, is an example."
         },
         {
-          "question": "Phenols have OH attached to:",
+          "question": "A compound in which –OH is bonded to a carbon of a C=C double bond is a:",
           "options": [
-            "Aromatic carbon",
-            "Aliphatic carbon",
-            "Allylic carbon",
-            "sp carbon"
+            "vinylic alcohol",
+            "allylic alcohol",
+            "benzylic alcohol",
+            "simple ether"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "CH₂=CH–OH is an example."
         },
         {
-          "question": "Which of the following best describes what phenols are?",
+          "question": "A compound in which –OH is bonded directly to an aromatic ring is a:",
           "options": [
-            "Stronger acids than alcohols",
-            "Weaker acids than alcohols",
-            "Non-acidic",
-            "Basic"
+            "benzylic alcohol",
+            "ether",
+            "phenol",
+            "allylic alcohol"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "C₆H₅OH is the simplest example."
         },
         {
-          "question": "Phenols show acidic character due to:",
+          "question": "An ether with two identical alkyl or aryl groups on the oxygen is called:",
           "options": [
-            "OH group",
-            "Aromatic ring",
-            "Resonance stabilization of anion",
-            "Inductive effect"
+            "mixed or unsymmetrical",
+            "cyclic only",
+            "simple or symmetrical",
+            "aromatic only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Ethoxyethane, C₂H₅OC₂H₅, is an example."
         },
         {
-          "question": "The pKa of phenol is approximately:",
+          "question": "Methoxyethane, CH₃OC₂H₅, is an example of a:",
           "options": [
-            "10",
-            "5",
-            "15",
-            "20"
+            "mixed (unsymmetrical) ether",
+            "simple (symmetrical) ether",
+            "secondary alcohol",
+            "phenol"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The two groups on oxygen are different."
         },
         {
-          "question": "Ethers have formula:",
+          "question": "The IUPAC name of CH₃OCH₃ is:",
           "options": [
-            "R-OH",
-            "R-O-R'",
-            "R-SH",
-            "R-NH₂"
+            "dimethyl alcohol",
+            "ethoxymethane",
+            "methoxyethane",
+            "methoxymethane"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its common name is dimethyl ether."
         },
         {
-          "question": "Simple ethers have:",
+          "question": "The IUPAC name of C₆H₅OCH₃ is:",
           "options": [
-            "One or both identical",
-            "Different alkyl groups",
-            "Same alkyl groups",
-            "Variable groups"
+            "methylphenol",
+            "methoxybenzene",
+            "phenylmethanol",
+            "ethoxybenzene"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Its common name is anisole."
         },
         {
-          "question": "Mixed ethers have:",
+          "question": "The common name of ethoxybenzene, C₆H₅OC₂H₅, is:",
           "options": [
-            "Same alkyl groups",
-            "Different alkyl groups",
-            "Aromatic rings",
-            "Heteroatoms"
+            "anisole",
+            "cresol",
+            "catechol",
+            "phenetole"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Anisole is methoxybenzene."
         },
         {
-          "question": "The IUPAC name of CH₃-O-CH₂CH₃ is:",
+          "question": "Methylphenols are commonly called:",
           "options": [
-            "Methyl ethyl ether",
-            "Methoxyethane",
-            "Ethoxyethane",
-            "Dimethyl ether"
+            "catechols",
+            "cresols",
+            "quinols",
+            "anisoles"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "o-, m- and p-cresol are isomers."
         },
         {
-          "question": "The common name of CH₃OCH₃ is:",
+          "question": "Benzene-1,2-diol is commonly called:",
           "options": [
-            "Methoxyethane",
-            "Methyl methyl ether",
-            "Both",
-            "Dimethyl ether"
+            "catechol",
+            "resorcinol",
+            "quinol",
+            "cresol"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Resorcinol is the 1,3-isomer."
         },
         {
-          "question": "Cyclic ethers like epoxide (oxirane) are:",
+          "question": "Benzene-1,3-diol is commonly called:",
           "options": [
-            "Very reactive",
-            "Stable",
-            "Non-reactive",
-            "Aromatic"
+            "catechol",
+            "quinol",
+            "resorcinol",
+            "anisole"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Hydroquinone (quinol) is the 1,4-isomer."
         },
         {
-          "question": "Alcohols show hydrogen bonding, so they are:",
+          "question": "Benzene-1,4-diol is commonly called:",
           "options": [
-            "Non-polar",
-            "Amphipathic",
-            "Polar",
-            "Hydrophobic"
+            "hydroquinone",
+            "catechol",
+            "resorcinol",
+            "phenetole"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is also called quinol; the two –OH groups are para to each other."
         },
         {
-          "question": "Boiling points of alcohols are:",
+          "question": "The IUPAC name of CH₃CH(OH)CH₂CH₃ is:",
           "options": [
-            "Very high",
-            "Very low",
-            "Moderate",
-            "Depends on molecular weight only"
+            "butan-1-ol",
+            "2-methylpropan-1-ol",
+            "butan-3-ol",
+            "butan-2-ol"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The –OH carbon gets the lowest locant."
         },
         {
-          "question": "Ethers do NOT show hydrogen bonding because:",
+          "question": "The IUPAC name of (CH₃)₂CHCH₂OH is:",
           "options": [
-            "No H attached to O",
-            "O is not electronegative",
-            "O is saturated",
-            "O has no lone pairs"
+            "2-methylpropan-2-ol",
+            "2-methylpropan-1-ol",
+            "butan-1-ol",
+            "butan-2-ol"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its common name is isobutyl alcohol."
         },
         {
-          "question": "Solubility in water decreases as:",
+          "question": "In alcohols, the oxygen of the –OH group is:",
           "options": [
-            "Chain length increases",
-            "Number of OH decreases",
-            "Non-polar character increases",
-            "All of above"
+            "sp² hybridised",
+            "sp hybridised",
+            "sp³ hybridised",
+            "not hybridised"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Two of its sp³ orbitals hold lone pairs."
         },
         {
-          "question": "With regard to their structure, diols have:",
+          "question": "The C–O–H bond angle in methanol is about 108.9°, slightly less than 109.5°, because of:",
           "options": [
-            "Two different functional groups",
-            "Two ether linkages",
-            "Two OH groups",
-            "Two alkyl chains"
+            "a double bond between C and O",
+            "repulsion between the lone pairs on oxygen",
+            "hydrogen bonding in the gas",
+            "the absence of lone pairs on oxygen"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Lone pairs repel more than bond pairs."
         },
         {
-          "question": "With regard to their structure, triols have:",
+          "question": "The C–O bond length in phenol (136 pm) is shorter than in methanol (142 pm) because of:",
           "options": [
-            "Three different groups",
-            "Three ether linkages",
-            "Three alkyl chains",
-            "Three OH groups"
+            "partial double-bond character from resonance",
+            "the larger size of oxygen in phenol",
+            "hydrogen bonding inside the molecule",
+            "a negative charge on carbon"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The ring carbon is also sp² hybridised."
         },
         {
-          "question": "Which of the following best describes glycerol as a type of:",
+          "question": "The C–O–C bond angle in methoxymethane is about 111.7°, larger than 109.5°, because of:",
           "options": [
-            "Diol",
-            "Triol",
-            "Monohydric alcohol",
-            "Diene"
+            "a triple bond from carbon to oxygen",
+            "the absence of lone pairs on oxygen",
+            "hydrogen bonding between molecules",
+            "repulsion between the bulky alkyl groups"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The two methyl groups push each other apart."
         },
         {
-          "question": "Multivalent alcohols are used in:",
+          "question": "Phenylmethanol, C₆H₅CH₂OH, is an example of a:",
           "options": [
-            "Cosmetics",
-            "Medicine",
-            "Industry",
-            "All of above"
+            "phenol",
+            "vinylic alcohol",
+            "benzylic alcohol",
+            "simple ether"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The –OH is on the CH₂, not on the ring."
         },
         {
-          "question": "Phenols are used for:",
+          "question": "Ethers have the general formula:",
           "options": [
-            "Disinfectant",
-            "Antiseptic",
-            "Raw material",
-            "All of above"
+            "R–O–R′",
+            "R–OH",
+            "R–CHO",
+            "R–COOH"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Two alkyl or aryl groups are joined by oxygen."
         }
       ]
     },
