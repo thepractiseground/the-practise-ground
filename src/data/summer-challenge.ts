@@ -493,7 +493,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 1, topic: "Sets – Concepts, Notation & Types of Sets", quizPath: "/quiz/maths/11/1" },
           { subject: "Physics", quizWeek: 1, topic: "Units and Measurement – SI Units, Prefixes and Conversions", quizPath: "/quiz/physics/11/1" },
           { subject: "Chemistry", quizWeek: 1, topic: "Some Basic Concepts of Chemistry – Matter, Its Classification and SI Units", quizPath: "/quiz/chemistry/11/1" },
-          { subject: "Biology", quizWeek: 1, topic: "The Living World – Characteristics, Biodiversity, Taxonomy", quizPath: "/quiz/biology/11/1" },
+          { subject: "Biology", quizWeek: 1, topic: "The Living World – What Is Living? Biodiversity and Nomenclature", quizPath: "/quiz/biology/11/1" },
         ],
       },
       {
@@ -504,7 +504,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 5, topic: "Trigonometric Functions – Angles, Degree & Radian Measure", quizPath: "/quiz/maths/11/5" },
           { subject: "Physics", quizWeek: 4, topic: "Motion in a Straight Line – Position, Displacement and Velocity", quizPath: "/quiz/physics/11/4" },
           { subject: "Chemistry", quizWeek: 6, topic: "Structure of Atom – Subatomic Particles and Early Atomic Models", quizPath: "/quiz/chemistry/11/6" },
-          { subject: "Biology", quizWeek: 3, topic: "Biological Classification – Five Kingdom Classification", quizPath: "/quiz/biology/11/3" },
+          { subject: "Biology", quizWeek: 3, topic: "Biological Classification – Five Kingdoms and Kingdom Monera", quizPath: "/quiz/biology/11/3" },
         ],
       },
       {
@@ -526,7 +526,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 15, topic: "Combinations – Formulae & Applications", quizPath: "/quiz/maths/11/15" },
           { subject: "Physics", quizWeek: 10, topic: "Laws of Motion – Inertia, Newton's First and Second Laws, Momentum and Impulse", quizPath: "/quiz/physics/11/10" },
           { subject: "Chemistry", quizWeek: 14, topic: "Chemical Bonding – Lewis Structures, the Octet Rule and Ionic Bonding", quizPath: "/quiz/chemistry/11/14" },
-          { subject: "Biology", quizWeek: 15, topic: "Morphology of Flowering Plants – Root System, Stem", quizPath: "/quiz/biology/11/15" },
+          { subject: "Biology", quizWeek: 14, topic: "Morphology of Flowering Plants – Root, Stem and Leaf", quizPath: "/quiz/biology/11/14" },
         ],
       },
       {
@@ -537,7 +537,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 18, topic: "Binomial Theorem – Applications & Middle Term", quizPath: "/quiz/maths/11/18" },
           { subject: "Physics", quizWeek: 13, topic: "Work, Energy and Power – Scalar Product and Work Done by a Force", quizPath: "/quiz/physics/11/13" },
           { subject: "Chemistry", quizWeek: 19, topic: "Thermodynamics – Systems, Internal Energy, Work and the First Law", quizPath: "/quiz/chemistry/11/19" },
-          { subject: "Biology", quizWeek: 25, topic: "Cell – Cell Membrane, Endomembrane System", quizPath: "/quiz/biology/11/25" },
+          { subject: "Biology", quizWeek: 21, topic: "Cell: The Unit of Life – Cell Theory and Prokaryotic Cells", quizPath: "/quiz/biology/11/21" },
         ],
       },
       {
@@ -548,7 +548,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 25, topic: "Conic Sections – Circle (Standard & General Form)", quizPath: "/quiz/maths/11/25" },
           { subject: "Physics", quizWeek: 26, topic: "Mechanical Properties of Fluids – Pressure, Pascal's Law and Buoyancy", quizPath: "/quiz/physics/11/26" },
           { subject: "Chemistry", quizWeek: 23, topic: "Equilibrium – Physical and Chemical Equilibrium", quizPath: "/quiz/chemistry/11/23" },
-          { subject: "Biology", quizWeek: 30, topic: "Biomolecules – Carbohydrates", quizPath: "/quiz/biology/11/30" },
+          { subject: "Biology", quizWeek: 29, topic: "Photosynthesis in Higher Plants – Early Experiments, Pigments and the Light Reaction", quizPath: "/quiz/biology/11/29" },
         ],
       },
       {
@@ -559,7 +559,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 35, topic: "Statistics – Measures of Dispersion", quizPath: "/quiz/maths/11/35" },
           { subject: "Physics", quizWeek: 37, topic: "Oscillations – Periodic Motion and Simple Harmonic Motion", quizPath: "/quiz/physics/11/37" },
           { subject: "Chemistry", quizWeek: 34, topic: "Organic Chemistry – IUPAC Nomenclature", quizPath: "/quiz/chemistry/11/34" },
-          { subject: "Biology", quizWeek: 35, topic: "Transport in Plants – Transpiration, Translocation", quizPath: "/quiz/biology/11/35" },
+          { subject: "Biology", quizWeek: 37, topic: "Body Fluids and Circulation – Blood, Blood Groups, Coagulation and Lymph", quizPath: "/quiz/biology/11/37" },
         ],
       },
       {
@@ -570,7 +570,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 52, topic: "Revision – Statistics, Probability & Applied Maths", quizPath: "/quiz/maths/11/52" },
           { subject: "Physics", quizWeek: 52, topic: "Revision – Final Mixed Quiz", quizPath: "/quiz/physics/11/52" },
           { subject: "Chemistry", quizWeek: 52, topic: "Revision – Final Mixed Quiz", quizPath: "/quiz/chemistry/11/52" },
-          { subject: "Biology", quizWeek: 52, topic: "Chemical Coordination – Feedback Mechanisms", quizPath: "/quiz/biology/11/52" },
+          { subject: "Biology", quizWeek: 52, topic: "Final Revision – Mixed Grade 11 Biology", quizPath: "/quiz/biology/11/52" },
         ],
       },
     ],
