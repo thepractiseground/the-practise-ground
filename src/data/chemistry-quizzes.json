@@ -15740,1025 +15740,1125 @@
     },
     {
       "week": 5,
-      "topic": "Solutions - Abnormal Molar Mass, Van't Hoff Factor",
+      "topic": "Electrochemistry – Galvanic Cells and Electrode Potentials",
       "questions": [
         {
-          "question": "The van't Hoff factor (i) accounts for:",
+          "question": "A galvanic cell converts:",
           "options": [
-            "Dissociation of solute",
-            "Association of solute",
-            "None",
-            "Both dissociation and association"
+            "chemical energy into electrical energy",
+            "electrical energy into chemical energy",
+            "heat into electrical energy",
+            "light into chemical energy"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A spontaneous redox reaction drives the current."
         },
         {
-          "question": "For acetic acid in water, i < 1 due to:",
+          "question": "In the Daniell cell, the anode is made of:",
           "options": [
-            "Dissociation",
-            "Hydration",
-            "Association",
-            "Ionization"
+            "copper",
+            "platinum",
+            "zinc",
+            "graphite"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Zinc is oxidised to Zn²⁺."
         },
         {
-          "question": "The observed molar mass is related to theoretical molar mass by:",
+          "question": "The emf of a Daniell cell with 1 M Zn²⁺ and 1 M Cu²⁺ solutions is about:",
           "options": [
-            "M(obs) = M(theo) × i",
-            "i = M(theo) / M(obs)",
-            "M(obs) = M(theo)",
-            "M(obs) = M(theo) / i"
+            "1.1 V",
+            "0.34 V",
+            "0.76 V",
+            "2.0 V"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "0.34 − (−0.76) V."
         },
         {
-          "question": "For NaCl, the van't Hoff factor is approximately:",
+          "question": "Oxidation always takes place at the:",
           "options": [
-            "1",
-            "2",
-            "0.5",
-            "1.8"
+            "cathode",
+            "salt bridge",
+            "voltmeter",
+            "anode"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Reduction takes place at the cathode."
         },
         {
-          "question": "The degree of dissociation (α) is related to van't Hoff factor by:",
+          "question": "In a galvanic cell, the cathode is the:",
           "options": [
-            "i = 1 + α(n-1)",
-            "i = 1 + nα",
-            "i = 1 - α",
-            "i = α/n"
+            "negative electrode",
+            "positive electrode",
+            "neutral electrode",
+            "salt bridge"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Electrons arrive there from the external circuit."
         },
         {
-          "question": "For a binary electrolyte dissociating into n ions, i = 1 + α(n-1) where α is:",
+          "question": "In the external circuit of a Daniell cell, electrons flow from:",
           "options": [
-            "Degree of ionization",
-            "Degree of dissociation",
-            "Both",
-            "Neither"
+            "copper to zinc",
+            "the salt bridge to zinc",
+            "zinc to copper",
+            "copper to the salt bridge"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "From anode to cathode."
         },
         {
-          "question": "If a solute forms dimers in solution, the van't Hoff factor (i) is:",
+          "question": "The salt bridge in a galvanic cell:",
           "options": [
-            "1",
-            "0.5",
-            "Greater than 1",
-            "Less than 1"
+            "supplies electrons directly to the cathode",
+            "completes the circuit and keeps solutions neutral",
+            "stops all the ions from moving between beakers",
+            "acts as the anode of the cell"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It usually contains KCl or KNO₃ in agar gel."
         },
         {
-          "question": "For weak electrolytes like acetic acid, i is:",
+          "question": "If an opposing external voltage greater than 1.1 V is applied to a Daniell cell, it:",
           "options": [
-            "< 1",
-            "> 1",
-            "= 1",
-            "= 2"
+            "works as an electrolytic cell",
+            "stops working entirely at once",
+            "gives a larger current than before",
+            "turns into a hydrogen fuel cell"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The reaction is driven backwards."
         },
         {
-          "question": "For strong electrolytes like HCl, i is:",
+          "question": "In standard cell notation, the anode is written on the:",
           "options": [
-            "= 1",
-            "> 1",
-            "< 1",
-            "= 0"
+            "right",
+            "top",
+            "bottom",
+            "left"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Zn(s) | Zn²⁺(aq) ‖ Cu²⁺(aq) | Cu(s)."
         },
         {
-          "question": "The freezing point depression is ΔTf = i × Kf × m. For 0.1 m NaCl (i≈2) and Kf=1.86:",
+          "question": "In cell notation, a double vertical line ‖ represents the:",
           "options": [
-            "0.186°C",
-            "0.0186°C",
-            "0.372°C",
-            "0.093°C"
+            "electrode surface",
+            "external wire",
+            "salt bridge",
+            "voltmeter"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A single line marks a phase boundary."
         },
         {
-          "question": "An abnormal molar mass is observed for:",
+          "question": "Standard electrode potentials are measured at a concentration of 1 M, a pressure of 1 bar and a temperature of:",
           "options": [
-            "Non-electrolytes",
-            "Weak electrolytes",
-            "Strong electrolytes",
-            "All electrolytes"
+            "298 K",
+            "273 K",
+            "373 K",
+            "0 K"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "That is, 25 °C."
         },
         {
-          "question": "The experimental molar mass of acetic acid in water is about 60, while theoretical is 60. This indicates:",
+          "question": "The standard hydrogen electrode is assigned a potential of:",
           "options": [
-            "Association",
-            "Complete dissociation",
-            "Partial dissociation",
-            "No dissociation"
+            "1.00 V",
+            "0.00 V",
+            "−1.00 V",
+            "0.34 V"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Other electrode potentials are measured against it."
         },
         {
-          "question": "If observed molar mass < theoretical molar mass, the solute is likely:",
+          "question": "In the standard hydrogen electrode, hydrogen gas bubbles over an electrode of:",
           "options": [
-            "Associated",
-            "Insoluble",
-            "Inert",
-            "Dissociated"
+            "polished copper",
+            "granulated zinc",
+            "iron wire gauze",
+            "platinum black"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Platinum is inert and catalyses the electrode reaction."
         },
         {
-          "question": "For CaCl₂, which dissociates as CaCl₂ → Ca²⁺ + 2Cl⁻, the ideal i value is:",
+          "question": "The standard cell potential is calculated as:",
           "options": [
-            "3",
-            "2",
-            "1",
-            "0.5"
+            "E°anode − E°cathode",
+            "E°cathode + E°anode",
+            "E°cathode − E°anode",
+            "E°cathode × E°anode"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Also written E°right − E°left."
         },
         {
-          "question": "The actual van't Hoff factor for CaCl₂ in dilute solution is approximately:",
+          "question": "E°(Zn²⁺/Zn) = −0.76 V and E°(Ag⁺/Ag) = +0.80 V. The E°cell for a zinc–silver cell is:",
           "options": [
-            "1",
-            "2",
-            "2.6",
-            "3"
+            "1.56 V",
+            "0.04 V",
+            "−1.56 V",
+            "0.80 V"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "0.80 − (−0.76)."
         },
         {
-          "question": "Abnormal behavior is most common in:",
+          "question": "A positive value of E°cell means the cell reaction is:",
           "options": [
-            "Dilute solutions",
-            "Concentrated solutions",
-            "Pure solvents",
-            "Ideal solutions"
+            "non-spontaneous",
+            "spontaneous",
+            "at equilibrium",
+            "impossible"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "ΔG° is then negative."
         },
         {
-          "question": "The degree of ionization (α) can be calculated from colligative property by:",
+          "question": "Lithium has the most negative standard electrode potential (about −3.05 V). This makes lithium the strongest:",
           "options": [
-            "α = (1-i)/n",
-            "α = (n-1)/(i-1)",
-            "α = i/(n-1)",
-            "α = (i-1)/(n-1)"
+            "oxidising agent",
+            "acid",
+            "catalyst",
+            "reducing agent"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It loses electrons most readily."
         },
         {
-          "question": "If a weak acid shows i = 1.5 and dissociates as HA ↔ H⁺ + A⁻ (n=2), then α is:",
+          "question": "Fluorine has the most positive standard electrode potential (about +2.87 V). This makes F₂ the strongest:",
           "options": [
-            "0.33",
-            "0.25",
-            "0.75",
-            "0.5"
+            "oxidising agent",
+            "reducing agent",
+            "base",
+            "metal"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It gains electrons most readily."
         },
         {
-          "question": "For benzoic acid in benzene, i < 1 because:",
+          "question": "Copper does not displace hydrogen from dilute hydrochloric acid because:",
           "options": [
-            "It ionizes",
-            "It dissociates",
-            "It associates forming dimers",
-            "It hydrolyzes"
+            "E°(Cu²⁺/Cu) is negative",
+            "copper is a non-metal",
+            "E°(Cu²⁺/Cu) is positive",
+            "chloride ions protect copper"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Copper is a weaker reducing agent than hydrogen."
         },
         {
-          "question": "The deviation from ideal behavior increases with:",
+          "question": "An iron spatula is stirred in copper sulfate solution. The likely result is that:",
           "options": [
-            "Increase in concentration",
-            "Decrease in concentration",
-            "Increase in temperature",
-            "Decrease in molecular weight"
+            "iron is deposited on copper",
+            "nothing happens at all",
+            "copper is deposited on the iron",
+            "hydrogen gas is released"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Iron has a lower E° than copper, so it reduces Cu²⁺."
         },
         {
-          "question": "For a solution where observed M is 45 g/mol and theoretical M is 90 g/mol, i =:",
+          "question": "Zinc metal is added to copper sulfate solution. The blue colour:",
           "options": [
-            "0.5",
-            "2",
-            "1",
-            "45"
+            "fades as Cu²⁺ is reduced",
+            "deepens as Cu²⁺ forms",
+            "turns green immediately",
+            "does not change"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Zn + Cu²⁺ → Zn²⁺ + Cu."
         },
         {
-          "question": "Which of the following shows maximum deviation from ideal behavior?",
+          "question": "The potential difference between electrodes when no current flows is called the cell's:",
           "options": [
-            "NaCl",
-            "Glucose",
-            "HCl",
-            "Ethanol"
+            "internal resistance",
+            "conductance",
+            "cell constant",
+            "electromotive force"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It is the maximum voltage the cell can give."
         },
         {
-          "question": "The van't Hoff factor corrects for:",
+          "question": "The more positive the reduction potential of a species, the greater its tendency to be:",
           "options": [
-            "Molecular weight differences",
-            "Solute-solvent interactions",
-            "Number of particles in solution",
-            "Temperature effects"
+            "oxidised",
+            "reduced",
+            "dissolved",
+            "evaporated"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It accepts electrons more readily."
         },
         {
-          "question": "For a non-electrolyte solute, the observed molar mass:",
+          "question": "In the Daniell cell, the copper electrode:",
           "options": [
-            "Is greater than theoretical",
-            "Cannot be determined",
-            "Is less than theoretical",
-            "Equals theoretical"
+            "loses mass as copper dissolves",
+            "stays exactly the same",
+            "gives off hydrogen gas",
+            "gains mass as copper is deposited"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Cu²⁺ + 2e⁻ → Cu at the cathode."
         },
         {
-          "question": "In concentrated NaCl solutions, i is less than 2 due to:",
+          "question": "Standard electrode potentials quoted in the electrochemical series are:",
           "options": [
-            "Association",
-            "Ion pairing",
-            "Dissociation",
-            "Precipitation"
+            "oxidation potentials",
+            "reduction potentials",
+            "ionisation energies",
+            "lattice energies"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They refer to Mⁿ⁺ + ne⁻ → M."
         }
       ]
     },
     {
       "week": 6,
-      "topic": "Electrochemistry - Electrochemical Cells, EMF",
+      "topic": "Electrochemistry – The Nernst Equation, Gibbs Energy and Equilibrium Constant",
       "questions": [
         {
-          "question": "A galvanic (voltaic) cell converts:",
+          "question": "The Nernst equation at 298 K for a cell reaction with n electrons is:",
           "options": [
-            "Electrical energy to chemical energy",
-            "Heat energy to electrical energy",
-            "Chemical energy to electrical energy",
-            "Light energy to chemical energy"
+            "E = E° − (0.059/n) log Q",
+            "E = E° + (0.059/n) log Q",
+            "E = E° − 0.059n log Q",
+            "E = E° − (n/0.059) log Q"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Q is the reaction quotient."
         },
         {
-          "question": "In a galvanic cell, oxidation occurs at:",
-          "options": [
-            "Cathode",
-            "Anode",
-            "Both",
-            "Neither"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In an electrolytic cell, oxidation occurs at:",
-          "options": [
-            "Anode",
-            "Cathode",
-            "Both",
-            "Depends on polarity"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The electrode potential of standard hydrogen electrode (SHE) is taken as:",
-          "options": [
-            "0.5 V",
-            "1 V",
-            "−1 V",
-            "0 V"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The standard cell potential (E°cell) is given by:",
-          "options": [
-            "E°(anode) − E°(cathode)",
-            "E°(cathode) − E°(anode)",
-            "E°(cathode) + E°(anode)",
-            "E°(cathode) / E°(anode)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A cell with E°cell > 0 is:",
-          "options": [
-            "Spontaneous",
-            "Non-spontaneous",
-            "At equilibrium",
-            "Reversible"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A cell with E°cell < 0 is:",
-          "options": [
-            "Spontaneous",
-            "Non-spontaneous",
-            "At equilibrium",
-            "Reversible"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the reaction 2H⁺ + 2e⁻ → H₂, E° =:",
-          "options": [
-            "−1 V",
-            "1 V",
-            "0 V",
-            "0.76 V"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For the reaction Zn²⁺ + 2e⁻ → Zn, E° = −0.76 V. For Zn → Zn²⁺ + 2e⁻, E° =:",
-          "options": [
-            "0.76 V",
-            "−0.76 V",
-            "0 V",
-            "−1.52 V"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The relationship between E°cell and ΔG° is:",
-          "options": [
-            "ΔG° = nF/E°cell",
-            "ΔG° = nFE°cell",
-            "ΔG° = E°cell/nF",
-            "ΔG° = −nFE°cell"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Faraday constant (F) equals:",
-          "options": [
-            "100000 C/mol",
-            "65000 C/mol",
-            "96500 C/mol",
-            "80000 C/mol"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a spontaneous reaction at 298 K, ΔG° is:",
-          "options": [
-            "Positive",
-            "Undefined",
-            "Zero",
-            "Negative"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The relationship between E°cell, K, and temperature is:",
-          "options": [
-            "E° = (RT/nF) ln K",
-            "E° = (nF/RT) ln K",
-            "K = e^(nFE°/RT)",
-            "K = e^(−nFE°/RT)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In a galvanic cell, the anode is the:",
-          "options": [
-            "Positive electrode",
-            "Negative electrode",
-            "Electrode where reduction occurs",
-            "Electrode with higher potential"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In a galvanic cell, the cathode is the:",
-          "options": [
-            "Negative electrode",
-            "Electrode with lower potential",
-            "Electrode where oxidation occurs",
-            "Positive electrode"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The EMF (electromotive force) of a cell is also called:",
-          "options": [
-            "Cell potential",
-            "Standard cell potential",
-            "Ionisation potential",
-            "Electrode potential"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "When E° is expressed at standard conditions (298 K, 1 M, 1 atm), it is called:",
-          "options": [
-            "Maximum EMF",
-            "Electrode potential",
-            "Standard cell potential (E°cell)",
-            "Ionisation potential"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The direction of electron flow in external circuit is from:",
-          "options": [
-            "Anode to cathode",
-            "Cathode to anode",
-            "Cathode to anode (via external circuit)",
-            "Depends on cell type"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The Daniell cell has E°cell =:",
-          "options": [
-            "0.76 V",
-            "1.1 V",
-            "0.34 V",
-            "0.5 V"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the cell Mg | Mg²⁺ || Cu²⁺ | Cu with E°(Mg²⁺/Mg) = −2.37 V and E°(Cu²⁺/Cu) = 0.34 V, E°cell =:",
-          "options": [
-            "2.03 V",
-            "−2.03 V",
-            "2.71 V",
-            "1.69 V"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The relationship between cell potential and concentration (Nernst equation) is:",
+          "question": "The general form of the Nernst equation is:",
           "options": [
             "E = E° + (RT/nF) ln Q",
             "E = E° − (nF/RT) ln Q",
-            "E = E° × (RT/nF) ln Q",
+            "E = E° − RT ln Q",
             "E = E° − (RT/nF) ln Q"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "At 298 K, 2.303RT/F ≈ 0.059 V."
         },
         {
-          "question": "When a cell reaches equilibrium, E =:",
+          "question": "In the Nernst equation, F stands for the Faraday constant, which is about:",
           "options": [
-            "E°",
-            "0",
-            "Undefined",
-            "Infinite"
+            "8.314 C mol⁻¹",
+            "6.02 × 10²³ C mol⁻¹",
+            "96,500 C mol⁻¹",
+            "1.6 × 10⁻¹⁹ C mol⁻¹"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It is the charge on one mole of electrons."
         },
         {
-          "question": "The number of electrons transferred in the reaction 2MnO₄⁻ + 16H⁺ + 10e⁻ → 2Mn²⁺ + 8H₂O is:",
+          "question": "For a metal electrode Mⁿ⁺ + ne⁻ → M at 298 K, the Nernst equation is:",
           "options": [
-            "2",
-            "16",
-            "8",
-            "10"
+            "E = E° − (0.059/n) log (1/[Mⁿ⁺])",
+            "E = E° − (0.059/n) log [Mⁿ⁺]",
+            "E = E° + (0.059/n) log (1/[Mⁿ⁺])",
+            "E = E° − 0.059 log [M]"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The solid metal has unit activity."
         },
         {
-          "question": "For maximum work output, a cell should operate:",
+          "question": "For the Daniell cell, E = 1.1 − (0.059/2) log ([Zn²⁺]/[Cu²⁺]). Raising [Zn²⁺] makes E:",
           "options": [
-            "At high temperature",
-            "Far from equilibrium",
-            "Close to equilibrium",
-            "At low pressure"
+            "increase",
+            "decrease",
+            "stay the same",
+            "become exactly zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Q rises, so the log term grows."
         },
         {
-          "question": "An ideal cell has internal resistance of:",
+          "question": "For the Daniell cell, raising [Cu²⁺] makes E:",
           "options": [
-            "Zero",
-            "Infinite",
-            "R",
-            "V/I"
+            "decrease",
+            "stay the same",
+            "become negative",
+            "increase"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Q falls, so the log term becomes negative."
+        },
+        {
+          "question": "A hydrogen electrode at 1 bar dips into a solution of pH 2. At 298 K its potential is about:",
+          "options": [
+            "+0.118 V",
+            "−0.059 V",
+            "−0.118 V",
+            "0.00 V"
+          ],
+          "answer": "C",
+          "explanation": "E = −0.059 × pH."
+        },
+        {
+          "question": "As the pH of the solution around a hydrogen electrode increases, its potential becomes:",
+          "options": [
+            "more negative",
+            "more positive",
+            "exactly zero",
+            "unchanged"
+          ],
+          "answer": "A",
+          "explanation": "E = −0.059 pH at 298 K."
+        },
+        {
+          "question": "When a cell reaction reaches equilibrium, the cell potential E is:",
+          "options": [
+            "equal to E°",
+            "zero",
+            "maximum",
+            "infinite"
+          ],
+          "answer": "B",
+          "explanation": "The battery is then 'flat'."
+        },
+        {
+          "question": "At equilibrium, E°cell and the equilibrium constant are related at 298 K by:",
+          "options": [
+            "E°cell = 0.059n log K_c",
+            "E°cell = (n/0.059) log K_c",
+            "E°cell = −(0.059/n) log K_c",
+            "E°cell = (0.059/n) log K_c"
+          ],
+          "answer": "D",
+          "explanation": "Set E = 0 and Q = K_c in the Nernst equation."
+        },
+        {
+          "question": "For the Daniell cell (n = 2, E° = 1.1 V), log K_c is about:",
+          "options": [
+            "37.3",
+            "18.6",
+            "3.73",
+            "74.6"
+          ],
+          "answer": "A",
+          "explanation": "2 × 1.1 ÷ 0.059."
+        },
+        {
+          "question": "A very large equilibrium constant for a cell reaction means the reaction:",
+          "options": [
+            "hardly happens at all",
+            "needs a catalyst to start",
+            "goes almost to completion",
+            "is always endothermic"
+          ],
+          "answer": "C",
+          "explanation": "The Daniell cell reaction has K_c of about 10³⁷."
+        },
+        {
+          "question": "The standard Gibbs energy change of a cell reaction is related to E°cell by:",
+          "options": [
+            "ΔG° = nFE°cell",
+            "ΔG° = −nE°cell/F",
+            "ΔG° = −nFE°cell",
+            "ΔG° = −FE°cell/n"
+          ],
+          "answer": "C",
+          "explanation": "n is the number of electrons transferred."
+        },
+        {
+          "question": "For the Daniell cell (n = 2, E° = 1.1 V, F = 96,500 C mol⁻¹), ΔG° is about:",
+          "options": [
+            "−212 kJ mol⁻¹",
+            "−106 kJ mol⁻¹",
+            "+212 kJ mol⁻¹",
+            "−424 kJ mol⁻¹"
+          ],
+          "answer": "A",
+          "explanation": "−2 × 96,500 × 1.1 J mol⁻¹."
+        },
+        {
+          "question": "A cell reaction is spontaneous when ΔG is:",
+          "options": [
+            "positive",
+            "zero",
+            "infinite",
+            "negative"
+          ],
+          "answer": "D",
+          "explanation": "This matches a positive E."
+        },
+        {
+          "question": "If all the coefficients in a cell equation are doubled, E°cell:",
+          "options": [
+            "doubles",
+            "stays the same",
+            "halves",
+            "becomes zero"
+          ],
+          "answer": "B",
+          "explanation": "E° is an intensive property."
+        },
+        {
+          "question": "If all the coefficients in a cell equation are doubled, ΔG°:",
+          "options": [
+            "stays the same",
+            "halves",
+            "becomes zero",
+            "doubles"
+          ],
+          "answer": "D",
+          "explanation": "n doubles, and ΔG° is an extensive property."
+        },
+        {
+          "question": "ΔG° and the equilibrium constant are related by:",
+          "options": [
+            "ΔG° = RT ln K",
+            "ΔG° = −RT ln K",
+            "ΔG° = −RT/ln K",
+            "ΔG° = −R ln K/T"
+          ],
+          "answer": "B",
+          "explanation": "Combined with ΔG° = −nFE°, this links E° and K."
+        },
+        {
+          "question": "A cell with two identical electrodes in solutions of different concentration is called a:",
+          "options": [
+            "concentration cell",
+            "fuel cell",
+            "dry cell",
+            "electrolytic cell"
+          ],
+          "answer": "A",
+          "explanation": "Its E° is zero, but E is not, because the concentrations differ."
+        },
+        {
+          "question": "In a concentration cell, current flows until the two concentrations become:",
+          "options": [
+            "zero",
+            "1 M each",
+            "equal",
+            "doubled"
+          ],
+          "answer": "C",
+          "explanation": "Then E = 0."
+        },
+        {
+          "question": "The value 0.059 V in the Nernst equation comes from 2.303RT/F at:",
+          "options": [
+            "298 K",
+            "273 K",
+            "373 K",
+            "310 K"
+          ],
+          "answer": "A",
+          "explanation": "It changes with temperature."
+        },
+        {
+          "question": "For the reaction Ni(s) + 2Ag⁺(aq) → Ni²⁺(aq) + 2Ag(s), the value of n is:",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "Two electrons move from nickel to the silver ions."
+        },
+        {
+          "question": "For that nickel–silver cell, the reaction quotient Q is:",
+          "options": [
+            "[Ag⁺]²/[Ni²⁺]",
+            "[Ni²⁺]/[Ag⁺]²",
+            "[Ni²⁺][Ag⁺]",
+            "[Ni²⁺]/[Ag⁺]"
+          ],
+          "answer": "B",
+          "explanation": "Solids are left out of Q."
+        },
+        {
+          "question": "A copper electrode in 0.01 M Cu²⁺ (E° = +0.34 V) has a potential at 298 K of about:",
+          "options": [
+            "+0.40 V",
+            "+0.34 V",
+            "+0.28 V",
+            "+0.22 V"
+          ],
+          "answer": "C",
+          "explanation": "E = 0.34 − (0.059/2) log 100 = 0.34 − 0.059."
+        },
+        {
+          "question": "The maximum electrical work obtainable from a cell is equal to:",
+          "options": [
+            "ΔH",
+            "−ΔG",
+            "ΔS",
+            "−ΔU only"
+          ],
+          "answer": "B",
+          "explanation": "Work done = nFE."
         }
       ]
     },
     {
       "week": 7,
-      "topic": "Electrochemistry - Nernst Equation, Conductance",
+      "topic": "Electrochemistry – Conductance of Electrolytic Solutions and Kohlrausch's Law",
       "questions": [
         {
-          "question": "The Nernst equation at 298 K in log form is:",
+          "question": "The reciprocal of resistance is called:",
           "options": [
-            "E = E° − (0.059/n) log Q",
-            "E = E° + (0.0592/n) log Q",
-            "E = E° − (0.0592/n) log Q",
-            "E = E° + (0.059/n) log Q"
+            "conductance",
+            "resistivity",
+            "capacitance",
+            "inductance"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "G = 1/R."
         },
         {
-          "question": "At equilibrium in Nernst equation, E = 0, therefore:",
+          "question": "The SI unit of conductance is the:",
           "options": [
-            "E° = (0.0592/n) log K",
-            "K = 10^(nE°/0.0592)",
-            "log K = nE°/0.0592",
-            "All of above"
+            "ohm (Ω)",
+            "siemens (S)",
+            "volt (V)",
+            "farad (F)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "1 S = 1 Ω⁻¹."
         },
         {
-          "question": "Conductance (G) is measured in:",
+          "question": "Conductivity κ is the reciprocal of:",
           "options": [
-            "Ohm",
-            "Ohm metre",
-            "Siemens per metre",
-            "Siemens (S)"
+            "resistance",
+            "conductance",
+            "current",
+            "resistivity"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "κ = 1/ρ."
         },
         {
-          "question": "Specific conductance (κ) has units of:",
+          "question": "The SI unit of conductivity is:",
           "options": [
-            "S·m⁻¹",
-            "S·cm⁻¹",
-            "Ω⁻¹·cm⁻¹",
-            "All of above"
+            "S m⁻¹",
+            "S m",
+            "S m² mol⁻¹",
+            "Ω m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is often quoted in S cm⁻¹."
         },
         {
-          "question": "The relationship between conductance (G) and resistance (R) is:",
+          "question": "The cell constant of a conductivity cell is:",
           "options": [
-            "G = 1/R",
-            "G = R",
-            "G = R²",
-            "G = √R"
+            "A/l",
+            "l × A",
+            "l/A",
+            "R × l"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "l is the distance between the electrodes and A their area."
         },
         {
-          "question": "The relationship between specific conductance (κ) and resistivity (ρ) is:",
+          "question": "Conductivity can be found from the cell constant G* and the measured resistance R using:",
           "options": [
-            "κ = ρ",
-            "κ = 1/ρ",
-            "κ = ρ²",
-            "κ = √ρ"
+            "κ = G* × R",
+            "κ = R/G*",
+            "κ = G*/R",
+            "κ = 1/(G*R)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "κ = (l/A)/R."
         },
         {
-          "question": "Molar conductance (Λm) is defined as:",
+          "question": "The resistance of a conductivity cell with 0.1 M KCl (κ = 0.0129 S cm⁻¹) is 100 Ω. Its cell constant is:",
           "options": [
-            "G × V",
-            "G × M",
-            "κ × 1000/c",
-            "G/c"
+            "1.29 cm⁻¹",
+            "0.129 cm⁻¹",
+            "129 cm⁻¹",
+            "7.75 cm⁻¹"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "G* = κR."
         },
         {
-          "question": "The relationship between specific conductance and molar conductance is:",
+          "question": "Conductivity of electrolytic solutions is measured using alternating current to avoid:",
           "options": [
-            "κ = Λm × c / 1000",
-            "κ = c / (Λm × 1000)",
-            "Λm = κ × c × 1000",
-            "κ = Λm / c"
+            "heating of the connecting wires",
+            "any flow of ions in solution",
+            "magnetic effects in the cell",
+            "electrolysis at the electrodes"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Direct current would change the solution's composition."
         },
         {
-          "question": "Strong electrolytes show molar conductance that:",
+          "question": "Molar conductivity Λm is defined as:",
           "options": [
-            "Increases with concentration",
-            "Decreases with concentration",
-            "Remains constant",
-            "Depends on temperature only"
+            "κ × c",
+            "κ/c",
+            "c/κ",
+            "κ/c²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "c is the molar concentration."
         },
         {
-          "question": "Weak electrolytes show molar conductance that:",
+          "question": "The SI unit of molar conductivity is:",
           "options": [
-            "Increases slowly with concentration",
-            "Decreases with concentration",
-            "Increases sharply with dilution",
-            "Remains constant"
+            "S m⁻¹",
+            "S m mol⁻¹",
+            "S mol m⁻²",
+            "S m² mol⁻¹"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is often quoted in S cm² mol⁻¹."
         },
         {
-          "question": "The limiting molar conductance (Λ°m) is the molar conductance at:",
+          "question": "0.1 M KCl has κ = 0.0129 S cm⁻¹. Its molar conductivity is:",
           "options": [
-            "Infinite dilution",
-            "Concentration of 1 M",
-            "25°C",
-            "High pressure"
+            "1.29 S cm² mol⁻¹",
+            "129 S cm² mol⁻¹",
+            "12.9 S cm² mol⁻¹",
+            "1,290 S cm² mol⁻¹"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Λm = κ × 1000/M = 0.0129 × 1000/0.1."
         },
         {
-          "question": "Kohlrausch's law states that Λ°m for an electrolyte =:",
+          "question": "On dilution, the conductivity of a solution:",
           "options": [
-            "Sum of molar conductances of ions",
-            "Sum of limiting conductances of ions",
-            "Product of ion conductances",
-            "Difference of ion conductances"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes infinite"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "There are fewer ions per unit volume."
         },
         {
-          "question": "For the electrolyte AB₂, Λ°m = λ°A + 2λ°B. This is:",
+          "question": "On dilution, the molar conductivity of a solution:",
           "options": [
-            "Kohlrausch's law",
-            "Ohm's law",
-            "Faraday's law",
-            "Arrhenius law"
+            "decreases",
+            "stays the same",
+            "increases",
+            "becomes zero"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Ions interact less and, for weak electrolytes, dissociate more."
         },
         {
-          "question": "The ionic strength (I) of a solution is defined as:",
+          "question": "The molar conductivity at infinite dilution is written:",
           "options": [
-            "I = Σ cᵢzᵢ",
-            "I = 0.5 Σ cᵢzᵢ²",
-            "I = Σ cᵢ",
-            "I = Σ zᵢ"
+            "Λ°m",
+            "κ°",
+            "G*",
+            "E°"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is also called the limiting molar conductivity."
         },
         {
-          "question": "Debye-Hückel theory explains:",
+          "question": "For a strong electrolyte, molar conductivity varies with concentration as:",
           "options": [
-            "Strong electrolyte conductance",
-            "Weak electrolyte conductance",
-            "Deviation from ideal behavior at high concentrations",
-            "Ion dissociation"
+            "Λm = Λ°m + A√c",
+            "Λm = Λ°m − Ac²",
+            "Λm = Λ°m/c",
+            "Λm = Λ°m − A√c"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A graph of Λm against √c is a straight line."
         },
         {
-          "question": "The relationship between degree of dissociation (α) and molar conductance is:",
+          "question": "For a weak electrolyte such as ethanoic acid, Λ°m cannot be found by extrapolation because:",
           "options": [
-            "α = Λm / Λ°m",
-            "α = Λ°m / Λm",
-            "α = Λm × Λ°m",
-            "α = Λm + Λ°m"
+            "Λm is constant at all concentrations",
+            "Λm rises steeply at low concentration",
+            "it does not conduct at all",
+            "it is a strong electrolyte"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The curve approaches the axis almost vertically."
         },
         {
-          "question": "For a weak electrolyte, Ka can be calculated from:",
+          "question": "Kohlrausch's law states that the limiting molar conductivity of an electrolyte is the:",
           "options": [
-            "Ka = cα² / (1−α)",
-            "Ka = Λm / Λ°m",
-            "Ka = (Λ°m − Λm) / Λm",
-            "All of above"
+            "product of its ions' charges",
+            "difference of its ions' masses",
+            "sum of contributions of its ions",
+            "same for all electrolytes"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Λ°m = ν₊λ°₊ + ν₋λ°₋."
         },
         {
-          "question": "The small electrical conductivity of pure water is due to:",
+          "question": "Λ°m for ethanoic acid can be found from Λ°m values of:",
           "options": [
-            "Dissolved salts",
-            "Free electrons",
-            "Neutral water molecules moving",
-            "H⁺ and OH⁻ ions from its self-ionisation"
+            "CH₃COONa + NaCl − HCl",
+            "CH₃COONa + HCl − NaCl",
+            "HCl + NaCl − CH₃COONa",
+            "NaOH + HCl − NaCl"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Na⁺ and Cl⁻ contributions cancel."
         },
         {
-          "question": "At 298 K, the relationship between E and log Q in Nernst equation is linear because:",
+          "question": "The degree of dissociation α of a weak electrolyte is given by:",
           "options": [
-            "Temperature is constant",
-            "n factor is constant",
-            "Both are constant",
-            "Neither is constant"
+            "Λm/Λ°m",
+            "Λ°m/Λm",
+            "Λm × Λ°m",
+            "Λm − Λ°m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is the fraction of molecules that are ionised."
         },
         {
-          "question": "The cell potential increases as Q:",
+          "question": "For a weak acid of concentration c and degree of dissociation α, the dissociation constant is:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Remains same",
-            "Becomes unity"
+            "K_a = cα/(1 − α)",
+            "K_a = c²α/(1 − α)",
+            "K_a = cα²(1 − α)",
+            "K_a = cα²/(1 − α)"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This is Ostwald's dilution law."
         },
         {
-          "question": "For the half-reaction with n = 2, a 10-fold increase in [Red]/[Ox] changes E by:",
+          "question": "Of these ions, the one with the highest limiting molar conductivity in water is:",
           "options": [
-            "0.059 V",
-            "0.0295 V",
-            "0.118 V",
-            "0.177 V"
+            "Na⁺",
+            "K⁺",
+            "H⁺",
+            "Li⁺"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "H⁺ moves by a special proton-hopping mechanism."
         },
         {
-          "question": "Equivalent conductance (Λ) is related to molar conductance (Λm) by:",
+          "question": "As temperature rises, the conductivity of an electrolytic solution:",
           "options": [
-            "Λ = Λm",
-            "Λ = Λm × Z",
-            "Λ = Λm / Z",
-            "Λ = Z / Λm"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Ions move faster in a less viscous solvent."
         },
         {
-          "question": "The conductivity of a solution increases with:",
+          "question": "As temperature rises, the electronic conductivity of a metal:",
           "options": [
-            "Temperature",
-            "Pressure",
-            "Density",
-            "Viscosity"
+            "increases",
+            "decreases",
+            "stays the same",
+            "doubles"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Vibrating atoms scatter electrons more."
         },
         {
-          "question": "The degree of ionization of a weak electrolyte is calculated using:",
+          "question": "In an electrolytic solution, electricity is carried by:",
           "options": [
-            "α = Λ°m / Λm",
-            "α = Λm / Λ°m",
-            "α = (Λ°m − Λm) / Λ°m",
-            "α = (Λ°m + Λm) / Λ°m"
+            "free electrons",
+            "neutral molecules",
+            "protons in the nucleus",
+            "ions"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This is ionic or electrolytic conduction."
         },
         {
-          "question": "The equivalent conductance is related to molar conductance by:",
+          "question": "A weak electrolyte has Λm = 39 S cm² mol⁻¹ and Λ°m = 390 S cm² mol⁻¹. Its degree of dissociation is:",
           "options": [
-            "Λ = Λm × Z",
-            "Λ = Λm / Z",
-            "Λ = Z / Λm",
-            "Λ = Λm"
+            "10",
+            "0.01",
+            "0.1",
+            "0.9"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "α = 39 ÷ 390."
         }
       ]
     },
     {
       "week": 8,
-      "topic": "Electrochemistry - Electrolysis, Batteries, Corrosion",
+      "topic": "Electrochemistry – Electrolysis, Batteries, Fuel Cells and Corrosion",
       "questions": [
         {
-          "question": "Electrolysis is a:",
+          "question": "Faraday's first law of electrolysis states that the mass of substance deposited is proportional to the:",
           "options": [
-            "Spontaneous process",
-            "Reversible process",
-            "Non-spontaneous process",
-            "Equilibrium process"
+            "voltage applied",
+            "temperature",
+            "electrode area",
+            "charge passed"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "m = ZQ = ZIt."
         },
         {
-          "question": "In electrolysis, anode is:",
+          "question": "One faraday is the charge carried by:",
           "options": [
-            "Negative electrode",
-            "Positive electrode connected to +ve terminal",
-            "Neutral electrode",
-            "Variable electrode"
+            "one electron",
+            "one mole of electrons",
+            "one coulomb of ions",
+            "one mole of protons in a nucleus"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "1 F ≈ 96,500 C."
         },
         {
-          "question": "In electrolysis of dilute H₂SO₄, H⁺ is reduced at cathode forming:",
+          "question": "The charge needed to deposit one mole of silver from Ag⁺ is:",
           "options": [
-            "H₂",
-            "O₂",
-            "H₂O",
-            "H₂O₂"
+            "2 F",
+            "0.5 F",
+            "3 F",
+            "1 F"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Ag⁺ + e⁻ → Ag."
         },
         {
-          "question": "In electrolysis of dilute H₂SO₄, OH⁻ is oxidized at anode forming:",
+          "question": "The charge needed to deposit one mole of copper from Cu²⁺ is:",
           "options": [
-            "O₂",
-            "H₂",
-            "H₂O",
-            "SO₂"
+            "1 F",
+            "2 F",
+            "0.5 F",
+            "4 F"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Cu²⁺ + 2e⁻ → Cu."
         },
         {
-          "question": "Faraday's first law of electrolysis states:",
+          "question": "A current of 2 A flows for 965 s through silver nitrate solution. The mass of silver deposited (molar mass 108 g mol⁻¹) is:",
           "options": [
-            "Mass ∝ Current",
-            "Mass ∝ Time",
-            "Mass ∝ Charge",
-            "All of above"
+            "2.16 g",
+            "1.08 g",
+            "4.32 g",
+            "21.6 g"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Q = 1,930 C = 0.02 F, so 0.02 mol of silver."
         },
         {
-          "question": "Faraday's second law of electrolysis states:",
+          "question": "Faraday's second law says that, for the same charge, masses of different substances deposited are proportional to their:",
           "options": [
-            "Moles ∝ Charge/Equivalent weight",
-            "Moles ∝ E.W.",
-            "Charge/E.W. is same for all",
-            "M = charge × E.W."
+            "densities as solids",
+            "atomic numbers in the table",
+            "molar mass ÷ electrons needed",
+            "boiling points as elements"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This ratio is the equivalent mass."
         },
         {
-          "question": "For electroplating of copper, the anode is:",
+          "question": "In the electrolysis of molten sodium chloride, the product at the cathode is:",
           "options": [
-            "Impure Cu",
-            "Pure Cu",
-            "Platinum",
-            "Carbon"
+            "sodium metal",
+            "chlorine gas",
+            "hydrogen gas",
+            "oxygen gas"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Na⁺ + e⁻ → Na."
         },
         {
-          "question": "For electrorefining of copper, impure Cu is used as:",
+          "question": "In the electrolysis of aqueous sodium chloride, the product at the cathode is:",
           "options": [
-            "Anode",
-            "Cathode",
-            "Electrode",
-            "Electrolyte"
+            "sodium metal",
+            "chlorine gas",
+            "oxygen gas",
+            "hydrogen gas"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Water is reduced more easily than Na⁺."
         },
         {
-          "question": "A primary cell is one that:",
+          "question": "Electrolysis of aqueous sodium chloride leaves the solution containing:",
           "options": [
-            "Has no electrodes",
-            "Can be recharged",
-            "Has no electrolyte",
-            "Cannot be recharged"
+            "sodium metal",
+            "sodium hydroxide",
+            "hydrochloric acid",
+            "pure water"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "OH⁻ forms at the cathode while Cl₂ leaves at the anode."
         },
         {
-          "question": "A secondary cell is one that:",
+          "question": "When copper sulfate solution is electrolysed with copper electrodes, the anode:",
           "options": [
-            "Cannot be recharged",
-            "Can be recharged",
-            "Has no terminals",
-            "Requires external electrolyte"
+            "gives off oxygen",
+            "gains copper",
+            "dissolves to form Cu²⁺",
+            "gives off hydrogen"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is used to purify copper."
         },
         {
-          "question": "The lead-acid battery has EMF of approximately:",
+          "question": "Electrolysis of dilute sulfuric acid gives, at the anode:",
           "options": [
+            "hydrogen",
+            "oxygen",
+            "sulfur",
+            "sulfur dioxide"
+          ],
+          "answer": "B",
+          "explanation": "Water is oxidised: 2H₂O → O₂ + 4H⁺ + 4e⁻."
+        },
+        {
+          "question": "A battery that cannot be recharged is called a:",
+          "options": [
+            "primary battery",
+            "secondary battery",
+            "fuel cell",
+            "concentration cell"
+          ],
+          "answer": "A",
+          "explanation": "Its reaction runs only once."
+        },
+        {
+          "question": "In a dry (Leclanché) cell, the anode is the:",
+          "options": [
+            "carbon rod",
+            "manganese dioxide paste",
+            "ammonium chloride paste",
+            "zinc container"
+          ],
+          "answer": "D",
+          "explanation": "The graphite rod with MnO₂ is the cathode."
+        },
+        {
+          "question": "A dry cell gives a potential of about:",
+          "options": [
+            "2.0 V",
+            "12 V",
             "1.5 V",
-            "3.6 V",
-            "2 V",
-            "12 V"
+            "0.5 V"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Several are joined in series for higher voltages."
         },
         {
-          "question": "A 12 V car battery contains:",
+          "question": "The mercury cell is used in hearing aids and watches because its:",
           "options": [
-            "3 cells",
-            "12 cells",
-            "6 cells",
-            "24 cells"
+            "voltage stays constant during use",
+            "voltage rises during use",
+            "electrolyte is water",
+            "electrodes are both carbon"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It gives about 1.35 V throughout its life."
         },
         {
-          "question": "In a Ni-Cd battery, the anode material is:",
+          "question": "A lead storage battery is a:",
           "options": [
-            "Cadmium",
-            "Nickel",
-            "Lithium",
-            "Carbon"
+            "primary battery",
+            "secondary battery",
+            "fuel cell",
+            "dry cell"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It can be recharged many times."
         },
         {
-          "question": "Corrosion is electrochemical oxidation of:",
+          "question": "In a lead storage battery, the electrolyte is a solution of:",
           "options": [
-            "Non-metal",
-            "Metal",
-            "Metalloid",
-            "Compound"
+            "sodium chloride",
+            "potassium hydroxide",
+            "ammonium chloride",
+            "sulfuric acid"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "About 38% by mass."
         },
         {
-          "question": "Rusting of iron is an example of:",
+          "question": "When a lead storage battery discharges, both electrodes become coated with:",
           "options": [
-            "Pitting corrosion",
-            "Chemical corrosion",
-            "Electrolytic corrosion",
-            "Galvanic corrosion"
+            "lead(IV) oxide",
+            "pure lead",
+            "lead(II) sulfate",
+            "lead nitrate"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Recharging reverses this."
         },
         {
-          "question": "In rusting of iron, iron acts as:",
+          "question": "In a hydrogen–oxygen fuel cell, the only product of the reaction is:",
           "options": [
-            "Cathode",
-            "Electrolyte",
-            "Both",
-            "Anode"
+            "water",
+            "carbon dioxide",
+            "hydrogen peroxide",
+            "ozone"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "2H₂ + O₂ → 2H₂O."
         },
         {
-          "question": "Cathodic protection is a method where:",
+          "question": "Fuel cells were used to supply electricity in the:",
           "options": [
-            "A less reactive metal is connected as the anode",
-            "The metal is coated with paint",
-            "The metal is made the anode of an external cell",
-            "A more reactive metal is connected as a sacrificial anode"
+            "first steam engines",
+            "Apollo space programme",
+            "earliest dry batteries",
+            "Daniell cell experiments"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The water produced was used as drinking water."
         },
         {
-          "question": "A sacrificial anode in cathodic protection is made of:",
+          "question": "Rusting of iron is an electrochemical process in which iron is:",
           "options": [
-            "More reactive metal",
-            "Less reactive metal",
-            "Same metal",
-            "Carbon"
+            "reduced at anodic regions",
+            "oxidised at cathodic regions",
+            "unchanged chemically",
+            "oxidised at anodic regions"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Fe → Fe²⁺ + 2e⁻."
         },
         {
-          "question": "The electrochemical equivalent is defined as:",
+          "question": "Rust is mainly:",
           "options": [
-            "Charge per unit mass",
-            "Mass deposited per unit charge",
-            "Mass per unit time",
-            "Charge per unit time"
+            "hydrated iron(III) oxide",
+            "anhydrous iron(II) oxide",
+            "iron sulfide",
+            "iron carbonate"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Fe₂O₃·xH₂O."
         },
         {
-          "question": "Amount of substance deposited = (Charge × E.W.) / (F), where E.W. is:",
+          "question": "Rusting needs the presence of:",
           "options": [
-            "Electrical weight",
-            "Electron weight",
-            "Equivalent weight",
-            "External weight"
+            "nitrogen and water",
+            "oxygen only",
+            "oxygen and water",
+            "carbon dioxide only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Dissolved salts speed it up."
         },
         {
-          "question": "In electroplating, if 5 ampere is passed for 30 minutes through CuSO₄, moles of Cu deposited =:",
+          "question": "Galvanised iron is protected from rusting even if scratched because:",
           "options": [
-            "0.935",
-            "1.87",
-            "0.467",
-            "3.74"
+            "zinc is less reactive than iron",
+            "the zinc layer is waterproof only",
+            "zinc corrodes in preference to iron",
+            "iron becomes a cathode for oxygen"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Zinc acts as a sacrificial metal."
         },
         {
-          "question": "The quantity of electricity (Q) = I × t where I is in:",
+          "question": "Underground iron pipes are often protected by connecting them to blocks of:",
           "options": [
-            "Power and t in seconds",
-            "Moles and t in hours",
-            "Charge and t in minutes",
-            "Ampere and t in seconds"
+            "magnesium",
+            "copper",
+            "silver",
+            "lead"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Protection of iron from rusting can be done by:",
-          "options": [
-            "Galvanization",
-            "Tinning",
-            "Painting",
-            "All of above"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The E.W. of a substance is related to atomic mass by:",
-          "options": [
-            "E.W. = A.M. × valency",
-            "E.W. = A.M. / valency",
-            "E.W. = A.M. / 2",
-            "E.W. = valency / A.M."
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In Hall's process, impure copper is purified by:",
-          "options": [
-            "Electrolysis",
-            "Distillation",
-            "Crystallization",
-            "Sublimation"
-          ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Magnesium is more easily oxidised, so it corrodes first."
         }
       ]
     },
