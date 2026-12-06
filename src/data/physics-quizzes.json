@@ -6746,1025 +6746,1125 @@
     },
     {
       "week": 25,
-      "topic": "Mechanical Properties of Fluids – Pressure, Pascal's Law, Bernoulli's Principle",
+      "topic": "Mechanical Properties of Solids – Elastic Moduli and Their Applications",
       "questions": [
         {
-          "question": "Pressure at depth h in a fluid of density ρ:",
+          "question": "Young's modulus is defined as:",
           "options": [
-            "ρg/h",
-            "ρgh",
-            "ρ/gh",
-            "g·h"
+            "longitudinal strain ÷ tensile stress",
+            "tensile stress ÷ longitudinal strain",
+            "shear stress ÷ shear strain",
+            "pressure ÷ volume strain"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Y = (F/A) ÷ (ΔL/L)."
         },
         {
-          "question": "SI unit of pressure:",
+          "question": "The SI unit of Young's modulus is the:",
           "options": [
-            "Torr",
-            "Newton",
-            "Pascal",
-            "Bar"
+            "newton",
+            "metre",
+            "it has no unit",
+            "pascal"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Strain has no unit, so Y has the unit of stress."
         },
         {
-          "question": "1 atmosphere equals approximately:",
+          "question": "Young's modulus of steel is about:",
           "options": [
-            "10⁷ Pa",
-            "10⁵ Pa",
-            "1000 Pa",
-            "1.013 × 10⁵ Pa"
+            "2 × 10¹¹ Pa",
+            "2 × 10⁵ Pa",
+            "2 × 10⁶ Pa",
+            "2 × 10²⁰ Pa"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Rubber is around 10⁶–10⁷ Pa."
         },
         {
-          "question": "Pascal's law states:",
+          "question": "A wire 1 m long with area 1 mm² stretches 0.5 mm under 100 N. Its Young's modulus is:",
           "options": [
-            "P = ρgh",
-            "Pressure applied at one point in enclosed fluid transmits equally everywhere",
-            "Density is constant",
-            "Flow is laminar"
+            "2 × 10⁸ Pa",
+            "5 × 10¹⁰ Pa",
+            "2 × 10¹¹ Pa",
+            "1 × 10¹¹ Pa"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Stress = 10⁸ Pa; strain = 5 × 10⁻⁴."
         },
         {
-          "question": "Hydraulic lift works on:",
+          "question": "A steel wire (Y = 2 × 10¹¹ Pa), 2 m long with area 10⁻⁶ m², carries 200 N. It stretches by:",
           "options": [
-            "Archimedes' principle",
-            "Bernoulli's principle",
-            "Pascal's law",
-            "Stokes' law"
+            "0.2 mm",
+            "20 mm",
+            "2 mm",
+            "1 mm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "ΔL = FL ÷ (AY) = 400 ÷ (2 × 10⁵) m."
         },
         {
-          "question": "Bernoulli's equation:",
+          "question": "A wire of the same material and thickness but twice as long, under the same load, stretches:",
           "options": [
-            "F = ma",
-            "P = ρgh",
-            "PV = nRT",
-            "P + ½ρv² + ρgh = const"
+            "twice as much",
+            "half as much",
+            "the same amount",
+            "four times as much"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "ΔL ∝ L."
         },
         {
-          "question": "Bernoulli's principle is based on conservation of:",
+          "question": "A wire of the same material and length but twice the diameter, under the same load, stretches:",
           "options": [
-            "Momentum",
-            "Energy",
-            "Mass",
-            "Pressure"
+            "half as much",
+            "twice as much",
+            "the same amount",
+            "one quarter as much"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The area becomes four times larger."
         },
         {
-          "question": "In a venturi meter, increased velocity implies:",
+          "question": "Young's modulus of a wire depends on:",
           "options": [
-            "Increased pressure",
-            "Reduced pressure",
-            "Same pressure",
-            "Zero pressure"
+            "the wire's length",
+            "the material only",
+            "the wire's thickness",
+            "the load on the wire"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is a property of the material."
         },
         {
-          "question": "Aerofoil generates lift because:",
+          "question": "Steel is described as more elastic than rubber because it has:",
           "options": [
-            "Equal airflow",
-            "Slower airflow on top",
-            "Faster airflow on top reduces pressure",
-            "No relation to pressure"
+            "a much smaller Young's modulus",
+            "no elastic limit",
+            "a lower density",
+            "a much larger Young's modulus"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It needs a larger stress for the same strain."
         },
         {
-          "question": "Equation of continuity: A₁v₁ = :",
+          "question": "The shear modulus is defined as:",
           "options": [
-            "A₂v₂",
-            "A₂/v₂",
-            "v₂·A₂²",
-            "constant/A₂"
+            "tensile stress ÷ tensile strain",
+            "shearing stress ÷ shearing strain",
+            "pressure ÷ volume strain",
+            "shearing strain ÷ shearing stress"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is also called the modulus of rigidity."
         },
         {
-          "question": "Equation of continuity is based on:",
+          "question": "For most materials, the shear modulus is:",
           "options": [
-            "Stokes' law",
-            "Conservation of energy",
-            "Newton's law",
-            "Conservation of mass"
+            "smaller than Young's modulus",
+            "larger than Young's modulus",
+            "equal to Young's modulus",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is often about one third of Y."
         },
         {
-          "question": "Archimedes' principle: buoyant force = :",
+          "question": "The bulk modulus is defined as:",
           "options": [
-            "Pressure × area",
-            "Weight of body",
-            "Density × volume",
-            "Weight of displaced fluid"
+            "B = p × (ΔV/V)",
+            "B = ΔV ÷ p",
+            "B = −p ÷ (ΔV/V)",
+            "B = −V ÷ Δp"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The minus sign makes B positive, since ΔV is negative."
         },
         {
-          "question": "Body floats when:",
+          "question": "Compressibility is:",
           "options": [
-            "Weight = buoyant force (average density ≤ fluid density)",
-            "Weight > buoyant force",
-            "Weight < 0",
-            "Density same as ground"
+            "the reciprocal of bulk modulus",
+            "equal to bulk modulus",
+            "the reciprocal of Young's modulus",
+            "the same as strain"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "k = 1/B."
         },
         {
-          "question": "A body weighs 50 N in air and 30 N in water. Upthrust:",
+          "question": "The most compressible state of matter is:",
           "options": [
-            "80 N",
-            "20 N",
-            "50 N",
-            "30 N"
+            "solid",
+            "liquid",
+            "all are equally compressible",
+            "gas"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Gases have the smallest bulk modulus."
         },
         {
-          "question": "Pressure of gas in open manometer depends on:",
+          "question": "Liquids and gases have:",
           "options": [
-            "Length of tube only",
-            "Area of tube",
-            "Height difference of liquid",
-            "Gravity only"
+            "a Young's and shear modulus but no bulk modulus",
+            "a bulk modulus but no Young's or shear modulus",
+            "Young's, shear and bulk moduli, like solids",
+            "no elastic modulus of any kind whatsoever"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "They cannot sustain shear or tensile stress."
         },
         {
-          "question": "Gauge pressure is:",
+          "question": "The bulk modulus of water is about 2.2 × 10⁹ Pa. The pressure needed to reduce its volume by 0.1% is about:",
           "options": [
-            "Absolute - atmospheric",
-            "Atmospheric - absolute",
-            "ρgh only",
-            "Zero always"
+            "2.2 × 10³ Pa",
+            "2.2 × 10⁹ Pa",
+            "2.2 × 10⁶ Pa",
+            "2.2 × 10¹² Pa"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "p = B × 0.001."
         },
         {
-          "question": "Pressure of 1 atm in mm of Hg:",
+          "question": "On a stress–strain graph within the elastic region, the slope gives:",
           "options": [
-            "75 mm",
-            "760 mm",
-            "1000 mm",
-            "100 mm"
+            "the yield point",
+            "Young's modulus",
+            "the breaking stress",
+            "the compressibility"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Y = stress/strain."
         },
         {
-          "question": "In a siphon, fluid flows from:",
+          "question": "Crane ropes are made of many thin wires twisted together because this:",
           "options": [
-            "Both ways",
-            "Lower to higher",
-            "Higher to lower level",
-            "Not at all"
+            "gives flexibility while keeping strength",
+            "makes the rope stiffer and harder to bend",
+            "reduces the rope's strength for a given area",
+            "lets the rope stretch without any limit"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The total area stays large enough to keep stress low."
         },
         {
-          "question": "Specific gravity of a body is ratio to:",
+          "question": "The sag of a loaded beam is reduced most effectively by increasing its:",
           "options": [
-            "Weight of air",
-            "Mass of water",
-            "Volume of water",
-            "Density of water at 4°C"
+            "width",
+            "length",
+            "temperature",
+            "depth"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Sag ∝ 1/(bd³), so depth d has the biggest effect."
         },
         {
-          "question": "Buoyancy decreases when fluid density:",
+          "question": "I-shaped girders are used in buildings and bridges because they:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Stays same",
-            "No effect"
+            "bend easily even under quite small loads",
+            "are heavier than solid beams of equal size",
+            "resist bending well while saving material",
+            "have no elastic limit, so never deform"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Most of the material is far from the middle."
         },
         {
-          "question": "Pressure increases with depth because:",
+          "question": "The maximum height of a mountain on Earth is limited to about 10 km because:",
           "options": [
-            "Weight of fluid column above increases",
-            "Fluid is denser at depth",
-            "Temperature decreases",
-            "Surface tension"
+            "its base rock would flow under the stress",
+            "the air pressure at the top would crush it",
+            "it would block too much sunlight from valleys",
+            "gravity becomes zero at that kind of height"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The stress at the base must stay below the rock's yield stress."
         },
         {
-          "question": "Torricelli's theorem: v = :",
+          "question": "A rubber band stretches far more than a steel wire of the same size under the same load because rubber has:",
           "options": [
-            "gh",
-            "√(gh)",
-            "2gh",
-            "√(2gh)"
+            "a much larger Young's modulus",
+            "a much smaller Young's modulus",
+            "a larger density",
+            "a larger cross-sectional area"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Smaller Y means more strain for the same stress."
         },
         {
-          "question": "A small hole at depth h has efflux speed:",
+          "question": "A wire is stretched within its elastic limit. Its extension is proportional to the:",
           "options": [
-            "2gh",
-            "√(2gh)",
-            "gh",
-            "√(gh/2)"
+            "square of the load",
+            "cube of the load",
+            "reciprocal of the load",
+            "load applied"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This is Hooke's law."
         },
         {
-          "question": "Pressure at depth 10 m in water (ρ=1000, g=10):",
+          "question": "A body submerged deep in the sea has its volume reduced. The relevant modulus is the:",
           "options": [
-            "10³ Pa",
-            "10⁴ Pa",
-            "10⁵ Pa",
-            "10⁶ Pa"
+            "Young's modulus",
+            "shear modulus",
+            "bulk modulus",
+            "modulus of rigidity"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The stress is hydraulic."
         },
         {
-          "question": "Atmospheric pressure decreases with altitude because:",
+          "question": "The dimensions of Young's modulus are the same as those of:",
           "options": [
-            "Less air column above",
-            "More gravity",
-            "Less humidity",
-            "Temperature rises"
+            "pressure",
+            "force",
+            "energy",
+            "momentum"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Both are [M L⁻¹ T⁻²]."
         }
       ]
     },
     {
       "week": 26,
-      "topic": "Mechanical Properties of Fluids – Viscosity, Stokes' Law, Surface Tension",
+      "topic": "Mechanical Properties of Fluids – Pressure, Pascal's Law and Buoyancy",
       "questions": [
         {
-          "question": "Viscosity is the property of fluid by which it:",
+          "question": "Pressure is defined as:",
           "options": [
-            "Floats objects",
-            "Flows faster",
-            "Transmits pressure",
-            "Opposes relative motion between layers"
+            "force multiplied by area",
+            "normal force per unit area",
+            "mass per unit volume",
+            "force per unit length"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Its SI unit is the pascal (1 Pa = 1 N/m²)."
         },
         {
-          "question": "SI unit of coefficient of viscosity:",
+          "question": "Standard atmospheric pressure is about:",
           "options": [
-            "m²/s",
-            "N·m",
-            "kg/m",
-            "Pa·s (or N·s/m²)"
+            "1.01 × 10³ Pa",
+            "9.8 × 10⁵ Pa",
+            "1 Pa",
+            "1.01 × 10⁵ Pa"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It equals the pressure of a 76 cm column of mercury."
         },
         {
-          "question": "CGS unit of viscosity:",
+          "question": "The pressure at depth h in a liquid of density ρ open to the air is:",
           "options": [
-            "Stokes",
-            "Poise",
-            "Pascal",
-            "Newton"
+            "Pₐ − ρgh",
+            "Pₐ + ρgh",
+            "ρgh only",
+            "Pₐρgh"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Pₐ is atmospheric pressure."
         },
         {
-          "question": "Stokes' law: viscous force on sphere F = :",
+          "question": "Gauge pressure is:",
           "options": [
-            "4πηrv",
-            "πηrv",
-            "6πηrv",
-            "2πηrv"
+            "the pressure above atmospheric pressure",
+            "the total absolute pressure at a point",
+            "always equal to zero in an open container",
+            "the pressure inside a perfect vacuum"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Tyre gauges measure gauge pressure."
         },
         {
-          "question": "Terminal velocity of sphere: v_t = :",
+          "question": "At a depth of 10 m in water (ρ = 1,000 kg/m³, g = 10 m/s²), the gauge pressure is:",
           "options": [
-            "(2r²(ρ-σ)g)/(9η)",
-            "(r²ρg)/(9η)",
-            "(2rρg)/η",
-            "η/(r²g)"
+            "1 × 10⁴ Pa",
+            "1 × 10³ Pa",
+            "1 × 10⁵ Pa",
+            "1 × 10⁶ Pa"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "ρgh = 1,000 × 10 × 10, roughly one extra atmosphere."
         },
         {
-          "question": "Reynolds number Re = :",
+          "question": "Pressure at a given depth in a liquid:",
           "options": [
-            "ρvD/η",
-            "η/(ρvD)",
-            "ρD/(vη)",
-            "v²D/(ρη)"
+            "does not depend on the shape of the container",
+            "depends on the shape of the container",
+            "is greatest in wide containers",
+            "is zero in narrow containers"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is called the hydrostatic paradox."
         },
         {
-          "question": "Flow becomes turbulent typically for Re:",
+          "question": "At a point in a fluid at rest, pressure acts:",
           "options": [
-            "Any value",
-            "< 100",
-            "< 500",
-            "> ~2000-3000"
+            "only vertically downwards",
+            "only upwards, towards the surface",
+            "only sideways on the walls",
+            "equally in all directions"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Pressure is a scalar."
         },
         {
-          "question": "Surface tension is due to:",
+          "question": "Dams are built much thicker at the base because:",
           "options": [
-            "Pressure",
-            "Gravity",
-            "Cohesive forces between molecules",
-            "Viscosity"
+            "the top must hold more water",
+            "water pressure increases with depth",
+            "pressure is greatest at the surface",
+            "concrete is heavier at the top"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The base must withstand the greatest pressure."
         },
         {
-          "question": "SI unit of surface tension:",
+          "question": "Pascal's law states that pressure applied to an enclosed fluid is:",
           "options": [
-            "N·m",
-            "N/m",
-            "Pa",
-            "J"
+            "lost completely as heat within the fluid",
+            "transmitted only downwards to the base",
+            "transmitted equally to every part of the fluid",
+            "doubled by the time it reaches the far end"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is the basis of hydraulic machines."
         },
         {
-          "question": "Surface tension of water decreases with:",
+          "question": "In a hydraulic lift, a 200 N force on a piston of area 0.01 m² can support, on a piston of area 0.5 m²:",
           "options": [
-            "Any change",
-            "Decreased temperature",
-            "Increased pressure",
-            "Increased temperature"
+            "4 N",
+            "10,000 N",
+            "1,000 N",
+            "100 N"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "F₂ = F₁ × A₂/A₁ = 200 × 50."
         },
         {
-          "question": "Capillary rise h = :",
+          "question": "Hydraulic brakes in cars work using:",
           "options": [
-            "T cosθ / (ρg)",
-            "2T / (ρgr)",
-            "2T cosθ / (ρgr)",
-            "T/(rρg)"
+            "Pascal's law",
+            "Bernoulli's principle",
+            "Archimedes' principle",
+            "Hooke's law"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Pressure from the pedal is transmitted to all the wheels."
         },
         {
-          "question": "Water rises in capillary because:",
+          "question": "A mercury barometer at sea level shows a column of about:",
           "options": [
-            "Adhesion > cohesion, angle of contact acute",
-            "Cohesion > adhesion",
-            "Gravity pushes up",
-            "Pressure is low"
+            "10 m",
+            "1 m",
+            "7.6 cm",
+            "76 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is why 1 atm = 760 mm of mercury."
         },
         {
-          "question": "Mercury in capillary:",
+          "question": "Mercury is used in barometers instead of water because a water barometer would need a column about:",
           "options": [
-            "Rises",
-            "Depresses (angle > 90°)",
-            "Remains same",
-            "Boils"
+            "76 cm tall",
+            "1 m tall",
+            "10 m tall",
+            "100 m tall"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Water is about 13.6 times less dense than mercury."
         },
         {
-          "question": "Excess pressure inside a soap bubble:",
+          "question": "Archimedes' principle states that the upthrust on a body in a fluid equals the:",
           "options": [
-            "4T/r",
-            "2T/r",
-            "T/r",
-            "8T/r"
+            "weight of fluid it displaces",
+            "weight of the body itself",
+            "volume of the body",
+            "density of the fluid"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is also called the buoyant force."
         },
         {
-          "question": "Excess pressure inside a liquid drop:",
+          "question": "A floating body displaces:",
           "options": [
-            "4T/r",
-            "2T/r",
-            "T/r",
-            "8T/r"
+            "its own volume of fluid in every case",
+            "its own weight of fluid",
+            "no fluid at all",
+            "twice its weight of fluid"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is the law of flotation."
         },
         {
-          "question": "Surface energy per unit area equals:",
+          "question": "A wooden block of density 600 kg/m³ floats in water. The fraction of its volume under water is:",
           "options": [
-            "Half of pressure",
-            "Pressure",
-            "Surface tension",
-            "Twice pressure"
+            "40%",
+            "100%",
+            "6%",
+            "60%"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Fraction submerged = ρ_body/ρ_fluid."
         },
         {
-          "question": "Two drops of radius r combine. New radius:",
+          "question": "Ice (density 920 kg/m³) floats in sea water (1,030 kg/m³). The fraction of an iceberg under water is about:",
           "options": [
-            "r",
-            "2r",
-            "r/2",
-            "r·2^(1/3)"
+            "11%",
+            "50%",
+            "89%",
+            "100%"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "920 ÷ 1,030 ≈ 0.89."
         },
         {
-          "question": "Velocity gradient has units:",
+          "question": "A body sinks in a liquid if its density is:",
           "options": [
-            "m/s²",
-            "m/s",
-            "s⁻¹",
-            "s"
+            "greater than the liquid's density",
+            "less than the liquid's density",
+            "equal to the liquid's density",
+            "zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Its weight then exceeds the maximum upthrust."
         },
         {
-          "question": "Streamline flow is:",
+          "question": "A ship floats higher in sea water than in fresh water because sea water:",
           "options": [
-            "Rotational always",
-            "Turbulent",
-            "Random",
-            "Orderly, non-mixing layers"
+            "is less dense, so more volume is displaced",
+            "is denser, so less volume must be displaced",
+            "has a lower temperature than fresh water",
+            "exerts no upthrust on the ship"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Ships carry load lines for different waters."
         },
         {
-          "question": "Critical velocity is:",
+          "question": "The SI unit of pressure is the:",
           "options": [
-            "Max speed in pipe",
-            "Speed at which flow becomes turbulent",
-            "Escape speed",
-            "Zero velocity"
+            "newton",
+            "joule",
+            "bar",
+            "pascal"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1 bar = 10⁵ Pa is also used."
         },
         {
-          "question": "Coefficient of viscosity of honey vs water:",
+          "question": "A diver descends from 5 m to 15 m below the surface of a lake. The pressure on the diver:",
           "options": [
-            "Honey higher",
-            "Water higher",
-            "Equal",
-            "Both zero"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Pressure increases with depth."
         },
         {
-          "question": "A sphere falls in viscous liquid. Initially it accelerates, then:",
+          "question": "A body weighs 10 N in air and 6 N fully submerged in water. The upthrust on it is:",
           "options": [
-            "Attains terminal velocity",
-            "Keeps accelerating",
-            "Stops",
-            "Oscillates"
+            "16 N",
+            "6 N",
+            "4 N",
+            "10 N"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Loss of weight = upthrust."
         },
         {
-          "question": "Rain drops achieve constant velocity due to:",
+          "question": "That body (10 N in air, upthrust 4 N in water) has a relative density of:",
           "options": [
-            "No gravity",
-            "Viscous drag balancing gravity",
-            "Buoyancy only",
-            "Electromagnetic force"
+            "0.4",
+            "1.67",
+            "2.5",
+            "4"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Weight in air ÷ loss of weight in water."
         },
         {
-          "question": "Angle of contact for water-glass is:",
+          "question": "A pressure of 1 torr is equal to the pressure of:",
           "options": [
-            ">90°",
-            "90°",
-            "≈ 0° (acute)",
-            "180°"
+            "1 mm of mercury",
+            "1 m of water",
+            "1 cm of mercury",
+            "1 atmosphere"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "760 torr = 1 atm."
         },
         {
-          "question": "Soap reduces surface tension of water, hence:",
+          "question": "Blood pressure is usually measured with the cuff on the upper arm because:",
           "options": [
-            "Heats water",
-            "Increases capillary rise",
-            "Increases tension",
-            "Cleans better by wetting fabric"
+            "blood flows fastest in the arm",
+            "the arm has no veins",
+            "the arm is the warmest part of the body",
+            "it is at about the same height as the heart"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Pressure depends on height in a fluid."
         }
       ]
     },
     {
       "week": 27,
-      "topic": "Thermal Properties of Matter – Temperature, Heat, Thermal Expansion",
+      "topic": "Mechanical Properties of Fluids – Streamline Flow and Bernoulli's Principle",
       "questions": [
         {
-          "question": "Temperature is measure of:",
+          "question": "In steady (streamline) flow, the velocity of the fluid at a given point:",
           "options": [
-            "Mass",
-            "Total energy",
-            "Pressure",
-            "Average KE of molecules"
+            "changes randomly with time",
+            "does not change with time",
+            "is always zero",
+            "keeps increasing"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Each particle follows the path of the one before it."
         },
         {
-          "question": "SI unit of temperature:",
+          "question": "Two streamlines can never:",
           "options": [
-            "Fahrenheit",
-            "Celsius",
-            "Kelvin",
-            "Rankine"
+            "be parallel",
+            "curve",
+            "cross each other",
+            "be close together"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Otherwise a particle would have two velocities at one point."
         },
         {
-          "question": "Absolute zero is:",
+          "question": "The equation of continuity for an incompressible fluid is:",
           "options": [
-            "0 K = -273.15°C",
-            "0°C",
-            "0°F",
-            "-100°C"
+            "A₁/v₁ = A₂/v₂",
+            "A₁v₁ = A₂v₂",
+            "A₁ + v₁ = A₂ + v₂",
+            "A₁v₂ = A₂v₁"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It expresses conservation of mass."
         },
         {
-          "question": "Conversion: °C to K:",
+          "question": "Water flows through a pipe that narrows from 4 cm² to 1 cm². Its speed in the narrow part is:",
           "options": [
-            "K = °C - 273.15",
-            "K = °C + 273.15",
-            "K = °C/273",
-            "K = °C × 273"
+            "four times as great",
+            "one quarter as great",
+            "the same",
+            "twice as great"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Av is constant."
         },
         {
-          "question": "°F to °C: C = :",
+          "question": "Partly covering the end of a garden hose makes the water:",
           "options": [
-            "F - 32",
-            "(F+32) × 5/9",
-            "F × 9/5 + 32",
-            "(F-32) × 5/9"
+            "come out more slowly",
+            "stop flowing",
+            "flow backwards",
+            "come out faster"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A smaller area means a larger speed."
         },
         {
-          "question": "Heat is a form of:",
+          "question": "Water flows at 3 m/s through a pipe of area 2 × 10⁻⁴ m². The volume flow rate is:",
           "options": [
-            "Energy",
-            "Force",
-            "Mass",
-            "Temperature"
+            "1.5 × 10⁴ m³/s",
+            "6 m³/s",
+            "6 × 10⁻⁴ m³/s",
+            "6.7 × 10⁻⁵ m³/s"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Q = Av."
         },
         {
-          "question": "1 calorie equals approximately:",
+          "question": "Flow that becomes irregular, with eddies, at high speeds is called:",
           "options": [
-            "10 J",
-            "1 J",
-            "4.186 J",
-            "0.1 J"
+            "turbulent flow",
+            "streamline flow",
+            "laminar flow",
+            "steady flow"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Smoke from a cigarette becomes turbulent as it rises."
         },
         {
-          "question": "Linear expansion coefficient α is defined as:",
+          "question": "Bernoulli's equation for a non-viscous, incompressible fluid in steady flow is:",
           "options": [
-            "ΔL × ΔT",
-            "(ΔL/L)/ΔT",
-            "L/T",
-            "1/L"
+            "P − ½ρv² − ρgh = constant",
+            "P + ½ρv² + ρgh = constant",
+            "P × ½ρv² × ρgh = constant",
+            "P + ρv + ρh = constant"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It applies along a streamline."
         },
         {
-          "question": "Area expansion coefficient β = :",
+          "question": "Bernoulli's principle is a statement of conservation of:",
           "options": [
-            "α²",
-            "α",
-            "3α",
-            "2α"
+            "mass",
+            "momentum",
+            "charge",
+            "energy"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Each term is energy per unit volume."
         },
         {
-          "question": "Volume expansion coefficient γ = :",
+          "question": "For a horizontal flow, Bernoulli's principle shows that where the speed is greater:",
           "options": [
-            "2α",
-            "α",
-            "3α",
-            "α/3"
+            "the pressure is higher",
+            "the pressure is unchanged",
+            "the pressure is lower",
+            "the density is greater"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "P + ½ρv² is constant."
         },
         {
-          "question": "Unit of α:",
+          "question": "Torricelli's law gives the speed of liquid leaving a hole at depth h below the surface as:",
           "options": [
-            "m/K",
-            "K⁻¹ or °C⁻¹",
-            "K",
-            "m"
+            "√(2gh)",
+            "2gh",
+            "√(gh)",
+            "gh/2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is the same as the speed of a body falling through h."
         },
         {
-          "question": "Anomalous expansion of water: max density at:",
+          "question": "Water leaves a hole 5 m below the surface of a tank (g = 10 m/s²) at:",
           "options": [
-            "4°C",
-            "0°C",
-            "100°C",
-            "-4°C"
+            "50 m/s",
+            "10 m/s",
+            "5 m/s",
+            "100 m/s"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "√(2 × 10 × 5)."
         },
         {
-          "question": "A bimetallic strip uses different:",
+          "question": "A Venturi meter measures:",
           "options": [
-            "Weights",
-            "Densities",
-            "Colours",
-            "Expansion coefficients"
+            "the density of a solid",
+            "the temperature of a gas",
+            "the surface tension of a liquid",
+            "the flow speed of a fluid in a pipe"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It compares pressures in wide and narrow sections."
         },
         {
-          "question": "Thermal expansion of solids is generally:",
+          "question": "An aircraft wing produces lift because air flows:",
           "options": [
-            "Same",
-            "More than gases",
-            "Less than liquids and gases",
-            "Zero"
+            "faster over the top, lowering the pressure there",
+            "slower over the top, raising the pressure there",
+            "only under the wing",
+            "at the same speed above and below"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The pressure difference pushes the wing up."
         },
         {
-          "question": "Steel bridge has expansion joints for:",
+          "question": "A spinning ball curving through the air is an example of the:",
           "options": [
-            "Decoration",
-            "Support",
-            "Weight",
-            "Thermal expansion/contraction"
+            "Doppler effect",
+            "Tyndall effect",
+            "Magnus effect",
+            "greenhouse effect"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The spin changes the air speed on each side."
         },
         {
-          "question": "Length of rod at T₁ is L₁, at T₂ is L₂ = L₁(1 + α(T₂-T₁)). This assumes:",
+          "question": "During a strong storm, roofs can be lifted off because:",
           "options": [
-            "Small ΔT",
-            "Only metals",
-            "T₁ > T₂",
-            "Large strain"
+            "the air trapped inside the house heats up",
+            "the roof becomes much heavier in heavy rain",
+            "fast wind lowers the pressure above the roof",
+            "the wind presses the roof down onto the walls"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Still air inside pushes up harder."
         },
         {
-          "question": "A metal rod of 1 m expands 1 mm when heated 100°C. α = :",
+          "question": "Two boats moving side by side close together tend to:",
           "options": [
-            "10⁻³ /°C",
-            "10⁻⁵ /°C",
-            "10⁻⁴ /°C",
-            "10⁻⁶ /°C"
+            "be drawn towards each other",
+            "be pushed apart from each other",
+            "slow down and stop moving",
+            "sink lower in the water"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The water between them flows faster, lowering the pressure."
         },
         {
-          "question": "Thermometer using gas is based on:",
+          "question": "A paint or perfume sprayer works because fast-moving air over a tube:",
           "options": [
-            "Variation of pressure or volume with T",
-            "Variation of length",
-            "Color",
-            "Density"
+            "raises the pressure and pushes the liquid down",
+            "heats the liquid until it boils",
+            "freezes the liquid into droplets",
+            "lowers the pressure and draws the liquid up"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is also how an atomiser works."
         },
         {
-          "question": "Celsius and Fahrenheit scales are equal at:",
+          "question": "Bernoulli's equation does not apply exactly to real fluids mainly because they:",
           "options": [
-            "40°",
-            "0°",
-            "100°",
-            "-40°"
+            "have mass",
+            "have viscosity",
+            "have weight",
+            "have volume"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Viscosity causes energy loss."
         },
         {
-          "question": "Which has higher α: brass or invar?",
+          "question": "In a horizontal pipe, the pressure is greatest where the pipe is:",
           "options": [
-            "Invar (higher)",
-            "Brass (higher)",
-            "Equal",
-            "Zero both"
+            "narrowest",
+            "longest",
+            "vertical",
+            "widest"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The fluid moves slowest there."
         },
         {
-          "question": "Mercury is used in thermometers because:",
+          "question": "Blood flowing through a narrowed artery speeds up, so the pressure in that section:",
           "options": [
-            "Solid",
-            "Cheap",
-            "Uniform expansion, doesn't wet glass",
-            "Red color"
+            "rises",
+            "drops",
+            "stays the same",
+            "becomes infinite"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This can cause the artery to collapse further."
         },
         {
-          "question": "Heat absorbed Q = :",
+          "question": "If the speed of a horizontal air stream doubles, the term ½ρv² becomes:",
           "options": [
-            "mΔT",
-            "mcΔT",
-            "cΔT",
-            "m/c"
+            "four times as large",
+            "twice as large",
+            "the same as before",
+            "half as large as before"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It depends on v²."
         },
         {
-          "question": "Heat is transferred from:",
+          "question": "The equation of continuity is a consequence of:",
           "options": [
-            "No direction",
-            "Cold to hot naturally",
-            "Both ways equally",
-            "Hot to cold"
+            "conservation of energy",
+            "Newton's third law",
+            "conservation of mass",
+            "Pascal's law"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Mass entering equals mass leaving per second."
         },
         {
-          "question": "Celsius and Kelvin differ by:",
+          "question": "In a tank, a hole is made 20 cm below the water surface (g = 10 m/s²). Water leaves at:",
           "options": [
-            "273.15",
-            "100",
-            "32",
-            "0"
+            "2 m/s",
+            "4 m/s",
+            "20 m/s",
+            "0.2 m/s"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "√(2 × 10 × 0.2)."
         },
         {
-          "question": "Thermocouple thermometer uses:",
+          "question": "The term ρgh in Bernoulli's equation represents:",
           "options": [
-            "Joule effect",
-            "Peltier effect",
-            "Seebeck effect",
-            "Ohm's law"
+            "kinetic energy per unit volume",
+            "pressure energy per unit mass",
+            "momentum per unit volume",
+            "potential energy per unit volume"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "½ρv² is kinetic energy per unit volume."
         }
       ]
     },
     {
       "week": 28,
-      "topic": "Thermal Properties of Matter – Specific Heat, Calorimetry, Change of State",
+      "topic": "Mechanical Properties of Fluids – Viscosity and Surface Tension",
       "questions": [
         {
-          "question": "Specific heat capacity is:",
+          "question": "Viscosity is the property of a fluid that:",
           "options": [
-            "Heat to raise 1 kg by 1 K",
-            "Heat to melt 1 kg",
-            "Heat per mole",
-            "Heat per volume"
+            "makes its surface behave like a skin",
+            "opposes relative motion between its layers",
+            "makes it expand when heated",
+            "makes it conduct electricity"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It acts like internal friction."
         },
         {
-          "question": "SI unit of specific heat:",
+          "question": "The SI unit of the coefficient of viscosity is the:",
           "options": [
-            "cal/g",
-            "J/K",
-            "J/(kg·K)",
-            "J"
+            "pascal (Pa)",
+            "newton per metre (N/m)",
+            "poise per metre",
+            "pascal second (Pa s)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The CGS unit is the poise."
         },
         {
-          "question": "Specific heat of water (approx):",
+          "question": "Honey flows more slowly than water because it has a:",
           "options": [
-            "1 J/(kg·K)",
-            "1000 J/(kg·K)",
-            "100 cal/g·°C",
-            "4186 J/(kg·K)"
+            "lower viscosity",
+            "lower density",
+            "higher viscosity",
+            "higher surface tension"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "More internal friction resists flow."
         },
         {
-          "question": "Molar specific heat is heat for:",
+          "question": "When a liquid is heated, its viscosity usually:",
           "options": [
-            "1 gram by 1 K",
-            "1 mole by 1 K",
-            "1 kg by 1°C",
-            "1 atom"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Warm honey pours more easily."
         },
         {
-          "question": "Latent heat of fusion is heat to:",
+          "question": "When a gas is heated, its viscosity:",
           "options": [
-            "Change phase of any material",
-            "Raise temperature",
-            "Change solid to liquid at constant T",
-            "Evaporate"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Faster molecules transfer more momentum between layers."
         },
         {
-          "question": "Latent heat of vaporization of water at 100°C:",
+          "question": "Stokes' law gives the viscous drag on a small sphere moving slowly through a fluid as:",
           "options": [
-            "~336 J/g",
-            "~2260 J/g",
-            "~1 J/g",
-            "~22.6 J/g"
+            "F = 6πηr²v",
+            "F = ηrv/6π",
+            "F = 6πηv²",
+            "F = 6πηrv"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "r is the radius and v the speed."
         },
         {
-          "question": "Latent heat of fusion of ice:",
+          "question": "A small sphere falling through a viscous fluid eventually reaches:",
           "options": [
-            "~1000 J/g",
-            "~2260 J/g",
-            "~100 J/g",
-            "~336 J/g"
+            "a constant terminal velocity",
+            "an ever-increasing speed",
+            "zero speed",
+            "the speed of sound"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Drag and upthrust then balance its weight."
         },
         {
-          "question": "Principle of calorimetry:",
+          "question": "The terminal velocity of a small sphere in a fluid depends on its radius r as:",
           "options": [
-            "Heat lost = heat gained",
-            "Heat is created",
-            "Temperature is constant",
-            "Mass is constant"
+            "v ∝ r",
+            "v ∝ 1/r",
+            "v ∝ r²",
+            "v ∝ r³"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "v_t = 2r²(ρ − σ)g ÷ 9η."
         },
         {
-          "question": "During change of state, temperature:",
+          "question": "If the radius of a falling droplet doubles, its terminal velocity:",
           "options": [
-            "Falls",
-            "Rises",
-            "Remains constant",
-            "Oscillates"
+            "becomes twice as large",
+            "becomes half as large",
+            "becomes four times as large",
+            "stays exactly the same"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "v_t ∝ r²."
         },
         {
-          "question": "Heat supplied during melting is used to:",
+          "question": "Raindrops do not hit us at dangerous speeds because:",
           "options": [
-            "Overcome intermolecular forces",
-            "Raise temperature",
-            "Compress",
-            "Ionize"
+            "they reach a terminal velocity",
+            "gravity stops acting on them",
+            "they are too light to fall fast",
+            "air pushes them upwards"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Viscous drag balances their weight."
         },
         {
-          "question": "Triple point of water:",
+          "question": "Surface tension can be defined as:",
           "options": [
-            "0°C, 1 atm",
-            "273.16 K, 611 Pa",
-            "100°C, 1 atm",
-            "0 K, 0 Pa"
+            "force per unit area acting on the surface",
+            "mass per unit volume of the liquid itself",
+            "energy per unit mass of the liquid surface",
+            "force per unit length on a line in the surface"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It can also be defined as surface energy per unit area."
         },
         {
-          "question": "Water has highest specific heat among common substances making it:",
+          "question": "The SI unit of surface tension is:",
           "options": [
-            "Poor heat carrier",
-            "Poor coolant",
-            "Good insulator",
-            "Good coolant"
+            "N/m²",
+            "N/m",
+            "N",
+            "Pa s"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Equivalently J/m²."
         },
         {
-          "question": "Dulong-Petit law: molar specific heat of solids ≈ :",
+          "question": "Small liquid drops are nearly spherical because:",
           "options": [
-            "3R",
-            "R",
-            "2R",
-            "3R/2"
+            "gravity pulls them evenly into a sphere shape",
+            "air pressure squeezes them equally from all sides",
+            "they spin quickly as they fall through the air",
+            "a sphere has the least surface area for a volume"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Surface tension minimises surface area."
         },
         {
-          "question": "When 1 g ice at 0°C mixes with 1 g water at 80°C, final state:",
+          "question": "Adding detergent to water:",
           "options": [
-            "Gas",
-            "Ice remains",
-            "All ice",
-            "All water near 0°C"
+            "raises its surface tension",
+            "lowers its surface tension",
+            "has no effect on it",
+            "makes it more viscous"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This helps water wet greasy surfaces."
         },
         {
-          "question": "Sublimation is:",
+          "question": "Some insects can walk on water because of:",
           "options": [
-            "Solid to liquid",
-            "Solid directly to gas",
-            "Liquid to gas",
-            "Gas to liquid"
+            "surface tension",
+            "viscosity",
+            "upthrust only",
+            "Bernoulli's principle"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Their weight is supported by the surface film."
         },
         {
-          "question": "Boiling point of water at 1 atm:",
+          "question": "The excess pressure inside a liquid drop of radius r is:",
           "options": [
-            "4°C",
-            "0°C",
-            "100°C",
-            "273 K"
+            "4S/r",
+            "S/r",
+            "2S/r",
+            "S/2r"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "S is the surface tension."
         },
         {
-          "question": "Freezing point of water at 1 atm:",
+          "question": "The excess pressure inside a soap bubble of radius r is:",
           "options": [
-            "100°C",
-            "4°C",
-            "−4°C",
-            "0°C (273.15 K)"
+            "4S/r",
+            "2S/r",
+            "S/r",
+            "8S/r"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A soap bubble has two surfaces."
         },
         {
-          "question": "Pressure cooker cooks faster because:",
+          "question": "A soap bubble of radius 1 cm has surface tension 0.03 N/m. The excess pressure inside is:",
           "options": [
-            "Greater heat capacity",
-            "Lower pressure",
-            "Higher pressure raises boiling point",
-            "Lower density"
+            "6 Pa",
+            "3 Pa",
+            "0.12 Pa",
+            "12 Pa"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "4 × 0.03 ÷ 0.01."
         },
         {
-          "question": "100 g water at 20°C needs heat to reach 100°C (c=4200 J/kg·K):",
+          "question": "The angle of contact between water and clean glass is:",
           "options": [
-            "420 J",
-            "336 kJ",
-            "3.36 kJ",
-            "33.6 kJ"
+            "about 140° (obtuse)",
+            "close to 0° (acute)",
+            "exactly 90°",
+            "exactly 180°"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Water wets glass."
         },
         {
-          "question": "Critical temperature is T above which gas:",
+          "question": "The angle of contact between mercury and glass is:",
           "options": [
-            "Boils",
-            "Cannot be liquefied by pressure alone",
-            "Freezes",
-            "Sublimates"
+            "acute, close to 0°",
+            "exactly 90°",
+            "obtuse, about 140°",
+            "exactly 0°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Mercury does not wet glass."
         },
         {
-          "question": "Regelation refers to:",
+          "question": "The height of capillary rise in a tube of radius r is:",
           "options": [
-            "Ice melting under pressure and refreezing",
-            "Ice sublimation",
-            "Water freezing",
-            "Water boiling"
+            "h = rρg ÷ (2S cos θ)",
+            "h = 2S cos θ ÷ (rρg)",
+            "h = 2S ÷ (rρ)",
+            "h = S r ρ g"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Narrower tubes give greater rise."
         },
         {
-          "question": "During evaporation, temperature of remaining liquid:",
+          "question": "In a narrower capillary tube, water rises:",
           "options": [
-            "Decreases",
-            "Increases",
-            "Unchanged",
-            "Doubles"
+            "higher",
+            "lower",
+            "to the same height",
+            "not at all"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "h ∝ 1/r."
         },
         {
-          "question": "Heat capacity depends on:",
+          "question": "Mercury in a glass capillary tube shows:",
           "options": [
-            "Temperature only",
-            "Density",
-            "Mass and specific heat",
-            "Volume"
+            "capillary rise",
+            "no change in level",
+            "boiling",
+            "capillary depression"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Its angle of contact is obtuse, so cos θ is negative."
         },
         {
-          "question": "Water equivalent of body is:",
+          "question": "When the temperature of a liquid rises, its surface tension generally:",
           "options": [
-            "Water content",
-            "Mass of water with same heat capacity",
-            "Density",
-            "Volume of water"
+            "increases",
+            "stays the same",
+            "decreases",
+            "doubles"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It becomes zero at the critical temperature."
         },
         {
-          "question": "Two substances of equal mass & same specific heat, heated with same Q:",
+          "question": "The surface tension of water at room temperature is about:",
           "options": [
-            "Impossible",
-            "Different ΔT",
-            "Depends on colour",
-            "Same ΔT"
+            "0.072 N/m",
+            "72 N/m",
+            "7.2 N/m",
+            "0.00072 N/m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is high compared with most liquids."
         }
       ]
     },
