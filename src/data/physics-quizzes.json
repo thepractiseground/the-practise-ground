@@ -10118,1125 +10118,1125 @@
     },
     {
       "week": 37,
-      "topic": "Oscillations – Damped, Forced & Resonance",
+      "topic": "Oscillations – Periodic Motion and Simple Harmonic Motion",
       "questions": [
         {
-          "id": "p11-w37-q1",
-          "question": "Damped oscillations occur when:",
+          "question": "Motion that repeats itself at regular intervals of time is called:",
           "options": [
-            "No friction present",
-            "Energy is conserved",
-            "Energy is continuously dissipated",
-            "Amplitude constant"
+            "random motion",
+            "periodic motion",
+            "linear motion",
+            "projectile motion"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The Earth's orbit and a ticking clock hand are examples."
         },
         {
-          "id": "p11-w37-q2",
-          "question": "In damped SHM, amplitude decreases with time:",
+          "question": "Motion to and fro about a mean position is called:",
           "options": [
-            "Constantly",
-            "Linearly",
-            "Quadratically",
-            "Exponentially"
+            "oscillatory motion",
+            "rotational motion",
+            "translational motion",
+            "circular motion"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A swinging pendulum oscillates."
         },
         {
-          "id": "p11-w37-q3",
-          "question": "The equation of damped SHM is:",
+          "question": "Which statement is correct?",
           "options": [
-            "m d²x/dt² + b dx/dt + kx = 0",
-            "m d²x/dt² + kx = 0",
-            "m d²x/dt² = 0",
-            "kx = 0"
+            "All periodic motion is oscillatory",
+            "No oscillatory motion is periodic",
+            "All oscillatory motion is periodic",
+            "Periodic motion is always SHM"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A planet's orbit is periodic but not oscillatory."
         },
         {
-          "id": "p11-w37-q4",
-          "question": "The damping constant b has SI units of:",
+          "question": "A body makes 2 complete oscillations every second. Its period is:",
           "options": [
-            "N/m",
-            "kg·m/s",
-            "kg/s",
-            "m/s"
+            "0.5 s",
+            "2 s",
+            "1 s",
+            "4 s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "T = 1/f."
         },
         {
-          "id": "p11-w37-q5",
-          "question": "In underdamped motion, the system:",
+          "question": "The SI unit of frequency is the:",
           "options": [
-            "Returns to equilibrium without oscillating",
-            "Oscillates with decreasing amplitude",
-            "Does not move",
-            "Oscillates forever"
+            "second",
+            "radian",
+            "metre",
+            "hertz"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1 Hz = 1 oscillation per second."
         },
         {
-          "id": "p11-w37-q6",
-          "question": "In critically damped motion:",
+          "question": "The displacement in simple harmonic motion can be written as:",
           "options": [
-            "Does not move",
-            "Oscillates forever",
-            "Oscillates with increasing amplitude",
-            "System returns to equilibrium in shortest time without oscillation"
+            "x = A ωt + φ",
+            "x = A cos(ωt + φ)",
+            "x = A tan(ωt + φ)",
+            "x = A e^(ωt)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "A is the amplitude and φ the phase constant."
         },
         {
-          "id": "p11-w37-q7",
-          "question": "In overdamped motion:",
+          "question": "The amplitude of an oscillation is the:",
           "options": [
-            "Oscillates freely",
-            "System returns to equilibrium slowly without oscillation",
-            "Resonates",
-            "Oscillates with decreasing amplitude"
+            "total distance covered in one cycle",
+            "time taken for one cycle",
+            "maximum displacement from the mean position",
+            "number of cycles per second"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It is always positive."
         },
         {
-          "id": "p11-w37-q8",
-          "question": "A vehicle shock absorber is typically designed to be:",
+          "question": "Angular frequency ω is related to the period T by:",
           "options": [
-            "Critically damped",
-            "Overdamped",
-            "Underdamped",
-            "Undamped"
+            "ω = T/2π",
+            "ω = 2π/T",
+            "ω = 2πT",
+            "ω = 1/T"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its unit is rad/s."
         },
         {
-          "id": "p11-w37-q9",
-          "question": "Amplitude of damped oscillator decreases as:",
+          "question": "A body oscillates with a frequency of 5 Hz. Its angular frequency is:",
           "options": [
-            "A₀ e^(+bt)",
-            "A₀/t",
-            "A₀ e^(-bt/2m)",
-            "A₀ t²"
+            "10π rad/s",
+            "5π rad/s",
+            "5 rad/s",
+            "π/5 rad/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "ω = 2πf."
         },
         {
-          "id": "p11-w37-q10",
-          "question": "Forced oscillations occur when:",
+          "question": "The quantity (ωt + φ) in the SHM equation is called the:",
           "options": [
-            "External periodic force is applied",
-            "No external force",
-            "Damping is absent",
-            "System is isolated"
+            "amplitude",
+            "period",
+            "frequency",
+            "phase"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It fixes the state of motion at time t."
         },
         {
-          "id": "p11-w37-q11",
-          "question": "In steady-state forced oscillation, frequency = :",
+          "question": "SHM can be thought of as the projection of:",
           "options": [
-            "Natural frequency",
-            "Driving frequency",
-            "Sum of both",
-            "Zero"
+            "projectile motion onto the ground",
+            "free fall onto a horizontal line",
+            "uniform circular motion onto a diameter",
+            "random motion onto a fixed axis"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The reference circle has radius A."
         },
         {
-          "id": "p11-w37-q12",
-          "question": "Resonance occurs when:",
+          "question": "In SHM, the acceleration is related to displacement by:",
           "options": [
-            "Driving frequency = 0",
-            "Driving frequency = 2× natural",
-            "Driving frequency ≈ natural frequency",
-            "Amplitude = 0"
+            "a = −ω²x",
+            "a = ω²x",
+            "a = −ωx",
+            "a = ω/x"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Acceleration is always towards the mean position."
         },
         {
-          "id": "p11-w37-q13",
-          "question": "At resonance, amplitude becomes:",
+          "question": "In SHM, the speed is greatest at the:",
           "options": [
-            "Infinite always",
-            "Minimum",
-            "Zero",
-            "Maximum"
+            "extreme positions",
+            "mean position",
+            "halfway point to an extreme",
+            "turning points"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "There the restoring force is zero."
         },
         {
-          "id": "p11-w37-q14",
-          "question": "Soldiers are asked to break step on bridges to avoid:",
+          "question": "In SHM, the size of the acceleration is greatest at the:",
           "options": [
-            "Friction",
-            "Damping",
-            "Resonance",
-            "Weight imbalance"
+            "mean position",
+            "halfway point to an extreme",
+            "same place as the maximum speed",
+            "extreme positions"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "|a| = ω²A there."
         },
         {
-          "id": "p11-w37-q15",
-          "question": "The sharpness of resonance depends on:",
+          "question": "The speed of a particle in SHM at displacement x is:",
           "options": [
-            "Damping",
-            "Amplitude",
-            "Frequency alone",
-            "Phase"
+            "v = ω√(A² + x²)",
+            "v = ω(A − x)",
+            "v = ω√(A² − x²)",
+            "v = ωAx"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is zero at x = ±A."
         },
         {
-          "id": "p11-w37-q16",
-          "question": "Less damping means:",
+          "question": "A particle in SHM has A = 0.1 m and ω = 10 rad/s. Its maximum speed is:",
           "options": [
-            "Flatter peak",
-            "Sharper resonance peak",
-            "No resonance",
-            "Overdamping"
+            "1 m/s",
+            "10 m/s",
+            "0.1 m/s",
+            "100 m/s"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "v_max = ωA."
         },
         {
-          "id": "p11-w37-q17",
-          "question": "The quality factor Q of oscillator is:",
+          "question": "That particle (A = 0.1 m, ω = 10 rad/s) has a maximum acceleration of:",
           "options": [
-            "γω₀",
-            "2γ/ω₀",
-            "γ/ω₀",
-            "ω₀/2γ"
+            "1 m/s²",
+            "10 m/s²",
+            "100 m/s²",
+            "0.1 m/s²"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "a_max = ω²A."
         },
         {
-          "id": "p11-w37-q18",
-          "question": "Higher Q means:",
+          "question": "In SHM, the velocity leads the displacement in phase by:",
           "options": [
-            "Faster decay",
-            "More damping",
-            "Less damping, longer oscillation",
-            "No oscillation"
+            "π",
+            "zero",
+            "2π",
+            "π/2"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Velocity is maximum when displacement is zero."
         },
         {
-          "id": "p11-w37-q19",
-          "question": "Pushing a child on swing at the right time illustrates:",
+          "question": "In SHM, the acceleration and displacement differ in phase by:",
           "options": [
-            "Friction",
-            "Resonance",
-            "Damping",
-            "Gravitation"
+            "π",
+            "π/2",
+            "zero",
+            "π/4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They always point in opposite directions."
         },
         {
-          "id": "p11-w37-q20",
-          "question": "Free oscillations have frequency equal to:",
+          "question": "The motion x = A sin ωt + B cos ωt is:",
           "options": [
-            "Natural frequency",
-            "Driving frequency",
-            "Zero",
-            "Infinite"
+            "not periodic in any way at all",
+            "SHM with amplitude A + B",
+            "SHM with amplitude √(A² + B²)",
+            "SHM with amplitude A − B"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Two SHMs of the same ω combine into one SHM."
         },
         {
-          "id": "p11-w37-q21",
-          "question": "In a tuning fork held in air, the oscillations are:",
+          "question": "The motion x = A sin²ωt is:",
           "options": [
-            "Simple",
-            "Undamped",
-            "Forced resonant",
-            "Damped"
+            "not periodic in any way at all",
+            "periodic, and SHM about x = 0",
+            "periodic, and SHM about x = A/2",
+            "uniform motion along a line"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "sin²ωt = (1 − cos 2ωt)/2."
         },
         {
-          "id": "p11-w37-q22",
-          "question": "The acoustic resonance of a vibrating string fixed at both ends requires:",
+          "question": "A ball bouncing on the floor without energy loss is:",
           "options": [
-            "L = nλ/2",
-            "L = nλ",
-            "L = λ/4",
-            "L = 2nλ"
+            "periodic but not SHM",
+            "SHM about the floor",
+            "neither periodic nor oscillatory",
+            "uniform circular motion"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Its acceleration is constant (g), not proportional to −x."
         },
         {
-          "id": "p11-w37-q23",
-          "question": "In resonance tube experiment, air column is adjusted to find:",
+          "question": "A particle in SHM has period 2 s. Starting from the mean position, it reaches an extreme after:",
           "options": [
-            "Pressure",
-            "Density",
-            "Velocity of sound",
-            "Frequency of tuning fork"
+            "1 s",
+            "2 s",
+            "0.25 s",
+            "0.5 s"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This takes a quarter of a period."
         },
         {
-          "id": "p11-w37-q24",
-          "question": "The Tacoma Narrows bridge collapse is an example of:",
+          "question": "In SHM, the displacement–time graph is shaped like a:",
           "options": [
-            "Metal fatigue only",
-            "Frictional failure",
-            "Overheating",
-            "Resonance with wind"
+            "straight line through the origin",
+            "sine or cosine curve",
+            "parabola opening upwards",
+            "rectangular hyperbola"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is a sinusoid."
         },
         {
-          "id": "p11-w37-q25",
-          "question": "Musical instruments produce sound by:",
+          "question": "A particle in SHM has amplitude 4 cm. In one complete period it travels a distance of:",
           "options": [
-            "Random oscillations",
-            "Resonance of vibrating elements",
-            "Friction",
-            "Heat emission"
+            "4 cm",
+            "8 cm",
+            "0 cm",
+            "16 cm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "4A; its displacement over a period is zero."
         }
       ]
     },
     {
       "week": 38,
-      "topic": "Waves – Types (Transverse, Longitudinal), Speed of Waves",
+      "topic": "Oscillations – Force Law and Energy in Simple Harmonic Motion",
       "questions": [
         {
-          "id": "p11-w38-q1",
-          "question": "A wave is a disturbance that:",
+          "question": "The force law for simple harmonic motion is:",
           "options": [
-            "Transfers matter only",
-            "Transfers both energy and matter",
-            "Transfers energy without transferring matter",
-            "Neither"
+            "F = kx²",
+            "F = −kx",
+            "F = −k/x",
+            "F = kx + c"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The force is proportional to displacement and directed towards the mean position."
         },
         {
-          "id": "p11-w38-q2",
-          "question": "In a transverse wave, particle motion is:",
+          "question": "For a particle of mass m in SHM, the force constant k is related to ω by:",
           "options": [
-            "Parallel to wave propagation",
-            "Perpendicular to wave propagation",
-            "Circular",
-            "Random"
+            "k = mω²",
+            "k = mω",
+            "k = ω²/m",
+            "k = m/ω²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Since F = ma = −mω²x."
         },
         {
-          "id": "p11-w38-q3",
-          "question": "In a longitudinal wave, particle motion is:",
+          "question": "The period of a mass m on a spring of constant k is:",
           "options": [
-            "Circular",
-            "Perpendicular to propagation",
-            "Parallel to wave propagation",
-            "Random"
+            "T = 2π√(k/m)",
+            "T = 2πmk",
+            "T = √(mk)/2π",
+            "T = 2π√(m/k)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It does not depend on the amplitude."
         },
         {
-          "id": "p11-w38-q4",
-          "question": "Sound waves in air are:",
+          "question": "A 1 kg mass on a spring with k = 100 N/m oscillates with angular frequency:",
           "options": [
-            "Matter waves",
-            "Transverse",
-            "Electromagnetic",
-            "Longitudinal"
+            "100 rad/s",
+            "0.1 rad/s",
+            "10 rad/s",
+            "1 rad/s"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "ω = √(k/m)."
         },
         {
-          "id": "p11-w38-q5",
-          "question": "Light waves are:",
+          "question": "If the mass on a spring is made four times as large, the period becomes:",
           "options": [
-            "Transverse electromagnetic",
-            "Longitudinal",
-            "Mechanical",
-            "Matter waves"
+            "twice as large",
+            "four times as large",
+            "half as large",
+            "unchanged"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "T ∝ √m."
         },
         {
-          "id": "p11-w38-q6",
-          "question": "Waves on a stretched string are:",
+          "question": "If a stiffer spring (larger k) is used with the same mass, the period:",
           "options": [
-            "Electromagnetic",
-            "Longitudinal",
-            "Transverse",
-            "None"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "T ∝ 1/√k."
         },
         {
-          "id": "p11-w38-q7",
-          "question": "Transverse waves require a medium with:",
+          "question": "The period of a mass–spring system on the Moon, compared with on Earth, is:",
           "options": [
-            "No mass",
-            "Bulk modulus only",
-            "No elasticity",
-            "Shear elasticity"
+            "longer",
+            "shorter",
+            "zero",
+            "the same"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "T = 2π√(m/k) does not involve g."
         },
         {
-          "id": "p11-w38-q8",
-          "question": "Transverse waves cannot travel through:",
+          "question": "Two springs of constants k₁ and k₂ connected in parallel have an effective spring constant:",
           "options": [
-            "Liquids/gases (bulk)",
-            "Solids",
-            "Strings",
-            "Membranes"
+            "k₁k₂/(k₁ + k₂)",
+            "k₁ − k₂",
+            "k₁ + k₂",
+            "√(k₁k₂)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Both springs stretch by the same amount."
         },
         {
-          "id": "p11-w38-q9",
-          "question": "The SI unit of wavelength is:",
+          "question": "Two springs of constants k₁ and k₂ connected in series have an effective spring constant:",
           "options": [
-            "Hz",
-            "m",
-            "m/s",
-            "s"
+            "k₁k₂/(k₁ + k₂)",
+            "k₁ + k₂",
+            "(k₁ + k₂)/k₁k₂",
+            "2(k₁ + k₂)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "1/k = 1/k₁ + 1/k₂."
         },
         {
-          "id": "p11-w38-q10",
-          "question": "The relation between v, f, λ is:",
+          "question": "A spring is cut into two equal halves. The spring constant of each half is:",
           "options": [
-            "v = fλ",
-            "v = f/λ",
-            "v = f + λ",
-            "v = f²λ"
+            "half the original",
+            "twice the original",
+            "the same as the original",
+            "four times the original"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Each half stretches half as much under the same force."
         },
         {
-          "id": "p11-w38-q11",
-          "question": "The speed of transverse wave on a string is v = :",
+          "question": "The potential energy of a particle in SHM at displacement x is:",
           "options": [
-            "T × μ",
-            "√(μ/T)",
-            "√(T/μ)",
-            "T + μ"
+            "½kA²",
+            "kx",
+            "½k(A² − x²)",
+            "½kx²"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is zero at the mean position."
         },
         {
-          "id": "p11-w38-q12",
-          "question": "μ in the string wave formula is:",
+          "question": "The kinetic energy of a particle in SHM at displacement x is:",
           "options": [
-            "Tension",
-            "Mass per unit length (linear mass density)",
-            "Young's modulus",
-            "Frequency"
+            "½k(A² − x²)",
+            "½kx²",
+            "½kA²",
+            "k(A − x)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is greatest at the mean position."
         },
         {
-          "id": "p11-w38-q13",
-          "question": "Speed of sound in air at 0°C is approximately:",
+          "question": "The total energy of a particle in SHM is:",
           "options": [
-            "100 m/s",
-            "1500 m/s",
-            "3×10⁸ m/s",
-            "331 m/s"
+            "½kx²",
+            "kA",
+            "½kA²",
+            "½mA"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It stays constant throughout the motion."
         },
         {
-          "id": "p11-w38-q14",
-          "question": "Speed of sound in a solid is generally:",
+          "question": "At the mean position in SHM, the energy is:",
           "options": [
-            "Zero",
-            "Lowest",
-            "Equal to liquid",
-            "Highest"
+            "all potential",
+            "half kinetic, half potential",
+            "all kinetic",
+            "zero"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The displacement is zero, so PE = 0."
         },
         {
-          "id": "p11-w38-q15",
-          "question": "Speed of sound v in gas = √(γP/ρ) is:",
+          "question": "At the extreme positions in SHM, the energy is:",
           "options": [
-            "Laplace's formula",
-            "Newton's formula",
-            "Doppler's formula",
-            "Bernoulli's"
+            "all potential",
+            "all kinetic",
+            "half kinetic, half potential",
+            "zero"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The particle is momentarily at rest."
         },
         {
-          "id": "p11-w38-q16",
-          "question": "Newton's formula for speed of sound is v = :",
+          "question": "At displacement x = A/2 in SHM, the potential energy is what fraction of the total?",
           "options": [
-            "√(γρ/P)",
-            "√(γP/ρ)",
-            "√(P/ρ)",
-            "γP/ρ"
+            "1/2",
+            "3/4",
+            "1/8",
+            "1/4"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(A/2)² = A²/4."
         },
         {
-          "id": "p11-w38-q17",
-          "question": "The ratio γ = Cp/Cv for a diatomic gas is:",
+          "question": "Kinetic and potential energies are equal in SHM at a displacement of:",
           "options": [
-            "5/3",
-            "7/5",
-            "1",
-            "2"
+            "A/2",
+            "A/√2",
+            "A",
+            "A/4"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "½kx² = ½kA²/2."
         },
         {
-          "id": "p11-w38-q18",
-          "question": "Speed of sound in air does not depend on:",
+          "question": "If the amplitude of SHM is doubled, the total energy becomes:",
           "options": [
-            "Temperature",
-            "Pressure (at constant T)",
-            "Humidity",
-            "Nature of gas"
+            "twice as large",
+            "half as large as before",
+            "unchanged from before",
+            "four times as large"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "E ∝ A²."
         },
         {
-          "id": "p11-w38-q19",
-          "question": "Speed of sound in air increases with:",
+          "question": "A spring with k = 200 N/m oscillates with amplitude 0.1 m. Its total energy is:",
           "options": [
-            "Increase in temperature",
-            "Decrease in temperature",
-            "Increase in pressure",
-            "Decrease in density"
+            "10 J",
+            "1 J",
+            "20 J",
+            "2 J"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "½ × 200 × 0.01."
         },
         {
-          "id": "p11-w38-q20",
-          "question": "At 0°C speed is 331 m/s. At 20°C it is approximately:",
+          "question": "If a particle in SHM has frequency f, its kinetic energy oscillates with frequency:",
           "options": [
-            "200 m/s",
-            "300 m/s",
-            "400 m/s",
-            "343 m/s"
+            "2f",
+            "f",
+            "f/2",
+            "4f"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "KE goes from maximum to zero twice each cycle."
         },
         {
-          "id": "p11-w38-q21",
-          "question": "Wave number k is defined as:",
+          "question": "A 0.5 kg mass on a spring has a period of π/5 s. The spring constant is:",
           "options": [
-            "1/λ",
-            "2πλ",
-            "2π/λ",
-            "λ/2π"
+            "5 N/m",
+            "500 N/m",
+            "50 N/m",
+            "10 N/m"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "ω = 10 rad/s; k = mω²."
         },
         {
-          "id": "p11-w38-q22",
-          "question": "Equation of a plane progressive wave: y = A sin(kx - ωt). Here ω/k equals:",
+          "question": "A mass hanging from a vertical spring stretches it by 10 cm at rest (g = 10 m/s²). Its angular frequency of oscillation is:",
           "options": [
-            "Amplitude",
-            "Wave speed v",
-            "Wavelength",
-            "Frequency"
+            "10 rad/s",
+            "1 rad/s",
+            "100 rad/s",
+            "√10 rad/s"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "k/m = g/Δl, so ω = √(g/Δl)."
         },
         {
-          "id": "p11-w38-q23",
-          "question": "The wave travels in +x direction if the equation is:",
+          "question": "A particle in SHM: the graph of its potential energy against displacement is a:",
           "options": [
-            "y = A cos(kx)",
-            "y = A sin(kx + ωt)",
-            "y = A sin(kx - ωt)",
-            "y = A"
+            "straight line through the origin",
+            "parabola with its maximum at x = 0",
+            "horizontal straight line",
+            "parabola with its minimum at x = 0"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "U = ½kx²."
         },
         {
-          "id": "p11-w38-q24",
-          "question": "The phase velocity of a wave is:",
+          "question": "The restoring force in SHM is always directed:",
           "options": [
-            "v = k + ω",
-            "v = k/ω",
-            "v = kω",
-            "v = ω/k"
+            "away from the mean position",
+            "towards the mean position",
+            "in the direction of motion",
+            "perpendicular to the motion"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is shown by the minus sign in F = −kx."
         },
         {
-          "id": "p11-w38-q25",
-          "question": "The intensity of a wave is:",
+          "question": "In a car's suspension, springs and shock absorbers make the car:",
           "options": [
-            "Energy per unit area per unit time",
-            "Total energy",
-            "Amplitude squared only",
-            "Frequency only"
+            "oscillate faster with no damping",
+            "stay fixed and never move up",
+            "oscillate gently and settle quickly",
+            "bounce higher on every bump"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Shock absorbers remove energy from the oscillation."
         }
       ]
     },
     {
       "week": 39,
-      "topic": "Waves – Superposition Principle, Standing Waves",
+      "topic": "Oscillations – The Simple Pendulum",
       "questions": [
         {
-          "id": "p11-w39-q1",
-          "question": "The principle of superposition states that resultant displacement is:",
+          "question": "A simple pendulum consists of:",
           "options": [
-            "Sum of individual displacements",
-            "Product of displacements",
-            "Average of displacements",
-            "Maximum of displacements"
+            "a heavy bob on a stretchy spring",
+            "a rigid rod rotating at constant speed",
+            "a small heavy bob on a light inextensible string",
+            "a ball rolling in a curved bowl"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The string's mass is negligible."
         },
         {
-          "id": "p11-w39-q2",
-          "question": "Constructive interference occurs when waves are:",
+          "question": "The restoring force on a pendulum bob displaced by angle θ is:",
           "options": [
-            "Out of phase by π/2",
-            "Out of phase by π",
-            "In phase",
-            "Unrelated"
+            "mg sin θ",
+            "mg cos θ",
+            "mg tan θ",
+            "mg"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It acts along the arc towards the mean position."
         },
         {
-          "id": "p11-w39-q3",
-          "question": "Destructive interference occurs when phase difference is:",
+          "question": "A simple pendulum performs SHM only when:",
           "options": [
-            "0",
-            "π (or odd × π)",
-            "2π",
-            "π/4"
+            "its angle of swing is large",
+            "its angle of swing is small",
+            "its string is very long",
+            "its bob is very light"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Then sin θ ≈ θ."
         },
         {
-          "id": "p11-w39-q4",
-          "question": "In constructive interference, resultant amplitude is:",
+          "question": "The period of a simple pendulum is:",
           "options": [
-            "Zero",
-            "A₁ - A₂",
-            "A₁ × A₂",
-            "A₁ + A₂"
+            "T = 2π√(g/L)",
+            "T = 2πLg",
+            "T = √(Lg)/2π",
+            "T = 2π√(L/g)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "L is the length to the centre of the bob."
         },
         {
-          "id": "p11-w39-q5",
-          "question": "In destructive interference (equal amplitudes), resultant amplitude is:",
+          "question": "For small swings, the period of a simple pendulum does not depend on the:",
           "options": [
-            "Zero",
-            "2A",
-            "A",
-            "A²"
+            "mass of the bob or the amplitude",
+            "length of the string",
+            "acceleration due to gravity",
+            "location on Earth or the Moon"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Galileo noticed this in the late 1500s."
         },
         {
-          "id": "p11-w39-q6",
-          "question": "A standing wave is formed by:",
+          "question": "If the length of a pendulum is made four times as long, its period becomes:",
           "options": [
-            "Superposition of two identical waves moving in opposite directions",
-            "One wave only",
-            "Two different-frequency waves",
-            "Wave reflection at infinity"
+            "four times as long",
+            "half as long",
+            "twice as long",
+            "unchanged"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "T ∝ √L."
         },
         {
-          "id": "p11-w39-q7",
-          "question": "In a standing wave, a node is:",
+          "question": "A seconds pendulum has a period of:",
           "options": [
-            "Point of max velocity",
-            "Point of max displacement",
-            "Point of zero displacement",
-            "Any point"
+            "1 s",
+            "0.5 s",
+            "2 s",
+            "60 s"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Each swing from one side to the other takes 1 s."
         },
         {
-          "id": "p11-w39-q8",
-          "question": "In a standing wave, an antinode is:",
+          "question": "On Earth, the length of a seconds pendulum is about:",
           "options": [
-            "A moving point",
-            "Point of zero displacement",
-            "Any point",
-            "Point of maximum amplitude"
+            "1 m",
+            "10 cm",
+            "2 m",
+            "10 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "L = gT²/4π² ≈ 0.99 m."
         },
         {
-          "id": "p11-w39-q9",
-          "question": "Distance between consecutive nodes in a standing wave is:",
+          "question": "A pendulum is taken to the Moon, where g is about one sixth of Earth's. Its period becomes about:",
           "options": [
-            "λ",
-            "λ/2",
-            "λ/4",
-            "2λ"
+            "6 times as long",
+            "one sixth as long",
+            "unchanged",
+            "2.45 times as long"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "T ∝ 1/√g, and √6 ≈ 2.45."
         },
         {
-          "id": "p11-w39-q10",
-          "question": "Distance between a node and adjacent antinode is:",
+          "question": "A pendulum clock taken up a high mountain will:",
           "options": [
-            "λ/2",
-            "λ/4",
-            "λ",
-            "λ/8"
+            "run fast",
+            "run slow",
+            "keep perfect time",
+            "stop completely"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "g is slightly smaller, so the period increases."
         },
         {
-          "id": "p11-w39-q11",
-          "question": "Standing waves do NOT transfer:",
+          "question": "A pendulum 1 m long has a period of 2 s. The value of g found from this is about:",
           "options": [
-            "Wavelength",
-            "Amplitude",
-            "Energy",
-            "Frequency"
+            "9.0 m/s²",
+            "4.9 m/s²",
+            "19.7 m/s²",
+            "9.87 m/s²"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "g = 4π²L/T² = π²."
         },
         {
-          "id": "p11-w39-q12",
-          "question": "In a string fixed at both ends, ends are:",
+          "question": "A pendulum hangs in a lift accelerating upwards at a. Its period is:",
           "options": [
-            "Nodes",
-            "Antinodes",
-            "Either",
-            "Neither"
+            "2π√(L/(g − a))",
+            "2π√(L/(g + a))",
+            "2π√(L/g)",
+            "2π√(La)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The effective gravity increases."
         },
         {
-          "id": "p11-w39-q13",
-          "question": "Fundamental frequency of string fixed at both ends is:",
+          "question": "In a lift falling freely, a pendulum:",
           "options": [
-            "2v/L",
-            "v/L",
-            "v/4L",
-            "v/2L"
+            "does not oscillate",
+            "oscillates faster than usual",
+            "oscillates at its usual rate",
+            "oscillates more slowly than usual"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The effective g is zero."
         },
         {
-          "id": "p11-w39-q14",
-          "question": "Harmonics on a string fixed at both ends are:",
+          "question": "A pendulum in a lift accelerating downwards at a (a < g) has a period that is:",
           "options": [
-            "Only odd multiples",
-            "All integral multiples of fundamental",
-            "Only even multiples",
-            "None"
+            "shorter than normal",
+            "equal to normal",
+            "longer than normal",
+            "zero"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The effective gravity is g − a."
         },
         {
-          "id": "p11-w39-q15",
-          "question": "The nth harmonic frequency is:",
+          "question": "At the lowest point of its swing, a pendulum bob has:",
           "options": [
-            "2nv/L",
-            "v/2L",
-            "v/nL",
-            "nv/2L"
+            "maximum speed",
+            "maximum potential energy",
+            "zero kinetic energy",
+            "maximum acceleration along the arc"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "All of its energy is kinetic there."
         },
         {
-          "id": "p11-w39-q16",
-          "question": "If tension in string is quadrupled, fundamental frequency:",
+          "question": "When measuring the period of a pendulum, it is best to time:",
           "options": [
-            "Quadruples",
-            "Halves",
-            "Doubles",
-            "Unchanged"
+            "just one oscillation carefully",
+            "half an oscillation and double it",
+            "a single swing from one side",
+            "20 or more oscillations and divide"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This reduces the effect of reaction time."
         },
         {
-          "id": "p11-w39-q17",
-          "question": "If linear mass density is quadrupled, frequency:",
+          "question": "A graph of T² against L for a simple pendulum is a straight line with gradient:",
           "options": [
-            "Halves",
-            "Doubles",
-            "Quadruples",
-            "Unchanged"
+            "g/4π²",
+            "4π²/g",
+            "2π/g",
+            "4π²g"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "T² = (4π²/g)L."
         },
         {
-          "id": "p11-w39-q18",
-          "question": "Thicker strings on guitar produce:",
+          "question": "A pendulum swinging in air gradually stops because of:",
           "options": [
-            "Lower pitch (lower frequency)",
-            "Higher pitch",
-            "Same pitch",
-            "No sound"
+            "the bob gaining mass",
+            "the string getting shorter",
+            "air resistance and friction",
+            "gravity switching off"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Its energy is transferred to the surroundings."
         },
         {
-          "id": "p11-w39-q19",
-          "question": "Tightening a string raises its:",
+          "question": "The equation of motion for a body in SHM is:",
           "options": [
-            "Amplitude",
-            "Wavelength",
-            "Frequency (pitch)",
-            "None"
+            "d²x/dt² = ω²x",
+            "d²x/dt² = −ω²x",
+            "dx/dt = −ω²x",
+            "d²x/dt² = −ωx²"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Any system obeying this moves with SHM."
         },
         {
-          "id": "p11-w39-q20",
-          "question": "The equation of a standing wave is y = 2A sin(kx)cos(ωt). Position of nodes satisfies:",
+          "question": "For a simple pendulum, the angular frequency ω is:",
           "options": [
-            "cos(ωt) = 0",
-            "sin(kx) = 0",
-            "sin(kx) = 1",
-            "cos(ωt) = 1"
+            "√(g/L)",
+            "√(L/g)",
+            "g/L",
+            "2πL/g"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "ω = 2π/T."
         },
         {
-          "id": "p11-w39-q21",
-          "question": "Energy in standing wave:",
+          "question": "Two pendulums have lengths 1 m and 4 m. The ratio of their periods is:",
           "options": [
-            "Radiates",
-            "Travels with wave",
-            "Is zero",
-            "Oscillates between KE and PE, not transmitted"
+            "1 : 4",
+            "2 : 1",
+            "1 : 16",
+            "1 : 2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "T ∝ √L."
         },
         {
-          "id": "p11-w39-q22",
-          "question": "Reflection of wave at a fixed end undergoes:",
+          "question": "Pendulum clocks were once used as standards of time because:",
           "options": [
-            "Phase reversal (π shift)",
-            "No phase change",
-            "Phase change of π/2",
-            "Phase change of 2π"
+            "they never need any adjustment",
+            "their period changes with each swing",
+            "their period is nearly constant",
+            "they work without any gravity"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Small swings have an almost fixed period."
         },
         {
-          "id": "p11-w39-q23",
-          "question": "Reflection at a free end undergoes:",
+          "question": "A child on a swing who stands up raises their centre of mass. The swing's period:",
           "options": [
-            "Phase change of π/2",
-            "Phase reversal",
-            "No phase change",
-            "Phase change of 2π"
+            "decreases slightly",
+            "increases slightly",
+            "stays exactly the same",
+            "becomes zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The effective length becomes shorter."
         },
         {
-          "id": "p11-w39-q24",
-          "question": "Violin, guitar, sitar string vibrations are:",
+          "question": "A pendulum bob is made of a hollow sphere filled with water that slowly leaks out. Its period first:",
           "options": [
-            "Electromagnetic",
-            "Travelling longitudinal",
-            "Damped free",
-            "Standing transverse waves"
+            "decreases, then returns to its first value",
+            "increases, then returns to its first value",
+            "stays exactly the same throughout",
+            "decreases steadily to zero"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The centre of mass first falls, then rises back."
         },
         {
-          "id": "p11-w39-q25",
-          "question": "If two waves differ in frequency, their superposition leads to:",
+          "question": "A pendulum's swing amplitude is doubled (still small). Its maximum speed:",
           "options": [
-            "Standing waves",
-            "Beats",
-            "Nothing",
-            "Polarization"
+            "halves",
+            "stays the same",
+            "becomes four times as large",
+            "doubles"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "v_max = ωA and ω is unchanged."
         }
       ]
     },
     {
       "week": 40,
-      "topic": "Waves – Beats, Doppler Effect",
+      "topic": "Waves – Types of Waves and the Travelling Wave Equation",
       "questions": [
         {
-          "id": "p11-w40-q1",
-          "question": "Beats are produced by superposition of two waves of:",
+          "question": "A wave transfers:",
           "options": [
-            "Slightly different frequencies",
-            "Same frequency",
-            "Same amplitude only",
-            "Different directions"
+            "energy without transferring matter",
+            "matter without transferring energy",
+            "both matter and energy together",
+            "neither matter nor energy"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Particles of the medium only oscillate about their positions."
         },
         {
-          "id": "p11-w40-q2",
-          "question": "The beat frequency equals:",
+          "question": "Mechanical waves, such as sound, need:",
           "options": [
-            "Average of f₁ and f₂",
-            "f₁ + f₂",
-            "f₁ × f₂",
-            "|f₁ - f₂|"
+            "a vacuum",
+            "an electric field",
+            "a magnetic field",
+            "a material medium"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Sound cannot travel through empty space."
         },
         {
-          "id": "p11-w40-q3",
-          "question": "If two tuning forks of 256 Hz and 260 Hz sound together, beats heard = :",
+          "question": "Light can travel through a vacuum because it is:",
           "options": [
-            "2 per second",
-            "4 per second",
-            "8 per second",
-            "1 per second"
+            "a mechanical wave",
+            "an electromagnetic wave",
+            "a longitudinal wave",
+            "a sound wave"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It does not need a medium."
         },
         {
-          "id": "p11-w40-q4",
-          "question": "Beats are audible when beat frequency is:",
+          "question": "In a transverse wave, the particles of the medium oscillate:",
           "options": [
-            "Zero",
-            "Above 20 kHz",
-            "Equal to individual frequencies",
-            "Less than about 10 Hz"
+            "parallel to the direction of travel",
+            "in circles around the source",
+            "only in the direction of travel",
+            "perpendicular to the direction of travel"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Waves on a string are transverse."
         },
         {
-          "id": "p11-w40-q5",
-          "question": "Beats are used to:",
+          "question": "In a longitudinal wave, the particles of the medium oscillate:",
           "options": [
-            "Determine density",
-            "Measure velocity of light",
-            "Tune musical instruments",
-            "None"
+            "perpendicular to the direction of travel",
+            "parallel to the direction of travel",
+            "only up and down",
+            "only in circles"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Sound in air is longitudinal."
         },
         {
-          "id": "p11-w40-q6",
-          "question": "When beat frequency becomes zero, the two sources are:",
+          "question": "Regions of high pressure in a longitudinal wave are called:",
           "options": [
-            "Out of tune",
-            "Tuned to same frequency",
-            "Silent",
-            "Non-interfering"
+            "compressions",
+            "rarefactions",
+            "crests",
+            "troughs"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Rarefactions are regions of low pressure."
         },
         {
-          "id": "p11-w40-q7",
-          "question": "Doppler effect is the change in:",
+          "question": "Transverse waves cannot travel through gases because gases:",
           "options": [
-            "Observed frequency due to relative motion",
-            "Amplitude of wave",
-            "Direction of wave",
-            "Speed of light"
+            "are too dense",
+            "have no particles",
+            "cannot resist shearing",
+            "always resist shearing"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Gases have no shear modulus."
         },
         {
-          "id": "p11-w40-q8",
-          "question": "Doppler effect occurs with:",
+          "question": "The wavelength of a wave is the:",
           "options": [
-            "Light only",
-            "Sound only",
-            "Sound and light waves",
-            "Neither"
+            "distance between two neighbouring crests",
+            "height of a crest above the middle",
+            "time for one full oscillation",
+            "number of waves each second"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is the distance after which the pattern repeats."
         },
         {
-          "id": "p11-w40-q9",
-          "question": "When source moves towards stationary observer, observed frequency:",
+          "question": "The equation of a wave travelling in the +x direction is:",
           "options": [
-            "Becomes zero",
-            "Decreases",
-            "Remains same",
-            "Increases"
+            "y = a sin(kx + ωt)",
+            "y = a sin(kx)",
+            "y = a sin(ωt)",
+            "y = a sin(kx − ωt)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "With +ωt, the wave travels in the −x direction."
         },
         {
-          "id": "p11-w40-q10",
-          "question": "When source moves away from stationary observer, observed frequency:",
+          "question": "In y = a sin(kx − ωt), the quantity k is the:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Remains same",
-            "Doubles"
+            "amplitude",
+            "angular wave number",
+            "angular frequency",
+            "wave speed"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "k = 2π/λ."
         },
         {
-          "id": "p11-w40-q11",
-          "question": "The Doppler formula for source moving towards stationary observer is:",
+          "question": "The angular wave number k is related to wavelength λ by:",
           "options": [
-            "f' = f × vs/v",
-            "f' = f × (v - vs)/v",
-            "f' = f × v/(v + vs)",
-            "f' = f × v/(v - vs)"
+            "k = λ/2π",
+            "k = 2πλ",
+            "k = 2π/λ",
+            "k = 1/λ²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Its unit is rad/m."
         },
         {
-          "id": "p11-w40-q12",
-          "question": "The Doppler formula for observer moving towards stationary source is:",
+          "question": "The speed of a travelling wave is related to ω and k by:",
           "options": [
-            "f' = f × (v + vo)/v",
-            "f' = f × v/(v + vo)",
-            "f' = f × (v - vo)/v",
-            "f' = f × vo/v"
+            "v = ωk",
+            "v = ω/k",
+            "v = k/ω",
+            "v = ω + k"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Also v = fλ."
         },
         {
-          "id": "p11-w40-q13",
-          "question": "If observer and source both move towards each other:",
+          "question": "A wave is given by y = 0.02 sin(2x − 10t) in SI units. Its speed is:",
           "options": [
-            "f' = f",
-            "f' = f × (v - vo)/(v + vs)",
-            "f' = f × (v + vo)/(v - vs)",
-            "f' = 0"
+            "5 m/s",
+            "20 m/s",
+            "0.2 m/s",
+            "10 m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "v = ω/k = 10/2."
         },
         {
-          "id": "p11-w40-q14",
-          "question": "The Doppler effect is not observed when:",
+          "question": "For y = 0.02 sin(2x − 10t), the amplitude is:",
           "options": [
-            "Observer moves towards source",
-            "Source moves towards observer",
-            "Motion is perpendicular to line of sight",
-            "They move along the same line"
+            "2 m",
+            "10 m",
+            "0.2 m",
+            "0.02 m"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is the coefficient in front of the sine."
         },
         {
-          "id": "p11-w40-q15",
-          "question": "Red-shift in astronomy indicates:",
+          "question": "For y = 0.02 sin(2x − 10t), the wavelength is:",
           "options": [
-            "Galaxy is approaching",
-            "Galaxy is moving away from us",
-            "Galaxy is stationary",
-            "Source is heating up"
+            "2 m",
+            "2π m",
+            "π m",
+            "0.5 m"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "λ = 2π/k."
         },
         {
-          "id": "p11-w40-q16",
-          "question": "Blue-shift indicates:",
+          "question": "For y = 0.02 sin(2x − 10t), the frequency is about:",
           "options": [
-            "Absorption",
-            "Source receding",
-            "Source stationary",
-            "Source approaching observer"
+            "1.6 Hz",
+            "10 Hz",
+            "5 Hz",
+            "0.63 Hz"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "f = ω/2π = 10/2π."
         },
         {
-          "id": "p11-w40-q17",
-          "question": "SONAR uses Doppler to:",
+          "question": "The wave speed equation is:",
           "options": [
-            "Measure speed of underwater objects",
-            "Generate sound",
-            "Convert sound to light",
-            "Navigate by GPS"
+            "v = f/λ",
+            "v = fλ",
+            "v = λ/f",
+            "v = f + λ"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Speed = frequency × wavelength."
         },
         {
-          "id": "p11-w40-q18",
-          "question": "RADAR detecting vehicle speed uses:",
+          "question": "A wave has frequency 50 Hz and wavelength 4 m. Its speed is:",
           "options": [
-            "Compass",
-            "Reflection only",
-            "Light intensity",
-            "Doppler shift of radio waves"
+            "12.5 m/s",
+            "54 m/s",
+            "0.08 m/s",
+            "200 m/s"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "50 × 4."
         },
         {
-          "id": "p11-w40-q19",
-          "question": "A source of 500 Hz moves at 34 m/s towards observer (v_sound = 340 m/s). Observed f ≈ :",
+          "question": "The phase difference between two points a distance Δx apart on a wave is:",
           "options": [
-            "500 Hz",
-            "555.6 Hz",
-            "450 Hz",
-            "340 Hz"
+            "(λ/2π)Δx",
+            "2πλΔx",
+            "(2π/λ)Δx",
+            "Δx/λ²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It equals kΔx."
         },
         {
-          "id": "p11-w40-q20",
-          "question": "If both source and observer move in same direction with same speed, observed f:",
+          "question": "Two points half a wavelength apart on a wave are:",
           "options": [
-            "Equals f",
-            "Greater than f",
-            "Less than f",
-            "Zero"
+            "exactly out of phase",
+            "exactly in phase",
+            "π/2 out of phase",
+            "never moving"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Their phase difference is π."
         },
         {
-          "id": "p11-w40-q21",
-          "question": "Doppler shift is more noticeable when:",
+          "question": "A ripple on a pond carries a floating leaf:",
           "options": [
-            "Waves are weak",
-            "Sources are dim",
-            "Relative speed is significant fraction of wave speed",
-            "Distances are large"
+            "along with the wave to the shore",
+            "up and down, but not along with the wave",
+            "steadily away from the shore",
+            "straight down to the bottom"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The water itself does not travel with the wave."
         },
         {
-          "id": "p11-w40-q22",
-          "question": "A police siren appears higher pitched when the car:",
+          "question": "Water waves on the surface of the sea are:",
           "options": [
-            "Recedes from you",
-            "Approaches you",
-            "Is stationary",
-            "Has siren off"
+            "purely longitudinal, like sound",
+            "purely transverse, like light",
+            "electromagnetic waves on water",
+            "a mix of transverse and longitudinal"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Water particles move in roughly circular paths."
         },
         {
-          "id": "p11-w40-q23",
-          "question": "The observed change in frequency in Doppler effect depends on:",
+          "question": "Seismic S-waves cannot pass through the Earth's liquid outer core because they are:",
           "options": [
-            "Medium density alone",
-            "Amplitude",
-            "Colour",
-            "Relative velocity component along line of sight"
+            "transverse",
+            "longitudinal",
+            "electromagnetic",
+            "too fast"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Liquids cannot support shear."
         },
         {
-          "id": "p11-w40-q24",
-          "question": "The expansion of universe is evidenced by Hubble's observation of:",
+          "question": "The period of a wave is:",
           "options": [
-            "Constant frequency",
-            "Blue-shift",
-            "Cosmological red-shift",
-            "Absorption lines only"
+            "the distance between two crests",
+            "the maximum displacement of a particle",
+            "the time for one complete oscillation",
+            "the speed of the wave in the medium"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "T = 1/f."
         },
         {
-          "id": "p11-w40-q25",
-          "question": "For Doppler effect in light, the classical formula is modified due to:",
+          "question": "A sound wave in air has frequency 340 Hz and speed 340 m/s. Its wavelength is:",
           "options": [
-            "Special relativity",
-            "Gravity",
-            "Thermodynamics",
-            "Quantum effects only"
+            "340 m",
+            "0.5 m",
+            "1 m",
+            "115,600 m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "λ = v/f."
         }
       ]
     },
