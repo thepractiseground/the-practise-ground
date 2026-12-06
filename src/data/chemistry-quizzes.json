@@ -5622,1125 +5622,1125 @@
     },
     {
       "week": 21,
-      "topic": "Equilibrium – pH, Buffer Solutions, Solubility Product, Common Ion Effect",
+      "topic": "Thermodynamics – Hess's Law and Enthalpies of Formation, Combustion and Bonds",
       "questions": [
         {
-          "id": "c11-w21-q1",
-          "question": "pH = ",
+          "question": "The standard enthalpy of formation is the enthalpy change when one mole of a compound is formed from:",
           "options": [
-            "10^[H⁺]",
-            "log[H⁺]",
-            "−log[H⁺]",
-            "1/[H⁺]"
+            "its ions in aqueous solution",
+            "any other compound",
+            "its atoms in the gaseous state",
+            "its elements in their standard states"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The symbol is ΔfH⦵."
         },
         {
-          "id": "c11-w21-q2",
-          "question": "pH of pure water at 25°C:",
+          "question": "The standard enthalpy of formation of O₂(g) is:",
           "options": [
-            "7",
-            "0",
-            "14",
-            "1"
+            "−393.5 kJ/mol",
+            "+249 kJ/mol",
+            "zero",
+            "−285.8 kJ/mol"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Elements in their standard states have ΔfH⦵ = 0."
         },
         {
-          "id": "c11-w21-q3",
-          "question": "pH of 0.01 M HCl:",
+          "question": "The standard enthalpy of formation of diamond is not zero because:",
           "options": [
-            "7",
-            "12",
-            "2",
-            "4"
+            "graphite is carbon's standard state",
+            "diamond is not made of carbon atoms",
+            "diamond cannot be burned in oxygen",
+            "diamond is a compound, not an element"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "ΔfH⦵ of diamond is about +1.9 kJ/mol."
         },
         {
-          "id": "c11-w21-q4",
-          "question": "pH of 0.1 M NaOH:",
+          "question": "The enthalpy of a reaction can be found from enthalpies of formation using:",
           "options": [
-            "1",
-            "13",
-            "7",
-            "14"
+            "ΣΔfH(reactants) − ΣΔfH(products)",
+            "ΣΔfH(products) − ΣΔfH(reactants)",
+            "ΣΔfH(products) + ΣΔfH(reactants)",
+            "ΣΔfH(products) × ΣΔfH(reactants)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Remember to multiply by the coefficients."
         },
         {
-          "id": "c11-w21-q5",
-          "question": "pOH = ",
+          "question": "Using ΔfH⦵ values CH₄ −74.8, CO₂ −393.5 and H₂O(l) −285.8 kJ/mol, ΔcH⦵ of methane is about:",
           "options": [
-            "pH − 14",
-            "log[OH⁻]",
-            "14 − pH is true",
-            "−log[OH⁻]"
+            "−605 kJ/mol",
+            "−754 kJ/mol",
+            "+890 kJ/mol",
+            "−890 kJ/mol"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(−393.5 + 2 × −285.8) − (−74.8)."
         },
         {
-          "id": "c11-w21-q6",
-          "question": "pH + pOH = ",
+          "question": "Hess's law states that the total enthalpy change of a reaction:",
           "options": [
-            "7",
-            "14 (at 25°C)",
-            "0",
-            "10"
+            "is the same whatever route is taken",
+            "depends on the number of steps",
+            "is always zero for any cycle",
+            "depends on the speed of reaction"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It follows because enthalpy is a state function."
         },
         {
-          "id": "c11-w21-q7",
-          "question": "pH below 7 is:",
+          "question": "C(graphite) + O₂ → CO₂ has ΔH = −393.5 kJ and CO + ½O₂ → CO₂ has ΔH = −283.0 kJ. For C + ½O₂ → CO, ΔH is:",
           "options": [
-            "Acidic",
-            "Basic",
-            "Neutral",
-            "Buffer"
+            "−676.5 kJ",
+            "+110.5 kJ",
+            "−110.5 kJ",
+            "−283.0 kJ"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "−393.5 − (−283.0)."
         },
         {
-          "id": "c11-w21-q8",
-          "question": "pH above 7 is:",
+          "question": "Hess's law is especially useful for finding enthalpy changes that:",
           "options": [
-            "Buffer",
-            "Acidic",
-            "Neutral",
-            "Basic"
+            "are always large and positive",
+            "involve gases and nothing else",
+            "cannot be measured directly",
+            "happen almost instantly"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Forming CO from carbon is one example."
         },
         {
-          "id": "c11-w21-q9",
-          "question": "Buffer solution resists change in:",
+          "question": "The standard enthalpy of combustion is the enthalpy change when one mole of a substance:",
           "options": [
-            "Volume",
-            "Temperature",
-            "pH on adding small acid/base",
-            "Color"
+            "burns completely in oxygen",
+            "forms from its elements",
+            "melts at its melting point",
+            "dissolves in water"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is always negative."
         },
         {
-          "id": "c11-w21-q10",
-          "question": "Acidic buffer: weak acid + ",
+          "question": "The enthalpy of formation of CO₂ is equal to the enthalpy of combustion of:",
           "options": [
-            "Water",
-            "Strong acid",
-            "Strong base",
-            "Its salt with strong base"
+            "carbon monoxide",
+            "methane",
+            "diamond",
+            "graphite"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Both describe C(graphite) + O₂ → CO₂."
         },
         {
-          "id": "c11-w21-q11",
-          "question": "Basic buffer: weak base + ",
+          "question": "The enthalpy of atomisation is the enthalpy change for:",
           "options": [
-            "Its salt with strong acid",
-            "Strong acid",
-            "Water",
-            "Strong base"
+            "forming one mole of a compound from its ions",
+            "breaking one mole of a substance into gaseous atoms",
+            "burning one mole of a substance in air",
+            "dissolving one mole of a substance"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "For H₂ it is about 436 kJ/mol."
         },
         {
-          "id": "c11-w21-q12",
-          "question": "Henderson-Hasselbalch equation:",
+          "question": "When bonds are broken, energy is:",
           "options": [
-            "pH = pKa + [A⁻]",
-            "pH = pKa + log([A⁻]/[HA])",
-            "pH = pKa × [A⁻]",
-            "pH = log(Ka)"
+            "released",
+            "neither absorbed nor released",
+            "destroyed",
+            "absorbed"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Bond breaking is endothermic."
         },
         {
-          "id": "c11-w21-q13",
-          "question": "Buffer works best when:",
+          "question": "Using bond enthalpies, ΔrH is estimated as:",
           "options": [
-            "pH = 14",
-            "pH = 0",
-            "pH = pKa (equal [A⁻] and [HA])",
-            "[A⁻] ≫ [HA]"
+            "Σ(bonds formed) − Σ(bonds broken)",
+            "Σ(bonds broken) − Σ(bonds formed)",
+            "Σ(bonds broken) + Σ(bonds formed)",
+            "Σ(bonds formed) ÷ Σ(bonds broken)"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This applies to reactions in the gas phase."
         },
         {
-          "id": "c11-w21-q14",
-          "question": "Solubility product Ksp for AgCl:",
+          "question": "For H₂ + Cl₂ → 2HCl, with bond enthalpies H–H 436, Cl–Cl 242 and H–Cl 431 kJ/mol, ΔrH is about:",
           "options": [
-            "[Ag⁺][Cl⁻]",
-            "[Ag⁺]+[Cl⁻]",
-            "[Ag⁺]/[Cl⁻]",
-            "[Cl⁻]²"
+            "−184 kJ",
+            "+184 kJ",
+            "−247 kJ",
+            "+247 kJ"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(436 + 242) − (2 × 431)."
         },
         {
-          "id": "c11-w21-q15",
-          "question": "Ksp for CaF₂:",
+          "question": "The enthalpy of atomisation of methane is about 1,665 kJ/mol. The mean C–H bond enthalpy is about:",
           "options": [
-            "[Ca²⁺][F⁻]",
-            "[Ca²⁺][F⁻]²",
-            "[Ca²⁺]²[F⁻]",
-            "[F⁻]²"
+            "1,665 kJ/mol",
+            "833 kJ/mol",
+            "416 kJ/mol",
+            "555 kJ/mol"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "1,665 ÷ 4."
         },
         {
-          "id": "c11-w21-q16",
-          "question": "Solubility s of AgCl: Ksp =",
+          "question": "Bond enthalpy values in data tables are often mean values because:",
           "options": [
-            "s³",
-            "s",
-            "2s",
-            "s²"
+            "the same bond varies slightly between compounds",
+            "every bond has exactly the same energy",
+            "they cannot be measured at all",
+            "they apply only to solids"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "So calculations with them are estimates."
         },
         {
-          "id": "c11-w21-q17",
-          "question": "Solubility s of CaF₂: Ksp =",
+          "question": "Lattice enthalpies cannot be measured directly, so they are found using a:",
           "options": [
-            "s²",
-            "s³",
-            "4s³",
-            "2s³"
+            "bomb calorimeter only",
+            "mass spectrometer",
+            "pH meter",
+            "Born–Haber cycle"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is an application of Hess's law."
         },
         {
-          "id": "c11-w21-q18",
-          "question": "Common ion effect: adding Cl⁻ to AgCl solution:",
+          "question": "The enthalpy of solution of an ionic solid equals:",
           "options": [
-            "Dissolves more",
-            "Increases",
-            "No effect",
-            "Decreases Ag⁺ solubility"
+            "lattice enthalpy − ionisation enthalpy",
+            "lattice enthalpy + enthalpy of hydration",
+            "enthalpy of fusion + vaporisation",
+            "enthalpy of combustion of the solid"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Breaking the lattice absorbs energy; hydrating ions releases it."
         },
         {
-          "id": "c11-w21-q19",
-          "question": "If ionic product IP > Ksp:",
+          "question": "The enthalpy of neutralisation of a strong acid by a strong base is about:",
           "options": [
-            "Precipitation occurs",
-            "Dissolution",
-            "Equilibrium",
-            "No change"
+            "+57 kJ/mol",
+            "−890 kJ/mol",
+            "−57 kJ/mol",
+            "−5.7 kJ/mol"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is the same for all such pairs: H⁺ + OH⁻ → H₂O."
         },
         {
-          "id": "c11-w21-q20",
-          "question": "If IP < Ksp:",
+          "question": "Hess's law works because enthalpy is:",
           "options": [
-            "Equilibrium",
-            "Precipitation",
-            "Unsaturated, more dissolves",
-            "Crystals form"
+            "a path function",
+            "a state function",
+            "always zero",
+            "an intensive property"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Only the start and end states matter."
         },
         {
-          "id": "c11-w21-q21",
-          "question": "If IP = Ksp:",
+          "question": "If ΔH for A → B is +50 kJ and for B → C is −80 kJ, then ΔH for A → C is:",
           "options": [
-            "Unsaturated",
-            "Saturated (equilibrium)",
-            "Supersaturated",
-            "Precipitation"
+            "−30 kJ",
+            "+130 kJ",
+            "−130 kJ",
+            "+30 kJ"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Add the steps: 50 + (−80)."
         },
         {
-          "id": "c11-w21-q22",
-          "question": "Hydrolysis of salt of strong acid + weak base (e.g. NH₄Cl):",
+          "question": "A negative enthalpy of formation means the compound is:",
           "options": [
-            "Solution is acidic",
-            "Basic",
-            "Neutral",
-            "Strongly basic"
+            "less stable than its elements",
+            "always a gas",
+            "always explosive",
+            "more stable than its elements"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Energy is released when it forms."
         },
         {
-          "id": "c11-w21-q23",
-          "question": "Hydrolysis of salt of weak acid + strong base (e.g. CH₃COONa):",
+          "question": "The standard enthalpy of formation of H₂O(l) is about −285.8 kJ/mol, so forming 2 mol releases about:",
           "options": [
-            "Neutral",
-            "Acidic",
-            "Basic",
-            "Strongly acidic"
+            "285.8 kJ",
+            "142.9 kJ",
+            "571.6 kJ",
+            "1,143 kJ"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2 × 285.8."
         },
         {
-          "id": "c11-w21-q24",
-          "question": "Salt of strong acid + strong base (NaCl):",
+          "question": "The enthalpy change for breaking one mole of Cl–Cl bonds in the gas phase is about:",
           "options": [
-            "Buffer",
-            "Acidic",
-            "Basic",
-            "Neutral"
+            "+242 kJ",
+            "−242 kJ",
+            "+484 kJ",
+            "0 kJ"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Bond breaking absorbs energy."
         },
         {
-          "id": "c11-w21-q25",
-          "question": "pH of 10⁻⁸ M HCl is:",
+          "question": "Enthalpies of combustion of fuels are useful because they show:",
           "options": [
-            "1",
-            "Slightly less than 7",
-            "8",
-            "0"
+            "how fast each fuel burns",
+            "how much heat each fuel releases",
+            "the colour of each flame",
+            "the boiling point of each fuel"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "They help compare fuels."
         }
       ]
     },
     {
       "week": 22,
-      "topic": "Redox Reactions – Oxidation Number, Types of Redox Reactions",
+      "topic": "Thermodynamics – Spontaneity, Entropy and Gibbs Energy",
       "questions": [
         {
-          "id": "c11-w22-q1",
-          "question": "Oxidation is:",
+          "question": "A spontaneous process is one that:",
           "options": [
-            "Loss of electrons / increase in O.N.",
-            "Gain of electrons",
-            "No change",
-            "Proton gain"
+            "always happens very quickly indeed",
+            "always releases heat to the surroundings",
+            "happens without continuous outside help",
+            "never reaches a state of equilibrium"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Spontaneous does not mean fast."
         },
         {
-          "id": "c11-w22-q2",
-          "question": "Reduction is:",
+          "question": "Ice melting at room temperature shows that a spontaneous process:",
           "options": [
-            "No change",
-            "Loss of electrons",
-            "Gain of electrons / decrease in O.N.",
-            "Proton loss"
+            "can be endothermic",
+            "must be exothermic",
+            "must decrease entropy",
+            "must involve gases"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Melting absorbs heat but still happens."
         },
         {
-          "id": "c11-w22-q3",
-          "question": "Redox reaction = ",
+          "question": "Entropy is a measure of the:",
           "options": [
-            "No electron transfer",
-            "Only oxidation",
-            "Only reduction",
-            "Simultaneous oxidation and reduction"
+            "total heat content of a system",
+            "speed of a reaction",
+            "pressure of a gas",
+            "disorder or randomness of a system"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Its symbol is S."
         },
         {
-          "id": "c11-w22-q4",
-          "question": "Oxidizing agent:",
+          "question": "For the same substance, entropy increases in the order:",
           "options": [
-            "Accepts electrons / is reduced",
-            "Loses electrons",
-            "Unchanged",
-            "No role"
+            "gas < liquid < solid",
+            "solid < liquid < gas",
+            "liquid < solid < gas",
+            "solid < gas < liquid"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Particles are more free to move in gases."
         },
         {
-          "id": "c11-w22-q5",
-          "question": "Reducing agent:",
+          "question": "For a reversible process at temperature T, the entropy change is:",
           "options": [
-            "Accepts electrons",
-            "Loses electrons / is oxidized",
-            "Unchanged",
-            "Donates H⁺"
+            "ΔS = q_rev × T",
+            "ΔS = T / q_rev",
+            "ΔS = ΔH × T",
+            "ΔS = q_rev / T"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its unit is J K⁻¹."
         },
         {
-          "id": "c11-w22-q6",
-          "question": "Oxidation number of H in H₂O:",
+          "question": "Ice melts at 273 K with ΔfusH = 6.0 kJ/mol. The entropy of fusion is about:",
           "options": [
-            "−1",
-            "+1",
-            "0",
-            "+2"
+            "2.2 J K⁻¹ mol⁻¹",
+            "22 J K⁻¹ mol⁻¹",
+            "6.0 J K⁻¹ mol⁻¹",
+            "1,638 J K⁻¹ mol⁻¹"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "6,000 ÷ 273."
         },
         {
-          "id": "c11-w22-q7",
-          "question": "Oxidation number of H in NaH:",
+          "question": "The second law of thermodynamics states that in a spontaneous process the total entropy of the universe:",
           "options": [
-            "+2",
-            "+1",
-            "0",
-            "−1"
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "ΔS_total > 0."
         },
         {
-          "id": "c11-w22-q8",
-          "question": "Oxidation number of O in H₂O₂:",
+          "question": "The third law of thermodynamics states that the entropy of a perfect crystal at 0 K is:",
           "options": [
-            "−1",
-            "−2",
-            "+1",
-            "0"
+            "infinite",
+            "negative",
+            "zero",
+            "equal to its enthalpy"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This allows absolute entropies to be found."
         },
         {
-          "id": "c11-w22-q9",
-          "question": "Oxidation number of O in OF₂:",
+          "question": "The decomposition CaCO₃(s) → CaO(s) + CO₂(g) has a ΔS that is:",
           "options": [
-            "0",
-            "−2",
-            "+2",
-            "−1"
+            "positive",
+            "negative",
+            "zero",
+            "impossible to predict"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A gas is produced from a solid."
         },
         {
-          "id": "c11-w22-q10",
-          "question": "Oxidation number of Mn in KMnO₄:",
+          "question": "The reaction N₂(g) + 3H₂(g) → 2NH₃(g) has a ΔS that is:",
           "options": [
-            "+6",
-            "+4",
-            "+7",
-            "+2"
+            "positive",
+            "zero",
+            "infinite",
+            "negative"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Four moles of gas become two."
         },
         {
-          "id": "c11-w22-q11",
-          "question": "Oxidation number of Cr in K₂Cr₂O₇:",
+          "question": "Gibbs energy change is defined as:",
           "options": [
-            "+4",
-            "+3",
-            "+7",
-            "+6"
+            "ΔG = ΔH + TΔS",
+            "ΔG = ΔH − TΔS",
+            "ΔG = TΔS − ΔH",
+            "ΔG = ΔH × TΔS"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It combines enthalpy and entropy."
         },
         {
-          "id": "c11-w22-q12",
-          "question": "Oxidation number of N in HNO₃:",
+          "question": "A process at constant temperature and pressure is spontaneous when:",
           "options": [
-            "+3",
-            "+5",
-            "+4",
-            "−3"
+            "ΔG is positive",
+            "ΔG is zero",
+            "ΔG is negative",
+            "ΔH is positive"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "ΔG = 0 at equilibrium."
         },
         {
-          "id": "c11-w22-q13",
-          "question": "Oxidation number of S in H₂SO₄:",
+          "question": "A reaction with ΔH negative and ΔS positive is:",
           "options": [
-            "+6",
-            "+4",
-            "−2",
-            "+2"
+            "non-spontaneous at all temperatures",
+            "spontaneous at all temperatures",
+            "spontaneous only at high temperatures",
+            "spontaneous only at low temperatures"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Both terms make ΔG negative."
         },
         {
-          "id": "c11-w22-q14",
-          "question": "Oxidation number of C in CO₂:",
+          "question": "A reaction with ΔH positive and ΔS negative is:",
           "options": [
-            "+4",
-            "−4",
-            "+2",
-            "0"
+            "non-spontaneous at all temperatures",
+            "spontaneous at all temperatures",
+            "spontaneous only at high temperatures",
+            "spontaneous only at low temperatures"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Both terms make ΔG positive."
         },
         {
-          "id": "c11-w22-q15",
-          "question": "Oxidation number of C in CH₄:",
+          "question": "A reaction with ΔH negative and ΔS negative is spontaneous:",
           "options": [
-            "+4",
-            "−4",
-            "0",
-            "+2"
+            "only at high temperatures",
+            "at all temperatures",
+            "at no temperature",
+            "only at low temperatures"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The TΔS term wins at high T."
         },
         {
-          "id": "c11-w22-q16",
-          "question": "Element in free state has O.N.:",
+          "question": "A reaction with ΔH positive and ΔS positive is spontaneous:",
           "options": [
-            "−1",
-            "+1",
-            "0",
-            "Variable"
+            "only at low temperatures",
+            "at all temperatures",
+            "only at high temperatures",
+            "at no temperature"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "TΔS must exceed ΔH."
         },
         {
-          "id": "c11-w22-q17",
-          "question": "Combination reaction e.g. 2H₂ + O₂ → 2H₂O is:",
+          "question": "A reaction has ΔH = +30 kJ/mol and ΔS = +100 J K⁻¹ mol⁻¹. It becomes spontaneous above:",
           "options": [
-            "Decomposition",
-            "Non-redox",
-            "Displacement",
-            "Redox"
+            "300 K",
+            "30 K",
+            "3,000 K",
+            "0.3 K"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "T = ΔH/ΔS = 30,000 ÷ 100."
         },
         {
-          "id": "c11-w22-q18",
-          "question": "Decomposition reaction e.g. 2KClO₃ → 2KCl + 3O₂:",
+          "question": "At equilibrium, ΔG is:",
           "options": [
-            "Non-redox",
-            "Redox",
-            "Combination",
-            "Disproportionation"
+            "negative",
+            "zero",
+            "positive",
+            "infinite"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "There is no driving force either way."
         },
         {
-          "id": "c11-w22-q19",
-          "question": "Displacement: Zn + CuSO₄ → ZnSO₄ + Cu is:",
+          "question": "ΔG⦵ and the equilibrium constant K are related by:",
           "options": [
-            "Combustion",
-            "Non-redox",
-            "Redox (Zn is reducing agent)",
-            "Hydrolysis"
+            "ΔG⦵ = RT ln K",
+            "ΔG⦵ = −RT / K",
+            "ΔG⦵ = K / RT",
+            "ΔG⦵ = −RT ln K"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This links thermodynamics and equilibrium."
         },
         {
-          "id": "c11-w22-q20",
-          "question": "Disproportionation: same element is:",
+          "question": "If ΔG⦵ for a reaction is negative, its equilibrium constant K is:",
           "options": [
-            "Both oxidized and reduced",
-            "Only oxidized",
-            "Only reduced",
-            "Unchanged"
+            "less than 1",
+            "exactly 1",
+            "greater than 1",
+            "zero"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Products are favoured."
         },
         {
-          "id": "c11-w22-q21",
-          "question": "Example of disproportionation:",
+          "question": "Dissolving sodium chloride in water causes the entropy of the system to:",
           "options": [
-            "CaCO₃ → CaO + CO₂",
-            "H₂ + O₂ → H₂O",
-            "Na + Cl₂ → NaCl",
-            "2H₂O₂ → 2H₂O + O₂"
+            "increase",
+            "decrease",
+            "stay the same",
+            "become zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The ions become more dispersed."
         },
         {
-          "id": "c11-w22-q22",
-          "question": "Comproportionation example:",
+          "question": "The SI unit of entropy is:",
           "options": [
-            "Ag + Ag³⁺ → Ag²⁺ (hypothetical), or 5Fe²⁺ + 6H⁺ + MnO₄⁻ → Mn²⁺ + 5Fe³⁺",
-            "Decomposition",
-            "Combustion",
-            "Neutralization"
+            "J",
+            "J K⁻¹",
+            "K",
+            "J mol"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Molar entropy is in J K⁻¹ mol⁻¹."
         },
         {
-          "id": "c11-w22-q23",
-          "question": "In 2Na + Cl₂ → 2NaCl, Na is:",
+          "question": "ΔG gives the maximum amount of:",
           "options": [
-            "Oxidizing agent",
-            "Reduced",
-            "Unchanged",
-            "Oxidized (reducing agent)"
+            "heat that a reaction can absorb",
+            "pressure that a gas can exert",
+            "mass that can be turned into energy",
+            "useful (non-expansion) work available"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "That is why it is called 'free' energy."
         },
         {
-          "id": "c11-w22-q24",
-          "question": "In electrolytic cell, oxidation occurs at:",
+          "question": "Exothermic reactions are often, but not always, spontaneous because:",
           "options": [
-            "Both",
-            "Cathode",
-            "Anode",
-            "Neither"
+            "the entropy change must also be considered",
+            "heat is always destroyed when they occur",
+            "they always increase the disorder of a system",
+            "their equilibrium constants are always zero"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Both ΔH and ΔS matter."
         },
         {
-          "id": "c11-w22-q25",
-          "question": "Reduction occurs at:",
+          "question": "A gas expanding into a vacuum is spontaneous mainly because:",
           "options": [
-            "Anode",
-            "Cathode",
-            "Both",
-            "Neither"
+            "it releases a lot of heat",
+            "its enthalpy increases greatly",
+            "its entropy increases",
+            "its pressure increases"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The molecules spread out."
         }
       ]
     },
     {
       "week": 23,
-      "topic": "Redox Reactions – Balancing, Half-Reaction Method, Electrochemical Cells",
+      "topic": "Equilibrium – Physical and Chemical Equilibrium",
       "questions": [
         {
-          "id": "c11-w23-q1",
-          "question": "In oxidation number method, first balance:",
+          "question": "A system is at equilibrium when:",
           "options": [
-            "Electrons first",
-            "H first",
-            "O first",
-            "Atoms other than H and O"
+            "the forward process has stopped completely",
+            "the reactants have all been used up",
+            "forward and reverse rates are equal",
+            "all the concentrations are equal"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Changes continue but cancel out."
         },
         {
-          "id": "c11-w23-q2",
-          "question": "In half-reaction method for acidic solution, balance O by adding:",
+          "question": "Equilibrium is described as dynamic because:",
           "options": [
-            "OH⁻",
-            "H₂O",
-            "O₂",
-            "H₂"
+            "forward and reverse changes continue at equal rates",
+            "all the molecules stop moving completely",
+            "the concentrations keep changing over time",
+            "the reaction now goes in one direction only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Isotope labelling experiments show this."
         },
         {
-          "id": "c11-w23-q3",
-          "question": "In half-reaction method for acidic solution, balance H by adding:",
+          "question": "At equilibrium, the concentrations of reactants and products are:",
           "options": [
-            "H₂",
-            "H₂O",
-            "OH⁻",
-            "H⁺"
+            "always exactly equal to each other",
+            "always zero for every species",
+            "changing steadily all the time",
+            "constant, but not necessarily equal"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Observable properties stop changing."
         },
         {
-          "id": "c11-w23-q4",
-          "question": "In basic solution, after balancing as acidic, add OH⁻ to:",
+          "question": "For an equilibrium to be established, the system must usually be:",
           "options": [
-            "Only right",
-            "Only left",
-            "Both sides to neutralize H⁺",
-            "Not needed"
+            "open to the air",
+            "closed",
+            "heated continuously",
+            "stirred constantly"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Otherwise products or reactants can escape."
         },
         {
-          "id": "c11-w23-q5",
-          "question": "Balance Fe²⁺ + MnO₄⁻ + H⁺ → Fe³⁺ + Mn²⁺ + H₂O. Fe²⁺ coef =",
+          "question": "At 273 K and 1 atm, ice and water can exist together in equilibrium because:",
           "options": [
-            "5",
-            "1",
-            "2",
-            "3"
+            "no molecules move at that temperature",
+            "ice stops melting completely",
+            "melting and freezing happen at equal rates",
+            "water stops freezing completely"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This is the normal melting point."
         },
         {
-          "id": "c11-w23-q6",
-          "question": "Electrons lost by reducing agent =",
+          "question": "In a closed container, water and its vapour reach equilibrium when:",
           "options": [
-            "Double",
-            "Half",
-            "Electrons gained by oxidizing agent",
-            "Zero"
+            "all the water has evaporated",
+            "evaporation and condensation rates are equal",
+            "condensation has stopped completely",
+            "the container becomes empty"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The vapour pressure then stays constant."
         },
         {
-          "id": "c11-w23-q7",
-          "question": "Galvanic cell converts:",
+          "question": "The normal boiling point of a liquid is the temperature at which its vapour pressure equals:",
           "options": [
-            "Chemical energy to electrical",
-            "Electrical to chemical",
-            "Heat to work",
-            "Mass to energy"
+            "1 atm (101.325 kPa)",
+            "zero",
+            "10 atm",
+            "its melting point"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "For water it is 100 °C."
         },
         {
-          "id": "c11-w23-q8",
-          "question": "Daniell cell: Zn | Zn²⁺ || Cu²⁺ | Cu. Anode is:",
+          "question": "Water left in an open dish evaporates completely because:",
           "options": [
-            "Cu electrode",
-            "Zn electrode",
-            "Salt bridge",
-            "Wire"
+            "water does not have any vapour pressure at all",
+            "condensation is always faster than evaporation",
+            "water molecules cannot evaporate at room temperature",
+            "the vapour escapes, so equilibrium is never reached"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The system is open."
         },
         {
-          "id": "c11-w23-q9",
-          "question": "Cathode in Daniell cell:",
+          "question": "In a saturated solution, there is equilibrium between:",
           "options": [
-            "Both",
-            "Zn",
-            "Salt bridge",
-            "Cu"
+            "the solvent and the walls of its container",
+            "two different solvents in the same beaker",
+            "the dissolved solute and the undissolved solid",
+            "the solute and the air above the solution"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Dissolving and crystallising happen at equal rates."
         },
         {
-          "id": "c11-w23-q10",
-          "question": "EMF of Daniell cell ~",
+          "question": "Henry's law states that the mass of a gas dissolved in a given amount of liquid at constant temperature is proportional to the:",
           "options": [
-            "−0.76 V",
-            "0.34 V",
-            "1.10 V",
-            "0 V"
+            "pressure of the gas above the liquid",
+            "volume of the container only",
+            "temperature of the room",
+            "mass of the liquid's container"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Higher pressure means more gas dissolves."
         },
         {
-          "id": "c11-w23-q11",
-          "question": "Salt bridge maintains:",
+          "question": "A fizzy drink bubbles when opened because:",
           "options": [
-            "Mass balance",
-            "Current flow in wire",
-            "Heat",
-            "Electrical neutrality of solutions"
+            "the pressure rises, so more gas dissolves",
+            "the pressure falls, so less gas stays dissolved",
+            "the drink starts to boil at room temperature",
+            "a chemical reaction makes new oxygen gas"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This illustrates Henry's law."
         },
         {
-          "id": "c11-w23-q12",
-          "question": "Standard hydrogen electrode E° =",
+          "question": "The equilibrium H₂(g) + I₂(g) ⇌ 2HI(g) can be reached by starting with:",
           "options": [
-            "0.00 V",
-            "+1.00 V",
-            "−1.00 V",
-            "+0.34 V"
+            "only H₂ and I₂",
+            "only pure HI",
+            "only an excess of iodine",
+            "either H₂ and I₂ or pure HI"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Equilibrium can be approached from either side."
         },
         {
-          "id": "c11-w23-q13",
-          "question": "Standard electrode potential of Zn²⁺/Zn:",
+          "question": "A catalyst added to a system at equilibrium:",
           "options": [
-            "+0.34 V",
-            "−0.76 V",
-            "+0.76 V",
-            "0.00 V"
+            "shifts it towards the products",
+            "shifts it towards the reactants",
+            "does not change the equilibrium position",
+            "stops the reaction completely"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It speeds up the forward and reverse reactions equally."
         },
         {
-          "id": "c11-w23-q14",
-          "question": "Standard electrode potential of Cu²⁺/Cu:",
+          "question": "A catalyst helps a system to:",
           "options": [
-            "+0.34 V",
-            "−0.34 V",
-            "+1.10 V",
-            "0"
+            "reach equilibrium faster",
+            "produce more product at equilibrium",
+            "change the value of K",
+            "avoid reaching equilibrium"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It lowers the activation energy."
         },
         {
-          "id": "c11-w23-q15",
-          "question": "E°_cell = ",
+          "question": "An equilibrium in which all species are in the same phase is called:",
           "options": [
-            "Sum",
-            "E°_anode − E°_cathode",
-            "E°_cathode − E°_anode",
-            "Zero"
+            "heterogeneous",
+            "homogeneous",
+            "physical",
+            "irreversible"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) is an example."
         },
         {
-          "id": "c11-w23-q16",
-          "question": "ΔG° = ",
+          "question": "The equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) is:",
           "options": [
-            "nFE°",
-            "−nFE°",
-            "−E°/nF",
-            "nF/E°"
+            "homogeneous",
+            "physical",
+            "irreversible",
+            "heterogeneous"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Solids and a gas are present."
         },
         {
-          "id": "c11-w23-q17",
-          "question": "F (Faraday constant) = ",
+          "question": "At equilibrium, the measurable properties of a system, such as colour and pressure:",
           "options": [
-            "8.314 J/mol·K",
-            "6.022×10²³",
-            "9.11×10⁻³¹",
-            "96500 C/mol"
+            "remain constant",
+            "keep changing",
+            "become zero",
+            "always double"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is how equilibrium is recognised."
         },
         {
-          "id": "c11-w23-q18",
-          "question": "Nernst equation at 298 K:",
+          "question": "Adding more sugar to a saturated sugar solution at the same temperature:",
           "options": [
-            "E = E° − (0.0591/n) log Q",
-            "E = E° − RT ln Q",
-            "E = E° × Q",
-            "E = log Q"
+            "makes all of the added sugar dissolve",
+            "lowers the concentration of the solution",
+            "does not increase the dissolved amount",
+            "turns the solution into a gas or vapour"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The extra sugar stays undissolved."
         },
         {
-          "id": "c11-w23-q19",
-          "question": "At equilibrium, E_cell = ",
+          "question": "The solubility of a gas in a liquid generally:",
           "options": [
-            "Infinity",
-            "E°",
-            "−E°",
-            "0"
+            "increases as temperature rises",
+            "is unaffected by temperature",
+            "decreases as temperature rises",
+            "is zero at room temperature"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Warm fizzy drinks go flat faster."
         },
         {
-          "id": "c11-w23-q20",
-          "question": "Higher E° means:",
+          "question": "Water vapour in equilibrium with liquid water in a closed flask exerts a constant:",
           "options": [
-            "Less reactive",
-            "Stronger reducing agent",
-            "Better oxidizing agent (more tendency to be reduced)",
-            "Inert"
+            "vapour pressure",
+            "boiling point",
+            "freezing point",
+            "mass"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It depends only on temperature."
         },
         {
-          "id": "c11-w23-q21",
-          "question": "Most powerful oxidizing agent from list:",
+          "question": "Experiments with radioactive iodine in a saturated iodine solution showed that:",
           "options": [
-            "Cl₂",
-            "F₂ (E° = +2.87 V)",
-            "O₂",
-            "H⁺"
+            "iodine stops dissolving at saturation",
+            "iodine reacts with the solvent",
+            "radioactivity stops the dissolving",
+            "dissolved and undissolved iodine keep exchanging"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This proves equilibrium is dynamic."
         },
         {
-          "id": "c11-w23-q22",
-          "question": "Most powerful reducing agent:",
+          "question": "A reaction that can proceed in both directions is called:",
           "options": [
-            "Zn",
-            "Na",
-            "K",
-            "Li (E°_Li⁺/Li = −3.04 V)"
+            "irreversible",
+            "reversible",
+            "complete",
+            "spontaneous"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The symbol ⇌ is used."
         },
         {
-          "id": "c11-w23-q23",
-          "question": "Electrolysis of molten NaCl produces:",
+          "question": "The equilibrium between a solid and its vapour, as with iodine crystals in a sealed flask, involves:",
           "options": [
-            "Na at anode",
-            "Na at cathode, Cl₂ at anode",
-            "H₂ at cathode",
-            "NaOH"
+            "melting and freezing",
+            "boiling and condensation",
+            "dissolving and crystallising",
+            "sublimation and deposition"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Iodine sublimes easily."
         },
         {
-          "id": "c11-w23-q24",
-          "question": "Faraday's first law: mass deposited ∝",
+          "question": "The equilibrium state of a reaction is reached when:",
           "options": [
-            "Charge passed",
-            "Time only",
-            "Voltage only",
-            "1/current"
+            "the reaction quotient falls to exactly zero",
+            "the reaction quotient equals the equilibrium constant",
+            "the equilibrium constant falls to exactly zero",
+            "all the possible products have been formed"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Q = K."
         },
         {
-          "id": "c11-w23-q25",
-          "question": "Equivalent mass in electrolysis = ",
+          "question": "Soft drink bottles are sealed under high pressure of carbon dioxide so that:",
           "options": [
-            "Molar mass",
-            "Molar mass × n",
-            "Molar mass / n (electrons)",
-            "1/n"
+            "more gas dissolves in the drink",
+            "the drink freezes faster",
+            "less gas dissolves in the drink",
+            "the bottle stays cold"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Henry's law again."
         }
       ]
     },
     {
       "week": 24,
-      "topic": "Organic Chemistry – Hybridisation, Classification of Organic Compounds",
+      "topic": "Equilibrium – The Law of Mass Action and Equilibrium Constants",
       "questions": [
         {
-          "id": "c11-w24-q1",
-          "question": "Carbon's valency is:",
+          "question": "The law of mass action was proposed by:",
           "options": [
-            "2",
-            "4",
-            "6",
-            "3"
+            "Henri Le Chatelier",
+            "Svante Arrhenius",
+            "Germain Hess",
+            "Guldberg and Waage"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It relates rates to concentrations."
         },
         {
-          "id": "c11-w24-q2",
-          "question": "Tetravalency of carbon is due to:",
+          "question": "For aA + bB ⇌ cC + dD, the equilibrium constant Kc is:",
           "options": [
-            "sp only",
-            "sp² only",
-            "sp³ hybridization",
-            "d-orbitals"
+            "[A]ᵃ[B]ᵇ / [C]ᶜ[D]ᵈ",
+            "[C][D] / [A][B]",
+            "[C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ",
+            "c × d / a × b"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Products over reactants, each raised to its coefficient."
         },
         {
-          "id": "c11-w24-q3",
-          "question": "Catenation is:",
+          "question": "For H₂(g) + I₂(g) ⇌ 2HI(g), Kc is:",
           "options": [
-            "Polymerization only",
-            "Oxidation",
-            "Reduction",
-            "Self-linking of atoms (C−C chains)"
+            "[HI]² / [H₂][I₂]",
+            "[HI] / [H₂][I₂]",
+            "[H₂][I₂] / [HI]²",
+            "2[HI] / [H₂][I₂]"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The coefficient 2 becomes a power."
         },
         {
-          "id": "c11-w24-q4",
-          "question": "In CH₃−CH₃ (ethane) each C is:",
+          "question": "At equilibrium, [H₂] = 0.1 M, [I₂] = 0.1 M and [HI] = 0.8 M. Kc is:",
           "options": [
-            "sp³",
-            "sp²",
-            "sp",
-            "sp³d"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w24-q5",
-          "question": "In H₂C=CH₂ (ethene) each C is:",
-          "options": [
-            "sp³",
-            "sp²",
-            "sp",
-            "dsp²"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w24-q6",
-          "question": "In HC≡CH (ethyne) each C is:",
-          "options": [
-            "sp²",
-            "sp",
-            "sp³",
-            "sp³d"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w24-q7",
-          "question": "σ bond is formed by:",
-          "options": [
-            "Ionic",
-            "Sideways",
-            "No overlap",
-            "Head-on overlap"
-          ],
-          "answer": "D"
-        },
-        {
-          "id": "c11-w24-q8",
-          "question": "π bond is formed by:",
-          "options": [
-            "No overlap",
-            "Head-on",
-            "Sideways overlap",
-            "Ionic"
-          ],
-          "answer": "C"
-        },
-        {
-          "id": "c11-w24-q9",
-          "question": "Homolytic cleavage produces:",
-          "options": [
-            "Free radicals",
-            "Ions",
-            "Neutral molecules",
-            "Electrons only"
-          ],
-          "answer": "A"
-        },
-        {
-          "id": "c11-w24-q10",
-          "question": "Heterolytic cleavage produces:",
-          "options": [
-            "Free radicals",
-            "Ions (carbocation/carbanion)",
-            "Atoms",
-            "Neutral"
-          ],
-          "answer": "B"
-        },
-        {
-          "id": "c11-w24-q11",
-          "question": "Carbocation: C has ___ electrons:",
-          "options": [
-            "10",
+            "80",
+            "64",
             "8",
-            "4",
-            "6 (empty p)"
+            "0.016"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "0.64 ÷ 0.01."
         },
         {
-          "id": "c11-w24-q12",
-          "question": "Order of carbocation stability:",
+          "question": "If Kc for a reaction is 64, Kc for the reverse reaction is:",
           "options": [
-            "3° > 2° > 1° > methyl",
-            "Methyl > 1° > 2° > 3°",
-            "Equal",
-            "Random"
+            "64",
+            "−64",
+            "8",
+            "1/64"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Reversing an equation inverts K."
         },
         {
-          "id": "c11-w24-q13",
-          "question": "Carbanion: C has ___ electrons:",
+          "question": "If an equation is multiplied by 2, its new equilibrium constant is:",
           "options": [
-            "4",
-            "6",
-            "8 (lone pair)",
-            "10"
+            "2K",
+            "K/2",
+            "K²",
+            "√K"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Each concentration term is squared."
         },
         {
-          "id": "c11-w24-q14",
-          "question": "Order of carbanion stability:",
+          "question": "If two reactions are added together, the equilibrium constant of the overall reaction is:",
           "options": [
-            "Methyl > 1° > 2° > 3°",
-            "3° > 2°",
-            "Equal",
-            "Random"
+            "the product of their constants",
+            "the sum of their constants",
+            "the difference of their constants",
+            "always equal to 1"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "K = K₁ × K₂."
         },
         {
-          "id": "c11-w24-q15",
-          "question": "Functional group of alcohols:",
+          "question": "Kp and Kc are related by:",
           "options": [
-            "−COOH",
-            "−CHO",
-            "−OH",
-            "−NH₂"
+            "Kp = Kc(RT)^−Δn",
+            "Kp = Kc(RT)^Δn",
+            "Kp = Kc + RTΔn",
+            "Kp = Kc / RT"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Δn is the change in moles of gas."
         },
         {
-          "id": "c11-w24-q16",
-          "question": "Functional group of aldehyde:",
+          "question": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), Δn is:",
           "options": [
-            "−OH",
-            "−CO−",
-            "−COOH",
-            "−CHO"
+            "+2",
+            "−4",
+            "0",
+            "−2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "2 − 4."
         },
         {
-          "id": "c11-w24-q17",
-          "question": "Functional group of ketone:",
+          "question": "Kp equals Kc when:",
           "options": [
-            "−CHO",
-            ">C=O (in chain)",
-            "−COOH",
-            "−OH"
+            "Δn = 0",
+            "Δn = 1",
+            "temperature is 0 K",
+            "R = 1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Then (RT)⁰ = 1."
         },
         {
-          "id": "c11-w24-q18",
-          "question": "Functional group of carboxylic acid:",
+          "question": "In the expression for K, the concentrations of pure solids and pure liquids are:",
           "options": [
-            "−CO−",
-            "−CHO",
-            "−COOH",
-            "−OH"
+            "always written as 1 M",
+            "always squared",
+            "left out, as they are constant",
+            "written in the denominator"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Their activity is taken as 1."
         },
         {
-          "id": "c11-w24-q19",
-          "question": "Functional group of amine:",
+          "question": "For CaCO₃(s) ⇌ CaO(s) + CO₂(g), Kp equals:",
           "options": [
-            "−NH₂",
-            "−OH",
-            "−NO₂",
-            "−CN"
+            "p(CO₂) × p(CaO) / p(CaCO₃)",
+            "1 / p(CO₂)",
+            "p(CO₂)",
+            "p(CaCO₃)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Only the gas appears."
         },
         {
-          "id": "c11-w24-q20",
-          "question": "Electrophile is:",
+          "question": "The units of Kc for N₂ + 3H₂ ⇌ 2NH₃ are:",
           "options": [
-            "Electron-rich",
-            "Electron-deficient (+/neutral)",
-            "Neutral radical",
-            "None"
+            "L² mol⁻²",
+            "mol² L⁻²",
+            "mol L⁻¹",
+            "no units"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(mol/L)² ÷ (mol/L)⁴."
         },
         {
-          "id": "c11-w24-q21",
-          "question": "Example of electrophile:",
+          "question": "A very large equilibrium constant (above about 10³) means:",
           "options": [
-            "Na",
-            "NH₃, OH⁻",
-            "Cl⁻",
-            "NO₂⁺, H⁺, BF₃"
+            "the reactants are strongly favoured",
+            "the reaction is very fast",
+            "the reaction does not happen",
+            "the products are strongly favoured"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The reaction goes nearly to completion."
         },
         {
-          "id": "c11-w24-q22",
-          "question": "Nucleophile is:",
+          "question": "A very small equilibrium constant (below about 10⁻³) means:",
           "options": [
-            "Electron-poor",
-            "Electron-rich (pair donor)",
-            "Neutral radical",
-            "None"
+            "the reaction goes to completion",
+            "very little product forms",
+            "the reaction is very fast",
+            "the reaction is exothermic"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Reactants predominate."
         },
         {
-          "id": "c11-w24-q23",
-          "question": "Example of nucleophile:",
+          "question": "The value of an equilibrium constant changes only when the:",
           "options": [
-            "AlCl₃",
-            "NO₂⁺, H⁺",
-            "BF₃",
-            "OH⁻, CN⁻, NH₃"
+            "pressure changes",
+            "concentration changes",
+            "catalyst is added",
+            "temperature changes"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Other changes shift the position, not K."
         },
         {
-          "id": "c11-w24-q24",
-          "question": "Inductive effect is:",
+          "question": "The reaction quotient Q has the same form as K but uses:",
           "options": [
-            "Through H-bond",
-            "Through π",
-            "Transmission of polarity through σ bonds",
-            "No transmission"
+            "only equilibrium concentrations",
+            "concentrations at any moment",
+            "only initial concentrations of products",
+            "temperatures instead of concentrations"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Comparing Q with K predicts the direction."
         },
         {
-          "id": "c11-w24-q25",
-          "question": "Resonance effect is through:",
+          "question": "If Q < K, the reaction will:",
           "options": [
-            "π bonds / lone pairs",
-            "σ bonds",
-            "H-bonds",
-            "Ionic"
+            "proceed in the forward direction",
+            "proceed in the reverse direction",
+            "stay exactly as it is",
+            "stop completely"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "More products must form."
+        },
+        {
+          "question": "If Q > K, the reaction will:",
+          "options": [
+            "proceed in the forward direction",
+            "stay exactly as it is",
+            "proceed in the reverse direction",
+            "speed up in both directions equally"
+          ],
+          "answer": "C",
+          "explanation": "Products convert back to reactants."
+        },
+        {
+          "question": "If Q = K, the system is:",
+          "options": [
+            "at equilibrium",
+            "far from equilibrium",
+            "reacting forwards only",
+            "reacting backwards only"
+          ],
+          "answer": "A",
+          "explanation": "There is no net change."
+        },
+        {
+          "question": "For A ⇌ B with Kc = 4, starting with 1.0 M of A, the equilibrium concentration of B is:",
+          "options": [
+            "0.2 M",
+            "0.5 M",
+            "4 M",
+            "0.8 M"
+          ],
+          "answer": "D",
+          "explanation": "x ÷ (1 − x) = 4, so x = 0.8."
+        },
+        {
+          "question": "In Kp = Kc(RT)^Δn, with pressures in bar, R has the value:",
+          "options": [
+            "8.314 bar L mol⁻¹ K⁻¹",
+            "0.0831 bar L mol⁻¹ K⁻¹",
+            "0.0831 J mol⁻¹ K⁻¹",
+            "1.38 × 10⁻²³ bar L mol⁻¹ K⁻¹"
+          ],
+          "answer": "B",
+          "explanation": "Units of R must match the units of pressure."
+        },
+        {
+          "question": "For PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), Δn is:",
+          "options": [
+            "−1",
+            "0",
+            "+1",
+            "+2"
+          ],
+          "answer": "C",
+          "explanation": "2 moles of gas form from 1."
+        },
+        {
+          "question": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the Kc expression is:",
+          "options": [
+            "[SO₂]²[O₂] / [SO₃]²",
+            "[SO₃]² / [SO₂]²[O₂]",
+            "[SO₃] / [SO₂][O₂]",
+            "2[SO₃] / 2[SO₂][O₂]"
+          ],
+          "answer": "B",
+          "explanation": "Each coefficient becomes a power."
+        },
+        {
+          "question": "Kc for H₂ + I₂ ⇌ 2HI is 64. Kc for ½H₂ + ½I₂ ⇌ HI is:",
+          "options": [
+            "8",
+            "32",
+            "64",
+            "4,096"
+          ],
+          "answer": "A",
+          "explanation": "Halving the equation gives √K."
         }
       ]
     },
