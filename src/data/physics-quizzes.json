@@ -2250,1025 +2250,1125 @@
     },
     {
       "week": 9,
-      "topic": "Motion in a Plane – Projectile Motion",
+      "topic": "Motion in a Plane – Uniform Circular Motion and Relative Velocity in Two Dimensions",
       "questions": [
         {
-          "question": "Path of a projectile (ignoring air resistance) is:",
+          "question": "An object moving in a circle at constant speed is:",
           "options": [
-            "Straight line",
-            "Circle",
-            "Ellipse",
-            "Parabola"
+            "not accelerating at all",
+            "accelerating along its path",
+            "accelerating away from the centre",
+            "accelerating towards the centre"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Its direction, and so its velocity, keeps changing."
         },
         {
-          "question": "Maximum range of a projectile is achieved at angle of projection:",
+          "question": "The centripetal acceleration of an object moving at speed v in a circle of radius r is:",
           "options": [
-            "45°",
-            "30°",
-            "60°",
-            "90°"
+            "v/r",
+            "v²/r",
+            "vr",
+            "v²r"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It can also be written ω²r."
         },
         {
-          "question": "At the highest point of a projectile motion, the velocity is:",
+          "question": "Linear speed v and angular velocity ω are related by:",
           "options": [
-            "Zero",
-            "Vertical component only",
-            "Horizontal component only",
-            "Maximum"
+            "v = ω/r",
+            "v = ω²r",
+            "v = ωr",
+            "v = r/ω"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "ω is in radians per second."
         },
         {
-          "question": "At the highest point of a projectile, acceleration is:",
+          "question": "Angular velocity ω is related to the period T by:",
           "options": [
-            "Zero",
-            "g downward",
-            "g upward",
-            "Horizontal"
+            "ω = T/2π",
+            "ω = 2π/T",
+            "ω = 2πT",
+            "ω = 1/T"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "One revolution is 2π radians."
         },
         {
-          "question": "Time of flight for a projectile with initial velocity u at angle θ is:",
+          "question": "A wheel turns at 300 revolutions per minute. Its frequency is:",
           "options": [
-            "u sinθ/g",
-            "u²/g",
-            "u²sin2θ/g",
-            "2u sinθ/g"
+            "5 Hz",
+            "300 Hz",
+            "50 Hz",
+            "0.2 Hz"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "300 ÷ 60 = 5 revolutions per second."
         },
         {
-          "question": "Maximum height of a projectile is:",
+          "question": "The angular velocity of a clock's second hand is about:",
           "options": [
-            "u sinθ/g",
-            "u²sin²θ/(2g)",
-            "u²sin2θ/g",
-            "2u sinθ/g"
+            "6.28 rad/s",
+            "1 rad/s",
+            "60 rad/s",
+            "0.105 rad/s"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "ω = 2π ÷ 60 s."
         },
         {
-          "question": "Range of a projectile is:",
+          "question": "A car travels at 20 m/s round a curve of radius 100 m. Its centripetal acceleration is:",
           "options": [
-            "u²sin2θ/g",
-            "u²sin²θ/(2g)",
-            "u sinθ/g",
-            "u sin2θ/g"
+            "0.2 m/s²",
+            "2,000 m/s²",
+            "4 m/s²",
+            "40 m/s²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "a = 400 ÷ 100."
         },
         {
-          "question": "A projectile fired at 30° and 60° with same u have:",
+          "question": "A stone on a 0.5 m string makes 2 revolutions per second. Its angular velocity is about:",
           "options": [
-            "Same velocity at peak",
-            "Same height",
-            "Same time of flight",
-            "Same range"
+            "12.6 rad/s",
+            "2 rad/s",
+            "4 rad/s",
+            "6.3 rad/s"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "ω = 2π × 2 = 4π rad/s."
         },
         {
-          "question": "For maximum range on level ground, the ratio of max height to range is:",
+          "question": "That stone (r = 0.5 m, ω = 4π rad/s) has a centripetal acceleration of about:",
           "options": [
-            "1/2",
-            "1",
-            "1/4",
-            "2"
+            "6.3 m/s²",
+            "79 m/s²",
+            "25 m/s²",
+            "158 m/s²"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "a = ω²r = 16π² × 0.5 ≈ 79 m/s²."
         },
         {
-          "question": "A stone is thrown horizontally with velocity 10 m/s from a cliff of height 80 m. Time to reach ground (g=10):",
+          "question": "If the speed of an object in a circle doubles (same radius), its centripetal acceleration:",
           "options": [
-            "2 s",
-            "16 s",
-            "8 s",
-            "4 s"
+            "becomes twice as large",
+            "stays exactly the same",
+            "becomes half as large",
+            "becomes four times as large"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "a ∝ v²."
         },
         {
-          "question": "In the above case the horizontal range is:",
+          "question": "The direction of an object's velocity in uniform circular motion is:",
           "options": [
-            "20 m",
-            "80 m",
-            "40 m",
-            "160 m"
+            "towards the centre of the circle",
+            "away from the centre of the circle",
+            "along the tangent to the circle",
+            "along the radius, outwards"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is always at right angles to the radius."
         },
         {
-          "question": "A projectile has range R and max height H. Angle of projection satisfies:",
+          "question": "If the string of a whirling stone breaks, the stone flies off:",
           "options": [
-            "tanθ = 2H/R",
-            "tanθ = 4H/R",
-            "tanθ = R/H",
-            "tanθ = H/R"
+            "along the tangent",
+            "towards the centre",
+            "directly outwards along the radius",
+            "in a spiral"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "No force now pulls it round the circle."
         },
         {
-          "question": "A body projected at 45° with u = 20 m/s; max height is (g=10):",
+          "question": "The relative velocity of A with respect to B in two dimensions is found by:",
           "options": [
-            "10 m",
-            "5 m",
-            "20 m",
-            "40 m"
+            "adding the speeds of A and B",
+            "vector subtraction v_A − v_B",
+            "multiplying the speeds of A and B",
+            "subtracting the speeds as scalars"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The directions matter."
         },
         {
-          "question": "A body projected at 45° with u = 20 m/s has range:",
+          "question": "Rain falls vertically at 4 m/s. A person walks east at 3 m/s. Relative to the person, the rain falls at:",
           "options": [
-            "40 m",
-            "20 m",
-            "10 m",
-            "80 m"
+            "7 m/s",
+            "1 m/s",
+            "4 m/s",
+            "5 m/s"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√(4² + 3²)."
         },
         {
-          "question": "A projectile is thrown vertically upward with 20 m/s. Time of flight (g=10):",
+          "question": "That person (walking east at 3 m/s in rain falling at 4 m/s) should tilt their umbrella:",
           "options": [
-            "1 s",
-            "2 s",
-            "4 s",
-            "8 s"
+            "forwards, about 37° from the vertical",
+            "backwards, about 37° from the vertical",
+            "forwards, about 53° from the vertical",
+            "straight up, at 0°"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "tan θ = 3/4, and the rain appears to come from in front."
         },
         {
-          "question": "Horizontal component of velocity of a projectile:",
+          "question": "A boat heads straight across a river at 4 m/s; the river flows at 3 m/s. The boat's speed relative to the bank is:",
           "options": [
-            "Increases",
-            "Remains constant",
-            "Decreases",
-            "Becomes zero at top"
+            "7 m/s",
+            "1 m/s",
+            "5 m/s",
+            "4 m/s"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The two velocities are at right angles."
         },
         {
-          "question": "Vertical component of velocity at highest point is:",
+          "question": "If that river is 200 m wide, the boat (4 m/s across, current 3 m/s) crosses in:",
           "options": [
-            "u",
-            "u sinθ",
-            "u cosθ",
-            "0"
+            "40 s",
+            "67 s",
+            "50 s",
+            "29 s"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Only the 4 m/s component carries it across: 200 ÷ 4."
         },
         {
-          "question": "If air resistance is considered, the range of a projectile:",
+          "question": "During that crossing (50 s, current 3 m/s), the boat drifts downstream by:",
           "options": [
-            "Increases",
-            "Decreases",
-            "Stays same",
-            "Becomes zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A ball is projected with velocity 10 m/s at 60°. Time to reach max height (g=10):",
-          "options": [
-            "√3/2 s",
-            "0.5 s",
-            "√3 s",
-            "1 s"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The trajectory y = ax − bx² represents:",
-          "options": [
-            "Circle",
-            "Straight line",
-            "SHM",
-            "Parabolic motion of a projectile"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Two projectiles with angles θ and (90°−θ) have:",
-          "options": [
-            "Equal heights",
-            "Equal times of flight",
-            "Equal ranges",
-            "Equal speeds at peak"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "At maximum height, kinetic energy of the projectile is:",
-          "options": [
-            "Zero",
-            "Maximum",
-            "½mu²cos²θ",
-            "½mu²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Total energy of a projectile at any point (no air resistance) is:",
-          "options": [
-            "Variable",
-            "Constant",
-            "Zero at top",
-            "Maximum at top"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A stone is dropped from a moving plane (horizontal). To an observer on the plane the stone moves:",
-          "options": [
-            "In a parabola",
-            "In a circle",
-            "Horizontally",
-            "Vertically downward"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If a projectile is fired at 45° with u=40 m/s, max range (g=10) is:",
-          "options": [
-            "160 m",
-            "80 m",
+            "150 m",
             "200 m",
-            "320 m"
+            "50 m",
+            "250 m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "3 × 50."
+        },
+        {
+          "question": "To cross a river in the shortest possible time, a swimmer should head:",
+          "options": [
+            "upstream at an angle against the current",
+            "downstream at 45° to the bank",
+            "along the bank first, then across",
+            "straight across, at right angles to the bank"
+          ],
+          "answer": "D",
+          "explanation": "All of the swimmer's speed is then used for crossing."
+        },
+        {
+          "question": "A boat moves at 4 m/s in still water; a river flows at 2 m/s. To land directly opposite, the boat must head upstream at an angle to the line across of:",
+          "options": [
+            "60°",
+            "30°",
+            "45°",
+            "27°"
+          ],
+          "answer": "B",
+          "explanation": "sin θ = 2/4."
+        },
+        {
+          "question": "A plane heads north at 200 m/s in a wind blowing east at 50 m/s. Its path is:",
+          "options": [
+            "exactly north",
+            "west of north",
+            "exactly east",
+            "east of north"
+          ],
+          "answer": "D",
+          "explanation": "The wind pushes the plane sideways."
+        },
+        {
+          "question": "In uniform circular motion, the speed of the object is:",
+          "options": [
+            "increasing",
+            "constant",
+            "decreasing",
+            "zero"
+          ],
+          "answer": "B",
+          "explanation": "Only the direction changes."
+        },
+        {
+          "question": "A body moves once round a circle of radius r. The magnitude of its displacement is:",
+          "options": [
+            "zero",
+            "2πr",
+            "πr",
+            "2r"
+          ],
+          "answer": "A",
+          "explanation": "It returns to its starting point."
+        },
+        {
+          "question": "A body moves half way round a circle of radius r. The magnitude of its displacement is:",
+          "options": [
+            "πr",
+            "2πr",
+            "2r",
+            "zero"
+          ],
+          "answer": "C",
+          "explanation": "It ends diametrically opposite."
+        },
+        {
+          "question": "The Earth's angular velocity due to its daily rotation is about:",
+          "options": [
+            "7.3 × 10⁻⁵ rad/s",
+            "2π rad/s",
+            "1 rad/s",
+            "7.3 × 10⁻² rad/s"
+          ],
+          "answer": "A",
+          "explanation": "ω = 2π ÷ (24 × 3,600 s)."
         }
       ]
     },
     {
       "week": 10,
-      "topic": "Motion in a Plane – Uniform Circular Motion",
+      "topic": "Laws of Motion – Inertia, Newton's First and Second Laws, Momentum and Impulse",
       "questions": [
         {
-          "question": "In uniform circular motion, which is constant?",
+          "question": "The tendency of a body to resist a change in its state of rest or motion is:",
           "options": [
-            "Velocity",
-            "Speed",
-            "Acceleration",
-            "Displacement"
+            "inertia",
+            "momentum",
+            "impulse",
+            "friction"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Mass is a measure of inertia."
         },
         {
-          "question": "Centripetal acceleration is directed:",
+          "question": "Galileo's experiments with inclined planes showed that, without friction, a moving object would:",
           "options": [
-            "Tangentially",
-            "Away from centre",
-            "Toward the centre",
-            "Along velocity"
+            "slow down and stop by itself",
+            "keep moving at constant velocity",
+            "speed up without any force",
+            "move in a circle"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This disproved Aristotle's idea that motion needs a force."
         },
         {
-          "question": "Centripetal acceleration = ",
+          "question": "Newton's first law states that a body stays at rest or moves with constant velocity unless:",
           "options": [
-            "v/r",
-            "r/v²",
-            "vr",
-            "v²/r"
+            "it has a very large mass to start with",
+            "it is moving very fast in a straight line",
+            "gravity is switched off around it",
+            "an external net force acts on it"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "This is the law of inertia."
         },
         {
-          "question": "Angular velocity ω relates to linear velocity v by:",
+          "question": "Passengers lurch forwards when a bus brakes suddenly because of:",
           "options": [
-            "v = ωr",
-            "v = ω/r",
-            "v = ω²r",
-            "v = r/ω"
+            "a forward force from the bus",
+            "the friction of the seats",
+            "the inertia of their bodies",
+            "air pushing them forwards"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Their bodies tend to keep moving."
         },
         {
-          "question": "Period T of uniform circular motion is:",
+          "question": "A tablecloth can be pulled quickly from under dishes without moving them because of the dishes':",
           "options": [
-            "ω/2π",
-            "2π/ω",
-            "2πr",
-            "ω·r"
+            "inertia",
+            "weight",
+            "friction",
+            "momentum"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A quick pull applies force only briefly."
         },
         {
-          "question": "Frequency f equals:",
+          "question": "Momentum is defined as:",
           "options": [
-            "1/T",
-            "2π/T",
-            "T",
-            "ωT"
+            "mass × acceleration",
+            "mass × velocity",
+            "force × time",
+            "mass ÷ velocity"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is a vector."
         },
         {
-          "question": "Centripetal force on a body moving in a circle of radius r with speed v is:",
+          "question": "A 1,000 kg car moving at 20 m/s has momentum of:",
           "options": [
-            "mv/r²",
-            "mvr",
-            "m/v²r",
-            "mv²/r"
+            "2 × 10³ kg m/s",
+            "50 kg m/s",
+            "2 × 10⁵ kg m/s",
+            "2 × 10⁴ kg m/s"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "p = 1,000 × 20."
         },
         {
-          "question": "A car of mass 1000 kg moves in a circle of radius 50 m at 10 m/s. The centripetal force is:",
+          "question": "A 10 g bullet moving at 400 m/s has momentum of:",
           "options": [
-            "100 N",
-            "1000 N",
-            "2000 N",
-            "5000 N"
+            "4 kg m/s",
+            "4,000 kg m/s",
+            "40 kg m/s",
+            "0.4 kg m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "p = 0.010 × 400."
         },
         {
-          "question": "A satellite moving in a circular orbit experiences which net force?",
+          "question": "Newton's second law states that the net force on a body equals its:",
           "options": [
-            "Zero",
-            "Gravitational pull of Earth",
-            "Air drag",
-            "Magnetic force"
+            "total momentum",
+            "mass divided by speed",
+            "rate of change of momentum",
+            "change in kinetic energy"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "F = dp/dt, which becomes F = ma for constant mass."
         },
         {
-          "question": "In uniform circular motion, the work done by the centripetal force in one revolution is:",
+          "question": "A net force of 20 N acts on a 5 kg body. Its acceleration is:",
           "options": [
-            "Maximum",
-            "Zero",
-            "Minimum",
-            "½mv²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Tangential acceleration in uniform circular motion is:",
-          "options": [
-            "v²/r",
-            "g",
-            "zero",
-            "ωr"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If ω is constant, the direction of velocity:",
-          "options": [
-            "Is constant",
-            "Is zero",
-            "Reverses every cycle",
-            "Changes continuously"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For a particle moving with ω = 2 rad/s in a circle of radius 0.5 m, speed is:",
-          "options": [
-            "1 m/s",
-            "0.5 m/s",
-            "0.25 m/s",
-            "4 m/s"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Centripetal force is:",
-          "options": [
-            "A real new type of force",
-            "Always gravity",
-            "Always friction",
-            "A component of net force directed to centre"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A stone tied to a string whirled in a horizontal circle; the string tension provides:",
-          "options": [
-            "Centripetal force",
-            "Tangential force",
-            "Zero",
-            "Gravity"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If the speed of circular motion doubles, centripetal acceleration becomes:",
-          "options": [
-            "Half",
-            "Same",
-            "Four times",
-            "Double"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Relation between angular and linear acceleration in circular motion:",
-          "options": [
-            "a = α/r",
-            "a = αr",
-            "a = α+r",
-            "a = α²r"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A conical pendulum moves in a horizontal circle. The component providing centripetal force is:",
-          "options": [
-            "Tension cosθ",
-            "Tension sinθ",
-            "mg",
-            "mg sinθ"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If radius is doubled and speed kept constant, centripetal force becomes:",
-          "options": [
-            "Four times",
-            "Double",
-            "Same",
-            "Half"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Angular velocity of Earth about its own axis (in rad/s) is approximately:",
-          "options": [
-            "2π",
-            "1.16×10⁻⁵",
-            "7.27×10⁻⁵",
-            "π/12"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For uniform circular motion, velocity and acceleration are:",
-          "options": [
-            "Perpendicular",
-            "Anti-parallel",
-            "Parallel",
-            "Same vectors"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An object moves in a circle with changing speed. It has:",
-          "options": [
-            "Only centripetal acceleration",
-            "Both centripetal and tangential",
-            "Only tangential acceleration",
-            "No acceleration"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A car moving at 20 m/s on a curve of radius 50 m experiences centripetal acceleration:",
-          "options": [
+            "100 m/s²",
+            "0.25 m/s²",
             "4 m/s²",
-            "10 m/s²",
-            "8 m/s²",
-            "20 m/s²"
+            "25 m/s²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "a = F/m."
         },
         {
-          "question": "Unit of angular velocity is:",
+          "question": "One newton is the force that gives:",
           "options": [
-            "rad/s",
-            "m/s²",
-            "m/s",
-            "rad"
+            "a 1 kg mass an acceleration of 1 m/s²",
+            "a 1 g mass an acceleration of 1 m/s²",
+            "a 1 kg mass a speed of 1 m/s",
+            "a 1 kg mass a weight of 1 kg"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1 N = 1 kg m s⁻²."
         },
         {
-          "question": "The minimum speed at the top of a vertical circle (radius r) for string taut (g=10 m/s², r=0.4 m):",
+          "question": "A 2 kg body speeds up from 3 m/s to 7 m/s in 2 s. The net force on it is:",
           "options": [
-            "1 m/s",
-            "20 m/s",
-            "4 m/s",
-            "2 m/s"
+            "8 N",
+            "2 N",
+            "20 N",
+            "4 N"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "F = m(v − u)/t = 2 × 4 ÷ 2."
+        },
+        {
+          "question": "Impulse is defined as:",
+          "options": [
+            "force ÷ time for which it acts",
+            "force × time for which it acts",
+            "mass × acceleration",
+            "force × distance moved"
+          ],
+          "answer": "B",
+          "explanation": "It equals the change in momentum."
+        },
+        {
+          "question": "The area under a force–time graph gives the:",
+          "options": [
+            "work done",
+            "power",
+            "acceleration",
+            "impulse"
+          ],
+          "answer": "D",
+          "explanation": "Impulse = ∫F dt."
+        },
+        {
+          "question": "A 0.15 kg ball moving at 20 m/s is caught and stopped. The impulse on it has magnitude:",
+          "options": [
+            "0.75 kg m/s",
+            "3 kg m/s",
+            "30 kg m/s",
+            "133 kg m/s"
+          ],
+          "answer": "B",
+          "explanation": "Δp = 0.15 × 20."
+        },
+        {
+          "question": "If that ball (Δp = 3 kg m/s) is stopped in 0.1 s, the average force on the hands is:",
+          "options": [
+            "30 N",
+            "0.3 N",
+            "3 N",
+            "300 N"
+          ],
+          "answer": "A",
+          "explanation": "F = Δp/Δt."
+        },
+        {
+          "question": "A 0.15 kg ball at 12 m/s is hit straight back at 12 m/s. The impulse given by the bat is:",
+          "options": [
+            "1.8 kg m/s",
+            "0 kg m/s",
+            "3.6 kg m/s",
+            "7.2 kg m/s"
+          ],
+          "answer": "C",
+          "explanation": "Δp = 0.15 × (12 − (−12))."
+        },
+        {
+          "question": "A fielder draws their hands back while catching a fast ball in order to:",
+          "options": [
+            "increase the time of impact and reduce the force",
+            "reduce the time of impact and the force",
+            "increase the ball's momentum",
+            "make the ball bounce more"
+          ],
+          "answer": "A",
+          "explanation": "The same change in momentum over a longer time needs less force."
+        },
+        {
+          "question": "Airbags and seat belts reduce injuries mainly by:",
+          "options": [
+            "decreasing the body's mass in a crash",
+            "increasing the speed of the car",
+            "removing all momentum instantly",
+            "increasing the time over which the body stops"
+          ],
+          "answer": "D",
+          "explanation": "This reduces the force on the body."
+        },
+        {
+          "question": "Long jumpers land in sand because the sand:",
+          "options": [
+            "reduces the jumper's momentum to zero instantly",
+            "increases the stopping time, reducing the force",
+            "increases the force on the jumper",
+            "makes the jumper lighter"
+          ],
+          "answer": "B",
+          "explanation": "The sand gives way gradually."
+        },
+        {
+          "question": "If the net force on a moving body is zero, the body:",
+          "options": [
+            "slows down gradually and stops",
+            "stops immediately where it is",
+            "keeps moving with constant velocity",
+            "speeds up in the same direction"
+          ],
+          "answer": "C",
+          "explanation": "No net force means no acceleration."
+        },
+        {
+          "question": "A body moving in a circle at constant speed:",
+          "options": [
+            "has no net force on it",
+            "has a non-zero net force on it",
+            "has no inertia at all",
+            "has zero momentum throughout"
+          ],
+          "answer": "B",
+          "explanation": "Its velocity changes direction, so a net force is needed."
+        },
+        {
+          "question": "Mass is a measure of a body's:",
+          "options": [
+            "inertia",
+            "weight on the Moon",
+            "speed",
+            "volume only"
+          ],
+          "answer": "A",
+          "explanation": "A greater mass is harder to accelerate."
+        },
+        {
+          "question": "A constant net force acting on a body causes its momentum to:",
+          "options": [
+            "stay exactly constant",
+            "become zero straight away",
+            "change in a random way",
+            "change at a steady rate"
+          ],
+          "answer": "D",
+          "explanation": "dp/dt = F is constant."
+        },
+        {
+          "question": "When a horse suddenly starts running, a rider who is not holding on tends to fall:",
+          "options": [
+            "forwards",
+            "sideways",
+            "backwards",
+            "straight down"
+          ],
+          "answer": "C",
+          "explanation": "The rider's body tends to stay at rest."
         }
       ]
     },
     {
       "week": 11,
-      "topic": "Laws of Motion – Newton's First & Second Laws, Inertia",
+      "topic": "Laws of Motion – Newton's Third Law, Conservation of Momentum and Connected Bodies",
       "questions": [
         {
-          "question": "Newton's first law is also called the law of:",
+          "question": "Newton's third law states that action and reaction forces are:",
           "options": [
-            "Action-reaction",
-            "Inertia",
-            "Conservation of energy",
-            "Gravity"
+            "equal, opposite and act on different bodies",
+            "equal, opposite and act on the same body",
+            "unequal and act in the same direction",
+            "equal and act in the same direction"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They never cancel because they act on different bodies."
         },
         {
-          "question": "Inertia of a body depends on its:",
+          "question": "A book rests on a table. The reaction to the Earth's gravitational pull on the book is:",
           "options": [
-            "Velocity",
-            "Acceleration",
-            "Mass",
-            "Shape"
+            "the table's upward push on the book",
+            "the book's push on the table",
+            "the book's gravitational pull on the Earth",
+            "air pressure on the book"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The normal force and the weight both act on the book, so they are not a pair."
         },
         {
-          "question": "Newton's second law states F =",
+          "question": "A swimmer moves forwards by:",
           "options": [
-            "ma",
-            "m/a",
-            "m·v",
-            "m·s"
+            "pushing water forwards",
+            "pulling water upwards",
+            "pushing water backwards",
+            "reducing their own weight"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The water pushes the swimmer forwards."
         },
         {
-          "question": "The SI unit of force is:",
+          "question": "When we walk, the forward force on us comes from:",
           "options": [
-            "Newton",
-            "Dyne",
-            "kg",
-            "joule"
+            "the ground, through friction",
+            "our own muscles directly",
+            "the air behind us",
+            "our shoes pushing forwards"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "We push backwards on the ground, and it pushes us forwards."
         },
         {
-          "question": "1 Newton equals:",
+          "question": "A rocket moves forwards because:",
           "options": [
-            "1 kg·m/s",
-            "1 kg·m/s²",
-            "1 kg/m²",
-            "1 kg·m²/s²"
+            "air pushes forwards on its nose",
+            "gravity pulls it upwards into space",
+            "it has no mass once it is launched",
+            "it pushes exhaust gases backwards"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It works even in the vacuum of space."
         },
         {
-          "question": "If a force of 10 N acts on a 2 kg object, the acceleration is:",
+          "question": "The total momentum of a system is conserved when:",
           "options": [
-            "2 m/s²",
+            "the bodies are at rest",
+            "no external force acts on it",
+            "friction is large",
+            "the bodies are heavy"
+          ],
+          "answer": "B",
+          "explanation": "Internal forces cancel in pairs."
+        },
+        {
+          "question": "A 4 kg gun fires a 50 g bullet at 400 m/s. The gun recoils at:",
+          "options": [
+            "50 m/s",
+            "0.5 m/s",
+            "100 m/s",
+            "5 m/s"
+          ],
+          "answer": "D",
+          "explanation": "4 × v = 0.05 × 400."
+        },
+        {
+          "question": "A 2 kg trolley at 3 m/s hits a stationary 1 kg trolley and they stick together. Their common speed is:",
+          "options": [
+            "3 m/s",
+            "2 m/s",
+            "1 m/s",
+            "1.5 m/s"
+          ],
+          "answer": "B",
+          "explanation": "2 × 3 = 3 × v."
+        },
+        {
+          "question": "A stationary bomb explodes into two pieces. Just afterwards, the pieces move:",
+          "options": [
+            "in opposite directions with equal momenta",
+            "in the same direction with equal speeds",
+            "in opposite directions with equal speeds always",
+            "in random directions with any momenta"
+          ],
+          "answer": "A",
+          "explanation": "The total momentum must remain zero."
+        },
+        {
+          "question": "A particle is in equilibrium when:",
+          "options": [
+            "it is always at rest",
+            "only one force acts on it",
+            "the net force on it is zero",
+            "its speed is increasing"
+          ],
+          "answer": "C",
+          "explanation": "It may be at rest or moving with constant velocity."
+        },
+        {
+          "question": "A free-body diagram of a body shows:",
+          "options": [
+            "only the forces acting on that body",
+            "forces the body exerts on others",
+            "all forces in the system",
+            "only gravitational forces"
+          ],
+          "answer": "A",
+          "explanation": "It helps us apply Newton's second law to one body at a time."
+        },
+        {
+          "question": "A 2 kg block is tied behind a 3 kg block on a frictionless floor. A 10 N force pulls the 3 kg block. The acceleration is:",
+          "options": [
             "5 m/s²",
+            "3.3 m/s²",
             "10 m/s²",
-            "20 m/s²"
+            "2 m/s²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "a = 10 ÷ (2 + 3)."
         },
         {
-          "question": "Momentum of a body is:",
+          "question": "In that system (10 N pulling 3 kg and 2 kg blocks), the tension in the string joining them is:",
           "options": [
-            "m/v",
-            "mv",
-            "m+v",
-            "½mv²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Force is the rate of change of:",
-          "options": [
-            "Mass",
-            "Velocity",
-            "Momentum",
-            "Energy"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Impulse equals:",
-          "options": [
-            "Force × displacement",
-            "Force × time",
-            "Force / time",
-            "Work / time"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Impulse has the same units as:",
-          "options": [
-            "Force",
-            "Energy",
-            "Momentum",
-            "Power"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A body of mass 5 kg initially at rest is acted on by force 20 N for 3 s. Final velocity:",
-          "options": [
-            "4 m/s",
-            "8 m/s",
-            "12 m/s",
-            "15 m/s"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The law of inertia is stated correctly by which of the following?",
-          "options": [
-            "Every body continues in its state of rest or uniform motion in a straight line unless compelled by an external force to change that state",
-            "Every action has an equal reaction",
-            "Force equals mass times acceleration",
-            "Momentum is conserved"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If the net external force on a body is zero, the body is:",
-          "options": [
-            "At rest only",
-            "Moving uniformly only",
-            "Either at rest or moving uniformly",
-            "Accelerating"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A cricket player lowers his hands while catching a ball to:",
-          "options": [
-            "Increase force",
-            "Reduce time and increase force",
-            "Increase time and reduce force",
-            "Keep force constant"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "An object of 2 kg moves with velocity 3 m/s. Its momentum is:",
-          "options": [
-            "1.5 kg·m/s",
-            "5 kg·m/s",
-            "6 kg·m/s",
-            "9 kg·m/s"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "When a bus starts suddenly, passengers tend to fall backward. This is due to:",
-          "options": [
-            "Inertia of motion",
-            "Inertia of rest",
-            "Action-reaction",
-            "Friction"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "When a bus stops suddenly, passengers tend to fall forward because of:",
-          "options": [
-            "Inertia of rest",
-            "Inertia of motion",
-            "Gravity",
-            "Friction"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Newton's second law in vector form is:",
-          "options": [
-            "F⃗ = m a⃗",
-            "F⃗ = m/a⃗",
-            "F⃗ = m·v⃗",
-            "F⃗ = m·g"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Force applied on a 10 kg object accelerating at 2 m/s²:",
-          "options": [
-            "5 N",
+            "6 N",
+            "4 N",
             "10 N",
+            "2 N"
+          ],
+          "answer": "B",
+          "explanation": "The string accelerates only the 2 kg block: T = 2 × 2."
+        },
+        {
+          "question": "Masses of 3 kg and 2 kg hang over a frictionless pulley (g = 10 m/s²). Their acceleration is:",
+          "options": [
+            "10 m/s²",
+            "5 m/s²",
+            "2 m/s²",
+            "1 m/s²"
+          ],
+          "answer": "C",
+          "explanation": "a = (3 − 2)g ÷ (3 + 2)."
+        },
+        {
+          "question": "For those masses (3 kg and 2 kg over a pulley, g = 10 m/s²), the tension in the string is:",
+          "options": [
             "20 N",
+            "24 N",
+            "30 N",
             "50 N"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "T = 2m₁m₂g ÷ (m₁ + m₂) = 120 ÷ 5."
         },
         {
-          "question": "If the same force acts on two bodies of different masses, the one with greater mass has:",
+          "question": "A 60 kg person stands in a lift accelerating upwards at 2 m/s² (g = 10 m/s²). The floor pushes on them with:",
           "options": [
-            "Greater acceleration",
-            "Smaller acceleration",
-            "Same acceleration",
-            "Zero acceleration"
+            "720 N",
+            "600 N",
+            "480 N",
+            "120 N"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "N = m(g + a)."
         },
         {
-          "question": "A body weighs 20 N on Earth. Its mass is (g=10 m/s²):",
+          "question": "The same person (60 kg) in a lift accelerating downwards at 2 m/s² feels a normal force of:",
           "options": [
-            "1 kg",
-            "2 kg",
-            "10 kg",
-            "20 kg"
+            "720 N",
+            "600 N",
+            "0 N",
+            "480 N"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "N = m(g − a)."
         },
         {
-          "question": "Dimensional formula of force is:",
+          "question": "The same person (60 kg) in a lift moving upwards at a constant speed feels a normal force of:",
           "options": [
-            "MLT⁻¹",
-            "MLT⁻²",
-            "ML²T⁻²",
-            "ML²T⁻¹"
+            "720 N",
+            "480 N",
+            "600 N",
+            "0 N"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "There is no acceleration, so N = mg."
         },
         {
-          "question": "Newton's first law defines:",
+          "question": "If the lift cable breaks and the lift falls freely, the person's apparent weight is:",
           "options": [
-            "Force and inertia",
-            "Energy",
-            "Momentum",
-            "Work"
+            "zero",
+            "600 N",
+            "1,200 N",
+            "60 N"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Both person and floor fall with acceleration g."
         },
         {
-          "question": "If the impulse delivered to an object is 10 N·s, its change in momentum is:",
+          "question": "A horse pulls a cart forwards. The cart moves because:",
           "options": [
-            "1 kg·m/s",
-            "5 kg·m/s",
-            "10 kg·m/s",
-            "100 kg·m/s"
+            "the horse's pull on the cart is larger than the cart's pull on the horse",
+            "the ground's forward push on the horse is larger than the cart's backward pull",
+            "action and reaction cancel and leave the cart free",
+            "the cart has no inertia at all"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Third-law pairs act on different bodies, so they do not cancel."
         },
         {
-          "question": "A rocket ejects gas to propel itself. This demonstrates:",
+          "question": "A mass hangs at rest from a string. The tension in the string equals:",
           "options": [
-            "First law",
-            "Inertia",
-            "Conservation of momentum and Newton's laws",
-            "Gravity"
+            "zero, as it is at rest",
+            "twice the weight of the mass",
+            "half the weight of the mass",
+            "the weight of the mass"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The forces on the mass are balanced."
+        },
+        {
+          "question": "A person pushes on a wall. The wall:",
+          "options": [
+            "pushes back with a smaller force than the push",
+            "exerts no force at all on the person",
+            "pushes back on the person with an equal force",
+            "pulls the person towards it with equal force"
+          ],
+          "answer": "C",
+          "explanation": "This is Newton's third law."
+        },
+        {
+          "question": "A body explodes into three pieces while at rest. The vector sum of their momenta is:",
+          "options": [
+            "zero",
+            "equal to the largest momentum",
+            "always positive",
+            "impossible to find"
+          ],
+          "answer": "A",
+          "explanation": "Momentum is conserved."
+        },
+        {
+          "question": "A 50 kg skater at rest throws a 2 kg ball forwards at 5 m/s. The skater moves backwards at:",
+          "options": [
+            "5 m/s",
+            "0.2 m/s",
+            "2.5 m/s",
+            "0.02 m/s"
+          ],
+          "answer": "B",
+          "explanation": "50 × v = 2 × 5."
+        },
+        {
+          "question": "The normal force from a horizontal surface on a resting body acts:",
+          "options": [
+            "parallel to the surface",
+            "at 45° to the surface",
+            "in the direction of motion",
+            "perpendicular to the surface"
+          ],
+          "answer": "D",
+          "explanation": "It is a contact force."
         }
       ]
     },
     {
       "week": 12,
-      "topic": "Laws of Motion – Newton's Third Law, Free Body Diagrams",
+      "topic": "Laws of Motion – Friction and Dynamics of Circular Motion",
       "questions": [
         {
-          "question": "Newton's third law states that:",
+          "question": "Static friction:",
           "options": [
-            "Every body has mass",
-            "Every force causes acceleration",
-            "Every action has an equal and opposite reaction",
-            "Force = rate of change of momentum"
+            "always equals its maximum value",
+            "adjusts itself up to a maximum value",
+            "acts only on moving bodies",
+            "is always larger than any applied force"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It matches the applied force until slipping starts."
         },
         {
-          "question": "Action and reaction forces act on:",
+          "question": "The maximum (limiting) static friction is given by:",
           "options": [
-            "Different bodies",
-            "Same body",
-            "Same direction",
-            "Air"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A book resting on a table: reaction to book's weight (gravity) is:",
-          "options": [
-            "Normal force from table",
-            "The pull book exerts on Earth",
-            "Friction",
-            "None"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "When a rocket moves up, the gas is expelled:",
-          "options": [
-            "Upward",
-            "Sideways",
-            "Downward",
-            "Nowhere"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A free body diagram shows:",
-          "options": [
-            "Only friction",
-            "All bodies in the system",
-            "Only gravity",
-            "All forces on one body"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The normal reaction on a body on a horizontal surface equals its weight when:",
-          "options": [
-            "Body is accelerating",
-            "No other vertical force is present",
-            "Surface is smooth only",
-            "There is friction"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A person pushes a wall with 50 N. Force on person is:",
-          "options": [
-            "25 N",
-            "0",
-            "100 N",
-            "50 N"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Two blocks A (2 kg) and B (3 kg) on smooth surface with F=10 N on A pushing B. Acceleration:",
-          "options": [
-            "2 m/s²",
-            "1 m/s²",
-            "3 m/s²",
-            "5 m/s²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In the above, force A exerts on B:",
-          "options": [
-            "4 N",
-            "10 N",
-            "6 N",
-            "12 N"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Tension in a light string attached to a 5 kg mass hanging in equilibrium (g=10 m/s²):",
-          "options": [
-            "25 N",
-            "500 N",
-            "100 N",
-            "50 N"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "When a horse pulls a cart, the cart moves forward because:",
-          "options": [
-            "The ground pushes back on horse enabling net forward force",
-            "Horse exceeds the pull of cart",
-            "Action = reaction on different bodies",
-            "Gravity"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A 2 kg block placed in a lift accelerating up at 2 m/s²; normal reaction is (g=10):",
-          "options": [
-            "16 N",
-            "20 N",
-            "24 N",
-            "40 N"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A 2 kg block in a lift accelerating down at 2 m/s²; normal reaction:",
-          "options": [
-            "20 N",
-            "16 N",
-            "24 N",
-            "40 N"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In a free fall, apparent weight is:",
-          "options": [
+            "μₛN",
+            "μₖN",
             "mg",
-            "2mg",
-            "0",
-            "½mg"
+            "N/μₛ"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "N is the normal reaction."
         },
         {
-          "question": "A stone thrown horizontally hits a wall. The wall exerts force due to:",
+          "question": "Usually, the coefficient of kinetic friction is:",
           "options": [
-            "Newton's third law reaction",
-            "Only air",
-            "Only gravity",
-            "Inertia"
+            "greater than the coefficient of static friction",
+            "equal to the coefficient of static friction",
+            "less than the coefficient of static friction",
+            "always exactly zero"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is easier to keep a body sliding than to start it."
         },
         {
-          "question": "If action force is 20 N, reaction force is:",
+          "question": "A 10 kg box on a level floor has μₛ = 0.4 (g = 10 m/s²). The force needed to just start it moving is:",
           "options": [
-            "10 N",
-            "20 N",
             "40 N",
-            "0"
+            "4 N",
+            "100 N",
+            "25 N"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "f = 0.4 × 100 N."
         },
         {
-          "question": "In static equilibrium, net force equals:",
-          "options": [
-            "mg",
-            "Weight",
-            "Tension",
-            "Zero"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Two masses 3 kg and 5 kg connected by a string over a frictionless pulley (Atwood). Acceleration (g=10):",
-          "options": [
-            "0",
-            "2.5 m/s²",
-            "5 m/s²",
-            "7.5 m/s²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In above Atwood, tension in string:",
-          "options": [
-            "37.5 N",
-            "30 N",
-            "25 N",
-            "50 N"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A man jumps from a boat to the shore. The boat moves backward because of:",
-          "options": [
-            "Gravity",
-            "Friction",
-            "Conservation of momentum (Newton's 3rd law)",
-            "Energy conservation"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "On a smooth inclined plane of angle θ, acceleration of a block sliding down:",
-          "options": [
-            "g",
-            "g tanθ",
-            "g cosθ",
-            "g sinθ"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "On a smooth inclined plane of angle θ, normal reaction on block of mass m:",
-          "options": [
-            "mg",
-            "mg sinθ",
-            "mg cosθ",
-            "mg tanθ"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A 2 kg block on a smooth incline of 30° accelerates at (g=10):",
-          "options": [
-            "2.5 m/s²",
-            "10 m/s²",
-            "7.5 m/s²",
-            "5 m/s²"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A 3 kg mass on a rope pulled up with 45 N; acceleration is (g=10):",
+          "question": "Once that 10 kg box slides with μₖ = 0.3, a horizontal push of 50 N gives it an acceleration of:",
           "options": [
             "5 m/s²",
-            "10 m/s²",
-            "15 m/s²",
-            "0"
+            "3 m/s²",
+            "0.5 m/s²",
+            "2 m/s²"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Net force = 50 − 30 = 20 N, so a = 20 ÷ 10."
         },
         {
-          "question": "In equilibrium, sum of forces on a body equals:",
+          "question": "A box is pushed with 15 N but does not move (μₛN = 40 N). The friction on it is:",
           "options": [
-            "mg",
-            "0",
-            "Maximum force",
-            "Any value"
+            "40 N",
+            "15 N",
+            "0 N",
+            "55 N"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Static friction balances the push."
+        },
+        {
+          "question": "Friction between two surfaces is, to a good approximation, independent of:",
+          "options": [
+            "the normal force",
+            "the nature of the surfaces",
+            "the area of contact",
+            "the roughness of the surfaces"
+          ],
+          "answer": "C",
+          "explanation": "It depends mainly on the normal force and the materials."
+        },
+        {
+          "question": "The angle of repose θ of a surface is related to the coefficient of static friction by:",
+          "options": [
+            "sin θ = μₛ",
+            "tan θ = μₛ",
+            "cos θ = μₛ",
+            "θ = μₛ"
+          ],
+          "answer": "B",
+          "explanation": "At this angle a body is just about to slide."
+        },
+        {
+          "question": "A block rests on a rough slope at angle θ without sliding. The friction on it equals:",
+          "options": [
+            "mg sin θ",
+            "mg cos θ",
+            "mg",
+            "zero"
+          ],
+          "answer": "A",
+          "explanation": "It balances the component of weight along the slope."
+        },
+        {
+          "question": "Compared with sliding friction between the same surfaces, rolling friction is:",
+          "options": [
+            "much larger",
+            "exactly equal",
+            "always zero",
+            "much smaller"
+          ],
+          "answer": "D",
+          "explanation": "This is why wheels and ball bearings are used."
+        },
+        {
+          "question": "Kinetic friction on a sliding body acts:",
+          "options": [
+            "in the same direction as its motion",
+            "perpendicular to the surface it is on",
+            "opposite to its motion relative to the surface",
+            "towards the centre of the Earth always"
+          ],
+          "answer": "C",
+          "explanation": "It opposes relative motion."
+        },
+        {
+          "question": "When a car turns on a level road, the centripetal force is provided by:",
+          "options": [
+            "friction between the tyres and the road",
+            "the weight of the car acting downwards",
+            "the engine's forward driving thrust",
+            "air resistance acting on the car"
+          ],
+          "answer": "A",
+          "explanation": "Centripetal force is not a separate force."
+        },
+        {
+          "question": "The maximum safe speed of a car on a level curve of radius r is:",
+          "options": [
+            "μₛrg",
+            "√(μₛrg)",
+            "√(rg/μₛ)",
+            "μₛ/rg"
+          ],
+          "answer": "B",
+          "explanation": "Friction must supply mv²/r."
+        },
+        {
+          "question": "A car rounds a level curve of radius 40 m with μₛ = 0.4 (g = 10 m/s²). Its maximum safe speed is about:",
+          "options": [
+            "16 m/s",
+            "4 m/s",
+            "160 m/s",
+            "12.6 m/s"
+          ],
+          "answer": "D",
+          "explanation": "√(0.4 × 40 × 10) = √160."
+        },
+        {
+          "question": "Roads are banked at bends so that:",
+          "options": [
+            "cars can travel without any friction at any speed",
+            "rainwater drains towards the centre",
+            "a component of the normal force supplies centripetal force",
+            "the weight of the car is reduced"
+          ],
+          "answer": "C",
+          "explanation": "This reduces reliance on friction."
+        },
+        {
+          "question": "On a road banked at angle θ with no friction needed, the ideal speed v satisfies:",
+          "options": [
+            "tan θ = v²/rg",
+            "sin θ = v²/rg",
+            "tan θ = rg/v²",
+            "cos θ = v/rg"
+          ],
+          "answer": "A",
+          "explanation": "The horizontal component of the normal force gives mv²/r."
+        },
+        {
+          "question": "A curve of radius 50 m is designed for 15 m/s with no friction (g = 10 m/s²). The banking angle is about:",
+          "options": [
+            "45°",
+            "24°",
+            "12°",
+            "65°"
+          ],
+          "answer": "B",
+          "explanation": "tan θ = 225 ÷ 500 = 0.45."
+        },
+        {
+          "question": "A cyclist leans inwards when turning in order to:",
+          "options": [
+            "increase their weight on the road",
+            "reduce air resistance on their body",
+            "speed up as they go round",
+            "provide the centripetal force needed"
+          ],
+          "answer": "D",
+          "explanation": "Leaning tilts the reaction force from the road."
+        },
+        {
+          "question": "Passengers in a turning car feel pushed outwards because:",
+          "options": [
+            "their bodies tend to continue in a straight line",
+            "a real outward force acts on them from the road",
+            "the car's engine pushes them towards the door",
+            "gravity acts sideways while the car turns"
+          ],
+          "answer": "A",
+          "explanation": "This is inertia seen from inside the car."
+        },
+        {
+          "question": "Lubricating oil reduces friction in machines by:",
+          "options": [
+            "making the moving surfaces rougher",
+            "increasing the normal force between parts",
+            "forming a thin layer between moving surfaces",
+            "adding extra weight to the moving parts"
+          ],
+          "answer": "C",
+          "explanation": "Fluid friction is much smaller than dry friction."
+        },
+        {
+          "question": "Without friction between our shoes and the ground, we would:",
+          "options": [
+            "walk much faster",
+            "float upwards",
+            "not be able to walk",
+            "become heavier"
+          ],
+          "answer": "C",
+          "explanation": "Friction pushes us forwards."
+        },
+        {
+          "question": "Tyres are given treads mainly to:",
+          "options": [
+            "maintain grip on wet roads",
+            "reduce the weight of the car",
+            "increase air resistance",
+            "make the tyres last forever"
+          ],
+          "answer": "A",
+          "explanation": "Treads channel water away."
+        },
+        {
+          "question": "A body slides down a rough slope at constant velocity. The kinetic friction on it equals:",
+          "options": [
+            "mg cos θ",
+            "zero",
+            "mg",
+            "mg sin θ"
+          ],
+          "answer": "D",
+          "explanation": "The forces along the slope are balanced."
+        },
+        {
+          "question": "Doubling the normal force between two surfaces makes the limiting friction:",
+          "options": [
+            "halve",
+            "double",
+            "stay the same",
+            "quadruple"
+          ],
+          "answer": "B",
+          "explanation": "f = μN."
+        },
+        {
+          "question": "The centripetal force on a stone whirled on a string is provided by:",
+          "options": [
+            "the stone's weight alone",
+            "friction with the air",
+            "the stone's inertia",
+            "the tension in the string"
+          ],
+          "answer": "D",
+          "explanation": "The string pulls the stone towards the centre."
         }
       ]
     },
