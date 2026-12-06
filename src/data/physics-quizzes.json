@@ -12366,1125 +12366,1125 @@
     },
     {
       "week": 45,
-      "topic": "Revision – Rotational Motion & Gravitation",
+      "topic": "Revision – Units, Measurement and Kinematics",
       "questions": [
         {
-          "id": "p11-w45-q1",
-          "question": "Moment of inertia depends on:",
+          "question": "The number of base quantities in the SI system is:",
           "options": [
-            "Only mass",
-            "Mass and distribution relative to axis",
-            "Only velocity",
-            "Only force"
+            "3",
+            "5",
+            "7",
+            "9"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "They include length, mass, time and electric current."
         },
         {
-          "id": "p11-w45-q2",
-          "question": "MOI of uniform solid sphere about diameter:",
+          "question": "Since force = mass × acceleration, its dimensions are:",
           "options": [
-            "(2/5)MR²",
-            "(2/3)MR²",
-            "MR²",
-            "(1/2)MR²"
+            "[M L² T⁻²]",
+            "[M L T⁻²]",
+            "[M L T⁻¹]",
+            "[M L⁻¹ T⁻²]"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Force = mass × acceleration."
         },
         {
-          "id": "p11-w45-q3",
-          "question": "MOI of thin uniform ring about its axis:",
+          "question": "The number of significant figures in 0.00450 is:",
           "options": [
-            "(1/3)MR²",
-            "½MR²",
-            "(2/5)MR²",
-            "MR²"
+            "3",
+            "2",
+            "5",
+            "6"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Leading zeros are not significant; the trailing zero is."
         },
         {
-          "id": "p11-w45-q4",
-          "question": "MOI of solid disc about its axis:",
+          "question": "The side of a square is measured with a 2% error. The percentage error in its area is:",
           "options": [
-            "MR²",
-            "½MR²",
-            "(2/5)MR²",
-            "(1/3)MR²"
+            "2%",
+            "1%",
+            "8%",
+            "4%"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Percentage errors add when quantities are multiplied."
         },
         {
-          "id": "p11-w45-q5",
-          "question": "Rotational KE = :",
+          "question": "A light-year is a unit of:",
           "options": [
-            "Iω",
-            "½mv²",
-            "½Iω²",
-            "mω²"
+            "time",
+            "speed",
+            "distance",
+            "brightness"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It is the distance light travels in one year."
         },
         {
-          "id": "p11-w45-q6",
-          "question": "Torque τ = :",
+          "question": "A car starts from rest and accelerates at 3 m/s² for 4 s. Its final speed is:",
           "options": [
-            "m·a",
-            "F·v",
-            "r × F",
-            "p/t"
+            "12 m/s",
+            "7 m/s",
+            "0.75 m/s",
+            "24 m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "v = u + at."
         },
         {
-          "id": "p11-w45-q7",
-          "question": "Angular momentum L = :",
+          "question": "That car (rest, 3 m/s² for 4 s) covers a distance of:",
           "options": [
-            "mv",
-            "Iω",
-            "mω",
-            "F × r"
+            "12 m",
+            "24 m",
+            "48 m",
+            "6 m"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "s = ½at² = ½ × 3 × 16."
         },
         {
-          "id": "p11-w45-q8",
-          "question": "Conservation of angular momentum holds when:",
+          "question": "A ball is thrown straight up at 30 m/s (g = 10 m/s²). It reaches its highest point after:",
           "options": [
-            "Net external torque is zero",
-            "Mass changes",
-            "Friction present",
-            "Always"
+            "30 s",
+            "0.3 s",
+            "6 s",
+            "3 s"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "v = u − gt = 0."
         },
         {
-          "id": "p11-w45-q9",
-          "question": "An ice skater pulls in arms → angular velocity:",
+          "question": "That ball (thrown up at 30 m/s) rises to a maximum height of:",
           "options": [
-            "Zero",
-            "Decreases",
-            "Unchanged",
-            "Increases (MOI decreases)"
+            "90 m",
+            "30 m",
+            "45 m",
+            "4.5 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "h = u²/2g."
         },
         {
-          "id": "p11-w45-q10",
-          "question": "Work done by torque W = :",
+          "question": "A stone dropped from rest falls 80 m (g = 10 m/s²). It takes:",
           "options": [
-            "τ/θ",
-            "τ·θ",
-            "F·d",
-            "I·ω"
+            "4 s",
+            "8 s",
+            "2 s",
+            "16 s"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "80 = ½ × 10 × t²."
         },
         {
-          "id": "p11-w45-q11",
-          "question": "Power in rotation P = :",
+          "question": "On a velocity–time graph, the gradient at any instant gives the:",
           "options": [
-            "Iω²",
-            "τ/ω",
-            "τω",
-            "Fω"
+            "displacement",
+            "acceleration",
+            "speed",
+            "jerk"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The area under it gives displacement."
         },
         {
-          "id": "p11-w45-q12",
-          "question": "Rolling without slipping: v_cm = :",
+          "question": "A car travels half a distance at 30 km/h and the other half at 60 km/h. Its average speed is:",
           "options": [
-            "Rω²",
-            "R/ω",
-            "R + ω",
-            "Rω"
+            "45 km/h",
+            "50 km/h",
+            "35 km/h",
+            "40 km/h"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is the harmonic mean: 2 × 30 × 60 ÷ 90."
         },
         {
-          "id": "p11-w45-q13",
-          "question": "Universal law of gravitation: F = :",
+          "question": "Two trains travel in the same direction at 60 km/h and 40 km/h. Their relative speed is:",
           "options": [
-            "Gm₁m₂/r²",
-            "Gm₁m₂/r",
-            "Gm₁m₂·r²",
-            "Gm₁+m₂"
+            "20 km/h",
+            "100 km/h",
+            "50 km/h",
+            "2,400 km/h"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Subtract when moving the same way."
         },
         {
-          "id": "p11-w45-q14",
-          "question": "Value of G ≈ :",
+          "question": "Rain falls vertically at 6 m/s. A cyclist rides at 8 m/s. The rain's speed relative to the cyclist is:",
           "options": [
-            "9.8",
-            "6.67 × 10⁻¹¹ N·m²/kg²",
-            "3 × 10⁸",
-            "1.6 × 10⁻¹⁹"
+            "14 m/s",
+            "2 m/s",
+            "10 m/s",
+            "48 m/s"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "√(6² + 8²)."
         },
         {
-          "id": "p11-w45-q15",
-          "question": "Acceleration due to gravity at Earth's surface ≈ :",
+          "question": "Perpendicular forces of 3 N and 4 N act on a point. The size of their resultant is:",
           "options": [
-            "9.8 m/s²",
-            "10 m/s² always exact",
-            "1.6 m/s²",
-            "0"
+            "7 N",
+            "1 N",
+            "5 N",
+            "12 N"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Pythagoras' theorem."
         },
         {
-          "id": "p11-w45-q16",
-          "question": "At height h above Earth's surface, g' = :",
+          "question": "The scalar product of two perpendicular vectors is:",
           "options": [
-            "g/h",
-            "g(R+h)/R",
-            "g(R/(R+h))²",
-            "g·h"
+            "zero",
+            "the product of their magnitudes",
+            "a vector at right angles to both",
+            "always negative"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "A·B = AB cos 90°."
         },
         {
-          "id": "p11-w45-q17",
-          "question": "Escape velocity from Earth ≈ :",
+          "question": "On level ground with no air resistance, the maximum range of a projectile is achieved at:",
           "options": [
-            "100 m/s",
-            "7.9 km/s",
-            "3×10⁸ m/s",
-            "11.2 km/s"
+            "30°",
+            "60°",
+            "90°",
+            "45°"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "R = u² sin 2θ / g is largest when 2θ = 90°."
         },
         {
-          "id": "p11-w45-q18",
-          "question": "Orbital velocity at Earth's surface ≈ :",
+          "question": "A projectile is launched at 20 m/s at 30° above the horizontal (g = 10 m/s²). Its time of flight is:",
           "options": [
-            "1 km/s",
-            "11.2 km/s",
-            "7.9 km/s",
-            "100 km/s"
+            "4 s",
+            "2 s",
+            "1 s",
+            "3.5 s"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "T = 2u sin θ / g."
         },
         {
-          "id": "p11-w45-q19",
-          "question": "Kepler's 3rd law: T² ∝ :",
+          "question": "A projectile launched at 20 m/s at 45° (g = 10 m/s²) has a range of:",
           "options": [
-            "1/a",
-            "a",
-            "a²",
-            "a³ (semi-major axis cubed)"
+            "20 m",
+            "80 m",
+            "10 m",
+            "40 m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "R = u²/g at 45°."
         },
         {
-          "id": "p11-w45-q20",
-          "question": "A geostationary satellite has period:",
+          "question": "At the highest point of a projectile's path, its velocity is:",
           "options": [
-            "24 hours",
-            "12 hours",
-            "1 hour",
-            "48 hours"
+            "zero in every direction",
+            "horizontal and non-zero",
+            "vertical and downwards",
+            "at 45° to the ground"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The horizontal component never changes."
         },
         {
-          "id": "p11-w45-q21",
-          "question": "Gravitational PE between two masses: U = :",
+          "question": "At the highest point of a projectile's path, its acceleration is:",
           "options": [
-            "Gm₁m₂/r",
-            "-Gm₁m₂/r",
-            "Gm₁m₂r",
-            "-Gm₁m₂r²"
+            "g, downwards",
+            "zero",
+            "g, upwards",
+            "horizontal"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Gravity acts throughout the flight."
         },
         {
-          "id": "p11-w45-q22",
-          "question": "Inside a uniform spherical shell, gravitational field is:",
+          "question": "A body moves at 10 m/s in a circle of radius 5 m. Its centripetal acceleration is:",
           "options": [
-            "Zero",
-            "Constant non-zero",
-            "Varies with r",
-            "Infinite"
+            "2 m/s²",
+            "50 m/s²",
+            "20 m/s²",
+            "0.5 m/s²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "a = v²/r."
         },
         {
-          "id": "p11-w45-q23",
-          "question": "At the center of Earth, effective g is:",
+          "question": "After one full revolution around a circular track, a runner's displacement is:",
           "options": [
-            "9.8 m/s²",
-            "Maximum",
-            "Zero",
-            "6.67×10⁻¹¹"
+            "zero",
+            "2πr",
+            "πr",
+            "2r"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The runner ends where they started."
         },
         {
-          "id": "p11-w45-q24",
-          "question": "Newton's shell theorem says external gravity of a sphere acts as if mass is at:",
+          "question": "In uniform circular motion, which quantity stays constant?",
           "options": [
-            "Surface",
-            "Center",
-            "Rim",
-            "Equator"
+            "Velocity",
+            "Acceleration vector",
+            "Direction of motion",
+            "Speed"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Velocity changes direction all the time."
         },
         {
-          "id": "p11-w45-q25",
-          "question": "If radius of planet doubles (mass same), g becomes:",
+          "question": "The parallax method is used to measure:",
           "options": [
-            "4g",
-            "2g",
-            "g/2",
-            "g/4"
+            "the mass of the Earth",
+            "distances to nearby stars",
+            "the speed of light",
+            "the size of atoms"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It uses the apparent shift of a star against distant background stars."
         }
       ]
     },
     {
       "week": 46,
-      "topic": "Revision – Properties of Solids & Fluids",
+      "topic": "Revision – Laws of Motion",
       "questions": [
         {
-          "id": "p11-w46-q1",
-          "question": "Stress has same dimensions as:",
+          "question": "Newton's first law describes the property of:",
           "options": [
-            "Force",
-            "Pressure",
-            "Energy",
-            "Momentum"
+            "momentum",
+            "impulse",
+            "friction",
+            "inertia"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A body resists changes to its state of motion."
         },
         {
-          "id": "p11-w46-q2",
-          "question": "Strain is:",
+          "question": "The quantitative measure of a body's inertia is its:",
           "options": [
-            "Newton",
-            "Pascal",
-            "Dimensionless",
-            "Joule"
+            "weight",
+            "speed",
+            "mass",
+            "volume"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "More mass means more inertia."
         },
         {
-          "id": "p11-w46-q3",
-          "question": "Young's modulus Y = :",
+          "question": "A force of 12 N acts on a 4 kg mass. Its acceleration is:",
           "options": [
-            "Stress × strain",
-            "Shear stress / shear strain",
-            "Volume stress / volume strain",
-            "Longitudinal stress / longitudinal strain"
+            "3 m/s²",
+            "48 m/s²",
+            "0.33 m/s²",
+            "16 m/s²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a = F/m."
         },
         {
-          "id": "p11-w46-q4",
-          "question": "SI unit of Y:",
+          "question": "A 2 kg ball moving at 5 m/s has momentum:",
           "options": [
-            "N",
-            "Pa (N/m²)",
-            "m²",
-            "J"
+            "2.5 kg m/s",
+            "10 kg m/s",
+            "25 kg m/s",
+            "7 kg m/s"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "p = mv."
         },
         {
-          "id": "p11-w46-q5",
-          "question": "Hooke's law: Stress ∝ :",
+          "question": "A force of 50 N acts for 0.2 s. The impulse is:",
           "options": [
-            "Plastic strain",
-            "Any strain",
-            "Strain (within elastic limit)",
-            "Time"
+            "250 N s",
+            "50.2 N s",
+            "0.004 N s",
+            "10 N s"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Impulse = FΔt."
         },
         {
-          "id": "p11-w46-q6",
-          "question": "Steel is more elastic than rubber because:",
+          "question": "Action and reaction forces in Newton's third law:",
           "options": [
-            "Rubber is inelastic",
-            "Larger Y for steel → resists deformation more",
-            "Steel deforms more",
-            "Rubber has no strain"
+            "act on different bodies",
+            "act on the same body",
+            "always cancel each other",
+            "differ in size"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This is why they do not cancel."
         },
         {
-          "id": "p11-w46-q7",
-          "question": "Bulk modulus B = :",
+          "question": "A 4 kg gun fires a 20 g bullet at 400 m/s. The gun recoils at:",
           "options": [
-            "ρg",
-            "Y/shear",
-            "F/A",
-            "-V(dP/dV)"
+            "20 m/s",
+            "0.2 m/s",
+            "2 m/s",
+            "8 m/s"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "4v = 0.02 × 400."
         },
         {
-          "id": "p11-w46-q8",
-          "question": "Compressibility = :",
+          "question": "A rocket moves forward in space because:",
           "options": [
-            "1/B",
-            "B",
-            "B²",
-            "B⁻²"
+            "the air behind it pushes it",
+            "it pushes against the ground",
+            "exhaust gases are pushed backwards",
+            "gravity pulls it forwards"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Momentum is conserved."
         },
         {
-          "id": "p11-w46-q9",
-          "question": "Poisson's ratio σ = :",
+          "question": "A 50 kg person stands in a lift accelerating upwards at 2 m/s² (g = 10 m/s²). The floor pushes up with:",
           "options": [
-            "shear/volume",
-            "lateral strain / longitudinal strain (both magnitudes)",
-            "stress/strain",
-            "1 always"
+            "600 N",
+            "500 N",
+            "400 N",
+            "100 N"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "N = m(g + a)."
         },
         {
-          "id": "p11-w46-q10",
-          "question": "Pressure at depth h in fluid: P = P₀ + :",
+          "question": "In a lift falling freely, a person's apparent weight is:",
           "options": [
-            "ρgh",
-            "ρ/h",
-            "ρh²",
-            "g/h"
+            "equal to mg",
+            "twice mg",
+            "half mg",
+            "zero"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Both person and lift fall with acceleration g."
         },
         {
-          "id": "p11-w46-q11",
-          "question": "Pascal's law states that pressure applied to enclosed fluid:",
+          "question": "A 10 kg box rests on a floor with μ_s = 0.5 (g = 10 m/s²). The smallest force needed to start it moving is:",
           "options": [
-            "Halves",
-            "Doubles downward",
-            "Vanishes",
-            "Is transmitted undiminished"
+            "5 N",
+            "50 N",
+            "100 N",
+            "20 N"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Limiting friction = μ_s N."
         },
         {
-          "id": "p11-w46-q12",
-          "question": "Hydraulic lift uses:",
+          "question": "Kinetic friction is usually:",
           "options": [
-            "Bernoulli",
-            "Archimedes",
-            "Pascal's law",
-            "Stokes"
+            "greater than limiting static friction",
+            "equal to the normal force",
+            "zero on rough surfaces",
+            "less than limiting static friction"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is easier to keep a body sliding than to start it."
         },
         {
-          "id": "p11-w46-q13",
-          "question": "Archimedes' principle: Buoyant force = :",
+          "question": "The angle of repose θ of a surface is related to μ_s by:",
           "options": [
-            "Pressure × area",
-            "Weight of object",
-            "Density × g",
-            "Weight of displaced fluid"
+            "sin θ = μ_s",
+            "tan θ = μ_s",
+            "cos θ = μ_s",
+            "θ = μ_s"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "A body just starts to slide at this angle."
         },
         {
-          "id": "p11-w46-q14",
-          "question": "An object floats when:",
+          "question": "A car rounds a flat bend of radius 20 m with μ_s = 0.5 (g = 10 m/s²). Its maximum safe speed is:",
           "options": [
-            "Density > fluid density",
-            "Density < fluid density",
-            "Equal masses",
-            "Any"
+            "10 m/s",
+            "100 m/s",
+            "20 m/s",
+            "5 m/s"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "v = √(μrg)."
         },
         {
-          "id": "p11-w46-q15",
-          "question": "Viscosity SI unit:",
+          "question": "On a road banked at angle θ, the ideal speed with no friction needed is given by:",
           "options": [
-            "Pa·s",
-            "N/m",
-            "m²/s",
-            "kg/m³"
+            "v² = rg sin θ",
+            "v² = rg/tan θ",
+            "v² = rg tan θ",
+            "v = rg tan θ"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The normal force provides the centripetal force."
         },
         {
-          "id": "p11-w46-q16",
-          "question": "Bernoulli's equation: P + ½ρv² + ρgh = :",
+          "question": "Blocks of 2 kg and 3 kg in contact are pushed by 10 N on a smooth floor. Their acceleration is:",
           "options": [
-            "ρg",
-            "Zero",
-            "Constant (along streamline)",
-            "Infinite"
+            "2 m/s²",
+            "5 m/s²",
+            "3.3 m/s²",
+            "50 m/s²"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "a = F/(m₁ + m₂)."
         },
         {
-          "id": "p11-w46-q17",
-          "question": "Venturi meter measures:",
+          "question": "For those blocks (10 N pushing the 2 kg block), the force the 2 kg block exerts on the 3 kg block is:",
           "options": [
-            "Flow rate of fluid",
-            "Viscosity",
-            "Density",
-            "Temperature"
+            "4 N",
+            "10 N",
+            "2 N",
+            "6 N"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "3 kg × 2 m/s²."
         },
         {
-          "id": "p11-w46-q18",
-          "question": "Lift on aircraft wing is due to:",
+          "question": "Masses of 3 kg and 2 kg hang over a smooth pulley (g = 10 m/s²). Their acceleration is:",
           "options": [
-            "Gravity",
-            "Pressure difference from Bernoulli",
-            "Buoyancy",
-            "Friction"
+            "10 m/s²",
+            "2 m/s²",
+            "5 m/s²",
+            "1 m/s²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "a = (3 − 2)g/(3 + 2)."
         },
         {
-          "id": "p11-w46-q19",
-          "question": "Stokes' law for sphere in viscous fluid: F = :",
+          "question": "A cricketer moves their hands back while catching a fast ball to:",
           "options": [
-            "ηA",
-            "4πr²",
-            "ρgV",
-            "6πηrv"
+            "decrease the time and increase the force",
+            "increase the ball's momentum",
+            "increase the time and reduce the force",
+            "change the ball's mass"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "F = Δp/Δt."
         },
         {
-          "id": "p11-w46-q20",
-          "question": "Terminal velocity depends on:",
+          "question": "A body is in equilibrium under several concurrent forces when:",
           "options": [
-            "Height only",
-            "Time only",
-            "Size, density of sphere and fluid, η",
-            "Mass only"
+            "their magnitudes are all equal",
+            "their vector sum is zero",
+            "they all act in one direction",
+            "their scalar sum is zero"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "There is then no acceleration."
         },
         {
-          "id": "p11-w46-q21",
-          "question": "Surface tension SI unit:",
+          "question": "When drawing a free-body diagram for one body, you include:",
           "options": [
-            "N·m",
-            "N/m",
-            "Pa",
-            "J/s"
+            "only the forces acting on that body",
+            "the forces the body exerts on others",
+            "all forces in the whole system",
+            "only the weight of the body"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Each body gets its own diagram."
         },
         {
-          "id": "p11-w46-q22",
-          "question": "Capillary rise: h = :",
+          "question": "A horse pulls a cart forward. The horse–cart system accelerates because:",
           "options": [
-            "2T/ρg",
-            "T/(ρg)",
-            "T·ρ·g·r",
-            "2T cosθ/(ρgr)"
+            "the cart pulls the horse forward",
+            "action and reaction cancel out",
+            "the cart has no inertia",
+            "the ground pushes the horse forward"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The external friction from the ground drives the system."
         },
         {
-          "id": "p11-w46-q23",
-          "question": "Water rises in a capillary because:",
+          "question": "Seat belts reduce injuries in a crash mainly by:",
           "options": [
-            "High viscosity",
-            "It doesn't wet glass",
-            "It wets glass (contact angle < 90°)",
-            "High density"
+            "reducing the passenger's mass",
+            "increasing the car's speed",
+            "increasing the time to stop",
+            "removing all friction"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A longer stopping time means a smaller force."
         },
         {
-          "id": "p11-w46-q24",
-          "question": "Mercury in a capillary:",
+          "question": "In base SI units, one newton equals:",
           "options": [
-            "Depresses below reservoir",
-            "Rises above",
-            "Remains same",
-            "Boils"
+            "1 kg m s⁻²",
+            "1 kg m s⁻¹",
+            "1 kg m² s⁻²",
+            "1 kg s⁻²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "F = ma."
         },
         {
-          "id": "p11-w46-q25",
-          "question": "Reynolds number determines:",
+          "question": "For a body in uniform circular motion, the net force acts:",
           "options": [
-            "Laminar vs turbulent flow",
-            "Viscosity only",
-            "Buoyancy",
-            "Pressure"
+            "along the direction of motion",
+            "towards the centre",
+            "away from the centre",
+            "at zero to the radius"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It provides the centripetal acceleration."
         }
       ]
     },
     {
       "week": 47,
-      "topic": "Revision – Thermal Properties & Thermodynamics",
+      "topic": "Revision – Work, Energy, Power and Rotational Motion",
       "questions": [
         {
-          "id": "p11-w47-q1",
-          "question": "Temperature scales: C, F, K relation: T(K) = :",
+          "question": "A force of 10 N at 60° to the motion moves a body 4 m. The work done is:",
           "options": [
-            "°F + 32",
-            "°C - 273.15",
-            "5/9(°F - 32)",
-            "°C + 273.15"
+            "40 J",
+            "34.6 J",
+            "20 J",
+            "10 J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "W = Fs cos θ = 10 × 4 × 0.5."
         },
         {
-          "id": "p11-w47-q2",
-          "question": "Normal human body temp ≈ :",
+          "question": "The work–energy theorem states that the net work done on a body equals its change in:",
           "options": [
-            "100°C",
-            "50°C",
-            "25°C",
-            "37°C"
+            "kinetic energy",
+            "potential energy",
+            "momentum",
+            "mass"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "W_net = ΔK."
         },
         {
-          "id": "p11-w47-q3",
-          "question": "Coefficient of linear expansion α has units:",
+          "question": "A 4 kg mass moving at 3 m/s has kinetic energy:",
           "options": [
-            "m/K",
-            "K",
-            "K⁻¹",
-            "m²"
+            "12 J",
+            "36 J",
+            "6 J",
+            "18 J"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "½ × 4 × 9."
         },
         {
-          "id": "p11-w47-q4",
-          "question": "Linear expansion: ΔL = :",
+          "question": "A spring with k = 400 N/m is compressed by 0.1 m. It stores energy of:",
           "options": [
-            "L₀ ΔT",
-            "L₀ α ΔT",
-            "αΔT",
-            "L₀/α"
+            "4 J",
+            "2 J",
+            "40 J",
+            "20 J"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "½kx²."
         },
         {
-          "id": "p11-w47-q5",
-          "question": "Volume expansion coefficient γ ≈ :",
+          "question": "A crane lifts 100 kg through 10 m in 20 s (g = 10 m/s²). Its power output is:",
           "options": [
-            "3α (isotropic)",
-            "α",
-            "α/3",
-            "2α"
+            "10,000 W",
+            "200 W",
+            "50 W",
+            "500 W"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "mgh/t."
         },
         {
-          "id": "p11-w47-q6",
-          "question": "Water anomaly: max density at:",
+          "question": "A car's engine exerts 500 N while moving at a steady 4 m/s. Its power is:",
           "options": [
-            "0°C",
-            "4°C",
-            "100°C",
-            "-4°C"
+            "125 W",
+            "2,000 W",
+            "504 W",
+            "20,000 W"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "P = Fv."
         },
         {
-          "id": "p11-w47-q7",
-          "question": "Heat required: Q = :",
+          "question": "Two snooker balls collide perfectly elastically. In this collision:",
           "options": [
-            "c/mΔT",
-            "m/cΔT",
-            "mcΔT",
-            "ΔT/(mc)"
+            "momentum and kinetic energy are both conserved",
+            "only kinetic energy is conserved, not momentum",
+            "momentum is lost but kinetic energy is kept",
+            "neither momentum nor kinetic energy is kept"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Bodies separate with no energy loss."
         },
         {
-          "id": "p11-w47-q8",
-          "question": "Specific heat SI unit:",
+          "question": "In every collision between bodies in an isolated system:",
           "options": [
-            "J/K",
-            "kcal",
-            "cal·°C",
-            "J/(kg·K)"
+            "total kinetic energy is conserved",
+            "the bodies always stick together",
+            "total momentum is conserved",
+            "the bodies always stop"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Kinetic energy is conserved only in elastic collisions."
         },
         {
-          "id": "p11-w47-q9",
-          "question": "Latent heat of fusion of ice ≈ :",
+          "question": "A 2 kg trolley at 6 m/s hits a 1 kg trolley at rest and they stick together. Their common speed is:",
           "options": [
-            "334 kJ/kg",
-            "540 kJ/kg",
-            "100 kJ/kg",
-            "4.18 J/g"
+            "4 m/s",
+            "6 m/s",
+            "3 m/s",
+            "12 m/s"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "12 = 3v."
         },
         {
-          "id": "p11-w47-q10",
-          "question": "Latent heat of vaporization of water ≈ :",
+          "question": "Two equal masses collide elastically head-on, one initially at rest. After the collision they:",
           "options": [
-            "2260 kJ/kg",
-            "334 kJ/kg",
-            "100 kJ/kg",
-            "4.18 kJ/kg"
+            "stick together",
+            "both stop",
+            "move off at equal speeds",
+            "exchange velocities"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The moving one stops and the other moves off."
         },
         {
-          "id": "p11-w47-q11",
-          "question": "Thermal conduction rate: Q/t = :",
+          "question": "Friction is a non-conservative force because the work it does:",
           "options": [
-            "A/L",
-            "kΔT",
-            "kAΔT/L",
-            "kAL"
+            "is always zero",
+            "depends on the path taken",
+            "can be fully recovered",
+            "is independent of path"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Gravity is conservative."
         },
         {
-          "id": "p11-w47-q12",
-          "question": "Radiation rate per unit area (Stefan):",
+          "question": "A 1 kg mass is at x = 0 and a 3 kg mass at x = 4 m. The centre of mass is at:",
           "options": [
-            "σT²",
-            "σT",
-            "σ/T",
-            "σT⁴"
+            "x = 2 m",
+            "x = 1 m",
+            "x = 3 m",
+            "x = 4 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "(0 + 12) ÷ 4."
         },
         {
-          "id": "p11-w47-q13",
-          "question": "Wien's law: λ_max·T = :",
+          "question": "A force of 20 N acts perpendicular to a spanner 0.5 m long. The torque is:",
           "options": [
-            "Variable",
-            "Constant b ≈ 2.9×10⁻³ m·K",
-            "Zero",
-            "T²"
+            "40 N m",
+            "10 N m",
+            "20 N m",
+            "0.025 N m"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "τ = rF."
         },
         {
-          "id": "p11-w47-q14",
-          "question": "A perfect blackbody has emissivity:",
+          "question": "A seesaw balances with 20 N at 0.3 m on one side. The force needed at 0.2 m on the other side is:",
           "options": [
-            "1",
-            "0",
-            "0.5",
-            "Negative"
+            "30 N",
+            "20 N",
+            "13.3 N",
+            "6 N"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Clockwise moment = anticlockwise moment."
         },
         {
-          "id": "p11-w47-q15",
-          "question": "Zeroth law of thermodynamics concerns:",
+          "question": "The moment of inertia of a thin ring about its central axis is:",
           "options": [
-            "Entropy",
-            "Energy conservation",
-            "Thermal equilibrium",
-            "Temperature scale"
+            "½MR²",
+            "⅖MR²",
+            "2MR²",
+            "MR²"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "All its mass is at distance R."
         },
         {
-          "id": "p11-w47-q16",
-          "question": "First law of thermodynamics: ΔU = :",
+          "question": "The moment of inertia of a uniform disc about its central axis is:",
           "options": [
-            "Q + W",
-            "Q - W",
-            "W - Q",
-            "Q/W"
+            "MR²",
+            "⅖MR²",
+            "½MR²",
+            "2MR²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Mass is spread between 0 and R."
         },
         {
-          "id": "p11-w47-q17",
-          "question": "Isothermal process: ΔT = :",
+          "question": "A body with moment of inertia I spins at angular speed ω. Its rotational kinetic energy is:",
           "options": [
-            "Constant W",
-            "Variable",
-            "Constant Q",
-            "0"
+            "½Iω²",
+            "Iω",
+            "½Iω",
+            "Iω²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is the rotational form of ½mv²."
         },
         {
-          "id": "p11-w47-q18",
-          "question": "Adiabatic process has Q = :",
+          "question": "For rotation about a fixed axis, the equivalent of F = ma is:",
           "options": [
-            "0",
-            "Variable",
-            "Max",
-            "Constant"
+            "τ = Iω",
+            "τ = Iα",
+            "L = Iα",
+            "τ = mα"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Torque causes angular acceleration."
         },
         {
-          "id": "p11-w47-q19",
-          "question": "Second law of thermodynamics states:",
+          "question": "A skater pulls her arms in while spinning. She spins faster because:",
           "options": [
-            "Energy is not conserved",
-            "Heat flows spontaneously hot → cold",
-            "Entropy decreases",
-            "Work creates heat"
+            "kinetic energy is conserved",
+            "her mass decreases",
+            "friction increases",
+            "angular momentum is conserved"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A smaller I gives a larger ω."
         },
         {
-          "id": "p11-w47-q20",
-          "question": "Carnot engine efficiency η = :",
+          "question": "For a body rolling without slipping, the speed of its centre is:",
           "options": [
-            "T_hot/T_cold",
-            "T_cold/T_hot",
-            "1 - T_cold/T_hot",
-            "1 - T_hot/T_cold"
+            "v = ω/R",
+            "v = ωR²",
+            "v = ωR",
+            "v = 2ωR"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The contact point is momentarily at rest."
         },
         {
-          "id": "p11-w47-q21",
-          "question": "Carnot cycle consists of:",
+          "question": "For a uniform disc rolling without slipping, the fraction of its total kinetic energy that is rotational is:",
           "options": [
-            "4 adiabatic",
-            "4 isothermal",
-            "2 isobaric + 2 isochoric",
-            "2 isothermal + 2 adiabatic"
+            "1/3",
+            "1/2",
+            "2/3",
+            "1/4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Translational ½mv², rotational ¼mv²."
         },
         {
-          "id": "p11-w47-q22",
-          "question": "Entropy change of reversible process: ΔS = :",
+          "question": "Angular momentum L = Iω is measured in SI units of:",
           "options": [
-            "Q_rev/T",
-            "Q × T",
-            "T/Q",
-            "Q + T"
+            "kg m s⁻¹",
+            "kg m² s⁻¹",
+            "kg m² s⁻²",
+            "N m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It is equivalent to J s."
         },
         {
-          "id": "p11-w47-q23",
-          "question": "Entropy of universe in irreversible process:",
+          "question": "A rigid body is in mechanical equilibrium when:",
           "options": [
-            "Constant",
-            "Decreases",
-            "Increases",
-            "Zero"
+            "only the net force is zero",
+            "only the net torque is zero",
+            "it moves at constant speed in a circle",
+            "net force and net torque are both zero"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It then has no linear or angular acceleration."
         },
         {
-          "id": "p11-w47-q24",
-          "question": "No engine can be more efficient than:",
+          "question": "Where g is the same at every point of a body, its centre of gravity:",
           "options": [
-            "Otto",
-            "Carnot",
-            "Diesel",
-            "Rankine"
+            "coincides with its centre of mass",
+            "is always above its centre of mass",
+            "is always outside the body",
+            "does not exist"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They differ only for very large bodies."
         },
         {
-          "id": "p11-w47-q25",
-          "question": "Refrigerator coefficient of performance = :",
+          "question": "A 2 kg ball falls freely from 5 m (g = 10 m/s²). Just before landing its kinetic energy is:",
           "options": [
-            "W/Q_hot",
-            "W/Q_cold",
-            "Q_hot/W",
-            "Q_cold/W"
+            "10 J",
+            "50 J",
+            "100 J",
+            "200 J"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "mgh = 2 × 10 × 5."
         }
       ]
     },
     {
       "week": 48,
-      "topic": "Revision – Kinetic Theory & Oscillations",
+      "topic": "Revision – Gravitation and Mechanical Properties of Matter",
       "questions": [
         {
-          "id": "p11-w48-q1",
-          "question": "Ideal gas equation: PV = :",
+          "question": "If the distance between two masses is doubled, the gravitational force between them becomes:",
           "options": [
-            "RT",
-            "nkT",
-            "nRT",
-            "RT/n"
+            "half as large",
+            "twice as large",
+            "one quarter as large",
+            "four times as large"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "F ∝ 1/r²."
         },
         {
-          "id": "p11-w48-q2",
-          "question": "R (gas constant) ≈ :",
+          "question": "The value of the universal gravitational constant G is about:",
           "options": [
-            "9.8",
-            "1.38×10⁻²³",
-            "6.02×10²³",
-            "8.314 J/(mol·K)"
+            "6.67 × 10⁻¹¹ N m² kg⁻²",
+            "9.8 N m² kg⁻²",
+            "6.67 × 10¹¹ N m² kg⁻²",
+            "1.38 × 10⁻²³ N m² kg⁻²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It was first measured by Cavendish."
         },
         {
-          "id": "p11-w48-q3",
-          "question": "Boltzmann constant k = R/N_A ≈ :",
+          "question": "The value of g at the centre of the Earth is:",
           "options": [
-            "1.38×10⁻²³ J/K",
-            "8.314 J/K",
-            "6.67×10⁻¹¹",
-            "9.8"
+            "9.8 m/s²",
+            "twice its surface value",
+            "infinite",
+            "zero"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Mass pulls equally in all directions."
         },
         {
-          "id": "p11-w48-q4",
-          "question": "Avogadro's number N_A ≈ :",
+          "question": "To leave the Earth completely from its surface, a body needs a speed of about:",
           "options": [
-            "1.38×10⁻²³",
-            "6.02×10²³",
-            "8.314",
-            "9.1×10⁻³¹"
+            "7.9 km/s",
+            "11.2 km/s",
+            "3 km/s",
+            "300 km/s"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It does not depend on the mass of the body."
         },
         {
-          "id": "p11-w48-q5",
-          "question": "Average translational KE per molecule = :",
+          "question": "For a body near the Earth's surface, escape speed v_e and orbital speed v_o satisfy:",
           "options": [
-            "kT",
-            "(3/2)kT",
-            "RT",
-            "(1/2)kT"
+            "v_e = 2v_o",
+            "v_e = v_o",
+            "v_e = √2 v_o",
+            "v_e = v_o/√2"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "11.2 ≈ 1.41 × 7.9."
         },
         {
-          "id": "p11-w48-q6",
-          "question": "RMS speed of gas molecules = :",
+          "question": "A geostationary satellite has an orbital period of:",
           "options": [
-            "√(2RT/M)",
-            "kT/m",
-            "√(3RT/M), which equals √(3kT/m)",
-            "√(RT/M)"
+            "12 hours",
+            "24 hours",
+            "90 minutes",
+            "1 year"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It stays above one point on the equator."
         },
         {
-          "id": "p11-w48-q7",
-          "question": "DOF for monatomic ideal gas:",
+          "question": "A planet four times as far from the Sun as another has an orbital period:",
           "options": [
-            "1",
-            "5",
-            "7",
-            "3"
+            "8 times as long",
+            "4 times as long",
+            "16 times as long",
+            "2 times as long"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "T² ∝ r³, so T ∝ r^(3/2)."
         },
         {
-          "id": "p11-w48-q8",
-          "question": "DOF for diatomic gas at room T:",
+          "question": "Kepler's second law shows that a planet moves fastest when it is:",
           "options": [
-            "7",
-            "3",
-            "5",
-            "2"
+            "farthest from the Sun",
+            "midway along its orbit",
+            "at the same speed everywhere",
+            "closest to the Sun"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Angular momentum is conserved."
         },
         {
-          "id": "p11-w48-q9",
-          "question": "Cv for monatomic gas = :",
+          "question": "Astronauts in an orbiting space station feel weightless because they are:",
           "options": [
-            "(3/2)R",
-            "(5/2)R",
-            "(7/2)R",
-            "R"
+            "beyond the reach of gravity",
+            "made lighter by the vacuum",
+            "in continuous free fall",
+            "pushed up by the station"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Gravity there is still about 90% of its surface value."
         },
         {
-          "id": "p11-w48-q10",
-          "question": "Cp - Cv = :",
+          "question": "If a satellite moves to a larger orbit, its orbital speed:",
           "options": [
-            "0",
-            "2R",
-            "kT",
-            "R (ideal gas)"
+            "decreases",
+            "increases",
+            "stays the same",
+            "becomes zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "v = √(GM/r)."
         },
         {
-          "id": "p11-w48-q11",
-          "question": "γ = Cp/Cv for monatomic ideal gas = :",
+          "question": "The gravitational field inside a uniform hollow spherical shell is:",
           "options": [
-            "5/3",
-            "7/5",
-            "9/7",
-            "1"
+            "the same as at its surface",
+            "zero",
+            "twice its surface value",
+            "infinite"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Pulls from all parts of the shell cancel."
         },
         {
-          "id": "p11-w48-q12",
-          "question": "Mean free path λ = :",
+          "question": "A steel wire 2 m long with area 2 × 10⁻⁶ m² (Y = 2 × 10¹¹ Pa) carries 400 N. It stretches by:",
           "options": [
-            "kT/P",
-            "1/(√2 π d² n)",
-            "v/t",
-            "π d² n"
+            "4 mm",
+            "1 mm",
+            "0.2 mm",
+            "2 mm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "ΔL = FL ÷ (AY)."
         },
         {
-          "id": "p11-w48-q13",
-          "question": "SHM acceleration: a = :",
+          "question": "Hooke's law holds for a material only:",
           "options": [
-            "-ωx",
-            "ω²x",
-            "-ω²x",
-            "Constant"
+            "beyond its breaking point",
+            "after it has yielded",
+            "up to its proportional limit",
+            "for liquids and gases"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Stress is then proportional to strain."
         },
         {
-          "id": "p11-w48-q14",
-          "question": "Spring-mass time period: T = :",
+          "question": "The gauge pressure 20 m below the surface of water (ρ = 1,000 kg/m³, g = 10 m/s²) is:",
           "options": [
-            "√(m/k)",
-            "2π√(k/m)",
-            "2π√(m/k)",
-            "π m/k"
+            "2 × 10⁵ Pa",
+            "2 × 10⁴ Pa",
+            "2 × 10³ Pa",
+            "2 × 10⁶ Pa"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "ρgh."
         },
         {
-          "id": "p11-w48-q15",
-          "question": "Simple pendulum period: T = :",
+          "question": "In a hydraulic press with pistons in the area ratio 1 : 100, a 50 N effort can support:",
           "options": [
-            "2π√(L/g)",
-            "2π√(g/L)",
-            "L/g",
-            "√L"
+            "0.5 N",
+            "5,000 N",
+            "500 N",
+            "50,000 N"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Pascal's law."
         },
         {
-          "id": "p11-w48-q16",
-          "question": "Total energy of SHM: E = :",
+          "question": "A block of density 800 kg/m³ floats in water. The fraction of its volume submerged is:",
           "options": [
-            "½mω²x²",
-            "½mω²A²",
-            "mω²A",
-            "½kA"
+            "20%",
+            "100%",
+            "8%",
+            "80%"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "ρ_body/ρ_water."
         },
         {
-          "id": "p11-w48-q17",
-          "question": "In SHM, KE at displacement x = :",
+          "question": "If the cross-sectional area of a pipe is halved, the speed of an incompressible fluid in it:",
           "options": [
-            "Zero",
-            "½mω²x²",
-            "½mω²A²",
-            "½mω²(A² - x²)"
+            "doubles",
+            "halves",
+            "stays the same",
+            "becomes four times as large"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Av is constant."
         },
         {
-          "id": "p11-w48-q18",
-          "question": "In SHM, max velocity = :",
+          "question": "Water leaves a hole 0.8 m below the surface of a tank (g = 10 m/s²) at:",
           "options": [
-            "ω²A",
-            "ωA",
-            "ωA²",
-            "A/ω"
+            "8 m/s",
+            "16 m/s",
+            "4 m/s",
+            "2 m/s"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "√(2gh)."
         },
         {
-          "id": "p11-w48-q19",
-          "question": "Damped oscillation amplitude decays:",
+          "question": "An aircraft wing produces lift mainly because of:",
           "options": [
-            "Exponentially",
-            "Linearly",
-            "Quadratically",
-            "Doesn't decay"
+            "Archimedes' principle",
+            "Pascal's law",
+            "Bernoulli's principle",
+            "Hooke's law"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Faster air above the wing has lower pressure."
         },
         {
-          "id": "p11-w48-q20",
-          "question": "Resonance condition:",
+          "question": "The terminal velocity of a small sphere falling through a viscous liquid is proportional to:",
           "options": [
-            "Amplitude = 0",
-            "Driving = 0",
-            "Driving freq ≈ natural freq",
-            "Damping = ∞"
+            "r²",
+            "r",
+            "1/r",
+            "r³"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "v_t = 2r²(ρ − σ)g ÷ 9η."
         },
         {
-          "id": "p11-w48-q21",
-          "question": "Forced oscillation steady frequency:",
+          "question": "The viscosity of a liquid generally:",
           "options": [
-            "Zero",
-            "Natural frequency",
-            "Average",
-            "Driving frequency"
+            "increases as temperature rises",
+            "does not depend on temperature",
+            "becomes infinite when heated",
+            "decreases as temperature rises"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Gases behave the opposite way."
         },
         {
-          "id": "p11-w48-q22",
-          "question": "Shock absorbers are designed to be:",
+          "question": "The excess pressure inside a soap bubble is:",
           "options": [
-            "Underdamped",
-            "Critically damped",
-            "Overdamped",
-            "Undamped"
+            "2S/r",
+            "4S/r",
+            "S/r",
+            "8S/r"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A soap film has two surfaces."
         },
         {
-          "id": "p11-w48-q23",
-          "question": "If two SHMs are in phase, resultant amplitude (equal A each):",
+          "question": "Water rises higher in a narrower capillary tube because:",
           "options": [
-            "2A",
-            "A",
-            "0",
-            "A√2"
+            "the height is proportional to radius",
+            "narrow tubes have no surface tension",
+            "gravity is weaker inside narrow tubes",
+            "the height is inversely proportional to radius"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "h = 2S cos θ ÷ (rρg)."
         },
         {
-          "id": "p11-w48-q24",
-          "question": "Phase difference π between same-A SHMs gives amplitude:",
+          "question": "Of solids, liquids and gases, the most compressible are:",
           "options": [
-            "A/2",
-            "2A",
-            "A",
-            "0"
+            "solids",
+            "gases",
+            "liquids",
+            "all equally"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "They have the smallest bulk modulus."
         },
         {
-          "id": "p11-w48-q25",
-          "question": "For a seconds pendulum, T = :",
+          "question": "Gravitational potential energy of a mass m at distance r from the centre of a planet of mass M is:",
           "options": [
-            "4 s",
-            "1 s",
-            "2 s",
-            "0.5 s"
+            "−GMm/r",
+            "GMm/r",
+            "−GMm/r²",
+            "GMm/r²"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is zero at infinity and negative closer in."
         }
       ]
     },
