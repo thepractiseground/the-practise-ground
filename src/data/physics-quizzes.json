@@ -1126,1025 +1126,1125 @@
     },
     {
       "week": 5,
-      "topic": "Motion in a Straight Line – Acceleration, Equations of Motion, Free Fall",
+      "topic": "Motion in a Straight Line – Acceleration, Equations of Motion and Free Fall",
       "questions": [
         {
-          "question": "Acceleration defined as:",
+          "question": "Acceleration is the rate of change of:",
           "options": [
-            "Distance rate",
-            "Speed rate",
-            "Velocity rate",
-            "Velocity squared"
+            "velocity",
+            "displacement",
+            "distance",
+            "mass"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "a = dv/dt; its SI unit is m/s²."
         },
         {
-          "question": "SI unit of acceleration:",
+          "question": "An object's velocity is v = 3t² (m/s, t in s). Its acceleration at t = 2 s is:",
           "options": [
-            "m/s",
-            "m/s³",
-            "m²/s",
-            "m/s²"
+            "6 m/s²",
+            "3 m/s²",
+            "12 m/s²",
+            "24 m/s²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "a = dv/dt = 6t = 12 m/s²."
         },
         {
-          "question": "u=10 m/s, a=5 m/s², t=2s, v=:",
+          "question": "The equations v = u + at and s = ut + ½at² apply only when:",
           "options": [
-            "15 m/s",
-            "20 m/s",
+            "acceleration is constant",
+            "velocity is constant",
+            "the object starts from rest",
+            "the motion is in a circle"
+          ],
+          "answer": "A",
+          "explanation": "They are derived assuming uniform acceleration."
+        },
+        {
+          "question": "A car starts from rest and accelerates at 2 m/s² for 5 s. Its final speed is:",
+          "options": [
+            "2.5 m/s",
+            "7 m/s",
             "25 m/s",
-            "30 m/s"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "First equation of motion:",
-          "options": [
-            "v = u + at",
-            "v = u + at²",
-            "s = ut + ½at²",
-            "v² = u² + 2as"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Second equation of motion:",
-          "options": [
-            "v = u + at",
-            "v² = u² + 2as",
-            "s = ut + ½at²",
-            "s = (u+v)t/2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Third equation of motion:",
-          "options": [
-            "v² = u² + 2as",
-            "s = ut + ½at²",
-            "v = u + at",
-            "s = (u+v)t/2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Gravity acceleration g ≈:",
-          "options": [
-            "9.8 m/s",
-            "9.8 m/s²",
-            "98 m/s²",
-            "0.98 m/s²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Dropped, t=2s, g=10 m/s²:",
-          "options": [
-            "10 m/s",
-            "40 m/s",
-            "30 m/s",
-            "20 m/s"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Thrown up 20 m/s, g=10 m/s²:",
-          "options": [
-            "40 m",
-            "10 m",
-            "20 m",
-            "5 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "10 m/s to 30 m/s in 4s:",
-          "options": [
-            "2.5 m/s²",
-            "5 m/s²",
-            "10 m/s²",
-            "20 m/s²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Starting from rest with uniform acceleration, a body covers 10 m in the 1st second. Distance covered in the 2nd second:",
-          "options": [
-            "10 m",
-            "20 m",
-            "30 m",
-            "5 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Thrown up 20 m/s, max height time, g=10:",
-          "options": [
-            "2 s",
-            "1 s",
-            "3 s",
-            "4 s"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Falls h in time t, 4h time:",
-          "options": [
-            "t",
-            "t/2",
-            "4t",
-            "2t"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Negative acceleration means:",
-          "options": [
-            "No acceleration",
-            "Body must be moving backward",
-            "Acceleration in the negative direction",
-            "Body is at rest"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Initial u, acceleration a, distance s:",
-          "options": [
-            "v² = u² + 2as",
-            "v = u + as",
-            "v = u² + 2as",
-            "v = (u + a)s"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Distance in nth second:",
-          "options": [
-            "∝ n",
-            "∝ n²",
-            "∝ √n",
-            "∝ (2n - 1)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Uniformly accelerated avg vel:",
-          "options": [
-            "2uv/(u+v)",
-            "(u+v)/2",
-            "√(uv)",
-            "u + a"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A ball thrown up at 20 m/s returns to the same point. Time of flight (g = 10 m/s²):",
-          "options": [
-            "2 s",
-            "4 s",
-            "3 s",
-            "1 s"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Highest point velocity:",
-          "options": [
-            "Zero",
-            "Maximum",
-            "g",
             "10 m/s"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "v = 0 + 2 × 5."
         },
         {
-          "question": "Slope of v-t graph:",
+          "question": "That car (from rest, 2 m/s² for 5 s) travels a distance of:",
           "options": [
-            "Displacement",
-            "Distance",
-            "Speed",
-            "Acceleration"
+            "10 m",
+            "25 m",
+            "50 m",
+            "12.5 m"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "s = ½ × 2 × 5²."
         },
         {
-          "question": "Starting from rest with uniform acceleration, a body covers 10 m in the 1st second. Total distance in the first 2 seconds:",
+          "question": "A car moving at 20 m/s brakes uniformly and stops in 4 s. Its acceleration is:",
           "options": [
-            "20 m",
-            "30 m",
+            "5 m/s²",
+            "−80 m/s²",
+            "−5 m/s²",
+            "−0.2 m/s²"
+          ],
+          "answer": "C",
+          "explanation": "a = (0 − 20) ÷ 4."
+        },
+        {
+          "question": "That car (20 m/s to rest in 4 s) travels while braking a distance of:",
+          "options": [
+            "80 m",
             "40 m",
-            "50 m"
+            "20 m",
+            "160 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "s = average velocity × time = 10 × 4."
         },
         {
-          "question": "Decelerate 2 m/s² from 20 m/s:",
+          "question": "An object starts from rest with acceleration 4 m/s². After travelling 50 m, its speed is:",
           "options": [
-            "5 s",
-            "10 s",
-            "15 s",
-            "20 s"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Area under v-t graph:",
-          "options": [
-            "Displacement",
-            "Acceleration",
-            "Speed",
-            "Time"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Free fall 20 m, g=10:",
-          "options": [
-            "10 m/s",
-            "15 m/s",
             "20 m/s",
-            "25 m/s"
+            "200 m/s",
+            "10 m/s",
+            "14 m/s"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "v² = 2as = 400."
         },
         {
-          "question": "Acceleration can be:",
+          "question": "A train speeds up from 10 m/s to 30 m/s over 200 m. Its acceleration is:",
           "options": [
-            "Only positive",
-            "Only negative",
-            "Always zero",
-            "Both"
+            "0.1 m/s²",
+            "4 m/s²",
+            "1 m/s²",
+            "2 m/s²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "a = (30² − 10²) ÷ (2 × 200) = 800 ÷ 400."
+        },
+        {
+          "question": "An object with u = 5 m/s and a = 2 m/s² travels in 4 s a distance of:",
+          "options": [
+            "26 m",
+            "20 m",
+            "36 m",
+            "52 m"
+          ],
+          "answer": "C",
+          "explanation": "s = 5 × 4 + ½ × 2 × 16 = 20 + 16."
+        },
+        {
+          "question": "For uniform acceleration, the average velocity is:",
+          "options": [
+            "(u + v)/2",
+            "(v − u)/2",
+            "u + v",
+            "(u + v)/t"
+          ],
+          "answer": "A",
+          "explanation": "This works only for constant acceleration."
+        },
+        {
+          "question": "If a car's initial speed doubles, its braking distance (same deceleration) becomes:",
+          "options": [
+            "twice as long",
+            "four times as long",
+            "exactly the same",
+            "half as long as before"
+          ],
+          "answer": "B",
+          "explanation": "From v² = u² + 2as, s ∝ u²."
+        },
+        {
+          "question": "An object starting from rest with acceleration 4 m/s² covers in the 3rd second a distance of:",
+          "options": [
+            "18 m",
+            "8 m",
+            "12 m",
+            "10 m"
+          ],
+          "answer": "D",
+          "explanation": "sₙ = u + a(2n − 1)/2 = 0 + 4 × 5 ÷ 2."
+        },
+        {
+          "question": "For an object falling from rest, the distances covered in successive equal time intervals are in the ratio:",
+          "options": [
+            "1 : 2 : 3 : 4",
+            "1 : 4 : 9 : 16",
+            "1 : 3 : 5 : 7",
+            "1 : 1 : 1 : 1"
+          ],
+          "answer": "C",
+          "explanation": "Galileo's law of odd numbers."
+        },
+        {
+          "question": "A ball is dropped from a height of 45 m (g = 10 m/s²). It reaches the ground after:",
+          "options": [
+            "3 s",
+            "4.5 s",
+            "9 s",
+            "2 s"
+          ],
+          "answer": "A",
+          "explanation": "t = √(2h/g) = √9."
+        },
+        {
+          "question": "That ball (dropped from 45 m, g = 10 m/s²) hits the ground at:",
+          "options": [
+            "45 m/s",
+            "30 m/s",
+            "15 m/s",
+            "90 m/s"
+          ],
+          "answer": "B",
+          "explanation": "v = gt = 10 × 3."
+        },
+        {
+          "question": "A ball is thrown straight up at 20 m/s (g = 10 m/s²). The maximum height it reaches is:",
+          "options": [
+            "40 m",
+            "10 m",
+            "2 m",
+            "20 m"
+          ],
+          "answer": "D",
+          "explanation": "h = u²/(2g) = 400 ÷ 20."
+        },
+        {
+          "question": "That ball (thrown up at 20 m/s, g = 10 m/s²) returns to the thrower's hand after:",
+          "options": [
+            "4 s",
+            "2 s",
+            "20 s",
+            "1 s"
+          ],
+          "answer": "A",
+          "explanation": "It takes 2 s to rise and 2 s to fall."
+        },
+        {
+          "question": "At the highest point of a ball thrown vertically upwards, its:",
+          "options": [
+            "velocity and acceleration are both zero",
+            "acceleration is zero but velocity is g",
+            "velocity is zero but acceleration is g downwards",
+            "velocity is g and acceleration is upwards"
+          ],
+          "answer": "C",
+          "explanation": "Gravity keeps acting throughout."
+        },
+        {
+          "question": "Ignoring air resistance, a heavy stone and a light stone dropped together:",
+          "options": [
+            "land with the heavy one first",
+            "land with the light one first",
+            "land at the same time",
+            "never reach the ground"
+          ],
+          "answer": "C",
+          "explanation": "All objects fall with the same acceleration g."
+        },
+        {
+          "question": "A ball falling from rest for 2 s (g = 9.8 m/s²) reaches a speed of:",
+          "options": [
+            "19.6 m/s",
+            "9.8 m/s",
+            "4.9 m/s",
+            "39.2 m/s"
+          ],
+          "answer": "A",
+          "explanation": "v = gt = 9.8 × 2."
+        },
+        {
+          "question": "A ruler dropped between a student's fingers falls 20 cm before she catches it (g = 10 m/s²). Her reaction time is:",
+          "options": [
+            "0.02 s",
+            "2 s",
+            "0.4 s",
+            "0.2 s"
+          ],
+          "answer": "D",
+          "explanation": "t = √(2 × 0.20 ÷ 10) = √0.04."
+        },
+        {
+          "question": "Ignoring air resistance, a ball thrown straight up returns to the thrower's hand with:",
+          "options": [
+            "twice the speed it was thrown",
+            "the same speed as it was thrown",
+            "half the speed it was thrown",
+            "zero speed"
+          ],
+          "answer": "B",
+          "explanation": "The motion is symmetrical."
+        },
+        {
+          "question": "An object moving with constant velocity has an acceleration of:",
+          "options": [
+            "g",
+            "1 m/s²",
+            "its speed",
+            "zero"
+          ],
+          "answer": "D",
+          "explanation": "Its velocity does not change."
+        },
+        {
+          "question": "A stone is thrown downwards and another is dropped from the same height. While in the air, their accelerations are:",
+          "options": [
+            "greater for the thrown one",
+            "equal",
+            "greater for the dropped one",
+            "zero for both"
+          ],
+          "answer": "B",
+          "explanation": "Both accelerate at g; only their initial velocities differ."
         }
       ]
     },
     {
       "week": 6,
-      "topic": "Motion in a Straight Line – Graphs (s-t, v-t, a-t), Relative Motion",
+      "topic": "Motion in a Straight Line – Motion Graphs and Relative Velocity",
       "questions": [
         {
-          "question": "Straight line d-t graph:",
+          "question": "The slope of a velocity–time graph gives the:",
           "options": [
-            "Accelerated",
-            "No motion",
-            "Retarded",
-            "Uniform"
+            "acceleration",
+            "displacement",
+            "distance",
+            "jerk"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a = dv/dt."
         },
         {
-          "question": "Curve d-t graph:",
+          "question": "The area under a velocity–time graph gives the:",
           "options": [
-            "Uniform",
-            "Non-uniform",
-            "No motion",
-            "Rest"
+            "acceleration",
+            "average speed",
+            "force",
+            "displacement"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Area above the axis counts as positive, below as negative."
         },
         {
-          "question": "d-t graph slope:",
+          "question": "The area under an acceleration–time graph gives the:",
           "options": [
-            "Speed",
-            "Velocity",
-            "Acceleration",
-            "Displacement"
+            "displacement",
+            "position",
+            "change in velocity",
+            "change in acceleration"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Δv = ∫a dt."
         },
         {
-          "question": "v-t graph slope:",
+          "question": "A velocity–time graph that is a horizontal line above the axis shows:",
           "options": [
-            "Speed",
-            "Distance",
-            "Acceleration",
-            "Displacement"
+            "constant positive velocity",
+            "constant positive acceleration",
+            "an object at rest",
+            "an object slowing down"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The slope, and so the acceleration, is zero."
         },
         {
-          "question": "Area under v-t graph:",
+          "question": "A straight-line velocity–time graph through the origin with positive slope shows:",
           "options": [
-            "Velocity",
-            "Acceleration",
-            "Time",
-            "Displacement"
+            "uniform velocity from rest",
+            "uniform acceleration from rest",
+            "an object slowing to rest",
+            "zero acceleration"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Velocity increases equally each second."
         },
         {
-          "question": "Curved v-t upward:",
+          "question": "An object speeds up uniformly from 0 to 10 m/s in 5 s. The area under its v–t graph gives a displacement of:",
           "options": [
-            "Uniform",
-            "Constant speed",
-            "Retarded",
-            "Accelerated"
+            "50 m",
+            "2 m",
+            "10 m",
+            "25 m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Area of triangle = ½ × 5 × 10."
         },
         {
-          "question": "Curved v-t downward:",
+          "question": "An object slows uniformly from 10 m/s to rest in 5 s. Its acceleration is:",
           "options": [
-            "Uniform",
-            "Retarded",
-            "Accelerated",
-            "Increasing velocity"
+            "2 m/s²",
+            "−50 m/s²",
+            "−2 m/s²",
+            "−0.5 m/s²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(0 − 10) ÷ 5."
         },
         {
-          "question": "Horizontal v-t line:",
+          "question": "A position–time graph shaped like an upward parabola (x ∝ t²) shows:",
           "options": [
-            "Accelerated",
-            "Retarded",
-            "Uniform",
-            "No motion"
+            "uniform acceleration",
+            "uniform velocity",
+            "an object at rest",
+            "decreasing speed"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The slope increases steadily."
         },
         {
-          "question": "Horizontal a-t line:",
+          "question": "A position–time graph that curves and becomes flatter with time shows an object that is:",
           "options": [
-            "Constant",
-            "Varying",
-            "Zero",
-            "Increasing"
+            "speeding up",
+            "slowing down",
+            "moving at constant speed",
+            "at rest throughout"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Its slope, the velocity, is decreasing."
         },
         {
-          "question": "Relative velocity A wrt B:",
+          "question": "The velocity–time graph of a ball thrown straight up and caught again (upwards positive) is:",
           "options": [
-            "vA - vB",
-            "vA + vB",
-            "vA × vB",
-            "vA / vB"
+            "a horizontal line that stays above the time axis",
+            "a parabola opening upwards from the origin",
+            "a vertical line at the start, then a flat line",
+            "a straight line with negative slope crossing the time axis"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Velocity falls steadily from +u to −u."
         },
         {
-          "question": "Same direction 20, 15 m/s:",
+          "question": "The acceleration–time graph of an object in free fall (upwards positive) is:",
           "options": [
-            "35 m/s",
-            "5 m/s",
-            "25 m/s",
-            "15 m/s"
+            "a horizontal line at −g",
+            "a straight line rising from zero",
+            "a parabola",
+            "a horizontal line at zero"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The acceleration is constant."
         },
         {
-          "question": "Opposite directions 20, 15:",
+          "question": "A velocity–time graph cannot be a vertical line because that would mean:",
           "options": [
-            "5 m/s",
-            "15 m/s",
-            "20 m/s",
-            "35 m/s"
+            "a zero acceleration",
+            "constant velocity",
+            "an infinite acceleration",
+            "the object is at rest"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Velocity cannot change in zero time."
         },
         {
-          "question": "Relative to itself:",
+          "question": "On a velocity–time graph, a part of the line below the time axis shows:",
           "options": [
-            "Infinite",
-            "v",
-            "0",
-            "v²"
+            "the object is slowing down",
+            "the object is at rest",
+            "motion in the negative direction",
+            "a negative mass"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Velocity is negative there."
         },
         {
-          "question": "A ball is dropped inside a train moving with uniform velocity. To a passenger, the ball falls:",
+          "question": "An object is speeding up when its velocity and acceleration:",
           "options": [
-            "Backward at an angle",
-            "Vertically downward",
-            "Forward in a parabola",
-            "Horizontally"
+            "have the same sign",
+            "have opposite signs",
+            "are both zero",
+            "are at right angles"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A negative acceleration with a negative velocity also means speeding up."
         },
         {
-          "question": "Relative velocity relation:",
+          "question": "Two trains move in the same direction at 60 km/h and 40 km/h. The speed of the faster train relative to the slower one is:",
           "options": [
-            "Same as A wrt B",
-            "2x B wrt A",
-            "Negative of B wrt A",
-            "Always zero"
+            "100 km/h",
+            "40 km/h",
+            "50 km/h",
+            "20 km/h"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "v_AB = v_A − v_B."
         },
         {
-          "question": "Steeper d-t curve means:",
+          "question": "Two trains approach each other at 60 km/h and 40 km/h. Their relative speed is:",
           "options": [
-            "Increasing speed",
-            "Decreasing speed",
-            "Constant",
-            "No motion"
+            "20 km/h",
+            "100 km/h",
+            "50 km/h",
+            "2,400 km/h"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Velocities in opposite directions add in magnitude."
         },
         {
-          "question": "Parabolic v-t graph:",
+          "question": "A car at 25 m/s overtakes a lorry at 20 m/s and needs to gain 50 m. It takes:",
           "options": [
-            "Uniform velocity",
-            "No motion",
-            "Constant acceleration",
-            "Variable acceleration"
+            "2 s",
+            "5 s",
+            "25 s",
+            "10 s"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Relative speed is 5 m/s; 50 ÷ 5 = 10 s."
         },
         {
-          "question": "A person walks up a moving escalator in its direction of motion. The person's speed relative to the ground is the:",
+          "question": "Two trains, 100 m and 150 m long, move towards each other at 20 m/s and 30 m/s. They take to pass each other completely:",
           "options": [
-            "Escalator speed only",
-            "Product of the speeds",
-            "Difference of the speeds",
-            "Sum of both speeds"
+            "10 s",
+            "5 s",
+            "2 s",
+            "25 s"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Total length 250 m ÷ relative speed 50 m/s."
         },
         {
-          "question": "Area between v-t curves:",
+          "question": "Two cars 500 m apart drive towards each other at 15 m/s and 10 m/s. They meet after:",
           "options": [
-            "Relative displacement",
-            "Velocity difference",
-            "Time interval",
-            "Acceleration difference"
+            "20 s",
+            "100 s",
+            "50 s",
+            "33 s"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "500 ÷ 25 = 20 s."
         },
         {
-          "question": "Train 30 m/s, stationary observer:",
+          "question": "Two objects moving with equal velocities have position–time graphs that are:",
           "options": [
-            "15 m/s",
-            "30 m/s",
-            "0 m/s",
-            "60 m/s"
+            "perpendicular straight lines",
+            "lines that cross once",
+            "parallel straight lines",
+            "identical curves"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Their relative velocity is zero, so their separation stays constant."
         },
         {
-          "question": "Uniform motion d-t:",
+          "question": "When the position–time lines of two objects cross, the objects are:",
           "options": [
-            "Curved",
-            "Parabolic",
-            "Straight line",
-            "Circular"
+            "at the same position at that time",
+            "moving at the same speed",
+            "both at rest",
+            "moving in opposite directions"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "That is where one meets or overtakes the other."
         },
         {
-          "question": "Negative v-t slope:",
+          "question": "The relative velocity of A with respect to B is defined as:",
           "options": [
-            "Forward",
-            "Deceleration",
-            "Backward",
-            "No motion"
+            "v_B − v_A",
+            "v_A + v_B",
+            "v_A × v_B",
+            "v_A − v_B"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is how A's motion appears to an observer moving with B."
         },
         {
-          "question": "Tangent to d-t graph:",
+          "question": "An object's displacement and distance are equal over an interval only if its velocity–time graph:",
           "options": [
-            "Instantaneous velocity",
-            "Average velocity",
-            "Acceleration",
-            "Displacement"
+            "is always a horizontal line",
+            "does not cross the time axis",
+            "has a negative slope",
+            "passes through the origin"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "If it crosses, the object has turned back."
         },
         {
-          "question": "If v_AB is the velocity of A with respect to B, the velocity of B with respect to A is:",
+          "question": "A position–time graph can never:",
           "options": [
-            "vAB",
-            "2vAB",
-            "vAB/2",
-            "-vAB"
+            "be a straight line",
+            "slope downwards",
+            "turn back in time",
+            "be horizontal"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Time always moves forwards."
         },
         {
-          "question": "Parabolic d-t graph:",
+          "question": "A velocity–time graph shows 4 m/s for 3 s, then −2 m/s for 2 s. The total displacement is:",
           "options": [
-            "Uniform velocity",
-            "Zero acceleration",
-            "Uniformly accelerated",
-            "Variable acceleration"
+            "16 m",
+            "8 m",
+            "12 m",
+            "4 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "12 m forwards minus 4 m back."
         }
       ]
     },
     {
       "week": 7,
-      "topic": "Motion in a Plane – Scalars & Vectors, Vector Addition",
+      "topic": "Motion in a Plane – Scalars, Vectors and Vector Addition",
       "questions": [
         {
-          "question": "Which of the following is a scalar quantity?",
+          "question": "Which is a vector quantity?",
           "options": [
             "Velocity",
-            "Displacement",
             "Speed",
-            "Acceleration"
+            "Mass",
+            "Temperature"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Velocity has both magnitude and direction."
         },
         {
-          "question": "Which of the following is a vector quantity?",
+          "question": "Which is a scalar quantity?",
           "options": [
             "Force",
-            "Temperature",
             "Work",
-            "Mass"
+            "Displacement",
+            "Acceleration"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Work has magnitude only."
         },
         {
-          "question": "The magnitude of the resultant of two vectors of magnitudes 3 and 4 acting at right angles is:",
+          "question": "Two forces of 3 N and 4 N act at right angles. Their resultant is:",
+          "options": [
+            "7 N",
+            "1 N",
+            "12 N",
+            "5 N"
+          ],
+          "answer": "D",
+          "explanation": "√(3² + 4²) = 5 N."
+        },
+        {
+          "question": "The largest possible resultant of forces of 3 N and 4 N is:",
+          "options": [
+            "7 N",
+            "5 N",
+            "1 N",
+            "12 N"
+          ],
+          "answer": "A",
+          "explanation": "When they act in the same direction."
+        },
+        {
+          "question": "The smallest possible resultant of forces of 3 N and 4 N is:",
+          "options": [
+            "0 N",
+            "5 N",
+            "1 N",
+            "7 N"
+          ],
+          "answer": "C",
+          "explanation": "When they act in opposite directions."
+        },
+        {
+          "question": "Two vectors are equal only if they have:",
+          "options": [
+            "the same magnitude in any direction",
+            "the same direction but any magnitude",
+            "the same magnitude and the same direction",
+            "the same starting point only"
+          ],
+          "answer": "C",
+          "explanation": "Their positions do not matter."
+        },
+        {
+          "question": "The magnitude of the resultant of A and B at angle θ is:",
+          "options": [
+            "√(A² + B² + 2AB cos θ)",
+            "√(A² + B² − 2AB cos θ)",
+            "A + B + 2AB cos θ",
+            "√(A² + B²) cos θ"
+          ],
+          "answer": "A",
+          "explanation": "This comes from the parallelogram law."
+        },
+        {
+          "question": "Two forces, each of magnitude F, act at 120° to each other. Their resultant has magnitude:",
+          "options": [
+            "2F",
+            "√3 F",
+            "zero",
+            "F"
+          ],
+          "answer": "D",
+          "explanation": "√(F² + F² + 2F² cos 120°) = √(F²) = F."
+        },
+        {
+          "question": "Two forces, each of magnitude F, act at 60° to each other. Their resultant has magnitude:",
+          "options": [
+            "F",
+            "√3 F",
+            "2F",
+            "√2 F"
+          ],
+          "answer": "B",
+          "explanation": "√(2F² + F²) = √3 F."
+        },
+        {
+          "question": "A vector of magnitude 10 units makes 30° with the x-axis. Its x-component is about:",
+          "options": [
+            "5 units",
+            "10 units",
+            "17.3 units",
+            "8.66 units"
+          ],
+          "answer": "D",
+          "explanation": "10 cos 30° = 10 × 0.866."
+        },
+        {
+          "question": "The y-component of that vector (10 units at 30° to the x-axis) is:",
+          "options": [
+            "8.66 units",
+            "5 units",
+            "10 units",
+            "0 units"
+          ],
+          "answer": "B",
+          "explanation": "10 sin 30° = 5."
+        },
+        {
+          "question": "The magnitude of the vector 3î + 4ĵ is:",
+          "options": [
+            "5",
+            "7",
+            "1",
+            "12"
+          ],
+          "answer": "A",
+          "explanation": "√(9 + 16)."
+        },
+        {
+          "question": "(2î + 3ĵ) + (4î − ĵ) equals:",
+          "options": [
+            "6î + 4ĵ",
+            "−2î + 4ĵ",
+            "6î + 2ĵ",
+            "8î − 3ĵ"
+          ],
+          "answer": "C",
+          "explanation": "Add the components separately."
+        },
+        {
+          "question": "A unit vector has a magnitude of:",
           "options": [
             "1",
-            "12",
-            "7",
-            "5"
+            "0",
+            "any value",
+            "its direction"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is used only to show direction."
         },
         {
-          "question": "If two vectors of equal magnitude P make an angle of 60° with each other, the magnitude of their resultant is:",
+          "question": "The vector 3î + 3ĵ makes an angle with the x-axis of:",
           "options": [
-            "P",
-            "√3 P",
-            "√2 P",
-            "2P"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The resultant of two vectors is maximum when the angle between them is:",
-          "options": [
-            "90°",
-            "45°",
-            "0°",
-            "180°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The resultant of two vectors is minimum when the angle between them is:",
-          "options": [
-            "180°",
-            "90°",
-            "0°",
-            "270°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Two equal vectors have a resultant equal in magnitude to either. The angle between them is:",
-          "options": [
+            "30°",
             "60°",
             "90°",
-            "120°",
-            "180°"
+            "45°"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "tan α = 3/3 = 1."
         },
         {
-          "question": "Vector addition obeys which of the following laws?",
+          "question": "A particle moves from (1, 2) to (4, 6) in metres. The magnitude of its displacement is:",
           "options": [
-            "Commutative only",
-            "Both commutative and associative",
-            "Associative only",
-            "Neither"
+            "7 m",
+            "5 m",
+            "3 m",
+            "10 m"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Δr = 3î + 4ĵ."
         },
         {
-          "question": "A unit vector is a vector whose magnitude is:",
+          "question": "Vector subtraction A − B is the same as:",
           "options": [
-            "0",
-            "Depends on direction",
-            "Variable",
-            "1"
+            "B − A",
+            "A × B",
+            "A + (−B)",
+            "−A − B"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "−B has the same magnitude as B but the opposite direction."
         },
         {
-          "question": "The unit vector along the x-axis is denoted by:",
+          "question": "Multiplying a vector by −2:",
           "options": [
-            "ĵ",
-            "î",
-            "k̂",
-            "r̂"
+            "halves its magnitude and keeps its direction",
+            "doubles its magnitude and reverses its direction",
+            "doubles its magnitude and keeps its direction",
+            "has no effect on its magnitude at all"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A negative scalar reverses the direction."
         },
         {
-          "question": "If A⃗ = 3î + 4ĵ, the magnitude of A⃗ is:",
+          "question": "Vector addition is commutative, which means:",
           "options": [
-            "3",
-            "4",
-            "7",
-            "5"
+            "A + B = B + A",
+            "A + B = A − B",
+            "A + B = AB",
+            "A + B = 0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The order of adding does not matter."
         },
         {
-          "question": "The angle θ that A⃗ = î + ĵ makes with the x-axis is:",
+          "question": "Three forces acting on a body give a zero resultant if they can be represented by:",
           "options": [
-            "0°",
-            "30°",
+            "three parallel lines of equal length",
+            "the three axes x, y and z",
+            "three vectors all in the same direction",
+            "the sides of a closed triangle taken in order"
+          ],
+          "answer": "D",
+          "explanation": "The body is then in equilibrium."
+        },
+        {
+          "question": "Two vectors of unequal magnitude:",
+          "options": [
+            "always add to give zero",
+            "add to give zero at 90°",
+            "can never add to give zero",
+            "add to give zero at 60°"
+          ],
+          "answer": "C",
+          "explanation": "Even when opposite, they leave a difference."
+        },
+        {
+          "question": "A vector with zero magnitude is called a:",
+          "options": [
+            "null (zero) vector",
+            "unit vector",
+            "position vector",
+            "polar vector"
+          ],
+          "answer": "A",
+          "explanation": "For example, A − A."
+        },
+        {
+          "question": "A vector that gives the position of a point from the origin is a:",
+          "options": [
+            "unit vector",
+            "position vector",
+            "null vector",
+            "scalar quantity"
+          ],
+          "answer": "B",
+          "explanation": "It is usually written r."
+        },
+        {
+          "question": "If A and B are at an angle θ, the angle α between the resultant and A is given by:",
+          "options": [
+            "tan α = A sin θ ÷ (B + A cos θ)",
+            "tan α = B cos θ ÷ (A + B sin θ)",
+            "tan α = A ÷ B",
+            "tan α = B sin θ ÷ (A + B cos θ)"
+          ],
+          "answer": "D",
+          "explanation": "This comes from the parallelogram construction."
+        },
+        {
+          "question": "Two forces of 6 N and 8 N act at right angles. Their resultant makes an angle with the 8 N force of about:",
+          "options": [
+            "53°",
             "45°",
+            "37°",
             "90°"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "Null vector has magnitude:",
-          "options": [
-            "0",
-            "1",
-            "Undefined",
-            "∞"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Two vectors are said to be equal if they have:",
-          "options": [
-            "Same magnitude only",
-            "Same direction only",
-            "Same initial point",
-            "Same magnitude and same direction"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The parallelogram law of vector addition gives the resultant R of vectors P and Q inclined at angle θ as:",
-          "options": [
-            "P + Q",
-            "√(P² + Q² − 2PQcosθ)",
-            "√(P² + Q² + 2PQcosθ)",
-            "P² + Q²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Three vectors each of magnitude A are in equilibrium. The angle between any two is:",
-          "options": [
-            "60°",
-            "120°",
-            "90°",
-            "180°"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If |A⃗ + B⃗| = |A⃗ − B⃗|, then the angle between A⃗ and B⃗ is:",
-          "options": [
-            "90°",
-            "45°",
-            "0°",
-            "180°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Which of the following cannot be the resultant of two vectors of magnitudes 3 N and 5 N?",
-          "options": [
-            "9 N",
-            "5 N",
-            "8 N",
-            "2 N"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A vector whose magnitude is same but direction is opposite is called:",
-          "options": [
-            "Unit vector",
-            "Null vector",
-            "Negative vector",
-            "Position vector"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Position vector gives:",
-          "options": [
-            "Speed of the particle",
-            "Displacement from a reference point",
-            "Acceleration",
-            "Force"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Two forces of 5 N each act on a body at 90°. The resultant force is:",
-          "options": [
-            "5 N",
-            "7.5 N",
-            "10 N",
-            "5√2 N"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The triangle law of vector addition applies to:",
-          "options": [
-            "Vectors regardless of type",
-            "Scalars",
-            "Only parallel vectors",
-            "Only equal vectors"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Forces of 3 N and 4 N act at right angles. The angle the resultant makes with the 3 N force is about:",
-          "options": [
-            "37°",
-            "45°",
-            "90°",
-            "53° (tan⁻¹ 4/3)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Displacement is:",
-          "options": [
-            "A scalar",
-            "A vector",
-            "Always positive",
-            "Path length"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Electric current has magnitude and direction but is called a scalar because:",
-          "options": [
-            "It is very small",
-            "It always acts along the wire",
-            "It does not obey vector addition rules",
-            "It is negative"
-          ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "tan α = 6/8 = 0.75, so α ≈ 37°."
         }
       ]
     },
     {
       "week": 8,
-      "topic": "Motion in a Plane – Resolution of Vectors, Dot & Cross Product",
+      "topic": "Motion in a Plane – Projectile Motion",
       "questions": [
         {
-          "question": "The component of a vector A along a direction making angle θ with it is:",
+          "question": "Ignoring air resistance, the horizontal component of a projectile's velocity:",
           "options": [
-            "A sinθ",
-            "A cosθ",
-            "A tanθ",
-            "A/cosθ"
+            "increases steadily",
+            "decreases steadily",
+            "becomes zero at the top",
+            "stays constant"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "No horizontal force acts on it."
         },
         {
-          "question": "If A⃗ = 3î + 4ĵ, its x-component is:",
+          "question": "The path of a projectile (ignoring air resistance) is a:",
           "options": [
-            "7",
+            "circle",
+            "parabola",
+            "straight line",
+            "hyperbola"
+          ],
+          "answer": "B",
+          "explanation": "y depends on x²."
+        },
+        {
+          "question": "The time of flight of a projectile launched with speed u at angle θ on level ground is:",
+          "options": [
+            "u sin θ / g",
+            "2u cos θ / g",
+            "u² sin 2θ / g",
+            "2u sin θ / g"
+          ],
+          "answer": "D",
+          "explanation": "Twice the time taken to reach the top."
+        },
+        {
+          "question": "The maximum height of a projectile is:",
+          "options": [
+            "u² sin 2θ / g",
+            "u² sin²θ / 2g",
+            "2u sin θ / g",
+            "u² / g"
+          ],
+          "answer": "B",
+          "explanation": "From v² = u² − 2gh for the vertical motion."
+        },
+        {
+          "question": "The horizontal range of a projectile on level ground is:",
+          "options": [
+            "u² sin 2θ / g",
+            "u² sin²θ / 2g",
+            "2u sin θ / g",
+            "u cos θ / g"
+          ],
+          "answer": "A",
+          "explanation": "Horizontal speed × time of flight."
+        },
+        {
+          "question": "For a given launch speed, the range is greatest when the launch angle is:",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "answer": "C",
+          "explanation": "sin 2θ is greatest when 2θ = 90°."
+        },
+        {
+          "question": "Projectiles launched at the same speed at 30° and 60° have:",
+          "options": [
+            "equal ranges",
+            "equal maximum heights",
+            "equal times of flight",
+            "different ranges"
+          ],
+          "answer": "A",
+          "explanation": "sin 60° = sin 120°; complementary angles give equal ranges."
+        },
+        {
+          "question": "A ball is launched at 20 m/s at 45° (g = 10 m/s²). Its range is:",
+          "options": [
+            "20 m",
+            "80 m",
+            "28 m",
+            "40 m"
+          ],
+          "answer": "D",
+          "explanation": "R = 400 × sin 90° ÷ 10."
+        },
+        {
+          "question": "That ball (20 m/s at 45°, g = 10 m/s²) reaches a maximum height of:",
+          "options": [
+            "20 m",
+            "10 m",
+            "5 m",
+            "40 m"
+          ],
+          "answer": "B",
+          "explanation": "H = 400 × 0.5 ÷ 20."
+        },
+        {
+          "question": "A ball is launched at 20 m/s at 30° (g = 10 m/s²). Its time of flight is:",
+          "options": [
+            "4 s",
+            "1 s",
+            "2 s",
+            "3.5 s"
+          ],
+          "answer": "C",
+          "explanation": "T = 2 × 20 × 0.5 ÷ 10."
+        },
+        {
+          "question": "That ball (20 m/s at 30°, g = 10 m/s²) reaches a maximum height of:",
+          "options": [
+            "10 m",
+            "5 m",
+            "15 m",
+            "20 m"
+          ],
+          "answer": "B",
+          "explanation": "H = 400 × 0.25 ÷ 20."
+        },
+        {
+          "question": "That ball (20 m/s at 30°, g = 10 m/s²) has a range of about:",
+          "options": [
+            "34.6 m",
+            "40 m",
+            "20 m",
+            "17.3 m"
+          ],
+          "answer": "A",
+          "explanation": "R = 400 × sin 60° ÷ 10 = 40 × 0.866."
+        },
+        {
+          "question": "At the highest point of its path, a projectile's velocity is:",
+          "options": [
+            "zero in every direction",
+            "vertical, equal to u sin θ",
+            "equal to its launch speed u",
+            "horizontal, equal to u cos θ"
+          ],
+          "answer": "D",
+          "explanation": "Only the vertical component has become zero."
+        },
+        {
+          "question": "At the highest point of its path, a projectile's acceleration is:",
+          "options": [
+            "zero in every direction",
+            "g, horizontally forwards",
+            "g, vertically downwards",
+            "less than g, downwards"
+          ],
+          "answer": "C",
+          "explanation": "Gravity acts throughout the flight."
+        },
+        {
+          "question": "A ball is thrown horizontally at 10 m/s from a cliff 45 m high (g = 10 m/s²). It hits the ground after:",
+          "options": [
+            "3 s",
+            "4.5 s",
+            "1 s",
+            "2 s"
+          ],
+          "answer": "A",
+          "explanation": "The vertical motion is free fall: t = √(2 × 45 ÷ 10)."
+        },
+        {
+          "question": "That ball (10 m/s horizontally from 45 m) lands at a horizontal distance from the cliff of:",
+          "options": [
+            "45 m",
+            "30 m",
+            "10 m",
+            "90 m"
+          ],
+          "answer": "B",
+          "explanation": "x = 10 × 3."
+        },
+        {
+          "question": "A ball thrown horizontally at 10 m/s has, after 2 s (g = 10 m/s²), a speed of about:",
+          "options": [
+            "30 m/s",
+            "20 m/s",
+            "10 m/s",
+            "22.4 m/s"
+          ],
+          "answer": "D",
+          "explanation": "vₓ = 10, v_y = 20, so v = √500."
+        },
+        {
+          "question": "One ball is dropped and another is thrown horizontally from the same height at the same moment. They hit level ground:",
+          "options": [
+            "with the dropped one first",
+            "with the thrown one first",
+            "at the same time",
+            "never at the same time"
+          ],
+          "answer": "C",
+          "explanation": "Their vertical motions are identical."
+        },
+        {
+          "question": "If the launch speed of a projectile doubles (same angle), its range becomes:",
+          "options": [
+            "four times as large",
+            "twice as large",
+            "exactly the same",
+            "half as large as before"
+          ],
+          "answer": "A",
+          "explanation": "R ∝ u²."
+        },
+        {
+          "question": "A projectile's maximum possible range for a given speed is 40 m. At that angle (45°), its maximum height is:",
+          "options": [
+            "20 m",
+            "10 m",
+            "40 m",
+            "5 m"
+          ],
+          "answer": "B",
+          "explanation": "At 45°, H = R/4."
+        },
+        {
+          "question": "A projectile's speed is smallest:",
+          "options": [
+            "just after launch",
+            "just before landing",
+            "halfway up",
+            "at the highest point"
+          ],
+          "answer": "D",
+          "explanation": "Only the horizontal component remains there."
+        },
+        {
+          "question": "Air resistance generally makes a projectile's range:",
+          "options": [
+            "shorter",
+            "longer",
+            "unchanged",
+            "infinite"
+          ],
+          "answer": "A",
+          "explanation": "It removes energy from the motion."
+        },
+        {
+          "question": "A projectile's range equals its maximum height when tan θ is:",
+          "options": [
+            "1",
+            "2",
             "4",
-            "5",
-            "3"
+            "0.25"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Setting u² sin 2θ / g = u² sin²θ / 2g gives tan θ = 4, so θ ≈ 76°."
         },
         {
-          "question": "The dot product A⃗·B⃗ of two vectors is:",
+          "question": "For a projectile, the vertical component of velocity at the highest point is:",
           "options": [
-            "AB cosθ",
-            "AB sinθ",
-            "ABtanθ",
-            "A + B"
+            "u sin θ",
+            "u cos θ",
+            "zero",
+            "g"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It changes from positive to negative there."
         },
         {
-          "question": "The cross product A⃗×B⃗ has magnitude:",
+          "question": "The time taken by a projectile to reach its highest point is:",
           "options": [
-            "AB cosθ",
-            "AB sinθ",
-            "AB tanθ",
-            "A + B"
+            "u sin θ / g",
+            "2u sin θ / g",
+            "u cos θ / g",
+            "u / g"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "For perpendicular vectors A⃗ and B⃗:",
-          "options": [
-            "A⃗·B⃗ = AB",
-            "A⃗×B⃗ = 0",
-            "A⃗·B⃗ = 0",
-            "|A⃗×B⃗|=0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For parallel vectors A⃗ and B⃗:",
-          "options": [
-            "A⃗·B⃗ = 0",
-            "A⃗·B⃗ = −AB",
-            "A⃗×B⃗ = 0",
-            "A⃗·B⃗ = ∞"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The dot product is:",
-          "options": [
-            "A vector",
-            "Imaginary",
-            "Zero always",
-            "A scalar"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The cross product is:",
-          "options": [
-            "A vector",
-            "A scalar",
-            "Always zero",
-            "Negative"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "î·î equals:",
-          "options": [
-            "0",
-            "1",
-            "î",
-            "ĵ"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "î×ĵ equals:",
-          "options": [
-            "0",
-            "1",
-            "î",
-            "k̂"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The angle between A⃗ = î + ĵ and B⃗ = î − ĵ is:",
-          "options": [
-            "90°",
-            "45°",
-            "0°",
-            "180°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If A⃗·B⃗ = AB, the angle between them is:",
-          "options": [
-            "180°",
-            "90°",
-            "0°",
-            "45°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The work done by a force F⃗ in displacement s⃗ is:",
-          "options": [
-            "F⃗×s⃗",
-            "F⃗·s⃗",
-            "F·s·tanθ",
-            "F/s"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Torque is defined as:",
-          "options": [
-            "r⃗×F⃗",
-            "F⃗·r⃗",
-            "r⃗+F⃗",
-            "r⃗−F⃗"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For A⃗ = 2î + 3ĵ and B⃗ = î + ĵ, A⃗·B⃗ equals:",
-          "options": [
-            "6",
-            "5",
-            "3",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Vectors are resolved into components because:",
-          "options": [
-            "They look nicer",
-            "It avoids vector notation",
-            "Independent analysis along axes simplifies problems",
-            "Components are scalars"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The magnitude of a vector in 3D with components (a, b, c) is:",
-          "options": [
-            "a + b + c",
-            "a² + b² + c²",
-            "abc",
-            "√(a² + b² + c²)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If A⃗×B⃗ = 0 (both non-zero), then A⃗ and B⃗ are:",
-          "options": [
-            "Parallel or anti-parallel",
-            "Anti-parallel",
-            "Perpendicular",
-            "Random"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The angle between A⃗ and B⃗ when A⃗·B⃗ = −|A⃗||B⃗|:",
-          "options": [
-            "0°",
-            "90°",
-            "45°",
-            "180°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A·B = B·A because the dot product is:",
-          "options": [
-            "Anti-commutative",
-            "Non-associative",
-            "Commutative",
-            "Undefined"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A×B = −B×A because the cross product is:",
-          "options": [
-            "Commutative",
-            "Anti-commutative",
-            "Zero",
-            "Associative only"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If a force 10 N makes 60° with the x-axis, its x-component is:",
-          "options": [
-            "10 N",
-            "5 N",
-            "8.66 N",
-            "0"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If a force 10 N makes 60° with the x-axis, its y-component is:",
-          "options": [
-            "5 N",
-            "10 N",
-            "8.66 N",
-            "0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Area of parallelogram with sides A⃗ and B⃗ equals:",
-          "options": [
-            "|A⃗×B⃗|",
-            "A⃗·B⃗",
-            "|A⃗||B⃗|cosθ",
-            "A+B"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Volume of parallelepiped formed by A⃗, B⃗, C⃗ equals:",
-          "options": [
-            "A⃗·B⃗·C⃗",
-            "A⃗×B⃗×C⃗",
-            "A⃗+B⃗+C⃗",
-            "A⃗·(B⃗×C⃗)"
-          ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Half the total time of flight."
         }
       ]
     },
