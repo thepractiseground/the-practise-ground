@@ -19,3 +19,13 @@
 
 ## Later
 Class 6–8 posters; extend in-guide quizzes after data; WhatsApp Channel; short videos (adult-framed English vocab, tpg-reel Remotion project); GA "Unassigned" spike; restrict `pdf_download` to same-origin links; mark `pdf_download` as a key event (Ari); letter guide examples (done 4 Dec: CBSE 2026-27 section, editor letter, bio-data; PDF pack checklist updated 4 Dec to the CBSE 5-mark split + Class 12 closings note; generator `../_letterpack_build/build_pack.py` needs reportlab<4.3 on Python 3.9 and FD/OUT repointed); mental maths tricks post (pos 6.2, CTR normal for position — content depth, not snippet); Sanskrit pages for new books; Kannada → KSEEB.
+
+## Retention Phase 1 follow-ups (7 Dec 2026)
+- [ ] **Ari:** GA4 → Admin → Custom definitions:
+  - add `lens` (event-scoped)
+  - add `tpg_tester` (user-scoped)
+  - add `tpg_homescreen` (user-scoped)
+  - Claude to remind after merge.
+- [ ] **Ari:** Upstash Redis integration + push env keys in Vercel, then redeploy.
+- [ ] **Ari:** TPG WhatsApp Channel (later).
+- [ ] 4-week check against docs/RETENTION.md targets (~4 weeks after merge), then 8-week check.

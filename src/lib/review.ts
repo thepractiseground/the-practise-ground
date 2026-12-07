@@ -101,12 +101,17 @@ function promote(s: Store, id: string, today: number) {
   }
 }
 
-/** Record an answer given during a review session. */
+/**
+ * Record an answer given during a review session. Before its due day a right
+ * answer leaves the schedule as it is (the gap is what makes it stick); a
+ * wrong answer always sends the question back to "tomorrow".
+ */
 export function recordReviewAnswer(id: string, correct: boolean) {
   if (typeof window === "undefined") return;
   const s = read();
   if (!s[id]) return;
   const today = dayNumber();
+  if (correct && s[id].due > today) return;
   if (correct) promote(s, id, today);
   else s[id] = { ...s[id], box: 0, due: today + INTERVALS[0] };
   write(s);
@@ -124,6 +129,7 @@ function bumpMastered() {
 
 export interface QueueSummary {
   due: ReviewItem[];
+  later: ReviewItem[];
   upcoming: number;
   nextDueIn: number | null; // days until the next item becomes due, if none due now
   mastered: number;
@@ -143,7 +149,8 @@ export function readQueue(): QueueSummary {
     /* ignore */
   }
   const nextDueIn = later.length ? Math.min(...later.map((it) => it.due)) - today : null;
-  return { due, upcoming: later.length, nextDueIn, mastered };
+  later.sort((x, y) => x.due - y.due);
+  return { due, later, upcoming: later.length, nextDueIn, mastered };
 }
 
 /** Turn queue items back into quiz questions (with their ids alongside). */

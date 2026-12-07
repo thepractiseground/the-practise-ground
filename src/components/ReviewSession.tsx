@@ -2,15 +2,25 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import QuizEngine from "@/components/QuizEngine";
-import { readQueue, toQuestions, type QueueSummary } from "@/lib/review";
+import { readQueue, toQuestions, type QueueSummary, type ReviewItem } from "@/lib/review";
 import { track } from "@/lib/progress";
 import type { Lens } from "@/lib/lens";
 
 const SESSION_SIZE = 10;
 
+function groupBySource(items: ReviewItem[]) {
+  const m = new Map<string, { label: string; path: string; n: number }>();
+  for (const it of items) {
+    const g = m.get(it.path) ?? { label: it.label, path: it.path, n: 0 };
+    g.n++;
+    m.set(it.path, g);
+  }
+  return [...m.values()];
+}
+
 export default function ReviewSession() {
   const [queue, setQueue] = useState<QueueSummary | null>(null);
-  const [started, setStarted] = useState(false);
+  const [session, setSession] = useState<{ items: ReviewItem[]; early: boolean } | null>(null);
 
   useEffect(() => {
     setQueue(readQueue());
@@ -18,50 +28,104 @@ export default function ReviewSession() {
 
   if (!queue) return <p className="text-gray-500">Loading your queue…</p>;
 
-  if (started) {
-    const items = queue.due.slice(0, SESSION_SIZE);
-    const { questions, ids } = toQuestions(items);
-    // Use the lens most of these questions came from.
+  if (session) {
+    const { questions, ids } = toQuestions(session.items);
     const counts = new Map<Lens, number>();
-    items.forEach((it) => counts.set(it.lens, (counts.get(it.lens) ?? 0) + 1));
+    session.items.forEach((it) => counts.set(it.lens, (counts.get(it.lens) ?? 0) + 1));
     const lens = [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? "middle";
-    return <QuizEngine questions={questions} reviewIds={ids} mode="review" lens={lens} topic="Review" subject="Review" quizLabel="My review queue" />;
+    return (
+      <>
+        {session.early && (
+          <p className="text-sm text-brand-navy bg-orange-50 border border-orange-200 rounded-xl px-4 py-3 mb-6 max-w-2xl mx-auto">
+            Early practice: these are not due yet. They will still come back on their review day, because the gap is what makes them stick.
+          </p>
+        )}
+        <QuizEngine questions={questions} reviewIds={ids} mode="review" lens={lens} topic="Review" subject="Review" quizLabel="My review queue" />
+      </>
+    );
   }
 
+  const start = (items: ReviewItem[], early: boolean) => {
+    track("review_start", { questions: items.length, early });
+    setSession({ items: items.slice(0, SESSION_SIZE), early });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const due = queue.due.length;
-  const bySource = new Map<string, number>();
-  queue.due.forEach((it) => bySource.set(it.label, (bySource.get(it.label) ?? 0) + 1));
+  const sources = groupBySource([...queue.due, ...queue.later]);
+  const tile = "rounded-xl border p-3 text-center transition-colors";
 
   return (
     <div className="bg-white rounded-2xl shadow-lg p-6 sm:p-8">
-      <div className="grid grid-cols-3 gap-3 mb-6 text-center">
-        <div className="rounded-xl border border-gray-200 p-3"><p className="text-xs uppercase tracking-wide text-gray-500">Due now</p><p className="text-3xl font-bold text-brand-orange">{due}</p></div>
-        <div className="rounded-xl border border-gray-200 p-3"><p className="text-xs uppercase tracking-wide text-gray-500">Coming up</p><p className="text-3xl font-bold text-brand-navy">{queue.upcoming}</p></div>
-        <div className="rounded-xl border border-gray-200 p-3"><p className="text-xs uppercase tracking-wide text-gray-500">Mastered</p><p className="text-3xl font-bold text-green-600">{queue.mastered}</p></div>
+      <div className="grid grid-cols-3 gap-3 mb-6">
+        <button
+          onClick={() => due && start(queue.due, false)}
+          disabled={!due}
+          className={`${tile} ${due ? "border-brand-orange hover:bg-orange-50 cursor-pointer" : "border-gray-200 cursor-default"}`}
+        >
+          <span className="block text-xs uppercase tracking-wide text-gray-500">Due now</span>
+          <span className="block text-3xl font-bold text-brand-orange">{due}</span>
+          {due > 0 && <span className="block text-xs font-semibold text-brand-orange mt-1">Start →</span>}
+        </button>
+        <button
+          onClick={() => queue.upcoming && start(queue.later, true)}
+          disabled={!queue.upcoming}
+          className={`${tile} ${queue.upcoming ? "border-brand-navy/40 hover:bg-gray-50 cursor-pointer" : "border-gray-200 cursor-default"}`}
+        >
+          <span className="block text-xs uppercase tracking-wide text-gray-500">Coming up</span>
+          <span className="block text-3xl font-bold text-brand-navy">{queue.upcoming}</span>
+          {queue.upcoming > 0 && <span className="block text-xs font-semibold text-brand-navy mt-1">Practise early →</span>}
+        </button>
+        <div className={`${tile} border-gray-200`}>
+          <span className="block text-xs uppercase tracking-wide text-gray-500">Mastered</span>
+          <span className="block text-3xl font-bold text-green-600">{queue.mastered}</span>
+        </div>
       </div>
 
       {due > 0 ? (
-        <>
-          <ul className="text-sm text-gray-700 mb-6 space-y-1">
-            {[...bySource.entries()].slice(0, 6).map(([label, n]) => (
-              <li key={label}>• {label}: {n} {n === 1 ? "question" : "questions"}</li>
-            ))}
-          </ul>
-          <button
-            onClick={() => { track("review_start", { due }); setStarted(true); }}
-            className="bg-brand-orange text-white px-8 py-3 rounded-xl font-semibold hover:opacity-85 transition-all"
-          >
-            Start review ({Math.min(due, SESSION_SIZE)} questions)
-          </button>
-        </>
+        <button
+          onClick={() => start(queue.due, false)}
+          className="w-full sm:w-auto bg-brand-orange text-white px-8 py-3 rounded-xl font-semibold hover:opacity-85 transition-all mb-6"
+        >
+          Start review ({Math.min(due, SESSION_SIZE)} questions)
+        </button>
       ) : queue.upcoming > 0 ? (
-        <p className="text-brand-navy font-semibold">
-          Nothing due right now. Your next {queue.upcoming === 1 ? "question comes" : "questions come"} back in {queue.nextDueIn} {queue.nextDueIn === 1 ? "day" : "days"}. Come back then: the gap is what makes it stick.
-        </p>
+        <div className="mb-6">
+          <p className="text-brand-navy mb-3">
+            Nothing is due today. Your next {queue.upcoming === 1 ? "question comes" : "questions come"} back in {queue.nextDueIn} {queue.nextDueIn === 1 ? "day" : "days"}.
+            Coming back then works best, but you can practise them now.
+          </p>
+          <button
+            onClick={() => start(queue.later, true)}
+            className="w-full sm:w-auto bg-brand-navy text-white px-8 py-3 rounded-xl font-semibold hover:opacity-85 transition-all"
+          >
+            Practise my missed questions now ({Math.min(queue.upcoming, SESSION_SIZE)})
+          </button>
+        </div>
       ) : (
-        <p className="text-brand-navy">
+        <p className="text-brand-navy mb-6">
           Your queue is empty. Take any quiz: questions you miss will be saved here for practice. <Link href="/" className="underline font-semibold">Choose a quiz</Link>
         </p>
+      )}
+
+      {sources.length > 0 && (
+        <>
+          <h2 className="text-sm font-bold uppercase tracking-wide text-gray-500 mb-2">Where they came from</h2>
+          <ul className="divide-y divide-gray-100 border border-gray-100 rounded-xl">
+            {sources.map((g) => (
+              <li key={g.path}>
+                <Link
+                  href={g.path}
+                  onClick={() => track("review_source_click", { path: g.path })}
+                  className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-gray-50"
+                >
+                  <span className="text-sm text-gray-800">{g.label}</span>
+                  <span className="text-xs font-semibold text-brand-navy whitespace-nowrap">{g.n} missed · Retake quiz →</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
       <p className="text-xs text-gray-400 mt-6">Saved on this device only. If you clear your browser data, your review queue will be reset.</p>
     </div>

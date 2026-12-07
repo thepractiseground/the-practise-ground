@@ -11,8 +11,11 @@ const HASH = "push:subs";
 const ALLOWED_PUSH_HOSTS = [/^fcm\.googleapis\.com$/, /^updates\.push\.services\.mozilla\.com$/, /\.push\.apple\.com$/, /\.notify\.windows\.com$/];
 export const TOPIC_RE = /^[a-z0-9-]{1,48}$/;
 
+const REDIS_URL = () => process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
+const REDIS_TOKEN = () => process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+
 export function pushConfigured(): boolean {
-  return !!(process.env.KV_REST_API_URL && process.env.KV_REST_API_TOKEN && process.env.VAPID_PRIVATE_KEY && (process.env.VAPID_PUBLIC_KEY || process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY));
+  return !!(REDIS_URL() && REDIS_TOKEN() && process.env.VAPID_PRIVATE_KEY && (process.env.VAPID_PUBLIC_KEY || process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY));
 }
 
 export function validEndpoint(endpoint: unknown): endpoint is string {
@@ -26,9 +29,9 @@ export function validEndpoint(endpoint: unknown): endpoint is string {
 }
 
 async function redis(cmd: (string | number)[]): Promise<unknown> {
-  const res = await fetch(process.env.KV_REST_API_URL as string, {
+  const res = await fetch(REDIS_URL() as string, {
     method: "POST",
-    headers: { Authorization: `Bearer ${process.env.KV_REST_API_TOKEN}`, "content-type": "application/json" },
+    headers: { Authorization: `Bearer ${REDIS_TOKEN()}`, "content-type": "application/json" },
     body: JSON.stringify(cmd),
     cache: "no-store",
   });

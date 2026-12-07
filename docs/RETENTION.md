@@ -64,7 +64,7 @@ North-star metric for investors: **Weekly Active Learners**, i.e. users who fini
    - board readiness for Class 10
    - teacher "This week's set" link
    - Add to Home Screen prompt
-   - anonymous weekly topic reminders (web push; lawyer check before launch)
+   - anonymous weekly topic reminders (web push). No legal review needed (Ari, 7 Dec 2026). Live once the Upstash + env keys are set in Vercel.
    - Weekly Active Learners + tester tag (`?tester=1`)
 2. **Phase 2:** Duel Mode + Rematch, XP and ranked ladder (by accuracy), Mastery Map, 5–7 lens with parent summary.
 3. **Phase 3:** practice area + hidden Mochi room + boss, free Exam Season Pass (rewards never expire), "Beat my score" links, Language lens.
@@ -72,7 +72,11 @@ North-star metric for investors: **Weekly Active Learners**, i.e. users who fini
 Out of scope (needs a server holding children's data): squads, leaderboards, live mocks, parent/teacher dashboards.
 Never: loot boxes, paid passes, energy limits, rank decay, rewards for logging in or time spent. Rewards come only from correct answers and mastery.
 
-Ari to do: create the TPG WhatsApp Channel; legal check on anonymous push; testers use the `?tester=1` link.
+Ari to do:
+- Add the Upstash Redis integration and the push env keys in Vercel.
+- Register GA4 custom definitions `lens` (event) and `tpg_tester` (user).
+- Create the TPG WhatsApp Channel (later).
+- Testers open TPG once with `?tester=1`.
 
 ## Answer key placement (Dec 2026)
 The server-rendered answer key (`QuizQuestionList`) sits **below** the quiz, labelled "Answer key: check your answers after you finish". It stays in the HTML for indexing (added 19 Nov 2026 for thin-content / "with answers" intent). Never show it to crawlers but hide it from users (cloaking). Judge it with `answer_key_open` vs `quiz_complete`: many opens with `finished_this_visit=false` and `done_before=false` = students reading answers instead of practising.
