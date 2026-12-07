@@ -4,9 +4,9 @@ import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
-  title: "Free CBSE Quizzes, Class 5-10 Maths, Science, English",
+  title: "Free CBSE Quizzes, Class 5-12 Maths, Science, English",
   description:
-    "Free CBSE-aligned quizzes for Class 5 to 10. 23,400+ questions covering English grammar, Maths, and Science. Weekly practice, instant scores, no sign-up. Perfect for CBSE board exam preparation.",
+    "Free CBSE-aligned quizzes for Class 5 to 12. 36,000+ questions in English, Maths, Science, Physics, Chemistry and Biology. Weekly practice, instant scores, no sign-up.",
   keywords: [
     "CBSE quiz practice",
     "CBSE class 8 English quiz",
@@ -21,11 +21,14 @@ export const metadata: Metadata = {
     "class 5 CBSE quiz",
     "class 6 CBSE practice",
     "class 7 CBSE questions",
+    "CBSE class 11 physics quiz",
+    "CBSE class 12 chemistry MCQ",
+    "CBSE class 12 biology MCQ",
   ],
   openGraph: {
-    title: "Free CBSE Quiz Practice — Class 5-10 | The Practise Ground",
+    title: "Free CBSE Quiz Practice — Class 5-12 | The Practise Ground",
     description:
-      "23,400+ free CBSE-aligned quiz questions for Class 5-10 in English, Maths & Science. Instant scoring, no sign-up.",
+      "36,000+ free CBSE-aligned quiz questions for Class 5-12 in English, Maths, Science, Physics, Chemistry and Biology. Instant scoring, no sign-up.",
     url: "https://www.thepractiseground.in/quiz/cbse",
     siteName: "The Practise Ground",
     locale: "en_IN",
@@ -36,7 +39,7 @@ export const metadata: Metadata = {
   },
 };
 
-const grades = [5, 6, 7, 8, 9, 10];
+const grades = [5, 6, 7, 8, 9, 10, 11, 12];
 
 const subjects = [
   {
@@ -45,6 +48,7 @@ const subjects = [
     color: "from-orange-500 to-amber-500",
     bgColor: "bg-orange-500",
     hoverBg: "hover:bg-orange-600",
+    grades: [5, 6, 7, 8, 9, 10, 11, 12],
     path: (g: number) => `/quiz/${g}`,
     topics: "Grammar, Vocabulary, Comprehension, Writing, Sentence Structure",
   },
@@ -54,6 +58,7 @@ const subjects = [
     color: "from-emerald-500 to-teal-500",
     bgColor: "bg-emerald-500",
     hoverBg: "hover:bg-emerald-600",
+    grades: [5, 6, 7, 8, 9, 10, 11, 12],
     path: (g: number) => `/quiz/maths/${g}`,
     topics: "Arithmetic, Algebra, Geometry, Trigonometry, Statistics",
   },
@@ -63,8 +68,39 @@ const subjects = [
     color: "from-purple-500 to-indigo-500",
     bgColor: "bg-purple-500",
     hoverBg: "hover:bg-purple-600",
+    grades: [5, 6, 7, 8, 9, 10],
     path: (g: number) => `/quiz/science/${g}`,
     topics: "Physics, Chemistry, Biology, Environmental Science",
+  },
+  {
+    name: "Physics",
+    emoji: "⚛️",
+    color: "from-sky-500 to-blue-600",
+    bgColor: "bg-sky-600",
+    hoverBg: "hover:bg-sky-700",
+    grades: [11, 12],
+    path: (g: number) => `/quiz/physics/${g}`,
+    topics: "Mechanics, Electricity, Magnetism, Optics, Modern Physics",
+  },
+  {
+    name: "Chemistry",
+    emoji: "⚗️",
+    color: "from-amber-500 to-orange-600",
+    bgColor: "bg-amber-600",
+    hoverBg: "hover:bg-amber-700",
+    grades: [11, 12],
+    path: (g: number) => `/quiz/chemistry/${g}`,
+    topics: "Physical, Inorganic and Organic Chemistry",
+  },
+  {
+    name: "Biology",
+    emoji: "🧬",
+    color: "from-green-500 to-emerald-600",
+    bgColor: "bg-green-600",
+    hoverBg: "hover:bg-green-700",
+    grades: [11, 12],
+    path: (g: number) => `/quiz/biology/${g}`,
+    topics: "Cell Biology, Physiology, Genetics, Evolution, Ecology",
   },
 ];
 
@@ -75,7 +111,7 @@ export default function CbseLandingPage() {
       <section className="relative overflow-hidden py-16 sm:py-20">
         <HeroImage
           src="/images/og/og-english.png"
-          alt="CBSE quiz practice for Class 5 to 10"
+          alt="CBSE quiz practice for Class 5 to 12"
           overlay={0.65}
         />
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 text-center">
@@ -87,10 +123,10 @@ export default function CbseLandingPage() {
             Free CBSE Practice Quizzes
           </h1>
           <p className="text-lg sm:text-xl text-white/85 max-w-2xl mx-auto mb-4">
-            23,400+ questions aligned with the CBSE curriculum for Class 5 to 10. English, Maths &amp; Science — all free, no sign-up required.
+            36,000+ questions aligned with the CBSE curriculum for Class 5 to 12. English, Maths, Science, Physics, Chemistry &amp; Biology — all free, no sign-up required.
           </p>
           <p className="text-white/60 text-sm max-w-xl mx-auto mb-8">
-            Our questions cover topics from the NCERT syllabus and are reviewed by experienced CBSE educators to ensure relevance and accuracy.
+            Our questions cover topics from the NCERT books used in CBSE schools and are checked for accuracy, with explanations on many quizzes.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="#subjects" className="bg-white text-brand-navy font-bold px-6 py-3 rounded-xl hover:bg-gray-100 transition-colors">
@@ -123,8 +159,8 @@ export default function CbseLandingPage() {
                   </div>
                 </div>
               </div>
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-                {grades.map((g) => (
+              <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
+                {subject.grades.map((g) => (
                   <Link
                     key={`${subject.name}-${g}`}
                     href={subject.path(g)}
@@ -148,14 +184,25 @@ export default function CbseLandingPage() {
           <p className="text-gray-500 text-center mb-10 max-w-lg mx-auto">
             Select your class to see all available subjects and weekly quizzes.
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {grades.map((g) => (
               <div key={g} className="bg-gray-50 rounded-2xl p-5 text-center border border-gray-200">
                 <p className="text-2xl font-bold text-brand-navy mb-3">Class {g}</p>
                 <div className="space-y-2">
                   <Link href={`/quiz/${g}`} className="block text-sm text-brand-orange hover:underline font-medium">English</Link>
                   <Link href={`/quiz/maths/${g}`} className="block text-sm text-emerald-600 hover:underline font-medium">Maths</Link>
-                  <Link href={`/quiz/science/${g}`} className="block text-sm text-purple-600 hover:underline font-medium">Science</Link>
+                  {g <= 10 ? (
+                    <Link href={`/quiz/science/${g}`} className="block text-sm text-purple-600 hover:underline font-medium">Science</Link>
+                  ) : (
+                    <>
+                      <Link href={`/quiz/physics/${g}`} className="block text-sm text-sky-700 hover:underline font-medium">Physics</Link>
+                      <Link href={`/quiz/chemistry/${g}`} className="block text-sm text-amber-700 hover:underline font-medium">Chemistry</Link>
+                      <Link href={`/quiz/biology/${g}`} className="block text-sm text-green-700 hover:underline font-medium">Biology</Link>
+                    </>
+                  )}
+                  {(g === 10 || g === 12) && (
+                    <Link href="/board-exam-revision" className="block text-sm text-brand-orange hover:underline font-semibold">Board revision</Link>
+                  )}
                 </div>
               </div>
             ))}
@@ -189,13 +236,13 @@ export default function CbseLandingPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <h2 className="text-2xl font-bold text-brand-navy mb-4">About CBSE Practice on The Practise Ground</h2>
           <p className="text-gray-600 mb-4">
-            The Central Board of Secondary Education (CBSE) is India&apos;s largest education board, with over 25,000 affiliated schools. Our quizzes are designed to supplement CBSE classroom learning by covering key topics from the NCERT syllabus across English, Maths, and Science for Class 5 through 10.
+            The Central Board of Secondary Education (CBSE) is India&apos;s largest education board, with over 25,000 affiliated schools. Our quizzes are designed to supplement CBSE classroom learning by covering key topics from the NCERT syllabus: English, Maths and Science for Class 5 to 10, and English, Maths, Physics, Chemistry and Biology for Class 11 and 12.
           </p>
           <p className="text-gray-600 mb-4">
             Each subject has 52 weeks of content per class — that&apos;s a full year of structured practice. Whether your child is preparing for periodic tests, half-yearly exams, or the CBSE board examinations, consistent weekly practice builds the confidence and knowledge they need to succeed.
           </p>
           <p className="text-gray-600">
-            All content is written by experienced educators, reviewed for accuracy, and completely free. No sign-up required — just pick a class, choose a subject, and start practising.
+            All content is checked for accuracy against the NCERT books and is completely free. No sign-up required — just pick a class, choose a subject, and start practising.
           </p>
         </div>
       </section>
@@ -222,9 +269,9 @@ export default function CbseLandingPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "CollectionPage",
-            name: "Free CBSE Practice Quizzes — Class 5-10",
+            name: "Free CBSE Practice Quizzes — Class 5-12",
             description:
-              "23,400+ free CBSE-aligned quiz questions for Class 5-10 in English, Maths & Science. Aligned with NCERT syllabus.",
+              "36,000+ free CBSE-aligned quiz questions for Class 5-12 in English, Maths, Science, Physics, Chemistry and Biology. Aligned with the NCERT syllabus.",
             url: "https://www.thepractiseground.in/quiz/cbse",
             provider: {
               "@type": "EducationalOrganization",
