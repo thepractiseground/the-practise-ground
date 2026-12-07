@@ -35,7 +35,7 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
       ? `Parents: get one practice reminder a week for ${label}. No sign-up, and no name, email or phone number is collected.`
       : lens === "language"
       ? `One reminder a week to keep your ${label} going. No sign-up, and nothing that identifies you is stored.`
-      : `Get one reminder a week when there is new ${label} practice and questions due for review. No sign-up, and nothing that identifies you is stored.`;
+      : `Get one reminder a week to practise ${label} and go over the questions you missed. No sign-up, and nothing that identifies you is stored.`;
 
   return (
     <div className="bg-white border border-gray-200 rounded-2xl p-6 mb-8 text-center shadow-sm">
@@ -53,7 +53,7 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
           >
             Remind me weekly
           </button>
-          <p className="text-xs text-gray-500 mt-2">Turn it off any time from the bell icon next to the address bar.</p>
+          <p className="text-xs text-gray-500 mt-2">Turn it off any time in your browser's site settings.</p>
         </div>
       )}
       {remind === "done" && <p className="text-green-700 font-semibold mb-3">Done. You will get one reminder a week.</p>}
