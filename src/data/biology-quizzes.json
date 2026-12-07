@@ -17988,1025 +17988,1125 @@
     },
     {
       "week": 13,
-      "topic": "Principles of Inheritance - Sex Determination, Sex-linked Inheritance",
+      "topic": "Principles of Inheritance and Variation – Codominance, Multiple Alleles, Polygenic Inheritance and Pleiotropy",
       "questions": [
         {
-          "question": "In humans, sex is determined by:",
+          "question": "When the F₁ resembles both parents, with both alleles fully expressed, this is called:",
           "options": [
-            "Environmental factors",
-            "Chromosomes (XY system in males, XX in females)",
-            "The mother's genes only",
-            "Hormone levels during fetal development"
+            "incomplete dominance",
+            "codominance",
+            "complete dominance",
+            "epistasis"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The ABO blood groups are a good example."
         },
         {
-          "question": "A sex-linked trait is controlled by:",
+          "question": "The ABO blood groups in humans are controlled by the gene:",
           "options": [
-            "Mitochondrial genes",
-            "Genes on autosomal chromosomes",
-            "Genes located on sex chromosomes",
-            "Environmental factors"
+            "I",
+            "T",
+            "R",
+            "B"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The gene has three alleles: Iᴬ, Iᴮ and i."
         },
         {
-          "question": "Color blindness in humans is an example of:",
+          "question": "The gene I that controls ABO blood groups codes for the sugar polymers on the surface of:",
           "options": [
-            "X-linked recessive trait",
-            "Autosomal dominant trait",
-            "Y-linked trait",
-            "Mitochondrial inheritance"
+            "white blood cells",
+            "platelets",
+            "nerve cells",
+            "red blood cells"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The kind of sugar decides the blood group."
         },
         {
-          "question": "A carrier female for color blindness has the genotype:",
+          "question": "Which allele of gene I produces no sugar on the red blood cell surface?",
           "options": [
-            "X^c Y",
-            "X^c X^c",
-            "X^N X^N",
-            "X^N X^c"
+            "Iᴬ",
+            "Iᴮ",
+            "i",
+            "both Iᴬ and Iᴮ"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Iᴬ and Iᴮ each produce a slightly different sugar."
         },
         {
-          "question": "A color-blind male has the genotype:",
+          "question": "A person with genotype IᴬIᴮ has blood group:",
           "options": [
-            "X^c Y",
-            "X^N Y",
-            "X^c X^c",
-            "X^N X^c"
+            "AB",
+            "A",
+            "B",
+            "O"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Both alleles are expressed: codominance."
         },
         {
-          "question": "If a carrier female (X^N X^c) has children with a normal male (X^N Y), the probability of a color-blind son is:",
+          "question": "A person with genotype ii has blood group:",
           "options": [
-            "25%",
-            "100%",
-            "50%",
-            "0%"
+            "A",
+            "O",
+            "B",
+            "AB"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Neither sugar is produced."
         },
         {
-          "question": "Hemophilia is inherited as:",
+          "question": "Persons with genotypes IᴬIᴬ or Iᴬi have blood group:",
           "options": [
-            "Y-linked",
-            "Autosomal dominant",
-            "X-linked dominant",
-            "X-linked recessive"
+            "B",
+            "AB",
+            "O",
+            "A"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Iᴬ is dominant over i."
         },
         {
-          "question": "A female who has hemophilia must have:",
+          "question": "How many different genotypes are possible with the alleles Iᴬ, Iᴮ and i?",
           "options": [
-            "One copy of the hemophilia allele",
-            "Two copies of the hemophilia allele",
-            "No copies of the hemophilia allele",
-            "At least one copy on each chromosome"
+            "3",
+            "4",
+            "6",
+            "9"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "IᴬIᴬ, Iᴬi, IᴮIᴮ, Iᴮi, IᴬIᴮ and ii."
         },
         {
-          "question": "Barr body is an inactivated:",
+          "question": "How many different phenotypes (blood groups) are possible with the alleles Iᴬ, Iᴮ and i?",
           "options": [
-            "Y chromosome",
-            "X chromosome",
-            "Autosome",
-            "Mitochondrial DNA"
+            "4",
+            "3",
+            "6",
+            "9"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A, B, AB and O."
         },
         {
-          "question": "X-inactivation occurs in:",
+          "question": "The ABO blood groups also show multiple alleles because:",
           "options": [
-            "Female mammals",
-            "Male mammals",
-            "All individuals",
-            "Only during meiosis"
+            "one gene controls several different traits",
+            "there are more than two alleles of the gene",
+            "several genes together control one trait",
+            "the alleles are always linked together"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Multiple alleles can be found only in a population, not in one individual."
         },
         {
-          "question": "The purpose of X-inactivation is to:",
+          "question": "An individual person can carry at most how many alleles of the gene I?",
           "options": [
-            "Determine the sex of the embryo",
-            "Prevent females from having two active X chromosomes",
-            "Equalize X chromosome gene expression between males and females",
-            "Activate both X chromosomes in males"
+            "1",
+            "3",
+            "6",
+            "2"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Humans are diploid."
         },
         {
-          "question": "Traits that show criss-cross inheritance pattern are typically:",
+          "question": "A child with blood group O has parents with blood groups A and B. The parents' genotypes must be:",
           "options": [
-            "Mitochondrial",
-            "Autosomal dominant",
-            "Y-linked",
-            "X-linked recessive"
+            "Iᴬi and Iᴮi",
+            "IᴬIᴬ and IᴮIᴮ",
+            "IᴬIᴮ and ii",
+            "IᴬIᴬ and Iᴮi"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each parent must pass on an i allele."
         },
         {
-          "question": "A male with an X-linked trait will:",
+          "question": "Two parents with blood group AB cannot have a child with blood group:",
           "options": [
-            "Pass the trait to half his children",
-            "Pass the trait to all sons",
-            "Pass the trait to all daughters but no sons",
-            "Never pass the trait to offspring"
+            "A",
+            "B",
+            "O",
+            "AB"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Neither parent carries the i allele."
         },
         {
-          "question": "The XY chromosomal system is found in:",
+          "question": "Traits generally controlled by three or more genes are called:",
           "options": [
-            "All animals",
-            "Birds and butterflies",
-            "Humans, most mammals, and some insects",
-            "Plants only"
+            "monogenic traits",
+            "pleiotropic traits",
+            "polygenic traits",
+            "sex-linked traits"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "They also show the influence of the environment."
         },
         {
-          "question": "In birds, the sex determination system is:",
+          "question": "An example of polygenic inheritance in humans is:",
           "options": [
-            "XY (males XY, females XX)",
-            "ZW (males ZZ, females ZW)",
-            "Environmental temperature",
-            "Autosomal genes"
+            "skin colour",
+            "ABO blood group",
+            "haemophilia",
+            "sickle-cell anaemia"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Human height is another example."
         },
         {
-          "question": "Y-linked traits are found in:",
+          "question": "In polygenic inheritance, the phenotype reflects the contribution of each allele, so the effect of each allele is:",
           "options": [
-            "Only males",
-            "Only females",
-            "Both males and females equally",
-            "Heterozygous individuals"
+            "always dominant",
+            "always recessive",
+            "always lethal",
+            "additive"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "More dominant alleles mean a stronger expression of the trait."
         },
         {
-          "question": "A Klinefelter's syndrome individual has the chromosome constitution:",
+          "question": "If three genes A, B and C control skin colour, the darkest skin colour comes from a genotype with:",
           "options": [
-            "XXXX",
-            "XYY",
-            "X0",
-            "XXY"
+            "no dominant alleles",
+            "six dominant alleles",
+            "three dominant alleles",
+            "one dominant allele"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "That genotype is AABBCC."
         },
         {
-          "question": "Turner's syndrome results from:",
+          "question": "If three genes A, B and C control skin colour, the lightest skin colour comes from a genotype with:",
           "options": [
-            "XYY constitution",
-            "Trisomy of X chromosome",
-            "XXY constitution",
-            "Monosomy of X chromosome (X0)"
+            "six dominant alleles",
+            "three dominant alleles",
+            "four dominant alleles",
+            "no dominant alleles"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "That genotype is aabbcc."
         },
         {
-          "question": "Sex-linked dominant traits in females are expressed:",
+          "question": "In the skin colour model, a person with genotype AaBbCc would have:",
           "options": [
-            "In both homozygous and heterozygous conditions",
-            "Only in homozygous condition",
-            "Only in heterozygous condition",
-            "Rarely or with variable expression"
+            "the darkest skin colour",
+            "an intermediate skin colour",
+            "the lightest skin colour",
+            "no skin colour at all"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "There are three dominant alleles."
         },
         {
-          "question": "The probability of a color-blind child from a color-blind mother (X^c X^c) and normal father (X^N Y) is:",
+          "question": "Polygenic traits usually show:",
           "options": [
-            "0% color-blind offspring",
-            "100% sons color-blind, 0% daughters color-blind",
-            "50% of all offspring color-blind",
-            "All daughters color-blind, all sons normal"
+            "a continuous range of phenotypes",
+            "only two distinct phenotypes",
+            "only three distinct phenotypes",
+            "no variation at all"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Height and skin colour vary in small steps."
         },
         {
-          "question": "If a cross is between carrier mother (X^N X^c) and color-blind father (X^c Y), color-blind daughters would be:",
+          "question": "When a single gene shows multiple phenotypic effects, this is called:",
           "options": [
-            "25%",
-            "0%",
-            "50%",
-            "100%"
+            "polygenic inheritance",
+            "codominance",
+            "pleiotropy",
+            "linkage"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Such a gene is a pleiotropic gene."
         },
         {
-          "question": "Down's syndrome is caused by:",
+          "question": "Pleiotropy usually results from the effect of a gene on:",
           "options": [
-            "Tetrasomy",
-            "Monosomy of chromosome 21",
-            "Trisomy of chromosome 13",
-            "Trisomy of chromosome 21"
+            "a metabolic pathway",
+            "the number of chromosomes",
+            "the shape of the nucleus",
+            "the sex of the person"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A change in the pathway can affect several traits."
         },
         {
-          "question": "Sex-linked genes show a characteristic pattern of inheritance called:",
+          "question": "An example of pleiotropy in humans is:",
           "options": [
-            "Incomplete dominance",
-            "Criss-cross inheritance",
-            "Multiple alleles",
-            "Maternal inheritance"
+            "ABO blood group",
+            "skin colour",
+            "height",
+            "phenylketonuria"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "One gene mutation causes several symptoms."
         },
         {
-          "question": "The SRY gene on the Y chromosome is responsible for:",
+          "question": "Phenylketonuria is caused by a mutation in the gene coding for the enzyme:",
           "options": [
-            "Chromosome pairing during meiosis",
-            "Female sexual development",
-            "Development of testes and male characteristics",
-            "X-inactivation"
+            "tyrosine kinase",
+            "phenylalanine hydroxylase",
+            "lactate dehydrogenase",
+            "adenosine deaminase"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This is the single-gene cause."
         },
         {
-          "question": "Genes located on the non-recombining region of Y chromosome show:",
+          "question": "In phenylketonuria, the single gene mutation shows up as mental retardation and a reduction in:",
           "options": [
-            "Patrilineal inheritance",
-            "Maternal inheritance",
-            "Biparental inheritance",
-            "Random assortment"
+            "height and body weight",
+            "blood clotting time",
+            "hair and skin pigmentation",
+            "number of red blood cells"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "These several effects are what make it pleiotropic."
         }
       ]
     },
     {
       "week": 14,
-      "topic": "Principles of Inheritance - Pedigree Analysis, Genetic Disorders",
+      "topic": "Principles of Inheritance and Variation – The Dihybrid Cross and the Law of Independent Assortment",
       "questions": [
         {
-          "question": "A pedigree chart is used to:",
+          "question": "A cross involving two pairs of contrasting characters at the same time is a:",
           "options": [
-            "Measure height and weight",
-            "Determine blood groups",
-            "Track inheritance of traits through family generations",
-            "Calculate mutation rates"
+            "monohybrid cross",
+            "test cross only",
+            "dihybrid cross",
+            "back cross to the F₁"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Mendel crossed seed colour and seed shape together."
         },
         {
-          "question": "In a pedigree, a square represents:",
+          "question": "Mendel crossed pea plants with round yellow seeds (RRYY) and wrinkled green seeds (rryy). The F₁ seeds were all:",
           "options": [
-            "A male individual",
-            "A female individual",
-            "An affected individual",
-            "A heterozygous individual"
+            "round and yellow",
+            "wrinkled and green",
+            "round and green",
+            "wrinkled and yellow"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Round and yellow are dominant."
         },
         {
-          "question": "In a pedigree, a filled symbol indicates:",
+          "question": "The F₁ plants in the RRYY × rryy cross are:",
           "options": [
-            "A dead individual",
-            "A normal individual",
-            "A carrier individual",
-            "An affected individual"
+            "homozygous dominant for both genes",
+            "heterozygous for both genes",
+            "homozygous recessive for both genes",
+            "heterozygous for seed shape only"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Their genotype is RrYy."
         },
         {
-          "question": "A horizontal line connecting two individuals in a pedigree represents:",
+          "question": "How many kinds of gametes does an RrYy plant produce?",
           "options": [
-            "Siblingship",
-            "Marriage/mating",
-            "Parent-child relationship",
-            "Consanguinity"
+            "2",
+            "8",
+            "16",
+            "4"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "RY, Ry, rY and ry."
         },
         {
-          "question": "A vertical line in a pedigree represents:",
+          "question": "The gametes of an RrYy plant are produced in the proportion:",
           "options": [
-            "Divorce",
-            "Marriage",
-            "Descent from parents to offspring",
-            "Consanguinity"
+            "1:1:1:1",
+            "9:3:3:1",
+            "3:1",
+            "1:2:1"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Each gamete type has a frequency of 1/4."
         },
         {
-          "question": "Cystic fibrosis is inherited as:",
+          "question": "The phenotypic ratio in the F₂ of Mendel's dihybrid cross is:",
           "options": [
-            "Autosomal recessive",
-            "Autosomal dominant",
-            "X-linked recessive",
-            "X-linked dominant"
+            "3:1",
+            "1:2:1",
+            "9:3:3:1",
+            "1:1:1:1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Round yellow : round green : wrinkled yellow : wrinkled green."
         },
         {
-          "question": "Huntington's disease is inherited as:",
+          "question": "Out of 16 F₂ plants from the RrYy × RrYy cross, how many are expected to have round green seeds?",
           "options": [
-            "Autosomal recessive",
-            "Autosomal dominant",
-            "X-linked recessive",
-            "Mitochondrial"
+            "9",
+            "1",
+            "3",
+            "6"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is the first of the two new combinations."
         },
         {
-          "question": "Duchenne muscular dystrophy is inherited as:",
+          "question": "Out of 16 F₂ plants from the RrYy × RrYy cross, how many are expected to have wrinkled green seeds?",
           "options": [
-            "Y-linked",
-            "Autosomal recessive",
-            "Autosomal dominant",
-            "X-linked recessive"
+            "1",
+            "3",
+            "9",
+            "4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Only rryy plants have this phenotype."
         },
         {
-          "question": "Thalassemia is caused by:",
+          "question": "In the F₂ of a dihybrid cross, the ratio of round to wrinkled seeds, taken alone, is:",
           "options": [
-            "Lack of red blood cells",
-            "Excess hemoglobin production",
-            "Defective or insufficient hemoglobin production",
-            "Immune system deficiency"
+            "9:7",
+            "1:1",
+            "1:2:1",
+            "3:1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Each character on its own follows the monohybrid ratio."
         },
         {
-          "question": "Sickle cell anemia is inherited as:",
+          "question": "In the F₂ of a dihybrid cross, the ratio of yellow to green seeds, taken alone, is:",
           "options": [
-            "Autosomal recessive",
-            "Autosomal dominant",
-            "X-linked",
-            "Mitochondrial"
+            "9:3",
+            "3:1",
+            "1:1",
+            "15:1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "12 yellow and 4 green out of 16."
         },
         {
-          "question": "In sickle cell disease, the abnormal hemoglobin causes:",
+          "question": "The law of independent assortment states that when two pairs of traits are combined in a hybrid, the segregation of one pair is:",
           "options": [
-            "Reduced oxygen carrying capacity only",
-            "Excessive bleeding",
-            "Red blood cells to form crescent shape under low oxygen",
-            "Bone marrow failure"
+            "dependent on the other pair",
+            "always linked to the other pair",
+            "blocked by the other pair",
+            "independent of the other pair"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Each pair segregates on its own."
         },
         {
-          "question": "Albinism is caused by:",
+          "question": "The law of independent assortment was based on results of:",
           "options": [
-            "Immune disorder",
-            "Excess melanin",
-            "Lack of hemoglobin",
-            "Deficiency in melanin production"
+            "monohybrid crosses only",
+            "dihybrid crosses",
+            "test crosses of snapdragon",
+            "ABO blood group studies"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It is Mendel's second law."
         },
         {
-          "question": "Phenylketonuria (PKU) is inherited as:",
+          "question": "In the F₂ of a dihybrid cross, the new combinations of traits not seen in the parents are:",
           "options": [
-            "Autosomal dominant",
-            "Autosomal recessive",
-            "X-linked",
-            "Y-linked"
+            "round green and wrinkled yellow",
+            "round yellow and wrinkled green",
+            "round yellow and round green",
+            "wrinkled green and wrinkled yellow"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They arise by independent assortment."
         },
         {
-          "question": "Genetic disorders that appear in consecutive generations in a pedigree suggest:",
+          "question": "How many different genotypes appear in the F₂ of a dihybrid cross?",
           "options": [
-            "Mitochondrial inheritance",
-            "Autosomal recessive inheritance",
-            "X-linked recessive inheritance",
-            "Autosomal dominant inheritance"
+            "4",
+            "16",
+            "9",
+            "6"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Three for each gene: 3 × 3 = 9."
         },
         {
-          "question": "When both males and females are equally affected in a pedigree, the disorder is likely:",
+          "question": "The fraction of F₂ plants from a dihybrid cross that are homozygous for both genes is:",
           "options": [
-            "Y-linked",
-            "X-linked",
-            "Autosomal",
-            "Mitochondrial"
+            "4/16",
+            "1/16",
+            "9/16",
+            "2/16"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "RRYY, RRyy, rrYY and rryy, one each."
         },
         {
-          "question": "A genetic disorder affecting mainly males in a pedigree suggests:",
+          "question": "The fraction of F₂ plants from a dihybrid cross that have genotype RrYy is:",
           "options": [
-            "Autosomal dominant",
-            "X-linked recessive inheritance",
-            "Autosomal recessive",
-            "Y-linked inheritance"
+            "1/16",
+            "2/16",
+            "9/16",
+            "4/16"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This is 1/2 × 1/2 = 1/4."
         },
         {
-          "question": "Consanguinity in a pedigree refers to:",
+          "question": "A dihybrid test cross is a cross of RrYy with:",
           "options": [
-            "Marriage between relatives",
-            "Marriage between unrelated individuals",
-            "Divorce between individuals",
-            "Parallel descent"
+            "a homozygous dominant plant (RRYY)",
+            "a homozygous recessive plant (rryy)",
+            "another dihybrid plant (RrYy)",
+            "a plant homozygous for R only (RRyy)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The recessive parent lets every gamete of the dihybrid show up."
         },
         {
-          "question": "Leber congenital amaurosis is inherited as:",
+          "question": "The phenotypic ratio of the offspring of a dihybrid test cross (RrYy × rryy) is:",
           "options": [
-            "Can be autosomal or X-linked",
-            "Autosomal dominant",
-            "X-linked recessive",
-            "Autosomal recessive"
+            "9:3:3:1",
+            "3:1",
+            "1:1:1:1",
+            "1:2:1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Each of the four gametes from RrYy shows up directly."
         },
         {
-          "question": "The manifestation of a recessive genetic disorder requires:",
+          "question": "A plant with genotype RRYy is crossed with rryy. Its offspring will be:",
           "options": [
-            "One copy of the defective allele",
-            "Two copies of the defective allele",
-            "One copy in males, two copies in females",
-            "At least one defective allele"
+            "all round and yellow, with none green",
+            "round yellow and round green in equal numbers",
+            "all wrinkled and green in every case",
+            "in a ratio of 9:3:3:1 as in the F₂ generation"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It makes two kinds of gametes: RY and Ry."
         },
         {
-          "question": "Achondroplasia (dwarfism) shows which inheritance pattern?",
+          "question": "A plant with genotype RrYY produces gametes of which types?",
           "options": [
-            "Mitochondrial",
-            "Autosomal recessive",
-            "X-linked",
-            "Autosomal dominant"
+            "RY and rY in equal numbers",
+            "four kinds: RY, Ry, rY and ry",
+            "only one kind: RY",
+            "Ry and ry only"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is homozygous for Y."
         },
         {
-          "question": "A genetic counselor would advise a couple about:",
+          "question": "The 9:3:3:1 ratio can be derived as a combination of two 3:1 ratios because:",
           "options": [
-            "Medication schedules",
-            "Diet and exercise",
-            "Risk of genetic disorders in offspring, based on family history",
-            "Career choices"
+            "(3:1) + (3:1) gives 9:3:3:1",
+            "(1:1) × (1:1) gives 9:3:3:1",
+            "(1:2:1) × (1:1) gives 9:3:3:1",
+            "(3:1) × (3:1) gives 9:3:3:1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This shows that the two genes assort independently."
         },
         {
-          "question": "If both parents are carriers of a recessive autosomal disorder, the risk of an affected child is:",
+          "question": "Of 160 F₂ plants from a dihybrid cross of RRYY × rryy, how many would be expected to be round and yellow?",
           "options": [
-            "75%",
-            "50%",
-            "25%",
-            "100%"
+            "30",
+            "10",
+            "90",
+            "160"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "9/16 × 160 = 90."
         },
         {
-          "question": "Haemochromatosis is inherited as:",
+          "question": "Of 160 F₂ plants from a dihybrid cross of RRYY × rryy, how many would be expected to be wrinkled and green?",
           "options": [
-            "Y-linked",
-            "Autosomal dominant",
-            "X-linked",
-            "Autosomal recessive"
+            "10",
+            "90",
+            "30",
+            "40"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1/16 × 160 = 10."
         },
         {
-          "question": "A condition affecting multiple family members across generations is most likely:",
+          "question": "Independent assortment applies only to genes that:",
           "options": [
-            "Genetic",
-            "Environmental only",
-            "Infectious only",
-            "Nutritional only"
+            "are on the same chromosome and close together",
+            "are on different chromosomes or far apart",
+            "control the same character",
+            "are always recessive"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Linked genes do not assort independently."
         },
         {
-          "question": "The probability of two carrier parents having three affected children is:",
+          "question": "The number of kinds of gametes formed by a plant heterozygous for three independent genes (AaBbCc) is:",
           "options": [
-            "(1/2)³ = 1/8",
-            "(1/4)³ = 1/64",
-            "(3/4)³ = 27/64",
-            "(2/4)³ = 1/8"
+            "3",
+            "6",
+            "16",
+            "8"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2 × 2 × 2 = 8."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Molecular Basis of Inheritance - DNA Structure, Packaging",
+      "topic": "Principles of Inheritance and Variation – Chromosomal Theory, Linkage and Sex Determination",
       "questions": [
         {
-          "question": "DNA stands for:",
+          "question": "The chromosomal theory of inheritance was proposed by:",
           "options": [
-            "Deoxyribonucleic acid",
-            "Deoxyribose nucleotide acid",
-            "Deoxy nucleic acid",
-            "Deoxyribose acid"
+            "Walter Sutton and Theodore Boveri",
+            "Thomas Hunt Morgan and Alfred Sturtevant",
+            "Gregor Mendel and Hugo de Vries",
+            "James Watson and Francis Crick"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "They united chromosomal segregation with Mendel's principles."
         },
         {
-          "question": "The four nitrogenous bases in DNA are:",
+          "question": "Thomas Hunt Morgan carried out his experiments on:",
           "options": [
-            "Adenine, Guanine, Cytosine, Uracil",
-            "Adenine, Guanine, Cytosine, Thymine",
-            "Adenine, Thymine, Uracil, Guanine",
-            "Guanine, Cytosine, Uracil, Thymine"
+            "Pisum sativum",
+            "Saccharomyces cerevisiae",
+            "Escherichia coli",
+            "Drosophila melanogaster"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "His work gave experimental proof of the chromosomal theory."
         },
         {
-          "question": "Chargaff's rule states that:",
+          "question": "Drosophila is suitable for genetic studies because it:",
           "options": [
-            "Adenine always equals Guanine",
-            "Amount of all bases is equal",
-            "Amount of Adenine equals Thymine and Guanine equals Cytosine",
-            "Cytosine always equals Thymine"
+            "lives for many years and breeds once a year",
+            "completes its life cycle in about two weeks",
+            "reproduces only asexually by budding",
+            "produces only one or two young at a time"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It also produces many progeny and can be grown on simple synthetic media."
         },
         {
-          "question": "The double helix structure of DNA was proposed by:",
+          "question": "The physical association of two genes on the same chromosome is called:",
           "options": [
-            "Avery, MacLeod, and McCarty",
-            "Mendel and Darwin",
-            "Pauling only",
-            "Watson, Crick, and Franklin"
+            "recombination",
+            "pleiotropy",
+            "codominance",
+            "linkage"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Morgan coined this term."
         },
         {
-          "question": "The sugar in DNA is:",
+          "question": "The generation of non-parental gene combinations is called:",
           "options": [
-            "Deoxyribose",
-            "Ribose",
-            "Glucose",
-            "Fructose"
+            "linkage",
+            "recombination",
+            "dominance",
+            "segregation"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It happens by crossing over during meiosis."
         },
         {
-          "question": "DNA nucleotides are connected by:",
+          "question": "Morgan found that when two genes were tightly linked, they:",
           "options": [
-            "Glycosidic bonds",
-            "Hydrogen bonds",
-            "Phosphodiester bonds",
-            "Ionic bonds"
+            "showed very few non-parental combinations",
+            "always assorted independently of each other",
+            "always gave a 9:3:3:1 ratio in the F₂",
+            "never stayed together in the gametes"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Loosely linked genes show more recombination."
         },
         {
-          "question": "The two strands of DNA are held together by:",
+          "question": "In Morgan's crosses, the white-eye and yellow-body genes showed about:",
           "options": [
-            "Phosphodiester bonds",
-            "Hydrogen bonds between complementary bases",
-            "Ionic bonds",
-            "Covalent bonds"
+            "37.2% recombination",
+            "50% recombination",
+            "1.3% recombination",
+            "0% recombination"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "They are very tightly linked."
         },
         {
-          "question": "How many hydrogen bonds exist between Adenine and Thymine?",
+          "question": "In Morgan's crosses, the white-eye and miniature-wing genes showed about:",
           "options": [
-            "4",
-            "1",
-            "3",
-            "2"
+            "37.2% recombination",
+            "1.3% recombination",
+            "0% recombination",
+            "100% recombination"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "They are loosely linked."
         },
         {
-          "question": "How many hydrogen bonds exist between Guanine and Cytosine?",
+          "question": "Alfred Sturtevant used the frequency of recombination between gene pairs to:",
           "options": [
-            "3",
-            "2",
-            "1",
-            "4"
+            "count the chromosomes of Drosophila",
+            "find out the sex of a fly",
+            "measure the size of a gene",
+            "map the positions of genes on a chromosome"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Recombination frequency is a measure of the distance between genes."
         },
         {
-          "question": "The 5' end of DNA strand contains:",
+          "question": "The structure first seen by Henking in some insects, which he called the X body, was later shown to be:",
           "options": [
-            "A methyl group",
-            "A free hydroxyl group",
-            "An amino group",
-            "A free phosphate group"
+            "a mitochondrion",
+            "a chromosome",
+            "a nucleolus",
+            "a ribosome"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It was named the X chromosome."
         },
         {
-          "question": "The 3' end of DNA strand contains:",
+          "question": "In grasshoppers, females are XX and males have only one X. This is called:",
           "options": [
-            "A free hydroxyl group",
-            "A free phosphate group",
-            "An amino group",
-            "A carboxyl group"
+            "XY type of sex determination",
+            "ZW type of sex determination",
+            "XO type of sex determination",
+            "haplodiploid sex determination"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Males have one chromosome fewer than females."
         },
         {
-          "question": "The two DNA strands are:",
+          "question": "In humans and Drosophila, the male has one X and one Y chromosome. This is called:",
           "options": [
-            "At right angles to each other",
-            "Parallel (run in same direction)",
-            "Antiparallel (run in opposite directions)",
-            "Perpendicular to the axis"
+            "XO type of sex determination",
+            "XY type of sex determination",
+            "ZW type of sex determination",
+            "ZZ type of sex determination"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Males are heterogametic."
         },
         {
-          "question": "The pitch of the DNA double helix is:",
+          "question": "In birds, the female has a ZW pair of sex chromosomes and the male has:",
           "options": [
-            "0.34 nanometers",
-            "3.4 nanometers",
-            "34 nanometers",
-            "340 nanometers"
+            "ZZ",
+            "ZW",
+            "XY",
+            "XO"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Here the female is heterogametic."
         },
         {
-          "question": "One complete turn of the DNA helix contains:",
+          "question": "Chromosomes other than the sex chromosomes are called:",
           "options": [
-            "3.4 base pairs",
-            "5 base pairs",
-            "20 base pairs",
-            "10 base pairs"
+            "allosomes",
+            "homologues only",
+            "chromatids",
+            "autosomes"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Humans have 22 pairs of autosomes."
         },
         {
-          "question": "DNA packaging in eukaryotes involves:",
+          "question": "In honey bees, an offspring formed by the union of a sperm and an egg develops as a:",
           "options": [
-            "Histone proteins forming nucleosomes",
-            "DNA polymerase",
-            "RNA polymerase",
-            "Restriction enzymes"
+            "male (drone) with 16 chromosomes",
+            "haploid male (drone)",
+            "female (queen or worker)",
+            "hermaphrodite"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Females are diploid, with 32 chromosomes."
         },
         {
-          "question": "A nucleosome consists of:",
+          "question": "In honey bees, an unfertilised egg develops into a male (drone) by:",
           "options": [
-            "Only histone proteins",
-            "DNA and RNA only",
-            "DNA wrapped around a histone octamer",
-            "Single DNA strand with proteins"
+            "parthenogenesis",
+            "double fertilisation",
+            "polyembryony",
+            "apomixis"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Males are haploid, with 16 chromosomes."
         },
         {
-          "question": "The histone octamer in a nucleosome consists of:",
+          "question": "The sex-determination system of honey bees is called:",
           "options": [
-            "One copy of each histone",
-            "2 copies each of H2A, H2B, H3, and H4",
-            "4 copies of H1",
-            "1 copy of H5"
+            "XO type",
+            "haplodiploid",
+            "ZW type",
+            "XY type"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Males are haploid and females are diploid."
         },
         {
-          "question": "Linker DNA connects:",
+          "question": "Male honey bees produce sperm by:",
           "options": [
-            "Histone proteins",
-            "DNA strands",
-            "Adjacent nucleosomes",
-            "Chromosomes"
+            "meiosis",
+            "budding",
+            "fragmentation",
+            "mitosis"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "They are already haploid."
         },
         {
-          "question": "The length of linker DNA is typically:",
+          "question": "Male honey bees do not have a father because they develop from:",
           "options": [
-            "500+ base pairs",
-            "1-10 base pairs",
-            "100-200 base pairs",
-            "20-80 base pairs"
+            "fertilised eggs",
+            "sperm cells only",
+            "unfertilised eggs",
+            "two eggs fused"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "They do have a grandfather, through their mother."
         },
         {
-          "question": "Chromatin condensation from nucleosomes to chromatin fiber involves:",
+          "question": "In humans, how many pairs of autosomes are present in each cell?",
           "options": [
-            "Histone H1 binding to linker DNA",
-            "Removal of histone proteins",
-            "Breaking of phosphodiester bonds",
-            "Unwinding of the DNA helix"
+            "22",
+            "23",
+            "44",
+            "46"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Plus one pair of sex chromosomes."
         },
         {
-          "question": "The 30-nanometer fiber in chromatin is formed by:",
+          "question": "Human females produce only one type of ovum with respect to sex chromosomes, so they are called:",
           "options": [
-            "DNA double helix alone",
-            "Nucleosomes with H1 histone",
-            "Only histone proteins",
-            "Loops of DNA"
+            "heterogametic",
+            "homogametic",
+            "hemizygous",
+            "haploid"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Every ovum carries an X chromosome."
         },
         {
-          "question": "Heterochromatin is:",
+          "question": "Human males produce two types of sperm, X-bearing and Y-bearing, in the proportion:",
           "options": [
-            "A type of nucleosome",
-            "Loosely packed, transcriptionally active chromatin",
-            "Tightly packed, transcriptionally inactive chromatin",
-            "DNA found only in mitochondria"
+            "75% : 25%",
+            "100% : 0%",
+            "25% : 75%",
+            "50% : 50%"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is why there is a 50% chance of either sex in each pregnancy."
         },
         {
-          "question": "Euchromatin is:",
+          "question": "The sex of a human child is decided by:",
           "options": [
-            "Tightly packed chromatin",
-            "Loosely packed, transcriptionally active chromatin",
-            "Only present during mitosis",
-            "Found only in prokaryotes"
+            "the sperm that fertilises the ovum",
+            "the ovum alone, as it carries X or Y",
+            "the diet of the mother in pregnancy",
+            "the age of the parents at conception"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The mother is not responsible for the sex of the child."
         },
         {
-          "question": "DNA in prokaryotes is packaged as:",
+          "question": "In a species with ZW sex determination, the parent that decides the sex of the offspring is the:",
           "options": [
-            "Supercoiled nucleoid with no histones",
-            "Nucleosomes with histones",
-            "Linear chromosomes",
-            "Circular chromatin"
+            "male",
+            "both equally",
+            "female",
+            "neither"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "She produces Z-bearing and W-bearing eggs."
         },
         {
-          "question": "The total length of DNA in a human cell is approximately:",
+          "question": "Genes located on the X chromosome are called:",
           "options": [
-            "2 micrometers",
-            "2 centimeters",
-            "2 millimeters",
-            "2 meters"
+            "autosomal genes",
+            "Y-linked genes",
+            "X-linked genes",
+            "polygenic genes"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Haemophilia and colour blindness are caused by X-linked recessive genes."
         }
       ]
     },
     {
       "week": 16,
-      "topic": "Molecular Basis of Inheritance - DNA Replication",
+      "topic": "Principles of Inheritance and Variation – Mutation, Pedigree Analysis and Genetic Disorders",
       "questions": [
         {
-          "question": "DNA replication is:",
+          "question": "A phenomenon that alters the DNA sequence and so the genotype and phenotype of an organism is called:",
           "options": [
-            "Conservative, producing one identical and one completely new molecule",
-            "Semi-conservative, producing two DNA molecules each with one old and one new strand",
-            "Dispersive, mixing old and new DNA throughout",
-            "Non-directional, occurring randomly"
+            "mutation",
+            "linkage",
+            "dominance",
+            "segregation"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is a source of variation."
         },
         {
-          "question": "The Meselson-Stahl experiment demonstrated:",
+          "question": "Loss (deletion) or gain (insertion or duplication) of a segment of DNA results in:",
           "options": [
-            "DNA structure",
-            "Conservative replication",
-            "Dispersive replication",
-            "Semi-conservative replication of DNA"
+            "a new blood group",
+            "loss of all genes",
+            "doubling of the cell",
+            "alteration in chromosomes"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Such changes can cause abnormalities or aberrations."
         },
         {
-          "question": "DNA replication begins at:",
+          "question": "Mutations that arise from a change in a single base pair of DNA are called:",
           "options": [
-            "The origin of replication",
-            "The telomere",
-            "The centromere",
-            "Any random location"
+            "frameshift mutations",
+            "point mutations",
+            "chromosomal aberrations",
+            "polyploidy"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Sickle-cell anaemia is a classic example."
         },
         {
-          "question": "The enzyme that unwinds the DNA helix is:",
+          "question": "Insertion or deletion of a base in a gene that shifts the reading of later codons is a:",
           "options": [
-            "DNA polymerase",
-            "Helicase",
-            "Ligase",
-            "Topoisomerase"
+            "point mutation",
+            "silent mutation",
+            "frameshift mutation",
+            "chromosomal duplication"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It changes every codon after the change."
         },
         {
-          "question": "Single-stranded binding proteins (SSBs) function to:",
+          "question": "Chemical and physical factors that induce mutations are called:",
           "options": [
-            "Seal nicks in DNA",
-            "Synthesize new DNA",
-            "Prevent re-annealing of separated DNA strands",
-            "Remove primers"
+            "antigens",
+            "mutagens",
+            "allergens",
+            "hormones"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "UV radiation is an example of a physical mutagen."
         },
         {
-          "question": "The primary enzyme responsible for DNA synthesis is:",
+          "question": "The analysis of traits in several generations of a family is called:",
           "options": [
-            "Reverse transcriptase",
-            "DNA polymerase I",
-            "DNA polymerase II",
-            "DNA polymerase III"
+            "pedigree analysis",
+            "karyotype analysis",
+            "test crossing",
+            "gene mapping"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is used where controlled crosses cannot be made, as in humans."
         },
         {
-          "question": "DNA polymerase synthesizes DNA in which direction?",
+          "question": "In pedigree charts, a circle stands for:",
           "options": [
-            "Bidirectional",
-            "3' to 5'",
-            "5' to 3'",
-            "Random direction"
+            "a male",
+            "an affected male",
+            "a mating",
+            "a female"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A square stands for a male."
         },
         {
-          "question": "The leading strand is synthesized:",
+          "question": "In pedigree charts, a shaded square stands for:",
           "options": [
-            "Continuously in 5' to 3' direction",
-            "Discontinuously in short fragments",
-            "From 3' to 5'",
-            "In multiple directions"
+            "an unaffected male",
+            "an affected female",
+            "an affected male",
+            "a carrier female"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Shaded symbols show affected individuals."
         },
         {
-          "question": "The lagging strand is synthesized:",
+          "question": "Haemophilia is a sex-linked recessive disease in which:",
           "options": [
-            "Continuously",
-            "In discontinuous fragments called Okazaki fragments",
-            "From 5' to 3' direction only",
-            "Without primers"
+            "a cut may cause non-stop bleeding",
+            "red blood cells become sickle-shaped",
+            "the person cannot see red or green",
+            "phenylalanine builds up in the blood"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A protein involved in the clotting cascade is affected."
         },
         {
-          "question": "Okazaki fragments are typically:",
+          "question": "The possibility of a female becoming haemophilic is extremely rare because her mother must be at least a carrier and her father must be:",
           "options": [
-            "Variable length, averaging 5000 nucleotides",
-            "5000-10000 nucleotides long",
-            "Only 10 nucleotides long",
-            "1000-2000 nucleotides long in prokaryotes, 100-200 in eukaryotes"
+            "a carrier",
+            "haemophilic",
+            "colour-blind",
+            "of blood group O"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Such a father is often unlikely to survive to reproductive age."
         },
         {
-          "question": "RNA primers are synthesized by:",
+          "question": "In the family of Queen Victoria, haemophilia appeared in many descendants because she was a:",
           "options": [
-            "Ligase",
-            "DNA polymerase",
-            "Primase",
-            "Helicase"
+            "sufferer of the disease",
+            "male with the disease",
+            "person with Turner's syndrome",
+            "carrier of the disease"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "She passed the allele on to some of her children."
         },
         {
-          "question": "The function of DNA ligase is to:",
+          "question": "Sickle-cell anaemia is an:",
           "options": [
-            "Synthesize DNA",
-            "Seal nicks between nucleotides by forming phosphodiester bonds",
-            "Unwind DNA",
-            "Remove primers"
+            "X-linked recessive trait",
+            "X-linked dominant trait",
+            "autosome-linked recessive trait",
+            "Y-linked trait"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "It shows up only when both parents are carriers (heterozygous)."
         },
         {
-          "question": "RNA primers are removed by:",
+          "question": "Sickle-cell anaemia is caused by the replacement of glutamic acid by valine at the sixth position of the:",
           "options": [
-            "DNA polymerase I",
-            "DNA polymerase III",
-            "Ligase",
-            "Helicase"
+            "beta-globin chain of haemoglobin",
+            "alpha-globin chain of haemoglobin",
+            "insulin A-chain",
+            "clotting factor protein"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A single base substitution changes GAG to GUG."
         },
         {
-          "question": "Topoisomerase functions to:",
+          "question": "In sickle-cell anaemia, the mutant haemoglobin molecule polymerises under:",
           "options": [
-            "Relieve tension caused by unwinding of DNA",
-            "Synthesize DNA",
-            "Remove primers",
-            "Bind to single strands"
+            "high oxygen tension",
+            "low oxygen tension",
+            "high sugar levels",
+            "low carbon dioxide"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The red blood cells change shape from a biconcave disc to a sickle."
         },
         {
-          "question": "The replication fork is:",
+          "question": "Phenylketonuria is an inborn error of metabolism that is inherited as an:",
           "options": [
-            "A cell organelle",
-            "The end of a chromosome",
-            "A type of histone",
-            "The Y-shaped structure where DNA is unwound and replicated"
+            "X-linked recessive trait",
+            "autosomal dominant trait",
+            "Y-linked trait",
+            "autosomal recessive trait"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The person lacks the enzyme that converts phenylalanine into tyrosine."
         },
         {
-          "question": "DNA polymerase has:",
+          "question": "In phenylketonuria, phenylalanine and its derivatives build up and are excreted in the:",
           "options": [
-            "5' to 3' exonuclease activity only",
-            "3' to 5' exonuclease activity for proofreading",
-            "No exonuclease activity",
-            "Both 3' to 5' and 5' to 3' exonuclease activity"
+            "urine",
+            "sweat only",
+            "saliva only",
+            "tears only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They also accumulate in the brain."
         },
         {
-          "question": "The error rate in DNA replication is approximately:",
+          "question": "Thalassaemia is an autosome-linked recessive blood disease in which there is:",
           "options": [
-            "1 error per 1000 base pairs",
-            "1 error per 100 base pairs",
-            "1 error per 10⁹ base pairs",
-            "1 error per 10⁶ base pairs"
+            "no production of insulin at all",
+            "no clotting of the blood at all",
+            "reduced synthesis of one of the globin chains",
+            "a missing X chromosome in each cell"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This leads to abnormal haemoglobin and anaemia."
         },
         {
-          "question": "DNA replication is semiconservative because:",
+          "question": "Thalassaemia is a quantitative problem of making too few globin molecules, while sickle-cell anaemia is a:",
           "options": [
-            "Both strands are completely new",
-            "Each new DNA molecule contains one original strand and one new strand",
-            "Both strands are original",
-            "Strands are randomly mixed"
+            "quantitative problem of making too many globin molecules",
+            "problem of making no red blood cells",
+            "qualitative problem of making an incorrectly functioning globin",
+            "problem of making no plasma proteins"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "In thalassaemia the globin is normal but there is too little of it."
         },
         {
-          "question": "Telomerase is an enzyme that:",
+          "question": "Colour blindness is a sex-linked recessive disorder that causes a defect in the:",
           "options": [
-            "Extends telomeres by adding repetitive DNA sequences",
-            "Shortens telomeres",
-            "Unwinds DNA",
-            "Synthesizes ribosomal RNA"
+            "red or green cone of the eye",
+            "rods of the eye only",
+            "lens of the eye",
+            "blood clotting proteins"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The person fails to tell red from green."
         },
         {
-          "question": "Which of the following best describes what telomeres are?",
+          "question": "Colour blindness occurs in about 8% of males but only about:",
           "options": [
-            "Genes encoding proteins",
-            "Origins of replication",
-            "Histone proteins",
-            "Repetitive DNA sequences at chromosome ends protecting them"
+            "8% of females",
+            "40% of females",
+            "80% of females",
+            "0.4% of females"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A female must have the allele on both X chromosomes to be affected."
         },
         {
-          "question": "In prokaryotes, DNA replication is:",
+          "question": "Failure of chromatids to separate during cell division, causing gain or loss of a chromosome, is called:",
           "options": [
-            "Occurs at multiple random sites",
-            "Unidirectional",
-            "Bidirectional from a single origin",
-            "Occurs only at cell poles"
+            "polyploidy",
+            "aneuploidy",
+            "pleiotropy",
+            "linkage"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Failure of cytokinesis after telophase causes polyploidy instead."
         },
         {
-          "question": "In eukaryotes, DNA replication involves:",
+          "question": "Down's syndrome is caused by the presence of an additional copy of chromosome number:",
           "options": [
-            "No origins of replication",
-            "A single origin of replication",
-            "Multiple origins of replication",
-            "Origins only on sex chromosomes"
+            "13",
+            "18",
+            "23",
+            "21"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "It is called trisomy 21."
         },
         {
-          "question": "The separation of DNA strands during replication requires:",
+          "question": "Down's syndrome was first described by:",
           "options": [
-            "Only helicase",
-            "Energy in the form of ATP",
-            "No energy",
-            "Only Mg2+ ions"
+            "Gregor Mendel",
+            "Langdon Down",
+            "Thomas Morgan",
+            "Walter Sutton"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "He described it in 1866."
         },
         {
-          "question": "Mismatch repair in DNA corrects:",
+          "question": "Klinefelter's syndrome is caused by the presence of an additional X chromosome, giving a karyotype of:",
           "options": [
-            "Errors missed by DNA polymerase proofreading",
-            "Only base pairs",
-            "Only indels",
-            "Only thymine dimers"
+            "47, XXY",
+            "45, XO",
+            "47, XYY",
+            "47, +21"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Affected individuals are male and sterile."
         },
         {
-          "question": "The priming of DNA synthesis requires:",
+          "question": "Turner's syndrome is caused by the absence of one X chromosome, giving a karyotype of:",
           "options": [
-            "Protein primers",
-            "DNA primers only",
-            "No primers needed",
-            "RNA primers synthesized by primase"
+            "47, XXY",
+            "46, XX",
+            "45, XO",
+            "47, XXX"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Affected females are sterile because the ovaries are rudimentary."
         }
       ]
     },
