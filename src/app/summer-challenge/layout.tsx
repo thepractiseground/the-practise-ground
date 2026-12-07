@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Free 8-Week Summer Study Plan for Grades 5-10",
+  title: "Free 8-Week Summer Study Plan for Grades 5-12",
   description:
-    "Structured summer revision programme — English, Maths & Science quizzes for Grades 5-10. 600 practice questions across 8 weeks. Free, no sign-up needed. Aligned with CBSE, ICSE & Cambridge curricula.",
+    "Structured summer revision programme — English, Maths & Science quizzes for Grades 5-12. 600 practice questions across 8 weeks. Free, no sign-up needed. Aligned with CBSE, ICSE & Cambridge curricula.",
   keywords: [
     "summer vacation study plan",
     "summer revision grade 5",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "summer challenge for students",
   ],
   openGraph: {
-    title: "Free 8-Week Summer Challenge — Grade 5-10 | The Practise Ground",
+    title: "Free 8-Week Summer Challenge — Grades 5-12 | The Practise Ground",
     description:
       "Prevent summer learning loss with 8 weeks of structured quizzes. English, Maths & Science — 600 questions, completely free.",
     url: "https://www.thepractiseground.in/summer-challenge",
