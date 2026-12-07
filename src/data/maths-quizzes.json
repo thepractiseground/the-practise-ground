@@ -88773,513 +88773,563 @@
     },
     {
       "week": 28,
-      "topic": "Conic Sections – Hyperbola (Standard Equations & Properties)",
+      "topic": "Sequences and Series - Sum of n Terms of a G.P. and Infinite G.P.",
       "questions": [
         {
-          "question": "The standard equation of a hyperbola with transverse axis along x-axis is:",
+          "question": "What is the sum of the first 6 terms of the G.P. 1, 2, 4, 8, …?",
           "options": [
-            "x² - y² = 1",
-            "x²/a² + y²/b² = 1",
-            "y²/a² - x²/b² = 1",
-            "x²/a² - y²/b² = 1"
+            "64",
+            "63",
+            "32",
+            "127"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "S₆ = (2⁶ − 1)/(2 − 1) = 63."
         },
         {
-          "question": "For the hyperbola x²/16 - y²/9 = 1, the transverse axis length is:",
+          "question": "What is the sum of the first n terms of a G.P. with r ≠ 1?",
           "options": [
+            "a(rⁿ⁻¹ − 1)/(r − 1)",
+            "n(a + l)/2",
+            "a/(1 − r)",
+            "a(rⁿ − 1)/(r − 1)"
+          ],
+          "answer": "D",
+          "explanation": "Multiply Sₙ by r and subtract to get Sₙ(r − 1) = a(rⁿ − 1)."
+        },
+        {
+          "question": "What is the sum of the first n terms of a G.P. with r = 1?",
+          "options": [
+            "a",
+            "0",
+            "na",
+            "Not defined"
+          ],
+          "answer": "C",
+          "explanation": "Every term equals a."
+        },
+        {
+          "question": "What is the sum of the first 7 terms of 0.15, 0.015, 0.0015, …?",
+          "options": [
+            "(1/6)(1 − 10⁻⁷)",
+            "(1/6)(1 − 10⁻⁶)",
+            "0.1666",
+            "(15/9)(1 − 10⁻⁷)"
+          ],
+          "answer": "A",
+          "explanation": "a = 0.15 and r = 0.1: S₇ = 0.15(1 − 0.1⁷)/0.9 = (1/6)(1 − 10⁻⁷)."
+        },
+        {
+          "question": "How many terms of 3, 3², 3³, … give a sum of 120?",
+          "options": [
+            "5",
             "4",
             "3",
-            "16",
-            "8"
+            "6"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "3(3ⁿ − 1)/2 = 120 gives 3ⁿ = 81, so n = 4."
         },
         {
-          "question": "The eccentricity of the hyperbola x²/25 - y²/24 = 1 is:",
-          "options": [
-            "5/7",
-            "7/5",
-            "24/25",
-            "25/24"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For a hyperbola x²/a² - y²/b² = 1, the relationship between a, b, and c is:",
-          "options": [
-            "c² = a² + b²",
-            "c² = a² - b²",
-            "a² = b² + c²",
-            "b² = a² - c²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The foci of the hyperbola x²/9 - y²/16 = 1 are at:",
-          "options": [
-            "(0, ±5)",
-            "(±3, 0)",
-            "(±5, 0)",
-            "(±4, 0)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The equations of asymptotes for x²/a² - y²/b² = 1 are:",
-          "options": [
-            "x = ±(b/a)y",
-            "y = ±(a/b)x",
-            "y = ±(b/a)x",
-            "x = ±(a/b)y"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For the hyperbola 9x² - 16y² = 144, the asymptotes are:",
-          "options": [
-            "y = ±(3/4)x",
-            "y = ±(4/3)x",
-            "y = ±(9/16)x",
-            "y = ±(16/9)x"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The difference of focal distances from any point on a hyperbola is:",
-          "options": [
-            "2b",
-            "2a",
-            "2c",
-            "a + b"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the hyperbola x²/25 - y²/9 = 1, the latus rectum length is:",
-          "options": [
-            "9/25",
-            "9/5",
-            "25/9",
-            "18/5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The eccentricity of a hyperbola is always:",
-          "options": [
-            "less than 1",
-            "equal to 1",
-            "greater than 1",
-            "equal to 0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a rectangular hyperbola x² - y² = a², the eccentricity is:",
+          "question": "What is the sum of the infinite G.P. 1 + 1/2 + 1/4 + …?",
           "options": [
             "1",
-            "1/√2",
+            "∞",
+            "3/2",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "a/(1 − r) = 1/(1 − 1/2)."
+        },
+        {
+          "question": "For which common ratios does an infinite G.P. have a finite sum?",
+          "options": [
+            "|r| < 1",
+            "r > 1",
+            "r = 1",
+            "Any r"
+          ],
+          "answer": "A",
+          "explanation": "Only then does rⁿ shrink to 0 as n grows."
+        },
+        {
+          "question": "What is the sum of the infinite G.P. 6 + 1.2 + 0.24 + …?",
+          "options": [
+            "7.44",
+            "30",
+            "7.5",
+            "6.5"
+          ],
+          "answer": "C",
+          "explanation": "a = 6, r = 0.2: 6/(1 − 0.2) = 7.5."
+        },
+        {
+          "question": "What is the sum of the infinite G.P. 1 − 1/3 + 1/9 − 1/27 + …?",
+          "options": [
+            "3/2",
+            "2/3",
+            "3/4",
+            "1/4"
+          ],
+          "answer": "C",
+          "explanation": "a = 1, r = −1/3: 1/(1 + 1/3) = 3/4."
+        },
+        {
+          "question": "Write 0.333… as a fraction using an infinite G.P.",
+          "options": [
+            "1/3",
+            "3/10",
+            "33/100",
+            "1/30"
+          ],
+          "answer": "A",
+          "explanation": "0.3 + 0.03 + 0.003 + … = 0.3/(1 − 0.1) = 1/3."
+        },
+        {
+          "question": "Write 0.5̅6̅ (that is, 0.565656…) as a fraction.",
+          "options": [
+            "56/100",
+            "28/45",
+            "5/9",
+            "56/99"
+          ],
+          "answer": "D",
+          "explanation": "0.56 + 0.0056 + … = 0.56/(1 − 0.01) = 56/99."
+        },
+        {
+          "question": "What is the sum of the first 5 terms of the G.P. 2, −6, 18, …?",
+          "options": [
+            "−122",
+            "122",
+            "242",
+            "182"
+          ],
+          "answer": "B",
+          "explanation": "a = 2 and r = −3: 2(1 − (−3)⁵)/(1 + 3) = 2 × 244/4 = 122."
+        },
+        {
+          "question": "The sum of the first three terms of a G.P. is 39/10 and their product is 1. What are the terms (ratio > 1)?",
+          "options": [
+            "1/2, 1, 2",
+            "1/5, 1, 5",
+            "2/3, 1, 3/2",
+            "2/5, 1, 5/2"
+          ],
+          "answer": "D",
+          "explanation": "Take a/r, a, ar. The product a³ = 1 gives a = 1. Then 1/r + 1 + r = 39/10 gives r = 5/2."
+        },
+        {
+          "question": "A ball dropped from 10 m rebounds to half its height each time. What total distance does it travel before coming to rest?",
+          "options": [
+            "20 m",
+            "30 m",
+            "15 m",
+            "40 m"
+          ],
+          "answer": "B",
+          "explanation": "10 + 2(5 + 2.5 + …) = 10 + 2 × 5/(1 − 1/2) = 10 + 20."
+        },
+        {
+          "question": "What is the sum of 1 + 3 + 9 + … + 3¹⁰?",
+          "options": [
+            "(3¹¹ − 1)/2",
+            "(3¹⁰ − 1)/2",
+            "3¹¹ − 1",
+            "(3¹¹ + 1)/2"
+          ],
+          "answer": "A",
+          "explanation": "This is 11 terms with a = 1 and r = 3."
+        },
+        {
+          "question": "The sum of an infinite G.P. is 20 and its first term is 5. What is the common ratio?",
+          "options": [
+            "1/4",
+            "4/3",
+            "3/4",
+            "1/2"
+          ],
+          "answer": "C",
+          "explanation": "5/(1 − r) = 20 gives 1 − r = 1/4."
+        },
+        {
+          "question": "What is the sum of the first n terms of 5 + 55 + 555 + …?",
+          "options": [
+            "(50/81)(10ⁿ − 1) − 5n/9",
+            "(5/9)(10ⁿ − 1)",
+            "(50/9)(10ⁿ − 1) − 5n",
+            "(5/81)(10ⁿ − 1) − 5n/9"
+          ],
+          "answer": "A",
+          "explanation": "Write each term as (5/9)(10ᵏ − 1). Summing gives (5/9)[10(10ⁿ − 1)/9 − n]."
+        },
+        {
+          "question": "A person saves ₹1 on day 1, ₹2 on day 2, ₹4 on day 3, doubling each day. How much has she saved after 10 days?",
+          "options": [
+            "₹1024",
+            "₹512",
+            "₹2047",
+            "₹1023"
+          ],
+          "answer": "D",
+          "explanation": "2¹⁰ − 1 = 1023."
+        },
+        {
+          "question": "What is the sum of the infinite G.P. 3 + 3/2 + 3/4 + …?",
+          "options": [
+            "9",
+            "6",
+            "4.5",
+            "∞"
+          ],
+          "answer": "B",
+          "explanation": "3/(1 − 1/2) = 6."
+        },
+        {
+          "question": "What is Σ (k = 1 to 11) (2 + 3ᵏ)?",
+          "options": [
+            "22 + (3¹¹ − 1)/2",
+            "2 + (3¹² − 3)/2",
+            "22 + (3¹² − 3)/2",
+            "(3¹² − 3)/2"
+          ],
+          "answer": "C",
+          "explanation": "Σ 2 = 22, and 3 + 3² + … + 3¹¹ = 3(3¹¹ − 1)/2 = (3¹² − 3)/2."
+        },
+        {
+          "question": "Does the infinite G.P. 1 + 2 + 4 + 8 + … have a finite sum?",
+          "options": [
+            "Yes, the sum is −1",
+            "No, since r = 2 > 1",
+            "Yes, the sum is 2",
+            "Yes, the sum is 1/(1 − 2)"
+          ],
+          "answer": "B",
+          "explanation": "The formula a/(1 − r) applies only when |r| < 1; here the partial sums grow without limit."
+        },
+        {
+          "question": "The sum of the first 3 terms of a G.P. is 16 and the sum of the next 3 terms is 128. What is the common ratio?",
+          "options": [
             "2",
-            "√2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The vertices of x²/16 - y²/9 = 1 are at:",
-          "options": [
-            "(±3, 0)",
-            "(±4, 0)",
-            "(0, ±4)",
-            "(0, ±3)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If transverse axis = 10 and conjugate axis = 8, then c equals:",
-          "options": [
-            "√41",
-            "√164",
-            "√84",
-            "9"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The conjugate hyperbola of x²/a² - y²/b² = 1 is:",
-          "options": [
-            "x²/b² - y²/a² = 1",
-            "x²/a² + y²/b² = 1",
-            "y²/a² - x²/b² = 1",
-            "y²/b² - x²/a² = 1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For the hyperbola x²/9 - y²/4 = 1, the directrices are:",
-          "options": [
-            "x = ±9/√13",
-            "x = ±4/√13",
-            "y = ±9/√13",
-            "y = ±4/√13"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The parametric equations of hyperbola x²/a² - y²/b² = 1 are:",
-          "options": [
-            "x = a cos θ, y = b sin θ",
-            "x = a sec θ, y = b tan θ",
-            "x = a sin θ, y = b cos θ",
-            "x = a tan θ, y = b sec θ"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the hyperbola with e = 2 and a = 5, the value of b is:",
-          "options": [
-            "10",
-            "5",
-            "5√3",
-            "2.5"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The equation y²/a² - x²/b² = 1 represents a hyperbola with transverse axis along:",
-          "options": [
-            "x-axis",
-            "Both axes",
-            "y-axis",
-            "45° to axes"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a hyperbola x²/a² - y²/b² = 1, if e = 3/2 and a = 4, then b equals:",
-          "options": [
-            "2√5",
-            "2",
-            "4√5",
+            "8",
+            "4",
             "3"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The next three terms are r³ times the first three: r³ = 128/16 = 8."
         },
         {
-          "question": "The distance between vertices of x²/25 - y²/16 = 1 is:",
+          "question": "In the same G.P. (first three terms sum to 16, ratio 2), what is the first term?",
           "options": [
-            "5",
-            "10",
-            "16",
-            "25"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the hyperbola x²/4 - y²/5 = 1, the eccentricity is:",
-          "options": [
-            "√3",
-            "√(5/4)",
-            "3",
-            "3/2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The product of slopes of asymptotes of x²/a² - y²/b² = 1 is:",
-          "options": [
-            "-1",
-            "b²/a²",
-            "1",
-            "-(b²/a²)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For the rectangular hyperbola xy = c², eccentricity is:",
-          "options": [
-            "1",
             "2",
-            "√2",
-            "1/√2"
+            "16/3",
+            "8/7",
+            "16/7"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "a(1 + 2 + 4) = 16 gives a = 16/7."
         },
         {
-          "question": "If hyperbolas are x²/9 - y²/4 = 1 and y²/4 - x²/9 = 1, they are:",
+          "question": "What is the sum of the first 8 terms of a G.P. whose first term is 1/2 and common ratio is 2?",
           "options": [
-            "Identical",
-            "Conjugate",
-            "Orthogonal",
-            "Not related"
+            "255",
+            "127/2",
+            "255/2",
+            "128"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(1/2)(2⁸ − 1)/(2 − 1) = 255/2."
         },
         {
-          "question": "For the hyperbola x²/a² - y²/b² = 1, the distance between foci is:",
+          "question": "What is the sum of the infinite G.P. 0.9 + 0.09 + 0.009 + …?",
           "options": [
-            "2c",
-            "2b",
-            "2a",
-            "a + b"
+            "1",
+            "0.99",
+            "0.9",
+            "9/10"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "0.9/(1 − 0.1) = 1, so 0.999… = 1."
         }
       ]
     },
     {
       "week": 29,
-      "topic": "Introduction to Three-Dimensional Geometry – Coordinate Axes, Octants",
+      "topic": "Sequences and Series - Geometric Mean and the A.M.–G.M. Relation",
       "questions": [
         {
-          "question": "In 3D coordinate system, how many octants exist?",
+          "question": "What is the geometric mean of 2 and 8?",
           "options": [
+            "5",
+            "16",
             "4",
+            "10"
+          ],
+          "answer": "C",
+          "explanation": "√(2 × 8) = √16 = 4."
+        },
+        {
+          "question": "What is the geometric mean of 4 and 9?",
+          "options": [
+            "6.5",
+            "13",
             "6",
+            "36"
+          ],
+          "answer": "C",
+          "explanation": "√36 = 6."
+        },
+        {
+          "question": "Insert three numbers between 1 and 256 so that the five numbers form a G.P. What are they?",
+          "options": [
+            "4, 16, 64",
+            "2, 4, 8",
+            "64, 128, 192",
+            "8, 32, 128"
+          ],
+          "answer": "A",
+          "explanation": "256 = 1 × r⁴ gives r = 4 (taking the positive ratio)."
+        },
+        {
+          "question": "Insert two geometric means between 3 and 81. What are they?",
+          "options": [
+            "27 and 54",
+            "12 and 36",
+            "6 and 18",
+            "9 and 27"
+          ],
+          "answer": "D",
+          "explanation": "81 = 3r³ gives r = 3."
+        },
+        {
+          "question": "If the A.M. of two positive numbers is A and their G.M. is G, which is always true?",
+          "options": [
+            "A ≤ G",
+            "A ≥ G",
+            "A = G",
+            "A + G = 0"
+          ],
+          "answer": "B",
+          "explanation": "A − G = (√a − √b)²/2 ≥ 0."
+        },
+        {
+          "question": "When is the A.M. of two positive numbers equal to their G.M.?",
+          "options": [
+            "Never",
+            "Always",
+            "When one number is 0",
+            "When the numbers are equal"
+          ],
+          "answer": "D",
+          "explanation": "A − G = (√a − √b)²/2 is zero exactly when a = b."
+        },
+        {
+          "question": "The A.M. and G.M. of two positive numbers are 10 and 8. What are the numbers?",
+          "options": [
+            "12 and 8",
+            "16 and 4",
+            "18 and 2",
+            "10 and 8"
+          ],
+          "answer": "B",
+          "explanation": "a + b = 20 and ab = 64, so they are the roots of x² − 20x + 64 = 0."
+        },
+        {
+          "question": "What is the A.M. of 9 and 4, and how does it compare with their G.M.?",
+          "options": [
+            "6.5, which is greater than the G.M. 6",
+            "6, which equals the G.M.",
+            "6.5, which is less than the G.M. 7",
+            "13, which is twice the G.M."
+          ],
+          "answer": "A",
+          "explanation": "A = 13/2 = 6.5 and G = √36 = 6."
+        },
+        {
+          "question": "Two positive numbers a and b have A.M. A and G.M. G. They are the roots of which equation?",
+          "options": [
+            "x² − Ax + G = 0",
+            "x² + 2Ax + G² = 0",
+            "x² − 2Ax + G² = 0",
+            "x² − Gx + A² = 0"
+          ],
+          "answer": "C",
+          "explanation": "Their sum is 2A and their product is G²."
+        },
+        {
+          "question": "The sum of two positive numbers is 6 times their G.M. What is the ratio of the numbers?",
+          "options": [
+            "(3 + 2√2) : (3 − 2√2)",
+            "3 : 1",
+            "6 : 1",
+            "(2 + √3) : (2 − √3)"
+          ],
+          "answer": "A",
+          "explanation": "a + b = 6√(ab). Dividing by b, t + 1 = 6√t with t = a/b, so √t = 3 ± 2√2 and t = (3 + 2√2)/(3 − 2√2)."
+        },
+        {
+          "question": "What is the least value of x + 1/x for x > 0?",
+          "options": [
+            "1",
+            "0",
+            "There is no least value",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "By A.M. ≥ G.M., (x + 1/x)/2 ≥ √1 = 1, with equality at x = 1."
+        },
+        {
+          "question": "If a and b are positive with ab = 16, what is the least possible value of a + b?",
+          "options": [
+            "16",
             "8",
-            "12"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A point with coordinates (x, y, z) lies in the first octant if:",
-          "options": [
-            "x > 0, y > 0, z > 0",
-            "x < 0, y < 0, z < 0",
-            "x > 0, y > 0, z < 0",
-            "x < 0, y > 0, z > 0"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The point (2, -3, 5) lies in which octant (NCERT numbering of octants)?",
-          "options": [
-            "First",
-            "Second",
-            "Fourth",
-            "Eighth"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In 3D geometry, the three coordinate axes are mutually:",
-          "options": [
-            "Parallel",
-            "Perpendicular",
-            "Inclined at 60°",
-            "Coincident"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If a point lies on the xy-plane, its z-coordinate is:",
-          "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Variable"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The point (-1, -2, -3) lies in which octant (NCERT numbering of octants)?",
-          "options": [
-            "Eighth",
-            "First",
-            "Third",
-            "Seventh"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A point on the x-axis has coordinates of the form:",
-          "options": [
-            "(a, 0, 0)",
-            "(0, a, 0)",
-            "(0, 0, a)",
-            "(a, a, 0)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The number of octants where x < 0 is:",
-          "options": [
-            "2",
-            "3",
             "4",
-            "8"
+            "32"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "(a + b)/2 ≥ √16 = 4, with equality at a = b = 4."
         },
         {
-          "question": "Points in the second octant (NCERT numbering of octants) have the form:",
+          "question": "The G.M. of two numbers is 12 and one of them is 9. What is the other?",
           "options": [
-            "x > 0, y > 0, z > 0",
-            "x < 0, y > 0, z > 0",
-            "x > 0, y < 0, z > 0",
-            "x < 0, y < 0, z > 0"
+            "15",
+            "144",
+            "16",
+            "3"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "9x = 144 gives x = 16."
         },
         {
-          "question": "Every point on a plane perpendicular to the z-axis (at height c) has the form:",
+          "question": "Insert one geometric mean between 1/3 and 27.",
           "options": [
-            "(x, y, 0)",
-            "(x, 0, c)",
-            "(0, y, c)",
-            "(x, y, c)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The xy-plane is defined by the equation:",
-          "options": [
-            "x = 0",
-            "y = 0",
-            "z = 0",
-            "x + y = 0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A point on the yz-plane has the form:",
-          "options": [
-            "(a, b, 0)",
-            "(0, b, c)",
-            "(a, 0, c)",
-            "(a, b, c)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The point (3, 4, 5) lies in:",
-          "options": [
-            "First octant",
-            "xy-plane",
-            "xz-plane",
-            "yz-plane"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If a point (a, b, c) is in the fifth octant (NCERT numbering of octants), then:",
-          "options": [
-            "a > 0, b < 0, c < 0",
-            "a > 0, b > 0, c < 0",
-            "a < 0, b > 0, c < 0",
-            "a < 0, b < 0, c > 0"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The z-axis is defined by:",
-          "options": [
-            "x = 0 only",
-            "x = y = 0",
-            "y = 0, z = 0",
-            "x = z = 0"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many octants have y > 0?",
-          "options": [
-            "2",
+            "9",
             "3",
+            "1",
+            "27/2"
+          ],
+          "answer": "B",
+          "explanation": "√(1/3 × 27) = √9 = 3."
+        },
+        {
+          "question": "If n geometric means are inserted between a and b, what is the common ratio?",
+          "options": [
+            "(b/a)^(1/(n + 1))",
+            "(b/a)^(1/n)",
+            "(b − a)/(n + 1)",
+            "(b/a)^(n + 1)"
+          ],
+          "answer": "A",
+          "explanation": "The G.P. has n + 2 terms, so b = arⁿ⁺¹."
+        },
+        {
+          "question": "What is the product of the n geometric means inserted between a and b?",
+          "options": [
+            "(ab)ⁿ",
+            "√(ab)",
+            "n√(ab)",
+            "(√(ab))ⁿ"
+          ],
+          "answer": "D",
+          "explanation": "The means pair up from both ends, each pair having product ab."
+        },
+        {
+          "question": "The A.M. of a and b is 25 and their G.M. is 15. What is a² + b²?",
+          "options": [
+            "625",
+            "1825",
+            "2050",
+            "2500"
+          ],
+          "answer": "C",
+          "explanation": "a + b = 50 and ab = 225, so a² + b² = 2500 − 450 = 2050."
+        },
+        {
+          "question": "Which numbers have A.M. 5 and G.M. 3?",
+          "options": [
+            "9 and 1",
+            "5 and 3",
+            "6 and 4",
+            "8 and 2"
+          ],
+          "answer": "A",
+          "explanation": "a + b = 10 and ab = 9."
+        },
+        {
+          "question": "If a, b, c are in G.P. and positive, b is called the",
+          "options": [
+            "arithmetic mean of a and c",
+            "geometric mean of a and c",
+            "harmonic mean of a and c",
+            "median of a and c"
+          ],
+          "answer": "B",
+          "explanation": "b² = ac, so b = √(ac)."
+        },
+        {
+          "question": "The A.M. of two numbers exceeds their G.M. by 2, and the ratio of the numbers is 1 : 4. What are the numbers?",
+          "options": [
+            "2 and 8",
+            "1 and 4",
+            "8 and 32",
+            "4 and 16"
+          ],
+          "answer": "D",
+          "explanation": "With x and 4x: A = 5x/2 and G = 2x, so x/2 = 2 and x = 4."
+        },
+        {
+          "question": "What is the G.M. of 2, 8 and 32 (three numbers)?",
+          "options": [
+            "14",
+            "16",
+            "8",
+            "4"
+          ],
+          "answer": "C",
+          "explanation": "∛(2 × 8 × 32) = ∛512 = 8."
+        },
+        {
+          "question": "Which statement about the numbers 5 and 20 is true?",
+          "options": [
+            "A.M. = 12.5, G.M. = 10",
+            "A.M. = 10, G.M. = 12.5",
+            "A.M. = G.M. = 12.5",
+            "A.M. = 12.5, G.M. = 100"
+          ],
+          "answer": "A",
+          "explanation": "(5 + 20)/2 = 12.5 and √100 = 10."
+        },
+        {
+          "question": "The difference A − G for two positive numbers a and b equals",
+          "options": [
+            "(a − b)²/2",
+            "(√a − √b)²/2",
+            "(√a + √b)²/2",
+            "√(ab) − (a + b)"
+          ],
+          "answer": "B",
+          "explanation": "(a + b)/2 − √(ab) = (a − 2√(ab) + b)/2."
+        },
+        {
+          "question": "What is the minimum value of 4ˣ + 4⁻ˣ for real x?",
+          "options": [
+            "1",
             "4",
-            "8"
+            "0",
+            "2"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Both terms are positive with product 1, so their sum is at least 2√1 = 2, reached at x = 0."
         },
         {
-          "question": "The origin (0, 0, 0) is located at the junction of:",
+          "question": "Find three numbers in G.P. whose sum is 13 and product is 27 (ratio > 1).",
           "options": [
-            "All 8 octants",
-            "4 octants",
-            "2 octants",
-            "3 octants"
+            "1, 3, 9",
+            "3, 9, 27",
+            "1, 4, 8",
+            "2, 3, 8"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "A point in the third octant (NCERT numbering of octants) has coordinates:",
-          "options": [
-            "(-2, -3, -4)",
-            "(-2, 3, 4)",
-            "(-2, -3, 4)",
-            "(2, -3, 4)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The xz-plane is given by:",
-          "options": [
-            "y = 0",
-            "x = 0",
-            "z = 0",
-            "x + z = 0"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If a point P has z < 0, then P can lie in how many octants?",
-          "options": [
-            "2",
-            "3",
-            "4",
-            "8"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Points on the y-axis have coordinates:",
-          "options": [
-            "(a, 0, 0)",
-            "(0, b, 0)",
-            "(0, 0, c)",
-            "(a, b, 0)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The sixth octant (NCERT numbering of octants) is characterized by:",
-          "options": [
-            "x > 0, y > 0, z < 0",
-            "x < 0, y > 0, z < 0",
-            "x > 0, y < 0, z < 0",
-            "x < 0, y < 0, z < 0"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A point lies in the seventh octant (NCERT numbering of octants) if:",
-          "options": [
-            "x > 0, y > 0, z > 0",
-            "x < 0, y > 0, z < 0",
-            "x < 0, y < 0, z < 0",
-            "x > 0, y > 0, z < 0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The coordinate axes in 3D divide space into:",
-          "options": [
-            "2 regions",
-            "4 regions",
-            "8 regions",
-            "6 regions"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If a point P(a, b, c) is in octant VI (NCERT numbering of octants), then a, b, c satisfy:",
-          "options": [
-            "a < 0, b > 0, c < 0",
-            "a > 0, b < 0, c < 0",
-            "a > 0, b > 0, c < 0",
-            "a < 0, b < 0, c > 0"
-          ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Take a/r, a, ar: a³ = 27 gives a = 3; 3/r + 3 + 3r = 13 gives r = 3."
         }
       ]
     },
