@@ -6826,27 +6826,30 @@
         ]
       },
       "44": {
-        "introduction": "This quiz focuses on Percentages, Profit & Loss, Simple & Compound Interest (Applied Maths) — an important area in Grade 11 mathematics. A strong foundation in percentages, profit & loss, simple & compound interest (applied maths) is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Measures of dispersion describe how spread out data are. The range is the largest value minus the smallest. The mean deviation about a central value a is the average of the absolute deviations |xᵢ − a|, usually taken about the mean x̄ or the median M. This week covers range and mean deviation for raw data and for discrete frequency distributions.",
         "learningObjectives": [
-          "Understand the key ideas of Percentages, Profit & Loss, Simple & Compound Interest (Applied Maths)",
-          "Tackle multiple-choice questions on Percentages, Profit & Loss, Simple & Compound Interest (Applied Maths)",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Explain why measures of dispersion are needed",
+          "Find the range of a data set",
+          "Find the mean deviation about the mean",
+          "Find the mean deviation about the median"
         ]
       },
       "45": {
-        "introduction": "Taxation is a core topic in Grade 11 mathematics covering GST Basics, Income Tax Computation (Applied Maths, Applied Maths. A strong foundation in taxation is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "For continuous frequency distributions, each class is represented by its mid-point, and the mean deviation about the mean is Σfᵢ|xᵢ − x̄|/N. Because absolute values are awkward to work with, statisticians also use the variance σ² = (1/N) Σfᵢ(xᵢ − x̄)², the mean of the squared deviations. This week covers both for raw and grouped data.",
         "learningObjectives": [
-          "Get to grips with the key parts of Taxation: GST Basics and Income Tax Computation (Applied Maths)",
-          "Work through exam-style MCQs on Taxation",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use class mid-points to find the mean of grouped data",
+          "Find the mean deviation about the mean for grouped data",
+          "Define variance as the mean of squared deviations",
+          "Find the variance of ungrouped and discrete data"
         ]
       },
       "46": {
-        "introduction": "Banking & Insurance is a core topic in Grade 11 mathematics covering EMI, Annuity, Insurance Concepts (Applied Maths, Applied Maths. A strong foundation in banking & insurance is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The standard deviation σ is the positive square root of the variance. It has the same units as the data, which makes it the most widely used measure of spread. This week finds σ for raw data, discrete distributions and continuous grouped data, and uses the shortcut method with yᵢ = (xᵢ − A)/h, where σₓ = h σᵧ.",
         "learningObjectives": [
-          "Review the essentials of Banking & Insurance: EMI, Annuity and Insurance Concepts (Applied Maths)",
-          "Practise exam-style questions on Banking & Insurance",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the standard deviation as the square root of the variance",
+          "Find σ for discrete and continuous frequency distributions",
+          "Use the shortcut (step-deviation) method σₓ = hσᵧ",
+          "Interpret what a larger or smaller σ means"
         ]
       },
       "47": {

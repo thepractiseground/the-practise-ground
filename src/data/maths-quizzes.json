@@ -93269,769 +93269,844 @@
     },
     {
       "week": 44,
-      "topic": "Percentages, Profit & Loss, Simple & Compound Interest (Applied Maths)",
+      "topic": "Statistics - Range and Mean Deviation for Ungrouped Data",
       "questions": [
         {
-          "question": "Profit = :",
+          "question": "What is the range of 6, 7, 10, 12, 13, 4, 8, 12?",
           "options": [
-            "Selling Price / Cost Price",
-            "Cost Price - Selling Price",
-            "Selling Price + Cost Price",
-            "Selling Price - Cost Price"
+            "8",
+            "13",
+            "4",
+            "9"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Largest 13 minus smallest 4."
         },
         {
-          "question": "Loss = :",
+          "question": "What is the mean of 6, 7, 10, 12, 13, 4, 8, 12?",
           "options": [
-            "Selling Price - Cost Price",
-            "Cost Price - Selling Price",
-            "Selling Price + Cost Price",
-            "Cost Price / Selling Price"
+            "8",
+            "9",
+            "10",
+            "72"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The sum is 72 and there are 8 values."
         },
         {
-          "question": "Profit % = :",
+          "question": "What is the mean deviation about the mean of 6, 7, 10, 12, 13, 4, 8, 12?",
           "options": [
-            "(Profit / CP) × 100",
-            "(Profit / SP) × 100",
-            "(SP / CP) × 100",
-            "(CP / SP) × 100"
+            "2.75",
+            "2.5",
+            "3",
+            "22"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The absolute deviations from 9 are 3, 2, 1, 3, 4, 5, 1, 3, which add to 22; 22/8 = 2.75."
         },
         {
-          "question": "Loss % = :",
+          "question": "Why do we take absolute values when computing mean deviation?",
           "options": [
-            "(Loss / CP) × 100",
-            "(Loss / SP) × 100",
-            "(CP / SP) × 100",
-            "(SP / CP) × 100"
+            "To make every deviation much larger",
+            "Because negative data values are not allowed",
+            "The plain deviations from the mean always add to 0",
+            "To make it equal to the median"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Σ(xᵢ − x̄) = 0, so without absolute values the average deviation would always be 0."
         },
         {
-          "question": "If CP = 100 and profit is 20%, then SP = :",
+          "question": "What is the median of 13, 17, 16, 14, 11, 13, 10, 16, 11, 18, 12, 17?",
           "options": [
-            "80",
-            "100",
-            "120",
-            "140"
+            "13.5",
+            "13",
+            "14",
+            "14.5"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Sorted: 10, 11, 11, 12, 13, 13, 14, 16, 16, 17, 17, 18. The middle pair is 13 and 14."
         },
         {
-          "question": "If CP = 500 and loss is 10%, then SP = :",
+          "question": "What is the mean deviation about the median of 13, 17, 16, 14, 11, 13, 10, 16, 11, 18, 12, 17?",
           "options": [
-            "400",
-            "500",
-            "550",
-            "450"
+            "2.5",
+            "2",
+            "28",
+            "7/3 ≈ 2.33"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The absolute deviations from 13.5 add to 28, and 28/12 = 7/3."
         },
         {
-          "question": "Simple Interest formula is:",
+          "question": "What is the mean deviation about the mean of 4, 7, 8, 9, 10, 12, 13, 17?",
           "options": [
-            "I = P + R × T",
-            "I = (P × R × T) / 100",
-            "I = P / (R × T)",
-            "I = P × R × T"
+            "2.5",
+            "3",
+            "4",
+            "24"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The mean is 10; the absolute deviations 6, 3, 2, 1, 0, 2, 3, 7 add to 24, and 24/8 = 3."
         },
         {
-          "question": "Amount in Simple Interest = :",
+          "question": "Which measure of dispersion depends only on the two extreme values?",
           "options": [
-            "P + I",
-            "P - I",
-            "P × I",
-            "P / I"
+            "Mean deviation",
+            "Variance",
+            "Range",
+            "Standard deviation"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Range = maximum − minimum."
         },
         {
-          "question": "Compound Interest formula is:",
+          "question": "Two data sets have the same mean. What tells you which is more spread out?",
           "options": [
-            "A = P(1 + r)^n",
-            "A = P + (r × n)/100",
-            "A = P(1 + r/100)^n",
-            "A = P × r^n"
+            "The mean of each set",
+            "A measure of dispersion",
+            "The number of values only",
+            "The median of each set"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Equal means say nothing about spread."
         },
         {
-          "question": "If P = 1000, R = 5% p.a., T = 2 years, SI = :",
+          "question": "For the discrete data x: 2, 5, 6, 8, 10, 12 with frequencies 2, 8, 10, 7, 8, 5, what is the mean?",
           "options": [
-            "50",
-            "200",
-            "150",
-            "100"
+            "7.5",
+            "7",
+            "8",
+            "6.5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Σfx = 4 + 40 + 60 + 56 + 80 + 60 = 300 and Σf = 40."
         },
         {
-          "question": "If P = 1000, R = 5% p.a., T = 2 years, CI = :",
+          "question": "For the same data (mean 7.5), what is the mean deviation about the mean?",
           "options": [
-            "100",
-            "102.50",
-            "105",
-            "110.25"
+            "2.5",
+            "92",
+            "1.8",
+            "2.3"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Σf|x − 7.5| = 11 + 20 + 15 + 3.5 + 20 + 22.5 = 92, and 92/40 = 2.3."
         },
         {
-          "question": "Discount = :",
+          "question": "Which is the formula for the mean deviation about the mean of n values?",
           "options": [
-            "Cost Price - Marked Price",
-            "Selling Price - Cost Price",
-            "Marked Price - Selling Price",
-            "Marked Price + Selling Price"
+            "(1/n) Σ (xᵢ − x̄)",
+            "(1/n) Σ (xᵢ − x̄)²",
+            "(1/n) Σ |xᵢ − x̄|",
+            "Σ |xᵢ − x̄|"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Average the absolute deviations."
         },
         {
-          "question": "Discount % = :",
+          "question": "What is the range of the first 10 natural numbers?",
           "options": [
-            "(Discount / MP) × 100",
-            "(Discount / SP) × 100",
-            "(Discount / CP) × 100",
-            "(MP / SP) × 100"
+            "9",
+            "10",
+            "5.5",
+            "11"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "10 − 1."
         },
         {
-          "question": "If MP = 500 and discount is 20%, then SP = :",
+          "question": "What is the mean deviation about the mean of 2, 4, 6, 8, 10?",
           "options": [
-            "450",
-            "400",
-            "500",
-            "600"
+            "2",
+            "2.4",
+            "3",
+            "12"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The mean is 6; the absolute deviations 4, 2, 0, 2, 4 add to 12, and 12/5 = 2.4."
         },
         {
-          "question": "If a shopkeeper buys at 200 and sells at 250, profit% = :",
+          "question": "What is the mean deviation about the median of 3, 9, 5, 3, 12, 10, 18, 4, 7, 19, 21?",
           "options": [
-            "20%",
-            "50%",
-            "30%",
-            "25%"
+            "5",
+            "6.36",
+            "58",
+            "5.27"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The median is 9. The absolute deviations add to 6 + 0 + 4 + 6 + 3 + 1 + 9 + 5 + 2 + 10 + 12 = 58, and 58/11 ≈ 5.27."
         },
         {
-          "question": "Marked Price = :",
+          "question": "If every value in a data set is increased by 5, what happens to the mean deviation about the mean?",
           "options": [
-            "SP × (1 - Discount%/100)",
-            "CP - Discount",
-            "CP × (1 + Markup%/100)",
-            "SP - Discount"
+            "It increases by 5",
+            "It is multiplied by 5",
+            "It stays the same",
+            "It becomes 0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The mean also increases by 5, so each deviation is unchanged."
         },
         {
-          "question": "When articles are bought and sold, profit on 1 article = :",
+          "question": "If every value is multiplied by 3, what happens to the mean deviation about the mean?",
           "options": [
-            "SP / CP",
-            "CP - SP",
-            "(SP - CP) / CP",
-            "SP - CP"
+            "It is multiplied by 3",
+            "It stays the same",
+            "It is multiplied by 9",
+            "It increases by 3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each absolute deviation is multiplied by 3."
         },
         {
-          "question": "If SP of 12 articles = CP of 10 articles, then Loss% = :",
+          "question": "Which statement about mean deviation is true?",
           "options": [
-            "20%",
-            "16.67%",
-            "25%",
-            "10%"
+            "It can be negative",
+            "It is never negative",
+            "It always equals the range",
+            "It is always larger than the mean"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is an average of absolute values."
         },
         {
-          "question": "If cost of 12 pens = cost of 10 pencils, then profit by selling 10 pens for cost of 10 pencils is:",
+          "question": "A limitation of mean deviation is that",
           "options": [
-            "10%",
-            "15%",
-            "20%",
-            "25%"
+            "it uses only the two extreme values",
+            "it is always equal to zero",
+            "it cannot be found for grouped data",
+            "absolute values make further algebraic use awkward"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is one reason variance and standard deviation are preferred."
         },
         {
-          "question": "Interest for 6 months at 8% p.a. on principal 1000 is:",
+          "question": "What is the mean deviation about the mean of 10, 10, 10, 10?",
           "options": [
+            "0",
+            "10",
             "40",
-            "80",
-            "120",
-            "160"
+            "2.5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "All values equal the mean, so every deviation is 0."
         },
         {
-          "question": "Rate of interest can be expressed as:",
+          "question": "Find the range of the marks 38, 70, 48, 34, 63, 42, 55, 44, 53, 47.",
           "options": [
-            "Percentage per annum only",
-            "Per month or per annum",
-            "Per day or per annum",
-            "Only in rupees"
+            "32",
+            "70",
+            "36",
+            "34"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "70 − 34 = 36."
         },
         {
-          "question": "In compound interest, frequency of compounding matters because:",
+          "question": "Find the mean deviation about the mean of 38, 70, 48, 40, 42, 55, 63, 46, 54, 44.",
           "options": [
-            "It has no effect",
-            "It changes only the principal",
-            "It changes the effective rate of interest",
-            "It always reduces the interest"
+            "8",
+            "50",
+            "8.4",
+            "84"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The mean is 50. The absolute deviations 12, 20, 2, 10, 8, 5, 13, 4, 4, 6 add to 84, and 84/10 = 8.4."
         },
         {
-          "question": "Effective Rate when compounded quarterly at 4% p.a. is:",
+          "question": "Mean deviation about the median is",
           "options": [
-            "4.06%",
-            "4%",
-            "4.16%",
-            "4.5%"
+            "never larger than mean deviation about any other point",
+            "always larger than the one about the mean",
+            "always equal to the range of the data",
+            "undefined when n is an even number"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The sum Σ|xᵢ − a| is smallest when a is the median."
         },
         {
-          "question": "If investment is doubled in 10 years at simple interest, rate of interest = :",
+          "question": "For x: 3, 6, 9, 12 with frequencies 1, 2, 2, 1, what is the median?",
           "options": [
-            "5%",
-            "20%",
-            "15%",
-            "10%"
+            "6",
+            "9",
+            "7",
+            "7.5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "There are 6 values: 3, 6, 6, 9, 9, 12. The middle pair is 6 and 9."
         },
         {
-          "question": "Buying below marked price and selling at marked price gives:",
+          "question": "For x: 3, 6, 9, 12 with frequencies 1, 2, 2, 1, what is the mean deviation about the median 7.5?",
           "options": [
-            "Loss",
-            "No profit no loss",
-            "Profit",
-            "Depends on quantity"
+            "3",
+            "2.5",
+            "1.5",
+            "15"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Σf|x − 7.5| = 4.5 + 3 + 3 + 4.5 = 15, and 15/6 = 2.5."
         }
       ]
     },
     {
       "week": 45,
-      "topic": "Taxation – GST Basics, Income Tax Computation (Applied Maths)",
+      "topic": "Statistics - Mean Deviation for Grouped Data and Variance",
       "questions": [
         {
-          "question": "GST stands for:",
+          "question": "For grouped data, which value represents each class when finding the mean deviation?",
           "options": [
-            "Goods and Services Tax",
-            "Gross Sales Tax",
-            "General Service Tax",
-            "Goods Service Taxation"
+            "The lower class limit",
+            "The upper class limit",
+            "The class mid-point",
+            "The class width"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Each observation in a class is assumed to lie at its mid-point."
         },
         {
-          "question": "The basic principle of GST is:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50, 50–60 have frequencies 6, 8, 14, 16, 4, 2. What is the mean?",
           "options": [
-            "Tax on production",
-            "Tax on services only",
-            "Tax at consumption point",
-            "Tax on production and distribution"
+            "25",
+            "27",
+            "30",
+            "28"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Σfx = 30 + 120 + 350 + 560 + 180 + 110 = 1350 and N = 50."
         },
         {
-          "question": "CGST refers to:",
+          "question": "For the same distribution (mean 27), what is the mean deviation about the mean?",
           "options": [
-            "Central Goods and Services Tax",
-            "Customer GST",
-            "Commercial GST",
-            "Customs GST"
+            "10.24",
+            "10",
+            "12.65",
+            "512"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Σf|x − 27| = 132 + 96 + 28 + 128 + 72 + 56 = 512, and 512/50 = 10.24."
         },
         {
-          "question": "SGST refers to:",
+          "question": "What is the variance of a data set?",
           "options": [
-            "State Goods and Services Tax",
-            "Special GST",
-            "Standard GST",
-            "Social GST"
+            "The mean of the deviations from the mean",
+            "The square root of the mean value",
+            "The largest deviation from the mean",
+            "The mean of the squared deviations from the mean"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "σ² = (1/n) Σ(xᵢ − x̄)²."
         },
         {
-          "question": "IGST refers to:",
+          "question": "What is the variance of 2, 4, 6, 8, 10?",
           "options": [
-            "Internal GST",
-            "Inter-state GST",
-            "Integrated GST",
-            "Import GST"
+            "6",
+            "2.4",
+            "8",
+            "40"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The mean is 6; squared deviations 16, 4, 0, 4, 16 add to 40, and 40/5 = 8."
         },
         {
-          "question": "GST is levied on:",
+          "question": "What is the variance of 6, 8, 10, 12, 14, 16, 18, 20, 22, 24?",
           "options": [
-            "Only goods",
-            "Both goods and services",
-            "Only services",
-            "Only manufacturing"
+            "33",
+            "15",
+            "5",
+            "330"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The mean is 15 and the squared deviations add to 330, so the variance is 33."
         },
         {
-          "question": "If CGST rate is 9% and SGST rate is 9%, then total GST rate = :",
+          "question": "What is the variance of the first n natural numbers?",
           "options": [
-            "9%",
-            "36%",
-            "27%",
-            "18%"
+            "(n + 1)/2",
+            "(n² − 1)/12",
+            "n²/12",
+            "(n² + 1)/12"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Σi²/n − ((n + 1)/2)² = (n + 1)(2n + 1)/6 − (n + 1)²/4 = (n² − 1)/12."
         },
         {
-          "question": "Input Tax Credit (ITC) means:",
+          "question": "What is the variance of the first 10 natural numbers?",
           "options": [
-            "Tax charged on input",
-            "Tax deducted from output",
-            "Credit for taxes paid on inputs",
-            "Initial Tax Count"
+            "5.5",
+            "9.17",
+            "8",
+            "8.25"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(100 − 1)/12 = 99/12 = 8.25."
         },
         {
-          "question": "For an intra-state sale of goods, the total price paid by the buyer = :",
+          "question": "x: 3, 5, 7, 9, 11 with frequencies 1, 2, 4, 2, 1. What is the variance?",
           "options": [
-            "Base price + CGST + SGST",
-            "Base price only",
-            "Marked price",
-            "Base price × rate/100"
+            "4",
+            "2.19",
+            "4.8",
+            "48"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The mean is 7. Σf(x − 7)² = 16 + 8 + 0 + 8 + 16 = 48, and 48/10 = 4.8."
         },
         {
-          "question": "If base price is 1000 and GST rate is 18%, total price = :",
+          "question": "What is the variance of 5, 5, 5, 5?",
           "options": [
-            "1000",
-            "1180",
-            "1100",
-            "900"
+            "0",
+            "5",
+            "25",
+            "1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Every deviation from the mean 5 is 0."
         },
         {
-          "question": "Income tax is charged on:",
+          "question": "If every value is increased by 10, what happens to the variance?",
           "options": [
-            "All income",
-            "Income above exemption limit",
-            "Income only from salary",
-            "All property"
+            "It increases by 10",
+            "It is unchanged",
+            "It increases by 100",
+            "It is multiplied by 10"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Deviations from the mean do not change."
         },
         {
-          "question": "Taxable Income = :",
+          "question": "If every value is multiplied by 3, what happens to the variance?",
           "options": [
-            "Gross Income",
-            "Gross Income / Deductions",
-            "Gross Income + Deductions",
-            "Gross Income - Deductions"
+            "It is multiplied by 3",
+            "It is unchanged",
+            "It increases by 9",
+            "It is multiplied by 9"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Each deviation is multiplied by 3, so each squared deviation by 9."
         },
         {
-          "question": "Tax Liability = :",
+          "question": "Which formula for the variance is equivalent to (1/n) Σ(xᵢ − x̄)²?",
           "options": [
-            "Taxable Income × Rate",
-            "Taxable Income × Average Rate",
-            "Fixed percentage",
-            "Calculated as per tax slab"
+            "(1/n) Σxᵢ² − x̄²",
+            "(1/n) Σxᵢ² + x̄²",
+            "(Σxᵢ)²/n",
+            "(1/n) Σxᵢ − x̄"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Expanding the square gives Σxᵢ²/n − 2x̄² + x̄²."
         },
         {
-          "question": "Section 80C allows deduction up to:",
+          "question": "Find the variance of 1, 2, 3, 4, 5 using (1/n)Σx² − x̄².",
           "options": [
-            "1 lakh",
-            "2 lakh",
-            "1.5 lakh",
-            "2.5 lakh"
+            "3",
+            "11",
+            "2",
+            "1.41"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Σx² = 55, so 55/5 − 9 = 2."
         },
         {
-          "question": "HRA (House Rent Allowance) is allowed as deduction:",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 4, 8, 16, 8, 4. What is the mean deviation about the mean?",
           "options": [
-            "Always",
-            "Up to certain limit",
-            "Only for non-residents",
-            "Never"
+            "20",
+            "50",
+            "16",
+            "21.9"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The mean is 50 by symmetry. Σf|x − 50| = 160 + 160 + 0 + 160 + 160 = 640, and 640/40 = 16."
         },
         {
-          "question": "Standard Deduction is applicable on:",
+          "question": "For the same distribution (mid-points 10, 30, 50, 70, 90, frequencies 4, 8, 16, 8, 4), what is the variance?",
           "options": [
-            "Salary income",
-            "All income",
-            "Business income",
-            "Rental income"
+            "480",
+            "400",
+            "16",
+            "21.9"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Σf(x − 50)² = 6400 + 3200 + 0 + 3200 + 6400 = 19200, and 19200/40 = 480."
         },
         {
-          "question": "Under the old tax regime, the standard deduction on salary is:",
+          "question": "Which statement about variance is true?",
           "options": [
-            "1.5 lakh",
-            "75,000",
-            "1 lakh",
-            "50,000"
+            "It can be negative",
+            "It has the same units as the data",
+            "It always equals the mean deviation",
+            "It is never negative"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is an average of squares. Its units are the square of the data's units."
         },
         {
-          "question": "Progressive taxation means:",
+          "question": "For x: 4, 8, 11, 17, 20, 24, 32 with frequencies 3, 5, 9, 5, 4, 3, 1, what is the mean?",
           "options": [
-            "Lower income = Higher rate",
-            "Same tax rate for all",
-            "Higher income = Higher tax rate",
-            "No tax for low income"
+            "16",
+            "14",
+            "13",
+            "15"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Σfx = 12 + 40 + 99 + 85 + 80 + 72 + 32 = 420 and N = 30."
         },
         {
-          "question": "Tax Slab is:",
+          "question": "For that distribution (mean 14), what is the variance?",
           "options": [
-            "Fixed rate",
-            "Ranges of income with rates",
-            "Minimum tax",
-            "Maximum tax"
+            "6.77",
+            "14",
+            "1374",
+            "45.8"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Σf(x − 14)² = 300 + 180 + 81 + 45 + 144 + 300 + 324 = 1374, and 1374/30 = 45.8."
         },
         {
-          "question": "Under the old tax regime, rebate under Section 87A is available to resident individuals with taxable income up to:",
+          "question": "Why is the sum of squared deviations from the mean used rather than from another point?",
           "options": [
-            "5 lakh",
-            "7 lakh",
-            "10 lakh",
-            "2.5 lakh"
+            "It is largest about the mean",
+            "It is smallest when taken about the mean",
+            "It is always zero about the mean",
+            "It is easier to subtract the mean"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Σ(xᵢ − a)² is minimised at a = x̄."
         },
         {
-          "question": "Tax evasion is:",
+          "question": "Two data sets have variances 4 and 25. Which is more spread out?",
           "options": [
-            "Legal",
-            "Allowed sometimes",
-            "Only for large amounts",
-            "Illegal"
+            "The one with variance 25",
+            "The one with variance 4",
+            "They are equally spread",
+            "Cannot be decided"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A larger variance means larger typical deviations from the mean."
         },
         {
-          "question": "Tax avoidance means:",
+          "question": "What is the variance of 10 and 20?",
           "options": [
-            "Not paying taxes",
-            "Hiding income",
-            "Legally reducing tax liability",
-            "Illegal practice"
+            "5",
+            "50",
+            "25",
+            "100"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The mean is 15; squared deviations 25 and 25 average to 25."
         },
         {
-          "question": "If taxable income is 3 lakh and slab rate is 5%, tax = :",
+          "question": "The mean of 5 numbers is 4.4 and their variance is 8.24. Three of them are 1, 2 and 6. What is the sum of the other two?",
           "options": [
-            "15 lakh",
-            "15,000",
-            "3,000",
-            "30,000"
+            "13",
+            "9",
+            "22",
+            "4.4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The total is 5 × 4.4 = 22, and 22 − 9 = 13."
         },
         {
-          "question": "GST registration is mandatory for a supplier of goods (in most states) if turnover exceeds:",
+          "question": "For the five numbers above (mean 4.4, variance 8.24, three of them 1, 2, 6), what are the other two?",
           "options": [
-            "40 lakh",
-            "20 lakh",
-            "10 lakh",
-            "50 lakh"
+            "5 and 8",
+            "6 and 7",
+            "3 and 10",
+            "4 and 9"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "x + y = 13 and Σx² = 5(8.24 + 19.36) = 138, so x² + y² = 138 − 41 = 97. Then 4 and 9 work."
         },
         {
-          "question": "Under GST, a zero-rated supply means:",
+          "question": "What does a variance of 0 tell you about a data set?",
           "options": [
-            "Supply exempt from GST with no input tax credit",
-            "Tax charged at 5%",
-            "Any supply by a small business",
-            "Tax at 0% with refund of input tax credit (e.g. exports)"
+            "The mean is 0",
+            "All the values are equal",
+            "The values add to 0",
+            "There are no values"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Every squared deviation must be 0."
         }
       ]
     },
     {
       "week": 46,
-      "topic": "Banking & Insurance – EMI, Annuity, Insurance Concepts (Applied Maths)",
+      "topic": "Statistics - Standard Deviation of Ungrouped and Grouped Data",
       "questions": [
         {
-          "question": "EMI stands for:",
+          "question": "How is the standard deviation related to the variance?",
           "options": [
-            "Equated Monthly Installment",
-            "Equal Monthly Interest",
-            "Early Monthly Installment",
-            "Electronic Money Installment"
+            "It is the square of the variance",
+            "It is always equal to the variance",
+            "It is exactly half the variance",
+            "It is the positive square root of the variance"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "σ = √(σ²)."
         },
         {
-          "question": "EMI formula is:",
+          "question": "The variance of a data set is 16. What is the standard deviation?",
           "options": [
-            "P / (r × n)",
-            "P + r + n",
-            "P × r × n",
-            "P × r / (1 - (1+r)^(-n))"
+            "256",
+            "8",
+            "4",
+            "16"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "√16 = 4."
         },
         {
-          "question": "In EMI, P represents:",
+          "question": "What is the standard deviation of 2, 4, 6, 8, 10?",
           "options": [
-            "Profit",
-            "Period",
-            "Principal amount",
-            "Payment"
+            "2√2",
+            "8",
+            "2.4",
+            "4"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The variance is 8, so σ = √8 = 2√2 ≈ 2.83."
         },
         {
-          "question": "In EMI, r represents:",
+          "question": "What is the standard deviation of 1, 2, 3, 4, 5?",
           "options": [
-            "Remainder",
-            "Rate per period",
-            "Ratio",
-            "Return"
+            "2",
+            "√2",
+            "1",
+            "√3"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The variance is 2."
         },
         {
-          "question": "In EMI, n represents:",
+          "question": "What is the standard deviation of the first 10 natural numbers?",
           "options": [
-            "Number of periods",
-            "Net amount",
-            "Nominal",
-            "Name"
+            "8.25",
+            "3.03",
+            "2.5",
+            "√8.25 ≈ 2.87"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Variance (100 − 1)/12 = 8.25."
         },
         {
-          "question": "An annuity is a series of:",
+          "question": "For x: 4, 8, 11, 17, 20, 24, 32 with frequencies 3, 5, 9, 5, 4, 3, 1 the variance is 45.8. What is σ?",
           "options": [
-            "Decreasing payments",
-            "Equal payments at equal intervals",
-            "Random payments",
-            "One-time payments"
+            "About 6.77",
+            "45.8",
+            "About 4.58",
+            "About 21.4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "√45.8 ≈ 6.77."
         },
         {
-          "question": "Present Value of Annuity = :",
+          "question": "If each value is increased by 7, what happens to σ?",
           "options": [
-            "A × [(1+r)^n - 1] / [r(1+r)^n]",
-            "A / [r(1+r)^n]",
-            "A × r × n",
-            "A / (r + n)"
+            "It increases by 7",
+            "It is multiplied by 7",
+            "It is unchanged",
+            "It increases by 49"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Shifting all values does not change spread."
         },
         {
-          "question": "Future Value of Annuity = :",
+          "question": "If each value is multiplied by −2, what happens to σ?",
           "options": [
-            "A + r + n",
-            "A × r × n",
-            "A / (1+r)^n",
-            "A × [(1+r)^n - 1] / r"
+            "It is multiplied by −2",
+            "It is unchanged",
+            "It is multiplied by 2",
+            "It is multiplied by 4"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "σ is never negative; it scales by |−2| = 2."
         },
         {
-          "question": "Insurance is based on the principle of:",
+          "question": "In the shortcut method yᵢ = (xᵢ − A)/h, how is σₓ found from σᵧ?",
           "options": [
-            "Certainty",
-            "Profit maximization",
-            "Uncertainty and risk transfer",
-            "Loss minimization"
+            "σₓ = h σᵧ",
+            "σₓ = σᵧ/h",
+            "σₓ = σᵧ + A",
+            "σₓ = h²σᵧ"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Shifting by A leaves σ unchanged and dividing by h divides σ by h."
         },
         {
-          "question": "Premium is:",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 4, 8, 16, 8, 4. The variance is 480. What is σ?",
           "options": [
-            "The claim amount",
-            "The insured amount",
-            "The profit earned",
-            "The amount paid for insurance"
+            "480",
+            "About 16",
+            "About 69.3",
+            "About 21.9"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "√480 ≈ 21.9."
         },
         {
-          "question": "Sum Assured means:",
+          "question": "Which statement is true for every data set?",
           "options": [
-            "Bonus declared each year",
-            "Maximum amount covered",
-            "Annual premium",
-            "Premium paid each month"
+            "σ is always larger than the mean",
+            "σ = 0 only if all values are equal",
+            "σ is always an integer",
+            "σ can be negative"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "σ² = 0 forces every deviation to be 0."
         },
         {
-          "question": "Claim is:",
+          "question": "The standard deviation has the same units as",
           "options": [
-            "Application for insurance",
-            "Premium payment",
-            "Request for payment of insurance benefit",
-            "Policy renewal"
+            "the square of the data",
+            "the frequency",
+            "no units at all",
+            "the data"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Taking the square root undoes the squaring in the variance."
         },
         {
-          "question": "Life Insurance primarily covers:",
+          "question": "The mean of 2, 3, 11 and x is 5. What is x?",
           "options": [
-            "Death or survival of insured",
-            "Health only",
-            "Property damage",
-            "Liability only"
+            "5",
+            "4",
+            "6",
+            "9"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2 + 3 + 11 + x = 20."
         },
         {
-          "question": "Health Insurance covers:",
+          "question": "For 2, 3, 11, 4 (mean 5), what is the standard deviation?",
           "options": [
-            "Only hospitalization",
-            "Both hospitalization and medical",
-            "Vehicle damage",
-            "Medicines only"
+            "√12.5 ≈ 3.54",
+            "12.5",
+            "3",
+            "√50"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Squared deviations 9, 4, 36, 1 add to 50, so σ² = 50/4 = 12.5."
         },
         {
-          "question": "Deductible in insurance means:",
+          "question": "Data: x = 60, 61, 62, 63, 64, 65, 66, 67, 68 with frequencies 2, 1, 12, 29, 25, 12, 10, 4, 5. Using A = 64 and h = 1, which is the first step?",
           "options": [
-            "Premium paid",
-            "Amount insurer pays",
-            "Amount insured bears",
-            "Total claim"
+            "Square every frequency",
+            "Divide each x by 64",
+            "Compute yᵢ = xᵢ − 64",
+            "Add 64 to each frequency"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The step-deviation method works with small numbers yᵢ = (xᵢ − A)/h."
         },
         {
-          "question": "Co-insurance means:",
+          "question": "A distribution has Σf = 50, Σfy = 0 and Σfy² = 100 with yᵢ = (xᵢ − 40)/10. What is σₓ?",
           "options": [
-            "Insurer and insured share risk",
-            "Same insurance twice",
-            "Insurance between two countries",
-            "Group insurance"
+            "10√2",
+            "2√10",
+            "√2",
+            "20"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "σᵧ² = 100/50 − 0² = 2, so σₓ = 10√2."
         },
         {
-          "question": "If loan amount is 5,00,000 at 6% p.a. for 5 years, approx EMI = :",
+          "question": "The standard deviation of 10 observations is 3. If each is multiplied by 4, what is the new variance?",
           "options": [
-            "11,000",
-            "10,000",
-            "10,300",
-            "9,666"
+            "36",
+            "12",
+            "9",
+            "144"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The new σ is 12, so the variance is 144."
         },
         {
-          "question": "Pension is a type of:",
+          "question": "What is the standard deviation of 10, 20?",
           "options": [
-            "Insurance",
-            "Annuity",
-            "Loan",
-            "Tax"
+            "25",
+            "5",
+            "10",
+            "15"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The variance is 25."
         },
         {
-          "question": "Maturity Benefit in insurance is:",
+          "question": "Which data set has the largest standard deviation?",
           "options": [
-            "Amount paid on death",
-            "Amount paid on surrender",
-            "Amount paid if survival",
-            "Annual bonus"
+            "9, 10, 11",
+            "10, 10, 10",
+            "1, 10, 19",
+            "8, 10, 12"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Its values are farthest from the common mean 10."
         },
         {
-          "question": "Bonus in insurance is:",
+          "question": "Which measure of dispersion is most widely used in further statistics?",
           "options": [
-            "Additional benefit",
-            "Extra premium",
-            "Discount",
-            "Interest earned"
+            "Range",
+            "Standard deviation",
+            "Mean deviation",
+            "Mode"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It has the data's units and good algebraic properties."
         },
         {
-          "question": "No Claim Bonus means:",
+          "question": "For x: 3, 5, 7, 9, 11 with frequencies 1, 2, 4, 2, 1 the variance is 4.8. What is σ?",
           "options": [
-            "Bonus for making claims",
-            "Refund",
-            "Free insurance",
-            "Bonus for not making claims"
+            "About 2.19",
+            "4.8",
+            "About 1.6",
+            "About 23.0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "√4.8 ≈ 2.19."
         },
         {
-          "question": "Float in banking refers to:",
+          "question": "The mean and standard deviation of 20 observations are 10 and 2. One value 8 was copied wrongly as 12. What is the correct mean?",
           "options": [
-            "Time delay in fund transfer",
-            "Floating interest",
-            "Money in circulation",
-            "Loan amount"
+            "10.2",
+            "10",
+            "9.6",
+            "9.8"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The correct total is 200 − 12 + 8 = 196, so the mean is 9.8."
         },
         {
-          "question": "Overdraft is:",
+          "question": "For the same data (20 values, mean 10, σ 2, 8 copied as 12), what is the correct Σx²?",
           "options": [
-            "Overdue payment",
-            "Penalty charge",
-            "Extra interest",
-            "Drawing more than balance"
+            "2080",
+            "2064",
+            "2000",
+            "1920"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Wrong Σx² = 20(4 + 100) = 2080. Correct Σx² = 2080 − 144 + 64 = 2000."
         },
         {
-          "question": "Fixed Deposit interest is:",
+          "question": "Using the corrected totals (n = 20, Σx = 196, Σx² = 2000), what is the correct variance?",
           "options": [
-            "Variable",
-            "Variable with rate",
-            "Fixed for term",
-            "Zero"
+            "3.96",
+            "4",
+            "4.04",
+            "100"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "2000/20 − 9.8² = 100 − 96.04 = 3.96."
         },
         {
-          "question": "Recurring Deposit is meant for:",
+          "question": "Two classes have the same mean mark. Class A has σ = 5 and class B has σ = 12. Which is true?",
           "options": [
-            "Single payment",
-            "Regular monthly deposits",
-            "Withdrawals only",
-            "Transfers only"
+            "Class B scored higher on average",
+            "Marks in class B are more spread out",
+            "Class A has a larger range for sure",
+            "Both classes are equally consistent"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Equal means but a larger σ for B means B's marks vary more."
         }
       ]
     },
