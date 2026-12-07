@@ -83434,1793 +83434,1968 @@
     },
     {
       "week": 9,
-      "topic": "Complex Numbers – Basics, Algebra of Complex Numbers",
+      "topic": "Trigonometric Functions - Angles, Degree and Radian Measure",
       "questions": [
         {
-          "question": "A complex number is of the form:",
+          "question": "How many degrees are there in π radians?",
           "options": [
-            "√(a + b)",
-            "a - bi",
-            "a/b",
-            "a + bi"
+            "360°",
+            "90°",
+            "57°",
+            "180°"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A straight angle is π radians, which is 180°."
         },
         {
-          "question": "In the complex number 3 + 4i, the real part is:",
+          "question": "Convert 45° to radians.",
           "options": [
-            "3",
-            "4",
-            "4i",
-            "7"
+            "π/2",
+            "π/4",
+            "π/3",
+            "π/6"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "45 × π/180 = π/4."
         },
         {
-          "question": "In the complex number 3 + 4i, the imaginary part is:",
+          "question": "Convert 5π/3 radians to degrees.",
           "options": [
-            "i",
-            "3",
-            "4i",
-            "4"
+            "150°",
+            "240°",
+            "300°",
+            "330°"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "5π/3 × 180/π = 5 × 60 = 300°."
         },
         {
-          "question": "i² equals:",
+          "question": "Convert −3π/4 radians to degrees.",
           "options": [
-            "1",
-            "-1",
-            "i",
-            "-i"
+            "−45°",
+            "−135°",
+            "−120°",
+            "135°"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "−3/4 × 180° = −135°. The minus sign means clockwise rotation."
         },
         {
-          "question": "i³ equals:",
+          "question": "Convert 240° to radians.",
           "options": [
-            "1",
-            "-1",
-            "-i",
-            "i"
+            "4π/3",
+            "3π/4",
+            "2π/3",
+            "5π/4"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "240 × π/180 = 4π/3."
         },
         {
-          "question": "i⁴ equals:",
+          "question": "Approximately how many degrees is 1 radian?",
           "options": [
-            "1",
-            "-1",
-            "i",
-            "-i"
+            "About 60°",
+            "About 45°",
+            "About 180°",
+            "About 57.3°"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 rad = 180°/π ≈ 57.3°."
         },
         {
-          "question": "Add the complex numbers (2 + 3i) + (4 + 5i):",
+          "question": "An arc of length 10 cm subtends 2 radians at the centre. What is the radius?",
           "options": [
-            "2 + 8i",
-            "6 + 2i",
-            "6 + 8i",
-            "-2 + 8i"
+            "20 cm",
+            "12 cm",
+            "5 cm",
+            "8 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "l = rθ, so r = 10/2 = 5 cm."
         },
         {
-          "question": "Subtract (5 + 2i) - (3 + i):",
+          "question": "A circle has radius 21 cm. What arc length subtends 60° at the centre? (Use π = 22/7.)",
           "options": [
-            "2 - i",
-            "2 + 3i",
-            "8 + 3i",
-            "2 + i"
+            "22 cm",
+            "11 cm",
+            "44 cm",
+            "66 cm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "60° = π/3, so l = 21 × π/3 = 7π = 7 × 22/7 = 22 cm."
         },
         {
-          "question": "Multiply (2 + 3i)(4 + 5i):",
+          "question": "Convert 40° 20′ to radians.",
           "options": [
-            "8 + 15i",
-            "-7 + 22i",
-            "23 + 22i",
-            "6 + 8i"
+            "40π/180",
+            "121π/540",
+            "121π/180",
+            "2π/9"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "40° 20′ = 40⅓° = 121/3 degrees, and 121/3 × π/180 = 121π/540."
         },
         {
-          "question": "The conjugate of 3 + 4i is:",
+          "question": "What is 1° equal to in minutes?",
           "options": [
-            "3 - 4i",
-            "-3 + 4i",
-            "-3 - 4i",
-            "4 + 3i"
+            "100′",
+            "3600′",
+            "30′",
+            "60′"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1° = 60′ (minutes) and 1′ = 60″ (seconds)."
         },
         {
-          "question": "If z = 3 + 4i, then z·z̄ equals:",
+          "question": "A wheel makes 360 revolutions in one minute. Through how many radians does it turn in one second?",
           "options": [
-            "12",
-            "9 - 16",
-            "25",
-            "7"
+            "6π",
+            "360π",
+            "12π",
+            "2π"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "That is 6 revolutions per second, and each revolution is 2π radians."
         },
         {
-          "question": "Divide (6 + 3i) by (1 + i):",
+          "question": "The minute hand of a clock is 1.5 cm long. How far does its tip move in 40 minutes? (Use π = 3.14.)",
           "options": [
-            "3 + 3i",
-            "4.5 - 1.5i",
-            "6 + 3i",
-            "3 - 3i"
+            "6.28 cm",
+            "3.14 cm",
+            "9.42 cm",
+            "12.56 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "In 40 minutes it turns 240° = 4π/3 rad, so l = 1.5 × 4π/3 = 2π ≈ 6.28 cm."
         },
         {
-          "question": "Two complex numbers a + bi and c + di are equal if:",
+          "question": "Arcs of equal length in two circles subtend 60° and 75° at their centres. What is the ratio of the radii?",
           "options": [
-            "ab = cd",
-            "a = d and b = c",
-            "a + b = c + d",
-            "a = c and b = d"
+            "4 : 5",
+            "5 : 4",
+            "12 : 15",
+            "3 : 4"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "r₁θ₁ = r₂θ₂, so r₁/r₂ = θ₂/θ₁ = 75/60 = 5/4."
         },
         {
-          "question": "The complex number 5 has real part and imaginary part:",
+          "question": "Which angle in radians is a right angle?",
           "options": [
-            "Real = 0, Imaginary = 5",
-            "Real = 5, Imaginary = 0",
-            "Real = 5, Imaginary = 1",
-            "Real = 0, Imaginary = 0"
+            "π",
+            "2π",
+            "π/4",
+            "π/2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "A right angle is 90° = π/2."
         },
         {
-          "question": "The complex number 3i has real part and imaginary part:",
+          "question": "An angle is formed by one and a half anticlockwise revolutions. What is it in degrees?",
           "options": [
-            "Real = 3, Imaginary = 0",
-            "Real = 3, Imaginary = 3",
-            "Real = 0, Imaginary = 3",
-            "Real = 0, Imaginary = 0"
+            "540°",
+            "360°",
+            "270°",
+            "−540°"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "1.5 × 360° = 540°, and anticlockwise rotation gives a positive angle."
         },
         {
-          "question": "Multiply (3 + 2i)(3 - 2i):",
+          "question": "Which describes an angle of −90°?",
           "options": [
-            "13i",
-            "6",
-            "5",
-            "13"
+            "A quarter turn anticlockwise",
+            "A half turn clockwise",
+            "A quarter turn clockwise",
+            "No rotation"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Negative angles are measured clockwise; 90° is a quarter turn."
         },
         {
-          "question": "(1 + i)² equals:",
+          "question": "Convert π/12 radians to degrees.",
           "options": [
-            "2i",
-            "1 + i",
-            "2 + 2i",
-            "1 + 2i"
+            "12°",
+            "30°",
+            "15°",
+            "7.5°"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "180°/12 = 15°."
         },
         {
-          "question": "If i^n = 1, then n could be:",
+          "question": "Convert −47° 30′ to radians.",
           "options": [
-            "1",
-            "4",
-            "2",
-            "3"
+            "−19π/72",
+            "−47π/180",
+            "−19π/36",
+            "−95π/72"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "−47.5° × π/180 = −95π/360 = −19π/72."
         },
         {
-          "question": "The sum (2 + 3i) + (2 - 3i) equals:",
+          "question": "A pendulum 75 cm long swings so its tip moves along an arc of 10 cm. What angle does it turn through?",
           "options": [
-            "4 + 6i",
-            "6i",
-            "4",
-            "0"
+            "7.5 radian",
+            "15/2 radian",
+            "10/75 degree",
+            "2/15 radian"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "θ = l/r = 10/75 = 2/15 radian."
         },
         {
-          "question": "For z = 2 - 5i, what is z + z̄?",
+          "question": "Which statement is correct?",
           "options": [
-            "0",
-            "10i",
-            "-10i",
-            "4"
+            "π = 180",
+            "π radians = 180°",
+            "1° = π radians",
+            "1 radian = 180°"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "π is a number (about 3.14). It is π radians that equals 180°."
         },
         {
-          "question": "For z = 2 - 5i, what is z - z̄?",
+          "question": "The angles of a triangle are in the ratio 1 : 2 : 3. What is the largest angle in radians?",
           "options": [
-            "-10i",
-            "10i",
-            "4",
-            "0"
+            "π/3",
+            "π/6",
+            "2π/3",
+            "π/2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The angles sum to π, so they are π/6, π/3 and π/2."
         },
         {
-          "question": "The real part of (1 + i)³ is:",
+          "question": "An angle of 2π/3 radians at the centre of a circle of radius 6 cm cuts an arc of length",
           "options": [
-            "-2",
-            "1",
-            "2",
-            "-1"
+            "2π cm",
+            "4π cm",
+            "9π cm",
+            "12π cm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "l = rθ = 6 × 2π/3 = 4π cm."
         },
         {
-          "question": "i⁵ equals:",
+          "question": "What is 7π/6 radians in degrees?",
           "options": [
-            "1",
-            "-1",
-            "-i",
-            "i"
+            "210°",
+            "150°",
+            "240°",
+            "105°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "7 × 30° = 210°."
         },
         {
-          "question": "i⁶ equals:",
+          "question": "In what quadrant does the terminal side of 300° lie?",
           "options": [
-            "1",
-            "i",
-            "-1",
-            "-i"
+            "First",
+            "Second",
+            "Fourth",
+            "Third"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "300° is between 270° and 360°."
         },
         {
-          "question": "i⁷ equals:",
+          "question": "Which angle is coterminal with 30° (has the same terminal side)?",
           "options": [
-            "1",
-            "-i",
-            "i",
-            "-1"
+            "390°",
+            "330°",
+            "60°",
+            "−30°"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Adding a full turn of 360° gives the same terminal side: 30° + 360° = 390°."
         }
       ]
     },
     {
       "week": 10,
-      "topic": "Complex Numbers – Modulus, Conjugate, Argand Plane",
+      "topic": "Trigonometric Functions - Unit Circle Definitions, Values and Signs",
       "questions": [
         {
-          "question": "The modulus of z = 3 + 4i is:",
+          "question": "A point P on the unit circle corresponds to angle x. What are its coordinates?",
           "options": [
-            "7",
-            "5",
+            "(cos x, sin x)",
+            "(sin x, cos x)",
+            "(tan x, 1)",
+            "(1, tan x)"
+          ],
+          "answer": "A",
+          "explanation": "The x-coordinate is cos x and the y-coordinate is sin x."
+        },
+        {
+          "question": "Why is sin²x + cos²x = 1 true for every x?",
+          "options": [
+            "Because sin x and cos x are always equal",
+            "(cos x, sin x) lies on the unit circle x² + y² = 1",
+            "Because sin x and cos x are both below 1",
+            "It is true only for acute angles x"
+          ],
+          "answer": "B",
+          "explanation": "Any point on the unit circle satisfies x² + y² = 1."
+        },
+        {
+          "question": "What is sin(π/2)?",
+          "options": [
+            "0",
+            "−1",
+            "1/2",
+            "1"
+          ],
+          "answer": "D",
+          "explanation": "At π/2 the point on the unit circle is (0, 1)."
+        },
+        {
+          "question": "What is cos π?",
+          "options": [
+            "0",
             "1",
-            "4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For z = a + bi, |z| equals:",
-          "options": [
-            "a + b",
-            "a - b",
-            "a² + b²",
-            "√(a² + b²)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The modulus of z = 5 is:",
-          "options": [
-            "0",
-            "√5",
-            "5",
-            "-5"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The modulus of z = 3i is:",
-          "options": [
-            "0",
-            "3",
-            "-3",
-            "√3"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The conjugate of 2 - 5i is:",
-          "options": [
-            "-2 + 5i",
-            "-2 - 5i",
-            "2 + 5i",
-            "5 + 2i"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For z = 3 + 4i, |z̄| equals:",
-          "options": [
-            "5",
-            "7",
-            "-5",
-            "25"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In the Argand plane, the complex number 3 + 4i is represented as:",
-          "options": [
-            "(3, 4)",
-            "(4, 3)",
-            "(0, 3)",
-            "(3, 0)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In the Argand plane, the real axis represents:",
-          "options": [
-            "Imaginary numbers",
-            "Neither",
-            "Both real and imaginary",
-            "Real numbers"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the Argand plane, the imaginary axis represents:",
-          "options": [
-            "Real numbers",
-            "Imaginary numbers",
-            "Both",
-            "Neither"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The argument (or amplitude) of z = 1 + i is:",
-          "options": [
-            "2π",
-            "π/2",
-            "π",
-            "π/4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The argument of z = 3 is:",
-          "options": [
-            "0",
-            "π/2",
-            "π",
-            "3π/2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The argument of z = 3i is:",
-          "options": [
-            "0",
-            "π",
-            "π/2",
-            "3π/2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The argument of z = -3 is:",
-          "options": [
-            "π",
-            "π/2",
-            "0",
-            "3π/2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The argument of z = -3i (taking 0 ≤ arg z < 2π) is:",
-          "options": [
-            "0",
-            "π/2",
-            "π",
-            "3π/2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For any complex number z, |z|² equals:",
-          "options": [
-            "z²",
-            "|z̄|",
-            "2·Re(z)",
-            "z·z̄"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If |z₁| = 2 and |z₂| = 3, then |z₁·z₂| equals:",
-          "options": [
-            "5",
-            "6",
-            "1",
-            "√13"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The modulus of (1 + i)/(1 - i) is:",
-          "options": [
-            "√2",
-            "2",
-            "1",
+            "−1",
             "1/2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "At π the point is (−1, 0)."
         },
         {
-          "question": "For z = a + bi, the condition z = z̄ means:",
+          "question": "For which values of x is sin x = 0?",
           "options": [
-            "z is imaginary",
-            "z is real",
-            "z = 0",
-            "z is pure imaginary"
+            "x = nπ, n ∈ Z",
+            "x = (2n + 1)π/2, n ∈ Z",
+            "x = 2nπ only",
+            "x = nπ/2, n ∈ Z"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The point lies on the x-axis at 0, π, 2π, −π, …"
         },
         {
-          "question": "For z = a + bi, the condition z = -z̄ means:",
+          "question": "For which values of x is cos x = 0?",
           "options": [
-            "z is real",
-            "z = 0",
-            "z is pure imaginary",
-            "z is positive"
+            "x = nπ, n ∈ Z",
+            "x = (2n + 1)π/2, n ∈ Z",
+            "x = 2nπ + π, n ∈ Z",
+            "x = (2n + 1)π/4, n ∈ Z"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The point lies on the y-axis at odd multiples of π/2."
         },
         {
-          "question": "The distance between z₁ = 1 + i and z₂ = 4 + 5i in the Argand plane is:",
+          "question": "In which quadrant are sine and cosine both negative?",
           "options": [
-            "10",
-            "√34",
-            "√10",
-            "5"
+            "First",
+            "Second",
+            "Fourth",
+            "Third"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "In the third quadrant both coordinates of the point are negative."
         },
         {
-          "question": "The point (3, 4) in the Argand plane represents the complex number:",
+          "question": "In the second quadrant, which function is positive?",
           "options": [
-            "3 + 4i",
-            "3 - 4i",
-            "4 + 3i",
-            "34"
+            "sin x",
+            "cos x",
+            "tan x",
+            "cot x"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "There y > 0 and x < 0, so only sin and cosec are positive."
         },
         {
-          "question": "If |z| = 5 and arg(z) = π/4, then z is approximately:",
+          "question": "If cos x = −3/5 and x is in the third quadrant, what is sin x?",
           "options": [
-            "3.54 + 3.54i",
-            "5",
-            "5 + 0i",
-            "0 + 5i"
+            "4/5",
+            "3/4",
+            "−4/5",
+            "−3/4"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "sin²x = 1 − 9/25 = 16/25, and sine is negative in the third quadrant."
         },
         {
-          "question": "The polar form of z = 1 + i is:",
+          "question": "If cos x = −3/5 and x is in the third quadrant, what is tan x?",
           "options": [
-            "1(cos π/4 + i sin π/4)",
-            "√2(cos π/2 + i sin π/2)",
-            "2(cos 0 + i sin 0)",
-            "√2(cos π/4 + i sin π/4)"
+            "−4/3",
+            "3/4",
+            "4/3",
+            "−3/4"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "tan x = sin x / cos x = (−4/5)/(−3/5) = 4/3, positive in the third quadrant."
         },
         {
-          "question": "For z = 2(cos 60° + i sin 60°), the rectangular form is:",
+          "question": "If cot x = 3/4 and x is in the third quadrant, what is sec x?",
           "options": [
-            "√3 + i",
-            "1 + √3i",
-            "2 + 0i",
-            "-1 + √3i"
+            "−5/3",
+            "5/3",
+            "−5/4",
+            "4/5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "tan x = 4/3, so sec²x = 1 + 16/9 = 25/9, and sec x is negative in the third quadrant."
         },
         {
-          "question": "The argument of z = -1 - i (taking 0 ≤ arg z < 2π) is:",
+          "question": "If sec x = 13/5 and x is in the fourth quadrant, what is sin x?",
           "options": [
-            "π/4",
-            "3π/4",
-            "5π/4",
-            "7π/4"
+            "12/13",
+            "5/13",
+            "−5/13",
+            "−12/13"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "cos x = 5/13, so sin²x = 144/169, and sine is negative in the fourth quadrant."
+        },
+        {
+          "question": "Dividing sin²x + cos²x = 1 by cos²x gives which identity?",
+          "options": [
+            "1 + sec²x = tan²x",
+            "1 + tan²x = sec²x",
+            "1 − tan²x = sec²x",
+            "tan²x − 1 = sec²x"
+          ],
+          "answer": "B",
+          "explanation": "Divide sin²x + cos²x = 1 by cos²x."
+        },
+        {
+          "question": "Dividing sin²x + cos²x = 1 by sin²x gives which identity?",
+          "options": [
+            "1 + cosec²x = cot²x",
+            "cot²x − cosec²x = 1",
+            "1 − cot²x = cosec²x",
+            "1 + cot²x = cosec²x"
+          ],
+          "answer": "D",
+          "explanation": "Divide sin²x + cos²x = 1 by sin²x."
+        },
+        {
+          "question": "What is sin(765°)?",
+          "options": [
+            "−1/√2",
+            "1/√2",
+            "√3/2",
+            "1/2"
+          ],
+          "answer": "B",
+          "explanation": "765° = 2 × 360° + 45°, so sin 765° = sin 45°."
+        },
+        {
+          "question": "What is cosec(−1410°)?",
+          "options": [
+            "2",
+            "−2",
+            "2/√3",
+            "−2/√3"
+          ],
+          "answer": "A",
+          "explanation": "−1410° + 4 × 360° = 30°, so cosec(−1410°) = cosec 30° = 2."
+        },
+        {
+          "question": "What is tan(19π/3)?",
+          "options": [
+            "−√3",
+            "1/√3",
+            "√3",
+            "−1/√3"
+          ],
+          "answer": "C",
+          "explanation": "19π/3 = 6π + π/3, and tan has period π, so the value is tan(π/3) = √3."
+        },
+        {
+          "question": "What is cot(−15π/4)?",
+          "options": [
+            "1",
+            "−1",
+            "√3",
+            "0"
+          ],
+          "answer": "A",
+          "explanation": "−15π/4 + 4π = π/4, and cot π/4 = 1."
+        },
+        {
+          "question": "What is sin(−11π/3)?",
+          "options": [
+            "−√3/2",
+            "1/2",
+            "−1/2",
+            "√3/2"
+          ],
+          "answer": "D",
+          "explanation": "−11π/3 + 4π = π/3, and sin(π/3) = √3/2."
+        },
+        {
+          "question": "If sin x = 3/5 and x is in the second quadrant, what is cos x?",
+          "options": [
+            "4/5",
+            "−4/5",
+            "3/4",
+            "−3/4"
+          ],
+          "answer": "B",
+          "explanation": "cos²x = 16/25, and cosine is negative in the second quadrant."
+        },
+        {
+          "question": "If tan x = −5/12 and x is in the second quadrant, what is sin x?",
+          "options": [
+            "−5/13",
+            "12/13",
+            "5/13",
+            "−12/13"
+          ],
+          "answer": "C",
+          "explanation": "sec²x = 1 + 25/144 = 169/144, so cos x = −12/13 (second quadrant) and sin x = tan x · cos x = 5/13."
+        },
+        {
+          "question": "Which function has the same sign as sin x in every quadrant?",
+          "options": [
+            "sec x",
+            "cosec x",
+            "cot x",
+            "cos x"
+          ],
+          "answer": "B",
+          "explanation": "cosec x = 1/sin x, so it has the same sign as sin x."
+        },
+        {
+          "question": "For which x is tan x undefined?",
+          "options": [
+            "x = (2n + 1)π/2",
+            "x = nπ",
+            "x = 2nπ + π",
+            "x = (2n + 1)π/3"
+          ],
+          "answer": "A",
+          "explanation": "tan x = sin x / cos x is undefined where cos x = 0."
+        },
+        {
+          "question": "What is cos(−x) in terms of cos x?",
+          "options": [
+            "−cos x",
+            "sin x",
+            "−sin x",
+            "cos x"
+          ],
+          "answer": "D",
+          "explanation": "Reflecting the point in the x-axis keeps its x-coordinate, so cosine is an even function."
+        },
+        {
+          "question": "What is sin(−x) in terms of sin x?",
+          "options": [
+            "sin x",
+            "cos x",
+            "−sin x",
+            "−cos x"
+          ],
+          "answer": "C",
+          "explanation": "Reflecting in the x-axis changes the sign of the y-coordinate, so sine is an odd function."
         }
       ]
     },
     {
       "week": 11,
-      "topic": "Linear Inequalities – One Variable (Algebraic & Graphical)",
+      "topic": "Trigonometric Functions - Domain, Range, Periodicity and Graphs",
       "questions": [
         {
-          "question": "The solution of 2x + 3 > 7 is:",
+          "question": "What is the range of y = sin x?",
           "options": [
-            "x > 5",
-            "x < 2",
-            "x > 2",
-            "x < 5"
+            "[−1, 1]",
+            "R",
+            "(−1, 1)",
+            "[0, 1]"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "sin x is the y-coordinate of a point on the unit circle, so it runs from −1 to 1 inclusive."
         },
         {
-          "question": "The solution of 3x - 5 ≤ 10 is:",
+          "question": "What is the domain of y = tan x?",
           "options": [
-            "x ≤ 5",
-            "x ≥ 5",
-            "x < 5",
-            "x > 5"
+            "R − {2nπ : n ∈ Z}",
+            "R − {nπ : n ∈ Z}",
+            "R − {(2n + 1)π/2 : n ∈ Z}",
+            "R − {nπ/2 : n ∈ Z}"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "tan x = sin x / cos x is undefined where cos x = 0."
         },
         {
-          "question": "The solution of -2x < 6 is:",
+          "question": "What is the range of y = tan x?",
           "options": [
-            "x < -3",
-            "x > -3",
-            "x < 3",
-            "x > 3"
+            "[−1, 1]",
+            "(0, ∞)",
+            "R",
+            "R − {0}"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "tan x takes every real value as x runs from −π/2 to π/2."
         },
         {
-          "question": "When solving -x > 5, the inequality sign reverses because:",
+          "question": "What is the domain of y = cot x?",
           "options": [
-            "We add to both sides",
-            "We multiply by positive number",
-            "We subtract from both sides",
-            "We divide by a negative number"
+            "R − {nπ : n ∈ Z}",
+            "R",
+            "R − {(2n + 1)π/2 : n ∈ Z}",
+            "(0, π)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "cot x = cos x / sin x is undefined where sin x = 0."
         },
         {
-          "question": "The solution set of |x| < 3 is:",
+          "question": "What is the range of y = sec x?",
           "options": [
-            "x > 3",
-            "x < -3",
-            "-3 < x < 3",
-            "x > -3"
+            "[−1, 1]",
+            "R",
+            "(1, ∞)",
+            "R − (−1, 1)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "sec x = 1/cos x with |cos x| ≤ 1, so |sec x| ≥ 1."
         },
         {
-          "question": "The solution set of |x - 2| > 1 is:",
+          "question": "What is the range of y = cosec x?",
           "options": [
-            "x < 1 or x > 3",
-            "1 < x < 3",
-            "-1 < x < 1",
-            "x > 0"
+            "(−1, 1)",
+            "(−∞, −1] ∪ [1, ∞)",
+            "(−∞, −1) ∪ (1, ∞)",
+            "[1, ∞)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "cosec x = 1/sin x, so |cosec x| ≥ 1."
         },
         {
-          "question": "The solution set of (x - 3)/(x + 2) > 0 is:",
+          "question": "What is the period of y = sin x?",
           "options": [
-            "x > 3",
-            "x < -2 or x > 3",
-            "-2 < x < 3",
-            "x > -2"
+            "π",
+            "π/2",
+            "4π",
+            "2π"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "sin(x + 2π) = sin x, and no smaller positive number works."
         },
         {
-          "question": "Solve 2(x + 1) - 3(x - 1) < 5:",
+          "question": "What is the period of y = tan x?",
           "options": [
-            "x < 4",
-            "x < 0",
-            "x > -4",
-            "x > 0"
+            "2π",
+            "π",
+            "π/2",
+            "4π"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "tan(x + π) = tan x, since both sine and cosine change sign."
         },
         {
-          "question": "The solution of 5x + 2 ≥ 3x - 4 is:",
+          "question": "Which function has period 2π?",
           "options": [
-            "x ≥ 3",
-            "x ≤ -3",
-            "x ≥ -3",
-            "x ≤ 3"
+            "sec x",
+            "tan x",
+            "cot x",
+            "None of the six"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "sec x = 1/cos x repeats with cos x every 2π. Tan and cot have period π."
         },
         {
-          "question": "Solve x/2 + 1 < 3:",
+          "question": "In the first quadrant (0 to π/2), how does sin x change?",
           "options": [
-            "x > 4",
-            "x < 2",
-            "x < 4",
-            "x > 2"
+            "It decreases from 1 to 0",
+            "It increases from −1 to 0",
+            "It increases from 0 to 1",
+            "It stays constant"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "As the point moves from (1, 0) to (0, 1), its y-coordinate rises from 0 to 1."
         },
         {
-          "question": "The solution of -3x + 12 > 0 is:",
+          "question": "In the second quadrant (π/2 to π), how does cos x change?",
           "options": [
-            "x < 4",
-            "x > 4",
-            "x ≥ 4",
-            "x ≤ 4"
+            "It decreases from 0 to −1",
+            "It increases from 0 to 1",
+            "It decreases from 1 to 0",
+            "It increases from −1 to 0"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The x-coordinate moves from 0 at (0, 1) to −1 at (−1, 0)."
         },
         {
-          "question": "The solution set of 1 < 2x - 1 < 5 is:",
+          "question": "In the third quadrant (π to 3π/2), how does sin x change?",
           "options": [
-            "0 < x < 3",
-            "1 < x < 3",
-            "x > 1",
-            "x < 5"
+            "It increases from −1 to 0",
+            "It increases from 0 to 1",
+            "It decreases from 1 to 0",
+            "It decreases from 0 to −1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The y-coordinate goes from 0 at (−1, 0) down to −1 at (0, −1)."
         },
         {
-          "question": "Solve 0 ≤ x + 3 ≤ 2:",
+          "question": "Where does the graph of y = cos x cross the x-axis between 0 and 2π?",
           "options": [
-            "0 ≤ x ≤ 2",
-            "x ≤ -1",
-            "-3 ≤ x ≤ 2",
-            "-3 ≤ x ≤ -1"
+            "At 0, π and 2π",
+            "At π/2 and 3π/2",
+            "At π only",
+            "At π/4 and 3π/4"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "cos x = 0 at odd multiples of π/2."
         },
         {
-          "question": "The graphical solution of x > 2 on a number line is represented by:",
+          "question": "What is the greatest value of 3 sin x + 2?",
           "options": [
-            "Open circle at 2, arrow to the right",
-            "Filled circle at 2, arrow to the right",
-            "Filled circle at 2, arrow to the left",
-            "Open circle at 2, arrow to the left"
+            "3",
+            "2",
+            "5",
+            "1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "sin x ≤ 1, so 3 sin x + 2 ≤ 5, reached at x = π/2."
         },
         {
-          "question": "The graphical solution of x ≤ -1 on a number line is represented by:",
+          "question": "What is the least value of 4 − 2 cos x?",
           "options": [
-            "Filled circle at -1, arrow to the right",
-            "Open circle at -1, arrow to the right",
-            "Filled circle at -1, arrow to the left",
-            "Open circle at -1, arrow to the left"
+            "4",
+            "2",
+            "6",
+            "−2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The expression is least when cos x is largest, cos x = 1: 4 − 2 = 2."
         },
         {
-          "question": "The solution of |2x - 1| = 3 is:",
+          "question": "The graph of y = tan x has vertical asymptotes at",
           "options": [
-            "x = -1/2",
-            "x = 1 or x = 2",
-            "x = 3 or x = -2",
-            "x = 2 or x = -1"
+            "x = (2n + 1)π/2",
+            "x = nπ",
+            "x = 2nπ + π",
+            "x = (2n + 1)π/4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "tan x grows without bound as cos x approaches 0."
         },
         {
-          "question": "Solve (x - 1)(x + 2) > 0:",
+          "question": "Which statement about y = sin x and y = cos x is true?",
           "options": [
-            "x > 1",
-            "x < -2 or x > 1",
-            "x > -2",
-            "-2 < x < 1"
+            "The two graphs never intersect at all",
+            "The two graphs have different periods",
+            "Both graphs pass through the point (0, 1)",
+            "The cosine graph is the sine graph shifted left by π/2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "cos x = sin(x + π/2). They meet at x = π/4, both have period 2π, and sin 0 = 0."
         },
         {
-          "question": "The solution of 4 - x > 1 is:",
+          "question": "Can sin x = 1.2 for some real x?",
           "options": [
-            "x < 3",
-            "x > 3",
-            "x > -3",
-            "x < -3"
+            "Yes, for x just above π/2",
+            "Yes, for x = 1.2π",
+            "No, since −1 ≤ sin x ≤ 1",
+            "Yes, in the third quadrant"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The range of sine is [−1, 1]."
         },
         {
-          "question": "For |x| = 5, the solutions are:",
+          "question": "Can sec x = 0.5 for some real x?",
           "options": [
-            "x = 5",
-            "x = -5",
-            "x = 5 or x = -5",
-            "No solution"
+            "No, since |sec x| ≥ 1",
+            "Yes, at x = π/3",
+            "Yes, at x = 2π/3",
+            "Yes, in the fourth quadrant"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "sec x = 0.5 would need cos x = 2, which is impossible. At π/3, sec x = 2."
         },
         {
-          "question": "The solution of 2|x| < 4 is:",
+          "question": "What is the value of sin x + sin(x + π)?",
           "options": [
-            "x < 2",
-            "-2 < x < 2",
-            "x > -2",
-            "|x| > 2"
+            "2 sin x",
+            "0",
+            "1",
+            "−2 sin x"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Adding π moves the point to the opposite side of the circle, so sin(x + π) = −sin x."
         },
         {
-          "question": "Solve -4 < 3x - 1 < 8:",
+          "question": "Over one period, how many times does y = sin x take the value 1/2?",
           "options": [
-            "1 < x < 2",
-            "-3 < x < 9",
-            "-1/3 < x < 3",
-            "-1 < x < 3"
+            "Once",
+            "Four times",
+            "Never",
+            "Twice"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "In [0, 2π), sin x = 1/2 at π/6 and 5π/6."
         },
         {
-          "question": "The solution of x/(x-1) ≥ 0 is:",
+          "question": "Which is the graph of y = sin x symmetric about?",
           "options": [
-            "x ≥ 0",
-            "x > 1",
-            "x ≤ 0 or x > 1",
-            "All real numbers"
+            "The y-axis",
+            "The x-axis",
+            "The origin",
+            "The line y = x"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "sin(−x) = −sin x, so sine is an odd function."
         },
         {
-          "question": "Solve 3 < x + 2 ≤ 7:",
+          "question": "Which is the graph of y = cos x symmetric about?",
           "options": [
-            "3 < x ≤ 7",
-            "2 < x < 7",
-            "0 < x ≤ 5",
-            "1 < x ≤ 5"
+            "The y-axis",
+            "The origin",
+            "The x-axis",
+            "The line y = 1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "cos(−x) = cos x, so cosine is an even function."
         },
         {
-          "question": "The solution of |x - 3| ≤ 2 is:",
+          "question": "As x increases from 0 towards π/2, what happens to tan x?",
           "options": [
-            "x ≤ 1 or x ≥ 5",
-            "1 ≤ x ≤ 5",
-            "x ≥ 1",
-            "x < 5"
+            "It decreases steadily from 1 to 0",
+            "It increases from 0 without bound",
+            "It increases steadily from 0 to 1",
+            "It stays between −1 and 1"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "tan x = sin x / cos x: the numerator rises to 1 while the denominator falls towards 0."
         },
         {
-          "question": "Solve 1 - 2x > -5:",
+          "question": "What is the range of y = sin²x?",
           "options": [
-            "x < 3",
-            "x > 3",
-            "x > -3",
-            "x < -3"
+            "[−1, 1]",
+            "(0, 1)",
+            "[0, 2]",
+            "[0, 1]"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "sin x is in [−1, 1], so its square is in [0, 1], with 0 and 1 both reached."
         }
       ]
     },
     {
       "week": 12,
-      "topic": "Linear Inequalities – Two Variables & System of Inequalities",
+      "topic": "Trigonometric Functions - Compound Angles sin(x ± y), cos(x ± y), tan(x ± y)",
       "questions": [
         {
-          "question": "The inequality 2x + 3y > 6 represents:",
+          "question": "Which is the expansion of sin(x + y)?",
           "options": [
-            "A line",
-            "A half-plane",
-            "A circle",
-            "A region bounded by circle"
+            "sin(x + y) = sin x + sin y",
+            "sin(x + y) = sin x cos y + cos x sin y",
+            "sin(x + y) = sin x sin y + cos x cos y",
+            "sin(x + y) = sin x cos y − cos x sin y"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is the addition formula for sine. The last option is sin(x − y)."
         },
         {
-          "question": "The boundary line of x + y ≥ 5 is drawn as:",
+          "question": "Which is the expansion of cos(x + y)?",
           "options": [
-            "Dashed line",
-            "Solid line",
-            "Dotted line",
-            "No line"
+            "cos(x + y) = cos x cos y − sin x sin y",
+            "cos(x + y) = cos x cos y + sin x sin y",
+            "cos(x + y) = cos x + cos y",
+            "cos(x + y) = sin x cos y − cos x sin y"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The + version with a plus sign is cos(x − y)."
         },
         {
-          "question": "The boundary line of x + y < 5 is drawn as:",
+          "question": "What is the exact value of sin 75°?",
           "options": [
-            "Dashed line",
-            "Solid line",
-            "Dotted line",
-            "Vertical line"
+            "(√6 − √2)/4",
+            "(√3 + 1)/2",
+            "(√6 + √2)/4",
+            "√3/4"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "sin(45° + 30°) = (1/√2)(√3/2) + (1/√2)(1/2) = (√3 + 1)/(2√2) = (√6 + √2)/4."
         },
         {
-          "question": "For inequality 3x - 2y ≤ 6, check if (0, 0) satisfies it:",
+          "question": "What is the exact value of cos 15°?",
           "options": [
-            "Yes",
-            "No",
-            "Cannot determine",
-            "Maybe"
+            "(√6 + √2)/4",
+            "(√6 − √2)/4",
+            "(√3 − 1)/2",
+            "1/4"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "cos(45° − 30°) = (1/√2)(√3/2) + (1/√2)(1/2) = (√6 + √2)/4. Note cos 15° = sin 75°."
         },
         {
-          "question": "For inequality x + 2y > 4, check if (2, 2) satisfies it:",
+          "question": "What is the exact value of tan 15°?",
           "options": [
-            "Yes",
-            "No",
-            "Cannot determine",
-            "Maybe"
+            "2 + √3",
+            "√3 − 1",
+            "1/√3",
+            "2 − √3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "tan(45° − 30°) = (1 − 1/√3)/(1 + 1/√3) = (√3 − 1)/(√3 + 1) = 2 − √3."
         },
         {
-          "question": "The system {x ≥ 0, y ≥ 0} represents:",
+          "question": "Which is the formula for tan(x + y), where defined?",
           "options": [
-            "First quadrant",
-            "Second quadrant",
-            "Third quadrant",
-            "Fourth quadrant"
+            "tan(x + y) = (tan x + tan y)/(1 + tan x tan y)",
+            "tan(x + y) = (tan x + tan y)/(1 − tan x tan y)",
+            "tan(x + y) = tan x + tan y",
+            "tan(x + y) = (tan x − tan y)/(1 + tan x tan y)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Divide sin(x + y) by cos(x + y) and then divide top and bottom by cos x cos y."
         },
         {
-          "question": "Solve the system: {x ≥ 0, y ≥ 0, x + y ≤ 4}. The vertices are:",
+          "question": "What is cos(π/2 − x)?",
           "options": [
-            "(0,0), (4,0), (0,4)",
-            "(0,0), (4,0), (4,4)",
-            "(1,1), (2,2), (3,1)",
-            "(0,0), (1,1), (2,2)"
+            "cos x",
+            "−sin x",
+            "sin x",
+            "−cos x"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "cos(π/2 − x) = cos(π/2)cos x + sin(π/2)sin x = sin x."
         },
         {
-          "question": "The region for {x ≥ 1, y ≥ 1, x + y ≤ 5} forms a:",
+          "question": "What is sin(π − x)?",
           "options": [
-            "Triangle",
-            "Quadrilateral",
-            "Pentagon",
-            "Hexagon"
+            "−sin x",
+            "sin x",
+            "cos x",
+            "−cos x"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "sin π cos x − cos π sin x = 0 + sin x."
         },
         {
-          "question": "For the system {y ≥ x, y ≤ -x + 4}, the intersection region is:",
+          "question": "What is cos(π + x)?",
           "options": [
-            "Above both lines",
-            "Below both lines",
-            "Between the lines",
-            "No intersection"
+            "−cos x",
+            "cos x",
+            "sin x",
+            "−sin x"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "cos π cos x − sin π sin x = −cos x."
         },
         {
-          "question": "The inequality y < 2x - 3 represents all points:",
+          "question": "What is cos(π/2 + x)?",
           "options": [
-            "On the line",
-            "Above the line",
-            "Below the line",
-            "On or below the line"
+            "sin x",
+            "cos x",
+            "−cos x",
+            "−sin x"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "cos(π/2)cos x − sin(π/2)sin x = −sin x."
         },
         {
-          "question": "The inequality y ≥ -x + 2 represents all points:",
+          "question": "What is sin(2π − x)?",
           "options": [
-            "On the line",
-            "Above the line",
-            "Below the line",
-            "On or above the line"
+            "sin x",
+            "cos x",
+            "−sin x",
+            "−cos x"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "sin 2π cos x − cos 2π sin x = −sin x."
         },
         {
-          "question": "A linear programming problem requires:",
+          "question": "What is sin 25° cos 35° + cos 25° sin 35°?",
           "options": [
-            "Maximizing profit only",
-            "Minimizing cost only",
-            "Both objective function and constraints",
-            "No constraints"
+            "√3/2",
+            "1/2",
+            "1",
+            "1/√2"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This is sin(25° + 35°) = sin 60°."
         },
         {
-          "question": "Maximize z = 3x + 2y subject to x ≥ 0, y ≥ 0, x + y ≤ 4. Maximum value is:",
+          "question": "What is cos 70° cos 10° + sin 70° sin 10°?",
           "options": [
-            "8",
-            "12",
-            "10",
-            "6"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Minimize z = x + y subject to x ≥ 1, y ≥ 1, 2x + y ≥ 4. Minimum value is:",
-          "options": [
-            "3",
-            "2.5",
-            "2",
-            "4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The feasible region for {x ≥ 0, y ≥ 0, 2x + y ≤ 4, x + y ≤ 3} has vertices at:",
-          "options": [
-            "(0,0), (2,0), (0,4), (1,2)",
-            "(0,0), (2,0), (0,3), (1,2)",
-            "(0,0), (3,0), (0,3), (1,2)",
-            "Only (0,0)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The inequality x < y graphically shows the region:",
-          "options": [
-            "To the right of y = x",
-            "To the left of y = x",
-            "Above y = x",
-            "Below y = x"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For {y ≤ x + 1, y ≥ x - 1}, the solution is all points:",
-          "options": [
-            "Between the lines",
-            "Above both lines",
-            "Below both lines",
-            "On the lines only"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In linear programming, the optimal solution occurs at:",
-          "options": [
-            "Interior of feasible region",
-            "Boundary of feasible region",
-            "Vertices of feasible region",
-            "Any point in feasible region"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The system {x ≤ 2, y ≤ 3} represents:",
-          "options": [
-            "A rectangle",
-            "An unbounded region (left of x = 2 and below y = 3)",
-            "Entire plane",
-            "A triangle"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For 3x + 2y ≥ 6, the point (0, 0) is:",
-          "options": [
-            "In the region",
-            "On the boundary",
-            "Outside the region",
-            "On the line"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The solution to {x + y > 5, x - y < 1} is the region:",
-          "options": [
-            "Empty",
-            "Unbounded",
-            "Bounded",
-            "A single point"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the system with vertices (0,0), (4,0), (0,3), if z = 2x + 3y, then max value is:",
-          "options": [
+            "√3/2",
+            "1/2",
             "0",
-            "8",
-            "9",
-            "12"
+            "1"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "This is cos(70° − 10°) = cos 60°."
         },
         {
-          "question": "The inequality |x| ≤ 2 and |y| ≤ 2 forms a region that is a:",
+          "question": "What is (tan 66° + tan 69°)/(1 − tan 66° tan 69°)?",
           "options": [
-            "Circle",
-            "Square",
-            "Triangle",
-            "Hexagon"
+            "1",
+            "√3",
+            "0",
+            "−1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It equals tan(66° + 69°) = tan 135° = −1."
         },
         {
-          "question": "For 2x - y ≤ 4, the point (3, 0) satisfies the inequality: ",
+          "question": "What is the value of sin(π/4 + x) − sin(π/4 − x)?",
           "options": [
-            "No",
-            "Yes",
-            "Maybe",
-            "Always"
+            "2 sin x",
+            "0",
+            "√2 sin x",
+            "√2 cos x"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The cos(π/4) sin x terms add: 2 × (1/√2) sin x = √2 sin x."
         },
         {
-          "question": "For 3x + 2y ≥ 6, the point (2, 0) satisfies the inequality:",
+          "question": "What is cos(π/4 − x) cos(π/4 − y) − sin(π/4 − x) sin(π/4 − y)?",
           "options": [
-            "Yes",
-            "No",
-            "Maybe",
-            "Always"
+            "sin(x + y)",
+            "cos(x + y)",
+            "sin(x − y)",
+            "cos(x − y)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is cos[(π/4 − x) + (π/4 − y)] = cos(π/2 − (x + y)) = sin(x + y)."
+        },
+        {
+          "question": "If tan A = 1/2 and tan B = 1/3, what is A + B (for acute A and B)?",
+          "options": [
+            "π/3",
+            "π/4",
+            "π/6",
+            "π/2"
+          ],
+          "answer": "B",
+          "explanation": "tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1."
+        },
+        {
+          "question": "What is the exact value of tan 105°?",
+          "options": [
+            "2 + √3",
+            "2 − √3",
+            "−(2 − √3)",
+            "−(2 + √3)"
+          ],
+          "answer": "D",
+          "explanation": "tan(60° + 45°) = (√3 + 1)/(1 − √3) = −(√3 + 1)²/2 = −(2 + √3)."
+        },
+        {
+          "question": "Which is the formula for cot(x + y), where defined?",
+          "options": [
+            "cot(x + y) = (cot x cot y − 1)/(cot y + cot x)",
+            "cot(x + y) = (cot x cot y + 1)/(cot y + cot x)",
+            "cot(x + y) = cot x + cot y",
+            "cot(x + y) = (cot x + cot y)/(1 − cot x cot y)"
+          ],
+          "answer": "A",
+          "explanation": "Take the reciprocal of tan(x + y) and multiply top and bottom by cot x cot y."
+        },
+        {
+          "question": "What is sin(x + y) sin(x − y)?",
+          "options": [
+            "sin²x + sin²y",
+            "cos²x − cos²y",
+            "sin²x − sin²y",
+            "sin²x sin²y"
+          ],
+          "answer": "C",
+          "explanation": "Multiply out (sin x cos y)² − (cos x sin y)² and use cos²y = 1 − sin²y."
+        },
+        {
+          "question": "What is cos(3π/2 + x)?",
+          "options": [
+            "−sin x",
+            "cos x",
+            "sin x",
+            "−cos x"
+          ],
+          "answer": "C",
+          "explanation": "cos(3π/2)cos x − sin(3π/2)sin x = 0 − (−1) sin x = sin x."
+        },
+        {
+          "question": "If sin A = 3/5 and cos B = 12/13, with A and B acute, what is sin(A + B)?",
+          "options": [
+            "56/65",
+            "16/65",
+            "63/65",
+            "33/65"
+          ],
+          "answer": "A",
+          "explanation": "cos A = 4/5 and sin B = 5/13, so sin(A + B) = (3/5)(12/13) + (4/5)(5/13) = 36/65 + 20/65."
+        },
+        {
+          "question": "With sin A = 3/5 and cos B = 12/13 (A, B acute), what is cos(A + B)?",
+          "options": [
+            "63/65",
+            "56/65",
+            "16/65",
+            "33/65"
+          ],
+          "answer": "D",
+          "explanation": "cos A cos B − sin A sin B = (4/5)(12/13) − (3/5)(5/13) = 48/65 − 15/65."
+        },
+        {
+          "question": "What is cos(−x) + cos(π − x)?",
+          "options": [
+            "2 cos x",
+            "0",
+            "−2 cos x",
+            "1"
+          ],
+          "answer": "B",
+          "explanation": "cos(−x) = cos x and cos(π − x) = −cos x."
+        },
+        {
+          "question": "What is tan(π/4 + x) in terms of tan x?",
+          "options": [
+            "(1 − tan x)/(1 + tan x)",
+            "1 + tan x",
+            "tan x/(1 − tan x)",
+            "(1 + tan x)/(1 − tan x)"
+          ],
+          "answer": "D",
+          "explanation": "Use tan(π/4) = 1 in the addition formula."
         }
       ]
     },
     {
       "week": 13,
-      "topic": "Permutations – Fundamental Principle of Counting",
+      "topic": "Trigonometric Functions - Sum-to-Product and Product-to-Sum Identities",
       "questions": [
         {
-          "question": "The fundamental principle of counting states:",
+          "question": "Which identity is correct?",
           "options": [
-            "Total ways = First event + Second event",
-            "Total ways = First event × Second event",
-            "Total ways = Second event - First event",
-            "Total ways = First event / Second event"
+            "sin α + sin β = 2 cos ½(α + β) sin ½(α − β)",
+            "sin α + sin β = 2 sin ½(α + β) cos ½(α − β)",
+            "sin α + sin β = sin(α + β)",
+            "sin α + sin β = 2 sin ½(α + β) sin ½(α − β)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is the sum-to-product formula for sine. The second option is the formula for sin α − sin β."
         },
         {
-          "question": "A person has 3 shirts and 2 pairs of pants. Total ways to dress are:",
+          "question": "Which equals cos α + cos β?",
           "options": [
-            "6",
-            "5",
-            "3",
+            "2 cos ½(α + β) cos ½(α − β)",
+            "2 sin ½(α + β) sin ½(α − β)",
+            "cos(α + β)",
+            "−2 cos ½(α + β) cos ½(α − β)"
+          ],
+          "answer": "A",
+          "explanation": "Add cos(x + y) and cos(x − y) to get 2 cos x cos y, then put x + y = α and x − y = β."
+        },
+        {
+          "question": "Which equals cos α − cos β?",
+          "options": [
+            "2 sin ½(α + β) sin ½(α − β)",
+            "2 cos ½(α + β) cos ½(α − β)",
+            "cos(α − β)",
+            "−2 sin ½(α + β) sin ½(α − β)"
+          ],
+          "answer": "D",
+          "explanation": "Subtracting gives a minus sign in front: cos α − cos β = −2 sin ½(α + β) sin ½(α − β)."
+        },
+        {
+          "question": "Which equals 2 sin x cos y?",
+          "options": [
+            "sin(x + y) − sin(x − y)",
+            "cos(x + y) + cos(x − y)",
+            "sin(x + y) + sin(x − y)",
+            "sin 2x"
+          ],
+          "answer": "C",
+          "explanation": "Add sin(x + y) = sin x cos y + cos x sin y and sin(x − y) = sin x cos y − cos x sin y."
+        },
+        {
+          "question": "Which equals 2 cos x cos y?",
+          "options": [
+            "cos(x + y) + cos(x − y)",
+            "cos(x + y) − cos(x − y)",
+            "sin(x + y) + sin(x − y)",
+            "cos 2x"
+          ],
+          "answer": "A",
+          "explanation": "The sin x sin y terms cancel when the two cosine formulae are added."
+        },
+        {
+          "question": "Which equals 2 sin x sin y?",
+          "options": [
+            "cos(x + y) − cos(x − y)",
+            "cos(x − y) − cos(x + y)",
+            "sin(x + y) − sin(x − y)",
+            "cos(x + y) + cos(x − y)"
+          ],
+          "answer": "B",
+          "explanation": "cos(x − y) − cos(x + y) = 2 sin x sin y."
+        },
+        {
+          "question": "What is sin 75° + sin 15°?",
+          "options": [
+            "√2/2",
+            "1",
+            "√3/2",
+            "√6/2"
+          ],
+          "answer": "D",
+          "explanation": "2 sin 45° cos 30° = 2 × (1/√2) × (√3/2) = √3/√2 = √6/2."
+        },
+        {
+          "question": "What is cos 75° + cos 15°?",
+          "options": [
+            "√2/2",
+            "0",
+            "√6/2",
+            "1/2"
+          ],
+          "answer": "C",
+          "explanation": "2 cos 45° cos 30° = √6/2. It equals sin 15° + sin 75°."
+        },
+        {
+          "question": "What is cos 105° + cos 15°?",
+          "options": [
+            "1/√2",
+            "−1/√2",
+            "√3/2",
+            "0"
+          ],
+          "answer": "A",
+          "explanation": "2 cos ½(105° + 15°) cos ½(105° − 15°) = 2 cos 60° cos 45° = 2 × ½ × 1/√2 = 1/√2."
+        },
+        {
+          "question": "Simplify (sin 5x + sin 3x)/(cos 5x + cos 3x).",
+          "options": [
+            "cot 4x",
+            "tan 4x",
+            "tan x",
+            "tan 8x"
+          ],
+          "answer": "B",
+          "explanation": "Numerator 2 sin 4x cos x, denominator 2 cos 4x cos x."
+        },
+        {
+          "question": "Simplify (sin x − sin y)/(cos x + cos y).",
+          "options": [
+            "tan ½(x + y)",
+            "cot ½(x − y)",
+            "−tan ½(x − y)",
+            "tan ½(x − y)"
+          ],
+          "answer": "D",
+          "explanation": "Numerator 2 cos ½(x + y) sin ½(x − y), denominator 2 cos ½(x + y) cos ½(x − y)."
+        },
+        {
+          "question": "Simplify (cos 9x − cos 5x)/(sin 17x − sin 3x).",
+          "options": [
+            "−sin 2x / cos 10x",
+            "sin 2x / cos 10x",
+            "−cos 2x / sin 10x",
+            "sin 7x / cos 10x"
+          ],
+          "answer": "A",
+          "explanation": "Numerator −2 sin 7x sin 2x, denominator 2 cos 10x sin 7x."
+        },
+        {
+          "question": "Express 2 sin 3x cos x as a sum.",
+          "options": [
+            "sin 4x − sin 2x",
+            "cos 4x + cos 2x",
+            "sin 4x + sin 2x",
+            "sin 3x + sin x"
+          ],
+          "answer": "C",
+          "explanation": "sin(3x + x) + sin(3x − x)."
+        },
+        {
+          "question": "Express 2 cos 4x cos 2x as a sum.",
+          "options": [
+            "cos 6x − cos 2x",
+            "sin 6x + sin 2x",
+            "cos 6x + cos 2x",
+            "cos 8x"
+          ],
+          "answer": "C",
+          "explanation": "cos(4x + 2x) + cos(4x − 2x)."
+        },
+        {
+          "question": "Express 2 sin 5x sin x as a difference.",
+          "options": [
+            "cos 4x − cos 6x",
+            "cos 6x − cos 4x",
+            "sin 6x − sin 4x",
+            "cos 5x − cos x"
+          ],
+          "answer": "A",
+          "explanation": "cos(5x − x) − cos(5x + x)."
+        },
+        {
+          "question": "What is the value of sin 50° − sin 70° + sin 10°?",
+          "options": [
+            "1",
+            "1/2",
+            "√3/2",
+            "0"
+          ],
+          "answer": "D",
+          "explanation": "sin 50° − sin 70° = 2 cos 60° sin(−10°) = −sin 10°, which cancels sin 10°."
+        },
+        {
+          "question": "What is cos 20° + cos 100° + cos 140°?",
+          "options": [
+            "1",
+            "0",
+            "1/2",
+            "−1/2"
+          ],
+          "answer": "B",
+          "explanation": "cos 100° + cos 20° = 2 cos 60° cos 40° = cos 40°, and cos 140° = −cos 40°."
+        },
+        {
+          "question": "Simplify (sin 7x + sin 5x)/(cos 7x + cos 5x) + (sin 9x + sin 3x)/(cos 9x + cos 3x).",
+          "options": [
+            "tan 6x",
+            "tan 12x",
+            "2 tan x",
+            "2 tan 6x"
+          ],
+          "answer": "D",
+          "explanation": "Each fraction equals tan 6x: 2 sin 6x cos x over 2 cos 6x cos x, and 2 sin 6x cos 3x over 2 cos 6x cos 3x."
+        },
+        {
+          "question": "Which factorisation of sin 4x + sin 2x is correct?",
+          "options": [
+            "2 cos 3x sin x",
+            "2 sin 3x cos x",
+            "2 sin 6x cos 2x",
+            "sin 6x"
+          ],
+          "answer": "B",
+          "explanation": "2 sin ½(4x + 2x) cos ½(4x − 2x) = 2 sin 3x cos x."
+        },
+        {
+          "question": "Which factorisation of cos 3x − cos x is correct?",
+          "options": [
+            "−2 sin 2x sin x",
+            "2 sin 2x sin x",
+            "−2 cos 2x cos x",
+            "2 cos 2x sin x"
+          ],
+          "answer": "A",
+          "explanation": "−2 sin ½(3x + x) sin ½(3x − x) = −2 sin 2x sin x."
+        },
+        {
+          "question": "What is the value of 2 sin 75° sin 15°?",
+          "options": [
+            "1",
+            "√3/2",
+            "1/2",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "cos(75° − 15°) − cos(75° + 15°) = cos 60° − cos 90° = 1/2."
+        },
+        {
+          "question": "What is the value of 2 cos 45° cos 15°?",
+          "options": [
+            "(√3 + 1)/2",
+            "(√3 − 1)/2",
+            "√3/2",
+            "1"
+          ],
+          "answer": "A",
+          "explanation": "cos 60° + cos 30° = 1/2 + √3/2."
+        },
+        {
+          "question": "Simplify (cos 4x + cos 2x)/(sin 4x − sin 2x).",
+          "options": [
+            "tan x",
+            "cot 3x",
+            "tan 3x",
+            "cot x"
+          ],
+          "answer": "D",
+          "explanation": "Numerator 2 cos 3x cos x, denominator 2 cos 3x sin x."
+        },
+        {
+          "question": "If sin A + sin B = 2 sin 50° cos 10°, which pair could A and B be?",
+          "options": [
+            "50° and 10°",
+            "60° and 40°",
+            "40° and 20°",
+            "100° and 20°"
+          ],
+          "answer": "B",
+          "explanation": "½(A + B) = 50° and ½(A − B) = 10° give A = 60°, B = 40°."
+        },
+        {
+          "question": "What is sin 3x + sin x when x = 30°?",
+          "options": [
+            "1",
+            "√3",
+            "3/2",
             "2"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "From city A to B there are 4 routes, and B to C there are 3 routes. Total ways from A to C via B:",
-          "options": [
-            "7",
-            "1",
-            "12",
-            "3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A number plate has 2 letters followed by 3 digits. Total possible plates (26 letters, 10 digits):",
-          "options": [
-            "10^5",
-            "26^2 × 10^3",
-            "26 × 10",
-            "26 + 10"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many 2-digit numbers can be formed from the digits {1, 2, 3, 4} if no digit is repeated?",
-          "options": [
-            "4",
-            "8",
-            "16",
-            "12"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A coin is flipped 3 times. Total possible outcomes:",
-          "options": [
-            "3",
-            "8",
-            "6",
-            "4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A die is rolled and then a coin is flipped. Total outcomes:",
-          "options": [
-            "6",
-            "2",
-            "8",
-            "12"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "From 5 cities, a traveler must visit 3 cities in sequence (no repetition). Ways to do so:",
-          "options": [
-            "5 × 4 × 3",
-            "5 × 5 × 5",
-            "5 + 4 + 3",
-            "5 × 3"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "How many 3-digit numbers can be formed from {1, 2, 3, 4, 5} with repetition?",
-          "options": [
-            "5 + 4 + 3",
-            "5 × 4 × 3",
-            "5^3",
-            "C(5,3)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "How many 3-digit numbers can be formed from {1, 2, 3, 4, 5} without repetition?",
-          "options": [
-            "5^3",
-            "5 + 4 + 3",
-            "5 × 4 × 3",
-            "C(5,3)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A password has 2 letters (26 choices) and 2 digits (10 choices). Total passwords:",
-          "options": [
-            "26 + 10",
-            "26^2 × 10^2",
-            "26 - 10",
-            "26/10"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Ways to arrange 3 distinct books on a shelf:",
-          "options": [
-            "3",
-            "1",
-            "9",
-            "6"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Ways to choose a president, vice-president from 5 people:",
-          "options": [
-            "20",
-            "10",
-            "5",
-            "25"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A menu has 3 appetizers, 4 mains, 2 desserts. Ways to choose one of each:",
-          "options": [
-            "9",
-            "12",
-            "24",
-            "6"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "How many ways can we fill 3 positions with 6 people (no repetition)?",
-          "options": [
-            "6^3",
-            "6 × 5 × 4",
-            "C(6,3)",
-            "6 + 5 + 4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A lock has 4 dials, each with 10 digits. Total combinations:",
-          "options": [
-            "10^4",
-            "4^10",
-            "40",
-            "10 + 4"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Ways to select 3 students from 5 to sit in a row (order matters):",
-          "options": [
-            "C(5,3)",
-            "3 × 5",
-            "5^3",
-            "P(5,3)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A flag has 3 stripes of different colors. Colors available: 5. Ways to color:",
-          "options": [
-            "5^3",
-            "C(5,3)",
-            "5 × 4 × 3",
-            "5 + 4 + 3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "An exam has 10 questions with 4 choices each. Total ways to answer all:",
-          "options": [
-            "10^4",
-            "4^10",
-            "10 × 4",
-            "40"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many ways to arrange 5 people in a line?",
-          "options": [
-            "120",
-            "25",
-            "5",
-            "10"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Ways to make 3-letter codes from 26 letters (with repetition):",
-          "options": [
-            "26 + 25 + 24",
-            "26 × 25 × 24",
-            "C(26,3)",
-            "26^3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A committee of 1 president and 1 secretary from 8 people. Ways to form:",
-          "options": [
-            "8",
-            "56",
-            "28",
-            "64"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many 4-letter words (using English alphabet, with repetition)?",
-          "options": [
-            "26^4",
-            "26",
-            "4^26",
-            "104"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of ways to arrange the letters of CAT:",
-          "options": [
-            "3",
-            "9",
-            "6",
-            "27"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Total 2-digit numbers (first digit 1-9, second digit 0-9):",
-          "options": [
-            "81",
-            "100",
-            "99",
-            "90"
-          ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "2 sin 2x cos x = 2 × (√3/2) × (√3/2) = 3/2, and directly sin 90° + sin 30° = 3/2."
         }
       ]
     },
     {
       "week": 14,
-      "topic": "Permutations – Formulae & Applications",
+      "topic": "Trigonometric Functions - Multiple Angles sin 2x, cos 2x, tan 2x, sin 3x, cos 3x, tan 3x",
       "questions": [
         {
-          "question": "The permutation formula P(n, r) equals:",
+          "question": "What is sin 2x equal to?",
           "options": [
-            "n^r",
-            "n! / (r! (n-r)!)",
-            "n! / (n-r)!",
-            "n! / r!"
+            "sin²x − cos²x",
+            "2 sin x",
+            "2 sin x cos x",
+            "sin x + cos x"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Put y = x in sin(x + y) = sin x cos y + cos x sin y."
         },
         {
-          "question": "P(5, 2) equals:",
+          "question": "Which is NOT a correct form of cos 2x?",
           "options": [
-            "10",
-            "15",
-            "20",
-            "5"
+            "2 sin²x − 1",
+            "cos²x − sin²x",
+            "2cos²x − 1",
+            "1 − 2sin²x"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "cos 2x = 1 − 2sin²x, so 2sin²x − 1 is −cos 2x."
         },
         {
-          "question": "P(6, 3) equals:",
+          "question": "What is tan 2x equal to (where defined)?",
           "options": [
-            "36",
-            "20",
-            "18",
-            "120"
+            "2 tan x/(1 + tan²x)",
+            "2 tan x/(1 − tan²x)",
+            "(1 − tan²x)/(1 + tan²x)",
+            "2 tan x"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Put y = x in the formula for tan(x + y)."
         },
         {
-          "question": "P(n, n) always equals:",
+          "question": "Which equals sin 2x in terms of tan x?",
           "options": [
-            "n",
-            "n!",
+            "2 tan x/(1 − tan²x)",
+            "(1 − tan²x)/(1 + tan²x)",
+            "tan²x/(1 + tan²x)",
+            "2 tan x/(1 + tan²x)"
+          ],
+          "answer": "D",
+          "explanation": "Divide 2 sin x cos x by sin²x + cos²x (= 1), then divide top and bottom by cos²x."
+        },
+        {
+          "question": "Which equals cos 2x in terms of tan x?",
+          "options": [
+            "(1 − tan²x)/(1 + tan²x)",
+            "(1 + tan²x)/(1 − tan²x)",
+            "2 tan x/(1 + tan²x)",
+            "1 − tan²x"
+          ],
+          "answer": "A",
+          "explanation": "Divide cos²x − sin²x by cos²x + sin²x, then divide top and bottom by cos²x."
+        },
+        {
+          "question": "What is sin 3x equal to?",
+          "options": [
+            "4 sin³x − 3 sin x",
+            "3 sin x + 4 sin³x",
+            "3 sin x − 4 sin³x",
+            "3 sin x"
+          ],
+          "answer": "C",
+          "explanation": "sin(2x + x) = sin 2x cos x + cos 2x sin x, then write everything in sin x."
+        },
+        {
+          "question": "What is cos 3x equal to?",
+          "options": [
+            "3 cos x − 4 cos³x",
+            "4 cos³x + 3 cos x",
+            "4 cos³x − 3 cos x",
+            "3 cos x"
+          ],
+          "answer": "C",
+          "explanation": "cos(2x + x) = cos 2x cos x − sin 2x sin x, then write everything in cos x."
+        },
+        {
+          "question": "What is tan 3x equal to (where defined)?",
+          "options": [
+            "(3 tan x − tan³x)/(1 − 3tan²x)",
+            "(3 tan x + tan³x)/(1 + 3tan²x)",
+            "3 tan x/(1 − tan²x)",
+            "(tan³x − 3 tan x)/(1 − 3tan²x)"
+          ],
+          "answer": "A",
+          "explanation": "Use tan(2x + x) with tan 2x = 2 tan x/(1 − tan²x)."
+        },
+        {
+          "question": "What is 2 sin 15° cos 15°?",
+          "options": [
+            "√3/2",
             "1",
-            "n/2"
+            "1/4",
+            "1/2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It equals sin 30°."
         },
         {
-          "question": "P(n, 0) always equals:",
+          "question": "What is cos²22.5° − sin²22.5°?",
           "options": [
             "1",
-            "n",
-            "n!",
+            "1/√2",
+            "1/2",
             "0"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "It equals cos 45°."
         },
         {
-          "question": "P(n, 1) always equals:",
+          "question": "What is 1 − 2 sin²15°?",
           "options": [
-            "0",
+            "1/2",
+            "1/√2",
             "1",
-            "n!",
-            "n"
+            "√3/2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1 − 2 sin²x = cos 2x, so this is cos 30°."
         },
         {
-          "question": "Number of ways to arrange 5 distinct books in a row:",
+          "question": "If sin x = 3/5 and x is acute, what is sin 2x?",
           "options": [
-            "P(5, 1)",
-            "P(5, 5)",
-            "C(5, 5)",
-            "5 + 5"
+            "6/5",
+            "24/25",
+            "12/25",
+            "7/25"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "cos x = 4/5, so sin 2x = 2 × 3/5 × 4/5 = 24/25."
         },
         {
-          "question": "Number of ways to select and arrange 3 students from 7:",
+          "question": "If sin x = 3/5 and x is acute, what is cos 2x?",
           "options": [
-            "P(7, 3)",
-            "C(7, 3)",
-            "7^3",
-            "7 + 3"
+            "7/25",
+            "24/25",
+            "−7/25",
+            "1/5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "cos 2x = 1 − 2 sin²x = 1 − 18/25 = 7/25."
         },
         {
-          "question": "Number of permutations of {A, B, C}:",
+          "question": "If tan x = 1/2, what is tan 2x?",
           "options": [
-            "3",
-            "9",
-            "6",
+            "1",
+            "3/4",
+            "4/3",
+            "1/4"
+          ],
+          "answer": "C",
+          "explanation": "2(1/2)/(1 − 1/4) = 1/(3/4) = 4/3."
+        },
+        {
+          "question": "If tan x = −4/3 and x is in the second quadrant, what is cos 2x?",
+          "options": [
+            "−7/25",
+            "7/25",
+            "24/25",
+            "−24/25"
+          ],
+          "answer": "A",
+          "explanation": "cos 2x = (1 − tan²x)/(1 + tan²x) = (1 − 16/9)/(1 + 16/9) = (−7/9)/(25/9)."
+        },
+        {
+          "question": "If cos x = −1/3 and x is in the third quadrant, what is sin(x/2)?",
+          "options": [
+            "−√6/3",
+            "1/√3",
+            "−1/√3",
+            "√6/3"
+          ],
+          "answer": "D",
+          "explanation": "x/2 is in the second quadrant (π/2 to 3π/4), so sin(x/2) > 0. sin²(x/2) = (1 − cos x)/2 = 2/3, so sin(x/2) = √(2/3) = √6/3."
+        },
+        {
+          "question": "Which identity follows from cos 2x = 2cos²x − 1?",
+          "options": [
+            "cos²x = (1 − cos 2x)/2",
+            "cos²x = (1 + cos 2x)/2",
+            "cos x = (1 + cos 2x)/2",
+            "cos²x = 1 + cos 2x"
+          ],
+          "answer": "B",
+          "explanation": "Rearrange: 2cos²x = 1 + cos 2x."
+        },
+        {
+          "question": "Which identity follows from cos 2x = 1 − 2sin²x?",
+          "options": [
+            "sin²x = (1 + cos 2x)/2",
+            "sin x = (1 − cos 2x)/2",
+            "sin²x = (1 − cos 2x)/2",
+            "sin²x = 1 − cos 2x"
+          ],
+          "answer": "C",
+          "explanation": "Rearrange: 2sin²x = 1 − cos 2x."
+        },
+        {
+          "question": "Simplify (1 − cos 2x)/sin 2x.",
+          "options": [
+            "cot x",
+            "tan x",
+            "sin x",
+            "2 tan x"
+          ],
+          "answer": "B",
+          "explanation": "(2 sin²x)/(2 sin x cos x) = sin x / cos x."
+        },
+        {
+          "question": "Simplify (1 + cos 2x)/sin 2x.",
+          "options": [
+            "cot x",
+            "tan x",
+            "cos x",
+            "2 cot x"
+          ],
+          "answer": "A",
+          "explanation": "(2 cos²x)/(2 sin x cos x) = cos x / sin x."
+        },
+        {
+          "question": "What is the exact value of 3 sin 10° − 4 sin³10°?",
+          "options": [
+            "√3/2",
+            "1",
+            "1/4",
+            "1/2"
+          ],
+          "answer": "D",
+          "explanation": "It equals sin 30°."
+        },
+        {
+          "question": "What is the exact value of 4 cos³20° − 3 cos 20°?",
+          "options": [
+            "√3/2",
+            "0",
+            "1/2",
             "1"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "It equals cos 60°."
         },
         {
-          "question": "Number of ways to arrange 4 people in 4 chairs:",
+          "question": "What is cos⁴x − sin⁴x?",
           "options": [
-            "16",
-            "8",
-            "24",
-            "4"
+            "cos 2x",
+            "1",
+            "sin 2x",
+            "cos²2x"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(cos²x − sin²x)(cos²x + sin²x) = cos 2x × 1."
         },
         {
-          "question": "If P(n, 2) = 12, then n equals:",
+          "question": "What is the value of sin 2x + sin 4x when x = 15°?",
           "options": [
-            "4",
-            "3",
-            "5",
-            "6"
+            "1",
+            "(1 + √3)/2",
+            "√3",
+            "(√3 − 1)/2"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "sin 30° + sin 60° = 1/2 + √3/2."
         },
         {
-          "question": "If P(n, 2) = 20, then n equals:",
+          "question": "What is (sin x + cos x)²?",
           "options": [
-            "4",
-            "5",
-            "6",
-            "7"
+            "1",
+            "1 + cos 2x",
+            "2 sin 2x",
+            "1 + sin 2x"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Number of different 3-digit numbers from {1, 2, 3, 4, 5} without repetition:",
-          "options": [
-            "P(3, 5)",
-            "5^3",
-            "C(5, 3)",
-            "P(5, 3)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Number of ways to fill 3 different posts from 10 candidates:",
-          "options": [
-            "10 + 3",
-            "C(10, 3)",
-            "10^3",
-            "P(10, 3)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In how many ways can 6 people sit around a round table, if rotations of the same seating count as one arrangement?",
-          "options": [
-            "5!",
-            "6!",
-            "7!",
-            "4!"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of permutations of n things taken r at a time is denoted by:",
-          "options": [
-            "C(n, r)",
-            "P(n, r)",
-            "n^r",
-            "n + r"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "P(7, 4) equals:",
-          "options": [
-            "210",
-            "35",
-            "840",
-            "28"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to arrange the letters of WORD:",
-          "options": [
-            "4",
-            "8",
-            "16",
-            "24"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Number of ways to arrange 3 identical red and 2 identical blue balls in a row is:",
-          "options": [
-            "120",
-            "60",
-            "10",
-            "5"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Relation between P(n, r) and P(n, n-r):",
-          "options": [
-            "P(n, r) > P(n, n-r)",
-            "P(n, r) = P(n, n-r)",
-            "No fixed relation",
-            "P(n, r) < P(n, n-r)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Number of ways to arrange 5 people in a circle (rotations count as same):",
-          "options": [
-            "4!",
-            "5!",
-            "6!",
-            "5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of ways to arrange letters of BOOK (2 O's identical):",
-          "options": [
-            "24",
-            "8",
-            "12",
-            "4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of distinct permutations of n objects with n₁ identical of type 1, n₂ of type 2:",
-          "options": [
-            "n! / (n₁! × n₂!)",
-            "n!",
-            "n₁! × n₂!",
-            "n × (n-1)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of arrangements of MISSISSIPPI:",
-          "options": [
-            "11 × 10 × 9",
-            "11!",
-            "4! × 4! × 2!",
-            "11! / (4! × 4! × 2!)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "P(8, 2) equals:",
-          "options": [
-            "16",
-            "56",
-            "28",
-            "64"
-          ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "sin²x + cos²x + 2 sin x cos x = 1 + sin 2x."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Combinations – Formulae & Applications",
+      "topic": "Complex Numbers - The Number i and the Algebra of Complex Numbers",
       "questions": [
         {
-          "question": "The combination formula C(n, r) equals:",
+          "question": "Why are complex numbers introduced?",
           "options": [
-            "n! / (n-r)!",
-            "n! / r!",
-            "n^r",
-            "n! / (r! (n-r)!)"
+            "Equations like x² + 1 = 0 have no real solution",
+            "Real numbers cannot be added or multiplied",
+            "To avoid working with negative numbers",
+            "To make the square of every number positive"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "No real number squares to −1, so i is defined with i² = −1."
         },
         {
-          "question": "C(5, 2) equals:",
+          "question": "What is i²?",
           "options": [
-            "10",
-            "20",
-            "15",
-            "5"
+            "1",
+            "i",
+            "−i",
+            "−1"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is the definition of i."
         },
         {
-          "question": "C(6, 3) equals:",
+          "question": "What is i³?",
           "options": [
-            "120",
-            "15",
-            "60",
-            "20"
+            "i",
+            "−i",
+            "1",
+            "−1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "i³ = i² × i = −i."
         },
         {
-          "question": "C(n, n) always equals:",
+          "question": "What is i⁴?",
           "options": [
+            "−1",
+            "i",
+            "−i",
+            "1"
+          ],
+          "answer": "D",
+          "explanation": "i⁴ = (i²)² = 1."
+        },
+        {
+          "question": "What is i⁹?",
+          "options": [
+            "−i",
+            "i",
+            "1",
+            "−1"
+          ],
+          "answer": "B",
+          "explanation": "9 = 4 × 2 + 1, so i⁹ = i¹."
+        },
+        {
+          "question": "What is i^(−39)?",
+          "options": [
+            "i",
+            "−i",
+            "1",
+            "−1"
+          ],
+          "answer": "A",
+          "explanation": "i^(−39) = i^(−40) × i = 1 × i."
+        },
+        {
+          "question": "What are the real and imaginary parts of z = −3 + 5i?",
+          "options": [
+            "Re(z) = −3, Im(z) = 5i",
+            "Re(z) = 5, Im(z) = −3",
+            "Re(z) = −3, Im(z) = 5",
+            "Re(z) = 3, Im(z) = 5"
+          ],
+          "answer": "C",
+          "explanation": "For z = a + ib, Re(z) = a and Im(z) = b. The imaginary part is the real number 5, not 5i."
+        },
+        {
+          "question": "What is (5 − 3i) + (−2 + 7i)?",
+          "options": [
+            "3 + 4i",
+            "7 − 10i",
+            "3 − 10i",
+            "−7 + 4i"
+          ],
+          "answer": "A",
+          "explanation": "Add real parts (5 − 2) and imaginary parts (−3 + 7)."
+        },
+        {
+          "question": "What is (1 − i) − (−1 + 6i)?",
+          "options": [
+            "−7i",
+            "2 + 5i",
+            "−2 − 7i",
+            "2 − 7i"
+          ],
+          "answer": "D",
+          "explanation": "(1 + 1) + (−1 − 6)i."
+        },
+        {
+          "question": "What is (3 + 2i)(1 − i)?",
+          "options": [
+            "3 − 2i",
+            "5 − i",
+            "1 + i",
+            "5 + i"
+          ],
+          "answer": "B",
+          "explanation": "3 − 3i + 2i − 2i² = 3 − i + 2 = 5 − i."
+        },
+        {
+          "question": "What is (1 − i)²?",
+          "options": [
+            "2i",
             "0",
-            "n",
+            "−2i",
+            "2 − 2i"
+          ],
+          "answer": "C",
+          "explanation": "1 − 2i + i² = 1 − 2i − 1 = −2i."
+        },
+        {
+          "question": "What is (2 + 3i)(2 − 3i)?",
+          "options": [
+            "−5",
+            "13",
+            "4 − 9i",
+            "4 + 9i"
+          ],
+          "answer": "B",
+          "explanation": "(a + ib)(a − ib) = a² + b² = 4 + 9."
+        },
+        {
+          "question": "If x + iy = (3 − 2i) + (1 + 5i), what are x and y?",
+          "options": [
+            "x = 4, y = 3",
+            "x = 3, y = 4",
+            "x = 4, y = 7",
+            "x = 2, y = 3"
+          ],
+          "answer": "A",
+          "explanation": "The sum is 4 + 3i, and equal complex numbers have equal real and imaginary parts."
+        },
+        {
+          "question": "If (x − y) + i(x + y) = 1 + 3i for real x, y, what is x?",
+          "options": [
             "1",
-            "n!"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "C(n, 0) always equals:",
-          "options": [
-            "0",
-            "1",
-            "n",
-            "n!"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "C(n, 1) always equals:",
-          "options": [
-            "n",
-            "1",
-            "0",
-            "n!"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of ways to choose 2 students from 5 (order doesn't matter):",
-          "options": [
-            "P(5, 2)",
-            "5^2",
-            "C(5, 2)",
-            "5 + 2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to choose 3 items from 7 identical items:",
-          "options": [
-            "C(7, 3)",
-            "1",
-            "7^3",
-            "P(7, 3)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "C(n, r) = C(n, n-r) is known as:",
-          "options": [
-            "Permutation property",
-            "Distributive property",
-            "Complementary property",
-            "Symmetric property"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "C(7, 2) equals:",
-          "options": [
-            "21",
-            "42",
-            "14",
-            "7"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If C(n, 2) = 10, then n equals:",
-          "options": [
+            "3",
             "4",
-            "5",
-            "6",
-            "7"
+            "2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "x − y = 1 and x + y = 3 give x = 2, y = 1."
         },
         {
-          "question": "If C(n, 2) = 15, then n equals:",
+          "question": "What is √(−16)?",
           "options": [
-            "5",
+            "−4",
+            "4",
+            "4i",
+            "16i"
+          ],
+          "answer": "C",
+          "explanation": "√(−16) = √16 × √(−1) = 4i."
+        },
+        {
+          "question": "What is √(−4) × √(−9)?",
+          "options": [
+            "−6",
+            "6",
+            "6i",
+            "−6i"
+          ],
+          "answer": "A",
+          "explanation": "2i × 3i = 6i² = −6. Note that √(−4)√(−9) ≠ √36 here."
+        },
+        {
+          "question": "What is (−√3 + √(−2))(2√3 − i)?",
+          "options": [
+            "(−6 − √2) + i(√3 + 2√6)",
+            "(−6 + √2) + i(√3 + 2√6)",
+            "−6 + i√3",
+            "(6 + √2) − i√3"
+          ],
+          "answer": "B",
+          "explanation": "√(−2) = √2 i. Expanding (−√3 + √2 i)(2√3 − i) gives −6 + √3 i + 2√6 i − √2 i² = (−6 + √2) + i(√3 + 2√6)."
+        },
+        {
+          "question": "What is 1 + i² + i⁴ + i⁶?",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "0"
+          ],
+          "answer": "D",
+          "explanation": "1 − 1 + 1 − 1 = 0."
+        },
+        {
+          "question": "What is i + i² + i³ + i⁴?",
+          "options": [
+            "1",
+            "i",
+            "0",
+            "−1"
+          ],
+          "answer": "C",
+          "explanation": "i − 1 − i + 1 = 0. Any four consecutive powers of i add to 0."
+        },
+        {
+          "question": "What is (1 + i)⁴?",
+          "options": [
+            "−4",
+            "4",
+            "4i",
+            "−4i"
+          ],
+          "answer": "A",
+          "explanation": "(1 + i)² = 2i, so (1 + i)⁴ = (2i)² = −4."
+        },
+        {
+          "question": "Which complex number is purely imaginary?",
+          "options": [
             "7",
-            "6",
-            "8"
+            "−7i",
+            "7 − i",
+            "0 + 7"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A purely imaginary number has real part 0 and non-zero imaginary part."
         },
         {
-          "question": "Number of ways to select 3 books from 8 distinct books:",
+          "question": "What is 3(7 + 7i) + i(7 + 7i)?",
           "options": [
-            "P(8, 3)",
-            "8 + 3",
-            "8^3",
-            "C(8, 3)"
+            "21 + 28i",
+            "14 + 21i",
+            "28 + 14i",
+            "14 + 28i"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "21 + 21i + 7i + 7i² = 21 − 7 + 28i."
         },
         {
-          "question": "Number of ways to choose 4 students from 10 for a committee:",
+          "question": "What is (−2 − i/3)³?",
           "options": [
-            "C(10, 4)",
-            "P(10, 4)",
-            "10^4",
-            "10 + 4"
+            "−22/3 − 107i/27",
+            "−22/3 + 107i/27",
+            "−8 − i/27",
+            "8 + 107i/27"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "−(2 + i/3)³ = −[8 + 3·4·(i/3) + 3·2·(i/3)² + (i/3)³] = −[8 + 4i − 2/3 − i/27] = −22/3 − 107i/27."
         },
         {
-          "question": "Relation between C(n, r) and P(n, r):",
+          "question": "Every real number a can be written as which complex number?",
           "options": [
-            "C(n, r) = P(n, r)",
-            "No fixed relation",
-            "C(n, r) > P(n, r)",
-            "P(n, r) = C(n, r) × r!"
+            "0 + ai",
+            "a + ai",
+            "a + 0i",
+            "ai"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Real numbers are complex numbers with imaginary part 0."
         },
         {
-          "question": "C(8, 4) equals:",
+          "question": "If z = 2 − 5i, what is Im(z) + Re(z)?",
           "options": [
-            "140",
-            "70",
-            "35",
-            "280"
+            "7",
+            "−5i + 2",
+            "−3",
+            "3"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Number of ways to choose a 5-card hand from a 52-card deck:",
-          "options": [
-            "P(52, 5)",
-            "52^5",
-            "C(52, 5)",
-            "52 × 5"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to choose 2 people from 10 where order matters:",
-          "options": [
-            "P(10, 2)",
-            "C(10, 2)",
-            "Both are equal",
-            "10^2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "C(10, 3) equals:",
-          "options": [
-            "210",
-            "120",
-            "90",
-            "30"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "From 6 red and 4 blue balls, ways to choose 2 red and 1 blue:",
-          "options": [
-            "C(6, 2) + C(4, 1)",
-            "C(10, 3)",
-            "P(6, 2) × C(4, 1)",
-            "C(6, 2) × C(4, 1)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "C(n, r) + C(n, r+1) equals:",
-          "options": [
-            "C(n, r+2)",
-            "C(2n, r)",
-            "C(n+1, r+1)",
-            "C(n, 2r)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to partition 10 students into 2 groups of 5 each:",
-          "options": [
-            "C(10, 5)",
-            "10!",
-            "P(10, 5)",
-            "C(10, 5) / 2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "C(9, 3) equals:",
-          "options": [
-            "84",
-            "42",
-            "27",
-            "504"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of diagonals in a hexagon:",
-          "options": [
-            "6",
-            "12",
-            "9",
-            "15"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to choose 3 from 12 items equals:",
-          "options": [
-            "1320",
-            "220",
-            "660",
-            "440"
-          ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Re(z) = 2 and Im(z) = −5."
         }
       ]
     },

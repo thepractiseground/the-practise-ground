@@ -6511,59 +6511,66 @@
         ]
       },
       "9": {
-        "introduction": "Complex Numbers is a core topic in Grade 11 mathematics covering Basics, Algebra of Complex Numbers. A strong foundation in complex numbers is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "An angle is the amount of rotation of a ray about its initial point. Anticlockwise rotation gives a positive angle and clockwise a negative one. Angles are measured in degrees or radians: one radian is the angle subtended at the centre by an arc equal in length to the radius, π radians = 180°, and the arc length is l = rθ.",
         "learningObjectives": [
-          "Get to grips with the key parts of Complex Numbers: Basics and Algebra of Complex Numbers",
-          "Work through exam-style MCQs on Complex Numbers",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Understand positive and negative angles",
+          "Convert between degree and radian measure using π rad = 180°",
+          "Use l = rθ for arcs of circles",
+          "Work with minutes and seconds of a degree"
         ]
       },
       "10": {
-        "introduction": "Complex Numbers is a core topic in Grade 11 mathematics covering Modulus, Conjugate, Argand Plane. A strong foundation in complex numbers is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "On the unit circle, a point P reached by turning through an angle x from (1, 0) has coordinates (cos x, sin x). This defines sine and cosine for every real x, gives sin²x + cos²x = 1 for all x, and leads to tan, cot, sec and cosec. The signs of the functions depend on the quadrant of the angle.",
         "learningObjectives": [
-          "Review the essentials of Complex Numbers: Modulus, Conjugate and Argand Plane",
-          "Practise exam-style questions on Complex Numbers",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Define sin x and cos x as coordinates of a point on the unit circle",
+          "Use sin²x + cos²x = 1 and related identities",
+          "Know the signs of trigonometric functions in each quadrant",
+          "Find all six functions given one of them and the quadrant"
         ]
       },
       "11": {
-        "introduction": "Linear Inequalities is a core topic in Grade 11 mathematics covering One Variable (Algebraic, Graphical, Algebraic. A strong foundation in linear inequalities is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Sine and cosine are defined for all real numbers and take values between −1 and 1. Tan and sec are undefined where cos x = 0, and cot and cosec where sin x = 0. Sine, cosine, sec and cosec repeat every 2π, while tan and cot repeat every π. This week links these facts to the shapes of the graphs and how each function changes in each quadrant.",
         "learningObjectives": [
-          "Explore the main topics in Linear Inequalities: One Variable (Algebraic & Graphical)",
-          "Tackle multiple-choice questions on Linear Inequalities",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the domain and range of all six trigonometric functions",
+          "Use the periods 2π (sin, cos, sec, cosec) and π (tan, cot)",
+          "Describe how sin x and cos x increase or decrease in each quadrant",
+          "Read key features from the graphs of y = sin x, cos x and tan x"
         ]
       },
       "12": {
-        "introduction": "Linear Inequalities is a core topic in Grade 11 mathematics covering Two Variables, System of Inequalities. A strong foundation in linear inequalities is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The addition formulae express sin(x ± y) and cos(x ± y) in terms of sin x, cos x, sin y and cos y. From them come tan(x ± y), cot(x ± y), and the allied-angle results such as cos(π/2 − x) = sin x and sin(π − x) = sin x. They let us find exact values like sin 75° and simplify many expressions.",
         "learningObjectives": [
-          "Understand the core ideas of Linear Inequalities: Two Variables and System of Inequalities",
-          "Work through exam-style MCQs on Linear Inequalities",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the formulae for sin(x ± y) and cos(x ± y)",
+          "Use the formulae for tan(x ± y) and cot(x ± y)",
+          "Find exact values such as sin 15°, cos 75° and tan 105°",
+          "Simplify allied angles such as π/2 ± x, π ± x and 2π − x"
         ]
       },
       "13": {
-        "introduction": "This quiz focuses on Permutations – Fundamental Principle of Counting — an important area in Grade 11 mathematics. A strong foundation in permutations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Adding and subtracting the formulae for sin(x ± y) and cos(x ± y) gives identities that turn sums into products, such as sin α + sin β = 2 sin ½(α + β) cos ½(α − β), and products into sums, such as 2 sin x cos y = sin(x + y) + sin(x − y). These make it possible to simplify expressions and prove identities that look hard at first.",
         "learningObjectives": [
-          "Get to grips with the key parts of Permutations: Fundamental Principle of Counting",
-          "Practise exam-style questions on Permutations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the identities for sin α ± sin β",
+          "Use the identities for cos α + cos β and cos α − cos β",
+          "Turn products such as 2 cos x cos y into sums",
+          "Simplify and evaluate expressions using these identities"
         ]
       },
       "14": {
-        "introduction": "Permutations is a core topic in Grade 11 mathematics covering Formulae, Applications. A strong foundation in permutations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Putting y = x in the addition formulae gives the double-angle identities: sin 2x = 2 sin x cos x, cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x, and tan 2x = 2 tan x/(1 − tan²x). Applying them again gives the triple-angle formulae sin 3x = 3 sin x − 4 sin³x, cos 3x = 4cos³x − 3 cos x and tan 3x = (3 tan x − tan³x)/(1 − 3tan²x).",
         "learningObjectives": [
-          "Review the essentials of Permutations: Formulae and Applications",
-          "Tackle multiple-choice questions on Permutations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the three forms of cos 2x and the formulae for sin 2x and tan 2x",
+          "Express sin 2x and cos 2x in terms of tan x",
+          "Use the formulae for sin 3x, cos 3x and tan 3x",
+          "Find half-angle values such as sin(x/2) from cos x"
         ]
       },
       "15": {
-        "introduction": "Combinations is a core topic in Grade 11 mathematics covering Formulae, Applications. A strong foundation in combinations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The equation x² + 1 = 0 has no real solution, so we introduce i with i² = −1. A complex number is z = a + ib, with real part a and imaginary part b. Complex numbers are added, subtracted and multiplied like algebraic expressions, replacing i² by −1, and two complex numbers are equal only when their real parts and their imaginary parts are equal.",
         "learningObjectives": [
-          "Explore the main topics in Combinations: Formulae and Applications",
-          "Work through exam-style MCQs on Combinations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Explain why i is needed and use i² = −1",
+          "Identify Re(z) and Im(z)",
+          "Add, subtract and multiply complex numbers",
+          "Simplify powers of i and use equality of complex numbers"
         ]
       },
       "16": {
