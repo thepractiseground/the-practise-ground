@@ -6853,27 +6853,30 @@
         ]
       },
       "47": {
-        "introduction": "Interpretation of Data is a core topic in Grade 11 mathematics covering Graphs, Charts, Central Tendency (Applied Maths, Applied Maths. A strong foundation in interpretation of data is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "For a random experiment, an event is a subset of the sample space S of outcomes. Events can be combined like sets: 'not A' is the complement A′, 'A or B' is A ∪ B, 'A and B' is A ∩ B, and 'A but not B' is A − B. Events are mutually exclusive when they cannot happen together, and exhaustive when together they cover the whole sample space.",
         "learningObjectives": [
-          "Explore the main topics in Interpretation of Data: Graphs, Charts and Central Tendency (Applied Maths)",
-          "Tackle multiple-choice questions on Interpretation of Data",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Describe events as subsets of a sample space",
+          "Form 'not', 'and', 'or' and 'but not' events",
+          "Identify mutually exclusive events",
+          "Identify exhaustive events"
         ]
       },
       "48": {
-        "introduction": "This quiz focuses on Index Numbers & Moving Averages (Applied Maths) — an important area in Grade 11 mathematics. A strong foundation in index numbers & moving averages (applied maths) is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "In the axiomatic approach a probability P assigns to each event E a number with P(E) ≥ 0, P(S) = 1 and P(E ∪ F) = P(E) + P(F) whenever E and F are mutually exclusive. When the outcomes of a finite sample space are equally likely, P(E) = (number of outcomes in E)/(number of outcomes in S), which links the new approach to the classical one from earlier classes.",
         "learningObjectives": [
-          "Understand the key ideas of Index Numbers & Moving Averages (Applied Maths)",
-          "Work through exam-style MCQs on Index Numbers & Moving Averages (Applied Maths)",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the three axioms of probability",
+          "Decide whether an assignment of probabilities is valid",
+          "Find P(E) by adding probabilities of the outcomes in E",
+          "Use P(E) = n(E)/n(S) for equally likely outcomes"
         ]
       },
       "49": {
-        "introduction": "Revision is a core topic in Grade 11 mathematics covering Sets, Relations, Functions. A strong foundation in revision is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "From the axioms follow the key rules: P(not A) = 1 − P(A); P(A ∪ B) = P(A) + P(B) − P(A ∩ B); and, for mutually exclusive events, P(A ∪ B) = P(A) + P(B). These let us find probabilities of 'at least one', 'neither', 'exactly one' and 'A but not B' events without listing every outcome.",
         "learningObjectives": [
-          "Get to grips with the key parts of Revision: Sets, Relations and Functions",
-          "Practise exam-style questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use P(A′) = 1 − P(A)",
+          "Use the addition rule P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+          "Find probabilities of 'neither', 'exactly one' and 'A but not B'",
+          "Check whether given probabilities are consistent"
         ]
       },
       "50": {
