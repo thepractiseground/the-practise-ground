@@ -90178,1025 +90178,1125 @@
     },
     {
       "week": 33,
-      "topic": "Derivatives – First Principles, Basic Differentiation",
+      "topic": "Conic Sections - Sections of a Cone and the Circle",
       "questions": [
         {
-          "question": "The derivative of f(x) using first principles is defined as:",
+          "question": "A plane cuts a double cone perpendicular to its axis (not through the vertex). What is the section?",
           "options": [
-            "[f(x+h) - f(x)]/h",
-            "lim(h→0) [f(x) - f(x-h)]/h",
-            "lim(h→0) [f(x+h) - f(x)]/h",
-            "f(x)/x"
+            "A parabola",
+            "A hyperbola",
+            "A pair of lines",
+            "A circle"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "When β = 90° (the plane is at right angles to the axis) the section is a circle."
         },
         {
-          "question": "The derivative of x² using first principles is:",
+          "question": "A plane is parallel to a generator of the cone (β = α) and misses the vertex. What is the section?",
           "options": [
-            "2x",
-            "2",
-            "x",
-            "0"
+            "An ellipse",
+            "A parabola",
+            "A circle",
+            "A hyperbola"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "When the plane is parallel to a generator the section is a parabola."
         },
         {
-          "question": "The derivative of a constant c is:",
+          "question": "A plane cuts only one nappe, with α < β < 90°, and misses the vertex. What is the section?",
           "options": [
-            "c",
+            "A parabola",
+            "A hyperbola",
+            "A circle",
+            "An ellipse"
+          ],
+          "answer": "D",
+          "explanation": "Between the circle case (β = 90°) and the parabola case (β = α) the section is an ellipse."
+        },
+        {
+          "question": "A plane cuts both nappes of a double cone (0 ≤ β < α) away from the vertex. What is the section?",
+          "options": [
+            "An ellipse",
+            "A hyperbola",
+            "A parabola",
+            "A circle"
+          ],
+          "answer": "B",
+          "explanation": "The hyperbola is the conic whose two branches come from the two nappes."
+        },
+        {
+          "question": "A plane through the vertex with α < β ≤ 90° meets the cone in",
+          "options": [
+            "a single point",
+            "a straight line",
+            "a pair of lines",
+            "a circle"
+          ],
+          "answer": "A",
+          "explanation": "This is a degenerate conic."
+        },
+        {
+          "question": "What is the equation of the circle with centre (0, 0) and radius 4?",
+          "options": [
+            "x² + y² = 4",
+            "x² + y² = 8",
+            "x² + y² = 16",
+            "(x − 4)² + y² = 16"
+          ],
+          "answer": "C",
+          "explanation": "(x − 0)² + (y − 0)² = 4²."
+        },
+        {
+          "question": "What is the equation of the circle with centre (−2, 3) and radius 4?",
+          "options": [
+            "(x + 2)² + (y − 3)² = 16",
+            "(x − 2)² + (y + 3)² = 16",
+            "(x + 2)² + (y − 3)² = 4",
+            "(x − 2)² + (y − 3)² = 16"
+          ],
+          "answer": "A",
+          "explanation": "(x − h)² + (y − k)² = r² with h = −2, k = 3."
+        },
+        {
+          "question": "What are the centre and radius of (x + 5)² + (y − 3)² = 36?",
+          "options": [
+            "Centre (5, −3), radius 6",
+            "Centre (−5, 3), radius 36",
+            "Centre (5, 3), radius 6",
+            "Centre (−5, 3), radius 6"
+          ],
+          "answer": "D",
+          "explanation": "Compare with (x − h)² + (y − k)² = r²."
+        },
+        {
+          "question": "What are the centre and radius of x² + y² − 4x − 8y − 45 = 0?",
+          "options": [
+            "Centre (−2, −4), radius √65",
+            "Centre (2, 4), radius √65",
+            "Centre (2, 4), radius 45",
+            "Centre (4, 8), radius 5"
+          ],
+          "answer": "B",
+          "explanation": "Complete the squares: (x − 2)² + (y − 4)² = 45 + 4 + 16 = 65."
+        },
+        {
+          "question": "What are the centre and radius of x² + y² + 8x + 10y − 8 = 0?",
+          "options": [
+            "Centre (4, 5), radius 7",
+            "Centre (−4, −5), radius 49",
+            "Centre (−4, −5), radius 7",
+            "Centre (−8, −10), radius 7"
+          ],
+          "answer": "C",
+          "explanation": "(x + 4)² + (y + 5)² = 8 + 16 + 25 = 49."
+        },
+        {
+          "question": "What is the equation of the circle with centre (1, 1) passing through (4, 5)?",
+          "options": [
+            "(x − 1)² + (y − 1)² = 5",
+            "(x − 1)² + (y − 1)² = 25",
+            "(x − 4)² + (y − 5)² = 25",
+            "x² + y² = 41"
+          ],
+          "answer": "B",
+          "explanation": "Radius = √(3² + 4²) = 5."
+        },
+        {
+          "question": "What is the equation of the circle with endpoints of a diameter (−1, 2) and (3, −4)?",
+          "options": [
+            "(x − 1)² + (y + 1)² = 13",
+            "(x − 1)² + (y + 1)² = 52",
+            "(x + 1)² + (y − 1)² = 13",
+            "(x − 2)² + (y + 2)² = 13"
+          ],
+          "answer": "A",
+          "explanation": "Centre (1, −1); radius √(2² + 3²) = √13."
+        },
+        {
+          "question": "Does the point (−2.5, 3.5) lie inside, on or outside the circle x² + y² = 25?",
+          "options": [
+            "On",
+            "Outside",
+            "Cannot be decided",
+            "Inside"
+          ],
+          "answer": "D",
+          "explanation": "6.25 + 12.25 = 18.5 < 25."
+        },
+        {
+          "question": "What is the radius of the circle 2x² + 2y² − x = 0?",
+          "options": [
+            "1/2",
             "1",
-            "0",
-            "∞"
+            "1/4",
+            "1/√2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Divide by 2: x² − x/2 + y² = 0, so (x − 1/4)² + y² = 1/16."
         },
         {
-          "question": "d/dx(x³) equals:",
+          "question": "A circle has centre on the x-axis and passes through (2, 3) and (−1, 2). What is its centre?",
           "options": [
-            "3",
-            "3x²",
-            "x²",
-            "3x"
+            "(4/3, 0)",
+            "(1/2, 0)",
+            "(0, 4/3)",
+            "(2, 0)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(2 − h)² + 9 = (−1 − h)² + 4 gives 13 − 4h = 5 + 2h, so h = 4/3."
         },
         {
-          "question": "d/dx(√x) equals:",
+          "question": "Which equation does NOT represent a real circle?",
           "options": [
-            "x^(-1/2)",
-            "1/√x",
-            "2√x",
-            "1/(2√x)"
+            "x² + y² = 4",
+            "x² + y² + 4 = 0",
+            "x² + y² − 2x = 0",
+            "(x − 1)² + y² = 1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x² + y² = −4 has no real points."
         },
         {
-          "question": "d/dx(1/x) equals:",
+          "question": "What is the equation of the circle with radius 5 whose centre lies on the x-axis and which passes through (2, 3)?",
           "options": [
-            "-1/x²",
-            "1/x²",
-            "1",
-            "0"
+            "(x − 2)² + (y − 3)² = 25",
+            "(x + 6)² + y² = 25 or (x − 2)² + y² = 25",
+            "(x − 6)² + y² = 25 only",
+            "(x − 6)² + y² = 25 or (x + 2)² + y² = 25"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "(2 − h)² + 9 = 25 gives (2 − h)² = 16, so h = 6 or h = −2."
         },
         {
-          "question": "The derivative of e^x is:",
+          "question": "What is the equation of the circle through (0, 0) with intercepts a and b on the axes (a, b ≠ 0)?",
           "options": [
-            "e^(x-1)",
-            "1/e^x",
-            "x·e^(x-1)",
-            "e^x"
+            "x² + y² + ax + by = 0",
+            "x² + y² = a² + b²",
+            "x² + y² − ax − by = 0",
+            "x/a + y/b = 1"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It passes through (0, 0), (a, 0) and (0, b); the centre is (a/2, b/2)."
         },
         {
-          "question": "d/dx(sin x) equals:",
+          "question": "A circle with centre (h, k) touches the y-axis. What is its radius?",
           "options": [
-            "-cos x",
-            "cos x",
-            "sin x",
-            "tan x"
+            "|h|",
+            "|k|",
+            "√(h² + k²)",
+            "h + k"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The radius equals the distance from the centre to the y-axis."
         },
         {
-          "question": "d/dx(cos x) equals:",
+          "question": "A circle has centre (2, −3) and touches the x-axis. What is its equation?",
           "options": [
-            "sin x",
-            "cos x",
-            "-sin x",
-            "tan x"
+            "(x − 2)² + (y + 3)² = 4",
+            "(x − 2)² + (y + 3)² = 9",
+            "(x + 2)² + (y − 3)² = 9",
+            "(x − 2)² + (y + 3)² = 13"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The radius is the distance |−3| from the centre to the x-axis."
         },
         {
-          "question": "d/dx(log x) equals:",
+          "question": "A plane through the vertex parallel to a generator (β = α) meets the cone in",
           "options": [
-            "x",
-            "log x",
-            "1/x",
-            "1/(x ln 10)"
+            "a single point",
+            "a pair of intersecting lines",
+            "a parabola",
+            "a straight line"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This degenerate case is the limit of the parabola."
         },
         {
-          "question": "The geometric meaning of derivative is:",
+          "question": "A plane through the vertex with 0 ≤ β < α meets the double cone in",
           "options": [
-            "Area under curve",
-            "Slope of tangent",
-            "Length of curve",
-            "Volume enclosed"
+            "a pair of intersecting lines",
+            "a single point only",
+            "one straight line only",
+            "a hyperbola with two branches"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This degenerate case is the limit of the hyperbola."
         },
         {
-          "question": "d/dx(5x³) equals:",
+          "question": "What is the equation of the circle with centre (a, b) passing through the origin?",
           "options": [
-            "5x²",
-            "15x",
-            "15",
-            "15x²"
+            "x² + y² = a² + b²",
+            "x² + y² + 2ax + 2by = 0",
+            "x² + y² − 2ax − 2by = 0",
+            "(x − a)² + (y − b)² = 0"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "(x − a)² + (y − b)² = a² + b² expands to x² + y² − 2ax − 2by = 0."
         },
         {
-          "question": "d/dx(x⁴ - 2x² + 5) equals:",
+          "question": "What is the circumference of the circle x² + y² = 49?",
           "options": [
-            "4x³ - 4x",
-            "x³ - x",
-            "4x - 4",
-            "4x³"
+            "49π",
+            "7π",
+            "14π",
+            "98π"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The radius is 7, so the circumference is 2π × 7."
         },
         {
-          "question": "If f(x) = 3x² + 2x + 1, then f'(2) equals:",
+          "question": "Is the point (3, 4) inside, on or outside the circle (x − 1)² + (y − 1)² = 9?",
           "options": [
-            "11",
-            "12",
-            "13",
-            "14"
+            "Outside",
+            "Inside",
+            "On",
+            "Cannot be decided"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "d/dx(tan x) equals:",
-          "options": [
-            "cosec² x",
-            "cot x",
-            "sec² x",
-            "1/sin² x"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "d/dx(a^x) equals:",
-          "options": [
-            "a^x log a",
-            "a^x",
-            "x·a^(x-1)",
-            "a"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The derivative of x^n is:",
-          "options": [
-            "x^(n-1)",
-            "n·x^(n-1)",
-            "n",
-            "n/x"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If f(x) = x³, then f'(x) by first principles is:",
-          "options": [
-            "3x²",
-            "x²",
-            "3x",
-            "x²/3"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "d/dx(cot x) equals:",
-          "options": [
-            "tan x",
-            "sec² x",
-            "-cosec² x",
-            "cosec² x"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "d/dx(sec x) equals:",
-          "options": [
-            "tan x",
-            "-sec x tan x",
-            "cosec x",
-            "sec x tan x"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "d/dx(cosec x) equals:",
-          "options": [
-            "sec x tan x",
-            "-cosec x cot x",
-            "cosec x cot x",
-            "tan x"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The derivative notation f'(x) or df/dx represents:",
-          "options": [
-            "The function f(x)",
-            "The rate of change of f",
-            "The integral of f",
-            "The limit of f"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "d/dx(x + 1/x) equals:",
-          "options": [
-            "1 - 1/x²",
-            "1",
-            "2x",
-            "1/x²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If y = x^5, then dy/dx equals:",
-          "options": [
-            "5",
-            "5x",
-            "x⁴",
-            "5x⁴"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "d/dx(x^(-2)) equals:",
-          "options": [
-            "-2",
-            "2x^(-3)",
-            "-2x^(-3)",
-            "-2x²"
-          ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(2)² + (3)² = 13 > 9."
         }
       ]
     },
     {
       "week": 34,
-      "topic": "Derivatives – Rules (Product, Quotient, Chain) & Standard Functions",
+      "topic": "Conic Sections - The Parabola",
       "questions": [
         {
-          "question": "The product rule: d/dx[u·v] equals:",
+          "question": "A parabola is the set of points that are",
           "options": [
-            "u'·v'",
-            "u·v'",
-            "u' + v'",
-            "u'·v + u·v'"
+            "at a fixed distance from a fixed point",
+            "equidistant from two fixed points",
+            "at a constant sum of distances from two points",
+            "equidistant from a fixed point and a fixed line"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The fixed point is the focus and the fixed line is the directrix."
         },
         {
-          "question": "d/dx[x²·sin x] equals:",
+          "question": "What is the focus of y² = 12x?",
           "options": [
-            "2x·sin x",
-            "2x·cos x",
-            "2x·sin x + x²·cos x",
-            "x²·cos x"
+            "(12, 0)",
+            "(3, 0)",
+            "(0, 3)",
+            "(−3, 0)"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "4a = 12 gives a = 3; the focus of y² = 4ax is (a, 0)."
         },
         {
-          "question": "The quotient rule: d/dx[u/v] equals:",
+          "question": "What is the directrix of y² = 12x?",
           "options": [
-            "u'/v'",
-            "(u'·v - u·v')/v²",
-            "(u'·v + u·v')/v",
-            "(u - u'·v)/v²"
+            "x = 3",
+            "y = −3",
+            "x = −3",
+            "x = −12"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "For y² = 4ax the directrix is x = −a."
         },
         {
-          "question": "d/dx[x²/(x+1)] equals:",
+          "question": "What is the length of the latus rectum of y² = 12x?",
           "options": [
-            "(x(x+2))/(x+1)²",
-            "(2x(x+1) + x²)/(x+1)²",
-            "(x² + 2x)/(x+1)",
-            "2x"
+            "3",
+            "12",
+            "6",
+            "24"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The latus rectum has length 4a."
         },
         {
-          "question": "The chain rule: d/dx[f(g(x))] equals:",
+          "question": "What is the focus of x² = −16y?",
           "options": [
-            "f'(x)/g'(x)",
-            "f'(x)·g(x)",
-            "f(g'(x))",
-            "f'(g)·g'(x)"
+            "(0, −4)",
+            "(0, 4)",
+            "(−4, 0)",
+            "(0, −16)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x² = −4ay with a = 4 has focus (0, −a)."
         },
         {
-          "question": "d/dx[(x² + 3x)⁵] equals:",
+          "question": "What is the directrix of x² = −16y?",
           "options": [
-            "5(x² + 3x)⁴·(2x + 3)",
-            "5(x² + 3x)⁴",
-            "(2x + 3)",
-            "(x² + 3x)⁴"
+            "y = −4",
+            "x = 4",
+            "x = −4",
+            "y = 4"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "For x² = −4ay the directrix is y = a."
         },
         {
-          "question": "d/dx[sin(3x)] equals:",
+          "question": "Which way does the parabola y² = −8x open?",
           "options": [
-            "sin(3)",
-            "3sin(3x)",
-            "cos(3x)",
-            "3cos(3x)"
+            "To the right",
+            "Upwards",
+            "To the left",
+            "Downwards"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "y² = −4ax opens towards the negative x-axis."
         },
         {
-          "question": "d/dx[e^(2x)] equals:",
+          "question": "Which way does the parabola x² = 6y open?",
           "options": [
-            "e^(2x)",
-            "2e^x",
-            "2e^(2x)",
-            "e^(2x-1)"
+            "Upwards",
+            "Downwards",
+            "To the right",
+            "To the left"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x² = 4ay opens towards the positive y-axis."
         },
         {
-          "question": "d/dx[log(x² + 1)] equals:",
+          "question": "What is the axis of the parabola x² = 6y?",
           "options": [
-            "1/(x²+1)",
-            "2x/(x²+1)",
-            "1/x",
-            "x/(x²+1)"
+            "The x-axis",
+            "The y-axis",
+            "The line y = x",
+            "The line x = 6"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "x² = 4ay is symmetric about the y-axis."
         },
         {
-          "question": "d/dx[√(1 + x²)] equals:",
+          "question": "Find the equation of the parabola with focus (6, 0) and directrix x = −6.",
           "options": [
-            "1/(2√(1+x²))",
-            "2x",
-            "x/√(1+x²)",
-            "(1+2x)/(2√(1+x²))"
+            "y² = 6x",
+            "x² = 24y",
+            "y² = −24x",
+            "y² = 24x"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "a = 6, so y² = 4ax = 24x."
         },
         {
-          "question": "d/dx[sin²x] equals:",
+          "question": "Find the equation of the parabola with focus (0, −3) and directrix y = 3.",
           "options": [
-            "2cos x",
-            "2sin x cos x",
-            "2sin x",
-            "2cos²x"
+            "x² = 12y",
+            "y² = −12x",
+            "x² = −12y",
+            "x² = −3y"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "a = 3 and the parabola opens downwards: x² = −4ay."
         },
         {
-          "question": "d/dx[(x+1)³] equals:",
+          "question": "Find the equation of the parabola with vertex (0, 0) and focus (3, 0).",
           "options": [
-            "3x²",
-            "3(x+1)",
-            "1",
-            "3(x+1)²"
+            "y² = 12x",
+            "y² = 3x",
+            "x² = 12y",
+            "y² = −12x"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The focus on the positive x-axis with a = 3 gives y² = 12x."
         },
         {
-          "question": "d/dx[x·e^x] equals:",
+          "question": "A parabola has vertex (0, 0), axis along the x-axis and passes through (2, 3). What is its equation?",
           "options": [
-            "(1+x)e^x",
-            "x·e^x",
-            "e^x",
-            "e^x + 1"
+            "y² = 3x/2",
+            "y² = 9x/2",
+            "x² = 4y/3",
+            "y² = 2x/9"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "y² = 4ax with 9 = 8a gives 4a = 9/2."
         },
         {
-          "question": "d/dx[sin x · cos x] equals:",
+          "question": "A parabola is symmetric about the y-axis, has vertex at the origin and passes through (5, 2). What is its equation?",
           "options": [
-            "cos² x + sin² x",
-            "sin 2x",
-            "cos 2x",
-            "sin x + cos x"
+            "x² = 10y",
+            "y² = 4x/5",
+            "x² = 2y/25",
+            "2x² = 25y"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "x² = 4ay with 25 = 8a gives 4a = 25/2, so x² = 25y/2."
         },
         {
-          "question": "d/dx[x/(x+1)] equals:",
+          "question": "What is the vertex of every standard parabola y² = 4ax?",
           "options": [
-            "1",
-            "1/(x+1)",
-            "-1/(x+1)²",
-            "1/(x+1)²"
+            "(0, 0)",
+            "(a, 0)",
+            "(0, a)",
+            "(−a, 0)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The vertex lies midway between the focus (a, 0) and the directrix x = −a."
         },
         {
-          "question": "d/dx[tan(2x)] equals:",
+          "question": "Find the length of the latus rectum of x² = −9y.",
           "options": [
-            "sec²(2x)",
-            "2sec²(2x)",
-            "tan(2x)",
-            "2tan(2x)"
+            "9/4",
+            "18",
+            "9",
+            "3"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "4a = 9."
         },
         {
-          "question": "d/dx[(1 + x)^10] equals:",
+          "question": "For y² = 4ax, the endpoints of the latus rectum are",
           "options": [
-            "10(1+x)⁹",
-            "10x⁹",
-            "(1+x)⁹",
-            "1"
+            "(a, a) and (a, −a)",
+            "(2a, a) and (−2a, a)",
+            "(a, 2a) and (a, −2a)",
+            "(0, 2a) and (0, −2a)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Put x = a: y² = 4a², so y = ±2a."
         },
         {
-          "question": "d/dx[x² sin x] at x = 0 equals:",
+          "question": "A point on y² = 8x has x-coordinate 2. What is its distance from the focus?",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "2√2"
+          ],
+          "answer": "A",
+          "explanation": "a = 2. By the definition, distance to focus = distance to directrix x = −2, which is 2 + 2."
+        },
+        {
+          "question": "Which equation is a parabola with focus (0, 2)?",
+          "options": [
+            "y² = 8x",
+            "x² = 2y",
+            "x² = −8y",
+            "x² = 8y"
+          ],
+          "answer": "D",
+          "explanation": "a = 2 on the positive y-axis: x² = 4ay = 8y."
+        },
+        {
+          "question": "The cable of a bridge hangs as a parabola. If x² = 4ay and the cable passes through (100, 25), what is 4a?",
+          "options": [
+            "100",
+            "400",
+            "4",
+            "2500"
+          ],
+          "answer": "B",
+          "explanation": "10000 = 4a × 25 gives 4a = 400."
+        },
+        {
+          "question": "What is the focus of y² = 10x?",
+          "options": [
+            "(10, 0)",
+            "(5, 0)",
+            "(0, 5/2)",
+            "(5/2, 0)"
+          ],
+          "answer": "D",
+          "explanation": "4a = 10 gives a = 5/2."
+        },
+        {
+          "question": "A parabola with vertex (0, 0) has directrix x = 4. Which way does it open?",
+          "options": [
+            "To the right",
+            "To the left",
+            "Upwards",
+            "Downwards"
+          ],
+          "answer": "B",
+          "explanation": "The focus is on the opposite side of the vertex from the directrix: at (−4, 0)."
+        },
+        {
+          "question": "For the parabola x² = 4ay, what is the latus rectum?",
+          "options": [
+            "The focal chord perpendicular to the axis",
+            "The axis of symmetry of the curve",
+            "The directrix of the parabola",
+            "Any chord through the vertex"
+          ],
+          "answer": "A",
+          "explanation": "For x² = 4ay it is the chord through (0, a) parallel to the x-axis, length 4a."
+        },
+        {
+          "question": "A point on the parabola y² = 12x has y-coordinate 6. What is its x-coordinate?",
           "options": [
             "2",
-            "1",
-            "0",
-            "-1"
+            "6",
+            "3",
+            "12"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "36 = 12x gives x = 3."
         },
         {
-          "question": "The derivative of a product is: d/dx[u·v] = u'v + uv' is the:",
+          "question": "How many standard forms of the parabola with vertex at the origin are there?",
           "options": [
-            "Quotient Rule",
-            "Product Rule",
-            "Chain Rule",
-            "Power Rule"
+            "Four",
+            "Two",
+            "One",
+            "Eight"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "d/dx[e^(-x)] equals:",
-          "options": [
-            "e^(-x)",
-            "1/e^x",
-            "e^x",
-            "-e^(-x)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "d/dx[log|x|] equals:",
-          "options": [
-            "1/x",
-            "1/|x|",
-            "x",
-            "|x|"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "d/dx[x·log x] equals:",
-          "options": [
-            "log x",
-            "1 + log x",
-            "1",
-            "x log x"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "d/dx[sin³x] equals:",
-          "options": [
-            "3sin²x",
-            "3cos x",
-            "cos³x",
-            "3sin²x cos x"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "d/dx[√(x² + 4x)] equals:",
-          "options": [
-            "(2x+4)/√(x²+4x)",
-            "1/(2√(x²+4x))",
-            "(x+2)/√(x²+4x)",
-            "x/(x²+4x)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "d/dx[cos(x²)] equals:",
-          "options": [
-            "-2x sin(x²)",
-            "-sin(x²)",
-            "sin(x²)",
-            "2x cos(x²)"
-          ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "y² = 4ax, y² = −4ax, x² = 4ay and x² = −4ay."
         }
       ]
     },
     {
       "week": 35,
-      "topic": "Statistics – Measures of Dispersion (Range, Mean Deviation)",
+      "topic": "Conic Sections - The Ellipse",
       "questions": [
         {
-          "question": "The range of a dataset is defined as:",
+          "question": "An ellipse is the set of points whose distances from two fixed points have a constant",
           "options": [
-            "Mean value",
-            "Average of all values",
-            "Largest value - Smallest value",
-            "Standard deviation"
+            "sum",
+            "difference",
+            "product",
+            "ratio of 1"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The sum of the distances to the two foci equals the length of the major axis, 2a."
         },
         {
-          "question": "For the dataset 2, 5, 8, 10, 15, the range is:",
+          "question": "For x²/25 + y²/9 = 1, what are the foci?",
           "options": [
-            "5",
-            "8",
-            "13",
-            "10"
+            "(±5, 0)",
+            "(±4, 0)",
+            "(0, ±4)",
+            "(±3, 0)"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "a = 5, b = 3, so c = √(25 − 9) = 4."
         },
         {
-          "question": "Mean deviation about the mean for a set of values is:",
+          "question": "For x²/25 + y²/9 = 1, what is the eccentricity?",
           "options": [
-            "Sum of deviations from mean",
-            "Average of absolute deviations from mean",
-            "Variance",
-            "Standard deviation"
+            "3/5",
+            "5/4",
+            "9/25",
+            "4/5"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "e = c/a = 4/5."
         },
         {
-          "question": "The formula for mean deviation about mean is:",
+          "question": "For x²/25 + y²/9 = 1, what is the length of the major axis?",
           "options": [
-            "Σ|xᵢ - x̄|/n",
-            "√(Σ(xᵢ - x̄)²/n)",
-            "Σ(xᵢ - x̄)/n",
-            "Max - Min"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For dataset 3, 5, 7, 9, 11, the mean is:",
-          "options": [
-            "9",
             "6",
-            "8",
+            "5",
+            "10",
+            "8"
+          ],
+          "answer": "C",
+          "explanation": "2a = 10."
+        },
+        {
+          "question": "For x²/25 + y²/9 = 1, what is the length of the latus rectum?",
+          "options": [
+            "18/5",
+            "9/5",
+            "10/3",
+            "50/9"
+          ],
+          "answer": "A",
+          "explanation": "2b²/a = 2 × 9/5."
+        },
+        {
+          "question": "For x²/16 + y²/36 = 1, along which axis is the major axis?",
+          "options": [
+            "The x-axis",
+            "The y-axis",
+            "The line y = x",
+            "It has no major axis"
+          ],
+          "answer": "B",
+          "explanation": "The larger denominator 36 is under y²."
+        },
+        {
+          "question": "For x²/16 + y²/36 = 1, what are the foci?",
+          "options": [
+            "(±2√5, 0)",
+            "(0, ±6)",
+            "(0, ±√52)",
+            "(0, ±2√5)"
+          ],
+          "answer": "D",
+          "explanation": "a = 6, b = 4, c = √(36 − 16) = √20 = 2√5, on the y-axis."
+        },
+        {
+          "question": "For x²/16 + y²/36 = 1, what are the vertices?",
+          "options": [
+            "(0, ±6)",
+            "(±4, 0)",
+            "(0, ±4)",
+            "(±6, 0)"
+          ],
+          "answer": "A",
+          "explanation": "The vertices lie on the major axis at distance a = 6."
+        },
+        {
+          "question": "What is the relation between a, b and c for an ellipse?",
+          "options": [
+            "c² = a² + b²",
+            "c = a + b",
+            "c² = a² − b²",
+            "a² = b² − c²"
+          ],
+          "answer": "C",
+          "explanation": "Take a point at the end of the minor axis: its distance to each focus is a."
+        },
+        {
+          "question": "What range of values can the eccentricity of an ellipse take?",
+          "options": [
+            "e = 1",
+            "e > 1",
+            "0 < e < 1",
+            "e < 0"
+          ],
+          "answer": "C",
+          "explanation": "e = c/a with 0 < c < a. (e = 0 would be a circle.)"
+        },
+        {
+          "question": "Find the equation of the ellipse with vertices (±5, 0) and foci (±4, 0).",
+          "options": [
+            "x²/25 + y²/9 = 1",
+            "x²/25 + y²/16 = 1",
+            "x²/9 + y²/25 = 1",
+            "x²/16 + y²/9 = 1"
+          ],
+          "answer": "A",
+          "explanation": "a = 5, c = 4, b² = 25 − 16 = 9."
+        },
+        {
+          "question": "Find the equation of the ellipse with vertices (0, ±13) and foci (0, ±5).",
+          "options": [
+            "x²/169 + y²/144 = 1",
+            "x²/25 + y²/169 = 1",
+            "x²/144 + y²/25 = 1",
+            "x²/144 + y²/169 = 1"
+          ],
+          "answer": "D",
+          "explanation": "a = 13, c = 5, b² = 169 − 25 = 144, with the major axis on the y-axis."
+        },
+        {
+          "question": "Find the equation of the ellipse with major axis on the x-axis, length of major axis 26 and foci (±5, 0).",
+          "options": [
+            "x²/144 + y²/169 = 1",
+            "x²/169 + y²/144 = 1",
+            "x²/169 + y²/25 = 1",
+            "x²/26 + y²/5 = 1"
+          ],
+          "answer": "B",
+          "explanation": "a = 13, c = 5, b² = 144."
+        },
+        {
+          "question": "For 4x² + 9y² = 36, what is the length of the minor axis?",
+          "options": [
+            "6",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "Divide by 36: x²/9 + y²/4 = 1, so b = 2 and the minor axis is 2b = 4."
+        },
+        {
+          "question": "For 4x² + 9y² = 36, what are the foci?",
+          "options": [
+            "(±√13, 0)",
+            "(±√5, 0)",
+            "(0, ±√5)",
+            "(±5, 0)"
+          ],
+          "answer": "B",
+          "explanation": "a² = 9, b² = 4, c² = 5."
+        },
+        {
+          "question": "For 36x² + 4y² = 144, what is the eccentricity?",
+          "options": [
+            "2√2/3",
+            "1/3",
+            "√2/3",
+            "2/3"
+          ],
+          "answer": "A",
+          "explanation": "x²/4 + y²/36 = 1: a = 6, b = 2, c = √32 = 4√2, e = 4√2/6."
+        },
+        {
+          "question": "An ellipse has centre (0, 0), major axis on the y-axis and passes through (3, 2) and (1, 6). What is its equation?",
+          "options": [
+            "x²/40 + y²/10 = 1",
+            "x²/9 + y²/36 = 1",
+            "x²/10 + y²/40 = 1",
+            "x²/10 + y²/36 = 1"
+          ],
+          "answer": "C",
+          "explanation": "With x²/b² + y²/a² = 1: 9/b² + 4/a² = 1 and 1/b² + 36/a² = 1. Solving gives b² = 10 and a² = 40."
+        },
+        {
+          "question": "For an ellipse, if b = a, what does it become?",
+          "options": [
+            "A circle",
+            "A parabola",
+            "A hyperbola",
+            "A straight line"
+          ],
+          "answer": "A",
+          "explanation": "Then c = 0, both foci coincide with the centre, and x² + y² = a²."
+        },
+        {
+          "question": "A point P on the ellipse x²/25 + y²/9 = 1 is at distance 3 from one focus. What is its distance from the other focus?",
+          "options": [
+            "10",
+            "2",
+            "5",
             "7"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "PF₁ + PF₂ = 2a = 10."
         },
         {
-          "question": "Mean deviation about median is given by:",
+          "question": "A rod of length 12 cm moves with its ends always on the x- and y-axes. The point P on the rod 3 cm from the end on the x-axis traces which ellipse?",
           "options": [
-            "M - m",
-            "Σ(xᵢ - M)²/n",
-            "√(Σ|xᵢ - M|/n)",
-            "Σ|xᵢ - M|/n"
+            "x²/9 + y²/81 = 1",
+            "x²/81 + y²/9 = 1",
+            "x²/144 + y²/9 = 1",
+            "x²/36 + y²/9 = 1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "If the rod makes angle θ with the x-axis, P = (9 cos θ, 3 sin θ), so x²/81 + y²/9 = 1."
         },
         {
-          "question": "For the data 1, 2, 3, 4, 5, the mean deviation about mean is:",
+          "question": "What is the length of the latus rectum of x²/100 + y²/400 = 1?",
           "options": [
-            "1.2",
-            "1",
-            "2",
-            "0"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Which measure is most easily affected by extreme values?",
-          "options": [
-            "Mode",
-            "Median",
-            "Range",
-            "Variance"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The range has a limitation that it:",
-          "options": [
-            "Always equals mean",
-            "Doesn't consider all data values",
-            "Depends on frequency",
-            "Is always zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Mean deviation is always:",
-          "options": [
-            "Negative",
-            "Positive or zero",
-            "Greater than range",
-            "Less than 1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For dataset 10, 20, 30, 40, 50, the range is:",
-          "options": [
+            "20",
             "40",
-            "30",
             "10",
-            "50"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The mean of 4, 8, 12, 16, 20 is:",
-          "options": [
-            "8",
-            "10",
-            "12",
-            "15"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Mean deviation from mean for 2, 4, 6, 8, 10 is:",
-          "options": [
-            "2",
-            "1.5",
-            "3",
-            "2.4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In a distribution, if range increases:",
-          "options": [
-            "Mean deviation decreases",
-            "Mean deviation stays same",
-            "Variance decreases",
-            "Mean deviation may increase"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The coefficient of mean deviation is:",
-          "options": [
-            "MD × Mean",
-            "Mean/MD",
-            "MD/Mean",
-            "√MD"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For grouped data, class width is calculated as:",
-          "options": [
-            "Upper limit - Lower limit",
-            "Lower limit - Upper limit",
-            "Sum of limits",
-            "Product of limits"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Mean deviation about mean from data 5, 10, 15 is:",
-          "options": [
-            "5",
-            "10/3",
-            "2.5",
-            "10"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If all values in a dataset are identical, the range is:",
-          "options": [
-            "Zero",
-            "The value itself",
-            "Infinity",
-            "Undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Deviations from mean always sum to:",
-          "options": [
-            "Mean",
-            "n",
-            "1",
-            "0"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Mean deviation of 1, 3, 5, 7, 9 about their mean is:",
-          "options": [
-            "1",
-            "2.4",
-            "3",
-            "2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the dataset with mean 50 and mean deviation 10, coefficient of MD is:",
-          "options": [
-            "2",
-            "0.5",
-            "0.2",
             "5"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "a = 20, b = 10: 2b²/a = 200/20."
         },
         {
-          "question": "Which measure of dispersion depends only on the two extreme values?",
+          "question": "Where are the endpoints of the minor axis of x²/49 + y²/36 = 1?",
           "options": [
-            "Mean deviation",
-            "Variance",
-            "Standard deviation",
-            "Range"
+            "(±7, 0)",
+            "(0, ±6)",
+            "(0, ±7)",
+            "(±6, 0)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The minor axis lies along the y-axis with half-length b = 6."
         },
         {
-          "question": "Mean deviation is useful because it:",
+          "question": "Find the equation of the ellipse with foci (±3, 0) and a = 4.",
           "options": [
-            "Considers absolute differences",
-            "Uses only the two extreme values",
-            "Ignores extreme values",
-            "Is always an integer"
+            "x²/16 + y²/7 = 1",
+            "x²/16 + y²/9 = 1",
+            "x²/7 + y²/16 = 1",
+            "x²/16 + y²/25 = 1"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "b² = a² − c² = 16 − 9 = 7."
         },
         {
-          "question": "For a symmetric distribution about mean:",
+          "question": "Find the equation of the ellipse with b = 3, c = 4, centre at the origin and foci on the x-axis.",
           "options": [
-            "Mean deviation = 0",
-            "Mean = Median",
-            "Mean deviation = Variance",
-            "Mean deviation = Range"
+            "x²/16 + y²/9 = 1",
+            "x²/9 + y²/25 = 1",
+            "x²/7 + y²/9 = 1",
+            "x²/25 + y²/9 = 1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "a² = b² + c² = 25."
         },
         {
-          "question": "Quartile deviation equals:",
+          "question": "An arch is a semi-ellipse 8 m wide and 2 m high at the centre. How high is it 1.5 m from one end?",
           "options": [
-            "Q3 - Q1",
-            "(Q3 + Q1)/2",
-            "(Q3 - Q1)/2",
-            "Q3/Q1"
+            "About 1.25 m",
+            "About 1.75 m",
+            "About 1.56 m",
+            "About 1.9 m"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "x²/16 + y²/4 = 1. At 1.5 m from one end, x = 2.5: y = 2√(1 − 6.25/16) ≈ 1.56 m."
         }
       ]
     },
     {
       "week": 36,
-      "topic": "Statistics – Variance & Standard Deviation",
+      "topic": "Conic Sections - The Hyperbola",
       "questions": [
         {
-          "question": "Variance is defined as:",
+          "question": "A hyperbola is the set of points whose distances from two fixed points have a constant",
           "options": [
-            "Square root of standard deviation",
-            "Average of squared deviations from mean",
-            "Mean of absolute deviations",
-            "Largest value - Smallest value"
+            "difference",
+            "sum",
+            "product",
+            "ratio"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "|PF₁ − PF₂| = 2a for every point P on the hyperbola."
         },
         {
-          "question": "The formula for variance is:",
+          "question": "For x²/9 − y²/16 = 1, what are the foci?",
           "options": [
-            "Σ(xᵢ - x̄)²/n",
-            "√(Σ(xᵢ - x̄)²/n)",
-            "Σ|xᵢ - x̄|/n",
-            "√(Σ(xᵢ - x̄)²)"
+            "(±√7, 0)",
+            "(0, ±5)",
+            "(±5, 0)",
+            "(±4, 0)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "c² = a² + b² = 9 + 16 = 25."
         },
         {
-          "question": "Standard deviation is:",
+          "question": "For x²/9 − y²/16 = 1, what is the eccentricity?",
           "options": [
-            "Variance squared",
-            "Square root of variance",
-            "Mean of data",
-            "Range of data"
+            "3/5",
+            "4/3",
+            "5/3",
+            "5/4"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "e = c/a = 5/3."
         },
         {
-          "question": "The formula for standard deviation is:",
+          "question": "For x²/9 − y²/16 = 1, what are the vertices?",
           "options": [
-            "Σ(xᵢ - x̄)/n",
-            "√(Σ(xᵢ - x̄)²/n)",
-            "Σ(xᵢ - x̄)²/n",
-            "(Σ xᵢ)/n"
+            "(±3, 0)",
+            "(±4, 0)",
+            "(0, ±3)",
+            "(±5, 0)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The vertices are (±a, 0)."
         },
         {
-          "question": "For dataset 1, 2, 3, 4, 5, the variance is:",
+          "question": "For x²/9 − y²/16 = 1, what is the length of the latus rectum?",
           "options": [
+            "16/3",
+            "9/2",
+            "18/4",
+            "32/3"
+          ],
+          "answer": "D",
+          "explanation": "2b²/a = 32/3."
+        },
+        {
+          "question": "For y²/9 − x²/27 = 1, where is the transverse axis?",
+          "options": [
+            "Along the x-axis",
+            "Along the y-axis",
+            "Along y = x",
+            "There is none"
+          ],
+          "answer": "B",
+          "explanation": "The positive term contains y²."
+        },
+        {
+          "question": "For y²/9 − x²/27 = 1, what are the foci?",
+          "options": [
+            "(±6, 0)",
+            "(0, ±3√2)",
+            "(0, ±3)",
+            "(0, ±6)"
+          ],
+          "answer": "D",
+          "explanation": "c² = 9 + 27 = 36, on the y-axis."
+        },
+        {
+          "question": "For y²/9 − x²/27 = 1, what is the eccentricity?",
+          "options": [
+            "1/2",
             "2",
-            "√2",
-            "5",
-            "1"
+            "√3",
+            "3"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "e = 6/3."
         },
         {
-          "question": "For dataset 1, 2, 3, 4, 5, the standard deviation is:",
+          "question": "What is the relation between a, b and c for a hyperbola?",
           "options": [
-            "√2",
-            "2",
-            "1.5",
-            "2.24"
+            "c² = a² + b²",
+            "c² = a² − b²",
+            "c = a − b",
+            "a² = b² + c²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "For a hyperbola the foci lie beyond the vertices, so c > a."
         },
         {
-          "question": "If all observations are identical, the standard deviation is:",
+          "question": "What can be said about the eccentricity of a hyperbola?",
           "options": [
-            "1",
-            "0",
-            "∞",
-            "Undefined"
+            "e < 1",
+            "e = 1",
+            "e > 1",
+            "e = 0"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "e = c/a and c > a."
         },
         {
-          "question": "Variance is always:",
+          "question": "Find the equation of the hyperbola with foci (0, ±3) and vertices (0, ±√11/2).",
           "options": [
-            "Negative",
-            "Positive",
-            "Non-negative",
-            "Less than 1"
+            "y²/(11/4) − x²/(25/4) = 1",
+            "x²/(11/4) − y²/(25/4) = 1",
+            "y²/11 − x²/25 = 1",
+            "y²/(25/4) − x²/(11/4) = 1"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "a² = 11/4 and c² = 9, so b² = 9 − 11/4 = 25/4."
         },
         {
-          "question": "The relationship between variance and standard deviation is:",
+          "question": "Find the equation of the hyperbola with vertices (±2, 0) and foci (±3, 0).",
           "options": [
-            "σ = σ²",
-            "σ² = σ + 1",
-            "σ = √σ²",
-            "σ = σ² - 1"
+            "x²/4 − y²/9 = 1",
+            "x²/9 − y²/4 = 1",
+            "x²/4 + y²/5 = 1",
+            "x²/4 − y²/5 = 1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "a = 2, c = 3, b² = 9 − 4 = 5."
         },
         {
-          "question": "For data with mean 50 and variance 25, standard deviation is:",
+          "question": "Find the equation of the hyperbola with foci (±5, 0) and transverse axis of length 8.",
           "options": [
-            "5",
-            "25",
-            "50",
-            "2.5"
+            "x²/9 − y²/16 = 1",
+            "x²/16 − y²/9 = 1",
+            "x²/16 − y²/25 = 1",
+            "x²/64 − y²/9 = 1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2a = 8 so a = 4, and b² = 25 − 16 = 9."
         },
         {
-          "question": "The coefficient of variation is:",
+          "question": "For 16x² − 9y² = 576, what are the vertices?",
           "options": [
-            "σ/x̄",
-            "x̄/σ",
-            "σ × x̄",
-            "√(σ × x̄)"
+            "(±8, 0)",
+            "(0, ±6)",
+            "(±6, 0)",
+            "(±10, 0)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Divide by 576: x²/36 − y²/64 = 1, so a = 6."
         },
         {
-          "question": "If variance of data is 4, then standard deviation is:",
+          "question": "For 16x² − 9y² = 576, what are the foci?",
           "options": [
-            "2",
+            "(±√28, 0)",
+            "(±10, 0)",
+            "(0, ±10)",
+            "(±8, 0)"
+          ],
+          "answer": "B",
+          "explanation": "c² = 36 + 64 = 100."
+        },
+        {
+          "question": "For 5y² − 9x² = 36, along which axis is the transverse axis?",
+          "options": [
+            "The y-axis",
+            "The x-axis",
+            "The line y = x",
+            "It has none"
+          ],
+          "answer": "A",
+          "explanation": "y²/(36/5) − x²/4 = 1: the positive term contains y²."
+        },
+        {
+          "question": "Find the equation of the hyperbola with foci (0, ±13) and conjugate axis of length 24.",
+          "options": [
+            "x²/25 − y²/144 = 1",
+            "y²/144 − x²/25 = 1",
+            "y²/169 − x²/144 = 1",
+            "y²/25 − x²/144 = 1"
+          ],
+          "answer": "D",
+          "explanation": "b = 12 and c = 13, so a² = 169 − 144 = 25."
+        },
+        {
+          "question": "Find the equation of the hyperbola with foci (±3√5, 0) and latus rectum of length 8.",
+          "options": [
+            "x²/20 − y²/25 = 1",
+            "x²/45 − y²/8 = 1",
+            "x²/25 − y²/20 = 1",
+            "x²/16 − y²/29 = 1"
+          ],
+          "answer": "C",
+          "explanation": "2b²/a = 8 and a² + b² = 45. With b² = 4a: a² + 4a − 45 = 0, so a = 5 and b² = 20."
+        },
+        {
+          "question": "A point P on x²/9 − y²/16 = 1 is 13 units from one focus. How far could it be from the other?",
+          "options": [
+            "7 or 19",
+            "13 only",
+            "10",
+            "16 or 10"
+          ],
+          "answer": "A",
+          "explanation": "|PF₁ − PF₂| = 2a = 6."
+        },
+        {
+          "question": "Which equation is a hyperbola?",
+          "options": [
+            "x²/4 + y²/9 = 1",
+            "x²/4 − y²/9 = 1",
+            "y² = 4x",
+            "x² + y² = 4"
+          ],
+          "answer": "B",
+          "explanation": "The minus sign between the squared terms marks a hyperbola."
+        },
+        {
+          "question": "What is the length of the transverse axis of y²/16 − x²/9 = 1?",
+          "options": [
+            "6",
+            "10",
             "4",
-            "16",
             "8"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "2a = 8."
         },
         {
-          "question": "An alternative formula for variance is:",
+          "question": "A hyperbola has eccentricity 2 and a = 3 with foci on the x-axis. What is b²?",
           "options": [
-            "Σ xᵢ²/n - x̄²",
-            "Σ xᵢ²/n + x̄²",
-            "Σ(xᵢ - x̄)²",
-            "√(Σ(xᵢ - x̄)²/n)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For the dataset 3, 6, 9, 12, 15, the mean is:",
-          "options": [
-            "8",
             "9",
-            "10",
-            "12"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Variance of 3, 6, 9, 12, 15 is:",
-          "options": [
-            "30",
-            "20",
-            "18",
+            "3",
+            "27",
             "36"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "c = ae = 6, so b² = 36 − 9 = 27."
         },
         {
-          "question": "Standard deviation of 3, 6, 9, 12, 15 is:",
+          "question": "Which conic has eccentricity e = 1?",
           "options": [
-            "3√2",
-            "√30",
-            "6",
-            "√20"
+            "The parabola",
+            "The ellipse",
+            "The hyperbola",
+            "The circle"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Ellipses have e < 1 (circle e = 0) and hyperbolas e > 1."
         },
         {
-          "question": "If each observation is increased by constant c, the variance:",
+          "question": "The hyperbola in which a = b is called",
           "options": [
-            "Increases by c",
-            "Decreases by c",
-            "Remains unchanged",
-            "Becomes c times"
+            "a circle of radius a",
+            "equilateral (rectangular)",
+            "a degenerate conic",
+            "a parabola"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Then x² − y² = a² and e = √2."
         },
         {
-          "question": "If each observation is multiplied by constant k, the variance becomes:",
+          "question": "What is the eccentricity of x² − y² = 16?",
           "options": [
-            "σ² × k",
-            "σ² × k²",
-            "σ² + k²",
-            "σ² / k²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The standard deviation of 2, 4, 6, 8, 10 is:",
-          "options": [
+            "2",
+            "1",
             "4",
-            "√8",
-            "√6",
-            "2"
+            "√2"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Variance can never be:",
-          "options": [
-            "Zero",
-            "Positive",
-            "Negative",
-            "Non-negative"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For a dataset, if mean = 20 and SD = 4, CV is:",
-          "options": [
-            "0.2",
-            "0.02",
-            "5",
-            "20"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Sample variance uses denominator:",
-          "options": [
-            "n",
-            "n-1",
-            "n+1",
-            "n/2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Variance is expressed in units of:",
-          "options": [
-            "Original units",
-            "Square of original units",
-            "Square root of original units",
-            "Dimensionless"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Standard deviation is expressed in units of:",
-          "options": [
-            "Square of original units",
-            "Original units",
-            "√(original units)",
-            "Dimensionless"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For data 5, 10, 15, variance is:",
-          "options": [
-            "33.33",
-            "10",
-            "16.67",
-            "50"
-          ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "a² = b² = 16, so c² = 32 and e = √32/4 = √2."
         }
       ]
     },

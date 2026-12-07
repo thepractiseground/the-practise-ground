@@ -6727,35 +6727,39 @@
         ]
       },
       "33": {
-        "introduction": "Derivatives is a core topic in Grade 11 mathematics covering First Principles, Basic Differentiation. A strong foundation in derivatives is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Cutting a double cone with a plane gives circles, ellipses, parabolas and hyperbolas, and in special cases a point, a straight line or a pair of intersecting lines (degenerate conics). The circle is the set of points at a fixed distance r from a fixed centre (h, k), with standard equation (x − h)² + (y − k)² = r².",
         "learningObjectives": [
-          "Get to grips with the key parts of Derivatives: First Principles and Basic Differentiation",
-          "Work through exam-style MCQs on Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Describe how each conic arises from a plane cutting a double cone",
+          "Recognise the degenerate cases: a point, a line, a pair of lines",
+          "Write the equation of a circle from its centre and radius",
+          "Find the centre and radius from the equation of a circle"
         ]
       },
       "34": {
-        "introduction": "Derivatives is a core topic in Grade 11 mathematics covering Rules (Product, Quotient, Chain, Standard Functions. A strong foundation in derivatives is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A parabola is the set of points equidistant from a fixed point (the focus) and a fixed line (the directrix). Its four standard forms are y² = 4ax, y² = −4ax, x² = 4ay and x² = −4ay with a > 0. For y² = 4ax the focus is (a, 0), the directrix is x = −a, the axis is the x-axis, and the latus rectum has length 4a.",
         "learningObjectives": [
-          "Review the essentials of Derivatives: Rules (Product, Quotient, Chain) and Standard Functions",
-          "Practise exam-style questions on Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the focus-directrix definition of a parabola",
+          "Find the focus, axis, directrix and latus rectum from a standard equation",
+          "Find the equation of a parabola from its focus and directrix or vertex",
+          "Identify which way a parabola opens from its equation"
         ]
       },
       "35": {
-        "introduction": "Statistics is a core topic in Grade 11 mathematics covering Measures of Dispersion (Range, Mean Deviation, Range. A strong foundation in statistics is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "An ellipse is the set of points whose distances from two fixed points (the foci) add up to a constant. Its standard equation is x²/a² + y²/b² = 1 with a > b > 0 (major axis along the x-axis) or x²/b² + y²/a² = 1 (major axis along the y-axis). With c² = a² − b², the foci are at distance c from the centre, the eccentricity is e = c/a < 1, and the latus rectum has length 2b²/a.",
         "learningObjectives": [
-          "Explore the main topics in Statistics: Measures of Dispersion (Range, Mean Deviation)",
-          "Tackle multiple-choice questions on Statistics",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the definition of an ellipse using its foci",
+          "Find the foci, vertices, axes and eccentricity from a standard equation",
+          "Use c² = a² − b² and e = c/a",
+          "Find the equation of an ellipse from given data"
         ]
       },
       "36": {
-        "introduction": "Statistics is a core topic in Grade 11 mathematics covering Variance, Standard Deviation. A strong foundation in statistics is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A hyperbola is the set of points whose distances from two fixed points (the foci) have a constant difference. Its standard equations are x²/a² − y²/b² = 1 (transverse axis on the x-axis) and y²/a² − x²/b² = 1 (transverse axis on the y-axis). Here c² = a² + b², the foci are (±c, 0) or (0, ±c), the eccentricity is e = c/a > 1, and the latus rectum has length 2b²/a.",
         "learningObjectives": [
-          "Understand the core ideas of Statistics: Variance and Standard Deviation",
-          "Work through exam-style MCQs on Statistics",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the definition of a hyperbola using its foci",
+          "Find the foci, vertices, transverse axis and eccentricity",
+          "Use c² = a² + b² and e = c/a > 1",
+          "Find the equation of a hyperbola from given data"
         ]
       },
       "37": {
