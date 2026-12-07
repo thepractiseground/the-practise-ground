@@ -80060,609 +80060,646 @@
     },
     {
       "week": 49,
-      "topic": "Probability - Classical Probability",
+      "topic": "Probability - Theoretical Probability",
       "questions": [
         {
-          "question": "A fair die is thrown once. P(getting a 4) = ?",
+          "question": "For equally likely outcomes, what is P(E)?",
           "options": [
-            "1/6",
-            "1/4",
-            "1/3",
-            "2/3"
+            "Total outcomes ÷ favourable outcomes",
+            "Favourable outcomes − unfavourable outcomes",
+            "Favourable outcomes × total outcomes",
+            "Favourable outcomes ÷ total outcomes"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is the classical (theoretical) definition of probability."
         },
         {
-          "question": "A fair die is thrown once. P(getting an odd number) = ?",
-          "options": [
-            "1/2",
-            "1/3",
-            "1/6",
-            "2/3"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A fair die is thrown once. P(getting a number greater than 4) = ?",
-          "options": [
-            "1/2",
-            "2/3",
-            "1/3",
-            "1/6"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A fair die is thrown once. P(getting a prime number) = ?",
-          "options": [
-            "1/2",
-            "1/3",
-            "2/3",
-            "1/6"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A fair die is thrown once. P(getting a number less than 7) = ?",
+          "question": "What is P(E) + P(not E)?",
           "options": [
             "0",
-            "5/6",
-            "1/6",
-            "1"
+            "2",
+            "1",
+            "P(E)²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "E and 'not E' are complementary: together they cover every outcome."
         },
         {
-          "question": "A fair die is thrown once. P(getting 8) = ?",
+          "question": "Which range of values can a probability take?",
           "options": [
-            "1/6",
-            "0",
-            "1/8",
-            "1"
+            "0 ≤ P(E) ≤ 1",
+            "−1 ≤ P(E) ≤ 1",
+            "0 < P(E) < 1",
+            "0 ≤ P(E) ≤ 100"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A probability can be 0 (impossible) or 1 (sure), but nothing outside that range."
         },
         {
-          "question": "A fair coin is tossed once. P(head) = ?",
+          "question": "What is the probability of an impossible event?",
           "options": [
             "1",
-            "1/4",
+            "0",
+            "−1",
+            "1/2"
+          ],
+          "answer": "B",
+          "explanation": "No outcome is favourable."
+        },
+        {
+          "question": "What is the probability of a sure (certain) event?",
+          "options": [
+            "0",
+            "100",
             "1/2",
+            "1"
+          ],
+          "answer": "D",
+          "explanation": "Every outcome is favourable."
+        },
+        {
+          "question": "Which of these cannot be the probability of an event?",
+          "options": [
+            "0.7",
+            "2/3",
+            "1.5",
             "0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A probability can never be greater than 1."
         },
         {
-          "question": "Two fair coins are tossed. P(two heads) = ?",
+          "question": "P(E) = 0.05. What is P(not E)?",
+          "options": [
+            "0.95",
+            "0.05",
+            "1.05",
+            "0.5"
+          ],
+          "answer": "A",
+          "explanation": "1 − 0.05."
+        },
+        {
+          "question": "A bag has 3 red and 5 black balls. One ball is drawn at random. What is P(red)?",
+          "options": [
+            "3/5",
+            "3/8",
+            "5/8",
+            "1/3"
+          ],
+          "answer": "B",
+          "explanation": "3 favourable out of 8."
+        },
+        {
+          "question": "A bag has 3 red and 5 black balls. What is the probability that a ball drawn at random is not red?",
+          "options": [
+            "3/8",
+            "5/3",
+            "1/8",
+            "5/8"
+          ],
+          "answer": "D",
+          "explanation": "1 − 3/8."
+        },
+        {
+          "question": "A box has 5 red, 8 white and 4 green marbles. One is drawn at random. What is P(white)?",
+          "options": [
+            "8/17",
+            "8/9",
+            "1/2",
+            "4/17"
+          ],
+          "answer": "A",
+          "explanation": "8 out of 17."
+        },
+        {
+          "question": "A box has 5 red, 8 white and 4 green marbles. What is the probability that a marble drawn at random is not green?",
+          "options": [
+            "4/17",
+            "9/17",
+            "13/17",
+            "12/17"
+          ],
+          "answer": "C",
+          "explanation": "13 marbles are not green."
+        },
+        {
+          "question": "What is the sum of the probabilities of all the elementary events of an experiment?",
+          "options": [
+            "0",
+            "The number of outcomes",
+            "1",
+            "It depends on the experiment"
+          ],
+          "answer": "C",
+          "explanation": "The elementary events cover every outcome exactly once."
+        },
+        {
+          "question": "Of 12 pens, 3 are defective. One pen is chosen at random. What is the probability it is good?",
+          "options": [
+            "3/4",
+            "1/4",
+            "1/3",
+            "9/4"
+          ],
+          "answer": "A",
+          "explanation": "9 good pens out of 12."
+        },
+        {
+          "question": "Discs numbered 1 to 90 are in a box. One is drawn at random. What is P(two-digit number)?",
+          "options": [
+            "1/10",
+            "81/100",
+            "8/9",
+            "9/10"
+          ],
+          "answer": "D",
+          "explanation": "Numbers 10 to 90: 81 discs. 81/90 = 9/10."
+        },
+        {
+          "question": "Discs numbered 1 to 90 are in a box. What is the probability that the number drawn is a perfect square?",
+          "options": [
+            "1/9",
+            "1/10",
+            "9/100",
+            "1/15"
+          ],
+          "answer": "B",
+          "explanation": "1, 4, 9, …, 81: nine squares. 9/90 = 1/10."
+        },
+        {
+          "question": "Discs numbered 1 to 90 are in a box. What is the probability that the number drawn is divisible by 5?",
+          "options": [
+            "1/18",
+            "1/6",
+            "1/90",
+            "1/5"
+          ],
+          "answer": "D",
+          "explanation": "18 multiples of 5. 18/90 = 1/5."
+        },
+        {
+          "question": "A letter is chosen at random from the word ASSASSINATION. What is P(vowel)?",
+          "options": [
+            "7/13",
+            "6/13",
+            "5/13",
+            "4/13"
+          ],
+          "answer": "B",
+          "explanation": "13 letters; vowels A, A, I, A, I, O: 6."
+        },
+        {
+          "question": "A spinner has 8 equal sectors numbered 1 to 8. What is the probability it stops on a prime?",
           "options": [
             "1/2",
-            "3/4",
-            "1/3",
+            "3/8",
+            "5/8",
             "1/4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Primes 2, 3, 5, 7: four out of eight."
         },
         {
-          "question": "Two fair coins are tossed. P(at least one head) = ?",
+          "question": "A spinner has 8 equal sectors numbered 1 to 8. What is the probability it stops on a number greater than 8?",
+          "options": [
+            "1/8",
+            "1",
+            "0",
+            "8/9"
+          ],
+          "answer": "C",
+          "explanation": "It is impossible."
+        },
+        {
+          "question": "A spinner has 8 equal sectors numbered 1 to 8. What is the probability it stops on a number less than 9?",
+          "options": [
+            "1",
+            "8/9",
+            "0",
+            "7/8"
+          ],
+          "answer": "A",
+          "explanation": "Every outcome is less than 9: a sure event."
+        },
+        {
+          "question": "When are outcomes called equally likely?",
+          "options": [
+            "When they all occur at the same time in one trial",
+            "When the experiment has exactly two outcomes",
+            "When each outcome has probability equal to 1",
+            "When no outcome is favoured over another"
+          ],
+          "answer": "D",
+          "explanation": "For example, a fair die has six equally likely outcomes."
+        },
+        {
+          "question": "The probability of rain tomorrow is 0.35. What is the probability of no rain?",
+          "options": [
+            "0.35",
+            "0.65",
+            "0.75",
+            "1.35"
+          ],
+          "answer": "B",
+          "explanation": "1 − 0.35."
+        },
+        {
+          "question": "Two friends were born in the same non-leap year. What is the probability that they have different birthdays?",
+          "options": [
+            "1/365",
+            "1/2",
+            "364/365",
+            "363/365"
+          ],
+          "answer": "C",
+          "explanation": "Whatever the first birthday, 364 of the 365 days are different."
+        },
+        {
+          "question": "A piggy bank has 100 coins of 50p, 50 of ₹1, 20 of ₹2 and 10 of ₹5. One coin falls out at random. What is P(₹5 coin)?",
+          "options": [
+            "1/10",
+            "1/18",
+            "1/4",
+            "17/18"
+          ],
+          "answer": "B",
+          "explanation": "10 out of 180 coins."
+        },
+        {
+          "question": "Which statement about probability is false?",
+          "options": [
+            "A probability can be negative",
+            "A probability can be exactly 0",
+            "A probability can be exactly 1",
+            "P(E) + P(not E) always equals 1"
+          ],
+          "answer": "A",
+          "explanation": "Probabilities are never negative."
+        }
+      ]
+    },
+    {
+      "week": 50,
+      "topic": "Probability - Coins, Dice and Cards",
+      "questions": [
+        {
+          "question": "A fair coin is tossed once. What is P(head)?",
+          "options": [
+            "1",
+            "1/2",
+            "1/4",
+            "0"
+          ],
+          "answer": "B",
+          "explanation": "Two equally likely outcomes, one favourable."
+        },
+        {
+          "question": "Two coins are tossed together. What is the probability of at most one head?",
+          "options": [
+            "1/4",
+            "1/2",
+            "1",
+            "3/4"
+          ],
+          "answer": "D",
+          "explanation": "HT, TH, TT: 3 of the 4 outcomes."
+        },
+        {
+          "question": "Two coins are tossed together. What is the probability of exactly one head?",
+          "options": [
+            "1/2",
+            "1/4",
+            "3/4",
+            "1/3"
+          ],
+          "answer": "A",
+          "explanation": "HT and TH: 2 of 4."
+        },
+        {
+          "question": "Two coins are tossed together. What is the probability of at least one head?",
           "options": [
             "1/2",
             "1/4",
             "3/4",
             "2/3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "HH, HT, TH: 3 of 4. Equivalently 1 − P(TT)."
         },
         {
-          "question": "A card is drawn from a well-shuffled deck of 52 cards. P(an ace) = ?",
+          "question": "Three coins are tossed together. What is the probability of three heads?",
           "options": [
+            "1/3",
+            "1/6",
+            "1/8",
+            "3/8"
+          ],
+          "answer": "C",
+          "explanation": "1 of the 8 outcomes."
+        },
+        {
+          "question": "Three coins are tossed together. What is the probability of exactly two heads?",
+          "options": [
+            "3/8",
+            "1/4",
+            "1/2",
+            "2/3"
+          ],
+          "answer": "A",
+          "explanation": "HHT, HTH, THH: 3 of 8."
+        },
+        {
+          "question": "A die is thrown once. What is the probability of a prime number?",
+          "options": [
+            "1/3",
+            "2/3",
+            "1/6",
+            "1/2"
+          ],
+          "answer": "D",
+          "explanation": "2, 3, 5: three of six."
+        },
+        {
+          "question": "A die is thrown once. What is the probability of a number lying between 2 and 6?",
+          "options": [
+            "2/3",
+            "1/2",
+            "1/3",
+            "5/6"
+          ],
+          "answer": "B",
+          "explanation": "3, 4, 5: three of six. (2 and 6 are not between.)"
+        },
+        {
+          "question": "A die is thrown once. What is the probability of a number greater than or equal to 5?",
+          "options": [
+            "1/6",
+            "1/2",
+            "2/3",
+            "1/3"
+          ],
+          "answer": "D",
+          "explanation": "5 and 6: two of six."
+        },
+        {
+          "question": "A die is thrown once. What is the probability of not getting a 4?",
+          "options": [
+            "1/6",
+            "5/6",
+            "4/6",
+            "1/2"
+          ],
+          "answer": "B",
+          "explanation": "1 − 1/6."
+        },
+        {
+          "question": "Two dice are thrown together. How many outcomes are possible?",
+          "options": [
+            "36",
+            "12",
+            "6",
+            "18"
+          ],
+          "answer": "A",
+          "explanation": "6 × 6."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability that the sum is 8?",
+          "options": [
+            "1/6",
+            "1/9",
+            "5/36",
+            "7/36"
+          ],
+          "answer": "C",
+          "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2)."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability that the sum is 13?",
+          "options": [
+            "0",
+            "1/36",
             "1/13",
+            "13/36"
+          ],
+          "answer": "A",
+          "explanation": "The largest possible sum is 12."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability of a doublet (both numbers the same)?",
+          "options": [
+            "1/36",
+            "1/12",
+            "1/3",
+            "1/6"
+          ],
+          "answer": "D",
+          "explanation": "6 doublets out of 36."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability that the sum is at most 12?",
+          "options": [
+            "11/12",
+            "1",
+            "35/36",
+            "1/2"
+          ],
+          "answer": "B",
+          "explanation": "Every sum is at most 12: a sure event."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability that the sum is 7?",
+          "options": [
+            "7/36",
+            "5/36",
+            "1/6",
+            "1/7"
+          ],
+          "answer": "C",
+          "explanation": "(1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 of 36."
+        },
+        {
+          "question": "A card is drawn from a well-shuffled pack of 52. What is P(king)?",
+          "options": [
             "1/52",
+            "1/13",
             "1/4",
             "4/13"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "4 kings out of 52."
         },
         {
-          "question": "A card is drawn from a well-shuffled deck of 52 cards. P(a red card) = ?",
+          "question": "A card is drawn from a pack of 52. What is the probability of a red face card?",
           "options": [
-            "1/4",
-            "1/13",
-            "1/26",
-            "1/2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A card is drawn from a well-shuffled deck of 52 cards. P(a heart) = ?",
-          "options": [
-            "1/2",
-            "1/13",
-            "1/4",
-            "3/4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A card is drawn from a well-shuffled deck of 52 cards. P(a face card: J, Q or K) = ?",
-          "options": [
-            "1/13",
+            "3/26",
             "3/13",
-            "4/13",
-            "3/52"
+            "6/13",
+            "1/26"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Jack, queen, king of hearts and diamonds: 6 of 52."
         },
         {
-          "question": "A card is drawn from a well-shuffled deck of 52 cards. P(the queen of spades) = ?",
+          "question": "A card is drawn from a pack of 52. What is the probability of the queen of diamonds?",
           "options": [
             "1/13",
             "1/4",
             "1/26",
             "1/52"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Only one such card."
         },
         {
-          "question": "A bag has 5 red and 3 blue balls. One ball is drawn at random. P(red) = ?",
+          "question": "A card is drawn from a pack of 52. What is the probability of a spade?",
           "options": [
-            "3/8",
-            "5/3",
-            "1/2",
-            "5/8"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A bag has 4 white and 6 black balls. One ball is drawn at random. P(white) = ?",
-          "options": [
-            "3/5",
-            "2/5",
-            "2/3",
-            "1/4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A box has 3 green, 2 yellow and 5 red marbles. One is drawn at random. P(not red) = ?",
-          "options": [
-            "1/2",
-            "3/10",
-            "1/5",
-            "7/10"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A number is chosen at random from 1 to 20. P(it is a multiple of 5) = ?",
-          "options": [
-            "1/4",
-            "1/10",
-            "1/20",
-            "1/5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A number is chosen at random from 1 to 10. P(it is prime) = ?",
-          "options": [
-            "1/2",
-            "2/5",
-            "3/10",
-            "1/5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If P(E) = 0.3, then P(not E) = ?",
-          "options": [
-            "3/10",
-            "13/10",
-            "7/10",
-            "1/2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If P(E) = 2/7, then P(not E) = ?",
-          "options": [
-            "2/7",
-            "5/7",
-            "7/2",
-            "9/7"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The probability of an impossible event is:",
-          "options": [
-            "0",
-            "1",
-            "1/2",
-            "−1"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The probability of a sure (certain) event is:",
-          "options": [
-            "0",
-            "1",
-            "1/2",
-            "100"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which of these cannot be the probability of an event?",
-          "options": [
-            "0",
-            "0.7",
-            "1.5",
-            "2/3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A letter is chosen at random from the word MATHS. P(it is a vowel) = ?",
-          "options": [
-            "1/5",
-            "2/5",
-            "1/4",
-            "4/5"
-          ],
-          "answer": "A"
-        }
-      ]
-    },
-    {
-      "week": 50,
-      "topic": "Probability - Events",
-      "questions": [
-        {
-          "question": "Two coins are tossed simultaneously. What is the probability of getting exactly one head?",
-          "options": [
-            "3/4",
-            "1/3",
-            "1/4",
-            "1/2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Two coins are tossed. What is the probability of getting at least one tail?",
-          "options": [
-            "1/2",
-            "3/4",
-            "1/3",
-            "1/4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Two coins are tossed. What is the probability of getting no heads?",
-          "options": [
-            "1/2",
-            "3/4",
-            "1/3",
-            "1/4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Three coins are tossed. What is the probability of getting all heads?",
-          "options": [
-            "1/4",
-            "1/8",
-            "1/2",
-            "3/8"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Three coins are tossed. What is the probability of getting exactly two tails?",
-          "options": [
-            "1/2",
-            "1/4",
-            "1/8",
-            "3/8"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A coin is tossed 3 times. What is the probability of getting at least one head?",
-          "options": [
-            "7/8",
-            "1/2",
-            "5/8",
-            "3/8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "When a fair die is rolled, what is the probability of getting the number 1?",
-          "options": [
-            "1/3",
-            "1/2",
-            "1/6",
-            "2/3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "When a fair die is rolled, what is the probability of getting the number 2?",
-          "options": [
-            "1/3",
-            "1/6",
-            "2/3",
-            "1/2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "When a fair die is rolled, what is the probability of getting the number 3?",
-          "options": [
-            "1/3",
-            "2/3",
-            "1/2",
-            "1/6"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "When a fair die is rolled, what is the probability of getting the number 4?",
-          "options": [
-            "1/3",
-            "1/2",
-            "1/6",
-            "2/3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "When a fair die is rolled, what is the probability of getting the number 5?",
-          "options": [
-            "2/3",
-            "1/6",
-            "1/2",
-            "1/3"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "When a fair die is rolled, what is the probability of getting the number 6?",
-          "options": [
-            "2/3",
-            "1/3",
-            "1/6",
-            "1/2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A bag contains 5 red, 2 blue, and 2 green balls. One ball is drawn at random. What is the probability of drawing a blue ball?",
-          "options": [
-            "8/9",
-            "2/3",
-            "1/3",
-            "2/9"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A bag contains 3 red, 3 blue, and 6 green balls. One ball is drawn at random. What is the probability of drawing a red ball?",
-          "options": [
-            "1/3",
-            "1/4",
-            "11/12",
-            "5/12"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A bag contains 10 red, 5 blue, and 3 green balls. One ball is drawn at random. What is the probability of drawing a red ball?",
-          "options": [
-            "7/18",
-            "5/6",
-            "1/6",
-            "5/9"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A bag contains 10 red, 2 blue, and 6 green balls. One ball is drawn at random. What is the probability of drawing a red ball?",
-          "options": [
-            "5/9",
-            "7/18",
-            "1/3",
-            "1/18"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A bag contains 6 red, 3 blue, and 8 green balls. One ball is drawn at random. What is the probability of drawing a red ball?",
-          "options": [
-            "8/17",
-            "4/17",
-            "6/17",
-            "14/17"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A bag contains 7 red, 4 blue, and 7 green balls. One ball is drawn at random. What is the probability of drawing a red ball?",
-          "options": [
-            "8/9",
-            "7/18",
-            "4/9",
-            "1/9"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A bag contains 2 red, 9 blue, and 2 green balls. One ball is drawn at random. What is the probability of drawing a blue ball?",
-          "options": [
-            "3/13",
-            "9/13",
             "1/13",
-            "11/13"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A bag contains 8 red, 9 blue, and 1 green balls. One ball is drawn at random. What is the probability of drawing a green ball?",
-          "options": [
-            "7/18",
-            "1/18",
-            "5/6",
-            "5/18"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A bag contains 7 red, 10 blue, and 7 green balls. One ball is drawn at random. What is the probability of drawing a green ball?",
-          "options": [
-            "1/3",
-            "7/24",
-            "5/8",
-            "5/24"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A bag contains 8 red, 9 blue, and 4 green balls. One ball is drawn at random. What is the probability of drawing a green ball?",
-          "options": [
-            "6/7",
-            "4/21",
-            "8/21",
-            "5/21"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A bag contains 9 red, 10 blue, and 5 green balls. One ball is drawn at random. What is the probability of drawing a red ball?",
-          "options": [
-            "3/8",
-            "5/24",
-            "1/8",
-            "5/8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A bag contains 9 red, 9 blue, and 7 green balls. One ball is drawn at random. What is the probability of drawing a green ball?",
-          "options": [
-            "21/25",
-            "13/25",
-            "18/25",
-            "7/25"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A bag contains 8 red, 10 blue, and 6 green balls. One ball is drawn at random. What is the probability of drawing a blue ball?",
-          "options": [
-            "17/24",
+            "1/2",
             "1/4",
-            "5/12",
-            "5/8"
+            "13/4"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "13 spades out of 52."
+        },
+        {
+          "question": "A card is drawn from a pack of 52. What is the probability that it is not a face card?",
+          "options": [
+            "10/13",
+            "3/13",
+            "12/13",
+            "9/13"
+          ],
+          "answer": "A",
+          "explanation": "52 − 12 = 40 non-face cards. 40/52 = 10/13."
+        },
+        {
+          "question": "A card is drawn from a pack of 52. What is the probability of a black king?",
+          "options": [
+            "1/13",
+            "1/26",
+            "1/52",
+            "1/4"
+          ],
+          "answer": "B",
+          "explanation": "2 black kings out of 52."
+        },
+        {
+          "question": "The ten, jack, queen, king and ace of diamonds are shuffled face down. One card is picked. What is P(queen)?",
+          "options": [
+            "1/4",
+            "1/13",
+            "4/5",
+            "1/5"
+          ],
+          "answer": "D",
+          "explanation": "1 of the 5 cards."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability that the product of the numbers is 6?",
+          "options": [
+            "1/6",
+            "1/12",
+            "1/9",
+            "5/36"
+          ],
+          "answer": "C",
+          "explanation": "(1,6), (6,1), (2,3), (3,2): 4 of 36."
+        },
+        {
+          "question": "Two dice are thrown together. What is the probability of at least one 6?",
+          "options": [
+            "11/36",
+            "1/6",
+            "1/3",
+            "5/36"
+          ],
+          "answer": "A",
+          "explanation": "1 − P(no 6) = 1 − 25/36."
         }
       ]
     },
     {
       "week": 51,
-      "topic": "Mixed Revision - Part 1",
+      "topic": "Revision - Number, Algebra and Geometry",
       "questions": [
         {
-          "question": "HCF of 96 and 404 is:",
+          "question": "Using prime factorisation, what is the LCM of 96 and 404?",
           "options": [
             "4",
-            "8",
-            "12",
-            "2"
+            "9696",
+            "38784",
+            "2424"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "96 = 2⁵ × 3 and 404 = 2² × 101. HCF = 4, LCM = 2⁵ × 3 × 101 = 9696."
         },
         {
-          "question": "LCM of 6, 72 and 120 is:",
+          "question": "What is HCF × LCM of 26 and 91?",
           "options": [
-            "720",
-            "360",
-            "120",
-            "240"
+            "13",
+            "182",
+            "117",
+            "2366"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "HCF × LCM = product of the numbers = 26 × 91."
         },
         {
-          "question": "If HCF(306, 657) = 9, then LCM(306, 657) = ?",
+          "question": "Which number in this list is rational?",
           "options": [
-            "22328",
-            "11169",
-            "22338",
-            "2754"
+            "5 − √2",
+            "(5 − √2) + √2",
+            "√3 × √5",
+            "2√7"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "(5 − √2) + √2 = 5."
         },
         {
-          "question": "Which of these numbers is irrational?",
+          "question": "What are the zeroes of x² − 3x − 10?",
           "options": [
-            "0.25",
-            "√16",
-            "3/7",
-            "√5"
+            "5 and −2",
+            "−5 and 2",
+            "10 and −1",
+            "3 and 5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x² − 3x − 10 = (x − 5)(x + 2)."
         },
         {
-          "question": "The decimal expansion of 13/3125 is:",
+          "question": "Which quadratic polynomial has sum of zeroes −3 and product 2?",
           "options": [
-            "Terminating",
-            "Non-terminating repeating",
-            "Non-terminating non-repeating",
-            "Cannot be determined"
+            "x² − 3x + 2",
+            "x² + 2x − 3",
+            "x² + 3x + 2",
+            "x² − 3x − 2"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "x² − (sum)x + product = x² + 3x + 2."
         },
         {
-          "question": "The zeroes of x² − 2x − 8 are:",
-          "options": [
-            "−4 and 2",
-            "4 and −2",
-            "8 and −1",
-            "2 and 4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Sum of the zeroes of 3x² − 5x + 2 is:",
-          "options": [
-            "−5/3",
-            "2/3",
-            "5/3",
-            "3/5"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A quadratic polynomial whose zeroes have sum 4 and product 1 is:",
-          "options": [
-            "x² + 4x + 1",
-            "x² − x + 4",
-            "x² + 4x − 1",
-            "x² − 4x + 1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The maximum number of zeroes a cubic polynomial can have is:",
+          "question": "The graph of y = p(x) cuts the x-axis at exactly three points. How many zeroes does p(x) have?",
           "options": [
             "3",
             "2",
             "1",
-            "4"
+            "6"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Each crossing point is a zero."
+        },
+        {
+          "question": "How many solutions does the pair 2x + 3y = 9 and 4x + 6y = 18 have?",
+          "options": [
+            "Exactly one",
+            "None",
+            "Exactly two",
+            "Infinitely many"
+          ],
+          "answer": "D",
+          "explanation": "The second equation is twice the first: the lines coincide."
         },
         {
           "question": "Solve x + y = 14 and x − y = 4.",
@@ -80670,415 +80707,478 @@
             "x = 5, y = 9",
             "x = 9, y = 5",
             "x = 10, y = 4",
-            "x = 8, y = 6"
+            "x = 7, y = 7"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Adding gives 2x = 18."
         },
         {
-          "question": "The pair 2x + 3y = 9 and 4x + 6y = 18 has:",
+          "question": "For which k does kx + 3y = k − 3, 12x + ky = k have no solution?",
           "options": [
-            "A unique solution",
-            "No solution",
-            "Infinitely many solutions",
-            "Exactly two solutions"
+            "k = 6",
+            "k = ±6",
+            "k = −6",
+            "k = 0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "k/12 = 3/k gives k = ±6. For no solution we also need 3/k ≠ (k − 3)/k, so k ≠ 6."
         },
         {
-          "question": "For which k do kx + 3y = 3 and 12x + ky = 6 have no solution?",
+          "question": "What are the roots of 2x² − 7x + 3 = 0?",
           "options": [
-            "6",
-            "±6",
-            "3",
-            "−6"
+            "−3 and −1/2",
+            "3 and 1/2",
+            "3 and −1/2",
+            "1 and 3/2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "2x² − 7x + 3 = (2x − 1)(x − 3)."
         },
         {
-          "question": "Two numbers add up to 20 and differ by 6. The larger number is:",
+          "question": "What is the nature of the roots of 3x² − 4x + 2 = 0?",
           "options": [
-            "13",
-            "7",
-            "14",
-            "12"
+            "No real roots",
+            "Two distinct real roots",
+            "Two equal real roots",
+            "Exactly one real root"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "D = 16 − 24 = −8 < 0."
         },
         {
-          "question": "The roots of x² − 3x − 10 = 0 are:",
+          "question": "For which k does 2x² + kx + 3 = 0 have equal roots?",
           "options": [
-            "−5 and 2",
-            "5 and −2",
-            "10 and −1",
-            "3 and −10"
+            "k = ±6",
+            "k = ±√6",
+            "k = 24",
+            "k = ±2√6"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "k² − 24 = 0."
         },
         {
-          "question": "The discriminant of 2x² − 4x + 3 = 0 is:",
-          "options": [
-            "8",
-            "40",
-            "−8",
-            "−4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The roots of x² − 4x + 4 = 0 are:",
-          "options": [
-            "Real and distinct",
-            "Not real",
-            "Infinitely many",
-            "Real and equal"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For what k does kx² + 6x + 1 = 0 have equal roots?",
-          "options": [
-            "9",
-            "6",
-            "3",
-            "36"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The 10th term of the AP 2, 7, 12, … is:",
+          "question": "What is the 10th term of the AP 2, 7, 12, …?",
           "options": [
             "52",
+            "50",
             "47",
-            "45",
-            "50"
+            "45"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "2 + 9 × 5."
         },
         {
-          "question": "Sum of the first 15 terms of the AP 3, 7, 11, … is:",
+          "question": "What is the sum of the first 20 terms of the AP 1, 4, 7, …?",
           "options": [
-            "435",
-            "59",
-            "465",
-            "930"
+            "590",
+            "610",
+            "580",
+            "1180"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "S = (20/2)[2 + 19 × 3] = 10 × 59."
         },
         {
-          "question": "The common difference of the AP whose nth term is 3n + 5 is:",
+          "question": "Which term of the AP 3, 8, 13, … is 78?",
           "options": [
-            "5",
-            "8",
-            "−3",
-            "3"
+            "15th",
+            "16th",
+            "17th",
+            "26th"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "3 + (n − 1)5 = 78 gives n = 16."
         },
         {
-          "question": "How many two-digit numbers are divisible by 3?",
+          "question": "What is the sum of the first 15 multiples of 8?",
           "options": [
-            "30",
-            "33",
-            "29",
-            "31"
+            "120",
+            "1920",
+            "900",
+            "960"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "8(1 + 2 + … + 15) = 8 × 120."
         },
         {
-          "question": "In △ABC, DE ∥ BC with AD = 2 cm, DB = 3 cm and AE = 4 cm. EC = ?",
+          "question": "In triangle ABC, DE ∥ BC with D on AB and E on AC. AD/DB = 3/5 and AE = 2.1 cm. What is EC?",
           "options": [
-            "5 cm",
-            "6 cm",
-            "8 cm",
-            "2.4 cm"
+            "1.26 cm",
+            "5.6 cm",
+            "3.5 cm",
+            "2.1 cm"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "By the Basic Proportionality Theorem, AE/EC = 3/5."
         },
         {
-          "question": "Corresponding sides of two similar triangles are in the ratio 3:5. The ratio of their areas is:",
+          "question": "Two similar triangles have corresponding sides in the ratio 2 : 3. What is the ratio of their perimeters?",
           "options": [
-            "3:5",
-            "6:10",
-            "9:25",
-            "27:125"
+            "2 : 3",
+            "4 : 9",
+            "3 : 2",
+            "8 : 27"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "All corresponding lengths, including perimeters, are in the same ratio."
         },
         {
-          "question": "Distance between the points (2, 3) and (5, 7) is:",
+          "question": "What is the distance between (2, 3) and (4, 1)?",
           "options": [
-            "7",
-            "25",
+            "2",
+            "2√2",
             "4",
-            "5"
+            "√2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "√(4 + 4)."
         },
         {
-          "question": "The midpoint of the segment joining (−4, 6) and (8, −2) is:",
+          "question": "What is the midpoint of (−1, 7) and (5, −3)?",
           "options": [
-            "(2, 2)",
-            "(6, −4)",
-            "(4, 4)",
-            "(2, 4)"
+            "(3, 5)",
+            "(2, 5)",
+            "(−3, 5)",
+            "(2, 2)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "((−1 + 5)/2, (7 − 3)/2)."
+        },
+        {
+          "question": "Which point divides the join of (4, −3) and (8, 5) internally in the ratio 3 : 1?",
+          "options": [
+            "(7, 3)",
+            "(5, −1)",
+            "(6, 1)",
+            "(7, 1)"
+          ],
+          "answer": "A",
+          "explanation": "((3 × 8 + 1 × 4)/4, (3 × 5 + 1 × (−3))/4) = (7, 3)."
+        },
+        {
+          "question": "If sin A = 3/4 for an acute angle A, what is cos A?",
+          "options": [
+            "1/4",
+            "4/3",
+            "√7/4",
+            "√7/3"
+          ],
+          "answer": "C",
+          "explanation": "cos² A = 1 − 9/16 = 7/16."
+        },
+        {
+          "question": "Evaluate 2 sin² 30° + cos² 45° + tan² 60°.",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "7/2"
+          ],
+          "answer": "C",
+          "explanation": "2 × 1/4 + 1/2 + 3 = 4."
+        },
+        {
+          "question": "If cot θ = 7/8, evaluate (1 + sin θ)(1 − sin θ) ÷ [(1 + cos θ)(1 − cos θ)].",
+          "options": [
+            "49/64",
+            "64/49",
+            "7/8",
+            "1"
+          ],
+          "answer": "A",
+          "explanation": "The expression is cos² θ/sin² θ = cot² θ."
+        },
+        {
+          "question": "Which point on the x-axis is equidistant from (3, 4) and (5, 2)?",
+          "options": [
+            "(−1, 0)",
+            "(0, 1)",
+            "(4, 0)",
+            "(1, 0)"
+          ],
+          "answer": "D",
+          "explanation": "(x − 3)² + 16 = (x − 5)² + 4 gives 4x = 4, x = 1."
         }
       ]
     },
     {
       "week": 52,
-      "topic": "Mixed Revision - Part 2",
+      "topic": "Revision - Final Practice Paper",
       "questions": [
         {
-          "question": "sin 30° + cos 60° = ?",
+          "question": "From a point 100 m from the foot of a tower, the elevation of its top is 30°. How tall is the tower?",
           "options": [
-            "1",
-            "1/2",
-            "√3",
-            "0"
+            "100√3 m",
+            "100/√3 m",
+            "50 m",
+            "200 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "tan 30° = h/100."
         },
         {
-          "question": "If tan A = 3/4 and A is acute, then sin A = ?",
+          "question": "A kite's string is 50 m long and makes 60° with the ground. How high is the kite?",
           "options": [
-            "4/5",
-            "3/5",
-            "3/4",
-            "5/3"
+            "25 m",
+            "50√3 m",
+            "25√3 m",
+            "100/√3 m"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "h = 50 sin 60°."
         },
         {
-          "question": "The value of sin²θ + cos²θ is:",
+          "question": "Tangents PA and PB make ∠APB = 100°. What is ∠AOB?",
           "options": [
-            "0",
-            "2",
-            "1",
-            "tan²θ"
+            "100°",
+            "80°",
+            "50°",
+            "260°"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "∠APB + ∠AOB = 180°."
         },
         {
-          "question": "(1 − tan²45°) / (1 + tan²45°) = ?",
+          "question": "A point is 5 cm from the centre of a circle of radius 3 cm. How long is the tangent from it?",
           "options": [
-            "1",
-            "2",
-            "−1",
-            "0"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "sec²θ − tan²θ = ?",
-          "options": [
-            "1",
-            "0",
-            "−1",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "2 tan 45° + cos 60° − sin 30° = ?",
-          "options": [
-            "1",
-            "2",
-            "3",
-            "2.5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A tower casts a 20 m shadow when the sun's elevation is 45°. Its height is:",
-          "options": [
-            "10 m",
-            "20√3 m",
-            "20 m",
-            "40 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A 10 m ladder makes an angle of 60° with the ground. How high up the wall does it reach?",
-          "options": [
-            "5 m",
-            "10√3 m",
-            "20 m",
-            "5√3 m"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The top of a 30 m tower is seen from a point 30√3 m from its foot. The angle of elevation is:",
-          "options": [
-            "30°",
-            "45°",
-            "60°",
-            "90°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "How many tangents can be drawn to a circle from a point outside it?",
-          "options": [
-            "1",
-            "2",
-            "0",
-            "Infinitely many"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A point is 13 cm from the centre of a circle of radius 5 cm. The length of the tangent from it is:",
-          "options": [
+            "4 cm",
+            "2 cm",
             "8 cm",
-            "18 cm",
-            "12 cm",
-            "10 cm"
+            "√34 cm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "√(25 − 9)."
         },
         {
-          "question": "The angle between a tangent and the radius at the point of contact is:",
-          "options": [
-            "60°",
-            "45°",
-            "180°",
-            "90°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Area of a sector of angle 90° in a circle of radius 14 cm (π = 22/7) is:",
+          "question": "Find the area of a 45° sector of a circle of radius 14 cm (π = 22/7).",
           "options": [
             "154 cm²",
+            "11 cm²",
+            "38.5 cm²",
+            "77 cm²"
+          ],
+          "answer": "D",
+          "explanation": "(1/8) × (22/7) × 196."
+        },
+        {
+          "question": "Find the arc length of a 45° sector of a circle of radius 28 cm (π = 22/7).",
+          "options": [
+            "44 cm",
+            "11 cm",
+            "22 cm",
+            "308 cm"
+          ],
+          "answer": "C",
+          "explanation": "(1/8) × 2 × (22/7) × 28."
+        },
+        {
+          "question": "A chord subtends 90° at the centre of a circle of radius 28 cm. Find the area of the minor segment (π = 22/7).",
+          "options": [
+            "224 cm²",
             "616 cm²",
-            "44 cm²",
-            "308 cm²"
+            "392 cm²",
+            "2240 cm²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Sector = 616, triangle = ½ × 28 × 28 = 392. Segment = 224 cm²."
         },
         {
-          "question": "Circumference of a circle of radius 7 cm (π = 22/7) is:",
+          "question": "A solid is a cylinder (r = 3.5 cm, h = 10 cm) with a hemisphere of the same radius on top. Find its total surface area (π = 22/7).",
           "options": [
-            "154 cm",
-            "44 cm",
-            "22 cm",
-            "49 cm"
+            "297 cm²",
+            "335.5 cm²",
+            "374 cm²",
+            "258.5 cm²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "πr² + 2πrh + 2πr² = 38.5 + 220 + 77 = 335.5 cm²."
         },
         {
-          "question": "Length of an arc of angle 60° in a circle of radius 21 cm (π = 22/7) is:",
+          "question": "A toy is a cone (r = 6 cm, h = 7 cm) on a hemisphere of radius 6 cm. Find its volume.",
           "options": [
-            "44 cm",
-            "231 cm",
-            "22 cm",
-            "66 cm"
+            "84π cm³",
+            "144π cm³",
+            "312π cm³",
+            "228π cm³"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(1/3)π × 36 × 7 + (2/3)π × 216 = 84π + 144π."
         },
         {
-          "question": "Volume of a cone with radius 7 cm and height 12 cm (π = 22/7) is:",
+          "question": "For grouped data, Σfᵢxᵢ = 3000 and Σfᵢ = 60. What is the mean?",
           "options": [
-            "1848 cm³",
-            "308 cm³",
-            "924 cm³",
-            "616 cm³"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Total surface area of a cube of edge 5 cm is:",
-          "options": [
-            "150 cm²",
-            "125 cm²",
-            "100 cm²",
-            "60 cm²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Volume of a sphere of radius 3 cm is:",
-          "options": [
-            "27π cm³",
-            "36π cm³",
-            "12π cm³",
-            "108π cm³"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Curved surface area of a cylinder with radius 7 cm and height 10 cm (π = 22/7) is:",
-          "options": [
-            "1540 cm²",
-            "220 cm²",
-            "440 cm²",
-            "748 cm²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Mean of 4, 8, 12, 16, 20 is:",
-          "options": [
-            "10",
             "60",
-            "14",
-            "12"
+            "3060",
+            "50",
+            "45"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "3000 ÷ 60."
         },
         {
-          "question": "Mode of 3, 5, 5, 7, 8, 5, 3 is:",
+          "question": "For the modal class, l = 30, f₁ = 18, f₀ = 10, f₂ = 12 and h = 10. What is the mode, to 2 decimal places?",
           "options": [
-            "5",
+            "35.71",
+            "34.00",
+            "38.00",
+            "36.67"
+          ],
+          "answer": "A",
+          "explanation": "30 + [8/(36 − 22)] × 10 = 30 + 40/7 ≈ 35.71."
+        },
+        {
+          "question": "For the median class, l = 40, n = 80, cf = 30, f = 20 and h = 10. What is the median?",
+          "options": [
+            "50",
+            "45",
+            "42",
+            "44"
+          ],
+          "answer": "B",
+          "explanation": "40 + [(40 − 30)/20] × 10."
+        },
+        {
+          "question": "A die is thrown once. What is the probability of a multiple of 3?",
+          "options": [
+            "1/2",
+            "1/6",
+            "2/3",
+            "1/3"
+          ],
+          "answer": "D",
+          "explanation": "3 and 6: two of six."
+        },
+        {
+          "question": "A card is drawn from a pack of 52. What is the probability of a red ace?",
+          "options": [
+            "1/26",
+            "1/13",
+            "1/52",
+            "1/4"
+          ],
+          "answer": "A",
+          "explanation": "2 red aces out of 52."
+        },
+        {
+          "question": "A bag has 4 red and 6 blue balls. One is drawn at random. What is P(blue)?",
+          "options": [
+            "2/5",
+            "2/3",
+            "3/5",
+            "1/6"
+          ],
+          "answer": "C",
+          "explanation": "6 out of 10."
+        },
+        {
+          "question": "Two coins are tossed together. What is the probability of no head?",
+          "options": [
+            "1/2",
+            "3/4",
+            "1/4",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "Only TT: 1 of 4."
+        },
+        {
+          "question": "P(E) = 2/7. What is P(not E)?",
+          "options": [
+            "5/7",
+            "2/7",
+            "7/2",
+            "1/7"
+          ],
+          "answer": "A",
+          "explanation": "1 − 2/7."
+        },
+        {
+          "question": "The tangent from P to a circle of radius 6 cm is 8 cm long. How far is P from the centre?",
+          "options": [
+            "14 cm",
+            "2√7 cm",
+            "2 cm",
+            "10 cm"
+          ],
+          "answer": "D",
+          "explanation": "√(36 + 64)."
+        },
+        {
+          "question": "What is the HCF of any two consecutive natural numbers?",
+          "options": [
+            "2",
+            "1",
+            "The smaller number",
+            "Their product"
+          ],
+          "answer": "B",
+          "explanation": "Any common factor would divide their difference, 1."
+        },
+        {
+          "question": "One zero of x² − 5x + k is 2. What is k?",
+          "options": [
+            "−6",
             "3",
-            "7",
+            "10",
             "6"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "4 − 10 + k = 0."
         },
         {
-          "question": "The empirical relation between mean, median and mode is:",
+          "question": "The product of two consecutive positive integers is 306. What are they?",
           "options": [
-            "3 Mean = Mode + 2 Median",
-            "3 Median = Mode + 2 Mean",
-            "Mode = Median + 2 Mean",
-            "2 Median = Mode + 3 Mean"
+            "16 and 17",
+            "17 and 18",
+            "18 and 19",
+            "15 and 16"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "x(x + 1) = 306 gives (x − 17)(x + 18) = 0, so x = 17."
         },
         {
-          "question": "A die is thrown once. The probability of getting an even number is:",
+          "question": "The nth term of a sequence is aₙ = 3 + 4n. What is its common difference?",
           "options": [
-            "1/3",
-            "1/6",
+            "4",
+            "3",
+            "7",
+            "4n"
+          ],
+          "answer": "A",
+          "explanation": "aₙ₊₁ − aₙ = 4."
+        },
+        {
+          "question": "Evaluate sin 30° cos 60° + cos 30° sin 60°.",
+          "options": [
             "1/2",
-            "2/3"
+            "√3/2",
+            "1",
+            "0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1/4 + 3/4 = 1."
         },
         {
-          "question": "A card is drawn from a well-shuffled deck of 52. The probability that it is a king is:",
+          "question": "A 6 m pole casts a 4 m shadow. At the same time a tower casts a 28 m shadow. How tall is the tower?",
           "options": [
-            "1/52",
-            "4/13",
-            "1/4",
-            "1/13"
+            "42 m",
+            "18.67 m",
+            "30 m",
+            "168 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The triangles are similar: h/28 = 6/4."
         },
         {
-          "question": "If P(E) = 0.35, then P(not E) = ?",
+          "question": "What is the distance of the point (−6, 8) from the origin?",
           "options": [
-            "0.65",
-            "0.35",
-            "1.35",
-            "0.5"
+            "2",
+            "14",
+            "√28",
+            "10"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√(36 + 64)."
         }
       ]
     }
