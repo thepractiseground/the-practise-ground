@@ -6799,27 +6799,30 @@
         ]
       },
       "41": {
-        "introduction": "Mathematical Reasoning is a core topic in Grade 11 mathematics covering Statements, Negation, Compound Statements. A strong foundation in mathematical reasoning is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The derivative of f at a is f′(a) = lim(h→0) [f(a + h) − f(a)]/h, when this limit exists. It measures the instantaneous rate of change of f, such as the velocity of a moving body, and it is the slope of the tangent to the graph y = f(x) at x = a. Working from this definition is called finding the derivative from first principles.",
         "learningObjectives": [
-          "Get to grips with the key parts of Mathematical Reasoning: Statements, Negation and Compound Statements",
-          "Tackle multiple-choice questions on Mathematical Reasoning",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Interpret the derivative as an instantaneous rate of change",
+          "Interpret f′(a) as the slope of the tangent at x = a",
+          "Find derivatives from first principles",
+          "Use average rates of change as approximations"
         ]
       },
       "42": {
-        "introduction": "Mathematical Reasoning is a core topic in Grade 11 mathematics covering Implications, Converse, Contrapositive. A strong foundation in mathematical reasoning is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Derivatives obey simple rules: (u ± v)′ = u′ ± v′, (cu)′ = cu′, and the product rule (uv)′ = u′v + uv′. With d/dx (xⁿ) = nxⁿ⁻¹ for every positive integer n, these rules give the derivative of any polynomial term by term. This week practises them on polynomials and on products of simple functions.",
         "learningObjectives": [
-          "Review the essentials of Mathematical Reasoning: Implications, Converse and Contrapositive",
-          "Work through exam-style MCQs on Mathematical Reasoning",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use d/dx (xⁿ) = nxⁿ⁻¹",
+          "Differentiate sums, differences and constant multiples",
+          "Differentiate any polynomial",
+          "Use the product rule (uv)′ = u′v + uv′"
         ]
       },
       "43": {
-        "introduction": "Number Systems & Indices is a core topic in Grade 11 mathematics covering Revision, Extensions. A strong foundation in number systems & indices is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The quotient rule gives (u/v)′ = (u′v − uv′)/v² wherever v ≠ 0. From first principles, d/dx (sin x) = cos x and d/dx (cos x) = −sin x, and the quotient rule then gives d/dx (tan x) = sec²x, d/dx (cot x) = −cosec²x, d/dx (sec x) = sec x tan x and d/dx (cosec x) = −cosec x cot x.",
         "learningObjectives": [
-          "Explore the main topics in Number Systems & Indices: Revision and Extensions",
-          "Practise exam-style questions on Number Systems & Indices",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the quotient rule (u/v)′ = (u′v − uv′)/v²",
+          "Know the derivatives of sin x and cos x",
+          "Derive and use the derivatives of tan x, cot x, sec x and cosec x",
+          "Differentiate combinations of polynomial and trigonometric functions"
         ]
       },
       "44": {
