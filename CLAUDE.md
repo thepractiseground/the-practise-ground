@@ -16,7 +16,7 @@ Read the `docs/` folder before doing anything non-trivial:
 1. **Confirm before deploying.** Build on a branch, verify on the Vercel preview, share it, and wait for Ari's explicit "merge/push it" before merging to `main` (merge auto-deploys to production).
 2. **Right accounts only.** TPG = GitHub `thepractiseground` + Vercel team `thepractisegrounds-projects`. Ari also runs Packsmartapp, careertalks, aithinktank under *other* accounts. The Vercel MCP and Chrome's Google Analytics default to the **packsmartapp** account — never use them for TPG. TPG GA4: account "TPG" → property "The Practise Ground" (a385946142p526389577). Never sign in for Ari; he signs into Vercel/GitHub himself.
 3. Minimise manual work for Ari, but never skip rule 1.
-4. Audience includes under-18s: no sign-ups, no server-side personal data, no email capture (DPDP). Progress lives in localStorage only.
+4. Audience includes under-18s: no sign-ups, no server-side personal data, no email capture (DPDP). Progress lives in localStorage only. **Exception (Ari, 7 Dec 2026):** anonymous, opt-in, topic-only reminders are allowed. The server may store a browser push subscription plus a topic (e.g. "maths-10"), and nothing that identifies a person. Every subscriber to a topic gets the same message, and unsubscribing takes one tap. Get a lawyer's check before launch; see `docs/RETENTION.md`.
 
 ## Quality directive (read first, act always)
 > **"We cannot have bad quality issues — it's about the students getting accurate information."**

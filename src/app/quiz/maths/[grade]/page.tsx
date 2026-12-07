@@ -1,6 +1,9 @@
 import Link from "next/link";
 import ProgressMark from "@/components/ProgressMark";
 import ContinueBanner from "@/components/ContinueBanner";
+import BoardReadiness from "@/components/BoardReadiness";
+import TeacherAssign from "@/components/TeacherAssign";
+import { BOARD_UNITS } from "@/data/board-units";
 import { notFound } from "next/navigation";
 import { MATHS_GRADES, MATHS_GRADE_INFO, getMathsGradeWeeks } from "@/lib/maths-quiz-data";
 import { getPostsForGrade } from "@/data/blog-posts";
@@ -85,6 +88,9 @@ export default async function MathsGradePage({ params }: Props) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {weeks.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            {BOARD_UNITS[`maths-${grade}`] && (
+              <BoardReadiness units={BOARD_UNITS[`maths-${grade}`]} basePath={`/quiz/maths/${grade}`} subjectLabel="Class 10 Maths" />
+            )}
             <ContinueBanner series="quizzes" weeks={weeks.map((w) => ({ path: `/quiz/maths/${grade}/${w.week}`, label: w.topic ? `Week ${w.week}: ${w.topic}` : `Week ${w.week}` }))} />
             {grade === 10 && (
               <Link href="/board-exam-revision/class-10-maths" className="col-span-full block bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl px-4 py-3 text-brand-navy font-semibold">
@@ -112,6 +118,7 @@ export default async function MathsGradePage({ params }: Props) {
                 <ProgressMark path={`/quiz/maths/${grade}/${w.week}`} />
               </Link>
             ))}
+            <TeacherAssign weeks={weeks.map((w) => ({ week: w.week, topic: w.topic }))} basePath={`/quiz/maths/${grade}`} courseLabel={`Grade ${grade} Maths`} />
           </div>
         ) : (
           <div className="text-center py-16">

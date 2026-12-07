@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import ReviewBadge from "@/components/ReviewBadge";
 import { useState, useEffect } from "react";
 
 function MobileSection({
@@ -190,7 +191,10 @@ export default function Header() {
             <Link href="/posters-printables" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
               Printables
             </Link>
+            <ReviewBadge />
           </nav>
+
+          <ReviewBadge className="md:hidden ml-auto mr-2 text-sm" />
 
           {/* Mobile menu button */}
           <button

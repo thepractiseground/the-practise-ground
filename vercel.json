@@ -2,9 +2,20 @@
   "redirects": [
     {
       "source": "/:path(.*)",
-      "has": [{ "type": "host", "value": "thepractiseground.in" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "thepractiseground.in"
+        }
+      ],
       "destination": "https://www.thepractiseground.in/:path",
       "permanent": true
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/push/send",
+      "schedule": "30 11 * * 0"
     }
   ]
 }

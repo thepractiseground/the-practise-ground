@@ -17,5 +17,62 @@ No accounts, no server storage, no email capture (under-18 audience, DPDP). Ever
 - Review the new GA4 events ~2 weeks after 18 Nov 2026 (cohort exploration; compare week-1 return vs baseline).
 - Later: WhatsApp Channel for opt-in returns (email deferred — minors/DPDP).
 
+## Agreed baseline and targets (Ari, 7 Dec 2026)
+Baseline (GA4, 28 days 9 Nov to 6 Dec 2026):
+- 23.3k users: 22k new, 3.5k returning (15%).
+- Return rates: Day 1 2.8%, Day 7 0.5%, Day 28 0.1%.
+- Engagement: 3m53s per active user; DAU/MAU ~3%.
+- quiz_complete by 4,179 users (18%), 2.35 per completer.
+- Other events: next_quiz_click 935 users; continue_click 64 users.
+- GSC: ~600 clicks/day, ~43K impressions/day.
+- Local testers' time on TPG: 0.
+
+Targets are measured on the 28 days ending 8 weeks after Phase 1 launches. **Floor** is the stop rule; **stretch** is the goal.
+
+| Metric | Floor | Stretch |
+|---|---|---|
+| Day 1 return | 5.5% | 8% |
+| Day 7 return | 1.5% | 3% |
+| Day 28 return | 0.4% | 1% |
+| Returning users share | 25% | 35% |
+| Users finishing a quiz | 25% | 35% |
+| Engagement per user | 5m50s | 8m |
+| DAU/MAU | 5% | 8% |
+| GSC clicks/day | 1,200 | 1,500 (by end Mar 2027) |
+| Testers | most return unprompted in week 1 | 30+ min/week each by week 4 |
+
+Stop rules:
+- At 4 weeks, stop and rethink if fewer than 10% of finishers use Redo missed or the review queue, or if Day 1 hasn't moved.
+- At 8 weeks, remove the features if Day 7 is below 1.0%.
+
+Judge on ratios, not totals: Jan–Feb board season lifts raw traffic.
+
+North-star metric for investors: **Weekly Active Learners**, i.e. users who finish at least one quiz in a week (`learner_week` event).
+
+## Audience groups (lenses), chosen by the page, never by asking age
+| Group | Who brings them back | Look | Unit of progress | Reminder prompt speaks to |
+|---|---|---|---|---|
+| Grades 5–7 | Parent | Mochi, playful | Chapter tiles (Mastery Map) | Parent |
+| Grades 8–10 | Student (+ parent) | Clean, no cartoons, XP/ranks | Chapters; Class 10 = board readiness in marks | Student |
+| Grades 11–12 | Student only | Dark, stats-heavy | Board readiness by stream, JEE/NEET-style | Student |
+| Language (CEFR) | Learner, any age | Adult, warm | CEFR level, words known | Learner |
+
+## Phases
+1. **Phase 1:**
+   - review queue + Redo missed (spaced review, on device)
+   - lenses (start with 11–12 and Class 10)
+   - board readiness for Class 10
+   - teacher "This week's set" link
+   - Add to Home Screen prompt
+   - anonymous weekly topic reminders (web push; lawyer check before launch)
+   - Weekly Active Learners + tester tag (`?tester=1`)
+2. **Phase 2:** Duel Mode + Rematch, XP and ranked ladder (by accuracy), Mastery Map, 5–7 lens with parent summary.
+3. **Phase 3:** practice area + hidden Mochi room + boss, free Exam Season Pass (rewards never expire), "Beat my score" links, Language lens.
+
+Out of scope (needs a server holding children's data): squads, leaderboards, live mocks, parent/teacher dashboards.
+Never: loot boxes, paid passes, energy limits, rank decay, rewards for logging in or time spent. Rewards come only from correct answers and mastery.
+
+Ari to do: create the TPG WhatsApp Channel; legal check on anonymous push; testers use the `?tester=1` link.
+
 ## Answer key placement (Dec 2026)
 The server-rendered answer key (`QuizQuestionList`) sits **below** the quiz, labelled "Answer key: check your answers after you finish". It stays in the HTML for indexing (added 19 Nov 2026 for thin-content / "with answers" intent). Never show it to crawlers but hide it from users (cloaking). Judge it with `answer_key_open` vs `quiz_complete`: many opens with `finished_this_visit=false` and `done_before=false` = students reading answers instead of practising.

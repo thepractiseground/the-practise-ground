@@ -35,6 +35,19 @@ export default function GoogleAnalytics() {
     return () => document.removeEventListener("click", onClick, true);
   }, []);
 
+  // Home-screen install: keep the browser's install offer so the result
+  // screen can show it later (Android/Chrome). Register the service worker
+  // that shows the (opt-in) weekly reminder; it does not cache pages.
+  useEffect(() => {
+    const keep = (e: Event) => {
+      e.preventDefault();
+      (window as unknown as { __tpgInstall?: Event }).__tpgInstall = e;
+    };
+    window.addEventListener("beforeinstallprompt", keep);
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+    return () => window.removeEventListener("beforeinstallprompt", keep);
+  }, []);
+
   return (
     <>
       <Script
@@ -46,6 +59,13 @@ export default function GoogleAnalytics() {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
+          // Anonymous tester tag: open any page with ?tester=1 once on a
+          // tester's device. Sent as GA4 user property tpg_tester.
+          try {
+            if (/[?&]tester=1(&|$)/.test(location.search)) localStorage.setItem('tpg_tester', '1');
+            if (localStorage.getItem('tpg_tester') === '1') gtag('set', 'user_properties', { tpg_tester: 'yes' });
+            if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) gtag('set', 'user_properties', { tpg_homescreen: 'yes' });
+          } catch (e) {}
           gtag('config', '${GA_MEASUREMENT_ID}', {
             send_page_view: true,
           });
