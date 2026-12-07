@@ -91302,513 +91302,563 @@
     },
     {
       "week": 37,
-      "topic": "Statistics – Coefficient of Variation & Analysis of Frequency Data",
+      "topic": "Introduction to 3D Geometry - Axes, Coordinate Planes, Octants and Coordinates",
       "questions": [
         {
-          "question": "Coefficient of Variation (CV) is defined as:",
+          "question": "How many octants do the three coordinate planes divide space into?",
           "options": [
-            "σ × x̄",
-            "x̄/σ",
-            "σ/x̄ × 100%",
-            "σ - x̄"
+            "4",
+            "8",
+            "6",
+            "3"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Each coordinate can be positive or negative: 2 × 2 × 2 = 8."
         },
         {
-          "question": "CV is used to compare:",
+          "question": "A point lies on the x-axis. What are its y- and z-coordinates?",
           "options": [
-            "Two data sets with same units",
-            "Two data sets with different units",
-            "Variance of single dataset",
-            "Mean of datasets"
+            "Both 0",
+            "Both 1",
+            "y = 0 only",
+            "z = 0 only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Points on the x-axis have the form (x, 0, 0)."
         },
         {
-          "question": "For a dataset with mean 40 and SD 8, CV is:",
+          "question": "A point lies in the XY-plane. What is its z-coordinate?",
           "options": [
-            "20%",
-            "32%",
-            "8%",
-            "40%"
+            "1",
+            "Equal to x",
+            "0",
+            "Equal to y"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The XY-plane is the plane z = 0."
         },
         {
-          "question": "The dataset with smaller CV is:",
+          "question": "What is the equation of the YZ-plane?",
           "options": [
-            "More variable",
-            "Same variability",
-            "Less variable",
-            "Always negative"
+            "x = 0",
+            "y = 0",
+            "z = 0",
+            "x = y"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Every point of the YZ-plane has x-coordinate 0."
         },
         {
-          "question": "For frequency data, the mean is calculated as:",
+          "question": "In which octant does the point (−3, 1, 2) lie?",
           "options": [
-            "Σ fᵢ xᵢ / Σ xᵢ",
-            "Σ xᵢ / n",
-            "Σ fᵢ / n",
-            "Σ fᵢ xᵢ / Σ fᵢ"
+            "First",
+            "Third",
+            "Fifth",
+            "Second"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Signs (−, +, +) belong to the second octant."
         },
         {
-          "question": "For grouped data, class mark is calculated as:",
+          "question": "In which octant does (−3, 1, −2) lie?",
           "options": [
-            "Lower limit + Upper limit",
-            "Lower limit × Upper limit",
-            "Upper limit - Lower limit",
-            "(Lower limit + Upper limit)/2"
+            "Second",
+            "Sixth",
+            "Seventh",
+            "Fourth"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Signs (−, +, −) belong to the sixth octant."
         },
         {
-          "question": "In frequency distribution, class width is:",
+          "question": "In which octant does (4, −2, −5) lie?",
           "options": [
-            "Lower limit",
-            "Upper limit - Lower limit",
-            "Class mark",
-            "Frequency"
+            "Fourth",
+            "Fifth",
+            "Eighth",
+            "Seventh"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Signs (+, −, −) belong to the eighth octant."
         },
         {
-          "question": "For frequency data x: 10, 20, 30 with frequencies 2, 3, 5, the mean is:",
+          "question": "In which octant are all three coordinates positive?",
           "options": [
-            "23",
-            "22",
-            "20",
-            "25"
+            "Second",
+            "First",
+            "Fifth",
+            "Eighth"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The first octant is x > 0, y > 0, z > 0."
         },
         {
-          "question": "Variance for grouped/frequency data is:",
+          "question": "What is the foot of the perpendicular from (3, −4, 5) to the XY-plane?",
           "options": [
-            "Σ(xᵢ - x̄)² / Σ fᵢ",
-            "Σ fᵢ xᵢ / n",
-            "Σ fᵢ(xᵢ - x̄)² / Σ fᵢ",
-            "Σ fᵢ(xᵢ - x̄) / Σ fᵢ"
+            "(3, −4, 0)",
+            "(0, −4, 5)",
+            "(3, 0, 5)",
+            "(0, 0, 5)"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Dropping a perpendicular to the XY-plane sets z = 0."
         },
         {
-          "question": "Cumulative frequency is:",
+          "question": "What is the foot of the perpendicular from (3, −4, 5) to the ZX-plane?",
           "options": [
-            "Frequency of each class",
-            "Frequency × Class mark",
-            "Total number of observations",
-            "Sum of all frequencies up to that class"
+            "(3, −4, 0)",
+            "(0, −4, 5)",
+            "(0, 0, 5)",
+            "(3, 0, 5)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The ZX-plane is y = 0."
         },
         {
-          "question": "In a frequency polygon, points are plotted at:",
+          "question": "What is the perpendicular distance of (3, −4, 5) from the XY-plane?",
           "options": [
-            "Class marks",
-            "Lower limits",
-            "Upper limits",
-            "Class frequencies"
+            "3",
+            "4",
+            "5",
+            "√50"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is |z|."
         },
         {
-          "question": "Histogram uses:",
+          "question": "What is the perpendicular distance of (2, −6, 7) from the YZ-plane?",
           "options": [
-            "Class marks",
-            "Frequencies",
-            "Class boundaries",
-            "Cumulative frequencies"
+            "2",
+            "6",
+            "7",
+            "√89"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is |x|."
         },
         {
-          "question": "For data with frequencies: x = 5(f=2), 10(f=3), 15(f=5), mean is:",
+          "question": "What are the coordinates of the origin in space?",
           "options": [
-            "11",
-            "11.5",
-            "12",
-            "10"
+            "(1, 1, 1)",
+            "(0, 0, 0)",
+            "(0, 0)",
+            "(0, 0, 1)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "All three coordinates are 0."
         },
         {
-          "question": "If CV₁ = 15% and CV₂ = 20%, which dataset is more consistent?",
+          "question": "Which point lies on the z-axis?",
           "options": [
-            "Cannot compare",
-            "Dataset 2",
-            "Both equal",
-            "Dataset 1"
+            "(0, −7, 0)",
+            "(−7, 0, 0)",
+            "(0, 7, 7)",
+            "(0, 0, −7)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Points on the z-axis have x = 0 and y = 0."
         },
         {
-          "question": "A frequency distribution is symmetric if:",
+          "question": "Which point lies in the YZ-plane?",
           "options": [
-            "Mean = Median = Mode",
-            "All frequencies equal",
-            "CV = 0",
-            "Range = 0"
+            "(2, 0, −3)",
+            "(2, −3, 0)",
+            "(0, 2, −3)",
+            "(1, 1, 1)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Points in the YZ-plane have x = 0."
         },
         {
-          "question": "Relative frequency is:",
+          "question": "The coordinate planes divide space into octants. What are the signs of (x, y, z) in octant VII?",
           "options": [
-            "Absolute frequency",
-            "Cumulative frequency",
-            "Frequency / Total frequency",
-            "Class width"
+            "(−, −, −)",
+            "(+, +, −)",
+            "(−, −, +)",
+            "(+, −, −)"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Octant VII is X′OY′Z′, where all coordinates are negative."
         },
         {
-          "question": "Relative frequency is expressed as:",
+          "question": "A point is on the x-axis at distance 4 from the origin on the negative side. What are its coordinates?",
           "options": [
-            "Count",
-            "Percentage or decimal",
-            "Standard deviation",
-            "Variance"
+            "(4, 0, 0)",
+            "(−4, 0, 0)",
+            "(0, −4, 0)",
+            "(0, 0, −4)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "x = −4 and the other two coordinates are 0."
         },
         {
-          "question": "For grouped data, the modal class is:",
+          "question": "What is the general form of a point in the ZX-plane?",
           "options": [
-            "Class with highest frequency",
-            "First class",
-            "Last class",
-            "Middle class"
+            "(0, y, z)",
+            "(x, y, 0)",
+            "(x, 0, 0)",
+            "(x, 0, z)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The ZX-plane is y = 0."
         },
         {
-          "question": "Empirical rule: about 68% of data lies within:",
+          "question": "Are the coordinate axes mutually perpendicular?",
           "options": [
-            "x̄ ± 2σ",
-            "x̄ ± σ",
-            "x̄ ± 3σ",
-            "x̄ ± 0.5σ"
+            "Yes, each pair of axes is perpendicular",
+            "No, only the x- and y-axes are",
+            "No, they meet at 60°",
+            "Only in the first octant"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "OX, OY and OZ are mutually perpendicular lines through O."
         },
         {
-          "question": "About 95% of data in normal distribution lies within:",
+          "question": "The point (a, b, c) is reflected in the XY-plane. What is its image?",
           "options": [
-            "x̄ ± σ",
-            "x̄ ± 3σ",
-            "x̄ ± 2σ",
-            "x̄ ± 1.5σ"
+            "(−a, −b, c)",
+            "(a, −b, c)",
+            "(a, b, −c)",
+            "(−a, b, c)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Reflection in z = 0 changes the sign of z only."
         },
         {
-          "question": "For comparing variability between heights (cm) and weights (kg), use:",
+          "question": "In which octants is the x-coordinate positive and the z-coordinate negative?",
           "options": [
-            "Standard deviation",
-            "Range",
-            "Mean deviation",
-            "Coefficient of variation"
+            "First and fourth",
+            "Second and sixth",
+            "Fifth and eighth",
+            "Fourth and seventh"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Octant V is (+, +, −) and octant VIII is (+, −, −)."
         },
         {
-          "question": "Data with CV = 5% is more uniform than data with CV =:",
+          "question": "How many coordinate planes are there in three dimensions?",
           "options": [
-            "15%",
-            "5%",
-            "3%",
-            "Cannot say"
+            "3",
+            "2",
+            "4",
+            "8"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The XY-, YZ- and ZX-planes."
         },
         {
-          "question": "Frequency density is:",
+          "question": "What is the distance of (6, −2, 3) from the z-axis?",
           "options": [
-            "Frequency × Class width",
-            "Frequency / Class width",
-            "Class width / Frequency",
-            "Frequency + Class width"
+            "3",
+            "7",
+            "√13",
+            "√40"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The distance from the z-axis is √(x² + y²) = √(36 + 4)."
         },
         {
-          "question": "A histogram is used to represent:",
+          "question": "Points with x = y = 0 form which set?",
           "options": [
-            "Categorical data",
-            "Ungrouped data",
-            "Grouped data",
-            "Time series"
+            "The XY-plane",
+            "The z-axis",
+            "The x-axis",
+            "The origin only"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Only z can vary."
         },
         {
-          "question": "For grouped data with mean 50 and SD 5, CV is:",
+          "question": "Which statement about the point (0, 5, 0) is true?",
           "options": [
-            "100%",
-            "5%",
-            "25%",
-            "10%"
+            "It lies on the x-axis",
+            "It lies in the first octant",
+            "It lies on the z-axis",
+            "It lies on the y-axis"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "x = 0 and z = 0, so it is on the y-axis (not inside any octant)."
         }
       ]
     },
     {
       "week": 38,
-      "topic": "Probability – Random Experiments, Sample Space, Events",
+      "topic": "Introduction to 3D Geometry - Distance Between Two Points",
       "questions": [
         {
-          "question": "A random experiment is:",
+          "question": "What is the distance between (2, 3, 5) and (4, 3, 1)?",
           "options": [
-            "Experiment with known outcome",
-            "Repeated measurement",
-            "Experiment whose outcome cannot be predicted",
-            "Calculation"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The sample space of a coin toss is:",
-          "options": [
-            "{H, T}",
-            "{T}",
-            "{H}",
-            "{H, H, T}"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sample space of rolling a die is:",
-          "options": [
-            "{1, 2}",
-            "{0, 1, 2, 3, 4, 5, 6}",
-            "{1, 2, 3, 4, 5, 6}",
-            "{1}"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "An event is a:",
-          "options": [
-            "Outcome of experiment",
-            "Subset of sample space",
-            "Certain outcome",
-            "Impossible outcome"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The number of sample points when tossing two coins is:",
-          "options": [
-            "2",
-            "8",
-            "3",
+            "√24",
+            "2√5",
+            "6",
             "4"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "√(4 + 0 + 16) = √20 = 2√5."
         },
         {
-          "question": "In a dice roll, the event 'getting an even number' consists of:",
+          "question": "What is the distance of (2, 3, 6) from the origin?",
           "options": [
-            "{1, 3, 5}",
-            "{2, 4, 6}",
-            "{1, 2, 3}",
-            "{4, 5, 6}"
+            "7",
+            "11",
+            "√11",
+            "49"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "√(4 + 9 + 36) = √49."
         },
         {
-          "question": "The number of outcomes in the sample space when one card is drawn from a deck of 52 is:",
+          "question": "What is the distance between (−3, 7, 2) and (2, 4, −1)?",
           "options": [
-            "13",
+            "√35",
+            "43",
+            "√13",
+            "√43"
+          ],
+          "answer": "D",
+          "explanation": "√(25 + 9 + 9) = √43."
+        },
+        {
+          "question": "What is the distance between (−1, 3, −4) and (1, −3, 4)?",
+          "options": [
+            "√26",
             "26",
-            "4",
-            "52"
+            "2√26",
+            "4√13"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "√(4 + 36 + 64) = √104 = 2√26."
         },
         {
-          "question": "The probability of an impossible event is:",
+          "question": "What is the distance between (2, −1, 3) and (−2, 1, 3)?",
+          "options": [
+            "2√5",
+            "√32",
+            "4",
+            "√8"
+          ],
+          "answer": "A",
+          "explanation": "√(16 + 4 + 0) = √20 = 2√5."
+        },
+        {
+          "question": "Are (−2, 3, 5), (1, 2, 3) and (7, 0, −1) collinear?",
+          "options": [
+            "No, they form a right triangle",
+            "Yes, since AB + BC = AC",
+            "No, they form an equilateral triangle",
+            "Cannot be decided"
+          ],
+          "answer": "B",
+          "explanation": "AB = √14, BC = √56 = 2√14, AC = √126 = 3√14, so AB + BC = AC."
+        },
+        {
+          "question": "What kind of triangle has vertices (0, 7, −10), (1, 6, −6) and (4, 9, −6)?",
+          "options": [
+            "Equilateral",
+            "Scalene and right-angled",
+            "Degenerate (collinear)",
+            "Isosceles"
+          ],
+          "answer": "D",
+          "explanation": "AB = √(1 + 1 + 16) = √18, BC = √(9 + 9 + 0) = √18 and AC = √(16 + 4 + 16) = 6. Two sides are equal."
+        },
+        {
+          "question": "Is the triangle with vertices (0, 7, 10), (−1, 6, 6) and (−4, 9, 6) right-angled?",
+          "options": [
+            "No, it has no right angle",
+            "Yes, at (0, 7, 10)",
+            "Yes, at (−1, 6, 6)",
+            "Yes, at (−4, 9, 6)"
+          ],
+          "answer": "C",
+          "explanation": "AB² = 18, BC² = 18, AC² = 36 = AB² + BC², so the right angle is at B."
+        },
+        {
+          "question": "Find x if the distance between (5, −1, 7) and (x, 5, 1) is 9.",
+          "options": [
+            "2 or 8",
+            "2 only",
+            "8 only",
+            "−2 or −8"
+          ],
+          "answer": "A",
+          "explanation": "(x − 5)² + 36 + 36 = 81 gives (x − 5)² = 9, so x = 8 or 2."
+        },
+        {
+          "question": "What is the distance of (3, −4, 0) from the origin?",
+          "options": [
+            "7",
+            "5",
+            "1",
+            "25"
+          ],
+          "answer": "B",
+          "explanation": "√(9 + 16 + 0)."
+        },
+        {
+          "question": "Which point is equidistant from (1, 2, 3) and (3, 2, −1)? Test (2, 2, 1).",
+          "options": [
+            "(2, 2, 1) is closer to (1, 2, 3)",
+            "(2, 2, 1) is closer to (3, 2, −1)",
+            "No point is equidistant",
+            "(2, 2, 1) is equidistant from both"
+          ],
+          "answer": "D",
+          "explanation": "Both distances are √(1 + 0 + 4) = √5."
+        },
+        {
+          "question": "The locus of points equidistant from (1, 2, 3) and (3, 2, −1) has equation",
+          "options": [
+            "x − 2z = 0",
+            "x + 2z = 0",
+            "x − 2y = 0",
+            "2x − z = 0"
+          ],
+          "answer": "A",
+          "explanation": "(x − 1)² + (z − 3)² = (x − 3)² + (z + 1)² simplifies to 4x − 8z = 0, that is x − 2z = 0."
+        },
+        {
+          "question": "What is the distance between (1, 1, 1) and (1, 1, 1)?",
           "options": [
             "1",
-            "0.5",
+            "√3",
             "0",
-            "Undefined"
+            "3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A point is at distance 0 from itself."
         },
         {
-          "question": "The probability of a certain event is:",
+          "question": "Find the distance between (a, 0, 0) and (0, a, 0) for a > 0.",
           "options": [
-            "1",
-            "0.5",
-            "0",
-            "Undefined"
+            "2a",
+            "a",
+            "a√2",
+            "a√3"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "√(a² + a² + 0)."
         },
         {
-          "question": "For mutually exclusive events A and B, A ∩ B =:",
+          "question": "The vertices of a triangle are (3, 2, 0), (5, 3, 2) and (−9, 6, −3). What is the length of the side joining the first two?",
           "options": [
-            "A ∪ B",
-            "S (sample space)",
-            "∅ (empty set)",
-            "A"
+            "3",
+            "√14",
+            "9",
+            "5"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "√(4 + 1 + 4) = 3."
         },
         {
-          "question": "The complementary event to A is denoted by:",
+          "question": "What is the distance of the point (1, 2, 2) from the origin?",
           "options": [
-            "A'",
-            "A²",
-            "A-1",
-            "-A"
+            "5",
+            "√5",
+            "9",
+            "3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√(1 + 4 + 4) = √9 = 3."
         },
         {
-          "question": "P(A) + P(A') =:",
+          "question": "What is the distance of (−3, 4, −12) from the origin?",
           "options": [
-            "0",
-            "A",
-            "2",
-            "1"
+            "19",
+            "13",
+            "√19",
+            "11"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "√(9 + 16 + 144) = √169."
         },
         {
-          "question": "When tossing a die, P(even number) =:",
+          "question": "The point (x, 0, 0) on the x-axis is equidistant from (1, 2, 3) and (3, 5, −2). What is x?",
           "options": [
-            "1/3",
-            "1/2",
-            "2/3",
-            "1/6"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The number of outcomes when tossing 3 coins is:",
-          "options": [
-            "2",
+            "−6",
             "4",
-            "8",
+            "2",
             "6"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(x − 1)² + 4 + 9 = (x − 3)² + 25 + 4 gives −2x + 14 = −6x + 38, so 4x = 24 and x = 6."
         },
         {
-          "question": "The sample space of rolling two dice has:",
+          "question": "A cube has edge 2 with one corner at the origin and edges along the positive axes. What is the length of its main diagonal?",
           "options": [
-            "6 outcomes",
-            "36 outcomes",
-            "12 outcomes",
-            "18 outcomes"
+            "2√2",
+            "2√3",
+            "6",
+            "4"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "From (0, 0, 0) to (2, 2, 2): √(4 + 4 + 4)."
         },
         {
-          "question": "P(getting a head) in a fair coin toss =:",
+          "question": "For a cuboid with edges 3, 4 and 12 along the axes from the origin, what is the length of the diagonal?",
           "options": [
-            "0",
-            "1/4",
-            "1",
-            "1/2"
+            "13",
+            "19",
+            "√19",
+            "12"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "√(9 + 16 + 144) = 13."
         },
         {
-          "question": "In drawing a card, P(red card) =:",
+          "question": "Are the points (0, 0, 0), (1, 1, 1) and (2, 2, 2) collinear?",
           "options": [
-            "1/2",
-            "1/4",
-            "1/13",
-            "1/26"
+            "No, they form an isosceles triangle",
+            "No, they form a right triangle",
+            "Yes",
+            "Cannot be decided"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Distances √3, √3 and 2√3: √3 + √3 = 2√3."
         },
         {
-          "question": "Events A and B are independent if:",
+          "question": "What is the perimeter of the triangle with vertices (0, 0, 0), (3, 0, 0) and (0, 4, 0)?",
           "options": [
-            "A ∩ B = ∅",
-            "A ⊂ B",
-            "P(A ∩ B) = P(A) × P(B)",
-            "A ∪ B = S"
+            "12",
+            "7",
+            "10",
+            "14"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Sides 3, 4 and 5."
         },
         {
-          "question": "The sample space is also known as:",
+          "question": "Which equation describes all points at distance 5 from the origin?",
           "options": [
-            "Universal set",
-            "Event",
-            "Outcome",
-            "Complement"
+            "x + y + z = 5",
+            "x² + y² = 25",
+            "x² + y² + z² = 5",
+            "x² + y² + z² = 25"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "This is the sphere of radius 5 centred at the origin."
         },
         {
-          "question": "An event with probability 0.3 is:",
+          "question": "The distance of (x, y, z) from the x-axis is",
           "options": [
-            "Certain",
-            "Possible but not certain",
-            "Impossible",
-            "Complementary to 0.7"
+            "√(x² + y²)",
+            "√(y² + z²)",
+            "|x|",
+            "√(x² + z²)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The foot of the perpendicular on the x-axis is (x, 0, 0)."
         },
         {
-          "question": "When drawing from a deck, P(face card) =:",
+          "question": "What is the distance between (1, −3, 4) and (−4, 1, 2)?",
           "options": [
-            "1/13",
-            "4/13",
-            "2/13",
-            "3/13"
+            "√41",
+            "5",
+            "3√5",
+            "√29"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "P(getting 7 on a die) =:",
-          "options": [
-            "1/6",
-            "1/7",
-            "1",
-            "0"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For an event A, if P(A) = 0.4, then P(A') =:",
-          "options": [
-            "0.4",
-            "0.5",
-            "0.6",
-            "1.4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The set of all possible outcomes of an experiment is called:",
-          "options": [
-            "Event",
-            "Sample space",
-            "Outcome",
-            "Trial"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For two coins, the event 'at least one head' is:",
-          "options": [
-            "{HH, HT, TH}",
-            "{HT, TH}",
-            "{HH}",
-            "{TT}"
-          ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "√(25 + 16 + 4) = √45 = 3√5."
         }
       ]
     },
