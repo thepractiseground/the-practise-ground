@@ -85401,1025 +85401,1125 @@
     },
     {
       "week": 16,
-      "topic": "Permutations & Combinations – Mixed Problems",
+      "topic": "Complex Numbers - Modulus, Conjugate, Inverse and Division",
       "questions": [
         {
-          "question": "In how many ways can 4 boys and 3 girls be arranged in a row?",
+          "question": "What is the conjugate of 3 − 4i?",
           "options": [
-            "4! × 3!",
-            "7!",
-            "7! × 2",
-            "35"
+            "3 + 4i",
+            "−3 + 4i",
+            "−3 − 4i",
+            "4 − 3i"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Change the sign of the imaginary part."
         },
         {
-          "question": "Number of ways to choose a committee of 3 from 5 men and 4 women:",
+          "question": "What is |3 − 4i|?",
           "options": [
-            "P(9, 3)",
-            "C(5, 3) + C(4, 3)",
-            "C(5, 3) × C(4, 3)",
-            "C(9, 3)"
+            "7",
+            "1",
+            "25",
+            "5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "√(3² + (−4)²) = √25 = 5."
         },
         {
-          "question": "Number of ways to arrange the word ARRANGE (with 2 R's and 2 A's):",
+          "question": "For any complex z, what is z z̄?",
           "options": [
-            "7! / (2! × 2!)",
-            "7! / 2!",
-            "7!",
-            "7 × 6 × 5"
+            "|z|",
+            "|z|²",
+            "2 Re(z)",
+            "z²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(a + ib)(a − ib) = a² + b²."
         },
         {
-          "question": "From 5 English and 3 Maths books, ways to choose 2 English and 1 Maths:",
+          "question": "What is the multiplicative inverse of 4 − 3i?",
           "options": [
-            "C(5, 2) + C(3, 1)",
-            "C(5, 2) × C(3, 1)",
-            "P(5, 2) + P(3, 1)",
-            "C(8, 3)"
+            "(4 − 3i)/25",
+            "(4 + 3i)/5",
+            "(4 + 3i)/25",
+            "−4 + 3i"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "z⁻¹ = z̄/|z|² = (4 + 3i)/(16 + 9)."
         },
         {
-          "question": "If P(n, r) / C(n, r) = 24, then r equals:",
+          "question": "What is 1/i?",
+          "options": [
+            "i",
+            "−i",
+            "1",
+            "−1"
+          ],
+          "answer": "B",
+          "explanation": "1/i = i/i² = −i."
+        },
+        {
+          "question": "Write (5 + √2 i)/(1 − √2 i) in the form a + ib.",
+          "options": [
+            "1 + 2√2 i",
+            "1 − 2√2 i",
+            "3 + √2 i",
+            "5/3 + √2 i"
+          ],
+          "answer": "A",
+          "explanation": "Multiply by (1 + √2 i)/(1 + √2 i): numerator 5 + 5√2 i + √2 i + 2i² = 3 + 6√2 i, denominator 1 + 2 = 3."
+        },
+        {
+          "question": "What is (3 + 2i)/(1 + i)?",
+          "options": [
+            "5/2 + i/2",
+            "3 + 2i",
+            "1/2 + 5i/2",
+            "5/2 − i/2"
+          ],
+          "answer": "D",
+          "explanation": "Multiply by (1 − i): (3 + 2i)(1 − i) = 3 − 3i + 2i + 2 = 5 − i, and (1 + i)(1 − i) = 2."
+        },
+        {
+          "question": "What is the conjugate of (3 − 2i)(2 + 3i)?",
+          "options": [
+            "12 + 5i",
+            "−12 − 5i",
+            "12 − 5i",
+            "6 − 6i"
+          ],
+          "answer": "C",
+          "explanation": "(3 − 2i)(2 + 3i) = 6 + 9i − 4i + 6 = 12 + 5i; its conjugate is 12 − 5i."
+        },
+        {
+          "question": "Which property of conjugates is correct?",
+          "options": [
+            "(z₁ + z₂)‾ = z̄₁ + z̄₂",
+            "(z₁ + z₂)‾ = z̄₁ − z̄₂",
+            "(z₁z₂)‾ = z̄₁ + z̄₂",
+            "(z̄)‾ = −z"
+          ],
+          "answer": "A",
+          "explanation": "Conjugation respects sums and products, and conjugating twice returns z."
+        },
+        {
+          "question": "Which property of the modulus is correct?",
+          "options": [
+            "|z₁ + z₂| = |z₁| + |z₂| always",
+            "|z₁z₂| = |z₁||z₂|",
+            "|z₁z₂| = |z₁| + |z₂|",
+            "|z₁/z₂| = |z₁| − |z₂|"
+          ],
+          "answer": "B",
+          "explanation": "The modulus of a product is the product of the moduli. For sums equality holds only in special cases."
+        },
+        {
+          "question": "What is |(1 + i)(2 + i)|?",
+          "options": [
+            "10",
+            "√5",
+            "√2 + √5",
+            "√10"
+          ],
+          "answer": "D",
+          "explanation": "|1 + i| × |2 + i| = √2 × √5."
+        },
+        {
+          "question": "What is |(1 + i)/(1 − i)|?",
+          "options": [
+            "2",
+            "√2",
+            "1",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "|1 + i| = |1 − i| = √2."
+        },
+        {
+          "question": "What is (1 + i)/(1 − i)?",
+          "options": [
+            "i",
+            "−i",
+            "1",
+            "1 + i"
+          ],
+          "answer": "A",
+          "explanation": "(1 + i)²/((1 − i)(1 + i)) = 2i/2."
+        },
+        {
+          "question": "What is the modulus of −5i?",
+          "options": [
+            "−5",
+            "5",
+            "25",
+            "√5"
+          ],
+          "answer": "B",
+          "explanation": "|0 − 5i| = √(0 + 25) = 5. A modulus is never negative."
+        },
+        {
+          "question": "When is z = z̄?",
+          "options": [
+            "When z is purely imaginary",
+            "Never",
+            "When |z| = 1",
+            "When z is real"
+          ],
+          "answer": "D",
+          "explanation": "a + ib = a − ib forces b = 0."
+        },
+        {
+          "question": "When is z = −z̄ (for z ≠ 0)?",
+          "options": [
+            "When z is purely imaginary",
+            "When z is real",
+            "For every complex z",
+            "When |z| = 1"
+          ],
+          "answer": "A",
+          "explanation": "a + ib = −a + ib forces a = 0."
+        },
+        {
+          "question": "What is z + z̄ for z = a + ib?",
+          "options": [
+            "2ib",
+            "0",
+            "2a",
+            "a² + b²"
+          ],
+          "answer": "C",
+          "explanation": "(a + ib) + (a − ib) = 2a = 2 Re(z)."
+        },
+        {
+          "question": "What is the multiplicative inverse of −i?",
+          "options": [
+            "−i",
+            "1",
+            "i",
+            "−1"
+          ],
+          "answer": "C",
+          "explanation": "(−i)(i) = −i² = 1."
+        },
+        {
+          "question": "What is the multiplicative inverse of √5 + 3i?",
+          "options": [
+            "(√5 − 3i)/14",
+            "(√5 + 3i)/14",
+            "(√5 − 3i)/8",
+            "(√5 − 3i)/√14"
+          ],
+          "answer": "A",
+          "explanation": "|z|² = 5 + 9 = 14, so z⁻¹ = (√5 − 3i)/14."
+        },
+        {
+          "question": "If |z| = 3, what is z z̄?",
           "options": [
             "3",
-            "24",
-            "4",
-            "6"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to seat 5 men and 4 women in a row such that no two women sit together:",
-          "options": [
-            "5! × C(6, 4)",
-            "5! × P(6, 4)",
-            "4! × 5!",
-            "9!"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Ways to choose 3 consonants from {B, C, D, F, G} and 2 vowels from {A, E, I}:",
-          "options": [
-            "C(5, 3) + C(3, 2)",
-            "8!",
-            "P(5, 3) + P(3, 2)",
-            "C(5, 3) × C(3, 2)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Number of ways to distribute 10 identical items to 3 distinct people:",
-          "options": [
-            "C(12, 2)",
-            "C(10, 3)",
-            "10^3",
-            "3^10"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "From a group of 7 people, select a president and a committee of 3 (president not in committee):",
-          "options": [
-            "P(7, 3)",
-            "C(7, 1) × C(7, 3)",
-            "7 × C(6, 3)",
-            "C(7, 4)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of 5-digit numbers with distinct digits from {1, 2, 3, 4, 5, 6, 7}:",
-          "options": [
-            "P(7, 5)",
-            "C(7, 5)",
-            "5^7",
-            "7!"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Ways to select 3 cards from a deck of 52 (order matters):",
-          "options": [
-            "C(52, 3)",
-            "52^3",
-            "P(52, 3)",
-            "C(52, 3) × 2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of ways to arrange 3 red, 2 blue, 1 green balls in a row:",
-          "options": [
-            "6!",
-            "6! / 3!",
-            "6 × 5 × 4",
-            "6! / (3! × 2!)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "From 8 people, select 2 for a duet (order doesn't matter):",
-          "options": [
-            "P(8, 2)",
-            "C(8, 2)",
-            "8^2",
-            "C(8, 1)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Number of subsets of a set with n elements:",
-          "options": [
-            "C(n, 1)",
-            "n!",
-            "2^n",
-            "P(n, n)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Ways to choose president, vice-president, and treasurer from 10 people:",
-          "options": [
-            "P(10, 3)",
-            "C(10, 3)",
-            "10^3",
-            "10 + 9 + 8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of ways to select 2 items from 6 items where order matters:",
-          "options": [
-            "C(6, 2)",
-            "6 - 2",
-            "6 + 2",
-            "P(6, 2)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Ways to distribute 5 distinct gifts to 3 distinct children:",
-          "options": [
-            "C(5, 3)",
-            "3^5",
-            "P(5, 3)",
-            "C(7, 2)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Number of permutations of {A, B, C, D} taken 2 at a time:",
-          "options": [
             "6",
-            "24",
-            "12",
-            "4"
+            "√3",
+            "9"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "z z̄ = |z|² = 9."
         },
         {
-          "question": "From 10 people, ways to form a committee of 4 without any restriction:",
+          "question": "What is (2 − 3i)²?",
           "options": [
-            "P(10, 4)",
-            "10 × 4",
-            "10^4",
-            "C(10, 4)"
+            "13 − 12i",
+            "−5 − 12i",
+            "4 − 9i",
+            "−5 + 12i"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "4 − 12i + 9i² = 4 − 12i − 9."
         },
         {
-          "question": "Number of ways to choose 5 cards from a deck keeping order:",
+          "question": "What is (1 − i)/(1 + i) + (1 + i)/(1 − i)?",
           "options": [
-            "C(52, 5)",
-            "P(52, 5)",
-            "52 × 5",
-            "C(52, 5) × 5"
+            "2",
+            "2i",
+            "−2",
+            "0"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(1 − i)/(1 + i) = −i and (1 + i)/(1 − i) = i."
         },
         {
-          "question": "Ways to arrange 2 identical red and 3 identical blue balls:",
+          "question": "If a + ib = (x + i)²/(2x² + 1), what is a² + b²?",
           "options": [
-            "C(5, 2)",
-            "5!",
-            "5! / 2!",
-            "P(5, 2)"
+            "(x² + 1)/(2x² + 1)",
+            "(x² + 1)²/(2x² + 1)²",
+            "1",
+            "(x² − 1)²/(2x² + 1)²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "a² + b² = |a + ib|² = |x + i|⁴/(2x² + 1)² = (x² + 1)²/(2x² + 1)²."
         },
         {
-          "question": "From 6 books, select 3 and arrange them on a shelf:",
+          "question": "What is |z̄| compared with |z|?",
           "options": [
-            "C(6, 3)",
-            "P(6, 3)",
-            "6^3",
-            "C(6, 3) × 2"
+            "They are equal",
+            "|z̄| = −|z|",
+            "|z̄| = 1/|z|",
+            "|z̄| = |z|²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "a − ib and a + ib both have modulus √(a² + b²)."
         },
         {
-          "question": "Number of ways to choose 2 red balls from 5 and 1 blue from 3:",
+          "question": "Find the real numbers x and y if (x − iy)(3 + 5i) is the conjugate of −6 − 24i.",
           "options": [
-            "C(5, 2) × C(3, 1)",
-            "C(5, 2) + C(3, 1)",
-            "P(5, 2) + P(3, 1)",
-            "C(8, 3)"
+            "x = −3, y = 3",
+            "x = 3, y = 3",
+            "x = 3, y = −3",
+            "x = −3, y = −3"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "If C(n, 2) = 21 and C(n, 3) = 35, then n equals:",
-          "options": [
-            "6",
-            "9",
-            "8",
-            "7"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Number of 4-digit numbers where all digits are different:",
-          "options": [
-            "4000",
-            "5040",
-            "4536",
-            "9000"
-          ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "(x − iy)(3 + 5i) = (3x + 5y) + i(5x − 3y) = −6 + 24i, so 3x + 5y = −6 and 5x − 3y = 24, giving x = 3, y = −3."
         }
       ]
     },
     {
       "week": 17,
-      "topic": "Binomial Theorem – Statement & General Term",
+      "topic": "Complex Numbers - The Argand Plane and Geometric Meaning",
       "questions": [
         {
-          "question": "The binomial theorem expansion of (a + b)^n has how many terms?",
+          "question": "Which point represents 3 − 2i in the Argand plane?",
           "options": [
-            "n",
-            "2n",
-            "n - 1",
-            "n + 1"
+            "(−2, 3)",
+            "(3, 2)",
+            "(3, −2)",
+            "(−3, 2)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "x + iy corresponds to the point (x, y)."
         },
         {
-          "question": "The general term, i.e. the (r+1)th term, in the expansion of (a + b)^n is:",
+          "question": "Where do purely imaginary numbers lie in the Argand plane?",
           "options": [
-            "T_(r+1) = P(n, r) a^(n-r) b^r",
-            "T_(r+1) = C(n, r) a^r b^(n-r)",
-            "T_(r+1) = C(n, r) a^(n-r) b^r",
-            "T_(r+1) = n! a^r b^(n-r)"
+            "On the imaginary (vertical) axis",
+            "On the real (horizontal) axis",
+            "On the line y = x",
+            "Inside the unit circle only"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "They have real part 0, so their points are (0, y)."
         },
         {
-          "question": "(x + y)^2 expands to:",
+          "question": "Where do real numbers lie in the Argand plane?",
           "options": [
-            "x^2 + 2xy + y^2",
-            "x^2 + xy + y^2",
-            "x^2 + y^2",
-            "x^2 - 2xy + y^2"
+            "On the imaginary (vertical) axis",
+            "On the real (horizontal) axis",
+            "On the line y = −x",
+            "Only at the origin (0, 0)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Real numbers have imaginary part 0: points (x, 0)."
         },
         {
-          "question": "(x + y)^3 expands to:",
+          "question": "What does |z| represent in the Argand plane?",
           "options": [
-            "x^3 + 3x^2y^2 + y^3",
-            "x^3 + y^3",
-            "x^3 + 3xy + y^3",
-            "x^3 + 3x^2y + 3xy^2 + y^3"
+            "The x-coordinate of z",
+            "The angle z makes with the real axis",
+            "The area of a triangle",
+            "The distance of z from the origin"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "|x + iy| = √(x² + y²), the distance from (0, 0) to (x, y)."
         },
         {
-          "question": "The coefficient of x^2 in (x + 2)^4 is:",
+          "question": "How is z̄ related to z in the Argand plane?",
           "options": [
-            "24",
+            "It is the reflection in the imaginary axis",
+            "It is the reflection in the origin",
+            "It is the reflection of z in the real axis",
+            "It is the same point"
+          ],
+          "answer": "C",
+          "explanation": "x − iy is the point (x, −y)."
+        },
+        {
+          "question": "How is −z related to z in the Argand plane?",
+          "options": [
+            "It is the reflection of z in the origin",
+            "It is the reflection in the real axis",
+            "It is the reflection in the imaginary axis",
+            "It is the same point"
+          ],
+          "answer": "A",
+          "explanation": "−x − iy is the point (−x, −y)."
+        },
+        {
+          "question": "In which quadrant does −2 + 5i lie?",
+          "options": [
+            "First",
+            "Second",
+            "Third",
+            "Fourth"
+          ],
+          "answer": "B",
+          "explanation": "The point (−2, 5) has negative x and positive y."
+        },
+        {
+          "question": "What is the distance between the points representing 1 + 2i and 4 + 6i?",
+          "options": [
+            "7",
+            "25",
+            "√7",
+            "5"
+          ],
+          "answer": "D",
+          "explanation": "|(4 + 6i) − (1 + 2i)| = |3 + 4i| = 5."
+        },
+        {
+          "question": "What set of points satisfies |z| = 2?",
+          "options": [
+            "A circle with centre 0 and radius 2",
+            "A line through the origin",
+            "The single point (2, 0)",
+            "A circle with centre 0, radius 4"
+          ],
+          "answer": "A",
+          "explanation": "All points at distance 2 from the origin."
+        },
+        {
+          "question": "What set of points satisfies |z − (1 + i)| = 3?",
+          "options": [
+            "A circle with centre (−1, −1) and radius 3",
+            "A circle with centre (1, 1) and radius 9",
+            "A circle with centre (1, 1) and radius 3",
+            "A line through (1, 1)"
+          ],
+          "answer": "C",
+          "explanation": "|z − z₀| = r is the circle of radius r centred at z₀."
+        },
+        {
+          "question": "If z = 3 + 4i, where is the point iz?",
+          "options": [
+            "(4, −3)",
+            "(3, 4)",
+            "(−4, 3)",
+            "(−3, −4)"
+          ],
+          "answer": "C",
+          "explanation": "iz = 3i + 4i² = −4 + 3i. Multiplying by i turns a point 90° anticlockwise about the origin."
+        },
+        {
+          "question": "Which number is closest to the origin?",
+          "options": [
+            "1 − i",
+            "2 + i",
+            "−3",
+            "2i − 2"
+          ],
+          "answer": "A",
+          "explanation": "Moduli: |1 − i| = √2, |2 + i| = √5, |−3| = 3, |−2 + 2i| = √8."
+        },
+        {
+          "question": "The points z and z̄ coincide exactly when",
+          "options": [
+            "z is purely imaginary",
+            "|z| = 1",
+            "z = i",
+            "z is real"
+          ],
+          "answer": "D",
+          "explanation": "Reflection in the real axis leaves only points on that axis fixed."
+        },
+        {
+          "question": "What is the distance between z and z̄ for z = 2 + 3i?",
+          "options": [
+            "3",
             "6",
             "4",
-            "36"
+            "√13"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "z − z̄ = 6i, and |6i| = 6."
         },
         {
-          "question": "The coefficient of x^3 in (x + 1)^5 is:",
+          "question": "In general, the points 0, z, z + w and w form which figure?",
           "options": [
-            "1",
-            "5",
+            "A circle",
+            "A straight line",
+            "A right triangle always",
+            "A parallelogram"
+          ],
+          "answer": "D",
+          "explanation": "Adding complex numbers follows the parallelogram law for vectors."
+        },
+        {
+          "question": "What is the modulus of the complex number represented by the point (−6, 8)?",
+          "options": [
+            "14",
             "10",
-            "20"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In the expansion of (a + b)^n, the (r+1)th term is:",
-          "options": [
-            "C(n, r-1) a^(n-r) b^r",
-            "C(n, r) a^(n-r) b^r",
-            "C(n, r) a^r b^(n-r)",
-            "C(n, r+1) a^(n-r) b^r"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The number of terms in the expansion of (x + y)^10 is:",
-          "options": [
-            "10",
-            "9",
-            "12",
-            "11"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The first term in (x + 2)^4 is:",
-          "options": [
-            "x^4",
-            "16",
-            "8x^3",
-            "4x^4"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The last term in (x + y)^5 is:",
-          "options": [
-            "x",
-            "y^5",
-            "5xy^4",
-            "xy"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The expansion of (1 + x)^n has ____ terms:",
-          "options": [
-            "n",
-            "n - 1",
-            "n + 1",
-            "2n"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The middle term of (x + y)^6 is the ____th term:",
-          "options": [
-            "3rd",
-            "4th",
-            "5th",
-            "6th"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In (a + b)^n, the coefficient of the first term is:",
-          "options": [
-            "0",
-            "n!",
-            "n",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In (a + b)^n, the coefficient of the last term is:",
-          "options": [
-            "0",
-            "n",
-            "1",
-            "n!"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The sum of binomial coefficients in (a + b)^n is:",
-          "options": [
-            "2^n",
-            "n",
-            "n!",
-            "n(n+1)/2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The power of x in the 4th term of (x + a)^5 is:",
-          "options": [
-            "1",
-            "4",
-            "3",
-            "2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The coefficient of x^3 in (2x + 1)^5 is:",
-          "options": [
-            "10",
-            "80",
-            "40",
-            "160"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The general term formula uses:",
-          "options": [
-            "Permutation",
-            "Combination",
-            "Factorial",
-            "Logarithms"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In the expansion of (x - y)^4, the signs of terms are:",
-          "options": [
-            "Alternating",
-            "All positive",
-            "All negative",
-            "Random"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The coefficient of ab in (a + b)^2 is:",
-          "options": [
-            "0",
-            "1",
             "2",
-            "4"
+            "100"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "√(36 + 64) = 10."
         },
         {
-          "question": "The 5th term in (x + y)^7 is:",
+          "question": "Which statement about |z₁ + z₂| is always true?",
           "options": [
-            "T_4 = C(7, 4) x^3 y^4",
-            "T_5 = C(7, 4) x^3 y^4",
-            "T_4 = C(7, 4) x^4 y^3",
-            "T_5 = C(7, 5) x^2 y^5"
+            "|z₁ + z₂| ≤ |z₁| + |z₂|",
+            "|z₁ + z₂| = |z₁| + |z₂|",
+            "|z₁ + z₂| ≥ |z₁| + |z₂|",
+            "|z₁ + z₂| = |z₁||z₂|"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This is the triangle inequality: one side of a triangle is at most the sum of the other two."
         },
         {
-          "question": "(a - b)^3 expands to:",
+          "question": "For z = x + iy, what does Re(z) > 0 describe?",
           "options": [
-            "a^3 - b^3",
-            "a^3 + 3a^2b + 3ab^2 + b^3",
-            "a^3 - 3a^2b + 3ab^2 - b^3",
-            "a^3 - 3ab - b^3"
+            "The half-plane above the real axis",
+            "The inside of the unit circle",
+            "The half-plane to the right of the imaginary axis",
+            "The positive real axis only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Re(z) = x > 0 means points with positive x-coordinate."
         },
         {
-          "question": "The coefficient of x^0 in (x + 1/x)^4 is:",
+          "question": "Which equation has no real solution, so that its roots must be found among complex numbers?",
           "options": [
-            "1",
-            "4",
-            "C(4, 1)",
-            "6"
+            "x² + 4 = 0",
+            "x² − 4 = 0",
+            "x² − 4x + 4 = 0",
+            "x² − 5x + 6 = 0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x² = −4 has no real solution. Its roots ±2i are complex numbers."
         },
         {
-          "question": "If (1 + x)^n = 1 + nx + ... , the second term coefficient is:",
+          "question": "Which numbers are the square roots of −9?",
           "options": [
-            "1",
-            "n²",
-            "n!",
-            "n"
+            "3 and −3",
+            "9i and −9i",
+            "Only 3i",
+            "3i and −3i"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(3i)² = 9i² = −9 and (−3i)² = −9."
         },
         {
-          "question": "The power of x in the (r+1)th term of (x^2 + 1/x)^6 is:",
+          "question": "If |z| = 1, then 1/z equals",
           "options": [
-            "12 - 3r",
-            "2r",
-            "6 - r",
-            "12 - 2r"
+            "z",
+            "z̄",
+            "−z",
+            "|z|²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1/z = z̄/|z|² = z̄ when |z| = 1."
+        },
+        {
+          "question": "The point representing (1 + i)² lies on which axis?",
+          "options": [
+            "The real axis",
+            "The line y = x",
+            "The imaginary axis",
+            "The line y = −x"
+          ],
+          "answer": "C",
+          "explanation": "(1 + i)² = 2i, the point (0, 2)."
+        },
+        {
+          "question": "What is |z − z̄| for z = a + ib?",
+          "options": [
+            "2|a|",
+            "2|b|",
+            "0",
+            "a² + b²"
+          ],
+          "answer": "B",
+          "explanation": "z − z̄ = 2ib, whose modulus is 2|b|."
+        },
+        {
+          "question": "If z₁ = 2 + i and z₂ = −1 + 3i, which point represents z₁ + z₂?",
+          "options": [
+            "(1, 4)",
+            "(3, −2)",
+            "(1, 2)",
+            "(−2, 3)"
+          ],
+          "answer": "A",
+          "explanation": "z₁ + z₂ = 1 + 4i."
+        },
+        {
+          "question": "Which describes the set |z − 1| = |z + 1|?",
+          "options": [
+            "The real axis",
+            "A circle of radius 1",
+            "The point 0 only",
+            "The imaginary axis"
+          ],
+          "answer": "D",
+          "explanation": "Points equidistant from 1 and −1 lie on the perpendicular bisector of the segment joining them: the line x = 0."
         }
       ]
     },
     {
       "week": 18,
-      "topic": "Binomial Theorem – Applications & Middle Term",
+      "topic": "Linear Inequalities - Rules and Algebraic Solutions in One Variable",
       "questions": [
         {
-          "question": "The middle term(s) of (a + b)^5 is/are:",
+          "question": "Solve 3x − 5 < 7 for real x.",
           "options": [
-            "3rd",
-            "2nd and 4th",
-            "2nd and 3rd",
-            "3rd and 4th"
+            "x > 4",
+            "x < 2/3",
+            "x < 12",
+            "x < 4"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Add 5: 3x < 12. Divide by 3: x < 4."
         },
         {
-          "question": "The middle term of (x + y)^6 is the ____ term:",
+          "question": "Solve −2x > 6 for real x.",
           "options": [
-            "3rd",
-            "5th",
-            "4th",
-            "6th"
+            "x < −3",
+            "x > −3",
+            "x < 3",
+            "x > 3"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Dividing by −2 reverses the sign: x < −3."
         },
         {
-          "question": "For (a + b)^n with even n, the number of middle terms is:",
+          "question": "What are the solutions of 30x < 200 when x is a natural number?",
           "options": [
-            "n/2 + 1",
-            "2",
-            "n/2",
-            "1"
+            "{1, 2, 3, 4, 5, 6, 7}",
+            "{0, 1, 2, 3, 4, 5, 6}",
+            "{1, 2, 3, 4, 5, 6}",
+            "{6}"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "x < 20/3 ≈ 6.67, and natural numbers start at 1."
         },
         {
-          "question": "For (a + b)^n with odd n, the number of middle terms is:",
+          "question": "What are the solutions of 30x < 200 when x is an integer?",
           "options": [
-            "1",
-            "2",
-            "(n+1)/2",
-            "n"
+            "{1, 2, 3, 4, 5, 6}",
+            "{0, 1, 2, 3, 4, 5, 6}",
+            "{…, −1, 0, 1, …, 6}",
+            "{…, −1, 0, 1, …, 7}"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Every integer below 20/3 works, including all negative integers."
         },
         {
-          "question": "The coefficient of the middle term in (1 + x)^8 is:",
+          "question": "Solve 5x − 3 < 3x + 1 for real x.",
           "options": [
-            "28",
-            "70",
-            "56",
-            "84"
+            "x < 2",
+            "x > 2",
+            "x < 1/2",
+            "x < 4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Subtract 3x: 2x − 3 < 1. Add 3: 2x < 4, so x < 2."
         },
         {
-          "question": "The coefficient of the middle term(s) in (x + y)^7 is:",
+          "question": "Solve 4x + 3 < 5x + 7 for real x.",
           "options": [
-            "21",
-            "42",
-            "35",
-            "20"
+            "x < −4",
+            "x > 4",
+            "x < 4",
+            "x > −4"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Subtract 4x and 7: −4 < x."
         },
         {
-          "question": "Using binomial theorem, (1.01)^4 approximately equals:",
+          "question": "Solve 3(x − 1) ≤ 2(x − 3).",
           "options": [
-            "1.0406",
-            "1.04",
-            "1.0006",
-            "1.0404"
+            "x ≥ −3",
+            "x ≤ −3",
+            "x ≤ 3",
+            "x ≤ −9"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "3x − 3 ≤ 2x − 6 gives x ≤ −3."
         },
         {
-          "question": "The approximation of (1 + x)^n ≈ 1 + nx for small x is based on:",
+          "question": "Solve x/3 > x/2 + 1.",
           "options": [
-            "First two terms of binomial expansion",
-            "Last two terms of the expansion",
-            "The middle term only",
-            "The sum of all coefficients"
+            "x > −6",
+            "x > 6",
+            "x < 6",
+            "x < −6"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Multiply by 6: 2x > 3x + 6, so −x > 6, and x < −6 (sign reverses)."
         },
         {
-          "question": "Using binomial theorem, √(1.04) is approximately:",
+          "question": "Solve (3x − 4)/2 ≥ (x + 1)/4 − 1.",
           "options": [
-            "1.02",
-            "1.01",
-            "1.04",
-            "1.0198"
+            "x ≤ 1",
+            "x ≥ 1",
+            "x ≥ 4/5",
+            "x ≥ 2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Multiply by 4: 6x − 8 ≥ x + 1 − 4, so 5x ≥ 5."
         },
         {
-          "question": "To find (1.02)^3 using binomial theorem, write it as:",
+          "question": "Which operation reverses the direction of an inequality?",
           "options": [
-            "(1 + 0.02)^3",
-            "(1 + 0.2)^3",
-            "(2)^3",
-            "(10 + 0.2)^3"
+            "Multiplying both sides by −3",
+            "Adding −3 to both sides",
+            "Multiplying both sides by 3",
+            "Subtracting 3 from both sides"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Only multiplying or dividing by a negative number reverses the sign."
         },
         {
-          "question": "The middle term of (2x + 1)^4 is:",
+          "question": "If a < b and c > 0, which is true?",
           "options": [
-            "6x^2",
-            "24x^2",
-            "12x^2",
-            "36x^2"
+            "ac > bc",
+            "ac = bc",
+            "ac < bc",
+            "a + c > b + c"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Multiplying by a positive number keeps the direction."
         },
         {
-          "question": "The term independent of x in (x + 1/x)^4 is:",
+          "question": "If a < b, which is true?",
           "options": [
-            "4",
-            "0",
-            "1",
-            "6"
+            "−a > −b",
+            "−a < −b",
+            "a − b > 0",
+            "a/2 > b/2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Multiplying by −1 reverses the inequality."
         },
         {
-          "question": "The term independent of x in (x^2 + 1/x)^6 is:",
+          "question": "Solve 2(2x + 3) − 10 < 6(x − 2).",
           "options": [
-            "10",
-            "20",
-            "15",
-            "5"
+            "x < 4",
+            "x > −4",
+            "x < 8",
+            "x > 4"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "4x + 6 − 10 < 6x − 12, so −4 < 2x − 12, 8 < 2x, x > 4."
         },
         {
-          "question": "The term containing x^2 in (x + 2)^4 has coefficient:",
+          "question": "Solve 37 − (3x + 5) ≥ 9x − 8(x − 3).",
           "options": [
-            "4",
-            "12",
-            "24",
-            "36"
+            "x ≥ 2",
+            "x ≤ 2",
+            "x ≤ 8",
+            "x ≥ 8"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "32 − 3x ≥ x + 24, so 8 ≥ 4x, x ≤ 2."
         },
         {
-          "question": "In the expansion of (1 + x)^n, if the coefficient of x^2 is 10, then n equals:",
+          "question": "What is the solution set of 24x < 100 for x ∈ N?",
           "options": [
-            "4",
-            "5",
-            "6",
-            "7"
+            "{1, 2, 3, 4, 5}",
+            "{0, 1, 2, 3, 4}",
+            "{1, 2, 3, 4}",
+            "{4}"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "x < 100/24 ≈ 4.17."
         },
         {
-          "question": "The sum (1 + 1)^n = 2^n, which equals the sum of:",
+          "question": "What is the solution set of −12x > 30 for x ∈ Z?",
           "options": [
-            "Odd-positioned terms",
-            "First and last term only",
-            "Terms with x and without x",
-            "All binomial coefficients"
+            "{−2, −1, 0, …}",
+            "{…, −5, −4, −3}",
+            "{…, −4, −3, −2}",
+            "{−3, −2, −1}"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x < −30/12 = −2.5, so the largest integer solution is −3."
         },
         {
-          "question": "To find constant term in (x + 1/x^2)^9, we use r such that:",
+          "question": "Solve x/2 ≥ (5x − 2)/3 − (7x − 3)/5.",
           "options": [
-            "r = 3",
-            "r = 6",
-            "r = 9",
-            "r = 0"
+            "x ≥ −2/7",
+            "x ≤ −2/7",
+            "x ≥ 2/7",
+            "x ≤ 2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Multiply by 30: 15x ≥ 10(5x − 2) − 6(7x − 3) = 50x − 20 − 42x + 18 = 8x − 2. So 7x ≥ −2, giving x ≥ −2/7."
         },
         {
-          "question": "(0.99)^3 using binomial approximation equals:",
+          "question": "For which real x is 3 − 2x ≥ 7?",
           "options": [
-            "0.97",
-            "0.9703",
-            "0.99",
-            "1.03"
+            "x ≥ −2",
+            "x ≤ 2",
+            "x ≥ 5",
+            "x ≤ −2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "−2x ≥ 4, and dividing by −2 reverses: x ≤ −2."
         },
         {
-          "question": "The greatest coefficient in (1 + x)^5 is:",
+          "question": "Solve 2x + 5 > 3x − 1 for whole numbers x.",
           "options": [
-            "1",
-            "5",
-            "10",
-            "20"
+            "{0, 1, 2, 3, 4, 5, 6}",
+            "{1, 2, 3, 4, 5}",
+            "{0, 1, 2, 3, 4, 5}",
+            "{6, 7, 8, …}"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "6 > x, so x < 6, and whole numbers start at 0."
         },
         {
-          "question": "The sum of odd-positioned coefficients in (1 + x)^n equals:",
+          "question": "Solve 5(2x − 7) − 3(2x + 3) ≤ 0 together with 2x + 19 ≤ 6x + 47. What is the solution?",
           "options": [
-            "2^(n-1)",
-            "2^n",
-            "n!",
-            "2^(n+1)"
+            "−7 ≤ x ≤ 11",
+            "x ≤ 11",
+            "x ≥ −7",
+            "−11 ≤ x ≤ 7"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "First: 4x − 44 ≤ 0, so x ≤ 11. Second: −28 ≤ 4x, so x ≥ −7."
         },
         {
-          "question": "The term independent of x in (2x + 3/x)^4 is:",
+          "question": "Is x = 3 a solution of 4x − 7 > 2x + 1?",
           "options": [
-            "36",
-            "96",
-            "54",
-            "216"
+            "Yes, since 5 < 7 holds",
+            "No, since 5 > 7 is false",
+            "Yes, since 12 > 7 holds",
+            "No, since 3 is an odd number"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "At x = 3: 12 − 7 = 5 and 6 + 1 = 7, and 5 > 7 is false."
         },
         {
-          "question": "If a > 0 and the middle term of (x + a)^4 is 6x^2, then a equals:",
+          "question": "If x > y and z < 0, which is true?",
           "options": [
-            "2",
-            "1",
-            "3",
-            "6"
+            "xz > yz",
+            "x + z < y + z",
+            "x/z > y/z",
+            "xz < yz"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Multiplying by the negative number z reverses the inequality."
         },
         {
-          "question": "The coefficient of x^3 in (1 + x + x^2)^3 is:",
+          "question": "Solve (2x − 1)/3 ≥ (3x − 2)/4 − (2 − x)/5.",
           "options": [
-            "1",
-            "3",
-            "6",
-            "7"
+            "x ≥ 2",
+            "x ≤ 1/2",
+            "x ≤ 2",
+            "x ≥ 3"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Multiply by 60: 20(2x − 1) ≥ 15(3x − 2) − 12(2 − x), so 40x − 20 ≥ 57x − 54, giving 34 ≥ 17x."
         },
         {
-          "question": "(1.001)^10 using binomial approximation ≈:",
+          "question": "The cost of x pens at ₹12 each must be at most ₹100. What is the largest number of pens?",
           "options": [
-            "1.1",
-            "1.001",
-            "1.01",
-            "1.0001"
+            "8",
+            "9",
+            "7",
+            "12"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "12x ≤ 100 gives x ≤ 8.33, and x must be a whole number."
         },
         {
-          "question": "For the expansion (a + b)^n, the term with largest coefficient is:",
+          "question": "Solve 7x + 3 < 5x + 9 for real x.",
           "options": [
-            "Middle term",
-            "Last term",
-            "First term",
-            "Second term"
+            "x > 3",
+            "x < 3",
+            "x < 6",
+            "x < 1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2x < 6."
         }
       ]
     },
     {
       "week": 19,
-      "topic": "Sequences – Arithmetic Progression (AP) Revision & Extensions",
+      "topic": "Linear Inequalities - Number Line, Double Inequalities and Word Problems",
       "questions": [
         {
-          "question": "An arithmetic progression is a sequence where:",
+          "question": "On the number line, how is the solution x ≥ 3 shown?",
           "options": [
-            "Each term is double the previous",
-            "Terms are in geometric ratio",
-            "Each term is square of previous",
-            "Difference between consecutive terms is constant"
+            "An open circle at 3 and an arrow to the right",
+            "A filled circle at 3 and an arrow to the left",
+            "An open circle at 3 and an arrow to the left",
+            "A filled circle at 3 and an arrow to the right"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "≥ includes 3 (filled circle) and every larger number."
         },
         {
-          "question": "The common difference of AP {2, 5, 8, 11, ...} is:",
+          "question": "On the number line, how is x < −1 shown?",
           "options": [
-            "3",
-            "2",
-            "5",
-            "1"
+            "A filled circle at −1 and an arrow to the left",
+            "An open circle at −1 and an arrow to the left",
+            "An open circle at −1 and an arrow to the right",
+            "A filled circle at −1 and an arrow to the right"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "−1 is excluded (open circle) and smaller numbers lie to the left."
         },
         {
-          "question": "The nth term of AP is given by:",
+          "question": "Solve −5 ≤ 2x − 3 < 7.",
           "options": [
-            "a_n = a + nd",
-            "a_n = a + (n-1)d",
-            "a_n = a + (n+1)d",
-            "a_n = a × d^(n-1)"
+            "−1 ≤ x < 5",
+            "−4 ≤ x < 2",
+            "−1 < x ≤ 5",
+            "1 ≤ x < 5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Add 3 throughout: −2 ≤ 2x < 10. Divide by 2: −1 ≤ x < 5."
         },
         {
-          "question": "The 10th term of AP {3, 7, 11, ...} is:",
+          "question": "Solve −8 ≤ 5x − 3 < 7.",
           "options": [
-            "42",
-            "40",
-            "41",
-            "39"
+            "−11/5 ≤ x < 4/5",
+            "−1 < x ≤ 2",
+            "−1 ≤ x < 2",
+            "1 ≤ x < 2"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Add 3: −5 ≤ 5x < 10. Divide by 5."
         },
         {
-          "question": "The 5th term of AP {1, 4, 7, ...} is:",
+          "question": "Solve 6 ≤ −3(2x − 4) < 12.",
           "options": [
-            "16",
-            "14",
-            "15",
-            "13"
+            "0 < x ≤ 1",
+            "0 ≤ x < 1",
+            "1 < x ≤ 2",
+            "−1 < x ≤ 0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Divide by −3 and reverse: −2 ≥ 2x − 4 > −4, so 2 ≥ 2x > 0, giving 0 < x ≤ 1."
         },
         {
-          "question": "If a = 2 and d = 3, the 7th term of AP is:",
+          "question": "Solve −3 ≤ 4 − 7x/2 ≤ 18.",
           "options": [
-            "18",
-            "21",
-            "20",
-            "22"
+            "−2 ≤ x ≤ 4",
+            "−4 < x < 2",
+            "2 ≤ x ≤ 4",
+            "−4 ≤ x ≤ 2"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Subtract 4: −7 ≤ −7x/2 ≤ 14. Multiply by −2/7 and reverse: 2 ≥ x ≥ −4."
         },
         {
-          "question": "Which term of AP {5, 10, 15, ...} is 100?",
+          "question": "Solve the system 3x − 7 < 5 + x and 11 − 5x ≤ 1.",
           "options": [
-            "20",
-            "19",
-            "21",
-            "22"
+            "x < 6",
+            "2 ≤ x < 6",
+            "x ≥ 2",
+            "2 < x ≤ 6"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "First: 2x < 12, so x < 6. Second: −5x ≤ −10, so x ≥ 2."
         },
         {
-          "question": "The sum of the first n terms of an AP with first term a and common difference d is:",
+          "question": "Solve the system 2x + 1 > 3 and 3x − 2 < 7.",
           "options": [
-            "S_n = n/2 (2a + nd)",
-            "S_n = n(a + d)",
-            "S_n = n/2 (2a + (n-1)d)",
-            "S_n = n/2 (a + (n-1)d)"
+            "x > 1",
+            "x < 3",
+            "1 < x < 3",
+            "1 ≤ x ≤ 3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2x > 2 gives x > 1, and 3x < 9 gives x < 3."
         },
         {
-          "question": "The sum of first 20 terms of AP {1, 3, 5, ...} is:",
+          "question": "Do x > 5 and x < 2 have a common solution?",
           "options": [
-            "200",
-            "400",
-            "300",
-            "500"
+            "Yes, all x with 2 < x < 5",
+            "No, the solution set is empty",
+            "Yes, every real x works",
+            "Yes, but only x = 3.5"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "No number is both greater than 5 and less than 2."
         },
         {
-          "question": "The sum of first 10 terms of AP {2, 5, 8, ...} is:",
+          "question": "Write −1 ≤ x < 5 in interval notation.",
           "options": [
-            "155",
-            "145",
-            "165",
-            "175"
+            "[−1, 5)",
+            "(−1, 5]",
+            "[−1, 5]",
+            "(−1, 5)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "−1 is included (square bracket) and 5 is excluded (round bracket)."
         },
         {
-          "question": "If a = 5, d = 2, find sum of first 15 terms:",
+          "question": "Ravi scored 70 and 75 in two tests. What must he score in the third test to have an average of at least 60?",
           "options": [
-            "315",
-            "300",
-            "285",
-            "330"
+            "At least 60",
+            "At least 45",
+            "At most 35",
+            "At least 35"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(70 + 75 + x)/3 ≥ 60 gives 145 + x ≥ 180, so x ≥ 35."
         },
         {
-          "question": "The AP with first term 1 and common difference 2 has 10th term as:",
+          "question": "A student needs an average of at least 90 over five exams. Her first four marks are 88, 92, 94 and 95. What is the least mark she needs in the fifth?",
           "options": [
-            "20",
-            "19",
-            "21",
-            "22"
+            "90",
+            "86",
+            "81",
+            "71"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(369 + x)/5 ≥ 90 gives x ≥ 450 − 369 = 81."
         },
         {
-          "question": "The 15th term of AP {3, 8, 13, ...} is:",
+          "question": "Find all pairs of consecutive odd positive integers, both smaller than 10, whose sum is more than 11.",
           "options": [
-            "76",
-            "74",
-            "75",
-            "73"
+            "(5, 7) and (7, 9)",
+            "(3, 5), (5, 7) and (7, 9)",
+            "(7, 9) only",
+            "(5, 7) only"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "With x and x + 2: x + 2 < 10 and 2x + 2 > 11 give 4.5 < x < 8, so x = 5 or 7."
         },
         {
-          "question": "Is {2, 4, 6, 8, ...} an AP?",
+          "question": "The longest side of a triangle is 3 times the shortest, and the third side is 2 cm shorter than the longest. The perimeter is at least 61 cm. What is the minimum length of the shortest side?",
           "options": [
-            "No",
-            "Yes, with d = 1",
-            "Yes, with d = 2",
-            "Cannot determine"
+            "8 cm",
+            "9 cm",
+            "10 cm",
+            "61/7 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "x + 3x + (3x − 2) ≥ 61 gives 7x ≥ 63, so x ≥ 9."
         },
         {
-          "question": "Is {1, 3, 6, 10, ...} an AP?",
+          "question": "Temperature in °F and °C are related by F = 9C/5 + 32. If a solution must stay between 68°F and 77°F, what is the range in °C?",
           "options": [
-            "Yes",
-            "Undefined",
-            "Yes, with d = 2",
-            "No, it's a triangular sequence"
+            "Between 36°C and 45°C",
+            "Between 10°C and 15°C",
+            "Between 20°C and 45°C",
+            "Between 20°C and 25°C"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "68 < 9C/5 + 32 < 77 gives 36 < 9C/5 < 45, so 20 < C < 25."
         },
         {
-          "question": "Three numbers in AP are x-d, x, x+d. Their sum is:",
+          "question": "640 litres of an 8% boric acid solution are mixed with x litres of a 2% solution. The mixture must be more than 4% but less than 6% acid. What must x be?",
           "options": [
-            "3d",
-            "3x",
-            "x + d",
-            "0"
+            "More than 640 L and less than 1280 L",
+            "Less than 320 L",
+            "More than 320 L and less than 1280 L",
+            "More than 1280 L"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The acid is 51.2 + 0.02x litres in 640 + x litres. Above 4%: 51.2 + 0.02x > 25.6 + 0.04x gives x < 1280. Below 6%: 51.2 + 0.02x < 38.4 + 0.06x gives x > 320."
         },
         {
-          "question": "If three terms of AP are in ratio 1:2:3 with first term 'a', then second term is:",
+          "question": "A company makes x items. Cost C(x) = 26000 + 30x and revenue R(x) = 43x. How many items must be sold to make a profit?",
           "options": [
-            "2a",
-            "a",
-            "3a",
-            "a/2"
+            "More than 2000",
+            "At least 1000",
+            "More than 600",
+            "Exactly 2000"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Profit needs R(x) > C(x): 43x > 26000 + 30x, so 13x > 26000, x > 2000."
         },
         {
-          "question": "The 50th term of AP {10, 20, 30, ...} is:",
+          "question": "Which number line solution matches 2 < x ≤ 5?",
           "options": [
-            "490",
-            "510",
-            "500",
-            "520"
+            "Filled circle at 2, open circle at 5, shaded between",
+            "Open circle at 2, filled circle at 5, shaded between",
+            "Open circles at both ends",
+            "Filled circles at both ends"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "2 is excluded and 5 is included."
         },
         {
-          "question": "Sum of AP {1, 2, 3, ..., 100} is:",
+          "question": "Solve 3x + 8 > 2 for integers x.",
           "options": [
-            "5000",
-            "5500",
-            "5100",
-            "5050"
+            "{−2, −1, 0, 1, …}",
+            "{0, 1, 2, …}",
+            "{1, 2, 3, …}",
+            "{−1, 0, 1, 2, …}"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "3x > −6 gives x > −2, so the smallest integer is −1."
         },
         {
-          "question": "The sum of first n natural numbers is:",
+          "question": "Solve the system 5x + 1 > −24 and 5x − 1 < 24.",
           "options": [
-            "n(n+1)/2",
-            "n^2",
-            "2n",
-            "n!"
+            "−5 < x < 5",
+            "x > −5",
+            "x < 5",
+            "−5 ≤ x ≤ 5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "5x > −25 gives x > −5; 5x < 25 gives x < 5."
         },
         {
-          "question": "The sum of first n odd numbers is:",
+          "question": "Solve −12 < 4 − 3x/(−5) ≤ 2.",
           "options": [
-            "n",
-            "n^2",
-            "2n",
-            "n(n+1)/2"
+            "−10/3 ≤ x < 80/3",
+            "−80/3 ≤ x < −10/3",
+            "−80/3 < x ≤ −10/3",
+            "10/3 < x ≤ 80/3"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "4 − 3x/(−5) = 4 + 3x/5. Subtract 4: −16 < 3x/5 ≤ −2. Multiply by 5/3: −80/3 < x ≤ −10/3."
         },
         {
-          "question": "The sum of first 12 odd numbers is:",
+          "question": "IQ is defined as IQ = (MA/CA) × 100. For a group of 12-year-olds, 80 ≤ IQ ≤ 140. What is the range of mental age MA?",
           "options": [
-            "100",
-            "120",
-            "156",
-            "144"
+            "80 ≤ MA ≤ 140",
+            "6.7 ≤ MA ≤ 11.7",
+            "9.6 ≤ MA ≤ 16.8",
+            "8 ≤ MA ≤ 14"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "80 ≤ (MA/12) × 100 ≤ 140 gives 9.6 ≤ MA ≤ 16.8."
         },
         {
-          "question": "If S_n = n^2, then the 5th term is:",
+          "question": "A plumber charges ₹300 plus ₹50 per hour. For how many hours can you hire him if you can spend at most ₹800?",
           "options": [
-            "25",
-            "16",
-            "9",
-            "10"
+            "At most 10 hours",
+            "At most 16 hours",
+            "At least 10 hours",
+            "At most 6 hours"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "300 + 50h ≤ 800 gives h ≤ 10."
         },
         {
-          "question": "In an AP, if S_n = 3n^2 + 2n, then first term a is:",
+          "question": "Which describes all real x with |x| ≥ 1?",
           "options": [
-            "5",
-            "3",
-            "2",
-            "7"
+            "−1 ≤ x ≤ 1",
+            "x ≥ 1 and x ≤ −1",
+            "−1 < x < 1",
+            "x ≤ −1 or x ≥ 1"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "|x| ≥ 1 means the distance of x from 0 is at least 1, on either side."
         },
         {
-          "question": "Three consecutive terms of AP with middle term 'a' are:",
+          "question": "Find all pairs of consecutive even positive integers, both larger than 5, whose sum is less than 23.",
           "options": [
-            "a, a+d, a+2d",
-            "a-d, a, a+d",
-            "a-2d, a-d, a",
-            "2a-d, a, 2a+d"
+            "(6, 8) and (8, 10)",
+            "(6, 8), (8, 10) and (10, 12)",
+            "(8, 10) and (10, 12)",
+            "(4, 6), (6, 8) and (8, 10)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "With x and x + 2, x > 5 and 2x + 2 < 23 give 5 < x < 10.5, so x = 6, 8 or 10."
         }
       ]
     },
