@@ -3,6 +3,8 @@
  * The server stores only the browser's push endpoint and the chosen topics,
  * never anything that identifies a person. Off unless
  * NEXT_PUBLIC_PUSH_ENABLED=1 and NEXT_PUBLIC_VAPID_PUBLIC_KEY are set.
+ * Both are inlined at build time: they must be linked to the Vercel project
+ * before the build, and changing them needs a fresh deploy.
  * See CLAUDE.md rule 4 and docs/RETENTION.md.
  */
 const TOPICS_KEY = "tpg_reminder_topics_v1";
