@@ -4,11 +4,11 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About Us: Free English, Maths & Science",
   description:
-    "The Practise Ground is a free quiz platform for Grades 5-10 covering English, Maths, and Science. 23,400+ questions built by 10+ educators with 20+ years of teaching experience.",
+    "The Practise Ground is a free quiz platform for Grades 5-12 covering English, Maths, Science, Physics, Chemistry and Biology. 39,000+ questions built by 10+ educators with 20+ years of teaching experience.",
   openGraph: {
     title: "About The Practise Ground",
     description:
-      "Free English, Maths & Science quizzes for Grades 5-10. No sign-up, no fees — just quality practice for every student.",
+      "Free English, Maths & Science quizzes for Grades 5-12. No sign-up, no fees — just quality practice for every student.",
     url: "https://www.thepractiseground.in/about",
     siteName: "The Practise Ground",
     locale: "en_IN",
@@ -49,7 +49,7 @@ export default function AboutPage() {
         <div className="bg-white rounded-2xl shadow-xl p-6 sm:p-8">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
             {[
-              { value: "23,400+", label: "Quiz Questions", color: "text-brand-orange" },
+              { value: "39,000+", label: "Quiz Questions", color: "text-brand-orange" },
               { value: "3", label: "Subjects", color: "text-brand-navy" },
               { value: "6", label: "Grade Levels", color: "text-brand-teal" },
               { value: "100%", label: "Free Forever", color: "text-purple-600" },
@@ -74,7 +74,7 @@ export default function AboutPage() {
                   { emoji: "📝", label: "English", bg: "bg-orange-100" },
                   { emoji: "🔢", label: "Maths", bg: "bg-emerald-100" },
                   { emoji: "🔬", label: "Science", bg: "bg-purple-100" },
-                  { emoji: "📊", label: "Grades 5-10", bg: "bg-blue-100" },
+                  { emoji: "📊", label: "Grades 5-12", bg: "bg-blue-100" },
                   { emoji: "🌍", label: "Global", bg: "bg-teal-100" },
                   { emoji: "🆓", label: "Free", bg: "bg-pink-100" },
                 ].map((item) => (
@@ -282,7 +282,7 @@ export default function AboutPage() {
                   {[
                     { icon: "🚫", text: "No sign-up required", color: "bg-red-100 text-red-700" },
                     { icon: "🚫", text: "No paywalls or hidden fees", color: "bg-red-100 text-red-700" },
-                    { icon: "✅", text: "23,400+ free questions", color: "bg-green-100 text-green-700" },
+                    { icon: "✅", text: "39,000+ free questions", color: "bg-green-100 text-green-700" },
                     { icon: "✅", text: "3 subjects, 6 grades", color: "bg-green-100 text-green-700" },
                     { icon: "✅", text: "45+ blog guides", color: "bg-green-100 text-green-700" },
                     { icon: "✅", text: "Core content always free", color: "bg-green-100 text-green-700" },
@@ -560,7 +560,7 @@ export default function AboutPage() {
             name: "About The Practise Ground",
             url: "https://www.thepractiseground.in/about",
             description:
-              "The Practise Ground is a free quiz platform for Grades 5-10 covering English, Maths, and Science. 23,400+ questions built by educators with 20+ years of teaching experience.",
+              "The Practise Ground is a free quiz platform for Grades 5-12 covering English, Maths, Science, Physics, Chemistry and Biology. 39,000+ questions built by educators with 20+ years of teaching experience.",
             mainEntity: {
               "@type": "EducationalOrganization",
               name: "The Practise Ground",
@@ -568,7 +568,7 @@ export default function AboutPage() {
               email: "hello@thepractiseground.in",
               foundingDate: "2024",
               description:
-                "Free educational platform offering 23,400+ quiz questions across English, Maths, and Science for Grades 5-10, aligned with CBSE, ICSE, Cambridge, and IB curricula.",
+                "Free educational platform offering 39,000+ quiz questions across English, Maths, Science, Physics, Chemistry and Biology for Grades 5-12, aligned with CBSE, ICSE, Cambridge, and IB curricula.",
               areaServed: { "@type": "Place", name: "Worldwide" },
               knowsAbout: [
                 "English Grammar", "Mathematics", "Science", "CBSE Curriculum",

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Donate to Support Free Student Quizzes",
   description:
-    "Support The Practise Ground — a free quiz platform with 23,400+ questions for Grades 5-10 students. Your donation helps us create quality English, Maths & Science content and keep everything free.",
+    "Support The Practise Ground — a free quiz platform with 39,000+ questions for Grades 5-12 students. Your donation helps us create quality English, Maths & Science content and keep everything free.",
   keywords: [
     "donate to education",
     "support free learning",
@@ -39,7 +39,7 @@ export default function DonatePage() {
             Every Contribution Makes a Difference
           </h2>
           <p className="text-gray-600 mb-8 max-w-xl mx-auto">
-            We currently offer 23,400+ quiz questions across English, Maths and Science for Grades 5-10, completely free. Your support helps us add more subjects, improve content quality, and reach more students.
+            We currently offer 39,000+ quiz questions across English, Maths, Science, Physics, Chemistry and Biology for Grades 5-12, completely free. Your support helps us add more subjects, improve content quality, and reach more students.
           </p>
 
           <a
@@ -83,7 +83,7 @@ export default function DonatePage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href={`https://wa.me/?text=${encodeURIComponent("Check out The Practise Ground — free English & Maths quizzes for Grades 5-10. No sign-up needed!\nhttps://www.thepractiseground.in")}`}
+              href={`https://wa.me/?text=${encodeURIComponent("Check out The Practise Ground — free English, Maths & Science quizzes for Grades 5-12. No sign-up needed!\nhttps://www.thepractiseground.in")}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-green-500 text-white font-semibold px-6 py-3 rounded-xl hover:bg-green-600 transition-colors"
@@ -113,7 +113,7 @@ export default function DonatePage() {
             "@type": "DonateAction",
             name: "Donate to The Practise Ground",
             description:
-              "Support free English, Maths & Science quizzes for students in Grades 5-10. Your donation helps create quality educational content.",
+              "Support free English, Maths & Science quizzes for students in Grades 5-12. Your donation helps create quality educational content.",
             recipient: {
               "@type": "EducationalOrganization",
               name: "The Practise Ground",

@@ -12296,9 +12296,9 @@ Quizzes solve this in several ways:
 
 **Self-paced.** Fast students finish quickly, slower students take their time. There is no classroom pressure, no comparison with peers. Each student works at their own speed.
 
-## The Practise Ground Summer Challenge
+## The Practise Ground 8-Week Challenge
 
-We have built exactly this kind of structured plan for students in Grades 5 through 10. The [Summer Challenge](/summer-challenge) is a free 8-week programme that maps out daily quizzes across English, Maths, and Science.
+We have built exactly this kind of structured plan for students in Grades 5 through 12. The [8-Week Challenge](/summer-challenge) is a free programme that maps out weekly quizzes across English, Maths, and Science (plus Physics, Chemistry, and Biology for Grades 11-12).
 
 Each week has a theme and includes three quizzes — one per subject — with 25 questions each. That is 75 questions per week, 600 over the full programme, covering foundational topics that align with CBSE, ICSE, and Cambridge curricula.
 
@@ -12322,7 +12322,7 @@ That feeling — of being ready — is worth more than any score.
 
 ## Getting Started
 
-The simplest way to begin is to pick your grade, open Week 1 of the [Summer Challenge](/summer-challenge), and complete the three quizzes. It should take about 30 minutes total. Tomorrow, review any questions you got wrong and try the next set.
+The simplest way to begin is to pick your grade, open Week 1 of the [8-Week Challenge](/summer-challenge), and complete the three quizzes. It should take about 30 minutes total. Tomorrow, review any questions you got wrong and try the next set.
 
 Do this for 8 weeks. That is the entire plan.
 
@@ -12330,7 +12330,7 @@ No apps to download, no accounts to create, no fees to pay. Just consistent prac
 
 Your summer should still be fun, relaxed, and full of everything that makes it special. This is just 30 minutes of that day. The rest is yours.
 
-[Start the Summer Challenge now](/summer-challenge) — it is free, it is structured, and it works.
+[Start the 8-Week Challenge now](/summer-challenge) — it is free, it is structured, and it works.
 
 ## Frequently Asked Questions
 
@@ -12343,7 +12343,7 @@ A: For most students, revision is more valuable. If previous concepts are not so
 **Q: What if my child refuses to study during the holidays?**
 A: Frame it as a daily habit rather than "studying." Link quiz time to an existing routine — after breakfast, before screen time. Keep sessions short and celebrate completion rather than scores. Most children resist the idea of summer work but accept a 20-minute daily habit once it becomes routine.
 
-**Q: Is the Summer Challenge aligned with CBSE, ICSE, and Cambridge curricula?**
+**Q: Is the 8-Week Challenge aligned with CBSE, ICSE, and Cambridge curricula?**
 A: Yes. The quizzes cover core concepts common to all major Indian and international curricula. Topics like grammar rules, arithmetic, and basic science are universal across boards. The focus is on foundational skills that every student needs regardless of their school system.`
   },
   {
@@ -12423,11 +12423,11 @@ If you score well (or want to challenge a friend), there is a WhatsApp share but
 
 ## Why We Built This
 
-The Practise Ground is primarily an academic platform — we have over 23,400 quiz questions across English, Maths, and Science for Grades 5 to 10. But we know that not every student lands on a website looking for homework help. Some are just curious. Some want a quick brain workout. Some are bored and want something more interesting than scrolling social media.
+The Practise Ground is primarily an academic platform — we have over 39,000 quiz questions across English, Maths, Science, Physics, Chemistry, and Biology for Grades 5 to 12. But we know that not every student lands on a website looking for homework help. Some are just curious. Some want a quick brain workout. Some are bored and want something more interesting than scrolling social media.
 
 These fun quizzes are for all of those moments. They are designed to spark curiosity, teach you something unexpected, and maybe — just maybe — get you interested in exploring our academic quizzes too.
 
-If you enjoyed the Fun Maths quizzes, you might like our full [Maths quiz sets for Grades 5-10](/quiz/maths/5). If the science quizzes caught your attention, we have a whole [Science section](/quiz/science/5) with curriculum-aligned questions. And if you are a language lover, our [English quizzes](/quiz/5) cover grammar, vocabulary, comprehension and more.
+If you enjoyed the Fun Maths quizzes, you might like our full [Maths quiz sets for Grades 5-12](/quiz/maths/5). If the science quizzes caught your attention, we have a whole [Science section](/quiz/science/5) with curriculum-aligned questions. And if you are a language lover, our [English quizzes](/quiz/5) cover grammar, vocabulary, comprehension and more.
 
 But no pressure. Start with the fun stuff. That is what it is here for.
 
@@ -13613,7 +13613,7 @@ Use a simple chart or calendar where your child marks each day they complete the
 - Maths skills are the most vulnerable because they need regular practice
 - Spaced repetition (daily short sessions) beats marathon cramming sessions
 - Just 20-30 minutes of daily practice prevents most summer learning loss
-- Free structured programmes like the [Summer Challenge](/summer-challenge) make it easy to stay consistent
+- Free structured programmes like the [8-Week Challenge](/summer-challenge) make it easy to stay consistent
 
 ## Frequently Asked Questions
 
@@ -13629,7 +13629,7 @@ A: Yes. Research on spaced repetition shows that short, consistent practice sess
 **Q: Should I force my child to study during summer?**
 A: Framing it as play rather than study helps. Quiz-based learning feels more like a game than homework. Keep sessions short, celebrate progress, and allow plenty of free time. The goal is to maintain skills, not to push ahead of the curriculum.
 
-Prevent summer learning loss with our free [Summer Challenge](/summer-challenge) — 8 weeks of structured quizzes for Grades 5-12.`
+Prevent summer learning loss with our free [8-Week Challenge](/summer-challenge) — 8 weeks of structured quizzes for Grades 5-12.`
   },
   {
     slug: "summer-challenge-guide-parents-grades-5-7",

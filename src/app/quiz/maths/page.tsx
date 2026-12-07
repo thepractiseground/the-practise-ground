@@ -5,9 +5,9 @@ import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
-  title: "Free Maths Quizzes, Class 5-10, Instant Results",
+  title: "Free Maths Quizzes, Class 5-12, Instant Results",
   description:
-    "Free Maths quizzes for Grades 5-10. Practice arithmetic, algebra, geometry, trigonometry and more with weekly MCQs. No sign-up required!",
+    "Free Maths quizzes for Grades 5-12. Practice arithmetic, algebra, geometry, trigonometry, calculus and more with weekly MCQs. No sign-up required!",
   keywords: [
     "maths quiz",
     "free maths quiz",
@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     "CBSE maths practice",
     "maths MCQ",
     "online maths quiz for students",
-    "grade 5 to 10 maths questions",
+    "grade 5 to 12 maths questions",
+    "class 11 maths quiz",
+    "class 12 maths quiz",
     "algebra quiz",
     "geometry quiz",
     "trigonometry quiz",
@@ -53,7 +55,7 @@ export default function MathsLandingPage() {
             Maths Quizzes
           </h1>
           <p className="text-white/90 text-lg max-w-2xl mx-auto mb-2">
-            Free interactive Maths quizzes for Grades 5 to 10. Practice arithmetic, algebra, geometry, trigonometry and more!
+            Free interactive Maths quizzes for Grades 5 to 12. Practice arithmetic, algebra, geometry, trigonometry, calculus and more!
           </p>
           <p className="text-white/70">
             {totalQuestions.toLocaleString()}+ questions &middot; {MATHS_GRADES.length} grades &middot; {totalWeeks} weeks of content
@@ -122,7 +124,7 @@ export default function MathsLandingPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <h2 className="text-2xl font-bold text-brand-navy mb-4">Free Online Maths Practice for Indian Students</h2>
           <p className="text-gray-600 mb-4">
-            The Practise Ground offers free Maths quizzes for students in Grades 5 through 10. Each quiz features multiple-choice questions covering key topics from the Indian school curriculum — from basic arithmetic and fractions in Grade 5, to quadratic equations and trigonometry in Grade 10.
+            The Practise Ground offers free Maths quizzes for students in Grades 5 through 12. Each quiz features multiple-choice questions covering key topics from the Indian school curriculum — from basic arithmetic and fractions in Grade 5, to quadratic equations and trigonometry in Grade 10, and calculus, matrices and probability in Grades 11-12.
           </p>
           <p className="text-gray-600 mb-4">
             Our quizzes are designed to supplement classroom learning and help students build confidence through regular practice. Whether you are preparing for school exams, competitive tests, or simply want to sharpen your maths skills, our weekly quizzes provide structured practice at every level.
@@ -141,7 +143,7 @@ export default function MathsLandingPage() {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             name: "Maths Quizzes - The Practise Ground",
-            description: "Free interactive Maths quizzes for Grades 5 to 10",
+            description: "Free interactive Maths quizzes for Grades 5 to 12",
             url: "https://www.thepractiseground.in/quiz/maths",
             provider: {
               "@type": "Organization",

@@ -77,7 +77,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 text-center">
           <h1 className="text-3xl sm:text-5xl font-bold text-white mb-4">Learning Blog</h1>
           <p className="text-white/80 text-lg max-w-2xl mx-auto">
-            English grammar tips, Maths strategies, and study guides to help you succeed — from Grade 5 to 10 and beyond
+            English grammar tips, Maths strategies, and study guides to help you succeed — from Grade 5 to 12
           </p>
         </div>
       </section>

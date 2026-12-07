@@ -71,7 +71,7 @@ export default function ScienceLandingPage() {
             Science Quizzes
           </h1>
           <p className="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto mb-8">
-            Physics, Chemistry &amp; Biology practice for Grades 5-10. Aligned with CBSE, ICSE, Cambridge IGCSE, and IB curricula.
+            Physics, Chemistry &amp; Biology practice for Grades 5-10. Aligned with CBSE, ICSE, Cambridge IGCSE, and IB curricula. Grades 11-12 have separate Physics, Chemistry and Biology tracks.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -231,7 +231,7 @@ export default function ScienceLandingPage() {
             Try Our English &amp; Maths Quizzes Too
           </h2>
           <p className="text-blue-200 mb-8">
-            23,400+ questions across English, Maths and Science, completely free. No sign-up required.
+            39,000+ questions across English, Maths, Science, Physics, Chemistry and Biology, completely free. No sign-up required.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

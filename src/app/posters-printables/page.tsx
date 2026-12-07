@@ -1055,7 +1055,7 @@ export default function PostersPage() {
           <div className="relative z-10">
             <h2 className="text-2xl sm:text-3xl font-bold mb-3">Want More Practice?</h2>
             <p className="text-white/90 mb-8 max-w-lg mx-auto">
-              Pair these posters with our free weekly quizzes — 23,400+ questions across English, Maths, and Science.
+              Pair these posters with our free weekly quizzes — 39,000+ questions across English, Maths, Science, Physics, Chemistry and Biology.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

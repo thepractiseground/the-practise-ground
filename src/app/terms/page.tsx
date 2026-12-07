@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "Terms of Use for The Practise Ground. Free English, Maths & Science quizzes for Grades 5-10 students. No sign-up, no fees. Content aligned with CBSE, ICSE & Cambridge curricula.",
+  description: "Terms of Use for The Practise Ground. Free English, Maths, Science, Physics, Chemistry & Biology quizzes for Grades 5-12 students. No sign-up, no fees. Content aligned with CBSE, ICSE & Cambridge curricula.",
   keywords: [
     "terms of use educational website",
     "free quiz platform terms",
@@ -38,8 +38,8 @@ export default function TermsPage() {
           <div>
             <h2 className="text-xl font-bold text-brand-navy mb-3">Description of Service</h2>
             <p>
-              The Practise Ground is a free educational platform that provides interactive English and
-              Maths quizzes for students in Grades 5 to 10. Our services include weekly multiple-choice
+              The Practise Ground is a free educational platform that provides interactive English, Maths
+              and Science quizzes for students in Grades 5 to 12. Our services include weekly multiple-choice
               quizzes, educational blog content, and related learning resources. All quiz content is
               provided free of charge with no registration required.
             </p>

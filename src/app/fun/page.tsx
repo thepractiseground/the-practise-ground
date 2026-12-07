@@ -182,7 +182,7 @@ export default function FunQuizzesPage() {
           <div className="text-3xl mb-3">📝</div>
           <h2 className="text-2xl font-bold text-brand-navy mb-2">Looking for academic practice?</h2>
           <p className="text-gray-600 mb-6 max-w-xl mx-auto">
-            We have 23,400+ curriculum-aligned quiz questions across English, Maths and Science for Grades 5 to 10.
+            We have 39,000+ curriculum-aligned quiz questions across English, Maths, Science, Physics, Chemistry and Biology for Grades 5 to 12.
           </p>
           <div className="flex gap-3 justify-center flex-wrap">
             <Link

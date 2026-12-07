@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Get in touch with The Practise Ground team. Questions about our free quizzes for Grades 5-10? Feedback, partnership ideas, or classroom use? Email us at hello@thepractiseground.in.",
+  description: "Get in touch with The Practise Ground team. Questions about our free quizzes for Grades 5-12? Feedback, partnership ideas, or classroom use? Email us at hello@thepractiseground.in.",
   keywords: [
     "contact the practise ground",
     "free quiz platform contact",

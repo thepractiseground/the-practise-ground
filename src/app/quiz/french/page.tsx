@@ -163,7 +163,7 @@ export default function FrenchLevelLandingPage() {
             Explore More Language Quizzes
           </h2>
           <p className="text-blue-200 mb-8">
-            We also have CEFR-aligned quizzes for other languages, plus 23,400+ grade-based questions across English, Maths, and Science.
+            We also have CEFR-aligned quizzes for other languages, plus 39,000+ grade-based questions across English, Maths, Science, Physics, Chemistry and Biology.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center flex-wrap">
             <Link href="/quiz/english" className="bg-brand-orange text-white font-bold px-8 py-3 rounded-xl hover:opacity-85 transition-all">

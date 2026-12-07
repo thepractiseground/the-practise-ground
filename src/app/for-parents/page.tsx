@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "For Parents: Safe, Free Quiz Practice",
   description:
-    "How The Practise Ground helps your child master English, Maths & Science. Free weekly quizzes for Grades 5-10, aligned with CBSE, ICSE & Cambridge curricula.",
+    "How The Practise Ground helps your child master English, Maths & Science. Free weekly quizzes for Grades 5-12, aligned with CBSE, ICSE & Cambridge curricula.",
   alternates: { canonical: "https://www.thepractiseground.in/for-parents" },
 };
 
@@ -32,9 +32,9 @@ export default function ForParentsPage() {
           </h2>
           <p className="text-gray-600 leading-relaxed mb-4">
             The Practise Ground is a <strong>completely free</strong> online quiz
-            platform for students in Grades 5 through 10. We offer weekly English
-            and Maths quizzes — 25 questions each — plus Science learning resources,
-            all covering topics aligned with the CBSE, ICSE, Cambridge, and IB curricula.
+            platform for students in Grades 5 through 12. We offer weekly English,
+            Maths and Science quizzes — 25 questions each — with separate Physics,
+            Chemistry, Biology and Maths Higher tracks for Grades 11-12, all covering topics aligned with the CBSE, ICSE, Cambridge, and IB curricula.
           </p>
           <p className="text-gray-600 leading-relaxed">
             There are no sign-ups, no subscriptions, and no hidden costs. Your
@@ -117,7 +117,7 @@ export default function ForParentsPage() {
           <div className="grid md:grid-cols-3 gap-6">
             <div>
               <h3 className="font-semibold text-brand-navy mb-2">
-                English (7,800 questions)
+                English (10,400 questions)
               </h3>
               <ul className="text-gray-600 text-sm space-y-1">
                 <li>Grammar — tenses, articles, prepositions, voice</li>
@@ -129,7 +129,7 @@ export default function ForParentsPage() {
             </div>
             <div>
               <h3 className="font-semibold text-brand-navy mb-2">
-                Maths (7,800 questions)
+                Maths (10,400 questions)
               </h3>
               <ul className="text-gray-600 text-sm space-y-1">
                 <li>Number systems, fractions &amp; decimals</li>
@@ -137,11 +137,12 @@ export default function ForParentsPage() {
                 <li>Geometry — triangles, circles, coordinate geometry</li>
                 <li>Trigonometry &amp; mensuration</li>
                 <li>Statistics, probability &amp; data handling</li>
+                <li>Calculus, matrices &amp; vectors (Grades 11-12)</li>
               </ul>
             </div>
             <div>
               <h3 className="font-semibold text-purple-700 mb-2">
-                Science (7,800 questions)
+                Science (7,800 questions, Grades 5-10)
               </h3>
               <ul className="text-gray-600 text-sm space-y-1">
                 <li>Physics — motion, electricity, light, sound</li>
@@ -153,8 +154,9 @@ export default function ForParentsPage() {
             </div>
           </div>
           <p className="text-gray-500 text-sm mt-4">
-            That&apos;s over <strong>23,400 questions</strong> in total — all
-            free, all curriculum-aligned.
+            Grades 11-12 also get separate Physics, Chemistry, Biology and Maths
+            Higher (JEE-prep) tracks — another 10,400 questions. That&apos;s over{" "}
+            <strong>39,000 questions</strong> in total — all free, all curriculum-aligned.
           </p>
         </div>
 

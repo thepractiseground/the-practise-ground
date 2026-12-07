@@ -156,7 +156,7 @@ export default function EnglishLevelLandingPage() {
             Prefer Grade-Based Quizzes?
           </h2>
           <p className="text-blue-200 mb-8">
-            We also have 23,400+ questions organised by school grade (5-10) across English, Maths, and Science.
+            We also have 39,000+ questions organised by school grade (5-12) across English, Maths, Science, Physics, Chemistry and Biology.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

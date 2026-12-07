@@ -60,7 +60,7 @@ export default async function Image() {
             marginBottom: "30px",
           }}
         >
-          Grades 5-12 · Languages A1-C1 · 23,400+ Questions · No Sign-up
+          Grades 5-12 · Languages A1-C1 · 39,000+ Questions · No Sign-up
         </div>
 
         {/* Stats row */}

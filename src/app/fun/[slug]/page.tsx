@@ -100,7 +100,7 @@ export default async function FunQuizPage({ params }: Props) {
           sharePath={`/fun/${quiz.slug}`}
           bridgeCTA={{
             text: "Enjoyed this quiz?",
-            description: "Try our curriculum-aligned academic quizzes — 23,400+ questions across English, Maths and Science for Grades 5-10.",
+            description: "Try our curriculum-aligned academic quizzes — 39,000+ questions across English, Maths, Science, Physics, Chemistry and Biology for Grades 5-12.",
             links: [
               { label: "English Quizzes", href: "/quiz/5" },
               { label: "Maths Quizzes", href: "/quiz/maths/5" },

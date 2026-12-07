@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy for Students & Parents",
-  description: "Read The Practise Ground's privacy policy. No sign-up required, no personal data collected. Safe, free English, Maths & Science quizzes for Grades 5-10. COPPA-aware platform designed for students aged 10-16.",
+  description: "Read The Practise Ground's privacy policy. No sign-up required, no personal data collected. Safe, free English, Maths & Science quizzes for Grades 5-12. COPPA-aware platform designed for students aged 10-18.",
   keywords: [
     "privacy policy educational website",
     "safe quiz platform for kids",
@@ -88,7 +88,7 @@ export default function PrivacyPage() {
           <div>
             <h2 className="text-xl font-bold text-brand-navy mb-3">Children&apos;s Privacy</h2>
             <p>
-              Our platform is designed for students in Grades 5 to 10 (typically ages 10-16). We do
+              Our platform is designed for students in Grades 5 to 12 (typically ages 10-18). We do
               not knowingly collect personal information from children. Our quizzes are accessible
               without registration, and we encourage parents and guardians to supervise their
               children&apos;s online activities.
