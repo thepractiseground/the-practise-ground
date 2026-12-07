@@ -77250,1281 +77250,1406 @@
     },
     {
       "week": 39,
-      "topic": "Circles - Circle Theorems",
+      "topic": "Circles - Tangent and Radius",
       "questions": [
         {
-          "question": "Angle in semicircle:",
+          "question": "How many tangents can a circle have in total?",
           "options": [
+            "One",
+            "Two",
+            "Infinitely many",
+            "Four"
+          ],
+          "answer": "C",
+          "explanation": "There is exactly one tangent at each of the infinitely many points of the circle."
+        },
+        {
+          "question": "How many tangents can be drawn to a circle at a given point on it?",
+          "options": [
+            "Exactly one",
+            "None",
+            "Two",
+            "Infinitely many"
+          ],
+          "answer": "A",
+          "explanation": "At each point of a circle there is one and only one tangent."
+        },
+        {
+          "question": "How many tangents can be drawn to a circle from a point inside it?",
+          "options": [
+            "One",
+            "None",
+            "Two",
+            "Infinitely many"
+          ],
+          "answer": "B",
+          "explanation": "Every line through an inside point cuts the circle in two points, so it is a secant."
+        },
+        {
+          "question": "How many tangents can be drawn to a circle from a point outside it?",
+          "options": [
+            "One",
+            "None",
+            "Infinitely many",
+            "Two"
+          ],
+          "answer": "D",
+          "explanation": "From an external point exactly two tangents can be drawn."
+        },
+        {
+          "question": "A line that meets a circle in two distinct points is called a:",
+          "options": [
+            "Secant",
+            "Tangent",
+            "Radius",
+            "Diameter"
+          ],
+          "answer": "A",
+          "explanation": "A tangent meets the circle once; a secant meets it twice."
+        },
+        {
+          "question": "What is the angle between a tangent and the radius through its point of contact?",
+          "options": [
+            "45°",
             "60°",
             "90°",
-            "45°",
             "180°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is the main theorem of the chapter."
         },
         {
-          "question": "Equal chords are:",
+          "question": "A tangent PQ touches a circle of radius 5 cm at P, and OQ = 12 cm. What is PQ?",
           "options": [
-            "Equidistant from centre",
-            "Tangent",
-            "Perpendicular",
-            "Parallel"
+            "13 cm",
+            "7 cm",
+            "√119 cm",
+            "√17 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "∠OPQ = 90°, so PQ² = 12² − 5² = 119."
         },
         {
-          "question": "Perpendicular from centre to chord:",
+          "question": "The tangent from Q is 24 cm long and Q is 25 cm from the centre. What is the radius?",
           "options": [
-            "Equals chord",
-            "Bisects chord",
-            "Is parallel",
-            "Trisects"
+            "7 cm",
+            "1 cm",
+            "12.5 cm",
+            "49 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "r² = 25² − 24² = 49."
         },
         {
-          "question": "Angles in same segment:",
+          "question": "The perpendicular to a tangent at its point of contact always passes through:",
           "options": [
-            "Double",
-            "Equal",
-            "Supplementary",
-            "Complementary"
+            "The midpoint of the tangent",
+            "The external point",
+            "Another point of the circle only",
+            "The centre of the circle"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The radius to the point of contact is perpendicular to the tangent, so the perpendicular is along that radius."
         },
         {
-          "question": "Opposite angles of cyclic quad are:",
+          "question": "What is the distance between two parallel tangents of a circle of radius 4 cm?",
           "options": [
-            "Equal",
-            "Double",
-            "Supplementary",
-            "Complementary"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Arc angle at centre vs circumference:",
-          "options": [
-            "Double",
-            "Triple",
-            "Equal",
-            "Half"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Longest chord of circle:",
-          "options": [
-            "Any chord",
-            "Diameter",
-            "Tangent",
-            "Radius"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "∠AOB=80°(centre), ∠ACB(circumference)=",
-          "options": [
-            "20°",
-            "160°",
-            "40°",
-            "80°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "∠ACB=35°(segment), ∠ADB(same segment)=",
-          "options": [
-            "35°",
-            "17.5°",
-            "70°",
-            "145°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Cyclic ABCD, ∠A=70°, ∠C=",
-          "options": [
-            "110°",
-            "90°",
-            "70°",
-            "140°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Cyclic ABCD, ∠B=95°, ∠D=",
-          "options": [
-            "85°",
-            "90°",
-            "95°",
-            "75°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Cyclic ABCD, ∠A=110°, ∠C=",
-          "options": [
-            "80°",
-            "70°",
-            "110°",
-            "90°"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Chord at 6cm from centre, radius 10cm. Chord length?",
-          "options": [
+            "4 cm",
+            "8 cm",
             "16 cm",
-            "19 cm",
-            "12 cm",
-            "14 cm"
+            "2 cm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Parallel tangents touch at the ends of a diameter, 2 × 4 = 8 cm apart."
         },
         {
-          "question": "Chord at 15cm from centre, radius 17cm. Chord length?",
+          "question": "A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent from it?",
           "options": [
-            "16 cm",
-            "14 cm",
-            "19 cm",
+            "8 cm",
+            "18 cm",
+            "√194 cm",
             "12 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√(13² − 5²) = √144 = 12 cm."
         },
         {
-          "question": "Chord at 8cm from centre, radius 10cm. Chord length?",
+          "question": "The tangent from P is 15 cm long and P is 17 cm from the centre. What is the radius?",
           "options": [
-            "9 cm",
-            "10 cm",
+            "2 cm",
+            "8 cm",
+            "32 cm",
+            "√514 cm"
+          ],
+          "answer": "B",
+          "explanation": "r² = 17² − 15² = 64."
+        },
+        {
+          "question": "Two concentric circles have radii 5 cm and 3 cm. How long is a chord of the larger circle that touches the smaller one?",
+          "options": [
+            "8 cm",
+            "4 cm",
+            "6 cm",
+            "10 cm"
+          ],
+          "answer": "A",
+          "explanation": "The radius of the small circle meets the chord at right angles at its midpoint: half-chord = √(25 − 9) = 4, chord = 8 cm."
+        },
+        {
+          "question": "Two concentric circles have radii 13 cm and 5 cm. How long is a chord of the larger circle that touches the smaller one?",
+          "options": [
             "12 cm",
+            "18 cm",
+            "24 cm",
             "8 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Half-chord = √(169 − 25) = 12, so the chord is 24 cm."
         },
         {
-          "question": "Chord at 4cm from centre, radius 5cm. Chord length?",
+          "question": "How many tangents to a circle can be parallel to a given tangent of that circle?",
           "options": [
+            "One",
+            "None",
+            "Two",
+            "Infinitely many"
+          ],
+          "answer": "A",
+          "explanation": "Only the tangent at the other end of the diameter through the point of contact."
+        },
+        {
+          "question": "A tangent from Q touches a circle of radius 5 cm at P, and ∠POQ = 60°. What is PQ?",
+          "options": [
+            "5/√3 cm",
             "10 cm",
-            "8 cm",
-            "6 cm",
-            "9 cm"
+            "2.5 cm",
+            "5√3 cm"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "In right triangle OPQ (right angle at P), tan 60° = PQ/OP, so PQ = 5√3 cm."
         },
         {
-          "question": "Chord at 3cm from centre, radius 5cm. Chord length?",
+          "question": "A tangent PT touches a circle at T, ∠OPT = 30° and OP = 10 cm. What is the radius?",
           "options": [
-            "8 cm",
-            "12 cm",
-            "10 cm",
-            "6 cm"
+            "5√3 cm",
+            "5 cm",
+            "10√3 cm",
+            "20 cm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "∠OTP = 90°, so sin 30° = OT/OP and OT = 5 cm."
         },
         {
-          "question": "Chord at 8cm from centre, radius 17cm. Chord length?",
+          "question": "What is the common point of a tangent and a circle called?",
           "options": [
-            "28 cm",
-            "33 cm",
-            "30 cm",
-            "32 cm"
+            "The centre",
+            "The external point",
+            "The point of contact",
+            "The point of intersection of two radii"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A tangent touches the circle at exactly one point, the point of contact."
         },
         {
-          "question": "Chord at 12cm from centre, radius 20cm. Chord length?",
+          "question": "Which idea is used to prove that the tangent at P is perpendicular to OP?",
           "options": [
-            "36 cm",
-            "35 cm",
-            "32 cm",
-            "30 cm"
+            "OP bisects the tangent at its midpoint",
+            "OP is the shortest distance from O to the tangent",
+            "The tangent passes through the centre O",
+            "All radii of a circle are parallel"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Every other point of the tangent lies outside the circle, so is farther from O than OP. The shortest segment from a point to a line is perpendicular to it."
         },
         {
-          "question": "Chord at 16cm from centre, radius 20cm. Chord length?",
+          "question": "Which of these is impossible?",
           "options": [
-            "24 cm",
-            "22 cm",
-            "28 cm",
-            "21 cm"
+            "A line meeting a circle in three points",
+            "A line not meeting a circle",
+            "A line meeting a circle in one point",
+            "A line meeting a circle in two points"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A line can meet a circle in at most two points."
         },
         {
-          "question": "Chord at 5cm from centre, radius 13cm. Chord length?",
+          "question": "A point P is 10 cm from the centre of a circle of radius 6 cm. How long is the tangent from P?",
           "options": [
-            "28 cm",
+            "4 cm",
+            "16 cm",
+            "√136 cm",
+            "8 cm"
+          ],
+          "answer": "D",
+          "explanation": "√(100 − 36) = 8 cm."
+        },
+        {
+          "question": "AB is a diameter of a circle. What is true of the tangents at A and B?",
+          "options": [
+            "They meet at the centre",
+            "They are perpendicular",
+            "They are parallel",
+            "They meet on the circle"
+          ],
+          "answer": "C",
+          "explanation": "Both are perpendicular to AB, so they are parallel."
+        },
+        {
+          "question": "The tangent from P is 12 cm long and the radius is 9 cm. How far is P from the centre?",
+          "options": [
+            "15 cm",
             "21 cm",
-            "22 cm",
-            "24 cm"
+            "3 cm",
+            "√63 cm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "√(81 + 144) = 15 cm."
         },
         {
-          "question": "∠AOB=120° (centre), ∠ACB(circumference)=",
+          "question": "A tangent at P and a chord PQ are drawn. Which line through P is perpendicular to the tangent?",
           "options": [
-            "60°",
-            "30°",
-            "240°",
-            "120°"
+            "The chord PQ",
+            "The diameter through P",
+            "Any chord through P",
+            "The tangent at Q"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Only the radius (and so the diameter) through P is perpendicular to the tangent at P."
         },
         {
-          "question": "∠ACB=50° (circumference), ∠AOB(centre)=",
+          "question": "Which statement about tangents is false?",
           "options": [
-            "150°",
-            "100°",
-            "25°",
-            "50°"
+            "A tangent is perpendicular to the radius at the point of contact",
+            "Exactly two tangents can be drawn from an external point",
+            "No tangent can be drawn from a point inside the circle",
+            "A tangent to a circle meets it in two points"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Cyclic ABCD, ∠A=85°, ∠C=",
-          "options": [
-            "75°",
-            "95°",
-            "85°",
-            "90°"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Cyclic ABCD, ∠D=100°, ∠B=",
-          "options": [
-            "100°",
-            "90°",
-            "60°",
-            "80°"
-          ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A tangent meets the circle in exactly one point."
         }
       ]
     },
     {
       "week": 40,
-      "topic": "Circles - Mixed Problems",
+      "topic": "Circles - Lengths of Tangents from an External Point",
       "questions": [
         {
-          "question": "Circle radius 7cm, circumference (π=22/7):",
+          "question": "PA and PB are tangents from an external point P. Which statement is true?",
           "options": [
-            "22 cm",
-            "28 cm",
-            "44 cm",
-            "154 cm"
+            "PA = PB",
+            "PA = 2PB",
+            "PA + PB = OP",
+            "PA = OP"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Right triangles OAP and OBP are congruent (RHS), so PA = PB."
         },
         {
-          "question": "Area of circle radius 14cm (π=22/7):",
+          "question": "Tangents PA and PB make ∠APB = 80°. What is ∠AOB?",
           "options": [
-            "88 cm²",
-            "44 cm²",
-            "308 cm²",
-            "616 cm²"
+            "80°",
+            "160°",
+            "40°",
+            "100°"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "∠OAP = ∠OBP = 90°, so ∠AOB = 360° − 180° − 80° = 100°."
         },
         {
-          "question": "Circumference=44cm, radius (π=22/7):",
+          "question": "Tangents PA and PB make ∠APB = 80°. What is ∠POA?",
           "options": [
-            "22 cm",
-            "7 cm",
-            "11 cm",
-            "14 cm"
+            "40°",
+            "50°",
+            "80°",
+            "100°"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "∠APO = 40° and ∠OAP = 90°, so ∠POA = 50°."
         },
         {
-          "question": "Area=154cm², radius (π=22/7):",
+          "question": "For tangents PA, PB to a circle with centre O, what is ∠APB + ∠AOB?",
           "options": [
-            "7 cm",
-            "49 cm",
-            "14 cm",
-            "11 cm"
+            "90°",
+            "360°",
+            "270°",
+            "180°"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "In quadrilateral OAPB the angles at A and B are both 90°."
         },
         {
-          "question": "Arc angle 60°, radius 21cm, length:",
+          "question": "Tangents PA and PB make ∠APB = 60° and PA = 10 cm. What is AB?",
           "options": [
-            "44 cm",
-            "33 cm",
-            "22 cm",
-            "11 cm"
+            "5 cm",
+            "10 cm",
+            "10√3 cm",
+            "20 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "PA = PB, so triangle PAB is isosceles with apex 60°: it is equilateral."
         },
         {
-          "question": "Sector angle 90°, radius 14cm, area:",
+          "question": "A quadrilateral ABCD is drawn around a circle. Which is true?",
           "options": [
-            "616 cm²",
-            "77 cm²",
-            "308 cm²",
-            "154 cm²"
+            "AB + CD = AD + BC",
+            "AB + BC = CD + DA",
+            "AB = CD",
+            "AB × CD = AD × BC"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each side is the sum of two tangent segments; both sums contain each tangent length once."
         },
         {
-          "question": "Semicircle perimeter, diameter 14cm:",
+          "question": "ABCD circumscribes a circle with AB = 6 cm, BC = 7 cm and CD = 4 cm. What is AD?",
           "options": [
-            "22 cm",
-            "44 cm",
-            "36 cm",
-            "28 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Semicircle area, radius 7cm:",
-          "options": [
-            "154 cm²",
-            "77 cm²",
-            "44 cm²",
-            "38.5 cm²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Circle radius 21cm, circumference:",
-          "options": [
-            "132 cm",
-            "231 cm",
-            "66 cm",
-            "42 cm"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Area of circle radius 7cm:",
-          "options": [
-            "154 cm²",
-            "44 cm²",
-            "308 cm²",
-            "49 cm²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Sector angle 120°, radius 21cm, area:",
-          "options": [
-            "231 cm²",
-            "924 cm²",
-            "462 cm²",
-            "154 cm²"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Arc angle 90°, radius 14cm, length:",
-          "options": [
-            "33 cm",
-            "22 cm",
-            "11 cm",
-            "44 cm"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Ring area: outer r=14, inner r=7:",
-          "options": [
-            "616 cm²",
-            "308 cm²",
-            "154 cm²",
-            "462 cm²"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Arc: radius 14cm, angle 90°. Length (π=22/7)?",
-          "options": [
-            "22 cm",
-            "14 cm",
-            "19 cm",
-            "30 cm"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Arc: radius 21cm, angle 270°. Length (π=22/7)?",
-          "options": [
-            "102 cm",
-            "107 cm",
-            "99 cm",
-            "94 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Arc: radius 21cm, angle 120°. Length (π=22/7)?",
-          "options": [
-            "47 cm",
-            "44 cm",
-            "41 cm",
-            "49 cm"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Arc: radius 14cm, angle 180°. Length (π=22/7)?",
-          "options": [
-            "47 cm",
-            "49 cm",
-            "41 cm",
-            "44 cm"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Arc: radius 21cm, angle 90°. Length (π=22/7)?",
-          "options": [
-            "38 cm",
-            "30 cm",
-            "33 cm",
-            "41 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Arc: radius 14cm, angle 45°. Length (π=22/7)?",
-          "options": [
-            "11 cm",
+            "5 cm",
+            "9 cm",
             "3 cm",
-            "8 cm",
-            "19 cm"
+            "17 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "AB + CD = AD + BC, so 10 = AD + 7."
         },
         {
-          "question": "Arc: radius 28cm, angle 180°. Length (π=22/7)?",
+          "question": "A parallelogram circumscribes a circle. What must it be?",
           "options": [
-            "80 cm",
-            "88 cm",
-            "93 cm",
-            "85 cm"
+            "A rhombus",
+            "A rectangle",
+            "A trapezium",
+            "A kite that is not a rhombus"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "AB + CD = AD + BC with AB = CD and AD = BC gives 2AB = 2AD, so all sides are equal."
         },
         {
-          "question": "Arc: radius 21cm, angle 180°. Length (π=22/7)?",
+          "question": "A circle is inscribed in triangle ABC with AB = 12 cm, BC = 8 cm and CA = 10 cm. What is the tangent length from A?",
           "options": [
-            "71 cm",
-            "58 cm",
-            "74 cm",
-            "66 cm"
+            "5 cm",
+            "3 cm",
+            "6 cm",
+            "7 cm"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Let tangent lengths be x (A), y (B), z (C): x + y = 12, y + z = 8, z + x = 10. Adding, x + y + z = 15, so x = 15 − 8 = 7."
         },
         {
-          "question": "Arc: radius 28cm, angle 90°. Length (π=22/7)?",
+          "question": "In the same triangle (AB = 12, BC = 8, CA = 10), what is the tangent length from B?",
           "options": [
-            "47 cm",
-            "49 cm",
-            "41 cm",
-            "44 cm"
+            "7 cm",
+            "5 cm",
+            "3 cm",
+            "4 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "y = 15 − 10 = 5 cm."
         },
         {
-          "question": "Arc: radius 35cm, angle 270°. Length (π=22/7)?",
+          "question": "Tangents PA and PB make ∠APB = 70°. What is ∠PAB?",
           "options": [
-            "173 cm",
-            "165 cm",
-            "157 cm",
-            "170 cm"
+            "70°",
+            "35°",
+            "55°",
+            "110°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "PA = PB, so ∠PAB = ∠PBA = (180° − 70°)/2 = 55°."
         },
         {
-          "question": "Arc: radius 21cm, angle 60°. Length (π=22/7)?",
+          "question": "Tangents PA and PB make ∠PAB = 50°. What is ∠APB?",
           "options": [
-            "22 cm",
-            "19 cm",
-            "30 cm",
-            "14 cm"
+            "50°",
+            "80°",
+            "100°",
+            "130°"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "∠PBA = 50° too, so ∠APB = 180° − 100° = 80°."
         },
         {
-          "question": "Arc: radius 7cm, angle 180°. Length (π=22/7)?",
+          "question": "For tangents PA, PB with ∠AOB = 120°, what is ∠APB?",
           "options": [
-            "14 cm",
-            "19 cm",
-            "22 cm",
-            "30 cm"
+            "60°",
+            "120°",
+            "30°",
+            "240°"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "∠APB = 180° − 120°."
+        },
+        {
+          "question": "TP and TQ are tangents from T to a circle with centre O. Which relation holds?",
+          "options": [
+            "∠PTQ = ∠OPQ",
+            "∠PTQ = 3∠OPQ",
+            "∠PTQ + ∠OPQ = 90°",
+            "∠PTQ = 2∠OPQ"
+          ],
+          "answer": "D",
+          "explanation": "If ∠PTQ = θ, then ∠TPQ = 90° − θ/2 and ∠OPQ = 90° − ∠TPQ = θ/2."
+        },
+        {
+          "question": "For tangents PA and PB from P, what does OP do to ∠APB?",
+          "options": [
+            "It trisects it",
+            "It is perpendicular to PA",
+            "It bisects it",
+            "It is parallel to AB"
+          ],
+          "answer": "C",
+          "explanation": "Congruent triangles OAP and OBP give ∠APO = ∠BPO."
+        },
+        {
+          "question": "For tangents PA and PB from P, what is OP to the chord AB?",
+          "options": [
+            "Its perpendicular bisector",
+            "A line parallel to it",
+            "A segment equal to it",
+            "A tangent at its midpoint"
+          ],
+          "answer": "A",
+          "explanation": "O and P are each equidistant from A and B."
+        },
+        {
+          "question": "P is 13 cm from the centre of a circle of radius 5 cm. PA and PB are tangents. What is PB?",
+          "options": [
+            "13 cm",
+            "12 cm",
+            "5 cm",
+            "8 cm"
+          ],
+          "answer": "B",
+          "explanation": "PA = √(169 − 25) = 12 and PB = PA."
+        },
+        {
+          "question": "ABCD circumscribes a circle with AB = 8 cm, BC = 9 cm and CD = 10 cm. What is AD?",
+          "options": [
+            "11 cm",
+            "7 cm",
+            "27 cm",
+            "9 cm"
+          ],
+          "answer": "D",
+          "explanation": "AD = AB + CD − BC = 8 + 10 − 9 = 9 cm."
+        },
+        {
+          "question": "The incircle of an isosceles triangle ABC (AB = AC) touches BC at D. What is true about D?",
+          "options": [
+            "D is at B",
+            "BD = 2DC",
+            "D is the midpoint of BC",
+            "D is the foot of the median from B"
+          ],
+          "answer": "C",
+          "explanation": "BD equals the tangent from B and DC the tangent from C; these are equal because AB = AC and the tangents from A are equal."
+        },
+        {
+          "question": "Tangents PA and PB are perpendicular and the radius is 5 cm. What shape is OAPB?",
+          "options": [
+            "A square",
+            "A rhombus that is not a square",
+            "A rectangle that is not a square",
+            "A kite that is not a rhombus"
+          ],
+          "answer": "A",
+          "explanation": "All four angles are 90° and OA = OB = PA = PB = 5 cm."
+        },
+        {
+          "question": "Tangents PA and PB are perpendicular and the radius is 5 cm. What is OP?",
+          "options": [
+            "5 cm",
+            "5√2 cm",
+            "10 cm",
+            "5√3 cm"
+          ],
+          "answer": "B",
+          "explanation": "OAPB is a square of side 5, and OP is its diagonal."
+        },
+        {
+          "question": "Triangle ABC is right-angled at B with AB = 6 cm and BC = 8 cm. What is the radius of its incircle?",
+          "options": [
+            "3 cm",
+            "4 cm",
+            "2.4 cm",
+            "2 cm"
+          ],
+          "answer": "D",
+          "explanation": "AC = 10. The tangent length from B equals r (a square forms at B), so r = (6 + 8 − 10)/2 = 2 cm."
+        },
+        {
+          "question": "Tangents from P have lengths PA = 3x − 1 and PB = 2x + 5. What is PA?",
+          "options": [
+            "17 cm",
+            "6 cm",
+            "11 cm",
+            "13 cm"
+          ],
+          "answer": "A",
+          "explanation": "3x − 1 = 2x + 5 gives x = 6, so PA = 17."
+        },
+        {
+          "question": "ABCD circumscribes a circle with AB = 5 cm and CD = 7 cm. What is AD + BC?",
+          "options": [
+            "2 cm",
+            "35 cm",
+            "12 cm",
+            "24 cm"
+          ],
+          "answer": "C",
+          "explanation": "AD + BC = AB + CD."
+        },
+        {
+          "question": "Which congruence rule proves that the tangents from an external point are equal?",
+          "options": [
+            "AAA",
+            "SSA",
+            "RHS",
+            "ASA with no right angle"
+          ],
+          "answer": "C",
+          "explanation": "Triangles OAP and OBP share hypotenuse OP, have OA = OB and right angles at A and B."
         }
       ]
     },
     {
       "week": 41,
-      "topic": "Mensuration - Surface Area",
+      "topic": "Circles - Problems on Tangents",
       "questions": [
         {
-          "question": "Surface area of cube with side 1cm = ?",
+          "question": "XY and X'Y' are parallel tangents to a circle with centre O. Another tangent touches the circle at C and meets them at A and B. What is ∠AOB?",
           "options": [
-            "1cm³",
-            "6cm²",
-            "4cm²",
-            "12cm"
+            "90°",
+            "60°",
+            "120°",
+            "180°"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "OA bisects one angle at A and OB one angle at B; those two angles add to 180° (co-interior), so their halves add to 90°, leaving 90° for ∠AOB."
         },
         {
-          "question": "Surface area of cube with side 2cm = ?",
+          "question": "For a quadrilateral circumscribing a circle, the angles at the centre subtended by opposite sides are:",
           "options": [
-            "8cm²",
-            "8cm³",
-            "16cm²",
-            "24cm²"
+            "Equal",
+            "Complementary",
+            "Both 90°",
+            "Supplementary"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The eight angles at O pair up equally, so each pair of opposite sides subtends a total of 180°."
         },
         {
-          "question": "Surface area of cube with side 3cm = ?",
+          "question": "A circle has radius 20 cm and a point is 29 cm from its centre. How long is the tangent from the point?",
           "options": [
-            "27cm³",
-            "54cm²",
-            "36cm²",
-            "36cm"
+            "9 cm",
+            "21 cm",
+            "49 cm",
+            "√1241 cm"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "√(29² − 20²) = √441 = 21 cm."
         },
         {
-          "question": "Surface area of cube with side 4cm = ?",
+          "question": "Two concentric circles have radii 6 cm and 10 cm. How long is a chord of the larger circle that touches the smaller?",
           "options": [
-            "96cm²",
-            "64cm³",
-            "64cm²",
-            "48cm"
+            "8 cm",
+            "12 cm",
+            "16 cm",
+            "4 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Half-chord = √(100 − 36) = 8, so the chord is 16 cm."
         },
         {
-          "question": "Surface area of cube with side 5cm = ?",
+          "question": "A tangent from P touches a circle of radius 7 cm at Q, and PQ = 24 cm. How far is P from the centre?",
           "options": [
-            "100cm²",
-            "125cm³",
-            "150cm²",
-            "60cm"
+            "31 cm",
+            "25 cm",
+            "17 cm",
+            "√527 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "√(49 + 576) = 25 cm."
         },
         {
-          "question": "Surface area of cube with side 6cm = ?",
+          "question": "Tangents from P to a circle of radius r make ∠APB = 60°. What is OP?",
           "options": [
-            "216cm²",
-            "36cm²",
-            "144cm²",
-            "72cm"
+            "2r",
+            "r",
+            "r√3",
+            "r/2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "∠APO = 30° and sin 30° = r/OP, so OP = 2r."
         },
         {
-          "question": "Surface area of cube with side 7cm = ?",
+          "question": "The tangent lengths from the vertices A, B, C of a triangle to its incircle are 4 cm, 6 cm and 8 cm. What is the perimeter?",
           "options": [
-            "343cm³",
-            "294cm²",
-            "196cm²",
-            "84cm"
+            "18 cm",
+            "24 cm",
+            "48 cm",
+            "36 cm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Each tangent length is counted twice: 2(4 + 6 + 8) = 36 cm."
         },
         {
-          "question": "Surface area of cube with side 8cm = ?",
+          "question": "In the same triangle (tangent lengths 4, 6, 8 from A, B, C), what is AB?",
           "options": [
-            "256cm²",
-            "512cm³",
-            "384cm²",
-            "96cm"
+            "12 cm",
+            "14 cm",
+            "10 cm",
+            "8 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "AB = 4 + 6."
         },
         {
-          "question": "Surface area of cube with side 9cm = ?",
+          "question": "Tangents at A and B meet at P and ∠APB = 50°. What is ∠OAB?",
           "options": [
-            "108cm",
-            "729cm³",
-            "324cm²",
-            "486cm²"
+            "25°",
+            "50°",
+            "65°",
+            "130°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "∠AOB = 130°, and triangle OAB is isosceles, so ∠OAB = (180° − 130°)/2 = 25°."
         },
         {
-          "question": "Surface area of cube with side 10cm = ?",
+          "question": "PQ is a chord of length 8 cm in a circle of radius 5 cm. The tangents at P and Q meet at T. What is TP?",
           "options": [
-            "400cm²",
-            "1000cm³",
-            "600cm²",
-            "120cm"
+            "4 cm",
+            "20/3 cm",
+            "25/3 cm",
+            "5 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "OT ⟂ PQ at its midpoint R, so PR = 4 and OR = 3. Let TR = t. Then TP² = t² + 16, and since ∠OPT = 90°, OT² = TP² + 25. So (t + 3)² = t² + 41, giving 6t = 32, t = 16/3 and TP = √(256/9 + 16) = 20/3 cm."
         },
         {
-          "question": "Surface area of cube with side 11cm = ?",
+          "question": "In the previous problem (chord 8 cm, radius 5 cm), what is OT?",
           "options": [
-            "132cm",
-            "1331cm³",
-            "484cm²",
-            "726cm²"
+            "20/3 cm",
+            "8 cm",
+            "13/3 cm",
+            "25/3 cm"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "OT = OR + RT = 3 + 16/3 = 25/3 cm."
         },
         {
-          "question": "Surface area of cube with side 12cm = ?",
+          "question": "ABCD circumscribes a circle with AB = 10 cm, BC = 12 cm and AD = 8 cm. What is CD?",
           "options": [
-            "864cm²",
-            "1728cm³",
-            "576cm²",
-            "144cm"
+            "14 cm",
+            "6 cm",
+            "10 cm",
+            "30 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "AB + CD = BC + AD, so CD = 12 + 8 − 10 = 10 cm."
         },
         {
-          "question": "Surface area of cube with side 13cm = ?",
+          "question": "A right triangle has legs 5 cm and 12 cm. What is the radius of its incircle?",
           "options": [
-            "2197cm³",
-            "1014cm²",
-            "676cm²",
-            "156cm"
+            "2 cm",
+            "3 cm",
+            "2.5 cm",
+            "6.5 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Hypotenuse = 13; r = (5 + 12 − 13)/2 = 2 cm."
         },
         {
-          "question": "Surface area of cube with side 14cm = ?",
+          "question": "A right triangle has legs 8 cm and 15 cm. What is the radius of its incircle?",
           "options": [
-            "168cm",
-            "2744cm³",
-            "784cm²",
-            "1176cm²"
+            "4 cm",
+            "3 cm",
+            "5 cm",
+            "8.5 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Hypotenuse = 17; r = (8 + 15 − 17)/2 = 3 cm."
         },
         {
-          "question": "Surface area of cube with side 15cm = ?",
+          "question": "A point is 26 cm from the centre of a circle of radius 10 cm. How long is each tangent from it?",
           "options": [
-            "1350cm²",
-            "3375cm³",
-            "900cm²",
-            "180cm"
+            "16 cm",
+            "36 cm",
+            "√776 cm",
+            "24 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√(676 − 100) = 24 cm."
         },
         {
-          "question": "Surface area of cube with side 16cm = ?",
+          "question": "Tangents PA and PB are perpendicular and the radius is 4 cm. How long is each tangent?",
           "options": [
-            "1024cm²",
-            "4096cm³",
-            "1536cm²",
-            "192cm"
+            "4 cm",
+            "4√2 cm",
+            "8 cm",
+            "2 cm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "OAPB is a square, so PA = OA = 4 cm."
         },
         {
-          "question": "Surface area of cube with side 17cm = ?",
+          "question": "A rectangle circumscribes a circle. What must it be?",
           "options": [
-            "4913cm³",
-            "1734cm²",
-            "1156cm²",
-            "204cm"
+            "Any rectangle",
+            "A rhombus that is not a square",
+            "A square",
+            "Impossible: no rectangle can"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "AB + CD = AD + BC with opposite sides equal forces all sides equal."
         },
         {
-          "question": "Surface area of cube with side 18cm = ?",
+          "question": "PQRS circumscribes a circle with PQ = 7 cm, QR = 8 cm and RS = 9 cm. What is SP?",
           "options": [
-            "1944cm²",
-            "5832cm³",
-            "1296cm²",
-            "216cm"
+            "10 cm",
+            "6 cm",
+            "8 cm",
+            "24 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "PQ + RS = QR + SP, so SP = 16 − 8 = 8 cm."
         },
         {
-          "question": "Surface area of cube with side 19cm = ?",
+          "question": "The angle between two tangents from P is 70°. What angle does the chord of contact subtend at the centre?",
           "options": [
-            "228cm",
-            "6859cm³",
-            "1444cm²",
-            "2166cm²"
+            "110°",
+            "70°",
+            "140°",
+            "35°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "∠AOB = 180° − 70°."
         },
         {
-          "question": "Surface area of cube with side 20cm = ?",
+          "question": "In quadrilateral OAPB formed by two tangents PA, PB and radii OA, OB, what is ∠OAP + ∠OBP?",
           "options": [
-            "1600cm²",
-            "8000cm³",
-            "2400cm²",
-            "240cm"
+            "90°",
+            "360°",
+            "Depends on ∠APB",
+            "180°"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Each is 90°."
         },
         {
-          "question": "Surface area of cube with side 21cm = ?",
+          "question": "The incircle of triangle ABC touches BC at D, CA at E and AB at F, with AF = 4 cm, BD = 5 cm and CE = 6 cm. What is BC?",
           "options": [
-            "9261cm³",
-            "2646cm²",
-            "1764cm²",
-            "252cm"
+            "9 cm",
+            "11 cm",
+            "10 cm",
+            "15 cm"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "BC = BD + DC, and DC = CE = 6, so BC = 11 cm."
         },
         {
-          "question": "Surface area of cube with side 22cm = ?",
+          "question": "For a tangent of length l from a point at distance d from the centre of a circle of radius r, which is true?",
           "options": [
-            "10648cm³",
-            "2904cm²",
-            "1936cm²",
-            "264cm"
+            "l² = r² + d²",
+            "r² = d² + l²",
+            "d = r + l",
+            "d² = r² + l²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "OP is the hypotenuse of the right triangle with legs r and l."
         },
         {
-          "question": "Surface area of cube with side 23cm = ?",
+          "question": "Two tangents from P touch a circle at A and B, and PA = 12 cm. The chord AB is 12 cm. What is ∠APB?",
           "options": [
-            "3174cm²",
-            "12167cm³",
-            "2116cm²",
-            "276cm"
+            "90°",
+            "60°",
+            "45°",
+            "120°"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "PA = PB = AB, so triangle PAB is equilateral."
         },
         {
-          "question": "Surface area of cube with side 24cm = ?",
+          "question": "The incircle of a triangle with perimeter 30 cm touches side BC (10 cm). What is the tangent length from A?",
           "options": [
-            "2304cm²",
-            "13824cm³",
-            "3456cm²",
-            "288cm"
+            "5 cm",
+            "10 cm",
+            "15 cm",
+            "20 cm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Tangent from A = semi-perimeter − BC = 15 − 10 = 5 cm."
         },
         {
-          "question": "Surface area of cube with side 25cm = ?",
+          "question": "A tangent from P meets a circle of radius 9 cm at T, and PT = 40 cm. How far is P from the nearest point of the circle?",
           "options": [
-            "300cm",
-            "15625cm³",
-            "2500cm²",
-            "3750cm²"
+            "41 cm",
+            "31 cm",
+            "32 cm",
+            "49 cm"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "OP = √(81 + 1600) = 41 cm; the nearest point on the circle is 41 − 9 = 32 cm from P."
         }
       ]
     },
     {
       "week": 42,
-      "topic": "Mensuration - Volume",
+      "topic": "Areas Related to Circles - Sectors and Arc Length",
       "questions": [
         {
-          "question": "Find the volume of a cylinder with radius 13 cm and height 6 cm.",
+          "question": "What is the area of a sector of angle θ in a circle of radius r?",
           "options": [
-            "1033π cm³",
-            "1039π cm³",
-            "1014π cm³",
-            "1063π cm³"
+            "(θ/360) × 2πr",
+            "(θ/180) × πr²",
+            "(θ/360) × πr²",
+            "θ × πr²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A sector of angle θ is θ/360 of the whole circle."
         },
         {
-          "question": "Find the volume of a sphere with radius 3 cm.",
+          "question": "What is the length of the arc of a sector of angle θ in a circle of radius r?",
           "options": [
-            "146/3 π cm³",
-            "148/3 π cm³",
-            "137/3 π cm³",
-            "36π cm³"
+            "(θ/360) × 2πr",
+            "(θ/360) × πr²",
+            "(θ/180) × 2πr",
+            "θ × r"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The arc is θ/360 of the circumference."
         },
         {
-          "question": "Find the volume of a sphere with radius 10 cm.",
+          "question": "Find the area of a sector of angle 60° in a circle of radius 6 cm (π = 22/7).",
           "options": [
-            "4000/3 π cm³",
-            "400π cm³",
-            "1000/3 π cm³",
-            "4000π cm³"
+            "66/7 cm²",
+            "132/7 cm²",
+            "44/7 cm²",
+            "264/7 cm²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(60/360) × (22/7) × 36 = 132/7 ≈ 18.86 cm²."
         },
         {
-          "question": "Find the volume of a sphere with radius 4 cm.",
+          "question": "A circle has circumference 22 cm. Find the area of a quadrant (π = 22/7).",
           "options": [
-            "64π cm³",
-            "64/3 π cm³",
-            "256π cm³",
-            "256/3 π cm³"
+            "77/2 cm²",
+            "11/2 cm²",
+            "77/4 cm²",
+            "77/8 cm²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "2πr = 22 gives r = 3.5 cm. Quadrant = (1/4) × (22/7) × 12.25 = 77/8 cm²."
         },
         {
-          "question": "Find the volume of a cone with radius 4 cm and height 6 cm.",
+          "question": "A clock's minute hand is 14 cm long. What area does it sweep in 5 minutes (π = 22/7)?",
           "options": [
-            "126π cm³",
-            "110π cm³",
-            "32π cm³",
-            "107π cm³"
+            "154 cm²",
+            "77/3 cm²",
+            "154/3 cm²",
+            "308/3 cm²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "5 minutes is 30°. (30/360) × (22/7) × 196 = 154/3 ≈ 51.33 cm²."
         },
         {
-          "question": "Find the volume of a sphere with radius 2 cm.",
+          "question": "Find the arc length of a 60° sector in a circle of radius 21 cm (π = 22/7).",
           "options": [
-            "32/3 π cm³",
-            "46/3 π cm³",
-            "84/3 π cm³",
-            "66/3 π cm³"
+            "22 cm",
+            "11 cm",
+            "44 cm",
+            "231 cm"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(60/360) × 2 × (22/7) × 21 = 22 cm."
         },
         {
-          "question": "Find the volume of a cylinder with radius 2 cm and height 14 cm.",
+          "question": "Find the arc length of a quadrant of a circle of radius 14 cm (π = 22/7).",
           "options": [
-            "91π cm³",
-            "56π cm³",
-            "38π cm³",
-            "66π cm³"
+            "44 cm long",
+            "22 cm long",
+            "11 cm long",
+            "154 cm long"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(1/4) × 2 × (22/7) × 14 = 22 cm."
         },
         {
-          "question": "Find the volume of a cylinder with radius 5 cm and height 21 cm.",
+          "question": "Find the area of a quadrant of a circle of radius 7 cm (π = 22/7).",
           "options": [
-            "570π cm³",
-            "564π cm³",
-            "536π cm³",
-            "525π cm³"
+            "77 cm²",
+            "154 cm²",
+            "11 cm²",
+            "38.5 cm²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(1/4) × (22/7) × 49 = 38.5 cm²."
         },
         {
-          "question": "Find the volume of a cone with radius 9 cm and height 17 cm.",
+          "question": "Find the area of a 120° sector in a circle of radius 21 cm (π = 22/7).",
           "options": [
-            "459π cm³",
-            "1405π cm³",
-            "1382π cm³",
-            "1387π cm³"
+            "462 cm²",
+            "231 cm²",
+            "924 cm²",
+            "44 cm²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(1/3) × (22/7) × 441 = 462 cm²."
         },
         {
-          "question": "Find the volume of a cone with radius 12 cm and height 14 cm.",
+          "question": "A minor sector of angle 120° is cut from a circle of radius 21 cm. Find the area of the major sector (π = 22/7).",
           "options": [
-            "2029π cm³",
-            "2028π cm³",
-            "2037π cm³",
-            "672π cm³"
+            "462 cm²",
+            "1386 cm²",
+            "924 cm²",
+            "693 cm²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The major sector has angle 240°: (2/3) × 1386 = 924 cm²."
         },
         {
-          "question": "Find the volume of a cone with radius 2 cm and height 13 cm.",
+          "question": "Find the perimeter of a quadrant of a circle of radius 7 cm (π = 22/7).",
           "options": [
-            "64π cm³",
-            "52/3 π cm³",
-            "61π cm³",
-            "67π cm³"
+            "11 cm",
+            "18 cm",
+            "25 cm",
+            "32 cm"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Arc = 11 cm; add the two radii: 11 + 14 = 25 cm."
         },
         {
-          "question": "Find the volume of a cylinder with radius 13 cm and height 17 cm.",
+          "question": "A sector of a circle of radius 21 cm has arc length 22 cm. What is its angle (π = 22/7)?",
           "options": [
-            "2922π cm³",
-            "2873π cm³",
-            "2923π cm³",
-            "2916π cm³"
+            "60°",
+            "30°",
+            "90°",
+            "120°"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(θ/360) × 132 = 22 gives θ = 60°."
         },
         {
-          "question": "Find the volume of a cylinder with radius 12 cm and height 9 cm.",
+          "question": "Which formula for the area of a sector is correct, if l is its arc length?",
           "options": [
-            "1340π cm³",
-            "1296π cm³",
-            "1318π cm³",
-            "1343π cm³"
+            "l × r",
+            "½ × l × r²",
+            "2 × l × r",
+            "½ × l × r"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(θ/360) πr² = ½ × [(θ/360) 2πr] × r."
         },
         {
-          "question": "Find the volume of a cone with radius 4 cm and height 10 cm.",
+          "question": "A sector has arc length 10 cm and radius 6 cm. What is its area?",
           "options": [
-            "167π cm³",
-            "175π cm³",
-            "182π cm³",
-            "160/3 π cm³"
+            "60 cm²",
+            "30 cm²",
+            "16 cm²",
+            "180 cm²"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "½ × 10 × 6 = 30 cm²."
         },
         {
-          "question": "Find the volume of a cylinder with radius 13 cm and height 5 cm.",
+          "question": "In one circle, what is the ratio of the areas of sectors of angles 60° and 120°?",
           "options": [
-            "850π cm³",
-            "871π cm³",
-            "845π cm³",
-            "853π cm³"
+            "1 : 4",
+            "2 : 1",
+            "1 : 3",
+            "1 : 2"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Sector area is proportional to the angle."
         },
         {
-          "question": "Find the volume of a cylinder with radius 4 cm and height 5 cm.",
+          "question": "A circle has circumference 44 cm. Find the area of a semicircle (π = 22/7).",
           "options": [
-            "128π cm³",
-            "80π cm³",
-            "122π cm³",
-            "127π cm³"
+            "154 cm²",
+            "77 cm²",
+            "38.5 cm²",
+            "22 cm²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "r = 7 cm; semicircle = ½ × 154 = 77 cm²."
         },
         {
-          "question": "Find the volume of a cylinder with radius 12 cm and height 5 cm.",
+          "question": "A 35 cm pendulum swings through 60°. How long is the arc of its bob (π = 22/7)?",
           "options": [
-            "720π cm³",
-            "760π cm³",
-            "735π cm³",
-            "752π cm³"
+            "110/3 cm",
+            "55/3 cm",
+            "220/3 cm",
+            "35 cm"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(60/360) × 2 × (22/7) × 35 = 110/3 ≈ 36.67 cm."
         },
         {
-          "question": "Find the volume of a sphere with radius 7 cm.",
+          "question": "An umbrella has 8 equally spaced ribs and radius 45 cm. Find the area between two adjacent ribs (π = 22/7).",
           "options": [
-            "1393/3 π cm³",
-            "1406/3 π cm³",
-            "1372/3 π cm³",
-            "1413/3 π cm³"
+            "22275/14 cm²",
+            "22275/56 cm²",
+            "22275/28 cm²",
+            "2025/8 cm²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Each part is a 45° sector: (1/8) × (22/7) × 2025 = 22275/28 ≈ 795.5 cm²."
         },
         {
-          "question": "Find the volume of a cylinder with radius 5 cm and height 6 cm.",
+          "question": "A lighthouse spreads light over a sector of 80° to a distance of 16.5 km. Find the area lit (π = 3.14, to 2 decimal places).",
           "options": [
-            "186π cm³",
-            "160π cm³",
-            "150π cm³",
-            "177π cm³"
+            "189.97 km²",
+            "94.99 km²",
+            "379.94 km²",
+            "854.87 km²"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(80/360) × 3.14 × 16.5² = 189.97 km²."
         },
         {
-          "question": "Find the volume of a cylinder with radius 3 cm and height 10 cm.",
+          "question": "Find the area of a quadrant of a circle of radius 10 cm (π = 3.14).",
           "options": [
-            "131π cm³",
-            "90π cm³",
-            "128π cm³",
-            "139π cm³"
+            "314 cm²",
+            "157 cm²",
+            "15.7 cm²",
+            "78.5 cm²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(1/4) × 3.14 × 100 = 78.5 cm²."
         },
         {
-          "question": "Find the volume of a cone with radius 8 cm and height 6 cm.",
+          "question": "If the radius of a sector is doubled and the angle stays the same, its area becomes:",
           "options": [
-            "401π cm³",
-            "128π cm³",
-            "408π cm³",
-            "412π cm³"
+            "2 times as large",
+            "4 times as large",
+            "Half as large",
+            "Unchanged"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Area is proportional to r²."
         },
         {
-          "question": "Find the volume of a cone with radius 8 cm and height 14 cm.",
+          "question": "If the angle of a sector is doubled and the radius stays the same, its arc length becomes:",
           "options": [
-            "896/3 π cm³",
-            "910π cm³",
-            "915π cm³",
-            "925π cm³"
+            "4 times as long",
+            "Half as long",
+            "2 times as long",
+            "Unchanged"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Arc length is proportional to θ."
         },
         {
-          "question": "Find the volume of a cylinder with radius 13 cm and height 21 cm.",
+          "question": "What fraction of the area of a circle is a sector of angle 45°?",
           "options": [
-            "3549π cm³",
-            "3570π cm³",
-            "3596π cm³",
-            "3566π cm³"
+            "1/4",
+            "1/8",
+            "1/6",
+            "1/45"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "45/360 = 1/8."
         },
         {
-          "question": "Find the volume of a cone with radius 9 cm and height 5 cm.",
+          "question": "A clock's minute hand is 21 cm long. How far does its tip travel in 20 minutes (π = 22/7)?",
           "options": [
-            "424π cm³",
-            "135π cm³",
-            "428π cm³",
-            "415π cm³"
+            "44 cm",
+            "22 cm",
+            "66 cm",
+            "132 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "20 minutes is 120°: (1/3) × 2 × (22/7) × 21 = 44 cm."
         },
         {
-          "question": "Find the volume of a cone with radius 7 cm and height 10 cm.",
+          "question": "A sector of angle 90° has area 154 cm². What is the radius (π = 22/7)?",
           "options": [
-            "518π cm³",
-            "517π cm³",
-            "498π cm³",
-            "490/3 π cm³"
+            "7 cm",
+            "28 cm",
+            "√154 cm",
+            "14 cm"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(1/4) × (22/7) × r² = 154 gives r² = 196."
         }
       ]
     },
     {
       "week": 43,
-      "topic": "Mensuration - Combination of Solids",
+      "topic": "Areas Related to Circles - Segments",
       "questions": [
         {
-          "question": "A solid is formed by placing a cone of radius 6 cm and height 7 cm on top of a cylinder of radius 6 cm and height 16 cm. Find the total volume.",
+          "question": "How is the area of a minor segment found?",
           "options": [
-            "2071/3 π cm³",
-            "2080/3 π cm³",
-            "660π cm³",
-            "2079/3 π cm³"
+            "Area of sector + area of triangle",
+            "Area of circle − area of sector",
+            "Area of triangle − area of sector",
+            "Area of sector − area of triangle"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Removing the triangle from the sector leaves the segment."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 5 cm and height 8 cm on top of a cylinder of radius 5 cm and height 8 cm. Find the total volume.",
+          "question": "A chord subtends 90° at the centre of a circle of radius 10 cm. Find the area of the minor segment (π = 3.14).",
           "options": [
-            "200π cm³",
-            "800/3 π cm³",
-            "400/3 π cm³",
-            "1000/3 π cm³"
+            "28.5 cm²",
+            "78.5 cm²",
+            "50 cm²",
+            "21.5 cm²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Sector = 78.5; triangle = ½ × 10 × 10 = 50. Segment = 28.5 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 3 cm and height 9 cm on top of a cylinder of radius 3 cm and height 9 cm. Find the total volume.",
+          "question": "In the same circle (radius 10 cm, 90° chord), find the area of the major segment (π = 3.14).",
           "options": [
-            "108π cm³",
-            "364/3 π cm³",
-            "380/3 π cm³",
-            "366/3 π cm³"
+            "314 cm²",
+            "235.5 cm²",
+            "285.5 cm²",
+            "28.5 cm²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Circle = 314; major segment = 314 − 28.5 = 285.5 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 3 cm and height 7 cm on top of a cylinder of radius 3 cm and height 9 cm. Find the total volume.",
+          "question": "A chord subtends 60° at the centre of a circle of radius 21 cm. Find the area of the minor segment (π = 22/7).",
           "options": [
-            "373/3 π cm³",
-            "374/3 π cm³",
-            "367/3 π cm³",
-            "102π cm³"
+            "(231 + 441√3/4) cm²",
+            "(462 − 441√3/4) cm²",
+            "(231 − 441√3/4) cm²",
+            "(231 − 441√3/2) cm²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Sector = (1/6) × (22/7) × 441 = 231. The triangle is equilateral with side 21: area = (√3/4) × 441."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 7 cm and height 5 cm on top of a cylinder of radius 7 cm and height 15 cm. Find the total volume.",
+          "question": "A chord subtends 120° at the centre of a circle of radius 12 cm. Find the area of the minor segment (π = 3.14, √3 = 1.73).",
           "options": [
-            "2485/3 π cm³",
-            "2450/3 π cm³",
-            "2505/3 π cm³",
-            "2512/3 π cm³"
+            "88.44 cm²",
+            "150.72 cm²",
+            "62.28 cm²",
+            "213 cm²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Sector = (1/3) × 3.14 × 144 = 150.72; triangle = (√3/4) × 144 = 36√3 = 62.28. Segment = 88.44 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 6 cm and height 3 cm on top of a cylinder of radius 6 cm and height 17 cm. Find the total volume.",
+          "question": "What is the area of the triangle formed by two radii r at a central angle of 90°?",
           "options": [
-            "2044/3 π cm³",
-            "2037/3 π cm³",
-            "1977/3 π cm³",
-            "648π cm³"
+            "r²",
+            "(√3/4) r²",
+            "¼ r²",
+            "½ r²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is a right triangle with legs r and r."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 9 cm and height 8 cm on top of a cylinder of radius 9 cm and height 17 cm. Find the total volume.",
+          "question": "What is the area of the triangle formed by two radii r at a central angle of 60°?",
           "options": [
-            "4872/3 π cm³",
-            "4832/3 π cm³",
-            "1593π cm³",
-            "4866/3 π cm³"
+            "½ r²",
+            "(√3/4) r²",
+            "(√3/2) r²",
+            "r²"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "It is equilateral with side r."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 10 cm and height 5 cm on top of a cylinder of radius 10 cm and height 15 cm. Find the total volume.",
+          "question": "What is the area of the triangle formed by two radii r at a central angle of 120°?",
           "options": [
-            "5057/3 π cm³",
-            "5049/3 π cm³",
-            "5000/3 π cm³",
-            "5098/3 π cm³"
+            "½ r²",
+            "(√3/2) r²",
+            "(3/4) r²",
+            "(√3/4) r²"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Drop the perpendicular from O to the chord: height r/2, chord r√3. Area = ½ × r√3 × r/2."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 3 cm and height 4 cm on top of a cylinder of radius 3 cm and height 15 cm. Find the total volume.",
+          "question": "A chord subtends 90° at the centre of a circle of radius 14 cm. Find the area of the minor segment (π = 22/7).",
           "options": [
-            "539/3 π cm³",
-            "487/3 π cm³",
-            "147π cm³",
-            "514/3 π cm³"
+            "154 cm²",
+            "56 cm²",
+            "98 cm²",
+            "252 cm²"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Sector = 154; triangle = 98. Segment = 56 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 8 cm and height 6 cm on top of a cylinder of radius 8 cm and height 16 cm. Find the total volume.",
+          "question": "A chord subtends 90° at the centre of a circle of radius 7 cm. Find the area of the minor segment (π = 22/7).",
           "options": [
-            "3512/3 π cm³",
-            "3477/3 π cm³",
-            "1152π cm³",
-            "3501/3 π cm³"
+            "14 cm²",
+            "38.5 cm²",
+            "24.5 cm²",
+            "63 cm²"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Sector = 38.5; triangle = 24.5. Segment = 14 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 7 cm and height 8 cm on top of a cylinder of radius 7 cm and height 16 cm. Find the total volume.",
+          "question": "In the same circle (radius 7 cm, 90° chord), find the area of the major segment (π = 22/7).",
           "options": [
-            "2806/3 π cm³",
-            "2744/3 π cm³",
-            "2764/3 π cm³",
-            "2778/3 π cm³"
+            "154 cm²",
+            "115.5 cm²",
+            "140 cm²",
+            "129.5 cm²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "154 − 14 = 140 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 5 cm and height 8 cm on top of a cylinder of radius 5 cm and height 11 cm. Find the total volume.",
+          "question": "A chord subtends 60° at the centre of a circle of radius 6 cm. Find the area of the minor segment (π = 3.14, √3 = 1.73).",
           "options": [
-            "1088/3 π cm³",
-            "1105/3 π cm³",
-            "1106/3 π cm³",
-            "1025/3 π cm³"
+            "3.27 cm²",
+            "18.84 cm²",
+            "15.57 cm²",
+            "34.41 cm²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Sector = (1/6) × 3.14 × 36 = 18.84; triangle = 9√3 = 15.57. Segment = 3.27 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 10 cm and height 10 cm on top of a cylinder of radius 10 cm and height 10 cm. Find the total volume.",
+          "question": "A chord of a circle is equal to its radius. What angle does it subtend at the centre?",
           "options": [
-            "4088/3 π cm³",
-            "4000/3 π cm³",
-            "4062/3 π cm³",
-            "4079/3 π cm³"
+            "90°",
+            "120°",
+            "30°",
+            "60°"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The triangle formed with the two radii is equilateral."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 7 cm and height 8 cm on top of a cylinder of radius 7 cm and height 17 cm. Find the total volume.",
+          "question": "A chord subtends 90° at the centre of a circle of radius 10 cm. How long is the chord?",
           "options": [
-            "2891/3 π cm³",
-            "2913/3 π cm³",
-            "2979/3 π cm³",
-            "2982/3 π cm³"
+            "10 cm",
+            "10√2 cm",
+            "20 cm",
+            "10√3 cm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "By Pythagoras: √(100 + 100)."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 8 cm and height 5 cm on top of a cylinder of radius 8 cm and height 9 cm. Find the total volume.",
+          "question": "A chord subtends 120° at the centre of a circle of radius r. How long is the chord?",
           "options": [
-            "2103/3 π cm³",
-            "2048/3 π cm³",
-            "2071/3 π cm³",
-            "2111/3 π cm³"
+            "r",
+            "r√2",
+            "r√3",
+            "2r"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Half-chord = r sin 60° = r√3/2."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 9 cm and height 4 cm on top of a cylinder of radius 9 cm and height 10 cm. Find the total volume.",
+          "question": "A chord subtends 120° at the centre of a circle of radius 6 cm. Find the area of the minor segment (π = 3.14, √3 = 1.73).",
           "options": [
-            "2778/3 π cm³",
-            "918π cm³",
-            "2813/3 π cm³",
-            "2814/3 π cm³"
+            "37.68 cm²",
+            "22.11 cm²",
+            "15.57 cm²",
+            "53.25 cm²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Sector = (1/3) × 3.14 × 36 = 37.68; triangle = (√3/4) × 36 = 9√3 = 15.57. Segment = 22.11 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 10 cm and height 8 cm on top of a cylinder of radius 10 cm and height 11 cm. Find the total volume.",
+          "question": "Which statement is true for a chord of a circle?",
           "options": [
-            "4177/3 π cm³",
-            "4147/3 π cm³",
-            "4100/3 π cm³",
-            "4158/3 π cm³"
+            "Minor segment + major segment = area of the circle",
+            "Minor segment = major segment",
+            "Minor segment + sector = area of the circle",
+            "Major segment = sector − triangle"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The chord splits the circle into exactly two segments."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 8 cm and height 3 cm on top of a cylinder of radius 8 cm and height 20 cm. Find the total volume.",
+          "question": "A chord subtends 90° at the centre of a circle of radius 21 cm. Find the area of the minor segment (π = 22/7).",
           "options": [
-            "4063/3 π cm³",
-            "4108/3 π cm³",
-            "4077/3 π cm³",
-            "1344π cm³"
+            "346.5 cm²",
+            "220.5 cm²",
+            "567 cm²",
+            "126 cm²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Sector = 346.5; triangle = 220.5. Segment = 126 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 6 cm and height 10 cm on top of a cylinder of radius 6 cm and height 13 cm. Find the total volume.",
+          "question": "A 10 cm chord subtends 90° at the centre. Find the area of the minor segment (π = 3.14).",
           "options": [
-            "1825/3 π cm³",
-            "1823/3 π cm³",
-            "588π cm³",
-            "1851/3 π cm³"
+            "39.25 cm²",
+            "25 cm²",
+            "14.25 cm²",
+            "28.5 cm²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "r² = 50. Sector = (1/4) × 3.14 × 50 = 39.25; triangle = 25. Segment = 14.25 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 6 cm and height 3 cm on top of a cylinder of radius 6 cm and height 19 cm. Find the total volume.",
+          "question": "For a 60° central angle, why is the triangle in a segment problem equilateral?",
           "options": [
-            "2229/3 π cm³",
-            "2238/3 π cm³",
-            "2246/3 π cm³",
-            "720π cm³"
+            "Its two radii are equal, so the base angles are each 60°",
+            "The chord is a diameter",
+            "All central angles give equilateral triangles",
+            "Its sides are tangents"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "An isosceles triangle with apex 60° has base angles (180° − 60°)/2 = 60°."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 3 cm and height 4 cm on top of a cylinder of radius 3 cm and height 18 cm. Find the total volume.",
+          "question": "A segment of a circle is bounded by:",
           "options": [
-            "547/3 π cm³",
-            "584/3 π cm³",
-            "601/3 π cm³",
-            "174π cm³"
+            "Two radii and an arc",
+            "A chord and an arc",
+            "Two chords",
+            "A tangent and a radius"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Two radii and an arc bound a sector, not a segment."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 3 cm and height 7 cm on top of a cylinder of radius 3 cm and height 17 cm. Find the total volume.",
+          "question": "A sector of a circle is bounded by:",
           "options": [
-            "174π cm³",
-            "583/3 π cm³",
-            "567/3 π cm³",
-            "568/3 π cm³"
+            "A chord and an arc",
+            "Two chords and an arc",
+            "A diameter and a tangent",
+            "Two radii and an arc"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "A chord and an arc bound a segment."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 8 cm and height 10 cm on top of a cylinder of radius 8 cm and height 20 cm. Find the total volume.",
+          "question": "A chord subtends 120° at the centre of a circle of radius 10 cm. Find the area of the minor segment (π = 3.14, √3 = 1.73).",
           "options": [
-            "4534/3 π cm³",
-            "4480/3 π cm³",
-            "4519/3 π cm³",
-            "4515/3 π cm³"
+            "104.67 cm²",
+            "43.25 cm²",
+            "61.42 cm²",
+            "147.92 cm²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Sector = 314/3 ≈ 104.67; triangle = 25√3 = 43.25. Segment ≈ 61.42 cm²."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 3 cm and height 4 cm on top of a cylinder of radius 3 cm and height 17 cm. Find the total volume.",
+          "question": "A chord subtends 60° at the centre of a circle of radius 28 cm. Find the area of the minor segment (π = 22/7).",
           "options": [
-            "559/3 π cm³",
-            "165π cm³",
-            "541/3 π cm³",
-            "584/3 π cm³"
+            "(1232/3 − 196√3) cm²",
+            "(1232/3 + 196√3) cm²",
+            "(2464/3 − 196√3) cm²",
+            "(1232/3 − 392√3) cm²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Sector = (1/6) × (22/7) × 784 = 1232/3; triangle = (√3/4) × 784 = 196√3."
         },
         {
-          "question": "A solid is formed by placing a cone of radius 7 cm and height 6 cm on top of a cylinder of radius 7 cm and height 17 cm. Find the total volume.",
+          "question": "For a fixed radius, how does the minor segment for a 90° chord compare with the one for a 60° chord?",
           "options": [
-            "931π cm³",
-            "2834/3 π cm³",
-            "2852/3 π cm³",
-            "2822/3 π cm³"
+            "The 60° segment is larger",
+            "The 90° segment is larger",
+            "They are equal",
+            "It depends on the radius"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "For r = 1 the segments are π/4 − 1/2 ≈ 0.285 and π/6 − √3/4 ≈ 0.091, and both scale by r²."
         }
       ]
     },
