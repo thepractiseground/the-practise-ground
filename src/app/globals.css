@@ -177,3 +177,12 @@ a:focus-visible, button:focus-visible {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Board-exam revision plans: "Print this plan" prints only #print-plan */
+@media print {
+  body.printing-plan * { visibility: hidden; }
+  body.printing-plan #print-plan,
+  body.printing-plan #print-plan * { visibility: visible; }
+  body.printing-plan #print-plan { position: absolute; left: 0; top: 0; width: 100%; padding: 0; }
+  body.printing-plan #print-plan .no-print { display: none; }
+}

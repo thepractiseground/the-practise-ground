@@ -86,6 +86,11 @@ export default async function PhysicsGradePage({ params }: Props) {
         {weeks.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             <ContinueBanner series="quizzes" weeks={weeks.map((w) => ({ path: `/quiz/physics/${grade}/${w.week}`, label: w.topic ? `Week ${w.week}: ${w.topic}` : `Week ${w.week}` }))} />
+            {grade === 12 && (
+              <Link href="/board-exam-revision/class-12-physics" className="col-span-full block bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl px-4 py-3 text-brand-navy font-semibold">
+                Board exams coming up? Use the chapter-wise Class 12 Physics revision bundle and 6-week plan →
+              </Link>
+            )}
             {weeks.map((w) => (
               <Link
                 key={w.week}
