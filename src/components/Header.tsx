@@ -179,7 +179,7 @@ export default function Header() {
               </div>
             </div>
             <Link href="/summer-challenge" className="text-brand-orange font-semibold hover:text-orange-600 transition-colors">
-              Summer Challenge
+              8-Week Challenge
             </Link>
             <Link href="/fun" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
               Fun Quizzes
@@ -280,7 +280,7 @@ export default function Header() {
           {/* Quick links */}
           <div className="border-t border-gray-200 mt-1">
             <Link href="/summer-challenge" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-brand-orange hover:bg-orange-50 font-semibold text-sm min-h-12">
-              ☀️ Summer Challenge
+              📅 8-Week Challenge
             </Link>
             <Link href="/fun" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-gray-700 hover:bg-gray-50 font-medium text-sm min-h-12">
               🎮 Fun Quizzes

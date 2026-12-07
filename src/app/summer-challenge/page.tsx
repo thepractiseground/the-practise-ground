@@ -27,7 +27,7 @@ const GRADE_PILL_COLORS: Record<number, string> = {
 
 const FAQ_ITEMS = [
   {
-    q: "Is the Summer Challenge completely free?",
+    q: "Is the 8-Week Challenge completely free?",
     a: "Yes, 100% free. No sign-up, no subscription, no hidden costs. Just pick your grade and start practising.",
   },
   {
@@ -36,15 +36,19 @@ const FAQ_ITEMS = [
   },
   {
     q: "Is this aligned with CBSE, ICSE, and other curricula?",
-    a: "Yes. Our questions cover core concepts taught across CBSE, ICSE, Cambridge, and IB curricula. The Summer Challenge selects foundational topics that are universally important regardless of which board your child follows. For Grades 11-12, topics are also aligned with JEE and NEET preparation.",
+    a: "Yes. Our questions cover core concepts taught across CBSE, ICSE, Cambridge, and IB curricula. The 8-Week Challenge selects foundational topics that are universally important regardless of which board your child follows. For Grades 11-12, topics are also aligned with JEE and NEET preparation.",
   },
   {
     q: "What if my child misses a week?",
     a: "No problem at all. The challenge is self-paced — your child can do any week at any time. There are no deadlines or expiry dates. You can also rearrange the order if needed.",
   },
   {
-    q: "Can teachers use this in summer programmes?",
-    a: "Absolutely. Many teachers use The Practise Ground for classroom warm-ups, homework, and summer revision programmes. The structured 8-week format makes it easy to assign weekly practice to students.",
+    q: "When should my child do the challenge?",
+    a: "Any time of year. It works well over the summer or winter holidays, as an 8-week run-up to exams, or alongside the school term to keep earlier topics fresh. There is no start date — just begin with Week 1.",
+  },
+  {
+    q: "Can teachers use this with a class?",
+    a: "Absolutely. Many teachers use The Practise Ground for classroom warm-ups, homework, and holiday revision. The structured 8-week format makes it easy to assign weekly practice to students.",
   },
   {
     q: "How long does each week take?",
@@ -65,7 +69,7 @@ export default function SummerChallengePage() {
   const subjectList = isSenior ? "English, Maths, Physics, Chemistry & Biology" : "English, Maths & Science";
 
   const whatsappMessage = encodeURIComponent(
-    `Check out this free 8-week Summer Challenge for Grade ${selectedGrade}! 📚☀️ Structured revision in ${subjectList} — no sign-up needed.\n\nhttps://www.thepractiseground.in/summer-challenge`
+    `Check out this free 8-week Study Challenge for Grade ${selectedGrade}! 📚 Structured revision in ${subjectList} — no sign-up needed.\n\nhttps://www.thepractiseground.in/summer-challenge`
   );
 
   return (
@@ -77,9 +81,9 @@ export default function SummerChallengePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "EducationalResource",
-            name: "Summer Challenge — 8-Week Quiz Programme",
+            name: "8-Week Challenge — Structured Quiz Revision Plan",
             description:
-              "Free structured summer revision programme for students in Grades 5-12. 8 weeks of curated quizzes across English, Maths, Science, Physics, Chemistry & Biology with 5,600+ practice questions.",
+              "Free structured 8-week revision plan for students in Grades 5-12, for school holidays, exam preparation or any time of year. Curated quizzes across English, Maths, Science, Physics, Chemistry & Biology with 5,600 practice questions.",
             provider: {
               "@type": "Organization",
               name: "The Practise Ground",
@@ -122,11 +126,11 @@ export default function SummerChallengePage() {
             Free for All Students
           </span>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
-            The Summer <span className="text-brand-orange">Challenge</span>
+            The 8-Week <span className="text-brand-orange">Challenge</span>
           </h1>
           <p className="text-lg sm:text-xl text-blue-100 mb-3 max-w-2xl mx-auto">
-            8 weeks of structured revision to keep your child ahead this summer.
-            Grades 5-12 — all in one plan.
+            8 weeks of structured revision — for the holidays, the run-up to exams,
+            or any time of year. Grades 5-12, all in one plan.
           </p>
           <p className="text-blue-200/70 text-sm mb-8">
             No sign-up required. Completely free. Works on any device.
@@ -137,7 +141,7 @@ export default function SummerChallengePage() {
               <div className="text-xs sm:text-sm text-blue-200">Weeks</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl sm:text-3xl font-bold text-brand-orange">5</div>
+              <div className="text-2xl sm:text-3xl font-bold text-brand-orange">6</div>
               <div className="text-xs sm:text-sm text-blue-200">Subjects</div>
             </div>
             <div className="text-center">
@@ -263,7 +267,7 @@ export default function SummerChallengePage() {
       <section className="bg-white py-12 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <h2 className="text-2xl sm:text-3xl font-bold text-brand-navy text-center mb-10">
-            How the Summer Challenge Works
+            How the 8-Week Challenge Works
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
@@ -285,29 +289,28 @@ export default function SummerChallengePage() {
         </div>
       </section>
 
-      {/* Why Summer Practice Matters */}
+      {/* Why Regular Practice Matters */}
       <section className="max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
         <h2 className="text-2xl sm:text-3xl font-bold text-brand-navy mb-6">
-          Why Summer Practice Matters
+          Why Regular Practice Matters
         </h2>
         <div className="space-y-4 text-gray-600 leading-relaxed">
           <p>
-            Research consistently shows that students can lose up to two months of academic progress
-            during long summer breaks — a phenomenon known as &quot;summer learning loss&quot; or the
-            &quot;summer slide.&quot; This is especially true for subjects like Maths and Science, where
-            concepts build on each other and gaps compound quickly.
+            Topics learned once and never revisited fade quickly — especially in Maths and Science,
+            where each concept builds on the one before it and small gaps grow into big ones. Long
+            school holidays make this worse, and so does cramming everything in the week before an exam.
           </p>
           <p>
-            The good news? It doesn&apos;t take much to prevent it. Studies show that just 2-3 hours of
-            structured practice per week during summer can not only prevent learning loss but actually
-            help students enter the new academic year ahead of where they left off. The key is
-            consistency — short, regular sessions are far more effective than long, irregular ones.
+            What works better is retrieval practice spread over time: answering questions on a topic
+            again after a gap, rather than just re-reading notes. Short, regular sessions beat long,
+            irregular ones — a little every week keeps concepts fresh and shows clearly which topics
+            need more work.
           </p>
           <p>
-            That&apos;s exactly what the Summer Challenge is designed for. By spreading carefully
+            That&apos;s exactly what the 8-Week Challenge is designed for. By spreading carefully
             selected questions across 8 weeks, your child revises the most important concepts from their
-            grade level — without feeling overwhelmed. Each quiz takes just 15-20 minutes, making it easy
-            to fit into even the busiest summer schedule.
+            grade level — without feeling overwhelmed. Each quiz takes just 15-20 minutes, so it fits
+            into holidays, exam preparation, or a normal school week.
           </p>
           <p>
             Whether your child follows the CBSE, ICSE, Cambridge, or IB curriculum, the topics covered in
@@ -364,7 +367,7 @@ export default function SummerChallengePage() {
             Ready to Start?
           </h2>
           <p className="text-blue-200 mb-6">
-            Pick your grade above and begin the 8-week Summer Challenge today. It&apos;s free, it&apos;s structured, and it works.
+            Pick your grade above and begin the 8-Week Challenge today. It&apos;s free, it&apos;s structured, and it works.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a
