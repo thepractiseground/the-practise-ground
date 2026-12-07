@@ -68820,1025 +68820,1125 @@
     },
     {
       "week": 9,
-      "topic": "Pair of Linear Equations - Graphical Methods",
+      "topic": "Pair of Linear Equations - Substitution Method",
       "questions": [
         {
-          "question": "Solve graphically: x + y = 5, x - y = 1",
+          "question": "Solve by substitution: x + y = 14 and x − y = 4.",
           "options": [
-            "(3,2)",
-            "(2,3)",
-            "(1,4)",
-            "(4,1)"
+            "x = 5, y = 9",
+            "x = 10, y = 4",
+            "x = 7, y = 7",
+            "x = 9, y = 5"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "From the second, x = y + 4. Then (y + 4) + y = 14, so y = 5 and x = 9."
         },
         {
-          "question": "Solve graphically: x + y = 6, x - y = 2",
+          "question": "Solve by substitution: s − t = 3 and s/3 + t/2 = 6.",
           "options": [
-            "(4,2)",
-            "(2,4)",
-            "(1,5)",
-            "(5,1)"
+            "s = 6, t = 3",
+            "s = 9, t = 6",
+            "s = 12, t = 9",
+            "s = 8, t = 5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "s = t + 3. Then (t + 3)/3 + t/2 = 6. Multiply by 6: 2t + 6 + 3t = 36, so t = 6 and s = 9."
         },
         {
-          "question": "Solve graphically: x + y = 7, x - y = 3",
+          "question": "Solve by substitution: 3x − y = 3 and 9x − 3y = 9.",
           "options": [
-            "(1,6)",
-            "(2,5)",
-            "(5,2)",
-            "(6,1)"
+            "x = 1, y = 0 only, since 3 − 0 = 3",
+            "No solution, since 9 = 9 is not an answer",
+            "Infinitely many solutions, of the form y = 3x − 3",
+            "x = 0, y = −3 only, from the y-intercept"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "y = 3x − 3. Substituting: 9x − 3(3x − 3) = 9 gives 9 = 9, which is always true. The equations describe the same line."
         },
         {
-          "question": "Solve graphically: x + y = 8, x - y = 4",
+          "question": "Solve by substitution: 0.2x + 0.3y = 1.3 and 0.4x + 0.5y = 2.3.",
           "options": [
-            "(7,1)",
-            "(2,6)",
-            "(1,7)",
-            "(6,2)"
+            "x = 3, y = 2",
+            "x = 2, y = 3",
+            "x = 1, y = 4",
+            "x = 4, y = 1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Multiply by 10: 2x + 3y = 13 and 4x + 5y = 23. From the first, x = (13 − 3y)/2. Then 2(13 − 3y) + 5y = 23, so 26 − y = 23 and y = 3, x = 2."
         },
         {
-          "question": "Solve graphically: x + y = 9, x - y = 5",
+          "question": "Solve by substitution: √2x + √3y = 0 and √3x − √8y = 0.",
           "options": [
-            "(2,7)",
-            "(7,2)",
-            "(1,8)",
-            "(8,1)"
+            "x = 0, y = 0",
+            "x = √3, y = −√2",
+            "x = 1, y = 1",
+            "No solution"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "From the first, x = −(√3/√2)y. Substituting gives −(3/√2)y − 2√2y = 0, so y(−3/√2 − 2√2) = 0. The bracket is not zero, so y = 0 and x = 0."
         },
         {
-          "question": "Solve graphically: x + y = 10, x - y = 6",
+          "question": "Solve by substitution: 3x/2 − 5y/3 = −2 and x/3 + y/2 = 13/6.",
           "options": [
-            "(8,2)",
-            "(2,8)",
-            "(1,9)",
-            "(9,1)"
+            "x = 3, y = 2",
+            "x = 1, y = 3",
+            "x = 2, y = −3",
+            "x = 2, y = 3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Clear fractions: 9x − 10y = −12 and 2x + 3y = 13. From the second, x = (13 − 3y)/2. Then 9(13 − 3y)/2 − 10y = −12 gives 117 − 27y − 20y = −24, so y = 3 and x = 2."
         },
         {
-          "question": "Solve graphically: x + y = 11, x - y = 7",
+          "question": "In the substitution method, the first step is usually to:",
           "options": [
-            "(10,1)",
-            "(2,9)",
-            "(1,10)",
-            "(9,2)"
+            "add the two equations together",
+            "draw both lines on a graph",
+            "make one variable the subject of one equation",
+            "multiply both equations by the same number"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "For example, from x + 2y = 7 write x = 7 − 2y, then substitute this into the other equation."
         },
         {
-          "question": "Solve graphically: x + y = 12, x - y = 8",
+          "question": "Solve by substitution: y = 2x − 1 and 3x + y = 9.",
           "options": [
-            "(2,10)",
-            "(10,2)",
-            "(1,11)",
-            "(11,1)"
+            "x = 2, y = 3",
+            "x = 3, y = 5",
+            "x = 1, y = 1",
+            "x = 2, y = 5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "3x + (2x − 1) = 9 gives 5x = 10, x = 2, y = 3."
         },
         {
-          "question": "Solve graphically: x + y = 13, x - y = 9",
+          "question": "Solve by substitution: x = 3y and 2x − 5y = 4.",
           "options": [
-            "(1,12)",
-            "(2,11)",
-            "(11,2)",
-            "(12,1)"
+            "x = 3, y = 1",
+            "x = 12, y = 4",
+            "x = 4, y = 12",
+            "x = 6, y = 2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "2(3y) − 5y = 4 gives y = 4, so x = 12."
         },
         {
-          "question": "Solve graphically: x + y = 14, x - y = 10",
+          "question": "Substituting y = 4 − x into 2x + 2y = 5 gives 8 = 5. What does this mean?",
           "options": [
-            "(12,2)",
-            "(2,12)",
-            "(1,13)",
-            "(13,1)"
+            "x = 8 and y = 5",
+            "The pair has infinitely many solutions",
+            "x = 5 and y = 4",
+            "The pair has no solution"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "A false statement means no (x, y) can satisfy both equations: the lines x + y = 4 and x + y = 2.5 are parallel."
         },
         {
-          "question": "Solve graphically: x + y = 15, x - y = 11",
+          "question": "Solve 2x + 3y = 11 and 2x − 4y = −24, then find m if y = mx + 3.",
           "options": [
-            "(1,14)",
-            "(2,13)",
-            "(13,2)",
-            "(14,1)"
+            "m = 1",
+            "m = 2",
+            "m = −1",
+            "m = −2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Subtracting gives 7y = 35, so y = 5 and x = −2. Then 5 = −2m + 3 gives m = −1."
         },
         {
-          "question": "Solve graphically: x + y = 16, x - y = 12",
+          "question": "If x = 2, y = 1 is a solution of 3x + ky = 10, what is k?",
           "options": [
-            "(15,1)",
-            "(2,14)",
-            "(1,15)",
-            "(14,2)"
+            "4",
+            "2",
+            "3",
+            "6"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "3(2) + k(1) = 10 gives k = 4."
         },
         {
-          "question": "Solve graphically: x + y = 17, x - y = 13",
+          "question": "Solve by substitution: x + 2y = 8 and 2x − y = 1.",
           "options": [
-            "(2,15)",
-            "(15,2)",
-            "(1,16)",
-            "(16,1)"
+            "x = 3, y = 2",
+            "x = 2, y = 3",
+            "x = 4, y = 2",
+            "x = 1, y = 1"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "y = 2x − 1. Then x + 2(2x − 1) = 8 gives 5x = 10, x = 2, y = 3."
         },
         {
-          "question": "Solve graphically: x + y = 18, x - y = 14",
+          "question": "Solve by substitution: 4x + y = 13 and x − 2y = 1.",
           "options": [
-            "(1,17)",
-            "(2,16)",
-            "(16,2)",
-            "(17,1)"
+            "x = 1, y = 3",
+            "x = 2, y = 5",
+            "x = 3, y = −1",
+            "x = 3, y = 1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "x = 1 + 2y. Then 4(1 + 2y) + y = 13 gives 9y = 9, y = 1, x = 3."
         },
         {
-          "question": "Solve graphically: x + y = 19, x - y = 15",
+          "question": "Solve by substitution: a + b = 0 and 3a − 2b = 10.",
           "options": [
-            "(2,17)",
-            "(17,2)",
-            "(1,18)",
-            "(18,1)"
+            "a = 2, b = −2",
+            "a = −2, b = 2",
+            "a = 5, b = −5",
+            "a = 10, b = −10"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "b = −a. Then 3a + 2a = 10, a = 2, b = −2."
         },
         {
-          "question": "Solve graphically: x + y = 20, x - y = 16",
+          "question": "The difference between two numbers is 26, and one number is three times the other. What are the numbers?",
           "options": [
-            "(19,1)",
-            "(2,18)",
-            "(1,19)",
-            "(18,2)"
+            "26 and 52",
+            "30 and 4",
+            "39 and 13",
+            "36 and 12"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Let x = 3y. Then 3y − y = 26 gives y = 13 and x = 39."
         },
         {
-          "question": "Solve graphically: x + y = 21, x - y = 17",
+          "question": "The larger of two supplementary angles exceeds the smaller by 18°. What are the angles?",
           "options": [
-            "(19,2)",
-            "(2,19)",
-            "(1,20)",
-            "(20,1)"
+            "108° and 90°",
+            "54° and 36°",
+            "99° and 81°",
+            "100° and 80°"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "x + y = 180 and x − y = 18. Then x = y + 18, so 2y + 18 = 180, y = 81, x = 99."
         },
         {
-          "question": "Solve graphically: x + y = 22, x - y = 18",
+          "question": "A cricket coach buys 7 bats and 6 balls for ₹3800, and later 3 bats and 5 balls for ₹1750. What does one bat cost?",
           "options": [
-            "(20,2)",
-            "(2,20)",
-            "(1,21)",
-            "(21,1)"
+            "₹500",
+            "₹50",
+            "₹450",
+            "₹550"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "7x + 6y = 3800 and 3x + 5y = 1750. Solving gives x = 500 (bat) and y = 50 (ball). Check: 3500 + 300 = 3800 and 1500 + 250 = 1750."
         },
         {
-          "question": "Solve graphically: x + y = 23, x - y = 19",
+          "question": "A taxi charge is a fixed amount plus a rate per km. 10 km costs ₹105 and 15 km costs ₹155. What is the fixed charge?",
           "options": [
-            "(22,1)",
-            "(2,21)",
-            "(1,22)",
-            "(21,2)"
+            "₹10",
+            "₹15",
+            "₹0",
+            "₹5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "f + 10r = 105 and f + 15r = 155. Subtracting: 5r = 50, so r = 10 and f = 5. Then 25 km costs 5 + 250 = ₹255."
         },
         {
-          "question": "Solve graphically: x + y = 24, x - y = 20",
+          "question": "A fraction becomes 9/11 if 2 is added to both numerator and denominator, and 5/6 if 3 is added to both. What is the fraction?",
           "options": [
-            "(1,23)",
-            "(2,22)",
-            "(22,2)",
-            "(23,1)"
+            "5/7",
+            "7/9",
+            "9/11",
+            "3/4"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "(x + 2)/(y + 2) = 9/11 gives 11x − 9y = −4. (x + 3)/(y + 3) = 5/6 gives 6x − 5y = −3. Solving: x = 7, y = 9."
         },
         {
-          "question": "Solve graphically: x + y = 25, x - y = 21",
+          "question": "Five years from now, Jacob will be three times as old as his son. Five years ago, he was seven times as old. How old is Jacob now?",
           "options": [
-            "(2,23)",
-            "(23,2)",
-            "(1,24)",
-            "(24,1)"
+            "35",
+            "45",
+            "30",
+            "40"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "x + 5 = 3(y + 5) and x − 5 = 7(y − 5). So x = 3y + 10 and x = 7y − 30. Then 4y = 40, y = 10, x = 40."
         },
         {
-          "question": "Solve graphically: x + y = 26, x - y = 22",
+          "question": "Solve by substitution: y = x + 2 and y = 3x − 4.",
           "options": [
-            "(1,25)",
-            "(2,24)",
-            "(24,2)",
-            "(25,1)"
+            "x = 2, y = 4",
+            "x = 3, y = 5",
+            "x = 5, y = 3",
+            "x = 1, y = 3"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "x + 2 = 3x − 4 gives 2x = 6, x = 3, y = 5."
         },
         {
-          "question": "Solve graphically: x + y = 27, x - y = 23",
+          "question": "Solve by substitution: 5x − y = 7 and x + y = 5.",
           "options": [
-            "(2,25)",
-            "(25,2)",
-            "(1,26)",
-            "(26,1)"
+            "x = 2, y = 3",
+            "x = 3, y = 2",
+            "x = 1, y = 4",
+            "x = 2, y = −3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "y = 5 − x. Then 5x − (5 − x) = 7 gives 6x = 12, x = 2, y = 3."
         },
         {
-          "question": "Solve graphically: x + y = 28, x - y = 24",
+          "question": "Which check confirms that x = 4, y = −1 solves 2x + 3y = 5 and x − y = 5?",
           "options": [
-            "(26,2)",
-            "(2,26)",
-            "(1,27)",
-            "(27,1)"
+            "8 + 3 = 11 and 4 − 1 = 3",
+            "4 − 3 = 1 and 2 + 1 = 3",
+            "8 − 3 = 5 and 4 + 1 = 5",
+            "8 − 3 = 5 and 4 − 1 = 3"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Substitute into both: 2(4) + 3(−1) = 5 and 4 − (−1) = 5. Both equations hold."
         },
         {
-          "question": "Solve graphically: x + y = 29, x - y = 25",
+          "question": "Solve by substitution: 2x − y = 0 and x + y = 9.",
           "options": [
-            "(28,1)",
-            "(2,27)",
-            "(1,28)",
-            "(27,2)"
+            "x = 3, y = 6",
+            "x = 6, y = 3",
+            "x = 4, y = 5",
+            "x = 9, y = 0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "y = 2x. Then x + 2x = 9 gives x = 3, y = 6."
         }
       ]
     },
     {
       "week": 10,
-      "topic": "Pair of Linear Equations - Substitution Method",
+      "topic": "Pair of Linear Equations - Elimination Method",
       "questions": [
         {
-          "question": "Solve by substitution: y = x − 7, x + 2y = 10",
+          "question": "Solve by elimination: x + y = 5 and 2x − 3y = 4.",
           "options": [
-            "(1,8)",
-            "(8,1)",
-            "(9,1)",
-            "(8,2)"
+            "x = 19/5, y = 6/5",
+            "x = 3, y = 2",
+            "x = 6/5, y = 19/5",
+            "x = 4, y = 1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Multiply the first by 3: 3x + 3y = 15. Add to 2x − 3y = 4: 5x = 19, x = 19/5. Then y = 5 − 19/5 = 6/5."
         },
         {
-          "question": "Solve by substitution: x = 3y, 3x + 2y = 22",
+          "question": "Solve by elimination: 3x + 4y = 10 and 2x − 2y = 2.",
           "options": [
-            "(2,6)",
-            "(7,2)",
-            "(6,3)",
-            "(6,2)"
+            "x = 1, y = 2",
+            "x = 2, y = 1",
+            "x = 3, y = 1/4",
+            "x = 2, y = −1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Multiply the second by 2: 4x − 4y = 4. Add: 7x = 14, x = 2. Then 2(2) − 2y = 2, so y = 1."
         },
         {
-          "question": "Solve by substitution: y = 2x − 13, 5x + 5y = 40",
+          "question": "Solve by elimination: 3x − 5y − 4 = 0 and 9x = 2y + 7.",
           "options": [
-            "(7,1)",
-            "(1,7)",
-            "(8,1)",
-            "(7,2)"
+            "x = 5/13, y = 9/13",
+            "x = 1, y = 1",
+            "x = −9/13, y = 5/13",
+            "x = 9/13, y = −5/13"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Write 9x − 2y = 7. Multiply the first (3x − 5y = 4) by 3: 9x − 15y = 12. Subtract: 13y = −5, y = −5/13. Then 3x = 4 + 5y = 27/13, x = 9/13."
         },
         {
-          "question": "Solve by substitution: x = 4y, 3x + 3y = 15",
+          "question": "Solve by elimination: x/2 + 2y/3 = −1 and x − y/3 = 3.",
           "options": [
-            "(4,1)",
-            "(1,4)",
-            "(5,1)",
-            "(4,2)"
+            "x = −2, y = 3",
+            "x = 3, y = −2",
+            "x = 2, y = −3",
+            "x = 2, y = 3"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Clear fractions: 3x + 4y = −6 and 3x − y = 9. Subtract: 5y = −15, y = −3. Then 3x = 9 + y = 6, x = 2."
         },
         {
-          "question": "Solve by substitution: x = y − 5, 5x + 2y = 31",
+          "question": "To eliminate y from 2x + 3y = 8 and 5x − 2y = 1, you should:",
           "options": [
-            "(8,3)",
-            "(3,8)",
-            "(4,8)",
-            "(3,9)"
+            "multiply the first by 2 and the second by 3, then add",
+            "multiply the first by 5 and the second by 2, then add",
+            "multiply both equations by 3, then subtract",
+            "add the equations without multiplying"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This gives 4x + 6y = 16 and 15x − 6y = 3. Adding removes y: 19x = 19, x = 1, and then y = 2."
         },
         {
-          "question": "Solve by substitution: y = x − 1, 5x + 5y = 15",
+          "question": "Solve by elimination: 2x + 3y = 8 and 5x − 2y = 1.",
           "options": [
-            "(1,2)",
-            "(3,1)",
-            "(2,2)",
-            "(2,1)"
+            "x = 2, y = 1",
+            "x = 1, y = 2",
+            "x = 1, y = −2",
+            "x = 4, y = 0"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "4x + 6y = 16 and 15x − 6y = 3. Add: 19x = 19, x = 1. Then 3y = 6, y = 2."
         },
         {
-          "question": "Solve by substitution: x = 3y, x + y = 4",
+          "question": "Solve by elimination: 47x + 31y = 63 and 31x + 47y = 15.",
           "options": [
-            "(1,3)",
-            "(4,1)",
-            "(3,1)",
-            "(3,2)"
+            "x = −1, y = 2",
+            "x = 1, y = 1",
+            "x = 2, y = 1",
+            "x = 2, y = −1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Add: 78x + 78y = 78, so x + y = 1. Subtract: 16x − 16y = 48, so x − y = 3. Then x = 2, y = −1."
         },
         {
-          "question": "Solve by substitution: x = y + 4, 4x + 3y = 44",
+          "question": "Solve: 99x + 101y = 499 and 101x + 99y = 501.",
           "options": [
-            "(8,4)",
-            "(4,8)",
-            "(9,4)",
-            "(8,5)"
+            "x = 3, y = 2",
+            "x = 2, y = 3",
+            "x = 4, y = 1",
+            "x = 5, y = 0"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Adding gives 200(x + y) = 1000, so x + y = 5. Subtracting gives 2(x − y) = 2, so x − y = 1. Then x = 3 and y = 2."
         },
         {
-          "question": "Solve by substitution: x = y + 5, 2x + 3y = 25",
+          "question": "Solve by elimination: 0.4x + 0.3y = 1.7 and 0.7x − 0.2y = 0.8.",
           "options": [
-            "(3,8)",
-            "(9,3)",
-            "(8,3)",
-            "(8,4)"
+            "x = 3, y = 2",
+            "x = 1, y = 4",
+            "x = 2, y = 3",
+            "x = 2, y = −3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Multiply by 10: 4x + 3y = 17 and 7x − 2y = 8. Multiply by 2 and 3: 8x + 6y = 34 and 21x − 6y = 24. Add: 29x = 58, x = 2, y = 3."
         },
         {
-          "question": "Solve by substitution: y = 3x + 0, 2x + 2y = 24",
+          "question": "Solve by elimination: 2x + y = 7 and 4x − 3y = −1.",
           "options": [
-            "(9,3)",
-            "(3,9)",
-            "(4,9)",
-            "(3,10)"
+            "x = 3, y = 1",
+            "x = 1, y = 5",
+            "x = 2, y = 3",
+            "x = 2, y = −3"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Multiply the first by 3: 6x + 3y = 21. Add: 10x = 20, x = 2, y = 3."
         },
         {
-          "question": "Solve by substitution: x = 2y, 5x + y = 11",
+          "question": "Solve by elimination: 3x + 2y = 11 and 2x + 3y = 4.",
           "options": [
-            "(2,1)",
-            "(1,2)",
-            "(3,1)",
-            "(2,2)"
+            "x = 5, y = −2",
+            "x = −2, y = 5",
+            "x = 3, y = 1",
+            "x = 5, y = 2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Add: 5x + 5y = 15, so x + y = 3. Subtract: x − y = 7. Then x = 5, y = −2."
         },
         {
-          "question": "Solve by substitution: x = 2y, x + 4y = 18",
+          "question": "Using elimination on x + 2y = 5 and 2x + 4y = 7 leads to 0 = 3. What does this tell you?",
           "options": [
-            "(3,6)",
-            "(7,3)",
-            "(6,3)",
-            "(6,4)"
+            "x = 0 and y = 3",
+            "There are infinitely many solutions",
+            "x = 3 and y = 0",
+            "There is no solution"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Doubling the first gives 2x + 4y = 10. Subtracting the second gives 0 = 3, which is false, so the lines are parallel."
         },
         {
-          "question": "Solve by substitution: x = y − 4, 2x + 4y = 22",
+          "question": "Using elimination on x − y = 2 and 3x − 3y = 6 leads to 0 = 0. What does this tell you?",
           "options": [
-            "(5,1)",
-            "(2,5)",
-            "(1,5)",
-            "(1,6)"
+            "There is no solution at all",
+            "There are infinitely many solutions",
+            "The only solution is x = 0 and y = 0",
+            "The only solution is x = 2 and y = 0"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The second equation is 3 times the first, so they describe the same line: every point on it is a solution."
         },
         {
-          "question": "Solve by substitution: x = y + 1, 2x + y = 14",
+          "question": "Solve: 2/x + 3/y = 13 and 5/x − 4/y = −2 (x, y ≠ 0).",
           "options": [
-            "(5,4)",
-            "(4,5)",
-            "(6,4)",
-            "(5,5)"
+            "x = 2, y = 3",
+            "x = 1/3, y = 1/2",
+            "x = 3, y = 2",
+            "x = 1/2, y = 1/3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Let p = 1/x and q = 1/y: 2p + 3q = 13 and 5p − 4q = −2. Solving gives p = 2, q = 3, so x = 1/2 and y = 1/3."
         },
         {
-          "question": "Solve by substitution: y = 3x − 10, 5x + y = 30",
+          "question": "Solve by elimination: x + y = a + b and ax − by = a² − b².",
           "options": [
-            "(6,5)",
-            "(5,6)",
-            "(4,6)",
-            "(5,5)"
+            "x = b, y = a",
+            "x = a, y = b",
+            "x = a + b, y = 0",
+            "x = a − b, y = 2b"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Multiply the first by b: bx + by = ab + b². Add to the second: (a + b)x = a² + ab = a(a + b), so x = a and y = b."
         },
         {
-          "question": "Solve by substitution: y = 2x + 5, 4x + 3y = 35",
+          "question": "Solve by elimination: 5x + 3y = 35 and 2x + 4y = 28.",
           "options": [
-            "(9,2)",
-            "(3,9)",
-            "(2,9)",
-            "(2,10)"
+            "x = 4, y = 5",
+            "x = 5, y = 4",
+            "x = 7, y = 0",
+            "x = 2, y = 6"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Multiply by 2 and 5: 10x + 6y = 70 and 10x + 20y = 140. Subtract: 14y = 70, y = 5. Then 5x = 35 − 15 = 20, x = 4."
         },
         {
-          "question": "Solve by substitution: y = x + 2, 4x + 3y = 41",
+          "question": "Solve by elimination: 6x + 5y = 7x + 3y + 1 = 2(x + 6y − 1).",
           "options": [
-            "(7,5)",
-            "(5,7)",
-            "(6,7)",
-            "(5,8)"
+            "x = 2, y = 3",
+            "x = 5, y = 3",
+            "x = 3, y = 2",
+            "x = 3, y = −2"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "From the first two parts: −x + 2y = 1. From the first and third: 4x − 7y = −2. Multiply the first by 4 and add: y = 2. Then x = 2y − 1 = 3. Check: all three parts equal 28."
         },
         {
-          "question": "Solve by substitution: y = 2x − 10, 5x + y = 46",
+          "question": "Solve by elimination: 4x + 3y = 24 and 4x − 3y = 0.",
           "options": [
-            "(6,8)",
-            "(9,6)",
-            "(8,7)",
-            "(8,6)"
+            "x = 3, y = 4",
+            "x = 4, y = 3",
+            "x = 6, y = 0",
+            "x = 3, y = −4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Add: 8x = 24, x = 3. Then 3y = 4x = 12, y = 4."
         },
         {
-          "question": "Solve by substitution: y = 2x + 3, x + 4y = 30",
+          "question": "Solve by elimination: x − 3y = 1 and 2x + y = 9.",
           "options": [
-            "(7,2)",
-            "(3,7)",
-            "(2,8)",
-            "(2,7)"
+            "x = 1, y = 4",
+            "x = 7, y = 2",
+            "x = 4, y = −1",
+            "x = 4, y = 1"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Multiply the second by 3: 6x + 3y = 27. Add: 7x = 28, x = 4, y = 1."
         },
         {
-          "question": "Solve by substitution: y = x + 3, 4x + 5y = 51",
+          "question": "The sum of the digits of a two-digit number is 9. Nine times the number equals twice the number with digits reversed. What is the number?",
           "options": [
-            "(7,4)",
-            "(5,7)",
-            "(4,8)",
-            "(4,7)"
+            "81",
+            "18",
+            "27",
+            "45"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x + y = 9 and 9(10x + y) = 2(10y + x), which gives 88x = 11y, so y = 8x. Then 9x = 9, x = 1, y = 8: the number is 18."
         },
         {
-          "question": "Solve by substitution: x = y − 1, 3x + 4y = 32",
+          "question": "Meena withdraws ₹2000 in ₹50 and ₹100 notes, getting 25 notes in all. How many ₹50 notes does she get?",
           "options": [
-            "(5,4)",
-            "(5,5)",
-            "(4,5)",
-            "(4,6)"
+            "15",
+            "20",
+            "10",
+            "5"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "x + y = 25 and 50x + 100y = 2000 (so x + 2y = 40). Subtract: y = 15, x = 10."
         },
         {
-          "question": "Solve by substitution: x = y, 4x + 3y = 56",
+          "question": "Solve by elimination: 7x − 2y = 3 and 11x − 3y/2 = 8.",
           "options": [
-            "(8,8)",
-            "(9,8)",
-            "(8,9)",
-            "(7,9)"
+            "x = 2, y = 1",
+            "x = 1, y = 2",
+            "x = 1, y = −2",
+            "x = 3, y = 9"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Multiply the second by 2: 22x − 3y = 16. Multiply the first by 3 and the new second by 2: 21x − 6y = 9 and 44x − 6y = 32. Subtract: 23x = 23, x = 1, y = 2."
         },
         {
-          "question": "Solve by substitution: y = 2x + 0, 2x + 3y = 8",
+          "question": "Which method is quickest for 3x + 2y = 12 and 5x − 2y = 4?",
           "options": [
-            "(2,1)",
-            "(1,2)",
-            "(2,2)",
-            "(1,3)"
+            "Elimination, by adding the equations",
+            "Substitution, after making y the subject",
+            "Drawing an accurate graph of both",
+            "Cross-multiplying the coefficients"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The y-coefficients are +2 and −2, so adding removes y at once: 8x = 16, x = 2, y = 3."
         },
         {
-          "question": "Solve by substitution: y = 3x − 6, 5x + 5y = 30",
+          "question": "Solve by elimination: 3x − 7y = −10 and x + 2y = 1.",
           "options": [
-            "(4,3)",
-            "(3,3)",
-            "(3,4)",
-            "(2,4)"
+            "x = 1, y = −1",
+            "x = 3, y = −1",
+            "x = −1, y = −1",
+            "x = −1, y = 1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Multiply the second by 3: 3x + 6y = 3. Subtract from the first: −13y = −13, y = 1. Then x = 1 − 2 = −1."
         },
         {
-          "question": "Solve by substitution: y = 2x − 10, x + 5y = 49",
+          "question": "Solve by elimination: 2x − 5y = 1 and 3x + 2y = 11.",
           "options": [
-            "(9,8)",
-            "(8,9)",
-            "(10,8)",
-            "(9,9)"
+            "x = 1, y = 3",
+            "x = 3, y = −1",
+            "x = 3, y = 1",
+            "x = 13/4, y = 1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Multiply by 3 and 2: 6x − 15y = 3 and 6x + 4y = 22. Subtract: 19y = 19, y = 1. Then 2x = 6, x = 3."
         }
       ]
     },
     {
       "week": 11,
-      "topic": "Pair of Linear Equations - Elimination Method",
+      "topic": "Pair of Linear Equations - Word Problems",
       "questions": [
         {
-          "question": "Using elimination: x + 5y = 40, 3x − y = -8",
+          "question": "The sum of two numbers is 50 and their difference is 14. What is the larger number?",
           "options": [
-            "(0,8)",
-            "(8,0)",
-            "(0,-8)",
-            "(1,7)"
+            "32",
+            "36",
+            "18",
+            "25"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x + y = 50 and x − y = 14. Adding gives 2x = 64, so x = 32 (and y = 18)."
         },
         {
-          "question": "Using elimination: x + 3y = -12, x − y = 0",
+          "question": "A fraction becomes 1 if 1 is added to the numerator and 1 is subtracted from the denominator. It becomes 1/2 if only 1 is added to the denominator. What is the fraction?",
           "options": [
-            "(-3,-3)",
-            "(-3,3)",
-            "(-2,-4)",
-            "(3,-3)"
+            "2/3",
+            "4/5",
+            "3/5",
+            "1/2"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "(x + 1)/(y − 1) = 1 gives x − y = −2. x/(y + 1) = 1/2 gives 2x − y = 1. Solving: x = 3, y = 5."
         },
         {
-          "question": "Using elimination: 3x + 5y = 19, 3x − 4y = 28",
+          "question": "The ages of Nuri and Sonu: five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu. How old is Nuri now?",
           "options": [
-            "(-1,8)",
-            "(8,1)",
-            "(9,-2)",
-            "(8,-1)"
+            "40",
+            "20",
+            "50",
+            "35"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "x − 5 = 3(y − 5) and x + 10 = 2(y + 10). So x − 3y = −10 and x − 2y = 10. Then y = 20 and x = 50."
         },
         {
-          "question": "Using elimination: 4x + 4y = 64, 4x − 5y = -8",
+          "question": "The sum of the digits of a two-digit number is 9. Reversing the digits gives a number 27 more than the original. What is the number?",
           "options": [
-            "(8,-8)",
-            "(8,8)",
-            "(9,7)",
-            "(-8,8)"
+            "36",
+            "63",
+            "45",
+            "27"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "x + y = 9 (tens digit x, units y). (10y + x) − (10x + y) = 27 gives y − x = 3. So x = 3, y = 6: 36."
         },
         {
-          "question": "Using elimination: x + 3y = 23, x − 3y = -19",
+          "question": "A boat goes 30 km upstream and 44 km downstream in 10 hours. It goes 40 km upstream and 55 km downstream in 13 hours. What is the speed of the stream?",
           "options": [
-            "(7,2)",
-            "(2,-7)",
-            "(2,7)",
-            "(3,6)"
+            "8 km/h",
+            "11 km/h",
+            "5 km/h",
+            "3 km/h"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Let u = 1/(x − y) and v = 1/(x + y). 30u + 44v = 10 and 40u + 55v = 13 give u = 1/5, v = 1/11. So x − y = 5 and x + y = 11: boat 8 km/h, stream 3 km/h."
         },
         {
-          "question": "Using elimination: x + 4y = 45, 4x − y = 27",
+          "question": "In a boat problem, what is the boat's speed downstream if its speed in still water is x km/h and the stream's speed is y km/h?",
           "options": [
-            "(9,-9)",
-            "(10,8)",
-            "(-9,9)",
-            "(9,9)"
+            "x − y km/h",
+            "x + y km/h",
+            "xy km/h",
+            "y − x km/h"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Downstream the current helps the boat, so the speeds add. Upstream they subtract: x − y."
         },
         {
-          "question": "Using elimination: 3x + 5y = 60, 4x − 5y = -25",
+          "question": "Ritu rows 20 km downstream in 2 hours and 4 km upstream in 2 hours. What is her rowing speed in still water?",
           "options": [
-            "(5,9)",
-            "(9,5)",
-            "(5,-9)",
-            "(6,8)"
+            "4 km/h",
+            "10 km/h",
+            "8 km/h",
+            "6 km/h"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Downstream speed x + y = 10 and upstream speed x − y = 2. So x = 6 km/h and the current is 4 km/h."
         },
         {
-          "question": "Using elimination: 3x + 3y = 6, 3x − y = 18",
+          "question": "A library charges a fixed fee for the first three days and a rate per extra day. Saritha paid ₹27 for 7 days and Susy paid ₹21 for 5 days. What is the fixed charge?",
           "options": [
-            "(-3,5)",
-            "(5,3)",
-            "(6,-4)",
-            "(5,-3)"
+            "₹3",
+            "₹15",
+            "₹12",
+            "₹6"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x + 4y = 27 and x + 2y = 21. Subtract: 2y = 6, y = 3 (per extra day). Then x = 15."
         },
         {
-          "question": "Using elimination: 2x + 2y = 14, 3x − 3y = 21",
+          "question": "In a test, 3 marks are given for each right answer and 1 mark is deducted for each wrong answer. Yash scored 40 marks. With 4 marks for each right answer and 2 deducted for each wrong one, he would have scored 50. How many questions were there?",
           "options": [
-            "(0,7)",
-            "(8,-1)",
-            "(7,0)",
-            "(-7,0)"
+            "20",
+            "15",
+            "25",
+            "30"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "3x − y = 40 and 4x − 2y = 50. Doubling the first and subtracting: 2x = 30, x = 15 right; then y = 5 wrong. Total = 20."
         },
         {
-          "question": "Using elimination: 3x + y = -7, 3x − 3y = -3",
+          "question": "Two angles of a triangle are x and y, and the third is 3y. If x = 2y, what is the largest angle?",
           "options": [
-            "(-1,-2)",
-            "(-2,1)",
-            "(-2,-1)",
-            "(2,-1)"
+            "60°",
+            "30°",
+            "90°",
+            "120°"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "x + y + 3y = 180 with x = 2y gives 6y = 180, y = 30. The angles are 60°, 30° and 90°."
         },
         {
-          "question": "Using elimination: 5x + 4y = 1, x − y = -7",
+          "question": "In a cyclic quadrilateral ABCD, ∠A = 4y + 20, ∠B = 3y − 5, ∠C = −4x and ∠D = −7x + 5 (in degrees). Opposite angles add to 180°. What is ∠A?",
           "options": [
-            "(4,-3)",
-            "(-3,-4)",
-            "(-2,3)",
-            "(-3,4)"
+            "120°",
+            "60°",
+            "70°",
+            "110°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "∠A + ∠C = 180 gives 4y − 4x = 160; ∠B + ∠D = 180 gives 3y − 7x = 180. Solving: x = −15 and y = 25, so ∠A = 4(25) + 20 = 120°."
         },
         {
-          "question": "Using elimination: x + 3y = 1, 2x − 4y = -8",
+          "question": "The perimeter of a rectangle is 40 cm and its length is 4 cm more than its width. What is its area?",
           "options": [
-            "(1,-2)",
-            "(-2,1)",
-            "(-2,-1)",
-            "(-1,0)"
+            "100 cm²",
+            "84 cm²",
+            "120 cm²",
+            "96 cm²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2(l + w) = 40 and l − w = 4. So l + w = 20, l = 12, w = 8. Area = 96 cm²."
         },
         {
-          "question": "Using elimination: 3x + 2y = 7, 3x − 4y = -41",
+          "question": "A shopkeeper sells a saree at 8% profit and a sweater at 10% discount, getting ₹1008. If he sells the saree at 10% profit and the sweater at 8% discount, he gets ₹1028. What is the cost price of the saree?",
           "options": [
-            "(8,-3)",
-            "(-3,-8)",
-            "(-3,8)",
-            "(-2,7)"
+            "₹400",
+            "₹600",
+            "₹500",
+            "₹800"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1.08x + 0.9y = 1008 and 1.1x + 0.92y = 1028. Solving gives x = 600 (saree) and y = 400 (sweater)."
         },
         {
-          "question": "Using elimination: 3x + 3y = 33, 5x − 3y = -9",
+          "question": "Two numbers are in the ratio 5 : 6. If 8 is subtracted from each, the ratio becomes 4 : 5. What are the numbers?",
           "options": [
-            "(8,3)",
-            "(3,-8)",
-            "(4,7)",
-            "(3,8)"
+            "20 and 24",
+            "50 and 60",
+            "40 and 48",
+            "32 and 40"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "6x = 5y and 5(x − 8) = 4(y − 8), giving 5x − 4y = 8. Solving: x = 40, y = 48."
         },
         {
-          "question": "Using elimination: x + 3y = -9, 5x − 2y = -11",
+          "question": "A father is three times as old as his son. In 12 years he will be twice as old as his son. How old is the son now?",
           "options": [
-            "(-2,-3)",
-            "(-3,2)",
-            "(-3,-2)",
-            "(3,-2)"
+            "24",
+            "12",
+            "36",
+            "8"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "x = 3y and x + 12 = 2(y + 12). So 3y + 12 = 2y + 24, y = 12 (father 36)."
         },
         {
-          "question": "Using elimination: 3x + 3y = 48, 3x − y = 20",
+          "question": "The cost of 2 kg of apples and 1 kg of grapes is ₹160. After a month, 4 kg of apples and 2 kg of grapes cost ₹300. Which conclusion follows?",
           "options": [
-            "(7,9)",
-            "(9,-7)",
-            "(9,7)",
-            "(10,6)"
+            "Prices changed, since doubling the first gives ₹320, not ₹300",
+            "Apples cost ₹50 and grapes ₹60 per kg in both months",
+            "Both statements describe exactly the same line",
+            "Grapes must have been free in the second month"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "2x + y = 160 and 4x + 2y = 300 are parallel lines, so no single pair of prices fits both. The prices must have changed."
         },
         {
-          "question": "Using elimination: 5x + 2y = -12, x − 2y = 0",
+          "question": "A train covers a distance at a uniform speed. If it were 10 km/h faster it would take 2 hours less; if 10 km/h slower, 3 hours more. What is the distance?",
           "options": [
-            "(-2,-1)",
-            "(-1,-2)",
-            "(-2,1)",
-            "(2,-1)"
+            "500 km",
+            "750 km",
+            "300 km",
+            "600 km"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "With speed x and time y: (x + 10)(y − 2) = xy and (x − 10)(y + 3) = xy. These simplify to −2x + 10y = 20 and 3x − 10y = 30, so x = 50, y = 12, distance = 600 km."
         },
         {
-          "question": "Using elimination: 5x + 4y = 47, 2x − 3y = -18",
+          "question": "A class can be arranged in rows. With 3 more students per row there are 1 fewer rows; with 3 fewer per row there are 2 more rows. How many students are in the class?",
           "options": [
-            "(8,3)",
-            "(3,8)",
-            "(3,-8)",
-            "(4,7)"
+            "30",
+            "48",
+            "36",
+            "24"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "With x per row and y rows: (x + 3)(y − 1) = xy and (x − 3)(y + 2) = xy. So −x + 3y = 3 and 2x − 3y = 6, giving x = 9, y = 4, total 36."
         },
         {
-          "question": "Using elimination: 5x + y = -6, 5x − 5y = 0",
+          "question": "Places A and B are 100 km apart. Two cars start at the same time; if they drive in the same direction they meet in 5 hours, and towards each other they meet in 1 hour. What are their speeds?",
           "options": [
-            "(-1,1)",
-            "(-1,-1)",
-            "(0,-2)",
-            "(1,-1)"
+            "60 km/h and 40 km/h",
+            "50 km/h and 50 km/h",
+            "70 km/h and 30 km/h",
+            "80 km/h and 20 km/h"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Same direction: x − y = 100/5 = 20. Towards each other: x + y = 100. So x = 60, y = 40."
         },
         {
-          "question": "Using elimination: x + y = 6, 2x − 2y = 12",
+          "question": "A two-digit number is 4 times the sum of its digits and twice the product of its digits. What is the number?",
           "options": [
-            "(0,6)",
-            "(7,-1)",
-            "(-6,0)",
-            "(6,0)"
+            "24",
+            "36",
+            "48",
+            "12"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "36: digit sum 9, 4 × 9 = 36; digit product 18, 2 × 18 = 36. Check 24: 4 × 6 = 24 but 2 × 8 = 16, so it fails."
         },
         {
-          "question": "Using elimination: 4x + 5y = 22, 5x − 4y = -34",
+          "question": "Jamila sold a table and a chair for ₹1050, making a profit of 10% on the table and 25% on the chair. With 25% profit on the table and 10% on the chair she would get ₹1065. What did the table cost her?",
           "options": [
-            "(6,-2)",
-            "(-2,6)",
-            "(-2,-6)",
-            "(-1,5)"
+            "₹400",
+            "₹550",
+            "₹450",
+            "₹500"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1.1x + 1.25y = 1050 and 1.25x + 1.1y = 1065. Adding: 2.35(x + y) = 2115, so x + y = 900. Subtracting: 0.15(x − y) = 15, so x − y = 100. Then x = 500, y = 400."
         },
         {
-          "question": "Using elimination: 5x + y = 17, 3x − y = 7",
+          "question": "A two-digit number plus the number obtained by reversing its digits is 66. The digits differ by 2. Which could be the number?",
           "options": [
-            "(2,3)",
-            "(3,2)",
-            "(3,-2)",
-            "(4,1)"
+            "33",
+            "51",
+            "42",
+            "60"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(10x + y) + (10y + x) = 66 gives x + y = 6, and x − y = 2 gives x = 4, y = 2: 42. (24 also works if the digits are the other way round.)"
         },
         {
-          "question": "Using elimination: 4x + 5y = 37, 2x − 4y = -14",
+          "question": "The difference between two numbers is 6, and the larger is 2 more than twice the smaller. What is the smaller number?",
           "options": [
-            "(3,5)",
-            "(5,3)",
-            "(3,-5)",
-            "(4,4)"
+            "4",
+            "6",
+            "10",
+            "2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x − y = 6 and x = 2y + 2. Then 2y + 2 − y = 6 gives y = 4 (and x = 10)."
         },
         {
-          "question": "Using elimination: 2x + 4y = 6, x − 2y = -9",
+          "question": "Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. What are its dimensions?",
           "options": [
-            "(-3,3)",
-            "(3,-3)",
-            "(-3,-3)",
-            "(-2,2)"
+            "18 m by 18 m",
+            "20 m by 16 m",
+            "22 m by 14 m",
+            "24 m by 12 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "l + w = 36 and l − w = 4. So l = 20 m, w = 16 m."
         },
         {
-          "question": "Using elimination: 4x + 2y = 0, x − 5y = -11",
+          "question": "Akhila spends ₹20 at a fair: rides cost ₹3 each and Hoopla games ₹4 each. She has half as many games as rides. How many rides did she have?",
           "options": [
-            "(-1,2)",
-            "(2,-1)",
-            "(-1,-2)",
-            "(0,1)"
+            "2",
+            "3",
+            "6",
+            "4"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "y = x/2 and 3x + 4y = 20. So 3x + 2x = 20, x = 4 rides and 2 games."
         }
       ]
     },
     {
       "week": 12,
-      "topic": "Pair of Linear Equations - Cross Multiplication",
+      "topic": "Quadratic Equations - Standard Form and Forming Equations",
       "questions": [
         {
-          "question": "Using cross-multiplication: 2x + 3y = 11, x - 2y = -5",
+          "question": "Which of these is a quadratic equation?",
           "options": [
-            "(4,1)",
-            "(3,1)",
-            "(2,2)",
-            "(1,3)"
+            "(x + 1)² = x² + 3",
+            "x² − 2x = (−2)(3 − x)",
+            "x³ − 4x² = x³ + 1 − 4x² + 2x",
+            "x(x + 1) + 8 = (x + 2)(x − 2) + x"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x² − 2x = −6 + 2x gives x² − 4x + 6 = 0 (degree 2). The others simplify to linear equations or to a false statement once the x² or x³ terms cancel."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 13, x - 2y = -4",
+          "question": "Is (x + 1)² = 2(x − 3) a quadratic equation?",
           "options": [
-            "(2,2)",
-            "(3,1)",
-            "(2,3)",
-            "(4,1)"
+            "Yes: it becomes x² + 7 = 0",
+            "No: it becomes 4x + 7 = 0",
+            "Yes: it becomes x² − 2x − 5 = 0",
+            "No: the x² terms cancel"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x² + 2x + 1 = 2x − 6 gives x² + 7 = 0, which has degree 2."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 15, x - 2y = -3",
+          "question": "Is (x − 2)(x + 1) = (x − 1)(x + 3) a quadratic equation?",
           "options": [
-            "(3,1)",
-            "(3,3)",
-            "(2,2)",
-            "(4,1)"
+            "Yes: it becomes x² − 3x + 1 = 0",
+            "Yes: it becomes 2x² + x − 5 = 0",
+            "No: it simplifies to 3x − 1 = 0",
+            "No: it simplifies to x² = 1"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "x² − x − 2 = x² + 2x − 3. The x² terms cancel, leaving −3x + 1 = 0, so it is linear."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 17, x - 2y = -2",
+          "question": "Is x³ − 4x² − x + 1 = (x − 2)³ a quadratic equation?",
           "options": [
-            "(2,2)",
-            "(3,1)",
-            "(4,3)",
-            "(4,1)"
+            "Yes: it becomes 2x² − 13x + 9 = 0",
+            "No: it is a cubic equation",
+            "No: it becomes −13x + 9 = 0",
+            "Yes: it becomes x² − 4x + 1 = 0"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(x − 2)³ = x³ − 6x² + 12x − 8. Subtracting: 2x² − 13x + 9 = 0. The x³ terms cancel, leaving degree 2."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 19, x - 2y = -1",
+          "question": "In the standard form ax² + bx + c = 0, which condition is essential?",
           "options": [
-            "(5,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "b ≠ 0",
+            "c ≠ 0",
+            "a = 1",
+            "a ≠ 0"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "If a = 0 the x² term disappears and the equation is no longer quadratic. b and c may be zero."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 21, x - 2y = 0",
+          "question": "Write 2x² = 5x − 3 in standard form.",
           "options": [
-            "(4,1)",
-            "(3,1)",
-            "(2,2)",
-            "(6,3)"
+            "2x² + 5x − 3 = 0",
+            "2x² − 5x + 3 = 0",
+            "2x² − 5x − 3 = 0",
+            "5x − 2x² − 3 = 0"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Move every term to one side: 2x² − 5x + 3 = 0."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 23, x - 2y = 1",
+          "question": "A root of a quadratic equation is a value of x that:",
           "options": [
-            "(2,2)",
-            "(3,1)",
-            "(7,3)",
-            "(4,1)"
+            "makes the coefficient a equal to zero",
+            "is always a positive whole number",
+            "makes both sides of the equation equal",
+            "is the largest coefficient"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "For example, 3 is a root of x² − 9 = 0 because 3² − 9 = 0."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 25, x - 2y = 2",
+          "question": "Is x = 2 a root of x² − 5x + 6 = 0?",
           "options": [
-            "(4,1)",
-            "(3,1)",
-            "(2,2)",
-            "(8,3)"
+            "No, because 4 − 10 + 6 = 20",
+            "Yes, because 4 − 10 + 6 = 0",
+            "No, because 2 is even",
+            "Yes, because 2 divides 6"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Substitute x = 2: 2² − 5(2) + 6 = 0."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 27, x - 2y = 3",
+          "question": "Is x = −1 a root of 2x² + x − 3 = 0?",
           "options": [
-            "(4,1)",
-            "(3,1)",
-            "(2,2)",
-            "(9,3)"
+            "No, because 2 − 1 − 3 = −2",
+            "Yes, because 2 − 1 − 3 = 0",
+            "Yes, because −1 is negative",
+            "No, because 2 + 1 − 3 = 0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "2(−1)² + (−1) − 3 = 2 − 1 − 3 = −2 ≠ 0. (The roots are 1 and −3/2.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 29, x - 2y = 4",
+          "question": "If x = 3 is a root of x² + kx − 15 = 0, what is k?",
           "options": [
-            "(10,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "−2",
+            "5",
+            "−5",
+            "2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "9 + 3k − 15 = 0 gives 3k = 6 and k = 2. The other root is −5."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 31, x - 2y = 5",
+          "question": "The area of a rectangular plot is 528 m², and the length is one more than twice the breadth b. Which equation models this?",
           "options": [
-            "(11,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "2b² − b − 528 = 0",
+            "b² + 2b − 528 = 0",
+            "2b² + b − 528 = 0",
+            "2b² + b + 528 = 0"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Length = 2b + 1, so b(2b + 1) = 528, giving 2b² + b − 528 = 0. (b = 16 m.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 33, x - 2y = 6",
+          "question": "The product of two consecutive positive integers is 306. If the smaller is x, which equation models this?",
           "options": [
-            "(3,1)",
-            "(12,3)",
-            "(2,2)",
-            "(4,1)"
+            "x² + x − 306 = 0",
+            "x² − x − 306 = 0",
+            "x² + 2x − 306 = 0",
+            "2x + 1 = 306"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "x(x + 1) = 306 gives x² + x − 306 = 0. (x = 17, since 17 × 18 = 306.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 35, x - 2y = 7",
+          "question": "Rohan's mother is 26 years older than him. In 3 years the product of their ages will be 360. If Rohan is x now, which equation models this?",
           "options": [
-            "(3,1)",
-            "(13,3)",
-            "(2,2)",
-            "(4,1)"
+            "x² + 26x − 360 = 0",
+            "x² + 32x − 273 = 0",
+            "x² + 32x − 360 = 0",
+            "x² + 29x − 273 = 0"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(x + 3)(x + 29) = 360 gives x² + 32x + 87 = 360, so x² + 32x − 273 = 0. (x = 7.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 37, x - 2y = 8",
+          "question": "A train travels 480 km at a uniform speed. If the speed were 8 km/h less, it would take 3 hours more. With speed x km/h, which equation models this?",
           "options": [
-            "(14,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "x² + 8x − 1280 = 0",
+            "x² − 8x − 480 = 0",
+            "3x² − 8x − 480 = 0",
+            "x² − 8x − 1280 = 0"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "480/(x − 8) − 480/x = 3. Multiplying out: 480 × 8 = 3x(x − 8), so x² − 8x − 1280 = 0. (x = 40.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 39, x - 2y = 9",
+          "question": "John and Jivanti together have 45 marbles. After each loses 5, the product of their numbers is 124. If John had x, which equation models this?",
           "options": [
-            "(15,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "x² + 45x − 324 = 0",
+            "x² − 45x + 124 = 0",
+            "x² − 45x + 324 = 0",
+            "x² − 35x + 124 = 0"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "(x − 5)(40 − x) = 124 gives −x² + 45x − 200 = 124, so x² − 45x + 324 = 0. (x = 36 or 9.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 41, x - 2y = 10",
+          "question": "A toy costs ₹(55 − x) when x toys are made in a day, and the cost of production that day is ₹750. Which equation models this?",
           "options": [
-            "(4,1)",
-            "(3,1)",
-            "(2,2)",
-            "(16,3)"
+            "x² − 55x + 750 = 0",
+            "x² + 55x − 750 = 0",
+            "x² − 55x − 750 = 0",
+            "55x − 750 = 0"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x(55 − x) = 750 gives 55x − x² = 750, so x² − 55x + 750 = 0. (x = 25 or 30.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 43, x - 2y = 11",
+          "question": "The sum of the squares of two consecutive odd positive integers is 290. If the smaller is x, which equation models this?",
           "options": [
-            "(2,2)",
-            "(3,1)",
-            "(17,3)",
-            "(4,1)"
+            "x² + x − 145 = 0",
+            "x² + 2x − 143 = 0",
+            "x² + 2x − 290 = 0",
+            "x² + 2x − 145 = 0"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "x² + (x + 2)² = 290 gives 2x² + 4x + 4 = 290, so x² + 2x − 143 = 0. (x = 11: 121 + 169 = 290.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 45, x - 2y = 12",
+          "question": "The altitude of a right triangle is 7 cm less than its base, and the hypotenuse is 13 cm. With base x, which equation models this?",
           "options": [
-            "(4,1)",
-            "(3,1)",
-            "(2,2)",
-            "(18,3)"
+            "x² + 7x − 60 = 0",
+            "x² − 7x − 169 = 0",
+            "x² − 7x − 120 = 0",
+            "x² − 7x − 60 = 0"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "x² + (x − 7)² = 13² gives 2x² − 14x + 49 = 169, so x² − 7x − 60 = 0. (x = 12, altitude 5.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 47, x - 2y = 13",
+          "question": "Which equation is not quadratic?",
           "options": [
-            "(3,1)",
-            "(19,3)",
-            "(2,2)",
-            "(4,1)"
+            "x² + 3x + 1 = (x − 2)²",
+            "x² − 3x = 0",
+            "(2x − 1)(x − 3) = (x + 5)(x − 1)",
+            "x² = 9"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "x² + 3x + 1 = x² − 4x + 4 simplifies to 7x − 3 = 0, which is linear. The third option becomes x² − 11x + 8 = 0."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 49, x - 2y = 14",
+          "question": "If one root of 2x² + kx − 6 = 0 is 2, what is k?",
           "options": [
-            "(2,2)",
-            "(3,1)",
-            "(20,3)",
-            "(4,1)"
+            "1",
+            "−7",
+            "−1",
+            "3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "8 + 2k − 6 = 0 gives k = −1. The equation is 2x² − x − 6 = 0 = (x − 2)(2x + 3)."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 51, x - 2y = 15",
+          "question": "A number x exceeds its square root by 6, so x − √x = 6. Writing y = √x, which equation does y satisfy?",
           "options": [
-            "(21,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "y² + y − 6 = 0",
+            "y − 6 = 0",
+            "y² − y − 6 = 0",
+            "y² − 6 = 0"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "With x = y², the equation becomes y² − y = 6. (y = 3, so x = 9.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 53, x - 2y = 16",
+          "question": "The sum of a number and its reciprocal is 10/3. Which quadratic does the number x satisfy?",
           "options": [
-            "(2,2)",
-            "(3,1)",
-            "(22,3)",
-            "(4,1)"
+            "3x² − 10x + 3 = 0",
+            "3x² + 10x + 3 = 0",
+            "x² − 10x + 3 = 0",
+            "3x² − 10x − 3 = 0"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x + 1/x = 10/3. Multiply by 3x: 3x² + 3 = 10x, so 3x² − 10x + 3 = 0. (x = 3 or 1/3.)"
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 55, x - 2y = 17",
+          "question": "A two-digit number is 4 times the sum of its digits. The units digit is 3 more than the tens digit. With tens digit x, which equation models this?",
           "options": [
-            "(23,3)",
-            "(3,1)",
-            "(2,2)",
-            "(4,1)"
+            "10x + 3 = 4(x + 3)",
+            "x(x + 3) = 4(2x + 3)",
+            "10(x + 3) + x = 4(2x + 3)",
+            "10x + (x + 3) = 4(2x + 3)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The number is 10x + (x + 3) and the digit sum is 2x + 3. This one turns out to be linear: 3x = 9, x = 3, giving 36."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 57, x - 2y = 18",
+          "question": "How many roots can a quadratic equation have at most?",
           "options": [
-            "(3,1)",
-            "(24,3)",
-            "(2,2)",
-            "(4,1)"
+            "1",
+            "2",
+            "3",
+            "4"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A quadratic equation ax² + bx + c = 0 has at most two roots."
         },
         {
-          "question": "Using cross-multiplication: 2x + 3y = 59, x - 2y = 19",
+          "question": "Which of these numbers is a root of x² − 3x − 10 = 0?",
           "options": [
-            "(3,1)",
-            "(25,3)",
-            "(2,2)",
-            "(4,1)"
+            "−5",
+            "2",
+            "3",
+            "5"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "25 − 15 − 10 = 0. The other root is −2."
         }
       ]
     },
