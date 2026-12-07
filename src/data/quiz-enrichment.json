@@ -6646,35 +6646,39 @@
         ]
       },
       "24": {
-        "introduction": "Straight Lines is a core topic in Grade 11 mathematics covering Distance, Angle Between Lines, Families of Lines. A strong foundation in straight lines is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "For a positive integer n, (a + b)ⁿ = ⁿC₀aⁿ + ⁿC₁aⁿ⁻¹b + ⁿC₂aⁿ⁻²b² + … + ⁿCₙbⁿ. The coefficients ⁿCᵣ form Pascal's triangle, where each entry is the sum of the two above it. The expansion has n + 1 terms, the powers of a fall from n to 0 while those of b rise from 0 to n, and the coefficients read the same from both ends.",
         "learningObjectives": [
-          "Understand the core ideas of Straight Lines: Distance, Angle Between Lines and Families of Lines",
-          "Work through exam-style MCQs on Straight Lines",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the binomial theorem for a positive integral index",
+          "Build rows of Pascal's triangle and link them to ⁿCᵣ",
+          "Expand expressions such as (x + 2)⁵ and (2x − 3)⁴",
+          "Use facts about the number of terms and the sum of the coefficients"
         ]
       },
       "25": {
-        "introduction": "Conic Sections is a core topic in Grade 11 mathematics covering Circle (Standard, General Form, Standard. A strong foundation in conic sections is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The binomial theorem is a quick tool for computing powers such as (98)⁵ or (1.01)⁵, comparing large numbers such as (1.01)¹⁰⁰⁰⁰⁰⁰ and 10000, and proving divisibility results such as 6ⁿ − 5n leaving remainder 1 when divided by 25. The trick is to write the base as a sum or difference that is easy to raise to a power.",
         "learningObjectives": [
-          "Get to grips with the key parts of Conic Sections: Circle (Standard & General Form)",
-          "Practise exam-style questions on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Evaluate powers like (102)⁵ by writing the base as 100 ± k",
+          "Approximate expressions such as (0.99)⁵",
+          "Compare large numbers using the first few terms of an expansion",
+          "Prove simple divisibility results using the binomial theorem"
         ]
       },
       "26": {
-        "introduction": "Conic Sections is a core topic in Grade 11 mathematics covering Parabola (Standard Equations, Properties, Standard Equations. A strong foundation in conic sections is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A sequence is an ordered list of numbers a₁, a₂, a₃, … given by a rule for the n-th term or by a recurrence. Adding the terms gives a series, written compactly with sigma notation. The arithmetic mean of a and b is (a + b)/2, and n numbers inserted between a and b so that all form an AP are called arithmetic means.",
         "learningObjectives": [
-          "Review the essentials of Conic Sections: Parabola (Standard Equations & Properties)",
-          "Tackle multiple-choice questions on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find terms of a sequence from its n-th term or a recurrence relation",
+          "Tell the difference between a sequence and a series",
+          "Use sigma notation for sums",
+          "Find the arithmetic mean and insert arithmetic means between two numbers"
         ]
       },
       "27": {
-        "introduction": "Conic Sections is a core topic in Grade 11 mathematics covering Ellipse (Standard Equations, Properties, Standard Equations. A strong foundation in conic sections is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A geometric progression (G.P.) is a sequence in which each term after the first is the previous term multiplied by a fixed non-zero number r, the common ratio. Its n-th term is aₙ = arⁿ⁻¹. G.P.s describe compound interest, population growth, bouncing balls and halving processes, and three numbers a, b, c are in G.P. exactly when b² = ac.",
         "learningObjectives": [
-          "Explore the main topics in Conic Sections: Ellipse (Standard Equations & Properties)",
-          "Work through exam-style MCQs on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recognise a G.P. and find its common ratio",
+          "Use aₙ = arⁿ⁻¹ to find any term",
+          "Find which term of a G.P. has a given value",
+          "Use b² = ac for three numbers in G.P."
         ]
       },
       "28": {

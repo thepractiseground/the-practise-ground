@@ -87649,1025 +87649,1125 @@
     },
     {
       "week": 24,
-      "topic": "Straight Lines – Distance, Angle Between Lines, Families of Lines",
+      "topic": "Binomial Theorem - Statement, Pascal's Triangle and Expansions",
       "questions": [
         {
-          "question": "Distance between points (1, 2) and (4, 6) is:",
+          "question": "How many terms are in the expansion of (a + b)⁷?",
           "options": [
-            "5",
-            "√34",
             "7",
-            "√30"
+            "14",
+            "6",
+            "8"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "(a + b)ⁿ has n + 1 terms."
         },
         {
-          "question": "The distance formula between (x₁, y₁) and (x₂, y₂) is:",
+          "question": "Which row of Pascal's triangle gives the coefficients of (a + b)⁴?",
           "options": [
-            "√[(x₂-x₁)² + (y₂-y₁)²]",
-            "√[(x₂-x₁) + (y₂-y₁)]",
-            "(x₂-x₁)² + (y₂-y₁)²",
-            "|x₂-x₁| + |y₂-y₁|"
+            "1 3 3 1",
+            "1 5 10 10 5 1",
+            "1 4 6 4 1",
+            "1 4 4 1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "⁴C₀, ⁴C₁, ⁴C₂, ⁴C₃, ⁴C₄ = 1, 4, 6, 4, 1."
         },
         {
-          "question": "Distance from point (3, 4) to origin is:",
+          "question": "Which row of Pascal's triangle comes after 1 5 10 10 5 1?",
           "options": [
-            "3",
-            "4",
+            "1 6 15 20 15 6 1",
+            "1 6 10 10 6 1",
+            "1 5 15 20 15 5 1",
+            "1 6 16 20 16 6 1"
+          ],
+          "answer": "A",
+          "explanation": "Each inner entry is the sum of the two above: 1 + 5 = 6, 5 + 10 = 15, 10 + 10 = 20."
+        },
+        {
+          "question": "What is (x + 1)³?",
+          "options": [
+            "x³ + 1",
+            "x³ + 3x² + 3x + 1",
+            "x³ + 3x + 1",
+            "x³ + x² + x + 1"
+          ],
+          "answer": "B",
+          "explanation": "Coefficients 1, 3, 3, 1."
+        },
+        {
+          "question": "What is (a − b)³?",
+          "options": [
+            "a³ − b³",
+            "a³ + 3a²b + 3ab² + b³",
+            "a³ − 3a²b − 3ab² − b³",
+            "a³ − 3a²b + 3ab² − b³"
+          ],
+          "answer": "D",
+          "explanation": "Put −b in place of b: the signs alternate."
+        },
+        {
+          "question": "Expand (1 − 2x)³.",
+          "options": [
+            "1 − 8x³",
+            "1 − 6x + 6x² − 8x³",
+            "1 − 6x + 12x² − 8x³",
+            "1 + 6x + 12x² + 8x³"
+          ],
+          "answer": "C",
+          "explanation": "1 + 3(−2x) + 3(−2x)² + (−2x)³ = 1 − 6x + 12x² − 8x³."
+        },
+        {
+          "question": "What is the coefficient of x² in (1 + x)⁵?",
+          "options": [
+            "10",
             "5",
-            "7"
+            "20",
+            "25"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "⁵C₂ = 10."
         },
         {
-          "question": "The perpendicular distance from point (x₁, y₁) to line ax + by + c = 0 is:",
+          "question": "What is the coefficient of x³ in (x + 2)⁵?",
           "options": [
-            "|ax₁ + by₁ + c| / √(a² + b²)",
-            "|ax₁ + by₁| / √(a² + b²)",
-            "ax₁ + by₁ + c",
-            "|ax₁| + |by₁|"
+            "10",
+            "40",
+            "80",
+            "20"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The x³ term is ⁵C₂ x³ × 2² = 10 × 4 x³."
         },
         {
-          "question": "Distance from point (1, 2) to line 3x + 4y - 5 = 0 is:",
+          "question": "What is the sum of the coefficients in the expansion of (1 + x)⁶?",
           "options": [
-            "2",
-            "6/5",
-            "1",
-            "2/5"
+            "32",
+            "12",
+            "7",
+            "64"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Put x = 1: 2⁶ = 64."
         },
         {
-          "question": "The angle θ between two lines with slopes m₁ and m₂ is given by:",
+          "question": "What is ⁵C₀ + ⁵C₁ + ⁵C₂ + ⁵C₃ + ⁵C₄ + ⁵C₅?",
           "options": [
-            "tan θ = |(m₁ + m₂)/(1 + m₁m₂)|",
-            "tan θ = |(m₁ - m₂)/(1 + m₁m₂)|",
-            "tan θ = m₁ - m₂",
-            "θ = m₁/m₂"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The angle between lines y = 2x + 1 and y = x - 2 is:",
-          "options": [
-            "45°",
-            "60°",
-            "30°",
-            "tan⁻¹(1/3)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Distance between parallel lines 2x + 3y + 5 = 0 and 2x + 3y - 7 = 0 is:",
-          "options": [
-            "12/√13",
-            "12/13",
-            "2",
-            "√13"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A family of lines passing through the intersection of L₁ and L₂ is:",
-          "options": [
-            "L₁ + L₂ = 0",
-            "L₁ = L₂",
-            "L₁ + λL₂ = 0",
-            "L₁/L₂ = constant"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Lines passing through intersection of x + y = 3 and 2x - y = 0 are:",
-          "options": [
-            "x + y - 3 + λ(2x - y) = 0",
-            "x + y + 3 = 0",
-            "2x - y = 0",
-            "All lines"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Distance from (2, 0) to line x + 2y - 5 = 0 is:",
-          "options": [
-            "1",
-            "√5",
-            "3",
-            "3/√5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The angle between x-axis and line y = x is:",
-          "options": [
-            "30°",
-            "45°",
-            "60°",
-            "90°"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Two lines 2x + y = 5 and 4x + 2y = 10 are:",
-          "options": [
-            "Parallel",
-            "Perpendicular",
-            "Same line",
-            "Intersecting"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Distance between parallel lines y = 2x + 3 and y = 2x - 1 is:",
-          "options": [
-            "4",
-            "4/√5",
-            "2",
-            "√5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If two lines are perpendicular and one has slope 3, the other has slope:",
-          "options": [
-            "3",
-            "-3",
-            "1/3",
-            "-1/3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The perpendicular distance from origin to line 3x + 4y = 25 is:",
-          "options": [
-            "5",
+            "32",
             "25",
-            "3",
-            "4"
+            "31",
+            "16"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Put a = b = 1 in (a + b)⁵: 2⁵ = 32."
         },
         {
-          "question": "Distance from (0, 0) to line x/3 + y/4 = 1 is:",
+          "question": "What is (x + y)⁴ in full?",
           "options": [
-            "12/5",
-            "7/5",
-            "5/12",
-            "1"
+            "x⁴ + 4x³y + 4x²y² + 4xy³ + y⁴",
+            "x⁴ + 2x³y + 6x²y² + 2xy³ + y⁴",
+            "x⁴ + 4x³y + 6x²y² + 4xy³ + y⁴",
+            "x⁴ + 4x³y + 8x²y² + 4xy³ + y⁴"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Coefficients 1, 4, 6, 4, 1 with falling powers of x and rising powers of y."
         },
         {
-          "question": "The foot of perpendicular from (1, 3) to line 2x + 3y = 13 is:",
+          "question": "What is (x + y)⁴ − (x − y)⁴?",
           "options": [
-            "(1, 3)",
-            "(2, 3)",
-            "(17/13, 45/13)",
-            "(3, 7/3)"
+            "2x⁴ + 12x²y² + 2y⁴",
+            "0",
+            "8x³y + 8xy³",
+            "4x³y + 4xy³"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Terms with even powers of y cancel and the odd ones double: 2(4x³y + 4xy³)."
         },
         {
-          "question": "Lines x - 2y = 0 and 2x + y = 0 are:",
+          "question": "What is (x + y)⁴ + (x − y)⁴?",
           "options": [
-            "Parallel",
-            "Perpendicular",
-            "At 45°",
-            "Coincident"
+            "2x⁴ + 12x²y² + 2y⁴",
+            "8x³y + 8xy³",
+            "2x⁴ + 2y⁴",
+            "2x⁴ + 6x²y² + 2y⁴"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Terms with odd powers of y cancel and the even ones double: 2(x⁴ + 6x²y² + y⁴)."
         },
         {
-          "question": "Reflection of point (1, 2) across line x = 0 is:",
+          "question": "How many terms are in the expansion of (2x − 3y)⁹?",
           "options": [
-            "(-1, 2)",
-            "(1, -2)",
-            "(-1, -2)",
-            "(2, 1)"
+            "9",
+            "18",
+            "11",
+            "10"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "n + 1 = 10."
         },
         {
-          "question": "The distance of line 5x + 12y = 26 from origin is:",
+          "question": "What is (2x + 3)³?",
+          "options": [
+            "8x³ + 27",
+            "8x³ + 36x² + 54x + 27",
+            "2x³ + 9x² + 9x + 27",
+            "8x³ + 12x² + 18x + 27"
+          ],
+          "answer": "B",
+          "explanation": "(2x)³ + 3(2x)²(3) + 3(2x)(3²) + 3³ = 8x³ + 36x² + 54x + 27."
+        },
+        {
+          "question": "In the expansion of (a + b)ⁿ, what is the sum of the powers of a and b in each term?",
+          "options": [
+            "n + 1",
+            "2n",
+            "1",
+            "n"
+          ],
+          "answer": "D",
+          "explanation": "Each term has the form ⁿCᵣ aⁿ⁻ʳ bʳ, and (n − r) + r = n."
+        },
+        {
+          "question": "Which property of binomial coefficients makes Pascal's triangle symmetric?",
+          "options": [
+            "ⁿCᵣ = ⁿPᵣ",
+            "ⁿCᵣ = ⁿCₙ₋ᵣ",
+            "ⁿC₀ = 0",
+            "ⁿCᵣ = ⁿCᵣ₊₁"
+          ],
+          "answer": "B",
+          "explanation": "The r-th entry from the left equals the r-th from the right."
+        },
+        {
+          "question": "What is the last term of (x − 2)⁵?",
+          "options": [
+            "−32",
+            "32",
+            "−10",
+            "x⁵"
+          ],
+          "answer": "A",
+          "explanation": "The last term is (−2)⁵ = −32."
+        },
+        {
+          "question": "What is the value of (√2 + 1)² + (√2 − 1)²?",
           "options": [
             "2",
-            "26",
-            "3",
-            "13/26"
+            "4√2",
+            "6",
+            "8"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "3 + 2√2 + 3 − 2√2 = 6."
         },
         {
-          "question": "If angle between two lines is 45° and one slope is 2, the other is:",
+          "question": "What is the value of (√3 + 1)⁴ − (√3 − 1)⁴?",
           "options": [
+            "32√3",
+            "16√3",
+            "8√3",
+            "0"
+          ],
+          "answer": "A",
+          "explanation": "With x = √3 and y = 1, (x + y)⁴ − (x − y)⁴ = 8x³y + 8xy³ = 8(3√3) + 8√3 = 32√3."
+        },
+        {
+          "question": "What is the coefficient of a²b³ in (a + b)⁵?",
+          "options": [
+            "5",
+            "20",
+            "15",
+            "10"
+          ],
+          "answer": "D",
+          "explanation": "The term with b³ is ⁵C₃ a²b³ = 10a²b³."
+        },
+        {
+          "question": "What is the middle entry of the row 1 6 15 20 15 6 1, and which coefficient is it?",
+          "options": [
+            "15, which is ⁶C₂",
+            "20, which is ⁶C₃",
+            "20, which is ⁶C₂",
+            "6, which is ⁶C₁"
+          ],
+          "answer": "B",
+          "explanation": "The row for n = 6 has 7 entries; the 4th is ⁶C₃ = 20."
+        },
+        {
+          "question": "Expand (x/3 + 1/x)³.",
+          "options": [
+            "x³/27 + 1/x³",
+            "x³/27 + x + 1/x + 1/x³",
+            "x³/27 + x/3 + 1/x + 1/x³",
+            "x³/9 + x/3 + 1/x + 1/x³"
+          ],
+          "answer": "C",
+          "explanation": "(x/3)³ + 3(x/3)²(1/x) + 3(x/3)(1/x)² + (1/x)³ = x³/27 + x/3 + 1/x + 1/x³."
+        },
+        {
+          "question": "What is the coefficient of x in (1 − x)⁴?",
+          "options": [
+            "4",
+            "−4",
+            "6",
+            "−6"
+          ],
+          "answer": "B",
+          "explanation": "⁴C₁(−x) = −4x."
+        },
+        {
+          "question": "What is the constant term in (x + 1/x)⁴?",
+          "options": [
+            "6",
+            "4",
             "1",
-            "1/3",
-            "-1/3",
-            "3"
+            "0"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Distance from (2, 3) to line 4x + 3y - 9 = 0 is:",
-          "options": [
-            "8/5",
-            "2",
-            "1",
-            "2/5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Family of lines passing through (2, 3) are:",
-          "options": [
-            "x + y = 5",
-            "y - 3 = m(x - 2)",
-            "2x + 3y = 0",
-            "x = 2 or y = 3"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The angle between lines 3x + 4y = 5 and 4x - 3y = 6 is:",
-          "options": [
-            "30°",
-            "45°",
-            "60°",
-            "90°"
-          ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The term ⁴C₂ x²(1/x)² = 6."
         }
       ]
     },
     {
       "week": 25,
-      "topic": "Conic Sections – Circle (Standard & General Form)",
+      "topic": "Binomial Theorem - Simple Applications",
       "questions": [
         {
-          "question": "The standard form of circle with center (h, k) and radius r is:",
+          "question": "To evaluate (102)⁵ with the binomial theorem, which way of writing 102 is most useful?",
           "options": [
-            "x² + y² = r²",
-            "(x - h)² + (y - k)² = r²",
-            "x² + y² + 2gx + 2fy + c = 0",
-            "x² - y² = r²"
+            "50 + 52",
+            "100 + 2",
+            "51 × 2",
+            "10² + 2⁰"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Powers of 100 and 2 are easy, so (100 + 2)⁵ expands quickly."
         },
         {
-          "question": "The general form of circle is:",
+          "question": "What is (101)⁴?",
           "options": [
-            "x² + y² = r²",
-            "(x - h)² + (y - k)² = r²",
-            "x² + y² + 2gx + 2fy + c = 0",
-            "x² - y² = 1"
+            "104060201",
+            "1040604",
+            "100040001",
+            "104060401"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(100 + 1)⁴ = 100⁴ + 4·100³ + 6·100² + 4·100 + 1 = 100000000 + 4000000 + 60000 + 400 + 1."
         },
         {
-          "question": "A circle with center (0, 0) and radius 5 has equation:",
+          "question": "What is (99)³?",
           "options": [
-            "x² + y² = 25",
-            "(x - 5)² + (y - 5)² = 25",
-            "x² + y² = 5",
-            "x + y = 5"
+            "970299",
+            "970301",
+            "980299",
+            "999999"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(100 − 1)³ = 1000000 − 30000 + 300 − 1 = 970299."
         },
         {
-          "question": "A circle with center (2, 3) and radius 4 has equation:",
+          "question": "What is (98)²?",
           "options": [
-            "x² + y² = 16",
-            "(x - 2)² + (y - 3)² = 16",
-            "(x - 2)² + (y - 3)² = 4",
-            "x + y = 5"
+            "9804",
+            "9404",
+            "9604",
+            "9600"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(100 − 2)² = 10000 − 400 + 4."
         },
         {
-          "question": "The center and radius of x² + y² - 4x + 6y - 3 = 0 are:",
+          "question": "Using the first three terms, what is (1.01)⁵ approximately?",
           "options": [
-            "(2, -3), 16",
-            "(2, -3), 4",
-            "(-2, 3), 4",
-            "(4, -6), √3"
+            "1.05",
+            "1.5",
+            "1.051",
+            "1.01"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(1 + 0.01)⁵ ≈ 1 + 5(0.01) + 10(0.0001) = 1.051 (exact value 1.0510100501)."
         },
         {
-          "question": "The center of circle x² + y² + 2gx + 2fy + c = 0 is:",
+          "question": "Using the first three terms, what is (0.99)⁵ approximately?",
           "options": [
-            "(-g, -f)",
-            "(g, f)",
-            "(-g/2, -f/2)",
-            "(2g, 2f)"
+            "0.951",
+            "0.95",
+            "0.995",
+            "0.941"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(1 − 0.01)⁵ ≈ 1 − 0.05 + 0.001 = 0.951."
         },
         {
-          "question": "The radius of circle x² + y² + 2gx + 2fy + c = 0 is:",
+          "question": "Which is larger, (1.1)¹⁰⁰⁰⁰ or 1000?",
           "options": [
-            "√(g² + f² - c)",
-            "√(g² + f² + c)",
-            "√c",
-            "g + f + c"
+            "1000",
+            "They are equal",
+            "It cannot be decided",
+            "(1.1)¹⁰⁰⁰⁰"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "(1 + 0.1)¹⁰⁰⁰⁰ > 1 + 10000 × 0.1 = 1001, since all the other terms are positive."
         },
         {
-          "question": "Is (1, 2) inside, on, or outside the circle x² + y² = 4?",
+          "question": "Which is larger, (1.01)¹⁰⁰⁰⁰⁰⁰ or 10000?",
           "options": [
-            "Inside",
-            "On",
-            "Outside",
-            "Center"
+            "10000",
+            "(1.01)¹⁰⁰⁰⁰⁰⁰",
+            "They are equal",
+            "It cannot be decided"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "(1 + 0.01)¹⁰⁰⁰⁰⁰⁰ > 1 + 1000000 × 0.01 = 10001."
         },
         {
-          "question": "Is (1, 1) inside, on, or outside the circle x² + y² = 4?",
-          "options": [
-            "Inside",
-            "On",
-            "Outside",
-            "Center"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Equation of circle with diameter endpoints (1, 2) and (3, 4) is:",
-          "options": [
-            "(x - 2)² + (y - 3)² = 2",
-            "(x - 2)² + (y - 3)² = 4",
-            "x² + y² = 5",
-            "(x - 1)(x - 3) + (y - 2)(y - 4) = 2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The equation x² + y² - 2x - 4y + 1 = 0 represents a circle with radius:",
-          "options": [
-            "1",
-            "2",
-            "√5",
-            "4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A circle passing through (0, 0), (0, 3), (4, 0) has center:",
-          "options": [
-            "(0, 0)",
-            "(2, 1.5)",
-            "(2, 2)",
-            "(0, 3)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The point (2, 2) is on the circle x² + y² - 2x - 2y + c = 0. Value of c is:",
+          "question": "Using (1 + 5)ⁿ, what remainder does 6ⁿ − 5n leave when divided by 25 (n ≥ 2)?",
           "options": [
             "0",
-            "1",
-            "-1",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of circles passing through two given points:",
-          "options": [
-            "0",
-            "1",
-            "Infinite",
-            "2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Number of circles passing through three non-collinear points:",
-          "options": [
-            "0",
-            "1",
-            "Infinite",
-            "2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The line x + y = 5 is tangent to circle x² + y² = 13. True/False?",
-          "options": [
-            "True",
-            "False",
-            "Sometimes",
-            "Cannot determine"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The line 3x + 4y = 25 is tangent to circle x² + y² = 25. Distance from center to line is:",
-          "options": [
-            "3",
-            "4",
             "5",
-            "√34"
+            "6",
+            "1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "6ⁿ = 1 + 5n + ⁿC₂·25 + … , so 6ⁿ − 5n = 1 + 25k."
         },
         {
-          "question": "The chord of circle x² + y² = 25 by line x = 3 has length:",
+          "question": "For a positive integer n, 9ⁿ⁺¹ − 8n − 9 is always divisible by",
           "options": [
-            "8",
+            "9",
+            "64",
+            "17",
+            "81"
+          ],
+          "answer": "B",
+          "explanation": "9ⁿ⁺¹ = (1 + 8)ⁿ⁺¹ = 1 + 8(n + 1) + 64k, so 9ⁿ⁺¹ − 8n − 9 = 64k."
+        },
+        {
+          "question": "What is (√2 + 1)⁴ + (√2 − 1)⁴?",
+          "options": [
+            "34",
+            "17",
+            "12√2",
+            "24"
+          ],
+          "answer": "A",
+          "explanation": "2[(√2)⁴ + 6(√2)²(1) + 1] = 2(4 + 12 + 1) = 34."
+        },
+        {
+          "question": "What is (√5 + 1)³ − (√5 − 1)³?",
+          "options": [
+            "16√5",
+            "16",
+            "32",
+            "10√5"
+          ],
+          "answer": "C",
+          "explanation": "2[3(√5)² + 1] = 2(15 + 1) = 32."
+        },
+        {
+          "question": "What is (96)³ using the binomial theorem?",
+          "options": [
+            "884736",
+            "884706",
+            "921600",
+            "880000"
+          ],
+          "answer": "A",
+          "explanation": "(100 − 4)³ = 1000000 − 120000 + 4800 − 64 = 884736."
+        },
+        {
+          "question": "What is (1.02)⁴ correct to four decimal places?",
+          "options": [
+            "1.0800",
+            "1.0816",
+            "1.0408",
+            "1.0824"
+          ],
+          "answer": "D",
+          "explanation": "1 + 4(0.02) + 6(0.0004) + 4(0.000008) + 0.00000016 = 1.08243216."
+        },
+        {
+          "question": "What is (√3 + √2)⁴ − (√3 − √2)⁴?",
+          "options": [
+            "20√6",
+            "40√6",
             "10",
-            "12",
-            "6"
+            "0"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(a + b)⁴ − (a − b)⁴ = 8a³b + 8ab³ = 8ab(a² + b²) = 8√6 × 5."
         },
         {
-          "question": "The equation 2x² + 2y² - 4x + 6y - 8 = 0 represents:",
+          "question": "What is (x + 1)⁶ + (x − 1)⁶ when x = √2?",
           "options": [
-            "Not a circle",
-            "A circle",
-            "A pair of lines",
-            "A parabola"
+            "99",
+            "128",
+            "198",
+            "154"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "2[x⁶ + 15x⁴ + 15x² + 1] = 2[8 + 60 + 30 + 1] = 198."
         },
         {
-          "question": "The circle (x - 1)² + (y + 2)² = 9 intersects the y-axis at:",
+          "question": "Why does (1.01)ⁿ grow above 1 + 0.01n for n ≥ 2?",
           "options": [
-            "1 point",
-            "2 points",
-            "0 points",
-            "3 points"
+            "Because 1.01 is less than 2",
+            "The other terms of the expansion are positive",
+            "Because n must be an even number",
+            "Because the first term of it is 0"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(1 + 0.01)ⁿ = 1 + 0.01n + (positive terms)."
         },
         {
-          "question": "Family of circles passing through intersection of x² + y² - 4 = 0 and x² + y² - 2x - 3 = 0 is:",
+          "question": "What is the remainder when 3²ⁿ − 8n − 1 is divided by 64? (Write 3²ⁿ = (1 + 8)ⁿ.)",
           "options": [
-            "x² + y² - 4 + λ(x + 1) = 0",
-            "x² + y² + λx = 0",
-            "x² + y² - 4 + λ(2x - 1) = 0",
-            "Only one circle"
+            "0",
+            "1",
+            "8",
+            "9"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(1 + 8)ⁿ = 1 + 8n + ⁿC₂·64 + …, so 3²ⁿ − 8n − 1 is a multiple of 64."
         },
         {
-          "question": "Equation of circle with center (2, -1) passing through (2, 3) is:",
+          "question": "What is (1 − x)⁴ + (1 + x)⁴?",
           "options": [
-            "(x - 2)² + (y + 1)² = 16",
-            "(x - 2)² + (y + 1)² = 4",
-            "x² + y² = 13",
-            "(x + 2)² + (y - 1)² = 16"
+            "2 + 8x + 2x⁴",
+            "2x⁴",
+            "2 + 4x² + 2x⁴",
+            "2 + 12x² + 2x⁴"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The odd powers of x cancel; the even ones double: 2(1 + 6x² + x⁴)."
         },
         {
-          "question": "Distance between centers of x² + y² = 4 and (x - 3)² + (y - 4)² = 9 is:",
+          "question": "What is 1 + 4 + 6 + 4 + 1, and what power of 2 is it?",
           "options": [
-            "3",
-            "4",
-            "5",
-            "7"
+            "14 = 2⁴ − 2",
+            "32 = 2⁵",
+            "16 = 2⁴",
+            "8 = 2³"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The entries of row 4 of Pascal's triangle add to 2⁴."
         },
         {
-          "question": "The circles x² + y² = 1 and x² + y² - 2x = 0 intersect at:",
+          "question": "Using the binomial theorem, what is (10.1)³?",
           "options": [
-            "1 point (tangent)",
-            "2 points",
-            "0 points",
-            "Cannot determine"
+            "1030.301",
+            "1030.3",
+            "1003.01",
+            "1030.0301"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(10 + 0.1)³ = 1000 + 3(100)(0.1) + 3(10)(0.01) + 0.001 = 1000 + 30 + 0.3 + 0.001."
         },
         {
-          "question": "Equation of circle with center on x-axis, passing through (2, 3) and (1, -4):",
+          "question": "Which is the best first step to evaluate (999)³?",
           "options": [
-            "(x - 0)² + y² = 13",
-            "(x - 2)² + y² = 9",
-            "(x + 2)² + y² = 25",
-            "(x - 3)² + y² = 25"
+            "Write 999 = 900 + 99",
+            "Write 999 = 1000 − 1",
+            "Write 999 = 3 × 333",
+            "Write 999 = 9 × 111"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Powers of 1000 and 1 are trivial, so (1000 − 1)³ expands easily."
+        },
+        {
+          "question": "What is (999)³?",
+          "options": [
+            "997002001",
+            "999000001",
+            "997003001",
+            "997002999"
+          ],
+          "answer": "D",
+          "explanation": "10⁹ − 3 × 10⁶ + 3 × 10³ − 1 = 1000000000 − 3000000 + 3000 − 1."
+        },
+        {
+          "question": "Show that 2³ⁿ − 7n − 1 is divisible by 49 for every positive integer n. Which expansion is used?",
+          "options": [
+            "(2 + 1)ⁿ",
+            "(7 − 1)ⁿ",
+            "(1 + 7)ⁿ",
+            "(1 + 49)ⁿ"
+          ],
+          "answer": "C",
+          "explanation": "2³ⁿ = 8ⁿ = (1 + 7)ⁿ = 1 + 7n + ⁿC₂·49 + …"
+        },
+        {
+          "question": "What is (2 + √3)² + (2 − √3)²?",
+          "options": [
+            "14",
+            "8",
+            "7",
+            "4√3"
+          ],
+          "answer": "A",
+          "explanation": "(7 + 4√3) + (7 − 4√3) = 14."
         }
       ]
     },
     {
       "week": 26,
-      "topic": "Conic Sections – Parabola (Standard Equations & Properties)",
+      "topic": "Sequences and Series - Terms, Series, Sigma Notation and Arithmetic Mean",
       "questions": [
         {
-          "question": "The standard form of parabola with vertex at origin and focus on x-axis is:",
+          "question": "If aₙ = 2n + 3, what are the first three terms?",
           "options": [
-            "x = y²",
-            "x² = 4ay",
-            "y = x²",
-            "y² = 4ax"
+            "3, 5, 7",
+            "5, 7, 9",
+            "2, 4, 6",
+            "5, 8, 11"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "a₁ = 5, a₂ = 7, a₃ = 9."
         },
         {
-          "question": "The standard form of parabola with vertex at origin and focus on y-axis is:",
+          "question": "If aₙ = n(n + 2), what is a₄?",
           "options": [
-            "y² = 4ax",
-            "x = y²",
-            "y = x²",
-            "x² = 4ay"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For parabola y² = 4ax, the focus is at:",
-          "options": [
-            "(0, 0)",
-            "(4a, 0)",
-            "(a, 0)",
-            "(-a, 0)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For parabola y² = 4ax, the directrix is:",
-          "options": [
-            "y = a",
-            "x = a",
-            "x = -a",
-            "y = -a"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For parabola x² = 4ay, the focus is at:",
-          "options": [
-            "(4a, 0)",
-            "(a, 0)",
-            "(0, 4a)",
-            "(0, a)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For parabola x² = 4ay, the directrix is:",
-          "options": [
-            "y = a",
-            "y = -a",
-            "x = a",
-            "x = -a"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For parabola y² = 8x, the value of 'a' is:",
-          "options": [
-            "1",
-            "4",
-            "2",
-            "8"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For parabola y² = 12x, the focus is:",
-          "options": [
-            "(2, 0)",
-            "(3, 0)",
-            "(4, 0)",
-            "(6, 0)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The length of latus rectum of parabola y² = 4ax is:",
-          "options": [
-            "2a",
-            "8a",
-            "a",
-            "4a"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The latus rectum of parabola x² = 12y is:",
-          "options": [
+            "16",
             "12",
-            "6",
-            "3",
+            "20",
             "24"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "4 × 6 = 24."
         },
         {
-          "question": "A parabola y² = 4x passes through which point?",
+          "question": "If aₙ = (−1)ⁿ⁻¹ 5ⁿ⁺¹, what is a₂?",
           "options": [
-            "(1, 2)",
-            "(2, 2)",
-            "(1, 1)",
-            "(4, 4)"
+            "125",
+            "−125",
+            "−25",
+            "25"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(−1)¹ × 5³ = −125."
         },
         {
-          "question": "The vertex of parabola (x - 2)² = 8(y - 3) is:",
+          "question": "If aₙ = n²/2ⁿ, what is a₇?",
           "options": [
-            "(0, 0)",
-            "(2, 3)",
-            "(3, 2)",
-            "(-2, -3)"
+            "49/128",
+            "49/64",
+            "7/128",
+            "14/128"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "7²/2⁷ = 49/128."
         },
         {
-          "question": "The focus of parabola (x - 2)² = 8(y - 3) is:",
+          "question": "A sequence has a₁ = 3 and aₙ = 3aₙ₋₁ + 2 for n > 1. What is a₃?",
           "options": [
-            "(2, 5)",
-            "(2, 1)",
-            "(0, 3)",
-            "(4, 3)"
+            "11",
+            "33",
+            "35",
+            "29"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "a₂ = 3 × 3 + 2 = 11 and a₃ = 3 × 11 + 2 = 35."
         },
         {
-          "question": "The directrix of parabola (x - 1)² = 12(y - 2) is:",
+          "question": "A sequence has a₁ = a₂ = 1 and aₙ = aₙ₋₁ + aₙ₋₂ for n > 2. What is a₆?",
           "options": [
-            "y = 5",
-            "x = 1",
-            "y = 1",
-            "y = -1"
+            "8",
+            "5",
+            "13",
+            "6"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The terms are 1, 1, 2, 3, 5, 8 (the Fibonacci sequence)."
         },
         {
-          "question": "For parabola y² = -4x, the parabola opens:",
+          "question": "What is the difference between a sequence and a series?",
           "options": [
-            "Left",
-            "Right",
-            "Up",
-            "Down"
+            "A sequence must always be infinite",
+            "A series has no definite order",
+            "There is no difference at all",
+            "A series is the sum of the terms of a sequence"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "For the sequence a₁, a₂, a₃, …, the series is a₁ + a₂ + a₃ + …"
         },
         {
-          "question": "For parabola x² = -4y, the parabola opens:",
+          "question": "What is Σ (k = 1 to 4) k²?",
           "options": [
-            "Right",
-            "Left",
-            "Down",
-            "Up"
+            "16",
+            "30",
+            "10",
+            "100"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1 + 4 + 9 + 16 = 30."
         },
         {
-          "question": "Equation of parabola with vertex (0, 0), focus (2, 0) is:",
+          "question": "Which sigma expression is 2 + 4 + 6 + … + 20?",
           "options": [
-            "y² = 4x",
-            "y² = 8x",
-            "x² = 8y",
-            "x² = 4y"
+            "Σ (k = 2 to 20) k",
+            "Σ (k = 1 to 20) 2k",
+            "Σ (k = 1 to 10) 2k",
+            "Σ (k = 1 to 10) k²"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "2k for k = 1, …, 10 gives 2, 4, …, 20."
         },
         {
-          "question": "Equation of parabola with vertex (0, 0), focus (0, 3) is:",
+          "question": "What is the arithmetic mean of 6 and 18?",
           "options": [
-            "x² = 12y",
-            "x² = 8y",
-            "y² = 12x",
-            "y² = 8x"
+            "24",
+            "12",
+            "9",
+            "108"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(6 + 18)/2 = 12."
         },
         {
-          "question": "If parabola passes through (2, 4) and has axis along y-axis, it is:",
+          "question": "Insert one arithmetic mean between 7 and 15. What is it?",
           "options": [
-            "x² = 2y",
-            "x² = 4y",
-            "x² = y",
-            "y² = 4x"
+            "11",
+            "8",
+            "22",
+            "10"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(7 + 15)/2 = 11, making the AP 7, 11, 15."
         },
         {
-          "question": "The vertex of parabola y² - 6y - 8x + 1 = 0 is:",
+          "question": "Insert three arithmetic means between 3 and 19. What are they?",
           "options": [
-            "(0, 3)",
-            "(-1, 3)",
-            "(1, 3)",
-            "(0, 0)"
+            "6, 9, 12",
+            "5, 9, 13",
+            "8, 12, 16",
+            "7, 11, 15"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Five terms from 3 to 19 have common difference (19 − 3)/4 = 4."
         },
         {
-          "question": "A focal chord of parabola y² = 4ax has length:",
+          "question": "Insert 6 numbers between 3 and 24 so that the sequence is an AP. What is the common difference?",
           "options": [
-            "Equal to latus rectum",
-            "2a",
-            "4a",
-            "Variable"
+            "4",
+            "21/6",
+            "3",
+            "7"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "There are 8 terms, so 24 = 3 + 7d, giving d = 3."
         },
         {
-          "question": "The point (t², 2t) lies on parabola:",
+          "question": "If n arithmetic means are inserted between a and b, what is the common difference?",
           "options": [
-            "x² = 4y",
-            "x = y²",
-            "y = x²",
-            "y² = 4x"
+            "(b − a)/(n + 1)",
+            "(b − a)/n",
+            "(b − a)/(n − 1)",
+            "(a + b)/(n + 1)"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The AP has n + 2 terms, so b = a + (n + 1)d."
         },
         {
-          "question": "The parametric form of parabola y² = 4ax uses parameter:",
+          "question": "Which rule gives the sequence 1, 4, 9, 16, …?",
           "options": [
-            "(a, t)",
-            "(at², 2at)",
-            "(t², 2at)",
-            "(2at, at²)"
+            "aₙ = 2n − 1",
+            "aₙ = n²",
+            "aₙ = 3n − 2",
+            "aₙ = 2ⁿ"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Each term is the square of its position."
         },
         {
-          "question": "For parabola y² = 4x, the ends of latus rectum are:",
+          "question": "Which rule gives the sequence 3, 6, 12, 24, …?",
           "options": [
-            "(2, ±4)",
-            "(1, ±4)",
-            "(1, ±2)",
-            "(4, ±1)"
+            "aₙ = 3n",
+            "aₙ = 3ⁿ",
+            "aₙ = 2 × 3ⁿ⁻¹",
+            "aₙ = 3 × 2ⁿ⁻¹"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Start at 3 and double each time."
         },
         {
-          "question": "The axis of parabola (x - 1)² = 4(y + 2) is:",
+          "question": "What is the 20th term of the sequence aₙ = (n − 1)(2 − n)(3 + n)?",
           "options": [
-            "Line x = 1",
-            "x-axis",
-            "y-axis",
-            "Line y = -2"
+            "7866",
+            "−7980",
+            "−7866",
+            "−7600"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "19 × (−18) × 23 = −7866."
+        },
+        {
+          "question": "What is the 9th term of aₙ = (−1)ⁿ⁻¹ n³?",
+          "options": [
+            "729",
+            "−729",
+            "81",
+            "−81"
+          ],
+          "answer": "A",
+          "explanation": "(−1)⁸ × 9³ = 729."
+        },
+        {
+          "question": "A sequence is finite if",
+          "options": [
+            "its terms are all positive",
+            "it has a last term",
+            "it is defined by a formula",
+            "its terms increase"
+          ],
+          "answer": "B",
+          "explanation": "A finite sequence has a definite number of terms."
+        },
+        {
+          "question": "What is Σ (r = 1 to 5) (2r − 1)?",
+          "options": [
+            "15",
+            "30",
+            "35",
+            "25"
+          ],
+          "answer": "D",
+          "explanation": "1 + 3 + 5 + 7 + 9 = 25."
+        },
+        {
+          "question": "Between 1 and 31, m arithmetic means are inserted so that the 7th mean : (m − 1)th mean = 5 : 9. What is m?",
+          "options": [
+            "14",
+            "12",
+            "9",
+            "15"
+          ],
+          "answer": "A",
+          "explanation": "d = 30/(m + 1). The 7th mean is 1 + 7d and the (m − 1)th is 1 + (m − 1)d. 9(1 + 7d) = 5(1 + (m − 1)d) gives m = 14."
+        },
+        {
+          "question": "If the arithmetic mean of x and 10 is 7, what is x?",
+          "options": [
+            "3",
+            "17",
+            "4",
+            "14"
+          ],
+          "answer": "C",
+          "explanation": "(x + 10)/2 = 7 gives x = 4."
+        },
+        {
+          "question": "If aₙ = (2n − 3)/6, what is a₃?",
+          "options": [
+            "1/6",
+            "1",
+            "1/2",
+            "−1/2"
+          ],
+          "answer": "C",
+          "explanation": "(6 − 3)/6 = 1/2."
+        },
+        {
+          "question": "For the sequence aₙ = 4n − 3, what is a₁₇ − a₁₆?",
+          "options": [
+            "4",
+            "1",
+            "65",
+            "3"
+          ],
+          "answer": "A",
+          "explanation": "Consecutive terms of 4n − 3 differ by 4."
+        },
+        {
+          "question": "The first terms of a sequence are 1, 1/2, 1/3, 1/4, …. Which rule fits?",
+          "options": [
+            "aₙ = 1/2ⁿ",
+            "aₙ = n/2",
+            "aₙ = 1/(n + 1)",
+            "aₙ = 1/n"
+          ],
+          "answer": "D",
+          "explanation": "The n-th term is the reciprocal of n."
         }
       ]
     },
     {
       "week": 27,
-      "topic": "Conic Sections – Ellipse (Standard Equations & Properties)",
+      "topic": "Sequences and Series - Geometric Progression and Its General Term",
       "questions": [
         {
-          "question": "The standard equation of an ellipse with foci on the x-axis is:",
+          "question": "What is the common ratio of the G.P. 5, 15, 45, 135, …?",
           "options": [
-            "x²/a² - y²/b² = 1",
-            "x²/a² + y²/b² = 1, where a > b",
-            "y²/a² + x²/b² = 1, where a > b",
-            "x² + y² = a²"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For the ellipse x²/25 + y²/16 = 1, the length of the major axis is:",
-          "options": [
-            "5",
-            "8",
             "10",
-            "16"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If the equation of an ellipse is x²/9 + y²/4 = 1, then the eccentricity is:",
-          "options": [
-            "√3/2",
-            "2/3",
-            "1/3",
-            "√5/3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The foci of the ellipse x²/36 + y²/20 = 1 are located at:",
-          "options": [
-            "(±6, 0)",
-            "(±4, 0)",
-            "(0, ±4)",
-            "(0, ±6)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For an ellipse x²/a² + y²/b² = 1 where a > b, the relationship between a, b, and c is:",
-          "options": [
-            "a² = b² + c²",
-            "b² = a² + c²",
-            "c² = a² + b²",
-            "a² + b² = c²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The eccentricity of an ellipse is:",
-          "options": [
-            "always greater than 1",
-            "always equal to 1",
-            "always less than 1 but greater than 0",
-            "always equal to 0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If the eccentricity of an ellipse is 3/5 and the semi-major axis is 10, then the semi-minor axis is:",
-          "options": [
-            "8",
-            "6",
-            "5",
-            "7"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sum of distances from any point on the ellipse to the two foci is:",
-          "options": [
-            "a + b",
-            "2b",
-            "2c",
-            "2a"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For the ellipse 4x² + 9y² = 36, the length of the minor axis is:",
-          "options": [
             "3",
+            "5",
+            "1/3"
+          ],
+          "answer": "B",
+          "explanation": "Each term is 3 times the previous one."
+        },
+        {
+          "question": "What is the n-th term of a G.P. with first term a and common ratio r?",
+          "options": [
+            "arⁿ",
+            "a + (n − 1)r",
+            "arⁿ⁻¹",
+            "a rⁿ⁺¹"
+          ],
+          "answer": "C",
+          "explanation": "a₁ = a, a₂ = ar, a₃ = ar², …"
+        },
+        {
+          "question": "What is the 10th term of the G.P. 5/2, 5/4, 5/8, …?",
+          "options": [
+            "5/512",
+            "5/1024",
+            "5/2048",
+            "5/20"
+          ],
+          "answer": "B",
+          "explanation": "a = 5/2 and r = 1/2, so a₁₀ = (5/2)(1/2)⁹ = 5/1024."
+        },
+        {
+          "question": "What is the 20th term of the G.P. 5, 25, 125, …?",
+          "options": [
+            "5²⁰",
+            "5¹⁹",
+            "25²⁰",
+            "100"
+          ],
+          "answer": "A",
+          "explanation": "a = 5 and r = 5, so a₂₀ = 5 × 5¹⁹ = 5²⁰."
+        },
+        {
+          "question": "Which term of the G.P. 2, 8, 32, … is 131072?",
+          "options": [
+            "8th",
+            "10th",
+            "17th",
+            "9th"
+          ],
+          "answer": "D",
+          "explanation": "2 × 4ⁿ⁻¹ = 131072 gives 4ⁿ⁻¹ = 65536 = 4⁸, so n = 9."
+        },
+        {
+          "question": "The 4th term of a G.P. is 54 and the first is 2. What is the common ratio?",
+          "options": [
+            "27",
+            "9",
+            "3",
+            "26/3"
+          ],
+          "answer": "C",
+          "explanation": "2r³ = 54 gives r³ = 27."
+        },
+        {
+          "question": "Which sequence is a G.P.?",
+          "options": [
+            "3, −6, 12, −24, …",
+            "3, 6, 9, 12, …",
+            "1, 4, 9, 16, …",
+            "2, 4, 8, 14, …"
+          ],
+          "answer": "A",
+          "explanation": "Each term is the previous one times −2."
+        },
+        {
+          "question": "If x, 6, 18 are in G.P., what is x?",
+          "options": [
+            "12",
+            "2",
+            "−6",
+            "3"
+          ],
+          "answer": "B",
+          "explanation": "6² = 18x gives x = 2."
+        },
+        {
+          "question": "For what value of x are −2/7, x, −7/2 in G.P.?",
+          "options": [
+            "1 only",
+            "−1 only",
+            "±2",
+            "±1"
+          ],
+          "answer": "D",
+          "explanation": "x² = (−2/7)(−7/2) = 1."
+        },
+        {
+          "question": "The 5th, 8th and 11th terms of a G.P. are p, q and s. Which is true?",
+          "options": [
+            "2q = p + s",
+            "q = ps",
+            "q² = ps",
+            "p² = qs"
+          ],
+          "answer": "C",
+          "explanation": "The terms are ar⁴, ar⁷ and ar¹⁰, and (ar⁷)² = ar⁴ × ar¹⁰."
+        },
+        {
+          "question": "The 4th term of a G.P. is the square of its 2nd term and the first term is −3. What is the 7th term?",
+          "options": [
+            "−2187",
+            "2187",
+            "−729",
+            "729"
+          ],
+          "answer": "A",
+          "explanation": "ar³ = (ar)² gives r = a = −3, so a₇ = (−3)(−3)⁶ = −3⁷ = −2187."
+        },
+        {
+          "question": "Which term of the G.P. √3, 3, 3√3, … is 729?",
+          "options": [
+            "6th",
+            "12th",
+            "9th",
+            "11th"
+          ],
+          "answer": "B",
+          "explanation": "a = √3 and r = √3, so (√3)ⁿ = 729 = 3⁶ = (√3)¹², giving n = 12."
+        },
+        {
+          "question": "A ball dropped from 81 m rebounds to 2/3 of the height each time. How high does it rise after the 3rd bounce?",
+          "options": [
+            "54 m",
+            "36 m",
+            "16 m",
+            "24 m"
+          ],
+          "answer": "D",
+          "explanation": "81 × (2/3)³ = 81 × 8/27 = 24 m."
+        },
+        {
+          "question": "A sum of ₹1000 grows at 10% compound interest per year. What is the amount after 3 years?",
+          "options": [
+            "₹1331",
+            "₹1300",
+            "₹1210",
+            "₹1464.10"
+          ],
+          "answer": "A",
+          "explanation": "1000 × (1.1)³ = 1331."
+        },
+        {
+          "question": "What is the common ratio of the G.P. 1, −1/2, 1/4, −1/8, …?",
+          "options": [
+            "1/2",
+            "−2",
+            "−1/2",
+            "2"
+          ],
+          "answer": "C",
+          "explanation": "Each term is the previous one times −1/2."
+        },
+        {
+          "question": "The first term of a G.P. is 1 and the 3rd term is 4. What could the common ratio be?",
+          "options": [
+            "2 only",
             "4",
-            "6",
-            "8"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The equations of directrices for the ellipse x²/a² + y²/b² = 1 (where a > b) are:",
-          "options": [
-            "y = ±b²/c",
-            "x = ±b²/c",
-            "y = ±a²/c",
-            "x = ±a²/c"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For the ellipse x²/16 + y²/9 = 1, the latus rectum length is:",
-          "options": [
-            "9/2",
-            "9/4",
-            "8",
-            "5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An ellipse has semi-major axis 13 and semi-minor axis 12. Its eccentricity is:",
-          "options": [
-            "1/13",
-            "12/13",
-            "5/13",
-            "1/12"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The distance between the two directrices of the ellipse x²/25 + y²/9 = 1 is:",
-          "options": [
-            "25/4",
-            "25/2",
-            "25/3",
-            "50/3"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If a point (2, 3) lies on the ellipse and the eccentricity is 1/2, which is the ellipse equation?",
-          "options": [
-            "x²/12 + y²/9 = 1",
-            "x²/16 + y²/12 = 1",
-            "x²/9 + y²/4 = 1",
-            "x²/25 + y²/20 = 1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The auxiliary circle of an ellipse x²/a² + y²/b² = 1 has equation:",
-          "options": [
-            "x² + y² = a²",
-            "x² + y² = b²",
-            "x² + y² = c²",
-            "x² + y² = (a+b)²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For the ellipse x²/25 + y²/16 = 1, the major axis is along:",
-          "options": [
-            "y-axis",
-            "45° to axes",
-            "x-axis",
-            "y = x"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The parametric equations of ellipse x²/a² + y²/b² = 1 are:",
-          "options": [
-            "x = a sec θ, y = b cosec θ",
-            "x = a sin θ, y = b cos θ",
-            "x = a tan θ, y = b cot θ",
-            "x = a cos θ, y = b sin θ"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If the ellipse equation is x²/25 + y²/9 = 1 with c = 4, then e equals:",
-          "options": [
-            "3/5",
-            "4/5",
-            "5/4",
-            "9/25"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The eccentricity of the ellipse 9x² + 16y² = 144 is:",
-          "options": [
-            "5/4",
-            "3/4",
-            "√7/4",
+            "2 or −2",
             "1/2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "r² = 4 gives r = ±2."
         },
         {
-          "question": "For an ellipse, if the sum of focal distances from a point is 20, then 2a equals:",
+          "question": "If a, b, c are in G.P. and all positive, which is true?",
+          "options": [
+            "log a, log b, log c are in A.P.",
+            "a + c = 2b must hold",
+            "a, b, c are also in A.P.",
+            "a² = bc must hold"
+          ],
+          "answer": "A",
+          "explanation": "b² = ac gives 2 log b = log a + log c."
+        },
+        {
+          "question": "A G.P. has a₃ = 24 and a₆ = 192. What is a₁?",
+          "options": [
+            "3",
+            "12",
+            "8",
+            "6"
+          ],
+          "answer": "D",
+          "explanation": "r³ = 192/24 = 8, so r = 2 and a = 24/4 = 6."
+        },
+        {
+          "question": "In a G.P. with first term 3 and ratio 2, what is the first term that exceeds 1000?",
+          "options": [
+            "768",
+            "1536",
+            "1024",
+            "1500"
+          ],
+          "answer": "B",
+          "explanation": "Terms 3, 6, 12, …, 768, 1536: 3 × 2⁹ = 1536."
+        },
+        {
+          "question": "Bacteria double every hour. Starting with 30, how many are there after 4 hours?",
+          "options": [
+            "240",
+            "120",
+            "960",
+            "480"
+          ],
+          "answer": "D",
+          "explanation": "30 × 2⁴ = 480."
+        },
+        {
+          "question": "If each term of a G.P. is multiplied by 5, the new sequence is",
+          "options": [
+            "an A.P. with difference 5",
+            "a G.P. with the same common ratio",
+            "a G.P. with ratio 5r",
+            "not a progression at all"
+          ],
+          "answer": "B",
+          "explanation": "5arⁿ⁻¹ has the same ratio r."
+        },
+        {
+          "question": "The product of the first three terms of a G.P. is 1000. What is the second term?",
           "options": [
             "10",
-            "5",
-            "40",
-            "20"
+            "100",
+            "1000/3",
+            "5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "(a/r)(a)(ar) = a³ = 1000, so the middle term is 10."
         },
         {
-          "question": "The focal chord perpendicular to major axis of x²/9 + y²/4 = 1 has length:",
+          "question": "What is the 8th term of the G.P. 0.4, 0.04, 0.004, …?",
           "options": [
-            "8/3",
-            "4/3",
-            "16/3",
-            "9/2"
+            "4 × 10⁻⁷",
+            "4 × 10⁻⁹",
+            "4 × 10⁻⁸",
+            "0.4 × 10⁻⁸"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "a = 0.4 and r = 0.1, so a₈ = 0.4 × 10⁻⁷ = 4 × 10⁻⁸."
         },
         {
-          "question": "If 2a = 10 and 2b = 8 for an ellipse, then 2c equals:",
+          "question": "Which three numbers are in G.P.?",
           "options": [
-            "2",
-            "4",
-            "6",
-            "8"
+            "4, 10, 25",
+            "4, 10, 16",
+            "4, 9, 16",
+            "2, 6, 10"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "10² = 100 = 4 × 25."
         },
         {
-          "question": "The equation x²/25 + y²/9 = 1 has major axis length:",
+          "question": "In a G.P. of positive terms, any term equals the sum of the next two terms. What is the common ratio?",
           "options": [
-            "10",
-            "9",
-            "5",
-            "25"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For the ellipse x²/a² + y²/b² = 1, if e = √3/2, then a/b equals:",
-          "options": [
-            "√3",
-            "2",
+            "(√5 + 1)/2",
             "1/2",
-            "1/√3"
+            "2",
+            "(√5 − 1)/2"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "The vertices (ends of the major axis) of x²/16 + y²/9 = 1 are:",
-          "options": [
-            "(0, ±3)",
-            "(±3, 0) and (0, ±4)",
-            "(±4, ±3)",
-            "(±4, 0)"
-          ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "a = ar + ar² gives r² + r − 1 = 0, so r = (√5 − 1)/2 (the positive root)."
         }
       ]
     },
