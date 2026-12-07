@@ -71068,1025 +71068,1125 @@
     },
     {
       "week": 17,
-      "topic": "AP - nth Term",
+      "topic": "Arithmetic Progressions - Recognising an AP",
       "questions": [
         {
-          "question": "In AP 1, 6, 11, ..., find the 29th term",
+          "question": "Which of these lists is an arithmetic progression?",
           "options": [
-            "146",
-            "136",
-            "141",
-            "145"
+            "2, 4, 8, 16, …",
+            "1, 4, 9, 16, …",
+            "2, 6, 10, 14, …",
+            "1, 2, 4, 7, …"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The differences are all 4. The other lists double, are square numbers, or have differences 1, 2, 3."
         },
         {
-          "question": "In AP 3, 9, 15, ..., find the 20th term",
+          "question": "What is the common difference of the AP 3, 1, −1, −3, …?",
           "options": [
-            "123",
-            "117",
-            "111",
-            "120"
+            "−2",
+            "2",
+            "−1",
+            "3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "d = 1 − 3 = −2. Each term is 2 less than the one before."
         },
         {
-          "question": "In AP 19, 26, 33, ..., find the 27th term",
+          "question": "What is the common difference of the AP −5, −1, 3, 7, …?",
           "options": [
-            "201",
-            "208",
-            "194",
-            "189"
+            "−4",
+            "4",
+            "6",
+            "−6"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "d = −1 − (−5) = 4."
         },
         {
-          "question": "In AP 16, 12, 8, ..., find the 20th term",
+          "question": "What is the common difference of the AP 1/3, 5/3, 9/3, 13/3, …?",
           "options": [
-            "-64",
-            "-60",
-            "-56",
-            "-80"
+            "1/3",
+            "3/4",
+            "4",
+            "4/3"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "d = 5/3 − 1/3 = 4/3."
         },
         {
-          "question": "In AP 20, 16, 12, ..., find the 9th term",
+          "question": "What is the common difference of 0.6, 1.7, 2.8, 3.9, …?",
           "options": [
-            "-16",
-            "-12",
-            "-8",
-            "-36"
+            "0.6",
+            "1.0",
+            "1.1",
+            "1.7"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "d = 1.7 − 0.6 = 1.1."
         },
         {
-          "question": "In AP 7, 13, 19, ..., find the 8th term",
+          "question": "Write the first four terms of the AP with a = 10 and d = 10.",
           "options": [
-            "49",
-            "55",
-            "43",
-            "48"
+            "10, 20, 30, 40",
+            "10, 100, 1000, 10000",
+            "0, 10, 20, 30",
+            "10, 11, 12, 13"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Start at 10 and add 10 each time."
         },
         {
-          "question": "In AP -9, -13, -17, ..., find the 13th term",
+          "question": "Write the first four terms of the AP with a = −2 and d = 0.",
           "options": [
-            "-61",
-            "-53",
-            "-52",
-            "-57"
+            "−2, 0, 2, 4",
+            "−2, −2, −2, −2",
+            "0, −2, −4, −6",
+            "−2, −1, 0, 1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "With d = 0 every term equals the first term. This is still an AP."
         },
         {
-          "question": "In AP -1, -6, -11, ..., find the 12th term",
+          "question": "Write the first four terms of the AP with a = 4 and d = −3.",
           "options": [
-            "-61",
-            "-56",
-            "-51",
-            "-60"
+            "4, 7, 10, 13",
+            "4, −12, 36, −108",
+            "−3, 1, 5, 9",
+            "4, 1, −2, −5"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Subtract 3 each time: 4, 1, −2, −5."
         },
         {
-          "question": "In AP 17, 21, 25, ..., find the 25th term",
+          "question": "Write the first four terms of the AP with a = −1 and d = 1/2.",
           "options": [
-            "117",
-            "109",
-            "113",
-            "100"
+            "−1, −1/2, 0, 1/2",
+            "−1, 1/2, 2, 7/2",
+            "1/2, −1/2, −3/2, −5/2",
+            "−1, −2, −4, −8"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Add 1/2 each time."
         },
         {
-          "question": "In AP 20, 18, 16, ..., find the 29th term",
+          "question": "Which of these lists of surds is an AP?",
           "options": [
-            "-36",
-            "-38",
-            "-34",
-            "-58"
+            "√2, √3, √4, √5, …",
+            "1, √2, 2, 2√2, …",
+            "√3, √12, √27, √48, …",
+            "√3, 3, 3√3, 9, …"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "√12 = 2√3, √27 = 3√3, √48 = 4√3. So the terms are √3, 2√3, 3√3, 4√3, with d = √3."
         },
         {
-          "question": "In AP -2, 3, 8, ..., find the 24th term",
+          "question": "Which of these lists in terms of a is an AP?",
           "options": [
-            "118",
-            "108",
-            "113",
-            "120"
+            "a, a², a³, a⁴, …",
+            "1, 3, 9, 27, …",
+            "a, 2a, 3a, 4a, …",
+            "0, 2, 0, 2, …"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The differences are all a."
         },
         {
-          "question": "In AP 5, 11, 17, ..., find the 10th term",
+          "question": "For the AP 4, 10, 16, 22, …, what are the next two terms?",
           "options": [
-            "65",
-            "53",
-            "60",
-            "59"
+            "28 and 34",
+            "26 and 30",
+            "28 and 36",
+            "32 and 42"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "d = 6, so add 6: 28, 34."
         },
         {
-          "question": "In AP 16, 11, 6, ..., find the 12th term",
+          "question": "For the AP 5, ?, 13, ?, what are the missing terms?",
           "options": [
-            "-44",
-            "-39",
-            "-34",
-            "-60"
+            "8 and 18",
+            "10 and 16",
+            "9 and 19",
+            "9 and 17"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "From 5 to 13 is two steps of d, so 2d = 8 and d = 4: 5, 9, 13, 17."
         },
         {
-          "question": "In AP 11, 8, 5, ..., find the 30th term",
+          "question": "For the AP ?, 13, ?, 3, what are the missing terms?",
           "options": [
-            "-76",
-            "-79",
-            "-73",
-            "-90"
+            "16 and 6",
+            "18 and 8",
+            "18 and 6",
+            "23 and 8"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "From 13 to 3 is two steps, so 2d = −10 and d = −5: 18, 13, 8, 3."
         },
         {
-          "question": "In AP -1, 5, 11, ..., find the 14th term",
+          "question": "Is 1, −1, −3, −5, … an AP? If so, what is d?",
           "options": [
-            "77",
-            "83",
-            "71",
-            "84"
+            "Yes, d = 2",
+            "No, the terms are negative",
+            "Yes, d = −1",
+            "Yes, d = −2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Each difference is −2. An AP can have negative terms and a negative d."
         },
         {
-          "question": "In AP -5, -1, 3, ..., find the 10th term",
+          "question": "Is 2, 4, 8, 16, … an AP?",
           "options": [
-            "35",
-            "31",
-            "27",
-            "40"
+            "Yes, because each term is 2 more",
+            "No, the differences 2, 4, 8 are not equal",
+            "Yes, because d = 4 between terms",
+            "No, because all the terms are even"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Each term is double the previous one. Differences change, so it is not an AP."
         },
         {
-          "question": "In AP 3, 6, 9, ..., find the 22nd term",
+          "question": "Taxi fare is ₹15 for the first km and ₹8 for each extra km. Do the fares for 1, 2, 3, … km form an AP?",
           "options": [
-            "69",
-            "63",
-            "67",
-            "66"
+            "Yes, with first term 15 and d = 8",
+            "Yes, with first term 8 and d = 15",
+            "No, because the first km costs more",
+            "No, because the fare keeps increasing"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Fares: 15, 23, 31, 39, … each 8 more than the last."
         },
         {
-          "question": "In AP 7, 5, 3, ..., find the 24th term",
+          "question": "A cylinder loses 1/4 of the air remaining at each stroke of a pump. Do the amounts of air form an AP?",
           "options": [
-            "-41",
-            "-37",
-            "-39",
-            "-48"
+            "Yes, because the same fraction 1/4 is removed",
+            "Yes, with a common difference of 1/4",
+            "No, because the amount removed changes each time",
+            "No, because the amount of air cannot be measured"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Amounts: V, 3V/4, 9V/16, … The differences V/4, 3V/16, … are not equal."
         },
         {
-          "question": "In AP -10, -4, 2, ..., find the 28th term",
+          "question": "₹10000 is invested at 8% simple interest per year. Do the amounts at the end of each year form an AP?",
           "options": [
-            "152",
-            "158",
-            "146",
-            "168"
+            "Yes, with d = ₹800",
+            "No, because interest grows each year",
+            "Yes, with d = ₹80",
+            "Yes, with d = 8%"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Simple interest adds the same ₹800 each year: 10800, 11600, 12400, … (Compound interest would not give an AP.)"
         },
         {
-          "question": "In AP 5, 12, 19, ..., find the 16th term",
+          "question": "If 2k + 1, 13 and 5k − 3 are three consecutive terms of an AP, what is k?",
           "options": [
-            "117",
-            "103",
-            "112",
-            "110"
+            "3",
+            "5",
+            "6",
+            "4"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The middle term is the average: 2 × 13 = (2k + 1) + (5k − 3). So 26 = 7k − 2 and k = 4. The terms are 9, 13, 17."
         },
         {
-          "question": "In AP 16, 11, 6, ..., find the 24th term",
+          "question": "If a, b, c are in AP, which statement is true?",
           "options": [
-            "-104",
-            "-94",
-            "-120",
-            "-99"
+            "b² = ac",
+            "2b = a + c",
+            "b = a + c",
+            "a = b + c"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "b − a = c − b gives 2b = a + c. (b² = ac is the rule for geometric progressions.)"
         },
         {
-          "question": "In AP 16, 21, 26, ..., find the 29th term",
+          "question": "What is the common difference of the AP a, a + d, a + 2d, …?",
           "options": [
-            "156",
-            "161",
-            "151",
-            "145"
+            "a",
+            "a + d",
+            "d",
+            "2d"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Each term is d more than the one before."
         },
         {
-          "question": "In AP 1, -3, -7, ..., find the 12th term",
+          "question": "Which of these is not an AP?",
           "options": [
-            "-47",
-            "-39",
-            "-43",
-            "-48"
+            "0, 0, 0, 0, …",
+            "1, 1, 2, 2, 3, 3, …",
+            "−10, −6, −2, 2, …",
+            "−1.2, −3.2, −5.2, −7.2, …"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The differences are 0, 1, 0, 1, … which are not equal. A list of equal terms is an AP with d = 0."
         },
         {
-          "question": "In AP -7, -12, -17, ..., find the 19th term",
+          "question": "For the AP 3, 3 + √2, 3 + 2√2, 3 + 3√2, …, what is d?",
           "options": [
-            "-102",
-            "-92",
-            "-95",
-            "-97"
+            "√2",
+            "3",
+            "3 + √2",
+            "2√2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Each term increases by √2."
         },
         {
-          "question": "In AP 8, 3, -2, ..., find the 21st term",
+          "question": "The heights of steps in a staircase are 15 cm, 30 cm, 45 cm, … above the floor. What is the height of the 6th step?",
           "options": [
-            "-97",
-            "-87",
-            "-92",
-            "-105"
+            "75 cm",
+            "105 cm",
+            "60 cm",
+            "90 cm"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "This is an AP with a = 15 and d = 15. Continuing: 60, 75, 90."
         }
       ]
     },
     {
       "week": 18,
-      "topic": "AP - Sum of n Terms",
+      "topic": "Arithmetic Progressions - The nth Term",
       "questions": [
         {
-          "question": "Find the sum of first 12 terms of the AP: 4, 3, 2, ...",
+          "question": "What is the nth term aₙ of an AP with first term a and common difference d?",
           "options": [
-            "-10",
-            "-14",
-            "-37",
-            "-18"
+            "a + nd",
+            "a(n − 1) + d",
+            "(a + d)n",
+            "a + (n − 1)d"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The first term is a, the second a + d, the third a + 2d, so the nth is a + (n − 1)d."
         },
         {
-          "question": "Find the sum of first 22 terms of the AP: 7, 11, 15, ...",
+          "question": "Find the 10th term of the AP 2, 7, 12, …",
           "options": [
-            "1070",
-            "1071",
-            "1059",
-            "1078"
+            "47",
+            "52",
+            "50",
+            "45"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a = 2, d = 5. a₁₀ = 2 + 9 × 5 = 47."
         },
         {
-          "question": "Find the sum of first 11 terms of the AP: 11, 16, 21, ...",
+          "question": "Find the 30th term of the AP 10, 7, 4, …",
           "options": [
-            "396",
-            "407",
-            "392",
-            "393"
+            "−80",
+            "97",
+            "−77",
+            "−74"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "a = 10, d = −3. a₃₀ = 10 + 29(−3) = 10 − 87 = −77."
         },
         {
-          "question": "Find the sum of first 17 terms of the AP: 2, 10, 18, ...",
+          "question": "Find the 11th term of the AP −3, −1/2, 2, …",
           "options": [
-            "1119",
-            "1102",
-            "1141",
-            "1122"
+            "25",
+            "28",
+            "22",
+            "19.5"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "d = 5/2. a₁₁ = −3 + 10 × 5/2 = −3 + 25 = 22."
         },
         {
-          "question": "Find the sum of first 8 terms of the AP: 10, 12, 14, ...",
+          "question": "Which term of the AP 21, 18, 15, … is −81?",
           "options": [
-            "130",
-            "123",
-            "136",
-            "121"
+            "35th",
+            "34th",
+            "36th",
+            "33rd"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "−81 = 21 + (n − 1)(−3) gives −102 = −3(n − 1), so n − 1 = 34 and n = 35."
         },
         {
-          "question": "Find the sum of first 22 terms of the AP: 3, 13, 23, ...",
+          "question": "Which term of the AP 3, 8, 13, 18, … is 78?",
           "options": [
-            "2384",
-            "2385",
-            "2376",
-            "2361"
+            "15th",
+            "17th",
+            "26th",
+            "16th"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "78 = 3 + (n − 1)5 gives n − 1 = 15, so n = 16."
         },
         {
-          "question": "Find the sum of first 13 terms of the AP: 2, -4, -10, ...",
+          "question": "Is 301 a term of the AP 5, 11, 17, 23, …?",
           "options": [
-            "-442",
-            "-439",
-            "-461",
-            "-449"
+            "Yes, because it turns out to be the 50th term",
+            "No, because n would not be a whole number",
+            "Yes, because it turns out to be the 51st term",
+            "No, because 301 is odd and d is even"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "301 = 5 + (n − 1)6 gives n − 1 = 296/6 = 49⅓, not a whole number."
         },
         {
-          "question": "Find the sum of first 12 terms of the AP: 5, 10, 15, ...",
+          "question": "The 3rd term of an AP is 5 and the 7th term is 9. What is the first term?",
           "options": [
-            "403",
-            "384",
-            "394",
-            "390"
+            "1",
+            "4",
+            "2",
+            "3"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "a + 2d = 5 and a + 6d = 9. Subtracting: 4d = 4, d = 1, so a = 3."
         },
         {
-          "question": "Find the sum of first 17 terms of the AP: 14, 24, 34, ...",
+          "question": "Which term of the AP 3, 15, 27, 39, … is 132 more than its 54th term?",
           "options": [
-            "1616",
-            "1585",
-            "1581",
-            "1598"
+            "66th",
+            "65th",
+            "64th",
+            "11th"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "d = 12, and 132 = 11 × 12, so the term is 11 places after the 54th: the 65th."
         },
         {
-          "question": "Find the sum of first 18 terms of the AP: 11, 9, 7, ...",
+          "question": "The 17th term of an AP exceeds its 10th term by 7. What is d?",
           "options": [
-            "-91",
-            "-114",
-            "-109",
-            "-108"
+            "1",
+            "7",
+            "7/10",
+            "17/10"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a₁₇ − a₁₀ = 7d = 7, so d = 1."
         },
         {
-          "question": "Find the sum of first 9 terms of the AP: 17, 27, 37, ...",
+          "question": "How many two-digit numbers are multiples of 3?",
           "options": [
-            "525",
-            "531",
-            "513",
-            "493"
+            "33",
+            "29",
+            "30",
+            "31"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "They form the AP 12, 15, …, 99. 99 = 12 + (n − 1)3 gives n − 1 = 29, n = 30."
         },
         {
-          "question": "Find the sum of first 6 terms of the AP: 12, 17, 22, ...",
+          "question": "How many three-digit numbers are divisible by 7?",
           "options": [
-            "147",
-            "150",
-            "144",
-            "155"
+            "128",
+            "129",
+            "127",
+            "142"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "105, 112, …, 994. 994 = 105 + (n − 1)7 gives n − 1 = 127, n = 128."
         },
         {
-          "question": "Find the sum of first 21 terms of the AP: 18, 15, 12, ...",
+          "question": "How many terms are there in the AP 7, 13, 19, …, 205?",
           "options": [
-            "-252",
-            "-262",
-            "-272",
-            "-245"
+            "33",
+            "35",
+            "30",
+            "34"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "205 = 7 + (n − 1)6 gives n − 1 = 33, n = 34."
         },
         {
-          "question": "Find the sum of first 7 terms of the AP: 4, 8, 12, ...",
+          "question": "Find the 31st term of an AP whose 11th term is 38 and 16th term is 73.",
           "options": [
-            "136",
-            "121",
-            "114",
-            "112"
+            "173",
+            "178",
+            "183",
+            "143"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "5d = 73 − 38 = 35, so d = 7 and a = 38 − 70 = −32. a₃₁ = −32 + 30 × 7 = 178."
         },
         {
-          "question": "Find the sum of first 20 terms of the AP: 17, 13, 9, ...",
+          "question": "An AP has 50 terms, its 3rd term is 12 and its last term is 106. What is its 29th term?",
           "options": [
-            "-413",
-            "-439",
-            "-420",
-            "-428"
+            "62",
+            "66",
+            "64",
+            "58"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "a + 2d = 12 and a + 49d = 106, so 47d = 94, d = 2, a = 8. a₂₉ = 8 + 28 × 2 = 64."
         },
         {
-          "question": "Find the sum of first 18 terms of the AP: 4, -3, -10, ...",
+          "question": "The 3rd and 9th terms of an AP are 4 and −8. Which term is zero?",
           "options": [
-            "-1013",
-            "-1001",
-            "-999",
-            "-997"
+            "4th",
+            "5th",
+            "6th",
+            "7th"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "6d = −12, d = −2, a = 8. 0 = 8 + (n − 1)(−2) gives n = 5."
         },
         {
-          "question": "Find the sum of first 9 terms of the AP: 7, 3, -1, ...",
+          "question": "What is the 10th term from the end of the AP 3, 8, 13, …, 253?",
           "options": [
-            "-67",
-            "-81",
-            "-90",
-            "-73"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the sum of first 7 terms of the AP: 2, 11, 20, ...",
-          "options": [
-            "211",
-            "189",
+            "208",
+            "213",
             "203",
-            "219"
+            "48"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "From the end, the AP is 253, 248, 243, … with d = −5. The 10th term is 253 − 9 × 5 = 208."
         },
         {
-          "question": "Find the sum of first 13 terms of the AP: 13, 12, 11, ...",
+          "question": "If the nth term of an AP is 3n + 2, what is its common difference?",
           "options": [
-            "76",
-            "96",
-            "91",
-            "77"
+            "2",
+            "5",
+            "n",
+            "3"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "aₙ₊₁ − aₙ = (3n + 5) − (3n + 2) = 3. When aₙ is linear in n, the coefficient of n is d."
         },
         {
-          "question": "Find the sum of first 15 terms of the AP: 19, 28, 37, ...",
+          "question": "If aₙ = 7 − 4n, what is the first term?",
           "options": [
-            "1232",
-            "1247",
-            "1211",
-            "1230"
+            "7",
+            "−4",
+            "3",
+            "−1"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "a₁ = 7 − 4 = 3. (d = −4.)"
         },
         {
-          "question": "Find the sum of first 12 terms of the AP: 6, 8, 10, ...",
+          "question": "For what value of n are the nth terms of 63, 65, 67, … and 3, 10, 17, … equal?",
           "options": [
-            "214",
-            "225",
-            "204",
-            "189"
+            "13",
+            "12",
+            "14",
+            "15"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "63 + (n − 1)2 = 3 + (n − 1)7 gives 60 = 5(n − 1), so n = 13. Both 13th terms equal 87."
         },
         {
-          "question": "Find the sum of first 19 terms of the AP: 13, 10, 7, ...",
+          "question": "Subba Rao's salary was ₹5000 in 1995 and rose by ₹200 each year. In which year did it reach ₹7000?",
           "options": [
-            "-255",
-            "-246",
-            "-267",
-            "-266"
+            "2004",
+            "2005",
+            "2006",
+            "2010"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "7000 = 5000 + (n − 1)200 gives n = 11. The 11th year counting from 1995 is 2005."
         },
         {
-          "question": "Find the sum of first 16 terms of the AP: 17, 22, 27, ...",
+          "question": "Ramkali saved ₹5 in the first week and increased her weekly saving by ₹1.75 each week. In which week did she save ₹20.75?",
           "options": [
-            "875",
-            "872",
-            "866",
-            "860"
+            "9th",
+            "11th",
+            "12th",
+            "10th"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "20.75 = 5 + (n − 1)1.75 gives n − 1 = 9, n = 10."
         },
         {
-          "question": "Find the sum of first 9 terms of the AP: 18, 23, 28, ...",
+          "question": "Two APs have the same common difference. The 100th terms differ by 100. What is the difference between their 1000th terms?",
           "options": [
-            "342",
-            "333",
-            "346",
-            "351"
+            "1000",
+            "900",
+            "100",
+            "10"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "aₙ − bₙ = (a − b) + (n − 1)(d − d) = a − b, which is constant."
         },
         {
-          "question": "Find the sum of first 13 terms of the AP: 7, 2, -3, ...",
+          "question": "In an AP, the 4th term is 18 and the 6th term is 12 more than the 8th term. What is d?",
           "options": [
-            "-287",
-            "-299",
-            "-321",
-            "-306"
+            "−6",
+            "6",
+            "−12",
+            "12"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "a₆ − a₈ = −2d = 12, so d = −6. (Then a = 18 + 18 = 36.)"
+        },
+        {
+          "question": "Is 0 a term of the AP 31, 28, 25, …?",
+          "options": [
+            "Yes, because it turns out to be the 11th term",
+            "No, the terms go from 1 straight to −2",
+            "Yes, because it turns out to be the 10th term",
+            "No, because an AP with negative d never reaches 0"
+          ],
+          "answer": "B",
+          "explanation": "0 = 31 + (n − 1)(−3) gives n − 1 = 31/3, not a whole number. The terms near zero are 1 and −2."
         }
       ]
     },
     {
       "week": 19,
-      "topic": "AP - Sum Formula Applications",
+      "topic": "Arithmetic Progressions - Sum of the First n Terms",
       "questions": [
         {
-          "question": "How many terms of the AP 6, 12, 18, ... must be taken so that their sum is 630?",
+          "question": "What is the formula for the sum of the first n terms of an AP?",
           "options": [
-            "15",
-            "17",
-            "13",
-            "14"
+            "Sₙ = n[2a + (n − 1)d]",
+            "Sₙ = n/2 [a + (n − 1)d]",
+            "Sₙ = a + (n − 1)d",
+            "Sₙ = n/2 [2a + (n − 1)d]"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Writing the sum forwards and backwards and adding gives 2Sₙ = n[2a + (n − 1)d]."
         },
         {
-          "question": "How many terms of the AP 1, 5, 9, ... must be taken so that their sum is 325?",
+          "question": "If the first term is a and the last term is l, the sum of n terms is:",
           "options": [
-            "13",
-            "14",
-            "16",
-            "10"
+            "n(a + l)",
+            "n/2 (a + l)",
+            "(a + l)/2",
+            "n/2 (l − a)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The average of the first and last terms is (a + l)/2, and there are n terms."
         },
         {
-          "question": "How many terms of the AP 2, 7, 12, ... must be taken so that their sum is 632?",
+          "question": "Find the sum of the first 22 terms of the AP 8, 3, −2, …",
           "options": [
-            "16",
-            "17",
-            "15",
-            "19"
+            "−979",
+            "−1001",
+            "979",
+            "−869"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "a = 8, d = −5. S₂₂ = 11[16 + 21(−5)] = 11(16 − 105) = 11 × (−89) = −979."
         },
         {
-          "question": "How many terms of the AP 9, 12, 15, ... must be taken so that their sum is 264?",
+          "question": "Find the sum of the first 10 terms of 2, 7, 12, …",
           "options": [
-            "14",
-            "12",
-            "9",
-            "11"
+            "235",
+            "255",
+            "245",
+            "490"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "S₁₀ = 5[4 + 9 × 5] = 5 × 49 = 245."
         },
         {
-          "question": "How many terms of the AP 4, 11, 18, ... must be taken so that their sum is 1410?",
+          "question": "Find the sum of the first 12 terms of −37, −33, −29, …",
           "options": [
-            "18",
-            "21",
-            "20",
-            "17"
+            "−180",
+            "−200",
+            "180",
+            "−216"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "S₁₂ = 6[−74 + 11 × 4] = 6 × (−30) = −180."
         },
         {
-          "question": "How many terms of the AP 5, 9, 13, ... must be taken so that their sum is 860?",
+          "question": "Find the sum 0.6 + 1.7 + 2.8 + … to 100 terms.",
           "options": [
-            "24",
-            "19",
-            "16",
-            "20"
+            "5450",
+            "5560",
+            "11010",
+            "5505"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "S₁₀₀ = 50[1.2 + 99 × 1.1] = 50 × 110.1 = 5505."
         },
         {
-          "question": "How many terms of the AP 10, 14, 18, ... must be taken so that their sum is 874?",
+          "question": "Find the sum of the first 100 natural numbers.",
           "options": [
-            "18",
-            "22",
-            "17",
-            "19"
+            "5000",
+            "5050",
+            "10100",
+            "4950"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "S = n(n + 1)/2 = 100 × 101 / 2 = 5050."
         },
         {
-          "question": "How many terms of the AP 4, 7, 10, ... must be taken so that their sum is 650?",
+          "question": "What is the sum of the first n positive integers?",
           "options": [
-            "23",
-            "21",
-            "22",
-            "20"
+            "n²",
+            "n(n − 1)/2",
+            "n(n + 1)/2",
+            "n(n + 1)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This is the AP 1, 2, 3, …, n with a = 1 and l = n: n/2 (1 + n)."
         },
         {
-          "question": "How many terms of the AP 2, 10, 18, ... must be taken so that their sum is 380?",
+          "question": "What is the sum of the first n odd numbers 1 + 3 + 5 + …?",
           "options": [
-            "10",
-            "12",
+            "n(n + 1)",
+            "n²",
+            "2n − 1",
+            "n(n + 1)/2"
+          ],
+          "answer": "B",
+          "explanation": "Sₙ = n/2 [2 + (n − 1)2] = n/2 × 2n = n². For example, 1 + 3 + 5 + 7 = 16."
+        },
+        {
+          "question": "Find the sum of the first 40 positive integers divisible by 6.",
+          "options": [
+            "4920",
+            "4800",
+            "2460",
+            "5040"
+          ],
+          "answer": "A",
+          "explanation": "6 + 12 + … + 240 = 40/2 × (6 + 240) = 20 × 246 = 4920."
+        },
+        {
+          "question": "Find the sum of the odd numbers between 0 and 50.",
+          "options": [
+            "650",
+            "600",
+            "1250",
+            "625"
+          ],
+          "answer": "D",
+          "explanation": "1 + 3 + … + 49 has 25 terms, so the sum is 25² = 625."
+        },
+        {
+          "question": "Find 7 + 10½ + 14 + … + 84.",
+          "options": [
+            "1050",
+            "1043",
+            "1046½",
+            "910"
+          ],
+          "answer": "C",
+          "explanation": "d = 3½. 84 = 7 + (n − 1)3½ gives n = 23. S = 23/2 (7 + 84) = 23 × 91/2 = 1046½."
+        },
+        {
+          "question": "Find 34 + 32 + 30 + … + 10.",
+          "options": [
+            "286",
+            "264",
+            "312",
+            "220"
+          ],
+          "answer": "A",
+          "explanation": "d = −2. 10 = 34 + (n − 1)(−2) gives n = 13. S = 13/2 (34 + 10) = 286."
+        },
+        {
+          "question": "Find −5 + (−8) + (−11) + … + (−230).",
+          "options": [
+            "−8700",
+            "−8930",
+            "−9165",
+            "−4465"
+          ],
+          "answer": "B",
+          "explanation": "d = −3. −230 = −5 + (n − 1)(−3) gives n = 76. S = 38(−5 − 230) = −8930."
+        },
+        {
+          "question": "How many terms of the AP 9, 17, 25, … must be taken to give a sum of 636?",
+          "options": [
             "11",
-            "13"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "How many terms of the AP 9, 17, 25, ... must be taken so that their sum is 450?",
-          "options": [
-            "9",
-            "14",
-            "10",
-            "11"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "How many terms of the AP 4, 9, 14, ... must be taken so that their sum is 442?",
-          "options": [
-            "10",
-            "15",
             "13",
+            "53",
             "12"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "n/2 [18 + (n − 1)8] = 636 gives 4n² + 5n − 636 = 0 = (n − 12)(4n + 53). n = 12."
         },
         {
-          "question": "How many terms of the AP 7, 10, 13, ... must be taken so that their sum is 646?",
+          "question": "How many terms of the AP 24, 21, 18, … must be taken so that their sum is 78?",
           "options": [
-            "19",
-            "16",
-            "17",
-            "20"
+            "4 only",
+            "13 only",
+            "4 or 13",
+            "6 or 9"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "n/2 [48 − 3(n − 1)] = 78 gives n² − 17n + 52 = 0 = (n − 4)(n − 13). Both work, because terms after the 9th are negative and cancel."
         },
         {
-          "question": "How many terms of the AP 7, 8, 9, ... must be taken so that their sum is 132?",
+          "question": "If the sum of the first n terms of an AP is Sₙ = 4n − n², what is the first term?",
           "options": [
-            "15",
-            "14",
-            "7",
-            "11"
+            "3",
+            "4",
+            "−1",
+            "2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a₁ = S₁ = 4 − 1 = 3."
         },
         {
-          "question": "How many terms of the AP 7, 14, 21, ... must be taken so that their sum is 952?",
+          "question": "If Sₙ = 4n − n², what is the 10th term?",
           "options": [
-            "20",
-            "19",
-            "17",
-            "16"
+            "−60",
+            "−15",
+            "−13",
+            "−17"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "a₁₀ = S₁₀ − S₉ = (40 − 100) − (36 − 81) = −60 + 45 = −15."
         },
         {
-          "question": "How many terms of the AP 7, 10, 13, ... must be taken so that their sum is 420?",
+          "question": "If Sₙ = 3n² + 5n, what is the common difference?",
           "options": [
-            "12",
-            "18",
-            "15",
-            "13"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "How many terms of the AP 5, 12, 19, ... must be taken so that their sum is 611?",
-          "options": [
-            "13",
-            "12",
-            "11",
-            "14"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "How many terms of the AP 7, 12, 17, ... must be taken so that their sum is 243?",
-          "options": [
-            "6",
-            "12",
-            "10",
-            "9"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "How many terms of the AP 2, 3, 4, ... must be taken so that their sum is 230?",
-          "options": [
-            "18",
-            "20",
-            "19",
-            "16"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many terms of the AP 10, 14, 18, ... must be taken so that their sum is 570?",
-          "options": [
-            "15",
-            "16",
-            "11",
-            "12"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "How many terms of the AP 7, 11, 15, ... must be taken so that their sum is 207?",
-          "options": [
+            "3",
+            "5",
             "8",
-            "10",
-            "6",
-            "9"
+            "6"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "a₁ = S₁ = 8 and a₂ = S₂ − S₁ = 22 − 8 = 14. So d = 6."
         },
         {
-          "question": "How many terms of the AP 6, 13, 20, ... must be taken so that their sum is 1179?",
+          "question": "Given a = 5, d = 3 and aₙ = 50, find Sₙ.",
           "options": [
-            "20",
-            "17",
-            "18",
+            "440",
+            "400",
+            "880",
+            "455"
+          ],
+          "answer": "A",
+          "explanation": "50 = 5 + (n − 1)3 gives n = 16. S₁₆ = 8(5 + 50) = 440."
+        },
+        {
+          "question": "Given a = 7 and a₁₃ = 35, find d and S₁₃.",
+          "options": [
+            "d = 3, S₁₃ = 273",
+            "d = 7/3, S₁₃ = 546",
+            "d = 7/3, S₁₃ = 273",
+            "d = 2, S₁₃ = 245"
+          ],
+          "answer": "C",
+          "explanation": "35 = 7 + 12d gives d = 28/12 = 7/3. S₁₃ = 13/2 (7 + 35) = 273."
+        },
+        {
+          "question": "Given a₁₂ = 37 and d = 3, find S₁₂.",
+          "options": [
+            "444",
+            "222",
+            "246",
+            "264"
+          ],
+          "answer": "C",
+          "explanation": "a = 37 − 33 = 4. S₁₂ = 6(4 + 37) = 246."
+        },
+        {
+          "question": "Given d = 5 and S₉ = 75, find a.",
+          "options": [
+            "−35/3",
+            "35/3",
+            "−5",
             "15"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "75 = 9/2 [2a + 40] gives 2a + 40 = 50/3, so a = −35/3."
         },
         {
-          "question": "How many terms of the AP 8, 10, 12, ... must be taken so that their sum is 294?",
+          "question": "Given a = 2, d = 8 and Sₙ = 90, find n.",
           "options": [
-            "17",
-            "14",
-            "15",
-            "13"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many terms of the AP 9, 14, 19, ... must be taken so that their sum is 833?",
-          "options": [
-            "18",
-            "19",
-            "17",
-            "20"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "How many terms of the AP 8, 12, 16, ... must be taken so that their sum is 920?",
-          "options": [
-            "22",
-            "20",
-            "23",
-            "16"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "How many terms of the AP 8, 12, 16, ... must be taken so that their sum is 416?",
-          "options": [
+            "6",
             "9",
-            "14",
-            "12",
-            "13"
+            "45",
+            "5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "90 = n/2 [4 + 8(n − 1)] = n(4n − 2), so 4n² − 2n − 90 = 0 and (n − 5)(2n + 9) = 0. n = 5."
+        },
+        {
+          "question": "The first and last terms of an AP are 17 and 350, and d = 9. What is the sum of all its terms?",
+          "options": [
+            "6600",
+            "6973",
+            "7340",
+            "3672"
+          ],
+          "answer": "B",
+          "explanation": "350 = 17 + (n − 1)9 gives n = 38. S = 19(17 + 350) = 6973."
         }
       ]
     },
     {
       "week": 20,
-      "topic": "AP - Mixed Problems",
+      "topic": "Arithmetic Progressions - Word Problems",
       "questions": [
         {
-          "question": "The sum of 12 terms of an AP is 234. If the first term is 14, find the last term.",
+          "question": "A sum of ₹700 is to be used for seven prizes. Each prize is ₹20 less than the one before. What is the first prize?",
           "options": [
-            "22",
-            "20",
-            "25",
-            "30"
+            "₹100",
+            "₹140",
+            "₹160",
+            "₹180"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "S₇ = 7/2 [2a + 6(−20)] = 700 gives 2a − 120 = 200, so a = 160. Prizes: 160, 140, …, 40."
         },
         {
-          "question": "The sum of 7 terms of an AP is 56. If the first term is 2, find the last term.",
+          "question": "In a school, each class plants trees equal to its class number in each of its 3 sections. Classes 1 to 12 take part. How many trees are planted?",
           "options": [
-            "18",
+            "78",
+            "234",
+            "156",
+            "468"
+          ],
+          "answer": "B",
+          "explanation": "Each class plants 3 × (class number): 3, 6, …, 36. Sum = 12/2 (3 + 36) = 234."
+        },
+        {
+          "question": "200 logs are stacked with 20 in the bottom row, 19 in the next, 18 in the next, and so on. How many rows are there?",
+          "options": [
             "16",
-            "8",
-            "14"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The sum of 7 terms of an AP is 161. If the first term is 5, find the last term.",
-          "options": [
-            "41",
-            "38",
-            "37",
-            "35"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sum of 9 terms of an AP is 81. If the first term is 5, find the last term.",
-          "options": [
-            "11",
-            "13",
-            "15",
-            "9"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The sum of 8 terms of an AP is 128. If the first term is 9, find the last term.",
-          "options": [
-            "21",
-            "24",
+            "25",
             "20",
-            "23"
+            "10"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "n/2 [40 − (n − 1)] = 200 gives n² − 41n + 400 = 0, so n = 16 or 25. n = 25 would need negative rows, so 16 rows; the top row has 5 logs."
         },
         {
-          "question": "The sum of 15 terms of an AP is 780. If the first term is 10, find the last term.",
+          "question": "In the log stack (20, 19, 18, … logs per row, 200 logs in all), how many logs are in the top row?",
           "options": [
-            "94",
-            "95",
-            "99",
-            "91"
+            "4",
+            "1",
+            "6",
+            "5"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "There are 16 rows, so the top row has 20 − 15 = 5 logs."
         },
         {
-          "question": "The sum of 10 terms of an AP is 300. If the first term is 12, find the last term.",
+          "question": "A spiral is made of semicircles with radii 0.5, 1, 1.5, 2, … cm. What is the total length of 13 such semicircles? (Use π = 22/7.)",
           "options": [
-            "42",
-            "51",
-            "48",
-            "52"
+            "286 cm",
+            "71.5 cm",
+            "143 cm",
+            "154 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Lengths are πr: 0.5π, π, 1.5π, …. Sum = π × 13/2 (0.5 + 6.5) = π × 45.5 = 22/7 × 45.5 = 143 cm."
         },
         {
-          "question": "The sum of 15 terms of an AP is 690. If the first term is 4, find the last term.",
+          "question": "Manish saves ₹50 in the first month and increases his saving by ₹20 each month. How much does he save in total in the first year?",
           "options": [
-            "85",
-            "90",
-            "88",
-            "92"
+            "₹1920",
+            "₹2640",
+            "₹1800",
+            "₹600"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "S₁₂ = 6[100 + 11 × 20] = 6 × 320 = 1920."
         },
         {
-          "question": "The sum of 11 terms of an AP is 286. If the first term is 6, find the last term.",
+          "question": "A ladder has rungs 25 cm apart. The rungs shrink evenly from 45 cm at the bottom to 25 cm at the top. The top and bottom rungs are 2½ m apart. How much wood is needed for the rungs?",
           "options": [
-            "46",
-            "44",
-            "48",
-            "43"
+            "350 cm",
+            "385 cm",
+            "420 cm",
+            "770 cm"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Number of rungs = 250/25 + 1 = 11. Total = 11/2 (45 + 25) = 385 cm."
         },
         {
-          "question": "The sum of 12 terms of an AP is 456. If the first term is 5, find the last term.",
+          "question": "Houses in a row are numbered 1 to 49. Is there a house x such that the sum of the numbers before it equals the sum of the numbers after it?",
           "options": [
-            "71",
-            "68",
+            "Yes, x = 25",
+            "No such house exists",
+            "Yes, x = 24",
+            "Yes, x = 35"
+          ],
+          "answer": "D",
+          "explanation": "(x − 1)x/2 = 49 × 50/2 − x(x + 1)/2 gives x² = 1225, so x = 35."
+        },
+        {
+          "question": "A contractor's penalty for delay is ₹200 for the 1st day, ₹250 for the 2nd, ₹300 for the 3rd, and so on. What is the penalty for a 30-day delay?",
+          "options": [
+            "₹15000",
+            "₹1650",
+            "₹27750",
+            "₹30000"
+          ],
+          "answer": "C",
+          "explanation": "S₃₀ = 15[400 + 29 × 50] = 15 × 1850 = 27750."
+        },
+        {
+          "question": "In a potato race, a bucket is 5 m from the first potato and potatoes are 3 m apart in a line; there are 10 potatoes. A runner brings each one back to the bucket separately. What is the total distance run?",
+          "options": [
+            "370 m",
+            "185 m",
+            "300 m",
+            "390 m"
+          ],
+          "answer": "A",
+          "explanation": "Round trips are 2 × 5, 2 × 8, 2 × 11, … = 10, 16, 22, … (10 terms). Sum = 5[20 + 9 × 6] = 370 m."
+        },
+        {
+          "question": "A theatre has 20 seats in the first row, 22 in the second, 24 in the third, and so on, with 30 rows. How many seats are in the last row?",
+          "options": [
+            "80",
+            "78",
+            "76",
+            "60"
+          ],
+          "answer": "B",
+          "explanation": "a₃₀ = 20 + 29 × 2 = 78."
+        },
+        {
+          "question": "In the theatre (20, 22, 24, … seats; 30 rows), how many seats are there in total?",
+          "options": [
+            "1500",
+            "1440",
+            "2940",
+            "1470"
+          ],
+          "answer": "D",
+          "explanation": "S₃₀ = 15(20 + 78) = 1470."
+        },
+        {
+          "question": "A company's production was 600 sets in the 3rd year and 700 sets in the 7th year, increasing uniformly. What was the production in the first year?",
+          "options": [
+            "550 sets",
+            "500 sets",
+            "575 sets",
+            "600 sets"
+          ],
+          "answer": "A",
+          "explanation": "a + 2d = 600 and a + 6d = 700 give d = 25 and a = 550."
+        },
+        {
+          "question": "In that company (550 sets in year 1, rising by 25 each year), what was the total production in the first 7 years?",
+          "options": [
+            "4550 sets",
+            "4200 sets",
+            "4375 sets",
+            "3850 sets"
+          ],
+          "answer": "C",
+          "explanation": "S₇ = 7/2 (550 + 700) = 4375."
+        },
+        {
+          "question": "A student walks 1 km on day 1 and increases the distance by 0.5 km each day. On which day does she walk 6 km?",
+          "options": [
+            "10th",
+            "12th",
+            "11th",
+            "6th"
+          ],
+          "answer": "C",
+          "explanation": "6 = 1 + (n − 1)0.5 gives n − 1 = 10, n = 11."
+        },
+        {
+          "question": "Kanika gets ₹1 on 1 January, ₹2 on 2 January, ₹3 on 3 January, and so on for the whole of January. She spends ₹204 and saves the rest. How much does she save?",
+          "options": [
+            "₹292",
+            "₹496",
+            "₹265",
+            "₹310"
+          ],
+          "answer": "A",
+          "explanation": "Total = 31 × 32/2 = 496. Savings = 496 − 204 = ₹292."
+        },
+        {
+          "question": "A clock strikes once at 1 o'clock, twice at 2 o'clock, and so on up to 12. How many times does it strike in 12 hours?",
+          "options": [
             "66",
-            "76"
+            "144",
+            "72",
+            "78"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 + 2 + … + 12 = 12 × 13/2 = 78."
         },
         {
-          "question": "The sum of 14 terms of an AP is 392. If the first term is 2, find the last term.",
+          "question": "A man repays a loan of ₹3250 by paying ₹20 in the first month and increasing the payment by ₹15 every month. How many months does it take?",
           "options": [
-            "59",
-            "49",
-            "57",
-            "54"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The sum of 13 terms of an AP is 442. If the first term is 10, find the last term.",
-          "options": [
-            "58",
-            "57",
-            "59",
-            "53"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sum of 13 terms of an AP is 663. If the first term is 15, find the last term.",
-          "options": [
-            "82",
-            "87",
-            "86",
-            "84"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The sum of 7 terms of an AP is 147. If the first term is 9, find the last term.",
-          "options": [
-            "32",
-            "38",
-            "30",
-            "33"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The sum of 10 terms of an AP is 350. If the first term is 8, find the last term.",
-          "options": [
-            "65",
-            "63",
-            "62",
-            "67"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The sum of 12 terms of an AP is 240. If the first term is 9, find the last term.",
-          "options": [
-            "31",
-            "28",
-            "30",
-            "29"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sum of 10 terms of an AP is 375. If the first term is 15, find the last term.",
-          "options": [
-            "63",
-            "60",
-            "66",
-            "64"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The sum of 9 terms of an AP is 234. If the first term is 10, find the last term.",
-          "options": [
-            "42",
-            "45",
-            "37",
-            "44"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sum of 8 terms of an AP is 224. If the first term is 7, find the last term.",
-          "options": [
-            "47",
-            "54",
-            "49",
-            "44"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The sum of 13 terms of an AP is 416. If the first term is 2, find the last term.",
-          "options": [
-            "60",
-            "65",
-            "62",
-            "57"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The sum of 11 terms of an AP is 308. If the first term is 13, find the last term.",
-          "options": [
-            "43",
-            "40",
-            "46",
-            "45"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The sum of 6 terms of an AP is 159. If the first term is 14, find the last term.",
-          "options": [
-            "40",
-            "39",
-            "38",
-            "36"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The sum of 7 terms of an AP is 70. If the first term is 7, find the last term.",
-          "options": [
-            "11",
+            "25",
+            "20",
             "18",
-            "14",
-            "13"
+            "22"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "n/2 [40 + (n − 1)15] = 3250 gives 3n² + 5n − 1300 = 0 = (n − 20)(3n + 65). So 20 months."
         },
         {
-          "question": "The sum of 10 terms of an AP is 175. If the first term is 13, find the last term.",
+          "question": "The sum of three numbers in AP is 24 and their product is 440. What are the numbers?",
           "options": [
-            "26",
-            "20",
-            "22",
-            "19"
+            "4, 8 and 12",
+            "6, 8 and 10",
+            "2, 8 and 14",
+            "5, 8 and 11"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Write them as a − d, a, a + d. The sum 3a = 24 gives a = 8. The product 8(64 − d²) = 440 gives d² = 9, so d = 3."
         },
         {
-          "question": "The sum of 12 terms of an AP is 354. If the first term is 2, find the last term.",
+          "question": "Rows of a garden have 21 plants in the first row, 19 in the second, 17 in the third, and so on, ending with 1 plant. How many rows are there?",
           "options": [
-            "57",
-            "62",
-            "55",
-            "56"
+            "10",
+            "11",
+            "21",
+            "12"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1 = 21 + (n − 1)(−2) gives n = 11."
+        },
+        {
+          "question": "In the garden (21, 19, 17, …, 1 plants per row), how many plants are there?",
+          "options": [
+            "121",
+            "110",
+            "231",
+            "100"
+          ],
+          "answer": "A",
+          "explanation": "S₁₁ = 11/2 (21 + 1) = 121 = 11²."
+        },
+        {
+          "question": "A sum of money is spent over 10 days: ₹10 on day 1, ₹15 on day 2, ₹20 on day 3, and so on. How much is spent in all?",
+          "options": [
+            "₹550",
+            "₹300",
+            "₹325",
+            "₹375"
+          ],
+          "answer": "C",
+          "explanation": "S₁₀ = 5[20 + 9 × 5] = 5 × 65 = 325."
+        },
+        {
+          "question": "A pyramid of cans has 1 can on top, 2 below it, 3 below that, and so on. How many rows are needed for 55 cans?",
+          "options": [
+            "10",
+            "11",
+            "9",
+            "55"
+          ],
+          "answer": "A",
+          "explanation": "n(n + 1)/2 = 55 gives n² + n − 110 = 0 = (n − 10)(n + 11)."
+        },
+        {
+          "question": "Which question is answered by a term rather than a sum of an AP?",
+          "options": [
+            "How many seats are there in 15 rows?",
+            "How much is saved in 15 months?",
+            "How far is run in 15 rounds altogether?",
+            "How many seats are in the 15th row?"
+          ],
+          "answer": "D",
+          "explanation": "A single row is one term aₙ. Totals over several rows, months or rounds are sums Sₙ."
+        },
+        {
+          "question": "The angles of a triangle are in AP and the smallest is 30°. What is the largest angle?",
+          "options": [
+            "60°",
+            "90°",
+            "120°",
+            "100°"
+          ],
+          "answer": "B",
+          "explanation": "The middle angle is 180 ÷ 3 = 60°, so d = 30 and the angles are 30°, 60°, 90°."
         }
       ]
     },
