@@ -74721,1025 +74721,1125 @@
     },
     {
       "week": 30,
-      "topic": "Trigonometry - Standard Angles",
+      "topic": "Introduction to Trigonometry - Trigonometric Ratios",
       "questions": [
         {
-          "question": "Evaluate: tan 45° * sin 60° (round to 4 decimals)",
+          "question": "In right △ABC with the right angle at B, what is sin A?",
           "options": [
-            "1.866",
-            "-0.134",
-            "0.866",
-            "-0.634"
+            "BC/AC",
+            "AB/AC",
+            "BC/AB",
+            "AC/BC"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "For angle A, BC is the opposite side and AC is the hypotenuse."
         },
         {
-          "question": "Evaluate: tan 45° - tan 45° (round to 4 decimals)",
+          "question": "In right △ABC with the right angle at B, what is cos A?",
           "options": [
-            "1.5",
-            "0.25",
-            "0",
-            "0.5"
+            "BC/AC",
+            "AB/BC",
+            "AB/AC",
+            "AC/AB"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "AB is the side adjacent to A (not the hypotenuse)."
         },
         {
-          "question": "Evaluate: sin 60° + cos 30° (round to 4 decimals)",
+          "question": "In right △ABC with the right angle at B, what is tan A?",
           "options": [
-            "1.7321",
-            "2.7321",
-            "0.2321",
-            "0.7321"
+            "BC/AB",
+            "AB/BC",
+            "BC/AC",
+            "AC/AB"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "tan A = opposite/adjacent."
         },
         {
-          "question": "Evaluate: tan 0° + cos 60° (round to 4 decimals)",
+          "question": "In right △ABC with the right angle at B, AB = 24 cm and BC = 7 cm. What is sin A?",
           "options": [
-            "0.75",
-            "0.5",
-            "-0.5",
-            "0"
+            "24/25",
+            "7/24",
+            "25/7",
+            "7/25"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "AC = √(576 + 49) = 25. sin A = BC/AC = 7/25."
         },
         {
-          "question": "Evaluate: sin 0° * tan 0° (round to 4 decimals)",
+          "question": "In the same triangle (AB = 24, BC = 7, AC = 25), what is cos C?",
           "options": [
-            "0",
-            "-0.5",
-            "0.25",
-            "1.5"
+            "24/25",
+            "7/25",
+            "24/7",
+            "25/24"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "For angle C the adjacent side is BC = 7 and the hypotenuse is 25."
         },
         {
-          "question": "Evaluate: tan 60° - tan 30° (round to 4 decimals)",
+          "question": "In right △PQR with the right angle at Q, PQ = 12 cm and PR = 13 cm. What is tan P?",
           "options": [
-            "2.6547",
-            "-0.3453",
-            "1.1547",
-            "0.6547"
+            "12/5",
+            "5/13",
+            "5/12",
+            "13/12"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "QR = √(169 − 144) = 5. tan P = QR/PQ = 5/12."
         },
         {
-          "question": "Evaluate: sin 30° + sin 30° (round to 4 decimals)",
+          "question": "In right △PQR (right angle at Q, PQ = 12, QR = 5, PR = 13), what is tan R?",
           "options": [
-            "1.25",
+            "5/12",
+            "12/5",
+            "12/13",
+            "13/5"
+          ],
+          "answer": "B",
+          "explanation": "For angle R the opposite side is PQ = 12 and the adjacent side is QR = 5."
+        },
+        {
+          "question": "cosec A is the reciprocal of:",
+          "options": [
+            "sin A",
+            "cos A",
+            "tan A",
+            "sec A"
+          ],
+          "answer": "A",
+          "explanation": "cosec A = 1/sin A = hypotenuse/opposite."
+        },
+        {
+          "question": "sec A is the reciprocal of:",
+          "options": [
+            "sin A",
+            "tan A",
+            "cot A",
+            "cos A"
+          ],
+          "answer": "D",
+          "explanation": "sec A = 1/cos A = hypotenuse/adjacent."
+        },
+        {
+          "question": "cot A is equal to:",
+          "options": [
+            "sin A / cos A",
+            "1/sin A",
+            "cos A / sin A",
+            "1/cos A"
+          ],
+          "answer": "C",
+          "explanation": "cot A = 1/tan A = adjacent/opposite = cos A / sin A."
+        },
+        {
+          "question": "Which statement is true for an acute angle A?",
+          "options": [
+            "tan A = sin A / cos A",
+            "tan A = cos A / sin A",
+            "sin A = tan A / cos A",
+            "cos A = sin A × tan A"
+          ],
+          "answer": "A",
+          "explanation": "Divide opposite/hypotenuse by adjacent/hypotenuse to get opposite/adjacent."
+        },
+        {
+          "question": "Why does a trigonometric ratio not depend on the size of the triangle?",
+          "options": [
+            "All right triangles are congruent, so every side is the same",
+            "Triangles with the same acute angle are similar, so side ratios are equal",
+            "The hypotenuse of a right triangle is always exactly 1",
+            "Only the right angle matters, and it is always 90°"
+          ],
+          "answer": "B",
+          "explanation": "Enlarging the triangle multiplies every side by the same factor, so each ratio stays the same."
+        },
+        {
+          "question": "Is sin A = 4/3 possible for an acute angle A?",
+          "options": [
+            "Yes, as long as the angle A is large enough",
+            "Yes, but only when the angle A is exactly 60°",
+            "No, because sin A must always be a negative number",
+            "No, because sin A = opposite/hypotenuse and the hypotenuse is the longest side"
+          ],
+          "answer": "D",
+          "explanation": "For an acute angle, 0 < sin A < 1."
+        },
+        {
+          "question": "Which value can sec A take for an acute angle A?",
+          "options": [
+            "5/12",
+            "1/2",
+            "12/5",
+            "0.9"
+          ],
+          "answer": "C",
+          "explanation": "sec A = hypotenuse/adjacent, which is always greater than 1 for an acute angle."
+        },
+        {
+          "question": "Which statement about trigonometric ratios is false?",
+          "options": [
+            "cos A is the abbreviation for the cotangent of A",
+            "The value of tan A can be greater than 1",
+            "cot A is not the product of cot and A",
+            "sin θ = 4/3 is impossible for any acute angle θ"
+          ],
+          "answer": "A",
+          "explanation": "cos A means the cosine of A. The cotangent is cot A."
+        },
+        {
+          "question": "In right △ABC (right angle at C), AC = 3 and BC = 4. What is sec A?",
+          "options": [
+            "5/4",
+            "5/3",
+            "3/5",
+            "4/3"
+          ],
+          "answer": "B",
+          "explanation": "AB = 5. sec A = hypotenuse/adjacent = AB/AC = 5/3."
+        },
+        {
+          "question": "In right △ABC (right angle at C, AC = 3, BC = 4, AB = 5), what is cot B?",
+          "options": [
+            "3/4",
+            "5/4",
+            "4/5",
+            "4/3"
+          ],
+          "answer": "D",
+          "explanation": "For angle B the adjacent side is BC = 4 and the opposite side is AC = 3."
+        },
+        {
+          "question": "In right △ABC (right angle at B), if AB = 5 and BC = 12, what is sin A + cos A?",
+          "options": [
+            "17/13",
             "1",
-            "-0.5",
-            "2"
+            "7/13",
+            "13/17"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "AC = 13. sin A = 12/13 and cos A = 5/13, so the sum is 17/13."
         },
         {
-          "question": "Evaluate: sin 60° - cos 45° (round to 4 decimals)",
+          "question": "In right △ABC (right angle at B), if sin A = 3/5, what is sin C?",
           "options": [
-            "0.4089",
-            "0.6589",
-            "0.1589",
-            "1.6589"
+            "3/5",
+            "3/4",
+            "4/5",
+            "5/4"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Take BC = 3 and AC = 5, so AB = 4. sin C = AB/AC = 4/5."
         },
         {
-          "question": "Evaluate: sin 0° * sin 0° (round to 4 decimals)",
+          "question": "In right △PQR (right angle at Q), PR + QR = 25 cm and PQ = 5 cm. What is sin P?",
           "options": [
-            "0",
-            "1.5",
-            "0.5",
-            "-0.5"
+            "5/13",
+            "12/5",
+            "12/13",
+            "13/12"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "PR² − QR² = 25, so (PR − QR)(PR + QR) = 25 and PR − QR = 1. Then PR = 13, QR = 12, and sin P = QR/PR = 12/13."
         },
         {
-          "question": "Evaluate: sin 45° + sin 60° (round to 4 decimals)",
+          "question": "In right △PQR (right angle at Q, PQ = 5, QR = 12, PR = 13), what is cos P?",
           "options": [
-            "2.5731",
-            "0.0731",
-            "2.0731",
-            "1.5731"
+            "5/13",
+            "12/13",
+            "5/12",
+            "13/5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "cos P = adjacent/hypotenuse = PQ/PR = 5/13."
         },
         {
-          "question": "Evaluate: cos 0° - cos 45° (round to 4 decimals)",
+          "question": "Which ratio for angle A uses the side opposite A and the side adjacent to A?",
           "options": [
-            "0.2929",
-            "-0.2071",
-            "1.2929",
-            "1.7929"
+            "sin A",
+            "cos A",
+            "sec A",
+            "tan A"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "tan A = opposite/adjacent; it does not involve the hypotenuse."
         },
         {
-          "question": "Evaluate: cos 60° + cos 0° (round to 4 decimals)",
+          "question": "In right △ABC (right angle at B), tan A = 1. What can you say about AB and BC?",
           "options": [
-            "0.5",
-            "3",
-            "2.5",
-            "1.5"
+            "AB = 2BC",
+            "AB = BC",
+            "BC = 0",
+            "AC = AB"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "tan A = BC/AB = 1 means the two legs are equal, so the triangle is isosceles."
         },
         {
-          "question": "Evaluate: sin 60° * cos 30° (round to 4 decimals)",
+          "question": "If ∠A and ∠B are acute angles with cos A = cos B, which is true?",
           "options": [
-            "2.25",
-            "1.25",
-            "0.75",
-            "-0.75"
+            "∠A + ∠B = 90°",
+            "∠A = 2∠B",
+            "∠A + ∠B = 180°",
+            "∠A = ∠B"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Equal cosines of acute angles mean equal angles (this can be shown with similar right triangles)."
         },
         {
-          "question": "Evaluate: tan 45° - sin 45° (round to 4 decimals)",
+          "question": "In a right triangle, the hypotenuse is 10 cm and one angle θ has sin θ = 0.6. What is the side opposite θ?",
           "options": [
-            "1.2929",
-            "0.7929",
-            "0.2929",
-            "0.5429"
+            "8 cm",
+            "6 cm",
+            "0.6 cm",
+            "16 cm"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "Evaluate: tan 45° + tan 45° (round to 4 decimals)",
-          "options": [
-            "3",
-            "2",
-            "1.5",
-            "0.5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Evaluate: sin 30° - tan 30° (round to 4 decimals)",
-          "options": [
-            "0.4226",
-            "-0.0774",
-            "0.1726",
-            "0.9226"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Evaluate: tan 30° * sin 45° (round to 4 decimals)",
-          "options": [
-            "0.6582",
-            "0.4082",
-            "1.9082",
-            "1.4082"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Evaluate: cos 45° * sin 45° (round to 4 decimals)",
-          "options": [
-            "2",
-            "1.5",
-            "0.5",
-            "0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Evaluate: tan 30° * cos 0° (round to 4 decimals)",
-          "options": [
-            "-0.9226",
-            "0.5774",
-            "1.5774",
-            "0.8274"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Evaluate: tan 60° * tan 45° (round to 4 decimals)",
-          "options": [
-            "1.7321",
-            "3.2321",
-            "2.7321",
-            "0.7321"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Evaluate: tan 30° * tan 45° (round to 4 decimals)",
-          "options": [
-            "0.5774",
-            "1.5774",
-            "-0.9226",
-            "-0.4226"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Evaluate: cos 60° * sin 0° (round to 4 decimals)",
-          "options": [
-            "0",
-            "0.5",
-            "0.25",
-            "1.5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Evaluate: cos 30° + sin 30° (round to 4 decimals)",
-          "options": [
-            "0.366",
-            "1.866",
-            "0.866",
-            "1.366"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Evaluate: tan 45° + sin 0° (round to 4 decimals)",
-          "options": [
-            "2.5",
-            "0.5",
-            "1.25",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Evaluate: tan 60° - cos 60° (round to 4 decimals)",
-          "options": [
-            "1.7321",
-            "0.2321",
-            "1.2321",
-            "-0.2679"
-          ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "opposite = hypotenuse × sin θ = 10 × 0.6 = 6 cm."
         }
       ]
     },
     {
       "week": 31,
-      "topic": "Trigonometry - Identities",
+      "topic": "Introduction to Trigonometry - Finding Ratios from One Ratio",
       "questions": [
         {
-          "question": "Simplify: sin²θ + cos²θ",
+          "question": "If sin A = 3/4, what is cos A?",
           "options": [
-            "0",
-            "2",
-            "1",
-            "sinθ + cosθ"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Simplify: 1 + tan²θ",
-          "options": [
-            "cosec²θ",
-            "sec²θ",
-            "1 + cot²θ",
-            "cot²θ"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Simplify: 1 + cot²θ",
-          "options": [
-            "cosec²θ",
-            "sec²θ",
-            "1 + tan²θ",
-            "tan²θ"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Simplify: sec²θ - tan²θ",
-          "options": [
-            "0",
-            "2",
-            "1",
-            "-1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Simplify: cosec²θ - cot²θ",
-          "options": [
-            "-1",
-            "0",
-            "1",
-            "2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Simplify: (sinθ + cosθ)² + (sinθ - cosθ)²",
-          "options": [
-            "1",
-            "4",
-            "2",
-            "0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Simplify: sinθ/cosθ",
-          "options": [
-            "cotθ",
-            "cosecθ",
-            "secθ",
-            "tanθ"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Simplify: cosθ/sinθ",
-          "options": [
-            "cosecθ",
-            "tanθ",
-            "secθ",
-            "cotθ"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If θ = 15°, what is sin²θ + cos²θ?",
-          "options": [
-            "0",
-            "0.933",
-            "1",
-            "0.067"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If θ = 20°, what is sin²θ + cos²θ?",
-          "options": [
-            "0.883",
-            "0",
-            "0.117",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If θ = 25°, what is sin²θ + cos²θ?",
-          "options": [
-            "1",
-            "0.8214",
-            "0.1786",
-            "0"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If θ = 35°, what is sin²θ + cos²θ?",
-          "options": [
-            "0.329",
-            "0.671",
-            "1",
-            "0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If θ = 40°, what is sin²θ + cos²θ?",
-          "options": [
-            "0.5868",
-            "0",
-            "1",
-            "0.4132"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If θ = 50°, what is sin²θ + cos²θ?",
-          "options": [
-            "1",
-            "0.5868",
-            "0",
-            "0.4132"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If θ = 55°, what is sin²θ + cos²θ?",
-          "options": [
-            "0.671",
-            "1",
-            "0.329",
-            "0"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If θ = 65°, what is sin²θ + cos²θ?",
-          "options": [
-            "0.8214",
-            "0.1786",
-            "0",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If θ = 70°, what is sin²θ + cos²θ?",
-          "options": [
-            "0",
-            "1",
-            "0.117",
-            "0.883"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If θ = 75°, what is sin²θ + cos²θ?",
-          "options": [
-            "1",
-            "0",
-            "0.933",
-            "0.067"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If θ = 80°, what is sin²θ + cos²θ?",
-          "options": [
-            "0.9698",
-            "1",
-            "0",
-            "0.0302"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If sinθ = 3/5, what is cosθ?",
-          "options": [
-            "5/4",
-            "4/5",
-            "5/3",
-            "3/4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If sinθ = 5/13, what is cosθ?",
-          "options": [
-            "13/12",
-            "5/12",
-            "13/5",
-            "12/13"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If cosθ = 8/17, what is sinθ?",
-          "options": [
-            "15/17",
-            "8/15",
-            "17/8",
-            "9/17"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If tanθ = 3/4, what is sinθ?",
-          "options": [
+            "√7/4",
+            "3/√7",
             "4/3",
-            "3/5",
-            "4/5",
-            "5/3"
+            "1/4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Opposite 3, hypotenuse 4, so adjacent = √(16 − 9) = √7. cos A = √7/4."
         },
         {
-          "question": "If tanθ = 5/12, what is cosθ?",
+          "question": "If sin A = 3/4, what is tan A?",
           "options": [
-            "5/13",
-            "13/5",
-            "13/12",
-            "12/13"
+            "√7/3",
+            "3/4",
+            "4/√7",
+            "3/√7"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "tan A = opposite/adjacent = 3/√7."
         },
         {
-          "question": "If cosθ = 7/25, what is sinθ?",
+          "question": "If 15 cot A = 8, what is sin A?",
+          "options": [
+            "8/17",
+            "15/8",
+            "15/17",
+            "17/15"
+          ],
+          "answer": "C",
+          "explanation": "cot A = 8/15: adjacent 8, opposite 15, hypotenuse 17. sin A = 15/17."
+        },
+        {
+          "question": "If 15 cot A = 8, what is sec A?",
+          "options": [
+            "17/8",
+            "17/15",
+            "8/17",
+            "15/17"
+          ],
+          "answer": "A",
+          "explanation": "sec A = hypotenuse/adjacent = 17/8."
+        },
+        {
+          "question": "If sec θ = 13/12, what is sin θ?",
+          "options": [
+            "12/13",
+            "5/13",
+            "5/12",
+            "13/5"
+          ],
+          "answer": "B",
+          "explanation": "Adjacent 12, hypotenuse 13, opposite 5. sin θ = 5/13."
+        },
+        {
+          "question": "If sec θ = 13/12, what is tan θ?",
+          "options": [
+            "12/5",
+            "5/13",
+            "13/12",
+            "5/12"
+          ],
+          "answer": "D",
+          "explanation": "tan θ = opposite/adjacent = 5/12."
+        },
+        {
+          "question": "If tan A = 4/3, what is sin A?",
+          "options": [
+            "3/5",
+            "3/4",
+            "4/5",
+            "5/4"
+          ],
+          "answer": "C",
+          "explanation": "Opposite 4, adjacent 3, hypotenuse 5."
+        },
+        {
+          "question": "If cos A = 7/25, what is tan A?",
+          "options": [
+            "24/7",
+            "7/24",
+            "24/25",
+            "25/7"
+          ],
+          "answer": "A",
+          "explanation": "Adjacent 7, hypotenuse 25, opposite √(625 − 49) = 24."
+        },
+        {
+          "question": "If cot θ = 7/8, what is (1 + sin θ)(1 − sin θ) / [(1 + cos θ)(1 − cos θ)]?",
+          "options": [
+            "64/49",
+            "49/64",
+            "7/8",
+            "1"
+          ],
+          "answer": "B",
+          "explanation": "The expression equals cos² θ / sin² θ = cot² θ = 49/64."
+        },
+        {
+          "question": "If 3 cot A = 4, what is (1 − tan² A)/(1 + tan² A)?",
           "options": [
             "25/7",
-            "18/25",
-            "24/25",
-            "7/24"
+            "9/16",
+            "1/7",
+            "7/25"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "tan A = 3/4, so tan² A = 9/16. (1 − 9/16)/(1 + 9/16) = (7/16)/(25/16) = 7/25."
+        },
+        {
+          "question": "If 3 cot A = 4, what is cos² A − sin² A?",
+          "options": [
+            "7/25",
+            "1",
+            "−7/25",
+            "16/25"
+          ],
+          "answer": "A",
+          "explanation": "cos A = 4/5 and sin A = 3/5: 16/25 − 9/25 = 7/25. (This matches the previous expression.)"
+        },
+        {
+          "question": "If tan A = 1/√3, what is sin A cos C + cos A sin C in right △ABC with the right angle at B?",
+          "options": [
+            "0",
+            "√3/2",
+            "1",
+            "1/2"
+          ],
+          "answer": "C",
+          "explanation": "Take BC = 1, AB = √3, AC = 2. sin A = 1/2, cos A = √3/2, sin C = √3/2, cos C = 1/2. Then 1/4 + 3/4 = 1."
+        },
+        {
+          "question": "If tan A = 1/√3 (right angle at B), what is cos A cos C − sin A sin C?",
+          "options": [
+            "1",
+            "1/2",
+            "0",
+            "−1"
+          ],
+          "answer": "C",
+          "explanation": "(√3/2)(1/2) − (1/2)(√3/2) = 0."
+        },
+        {
+          "question": "If sin A = 5/13, what is cosec A?",
+          "options": [
+            "13/5",
+            "13/12",
+            "12/5",
+            "5/12"
+          ],
+          "answer": "A",
+          "explanation": "cosec A = 1/sin A."
+        },
+        {
+          "question": "If cos A = 4/5, what is cot A?",
+          "options": [
+            "3/4",
+            "5/3",
+            "3/5",
+            "4/3"
+          ],
+          "answer": "D",
+          "explanation": "Adjacent 4, hypotenuse 5, opposite 3. cot A = 4/3."
+        },
+        {
+          "question": "If tan θ = 1, what is sin θ?",
+          "options": [
+            "1",
+            "1/√2",
+            "√2",
+            "1/2"
+          ],
+          "answer": "B",
+          "explanation": "Opposite = adjacent = 1, so the hypotenuse is √2."
+        },
+        {
+          "question": "If sin θ = 1/2, what is cos θ?",
+          "options": [
+            "1/2",
+            "√2/2",
+            "2/√3",
+            "√3/2"
+          ],
+          "answer": "D",
+          "explanation": "Opposite 1, hypotenuse 2, adjacent √3."
+        },
+        {
+          "question": "If cosec θ = 2, what is cot θ?",
+          "options": [
+            "1/√3",
+            "√3",
+            "2",
+            "1/2"
+          ],
+          "answer": "B",
+          "explanation": "Opposite 1, hypotenuse 2, adjacent √3. cot θ = √3/1."
+        },
+        {
+          "question": "If 4 tan θ = 3, what is (4 sin θ − cos θ)/(4 sin θ + cos θ)?",
+          "options": [
+            "1/2",
+            "2",
+            "11/13",
+            "1/3"
+          ],
+          "answer": "A",
+          "explanation": "sin θ = 3/5 and cos θ = 4/5. (12/5 − 4/5)/(12/5 + 4/5) = (8/5)/(16/5) = 1/2."
+        },
+        {
+          "question": "If sec A = 17/8, what is cos A?",
+          "options": [
+            "15/17",
+            "17/15",
+            "8/17",
+            "8/15"
+          ],
+          "answer": "C",
+          "explanation": "cos A is the reciprocal of sec A."
+        },
+        {
+          "question": "If tan A = 12/5, what is sin A + cos A?",
+          "options": [
+            "17/13",
+            "7/13",
+            "1",
+            "13/17"
+          ],
+          "answer": "A",
+          "explanation": "Hypotenuse 13: sin A = 12/13 and cos A = 5/13."
+        },
+        {
+          "question": "If sin θ = a/b, what is cos θ?",
+          "options": [
+            "√(a² + b²)/b",
+            "b/a",
+            "a/√(b² − a²)",
+            "√(b² − a²)/b"
+          ],
+          "answer": "D",
+          "explanation": "Opposite a, hypotenuse b, adjacent √(b² − a²)."
+        },
+        {
+          "question": "If cot A = 1, what is the value of sin² A + cos² A?",
+          "options": [
+            "2",
+            "1",
+            "1/2",
+            "0"
+          ],
+          "answer": "B",
+          "explanation": "sin A = cos A = 1/√2, so 1/2 + 1/2 = 1. (This is true for every angle.)"
+        },
+        {
+          "question": "If 5 tan θ = 4, what is (5 sin θ − 3 cos θ)/(5 sin θ + 2 cos θ)?",
+          "options": [
+            "6",
+            "1/2",
+            "1/6",
+            "7/6"
+          ],
+          "answer": "C",
+          "explanation": "Divide numerator and denominator by cos θ: (5 tan θ − 3)/(5 tan θ + 2) = (4 − 3)/(4 + 2) = 1/6."
+        },
+        {
+          "question": "If sin A = 8/17, what is tan A?",
+          "options": [
+            "15/8",
+            "8/15",
+            "8/17",
+            "17/15"
+          ],
+          "answer": "B",
+          "explanation": "Adjacent = √(289 − 64) = 15."
         }
       ]
     },
     {
       "week": 32,
-      "topic": "Trigonometry - Complementary Angles",
+      "topic": "Introduction to Trigonometry - Ratios of Standard Angles",
       "questions": [
         {
-          "question": "sin 80° is equal to:",
+          "question": "What is sin 30°?",
           "options": [
-            "sin 10°",
-            "cos 10°",
-            "tan 10°",
-            "cos 80°"
+            "1/2",
+            "√3/2",
+            "1/√2",
+            "√3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "In half an equilateral triangle of side 2, the side opposite 30° is 1 and the hypotenuse is 2."
         },
         {
-          "question": "sin 75° is equal to:",
+          "question": "What is cos 30°?",
           "options": [
-            "cos 15°",
-            "cos 75°",
-            "tan 15°",
-            "sin 15°"
+            "1/2",
+            "√3/2",
+            "1/√2",
+            "1/√3"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The side adjacent to 30° is √3 and the hypotenuse is 2."
         },
         {
-          "question": "sin 70° is equal to:",
+          "question": "What is tan 30°?",
           "options": [
-            "tan 20°",
-            "cos 70°",
-            "sin 20°",
-            "cos 20°"
+            "√3",
+            "1/2",
+            "1",
+            "1/√3"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "tan 30° = opposite/adjacent = 1/√3."
         },
         {
-          "question": "sin 65° is equal to:",
+          "question": "What is sin 45°?",
           "options": [
-            "cos 65°",
-            "sin 25°",
-            "tan 25°",
-            "cos 25°"
+            "1/√2",
+            "1/2",
+            "√3/2",
+            "1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "An isosceles right triangle with legs 1 has hypotenuse √2."
         },
         {
-          "question": "sin 60° is equal to:",
+          "question": "What is tan 45°?",
           "options": [
-            "sin 30°",
-            "tan 30°",
-            "cos 30°",
-            "cos 60°"
+            "1/√2",
+            "√3",
+            "1",
+            "0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The two legs are equal."
         },
         {
-          "question": "sin 55° is equal to:",
+          "question": "What is sin 60°?",
           "options": [
-            "sin 35°",
-            "cos 35°",
-            "tan 35°",
-            "cos 55°"
+            "1/2",
+            "1/√2",
+            "√3/2",
+            "√3"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The side opposite 60° in half an equilateral triangle of side 2 is √3."
         },
         {
-          "question": "sin 50° is equal to:",
+          "question": "What is cos 60°?",
           "options": [
-            "sin 40°",
-            "cos 40°",
-            "cos 50°",
-            "tan 40°"
+            "1/2",
+            "√3/2",
+            "1/√2",
+            "2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The side adjacent to 60° is 1 and the hypotenuse is 2."
         },
         {
-          "question": "sin 85° is equal to:",
+          "question": "What is tan 60°?",
           "options": [
-            "cos 5°",
-            "cos 85°",
-            "sin 5°",
-            "tan 5°"
+            "1/√3",
+            "√3/2",
+            "1",
+            "√3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "tan 60° = √3/1."
         },
         {
-          "question": "sin 78° is equal to:",
+          "question": "What is sin 0°?",
           "options": [
-            "tan 12°",
-            "cos 12°",
-            "cos 78°",
-            "sin 12°"
+            "1",
+            "0",
+            "1/2",
+            "not defined"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "As the angle shrinks to 0°, the opposite side shrinks to 0."
         },
         {
-          "question": "sin 72° is equal to:",
+          "question": "What is cos 0°?",
           "options": [
-            "sin 18°",
-            "tan 18°",
-            "cos 72°",
-            "cos 18°"
+            "0",
+            "1/2",
+            "not defined",
+            "1"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "At 0° the adjacent side equals the hypotenuse."
         },
         {
-          "question": "sin 68° is equal to:",
+          "question": "What is sin 90°?",
           "options": [
-            "cos 68°",
-            "cos 22°",
-            "sin 22°",
-            "tan 22°"
+            "0",
+            "1",
+            "√3/2",
+            "not defined"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "As the angle approaches 90°, the opposite side approaches the hypotenuse."
         },
         {
-          "question": "sin 62° is equal to:",
+          "question": "What is cos 90°?",
           "options": [
-            "tan 28°",
-            "cos 62°",
-            "sin 28°",
-            "cos 28°"
+            "0",
+            "1",
+            "1/2",
+            "not defined"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "At 90° the adjacent side shrinks to 0."
         },
         {
-          "question": "sin 57° is equal to:",
+          "question": "Which ratio is not defined at 90°?",
           "options": [
-            "cos 33°",
-            "cos 57°",
-            "tan 33°",
-            "sin 33°"
+            "sin 90°",
+            "cos 90°",
+            "tan 90°",
+            "cosec 90°"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "tan 90° = sin 90°/cos 90° = 1/0, which is not defined. cosec 90° = 1."
         },
         {
-          "question": "sin 53° is equal to:",
+          "question": "Which ratio is not defined at 0°?",
           "options": [
-            "sin 37°",
-            "tan 37°",
-            "cos 53°",
-            "cos 37°"
+            "cot 0°",
+            "cos 0°",
+            "sec 0°",
+            "tan 0°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "cot 0° = cos 0°/sin 0° = 1/0. (cosec 0° is also not defined.)"
         },
         {
-          "question": "sin 48° is equal to:",
+          "question": "What is sec 60°?",
           "options": [
-            "cos 48°",
-            "cos 42°",
-            "sin 42°",
-            "tan 42°"
+            "1/2",
+            "2/√3",
+            "√3",
+            "2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "sec 60° = 1/cos 60° = 2."
         },
         {
-          "question": "cos 80° is equal to:",
+          "question": "What is cosec 30°?",
           "options": [
-            "cot 10°",
-            "tan 80°",
-            "cos 10°",
-            "sin 10°"
+            "1/2",
+            "2",
+            "2/√3",
+            "√2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "cosec 30° = 1/sin 30° = 2."
         },
         {
-          "question": "cos 75° is equal to:",
+          "question": "What is cot 60°?",
           "options": [
-            "tan 75°",
-            "cos 15°",
-            "sin 15°",
-            "cot 15°"
+            "√3",
+            "1/2",
+            "1/√3",
+            "1"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "cot 60° = 1/tan 60° = 1/√3."
         },
         {
-          "question": "cos 70° is equal to:",
+          "question": "What is sec 45°?",
           "options": [
-            "tan 70°",
-            "sin 20°",
-            "cos 20°",
-            "cot 20°"
+            "1/√2",
+            "√2",
+            "2",
+            "1"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "sec 45° = 1/cos 45° = √2."
         },
         {
-          "question": "cos 65° is equal to:",
+          "question": "As θ increases from 0° to 90°, the value of sin θ:",
           "options": [
-            "cos 25°",
-            "sin 25°",
-            "tan 65°",
-            "cot 25°"
+            "increases from 0 to 1",
+            "decreases from 1 to 0",
+            "stays the same",
+            "increases from 1 to 2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "sin 0° = 0, sin 30° = 0.5, sin 60° ≈ 0.87, sin 90° = 1."
         },
         {
-          "question": "cos 60° is equal to:",
+          "question": "As θ increases from 0° to 90°, the value of cos θ:",
           "options": [
-            "cot 30°",
-            "tan 60°",
-            "cos 30°",
-            "sin 30°"
+            "increases from 0 to 1",
+            "stays the same",
+            "decreases from 2 to 1",
+            "decreases from 1 to 0"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "cos 0° = 1, cos 60° = 0.5, cos 90° = 0."
         },
         {
-          "question": "cos 55° is equal to:",
+          "question": "For which angle are sin θ and cos θ equal?",
           "options": [
-            "cos 35°",
-            "cot 35°",
-            "tan 55°",
-            "sin 35°"
+            "30°",
+            "60°",
+            "45°",
+            "90°"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Both equal 1/√2 at 45°."
         },
         {
-          "question": "cos 50° is equal to:",
+          "question": "Which statement about standard angles is true?",
           "options": [
-            "cot 40°",
-            "cos 40°",
-            "tan 50°",
-            "sin 40°"
+            "sin 60° = cos 30°",
+            "sin 60° = sin 30°",
+            "cos 60° = cos 30°",
+            "tan 60° = tan 30°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Both equal √3/2."
         },
         {
-          "question": "cos 85° is equal to:",
+          "question": "Which value is larger: sin 60° or tan 45°?",
           "options": [
-            "sin 5°",
-            "cot 5°",
-            "tan 85°",
-            "cos 5°"
+            "sin 60°, since √3/2 > 1",
+            "tan 45°, since 1 > √3/2",
+            "They are equal",
+            "It depends on the triangle"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "tan 45° = 1 and sin 60° ≈ 0.866."
         },
         {
-          "question": "cos 78° is equal to:",
+          "question": "If tan θ = √3 and θ is acute, what is θ?",
           "options": [
-            "cot 12°",
-            "sin 12°",
-            "cos 12°",
-            "tan 78°"
+            "30°",
+            "45°",
+            "90°",
+            "60°"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "tan 60° = √3."
         },
         {
-          "question": "cos 72° is equal to:",
+          "question": "If cos θ = 1/2 and θ is acute, what is θ?",
           "options": [
-            "sin 18°",
-            "tan 72°",
-            "cot 18°",
-            "cos 18°"
+            "30°",
+            "45°",
+            "60°",
+            "0°"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "cos 60° = 1/2."
         }
       ]
     },
     {
       "week": 33,
-      "topic": "Heights and Distances - Angle of Elevation",
+      "topic": "Introduction to Trigonometry - Evaluating Expressions",
       "questions": [
         {
-          "question": "A tower stands on level ground. From a point 30 m from its foot, the angle of elevation of the top is 45°. Height of the tower?",
+          "question": "Evaluate sin 60° cos 30° + sin 30° cos 60°.",
           "options": [
-            "15 m",
-            "30 m",
-            "30√3 m",
-            "60 m"
+            "1/2",
+            "√3/2",
+            "0",
+            "1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1."
         },
         {
-          "question": "From a point 20 m from the foot of a tower, the angle of elevation of its top is 60°. Height of the tower?",
+          "question": "Evaluate 2 tan² 45° + cos² 30° − sin² 60°.",
           "options": [
-            "20√3 m",
-            "20 m",
-            "20/√3 m",
-            "40 m"
+            "1",
+            "2",
+            "3",
+            "5/2"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2(1) + 3/4 − 3/4 = 2."
         },
         {
-          "question": "From a point 45 m from the foot of a pole, the angle of elevation of its top is 30°. Height of the pole?",
+          "question": "Evaluate cos 45° / (sec 30° + cosec 30°).",
           "options": [
-            "15√3 m",
-            "45√3 m",
-            "45 m",
-            "22.5 m"
+            "(3√2 + √6)/8",
+            "√2/4",
+            "1/2",
+            "(3√2 − √6)/8"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "sec 30° + cosec 30° = 2/√3 + 2 = (2 + 2√3)/√3. So the expression is (1/√2) × √3/(2 + 2√3) = √3/(2√2(1 + √3)). Rationalising gives (3√2 − √6)/8."
         },
         {
-          "question": "A kite string is 100 m long and makes an angle of 30° with the ground. Height of the kite (string taut)?",
+          "question": "Evaluate (5 cos² 60° + 4 sec² 30° − tan² 45°)/(sin² 30° + cos² 30°).",
           "options": [
-            "50√3 m",
-            "50 m",
-            "100 m",
-            "100√3 m"
+            "13/12",
+            "67/12",
+            "67/4",
+            "5"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "5/4 + 16/3 − 1 = (15 + 64 − 12)/12 = 67/12, and the denominator is 1."
         },
         {
-          "question": "A kite string is 60 m long and makes an angle of 60° with the ground. Height of the kite (string taut)?",
+          "question": "Evaluate (2 tan 30°)/(1 + tan² 30°).",
           "options": [
-            "30 m",
-            "60√3 m",
-            "20√3 m",
-            "30√3 m"
+            "sin 60°",
+            "cos 60°",
+            "tan 60°",
+            "sin 30°"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "(2/√3)/(1 + 1/3) = (2/√3)(3/4) = √3/2 = sin 60°."
         },
         {
-          "question": "A 12 m ladder leans against a wall and makes an angle of 60° with the ground. How high up the wall does it reach?",
+          "question": "Evaluate (1 − tan² 45°)/(1 + tan² 45°).",
           "options": [
-            "6 m",
-            "6√3 m",
-            "12√3 m",
-            "4√3 m"
+            "1",
+            "tan 90°",
+            "0",
+            "sin 45°"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "(1 − 1)/(1 + 1) = 0."
         },
         {
-          "question": "A ladder makes an angle of 60° with the ground and its foot is 4 m from the wall. Length of the ladder?",
+          "question": "Is sin 2A = 2 sin A true when A = 0°?",
           "options": [
-            "4√3 m",
-            "2 m",
-            "8 m",
-            "8√3 m"
+            "Yes, since both sides are 0",
+            "No, since sin 0° = 1",
+            "Yes, since both sides equal 1",
+            "No, since 2 sin A = 2"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "sin 0° = 0, so both sides are 0. (It is false for other values, e.g. A = 30°: sin 60° ≠ 2 sin 30°.)"
         },
         {
-          "question": "A tower is 50 m high. The angle of elevation of its top from a point on the ground is 45°. Distance of the point from the foot?",
+          "question": "If tan (A + B) = √3 and tan (A − B) = 1/√3, with 0° < A + B ≤ 90° and A > B, what are A and B?",
           "options": [
-            "25 m",
-            "50√3 m",
-            "50 m",
-            "100 m"
+            "A = 60°, B = 30°",
+            "A = 30°, B = 15°",
+            "A = 50°, B = 10°",
+            "A = 45°, B = 15°"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A + B = 60° and A − B = 30°, so A = 45° and B = 15°."
         },
         {
-          "question": "A tower is 30 m high. The angle of elevation of its top from a point on the ground is 60°. Distance of the point from the foot?",
+          "question": "Show that sin (A + B) = sin A + sin B is false using A = 30° and B = 60°. What are the two sides?",
           "options": [
-            "10√3 m",
-            "30√3 m",
-            "15 m",
-            "60 m"
+            "Both sides equal 1, so the statement is true",
+            "sin 90° = 1, but sin 30° + sin 60° = (1 + √3)/2",
+            "sin 90° = 0, but sin 30° + sin 60° = 1",
+            "Both sides equal (1 + √3)/2, so it is true"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1 ≠ (1 + √3)/2 ≈ 1.37, so the statement is false."
         },
         {
-          "question": "A tower is 25 m high. The angle of elevation of its top from a point on the ground is 30°. Distance of the point from the foot?",
+          "question": "Evaluate sin² 30° + cos² 30°.",
           "options": [
-            "25/√3 m",
-            "50 m",
-            "12.5 m",
-            "25√3 m"
+            "1/2",
+            "3/4",
+            "1",
+            "√3/2"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "1/4 + 3/4 = 1."
         },
         {
-          "question": "A pole 6 m high casts a shadow 2√3 m long. The angle of elevation of the sun is:",
+          "question": "Evaluate sec² 60° − tan² 60°.",
+          "options": [
+            "2",
+            "1",
+            "4",
+            "0"
+          ],
+          "answer": "B",
+          "explanation": "4 − 3 = 1."
+        },
+        {
+          "question": "Evaluate 4(sin⁴ 30° + cos⁴ 60°) − 3(cos² 45° − sin² 90°).",
+          "options": [
+            "2",
+            "0",
+            "1/2",
+            "4"
+          ],
+          "answer": "A",
+          "explanation": "sin⁴ 30° + cos⁴ 60° = 1/16 + 1/16 = 1/8, so the first part is 1/2. cos² 45° − sin² 90° = 1/2 − 1 = −1/2, so the second part is +3/2. Total = 2."
+        },
+        {
+          "question": "What is the exact value of tan 60° / (sin 60° + cos 60°)?",
+          "options": [
+            "√3 − 1",
+            "3 + √3",
+            "2√3",
+            "3 − √3"
+          ],
+          "answer": "D",
+          "explanation": "√3/((√3 + 1)/2) = 2√3/(√3 + 1) = 3 − √3 ≈ 1.27."
+        },
+        {
+          "question": "If 2 sin 2θ = √3 and 2θ is acute, what is θ?",
           "options": [
             "60°",
+            "15°",
             "30°",
-            "45°",
-            "90°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A pole 10 m high casts a shadow 10 m long. The angle of elevation of the sun is:",
-          "options": [
-            "45°",
-            "30°",
-            "60°",
-            "90°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A tower casts a shadow 10√3 m long when the sun's elevation is 30°. Height of the tower?",
-          "options": [
-            "30 m",
-            "10√3 m",
-            "20 m",
-            "10 m"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The angle of elevation of the top of a tower from a point 40 m away is 30°. Height of the tower (√3 ≈ 1.732)?",
-          "options": [
-            "69.28 m",
-            "23.09 m",
-            "20 m",
-            "34.64 m"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The angle of elevation of the top of a tree from a point 15 m away is 60°. Height of the tree (√3 ≈ 1.732)?",
-          "options": [
-            "25.98 m",
-            "8.66 m",
-            "15 m",
-            "30 m"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The angle of elevation of the sun is 45° and a tree's shadow is 18 m long. Height of the tree?",
-          "options": [
-            "9 m",
-            "18√3 m",
-            "18 m",
-            "36 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A boy 1.5 m tall stands 28.5 m from a building 30 m high. The angle of elevation of the top from his eyes is:",
-          "options": [
-            "30°",
-            "45°",
-            "60°",
-            "90°"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "As an observer walks towards a tower, the angle of elevation of its top:",
-          "options": [
-            "Decreases",
-            "Stays the same",
-            "Increases",
-            "Becomes 0°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The angle of elevation is the angle between the line of sight and the:",
-          "options": [
-            "Vertical",
-            "Horizontal, when the object is below eye level",
-            "Ground, measured at the object",
-            "Horizontal, when the object is above eye level"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A tower's shadow is √3 times its height. The sun's angle of elevation is:",
-          "options": [
-            "60°",
-            "45°",
-            "90°",
-            "30°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A tower's height is √3 times its shadow. The sun's angle of elevation is:",
-          "options": [
-            "60°",
-            "30°",
-            "45°",
-            "90°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "From a point on the ground, the angles of elevation of the top of a tower are 30° and 60° from points 20 m apart on the same side (in line with the foot). Height of the tower?",
-          "options": [
-            "20√3 m",
-            "10 m",
-            "10√3 m",
-            "20 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A string of a kite is 80 m long and makes an angle of 45° with the ground. Height of the kite (string taut)?",
-          "options": [
-            "80√2 m",
-            "40 m",
-            "40√2 m",
-            "80 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A vertical pole 15 m high is tied to the ground by a wire making an angle of 30° with the ground. Length of the wire?",
-          "options": [
-            "15√3 m",
-            "30 m",
-            "7.5 m",
-            "10√3 m"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If the height of a tower and the distance of the point of observation from its foot are equal, the angle of elevation is:",
-          "options": [
-            "30°",
-            "60°",
-            "90°",
             "45°"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "sin 2θ = √3/2 gives 2θ = 60°, so θ = 30°."
+        },
+        {
+          "question": "If √3 tan θ = 1 and θ is acute, what is θ?",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "answer": "A",
+          "explanation": "tan θ = 1/√3 gives θ = 30°."
+        },
+        {
+          "question": "If cos (A − B) = √3/2 and sin (A + B) = 1, with A > B and both acute, what is A?",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "answer": "B",
+          "explanation": "A − B = 30° and A + B = 90°, so A = 60° and B = 30°."
+        },
+        {
+          "question": "Evaluate (sin 30° + tan 45° − cosec 60°)/(sec 30° + cos 60° + cot 45°).",
+          "options": [
+            "1",
+            "(3√3 + 4)/(3√3 − 4)",
+            "0",
+            "(3√3 − 4)/(3√3 + 4)"
+          ],
+          "answer": "D",
+          "explanation": "Numerator: 1/2 + 1 − 2/√3 = (3√3 − 4)/(2√3). Denominator: 2/√3 + 1/2 + 1 = (4 + 3√3)/(2√3). Dividing gives (3√3 − 4)/(3√3 + 4)."
+        },
+        {
+          "question": "Evaluate 2 sin 30° + 3 tan 45°.",
+          "options": [
+            "5",
+            "3.5",
+            "4",
+            "2 + 3√3"
+          ],
+          "answer": "C",
+          "explanation": "2(1/2) + 3(1) = 4."
+        },
+        {
+          "question": "Evaluate sin 45° cos 45°.",
+          "options": [
+            "1/2",
+            "1",
+            "1/√2",
+            "√2"
+          ],
+          "answer": "A",
+          "explanation": "(1/√2)(1/√2) = 1/2."
+        },
+        {
+          "question": "Evaluate cosec² 45° − cot² 45°.",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "√2"
+          ],
+          "answer": "B",
+          "explanation": "2 − 1 = 1."
+        },
+        {
+          "question": "Evaluate 3 tan² 30° + tan² 60°.",
+          "options": [
+            "2",
+            "6",
+            "10/3",
+            "4"
+          ],
+          "answer": "D",
+          "explanation": "3(1/3) + 3 = 4."
+        },
+        {
+          "question": "Which of these equals 1?",
+          "options": [
+            "2 sin 30°",
+            "2 cos 30°",
+            "sin 60° + cos 60°",
+            "tan 30° + tan 60°"
+          ],
+          "answer": "A",
+          "explanation": "2 sin 30° = 1. The others are √3, (√3 + 1)/2 and 4/√3."
+        },
+        {
+          "question": "Evaluate cos 60° cos 30° − sin 60° sin 30°.",
+          "options": [
+            "1",
+            "1/2",
+            "0",
+            "√3/2"
+          ],
+          "answer": "C",
+          "explanation": "(1/2)(√3/2) − (√3/2)(1/2) = 0."
+        },
+        {
+          "question": "If sin (A − B) = 1/2 and cos (A + B) = 1/2, with A and B acute and A > B, what is B?",
+          "options": [
+            "45°",
+            "30°",
+            "15°",
+            "60°"
+          ],
+          "answer": "C",
+          "explanation": "A − B = 30° and A + B = 60°, so A = 45° and B = 15°."
+        },
+        {
+          "question": "Evaluate (tan 45° + cot 45°)/2.",
+          "options": [
+            "1",
+            "2",
+            "1/2",
+            "0"
+          ],
+          "answer": "A",
+          "explanation": "(1 + 1)/2 = 1."
         }
       ]
     },
