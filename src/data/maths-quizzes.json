@@ -78655,1281 +78655,1406 @@
     },
     {
       "week": 44,
-      "topic": "Mensuration - Frustum and Conversion",
+      "topic": "Surface Areas and Volumes - Surface Area of Combined Solids",
       "questions": [
         {
-          "question": "Find the curved surface area of a cylinder with radius 9 cm and height 8 cm.",
+          "question": "A toy is a cone on a hemisphere of radius 3.5 cm. The total height is 15.5 cm. Find its total surface area (π = 22/7).",
           "options": [
-            "144π cm²",
-            "179π cm²",
-            "178π cm²",
-            "171π cm²"
+            "137.5 cm²",
+            "77 cm²",
+            "253 cm²",
+            "214.5 cm²"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Cone height = 12, slant = √(144 + 12.25) = 12.5. TSA = 2πr² + πrl = 77 + 137.5 = 214.5 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 11 cm and height 23 cm.",
+          "question": "A 7 cm cube is topped with a hemisphere of diameter 7 cm. Find the surface area of the solid (π = 22/7).",
           "options": [
-            "519π cm²",
-            "506π cm²",
-            "543π cm²",
-            "517π cm²"
+            "294 cm²",
+            "332.5 cm²",
+            "371 cm²",
+            "255.5 cm²"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "6a² − πr² + 2πr² = 294 + πr² = 294 + 38.5 = 332.5 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 7 cm and height 22 cm.",
+          "question": "A capsule is a cylinder with a hemisphere at each end. Its length is 14 mm and diameter 5 mm. Find its surface area (π = 22/7).",
           "options": [
-            "347π cm²",
-            "332π cm²",
-            "317π cm²",
-            "308π cm²"
+            "220 mm²",
+            "141.4 mm²",
+            "78.6 mm²",
+            "298.6 mm²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Cylinder length = 14 − 5 = 9. SA = 2πrh + 4πr² = 2π(2.5)(9) + 4π(6.25) = 70π = 220 mm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 5 cm and height 24 cm.",
+          "question": "A tent is a cylinder (height 2.1 m, diameter 4 m) with a conical top of slant height 2.8 m. Find the canvas area (π = 22/7).",
           "options": [
-            "280π cm²",
-            "260π cm²",
-            "240π cm²",
-            "255π cm²"
+            "26.4 m²",
+            "17.6 m²",
+            "44 m²",
+            "56.57 m²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2πrh + πrl = π × 2 × (4.2 + 2.8) = 14π = 44 m². The floor is not covered."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 7 cm and height 11 cm.",
+          "question": "A cone of height 2.4 cm and diameter 1.4 cm is hollowed out of a solid cylinder of the same height and diameter. Find the total surface area of the remaining solid (π = 22/7).",
           "options": [
-            "154π cm²",
-            "149π cm²",
-            "178π cm²",
-            "168π cm²"
+            "17.6 cm²",
+            "15.4 cm²",
+            "12.1 cm²",
+            "19.14 cm²"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Slant = √(2.4² + 0.7²) = 2.5. TSA = 2πrh + πr² + πrl = π × 0.7 × (4.8 + 0.7 + 2.5) = 17.6 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 13 cm and height 23 cm.",
+          "question": "A hemisphere is scooped out of each end of a solid cylinder (h = 10 cm, r = 3.5 cm). Find the total surface area (π = 22/7).",
           "options": [
-            "634π cm²",
-            "598π cm²",
-            "632π cm²",
-            "610π cm²"
+            "220 cm²",
+            "297 cm²",
+            "451 cm²",
+            "374 cm²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2πrh + 4πr² = 220 + 154 = 374 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 15 cm and height 19 cm.",
+          "question": "Two cubes of volume 64 cm³ each are joined end to end. Find the surface area of the cuboid formed.",
           "options": [
-            "570π cm²",
-            "600π cm²",
-            "594π cm²",
-            "586π cm²"
+            "192 cm²",
+            "160 cm²",
+            "128 cm²",
+            "96 cm²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Side 4 cm; cuboid 8 × 4 × 4. SA = 2(32 + 16 + 32) = 160 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 12 cm and height 24 cm.",
+          "question": "A bird-bath is a cylinder (height 1.45 m, radius 30 cm) with a hemispherical depression at the top. Find the outer curved surface plus the inner hemisphere (π = 22/7).",
           "options": [
-            "605π cm²",
-            "601π cm²",
-            "576π cm²",
-            "612π cm²"
+            "2.73 m²",
+            "0.57 m²",
+            "3.3 m²",
+            "3.87 m²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "2πrh + 2πr² = 2πr(h + r) = 2 × (22/7) × 0.3 × 1.75 = 3.3 m²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 15 cm and height 9 cm.",
+          "question": "A cone stands on a hemisphere of the same radius. Which surfaces make up the total surface area?",
           "options": [
-            "268π cm²",
-            "278π cm²",
-            "284π cm²",
-            "270π cm²"
+            "Total surface of the cone + total surface of the hemisphere",
+            "Curved surface of the cone + curved surface of the hemisphere",
+            "Curved surface of the cone + base of the hemisphere",
+            "Only the curved surface of the hemisphere"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The two circular faces are joined together and are not visible."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 5 cm and height 11 cm.",
+          "question": "A hemisphere of radius r is placed on a face of a cube. By how much does the surface area increase?",
           "options": [
-            "148π cm²",
-            "110π cm²",
-            "150π cm²",
-            "149π cm²"
+            "πr²",
+            "2πr²",
+            "3πr²",
+            "It does not change"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "A circle of area πr² is covered, and a curved surface of 2πr² is added: net change +πr²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 3 cm and height 23 cm.",
+          "question": "A hemispherical depression is cut from one face of a cube of edge l, with diameter l. What is the surface area of the remaining solid?",
           "options": [
-            "138π cm²",
-            "175π cm²",
-            "168π cm²",
-            "143π cm²"
+            "6l² − πl²/4",
+            "6l² + πl²/2",
+            "l²(24 − π)/4",
+            "l²(24 + π)/4"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "6l² − πl²/4 + πl²/2 = 6l² + πl²/4."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 15 cm and height 5 cm.",
+          "question": "A solid is a cylinder (r = 7 cm, h = 10 cm) with a hemisphere of the same radius on top. Find its total surface area (π = 22/7).",
           "options": [
-            "180π cm²",
-            "170π cm²",
-            "150π cm²",
-            "182π cm²"
+            "748 cm²",
+            "1056 cm²",
+            "902 cm²",
+            "594 cm²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Base πr² + 2πrh + 2πr² = 154 + 440 + 308 = 902 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 8 cm and height 17 cm.",
+          "question": "A solid is a cylinder (r = 3 cm, h = 8 cm) with a cone (height 4 cm) of the same radius on top. Find its total surface area.",
           "options": [
-            "311π cm²",
-            "304π cm²",
-            "290π cm²",
-            "272π cm²"
+            "72π cm²",
+            "63π cm²",
+            "81π cm²",
+            "57π cm²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Slant = 5. πr² + 2πrh + πrl = 9π + 48π + 15π = 72π cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 5 cm and height 22 cm.",
+          "question": "A cone has radius 3.5 cm and height 12 cm. What is its slant height?",
           "options": [
-            "248π cm²",
-            "249π cm²",
-            "251π cm²",
-            "220π cm²"
+            "15.5 cm",
+            "12.5 cm",
+            "11.5 cm",
+            "√131 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "√(12² + 3.5²) = √156.25 = 12.5 cm."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 4 cm and height 5 cm.",
+          "question": "What is the curved surface area of a hemisphere of radius r?",
           "options": [
-            "49π cm²",
-            "40π cm²",
-            "46π cm²",
-            "54π cm²"
+            "3πr²",
+            "4πr²",
+            "πr²",
+            "2πr²"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Half of the sphere's 4πr². The total surface of a solid hemisphere is 3πr²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 4 cm and height 7 cm.",
+          "question": "A toy is a cone (height 24 cm) on a hemisphere, both of radius 7 cm. Find its total surface area (π = 22/7).",
           "options": [
-            "56π cm²",
-            "69π cm²",
-            "87π cm²",
-            "90π cm²"
+            "704 cm²",
+            "1012 cm²",
+            "858 cm²",
+            "550 cm²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Slant = 25. 2πr² + πrl = 308 + 550 = 858 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 9 cm and height 21 cm.",
+          "question": "Two solid hemispheres of radius r are joined base to base. What is the surface area of the solid?",
           "options": [
-            "418π cm²",
-            "410π cm²",
-            "378π cm²",
-            "411π cm²"
+            "4πr²",
+            "6πr²",
+            "2πr²",
+            "3πr²"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The flat faces are hidden; the result is a sphere."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 4 cm and height 18 cm.",
+          "question": "A 10 cm cube is topped with a hemisphere of diameter 10 cm. What is the surface area of the solid?",
           "options": [
-            "149π cm²",
-            "164π cm²",
-            "144π cm²",
-            "180π cm²"
+            "(600 + 50π) cm²",
+            "(600 + 25π) cm²",
+            "(600 − 25π) cm²",
+            "(500 + 50π) cm²"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "6 × 100 + π × 5² (net increase of πr²)."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 2 cm and height 6 cm.",
+          "question": "Which statement about the surface area of a combination of solids is true?",
           "options": [
-            "59π cm²",
-            "36π cm²",
-            "52π cm²",
-            "24π cm²"
+            "It always equals the sum of the separate total surface areas",
+            "It is always greater than the sum of the separate total surface areas",
+            "It equals the sum of the volumes",
+            "It is usually less than the sum of the separate total surface areas"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The joined faces are hidden, so they are not counted."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 4 cm and height 21 cm.",
+          "question": "A solid has a hemisphere (r = 7 cm) attached to one end of a cylinder (r = 7 cm, h = 7 cm). Find its total surface area (π = 22/7).",
           "options": [
-            "190π cm²",
-            "168π cm²",
-            "202π cm²",
-            "206π cm²"
+            "770 cm²",
+            "616 cm²",
+            "924 cm²",
+            "462 cm²"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "2πr² + 2πrh + πr² = 308 + 308 + 154 = 770 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 5 cm and height 20 cm.",
+          "question": "A solid is a cone (r = 7 cm, h = 24 cm) on a cylinder (r = 7 cm, h = 10 cm). Find its total surface area (π = 22/7).",
           "options": [
-            "200π cm²",
-            "224π cm²",
-            "209π cm²",
-            "239π cm²"
+            "990 cm²",
+            "1298 cm²",
+            "1144 cm²",
+            "1034 cm²"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Slant = 25. πrl + 2πrh + πr² = 550 + 440 + 154 = 1144 cm²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 9 cm and height 19 cm.",
+          "question": "In the tent problem (cylinder with conical top), why is the base not included?",
           "options": [
-            "342π cm²",
-            "377π cm²",
-            "379π cm²",
-            "368π cm²"
+            "The base is part of the cone",
+            "The base has zero area",
+            "The tent has no canvas floor",
+            "The base is counted in the curved surface"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Only the canvas used for the walls and roof is asked for."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 6 cm and height 10 cm.",
+          "question": "A cylinder of radius 7 cm and height 10 cm has a hemisphere scooped out of its top. Find the total surface area (π = 22/7).",
           "options": [
-            "141π cm²",
-            "127π cm²",
-            "144π cm²",
-            "120π cm²"
+            "902 cm²",
+            "748 cm²",
+            "594 cm²",
+            "1056 cm²"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Base 154 + curved 440 + inner hemisphere 308 = 902 cm². Scooping out or adding a hemisphere both replace a disc of area πr² with 2πr²."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 11 cm and height 10 cm.",
+          "question": "A toy is a cone on a hemisphere, both of radius r, and the cone's slant height is l. What is the total surface area?",
           "options": [
-            "226π cm²",
-            "228π cm²",
-            "220π cm²",
-            "243π cm²"
+            "πr(r + l)",
+            "πr(3r + l)",
+            "2πr(r + l)",
+            "πr(2r + l)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "2πr² + πrl."
         },
         {
-          "question": "Find the curved surface area of a cylinder with radius 6 cm and height 13 cm.",
+          "question": "A solid is made of a cylinder with a cone on top (same radius). Which surfaces are counted in its total surface area?",
           "options": [
-            "172π cm²",
-            "156π cm²",
-            "168π cm²",
-            "161π cm²"
+            "Both cylinder bases + cone's curved surface",
+            "Cylinder base + both curved surfaces",
+            "Only the two curved surfaces",
+            "Cone base + both curved surfaces"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The top of the cylinder is joined to the base of the cone and is hidden."
         }
       ]
     },
     {
       "week": 45,
-      "topic": "Statistics - Mean (Grouped Data)",
+      "topic": "Surface Areas and Volumes - Volume of Combined Solids",
       "questions": [
         {
-          "question": "Find mean of data: 10, 20, 30, 40",
+          "question": "A toy is a cone (height 12 cm) on a hemisphere, both of radius 3.5 cm. Find its volume (π = 22/7).",
           "options": [
-            "25",
-            "26",
-            "24",
-            "27"
+            "154 cm³",
+            "539/6 cm³",
+            "1463/6 cm³",
+            "924/6 cm³"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "(2/3)πr³ + (1/3)πr²h = (1/3)πr²(2r + h) = (1/3) × 38.5 × 19 = 1463/6 ≈ 243.83 cm³."
         },
         {
-          "question": "Find mean of data: 11, 21, 31, 41",
+          "question": "A solid is a cylinder (r = 7 cm, h = 10 cm) with a hemisphere of the same radius on top. Find its volume (π = 22/7).",
           "options": [
-            "26",
-            "27",
-            "25",
-            "28"
+            "1540 cm³",
+            "6776/3 cm³",
+            "2156/3 cm³",
+            "8932/3 cm³"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "πr²h + (2/3)πr³ = 1540 + 2156/3 = 6776/3 ≈ 2258.67 cm³."
         },
         {
-          "question": "Find mean of data: 12, 22, 32, 42",
+          "question": "A solid is a cylinder (r = 3 cm, h = 10 cm) with a cone (r = 3 cm, h = 4 cm) on top. Find its volume.",
           "options": [
-            "26",
-            "28",
-            "27",
-            "29"
+            "102π cm³",
+            "90π cm³",
+            "126π cm³",
+            "78π cm³"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "π × 9 × 10 + (1/3)π × 9 × 4 = 90π + 12π = 102π cm³."
         },
         {
-          "question": "Find mean of data: 13, 23, 33, 43",
+          "question": "A vessel is a hemisphere surmounted by a hollow cylinder. Its diameter is 14 cm and total height 13 cm. Find its capacity (π = 22/7).",
           "options": [
-            "30",
-            "29",
-            "27",
-            "28"
+            "924 cm³",
+            "2156/3 cm³",
+            "2002 cm³",
+            "4928/3 cm³"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Cylinder height = 13 − 7 = 6. πr²h + (2/3)πr³ = 924 + 2156/3 = 4928/3 ≈ 1642.67 cm³."
         },
         {
-          "question": "Find mean of data: 14, 24, 34, 44",
+          "question": "A cone (r = 3 cm, h = 4 cm) is hollowed out of a solid cylinder (r = 3 cm, h = 10 cm). Find the remaining volume.",
           "options": [
-            "30",
-            "29",
-            "28",
-            "31"
+            "102π cm³",
+            "90π cm³",
+            "78π cm³",
+            "66π cm³"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "90π − 12π = 78π cm³."
         },
         {
-          "question": "Find mean of data: 15, 25, 35, 45",
+          "question": "A hemisphere is scooped out of each end of a solid cylinder (h = 10 cm, r = 3.5 cm). Find the volume of wood left (π = 22/7).",
           "options": [
-            "31",
-            "30",
-            "29",
-            "32"
+            "616/3 cm³",
+            "385 cm³",
+            "539/3 cm³",
+            "1694/3 cm³"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "πr²h − (4/3)πr³ = 385 − 539/3 = 616/3 ≈ 205.33 cm³."
         },
         {
-          "question": "Find mean of data: 16, 26, 36, 46",
+          "question": "Two cubes of volume 64 cm³ each are joined end to end. What is the volume of the cuboid?",
           "options": [
-            "31",
-            "32",
-            "30",
-            "33"
+            "64 cm³",
+            "128 cm³",
+            "160 cm³",
+            "256 cm³"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Volumes add: 64 + 64."
         },
         {
-          "question": "Find mean of data: 17, 27, 37, 47",
+          "question": "A solid has a hemisphere (r = 7 cm) at each end of a cylinder (r = 7 cm, length 10 cm). Find its volume (π = 22/7).",
           "options": [
-            "34",
-            "33",
-            "31",
-            "32"
+            "6776/3 cm³",
+            "1540 cm³",
+            "4312/3 cm³",
+            "8932/3 cm³"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1540 + (4/3)πr³ = 1540 + 4312/3 = 8932/3 ≈ 2977.33 cm³."
         },
         {
-          "question": "Find mean of data: 18, 28, 38, 48",
+          "question": "Which statement about a solid made by joining two solids is true?",
           "options": [
-            "32",
-            "34",
-            "33",
-            "35"
+            "Its surface area is the sum of their surface areas",
+            "Its volume is less than the sum of their volumes",
+            "Its volume is the sum of their volumes",
+            "Its volume is the product of their volumes"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "No space is lost when solids are joined, but joined faces are hidden from the surface area."
         },
         {
-          "question": "Find mean of data: 19, 29, 39, 49",
+          "question": "What is the volume of a hemisphere of radius r?",
           "options": [
-            "33",
-            "35",
-            "34",
-            "36"
+            "(2/3)πr³",
+            "(4/3)πr³",
+            "(1/3)πr³",
+            "2πr³"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Half of the sphere's (4/3)πr³."
         },
         {
-          "question": "Find mean of data: 20, 30, 40, 50",
+          "question": "What is the volume of a cone of radius r and height h?",
           "options": [
-            "35",
-            "36",
-            "34",
-            "37"
+            "πr²h",
+            "(1/3)πr²h",
+            "(2/3)πr²h",
+            "(1/3)πrh"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A cone holds one third of the cylinder with the same base and height."
         },
         {
-          "question": "Find mean of data: 21, 31, 41, 51",
+          "question": "A toy is a cone (height 24 cm) on a hemisphere, both of radius 7 cm. Find its volume (π = 22/7).",
           "options": [
-            "38",
-            "37",
-            "35",
-            "36"
+            "1232 cm³",
+            "2156/3 cm³",
+            "3696 cm³",
+            "5852/3 cm³"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(2/3)πr³ + (1/3)πr²h = 2156/3 + 1232 = 5852/3 ≈ 1950.67 cm³."
         },
         {
-          "question": "Find mean of data: 22, 32, 42, 52",
+          "question": "A gulab jamun is shaped like a cylinder with two hemispherical ends: length 5 cm, diameter 2.8 cm. Find its volume, to 2 decimal places (π = 22/7).",
           "options": [
-            "38",
-            "37",
-            "36",
-            "39"
+            "25.05 cm³",
+            "13.55 cm³",
+            "11.50 cm³",
+            "30.80 cm³"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "r = 1.4, cylinder length = 2.2. π(1.96)(2.2) + (4/3)π(2.744) ≈ 13.55 + 11.50 = 25.05 cm³."
         },
         {
-          "question": "Find mean of data: 23, 33, 43, 53",
+          "question": "A 7 cm cube is topped with a hemisphere of diameter 7 cm. Find the volume of the solid, to 2 decimal places (π = 22/7).",
           "options": [
-            "39",
-            "38",
-            "37",
-            "40"
+            "343 cm³",
+            "522.67 cm³",
+            "432.83 cm³",
+            "89.83 cm³"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "343 + (2/3) × (22/7) × 3.5³ = 343 + 89.83 = 432.83 cm³."
         },
         {
-          "question": "Find mean of data: 24, 34, 44, 54",
+          "question": "A model rocket is a cylinder (r = 2 cm, h = 6 cm) with a cone (r = 2 cm, h = 3 cm) on top. Find its volume.",
           "options": [
-            "39",
-            "40",
-            "38",
-            "41"
+            "24π cm³",
+            "36π cm³",
+            "28π cm³",
+            "32π cm³"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "π × 4 × 6 + (1/3)π × 4 × 3 = 24π + 4π = 28π cm³."
         },
         {
-          "question": "Find mean of data: 25, 35, 45, 55",
+          "question": "A cone and a hemisphere have the same radius r, and the cone's height is r. What is the ratio of their volumes?",
           "options": [
-            "39",
-            "41",
-            "40",
-            "42"
+            "1 : 2",
+            "1 : 3",
+            "2 : 3",
+            "1 : 1"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(1/3)πr³ : (2/3)πr³."
         },
         {
-          "question": "Find mean of data: 26, 36, 46, 56",
+          "question": "A cone of height r stands on a hemisphere of radius r. What is the total volume?",
           "options": [
-            "43",
-            "42",
-            "40",
-            "41"
+            "(4/3)πr³",
+            "(2/3)πr³",
+            "2πr³",
+            "πr³"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(1/3)πr³ + (2/3)πr³ = πr³."
         },
         {
-          "question": "Find mean of data: 27, 37, 47, 57",
+          "question": "A solid is a cylinder (r = 1 m, h = 3 m) with a cone (r = 1 m, h = 1.5 m) on top. Find its volume (π = 22/7).",
           "options": [
-            "41",
-            "43",
-            "42",
-            "44"
+            "9.43 m³",
+            "11 m³",
+            "14.14 m³",
+            "4.71 m³"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "π(3) + (1/3)π(1.5) = 3.5π = 11 m³."
         },
         {
-          "question": "Find mean of data: 28, 38, 48, 58",
+          "question": "If all lengths are in centimetres, the volume is in:",
           "options": [
-            "43",
-            "44",
-            "42",
-            "45"
+            "cm²",
+            "cm",
+            "m³",
+            "cm³"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Volume is a product of three lengths."
         },
         {
-          "question": "Find mean of data: 29, 39, 49, 59",
+          "question": "Two identical cones (r = 3 cm, h = 4 cm) are joined base to base. Find the volume of the solid.",
           "options": [
-            "45",
-            "44",
-            "43",
-            "46"
+            "12π cm³",
+            "24π cm³",
+            "36π cm³",
+            "48π cm³"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "2 × (1/3)π × 9 × 4 = 24π cm³."
         },
         {
-          "question": "Find mean of data: 30, 40, 50, 60",
+          "question": "A cone with the same base and height is carved out of a solid cylinder (r = 7 cm, h = 20 cm). Find the volume removed (π = 22/7).",
           "options": [
-            "47",
-            "46",
-            "44",
-            "45"
+            "3080/3 cm³",
+            "3080 cm³",
+            "6160/3 cm³",
+            "1540 cm³"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The cone is (1/3)πr²h = (1/3) × 3080 = 3080/3 ≈ 1026.67 cm³."
         },
         {
-          "question": "Find mean of data: 31, 41, 51, 61",
+          "question": "In the previous problem, what volume of wood remains?",
           "options": [
-            "48",
-            "47",
-            "45",
-            "46"
+            "3080/3 cm³",
+            "3080 cm³",
+            "6160/3 cm³",
+            "2310 cm³"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Two thirds of the cylinder remains: (2/3) × 3080 = 6160/3 ≈ 2053.33 cm³."
         },
         {
-          "question": "Find mean of data: 32, 42, 52, 62",
+          "question": "A pencil is a cylinder (r = 0.5 cm, h = 14 cm) with a cone (r = 0.5 cm, h = 1.5 cm) at one end. Find its volume (π = 22/7).",
           "options": [
-            "46",
-            "48",
-            "47",
-            "49"
+            "11.39 cm³",
+            "12.57 cm³",
+            "11.79 cm³",
+            "10.61 cm³"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "π(0.25)(14) + (1/3)π(0.25)(1.5) = 3.5π + 0.125π = 3.625π ≈ 11.39 cm³."
         },
         {
-          "question": "Find mean of data: 33, 43, 53, 63",
+          "question": "A solid is a cylinder (r = 3 cm, h = 5 cm) with a hemisphere of the same radius on top. Find its volume.",
           "options": [
-            "48",
-            "49",
-            "47",
-            "50"
+            "45π cm³",
+            "81π cm³",
+            "54π cm³",
+            "63π cm³"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "π × 9 × 5 + (2/3)π × 27 = 45π + 18π = 63π cm³."
         },
         {
-          "question": "Find mean of data: 34, 44, 54, 64",
+          "question": "Which statement about combined solids is false?",
           "options": [
-            "50",
-            "49",
-            "48",
-            "51"
+            "Volumes simply add up",
+            "Total surface areas simply add up",
+            "Joined faces are hidden from view",
+            "Removing a cavity reduces the volume"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Joined faces are hidden, so they are left out of the surface area."
         }
       ]
     },
     {
       "week": 46,
-      "topic": "Statistics - Median and Mode",
+      "topic": "Statistics - Mean of Grouped Data",
       "questions": [
         {
-          "question": "Find the mode of the distribution: 10-15: 15, 15-20: 21, 20-25: 26, 25-30: 6, 30-35: 8, 35-40: 36",
+          "question": "What is the class mark of the class 10–20?",
           "options": [
-            "37.19",
-            "42.19",
-            "39.19",
-            "40.19"
+            "10",
+            "20",
+            "5",
+            "15"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Class mark = (10 + 20)/2."
         },
         {
-          "question": "Find the mode of the distribution: 10-20: 25, 20-30: 44, 30-40: 17, 40-50: 19, 50-60: 29",
+          "question": "How is the class mark of a class found?",
           "options": [
-            "20.13",
-            "28.13",
-            "22.13",
-            "24.13"
+            "Upper limit − lower limit",
+            "Upper limit × lower limit",
+            "(Upper limit + lower limit) ÷ 2",
+            "Lower limit + class size"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It is the midpoint of the class."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 8, 10-20: 21, 20-30: 34, 30-40: 26, 40-50: 19",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 8, 12, 10, 5. What is the mean?",
           "options": [
-            "30.19",
-            "22.19",
-            "32.19",
-            "26.19"
+            "25.5",
+            "25",
+            "26.67",
+            "25.83"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Class marks 5, 15, 25, 35, 45. Σfx = 25 + 120 + 300 + 350 + 225 = 1020; Σf = 40; mean = 25.5."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 26, 10-20: 36, 20-30: 25, 30-40: 23, 40-50: 30",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 8, 12, 10, 5. What is Σfᵢxᵢ?",
           "options": [
-            "12.76",
-            "14.76",
-            "19.76",
-            "11.76"
+            "1000",
+            "1020",
+            "40",
+            "1200"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "25 + 120 + 300 + 350 + 225 = 1020."
         },
         {
-          "question": "Find the mode of the distribution: 20-25: 29, 25-30: 18, 30-35: 38, 35-40: 26, 40-45: 29",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 6, 10, 14, 12, 8. What is the mean?",
           "options": [
-            "31.12",
-            "28.12",
-            "30.12",
-            "33.12"
+            "50",
+            "53.33",
+            "52.86",
+            "52.4"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Class marks 10, 30, 50, 70, 90. Σfx = 60 + 300 + 700 + 840 + 720 = 2620; Σf = 50; mean = 52.4."
         },
         {
-          "question": "Find the mode of the distribution: 10-20: 13, 20-30: 34, 30-40: 19, 40-50: 7, 50-60: 20",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 2, 5, 8, 3, 2. What is the mean?",
           "options": [
-            "27.83",
-            "22.83",
-            "25.83",
-            "30.83"
+            "24",
+            "25",
+            "23.75",
+            "22"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Σfx = 10 + 75 + 200 + 105 + 90 = 480; Σf = 20; mean = 24."
         },
         {
-          "question": "Find the mode of the distribution: 20-25: 24, 25-30: 25, 30-35: 31, 35-40: 19",
+          "question": "In the assumed mean method, what is the formula for the mean?",
           "options": [
-            "37.67",
-            "35.67",
-            "31.67",
-            "29.67"
+            "Σfᵢdᵢ / Σfᵢ, where dᵢ = xᵢ − a",
+            "a − Σfᵢdᵢ / Σfᵢ, where dᵢ = xᵢ − a",
+            "a + Σfᵢdᵢ / Σfᵢ, where dᵢ = xᵢ − a",
+            "a × Σfᵢdᵢ / Σfᵢ, where dᵢ = xᵢ − a"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The deviations are measured from a, so a is added back at the end."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 26, 10-20: 17, 20-30: 37, 30-40: 9",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 8, 12, 10, 5. Taking a = 25, what is Σfᵢdᵢ?",
           "options": [
-            "20.17",
-            "28.17",
-            "18.17",
-            "24.17"
+            "0",
+            "−20",
+            "20",
+            "40"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "dᵢ = −20, −10, 0, 10, 20. Σfd = −100 − 80 + 0 + 100 + 100 = 20, so mean = 25 + 20/40 = 25.5."
         },
         {
-          "question": "Find the mode of the distribution: 0-5: 36, 5-10: 14, 10-15: 17, 15-20: 6, 20-25: 25",
+          "question": "For grouped data, Σfᵢxᵢ = 1200 and Σfᵢ = 40. What is the mean?",
           "options": [
-            "1.1",
-            "3.1",
-            "6.1",
-            "-1.9"
+            "30",
+            "40",
+            "1240",
+            "48000"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "1200 ÷ 40."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 42, 10-20: 11, 20-30: 14, 30-40: 27, 40-50: 17",
+          "question": "With assumed mean a = 50, Σfᵢdᵢ = −60 and Σfᵢ = 30. What is the mean?",
           "options": [
-            "7.75",
-            "10.75",
-            "3.75",
-            "5.75"
+            "52",
+            "−2",
+            "50",
+            "48"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "50 + (−60)/30 = 48."
         },
         {
-          "question": "Find the mode of the distribution: 20-30: 6, 30-40: 40, 40-50: 5, 50-60: 28",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, p, 12, 10, 5, and the mean is 25.5. What is p?",
           "options": [
-            "34.93",
-            "37.93",
-            "36.93",
-            "29.93"
+            "6",
+            "8",
+            "10",
+            "12"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Σf = 32 + p and Σfx = 900 + 15p. (900 + 15p) = 25.5(32 + p) gives 10.5p = 84, p = 8."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 6, 10-20: 15, 20-30: 30, 30-40: 36, 40-50: 6",
+          "question": "Why do we use class marks when finding the mean of grouped data?",
           "options": [
-            "37.67",
-            "31.67",
-            "33.67",
-            "35.67"
+            "Class marks are always whole numbers, so they are easier",
+            "The upper class limits are not known for grouped data",
+            "It gives the exact mean of the original raw data",
+            "We assume the values in each class are centred at its midpoint"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The raw values are not known, so each class is represented by its midpoint."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 33, 10-20: 20, 20-30: 25, 30-40: 5, 40-50: 20, 50-60: 24",
+          "question": "Classes 10–20, 20–30, 30–40, 40–50, 50–60 have frequencies 4, 6, 10, 6, 4. What is the mean?",
           "options": [
-            "3.17",
-            "13.17",
-            "1.17",
-            "7.17"
+            "30",
+            "35",
+            "40",
+            "36"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The distribution is symmetric about the class mark 35."
         },
         {
-          "question": "Find the mode of the distribution: 10-20: 7, 20-30: 8, 30-40: 8, 40-50: 20, 50-60: 38, 60-70: 30",
+          "question": "Classes 10–15, 15–20, 20–25, 25–30, 30–35 have frequencies 3, 5, 9, 7, 6. What is the mean, to 2 decimal places?",
           "options": [
-            "56.92",
-            "51.92",
-            "58.92",
-            "53.92"
+            "23.83",
+            "22.50",
+            "23.33",
+            "23.89"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Class marks 12.5, 17.5, 22.5, 27.5, 32.5. Σfx = 715; Σf = 30; mean = 715/30 ≈ 23.83."
         },
         {
-          "question": "Find the mode of the distribution: 10-20: 44, 20-30: 22, 30-40: 9, 40-50: 15, 50-60: 30, 60-70: 11",
+          "question": "Every class in a grouped table is moved up by 10 (0–10 becomes 10–20, and so on) with the same frequencies. What happens to the mean?",
           "options": [
-            "14.67",
-            "11.67",
-            "13.67",
-            "16.67"
+            "It stays the same",
+            "It doubles",
+            "It increases by 10",
+            "It increases by 5"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Every class mark increases by 10."
         },
         {
-          "question": "Find the mode of the distribution: 10-20: 30, 20-30: 22, 30-40: 10, 40-50: 19, 50-60: 12, 60-70: 23",
+          "question": "In the assumed mean method, a is usually chosen as:",
           "options": [
-            "12.89",
-            "22.89",
-            "17.89",
-            "20.89"
+            "A class mark near the middle of the data",
+            "The largest class mark in the table",
+            "The total frequency of the data",
+            "The class size of the table"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This keeps the deviations small and the arithmetic simple."
         },
         {
-          "question": "Find the mode of the distribution: 10-20: 5, 20-30: 10, 30-40: 38, 40-50: 27",
+          "question": "Why is the mean of grouped data found from class marks only approximate?",
           "options": [
-            "35.18",
-            "37.18",
-            "43.18",
-            "41.18"
+            "The frequencies have always been rounded off",
+            "Class marks are always decimals and must be rounded",
+            "The formula does not use the frequencies at all",
+            "Each class is replaced by its midpoint"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The actual values in a class are not all at the midpoint."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 10, 10-20: 27, 20-30: 37, 30-40: 24, 40-50: 7, 50-60: 25",
+          "question": "What is the direct-method formula for the mean of grouped data?",
           "options": [
-            "27.35",
-            "19.35",
-            "24.35",
-            "26.35"
+            "Σxᵢ / n",
+            "Σfᵢxᵢ / Σfᵢ",
+            "Σfᵢ / Σxᵢ",
+            "Σfᵢxᵢ × Σfᵢ"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Multiply each class mark by its frequency, add, and divide by the total frequency."
         },
         {
-          "question": "Find the mode of the distribution: 20-30: 16, 30-40: 29, 40-50: 22, 50-60: 21, 60-70: 12, 70-80: 44",
+          "question": "What is the class mark of the class 40–60?",
           "options": [
-            "69.21",
-            "72.21",
-            "74.21",
-            "71.21"
+            "40",
+            "60",
+            "50",
+            "20"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "(40 + 60)/2 = 50."
         },
         {
-          "question": "Find the mode of the distribution: 20-25: 10, 25-30: 10, 30-35: 35, 35-40: 6, 40-45: 6",
+          "question": "For grouped data, Σfᵢ = 50 and Σfᵢxᵢ = 2620. What is the mean?",
           "options": [
-            "32.31",
-            "29.31",
-            "30.31",
-            "34.31"
+            "50",
+            "52.4",
+            "2570",
+            "54"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2620 ÷ 50."
         },
         {
-          "question": "Find the mode of the distribution: 0-10: 6, 10-20: 22, 20-30: 10, 30-40: 43, 40-50: 30, 50-60: 5",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 17, 28, 32, 24, 19. What is the mean?",
           "options": [
-            "41.17",
-            "37.17",
-            "43.17",
-            "39.17"
+            "50",
+            "48",
+            "46.67",
+            "52"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Class marks 10, 30, 50, 70, 90. Σfx = 170 + 840 + 1600 + 1680 + 1710 = 6000; Σf = 120; mean = 50."
         },
         {
-          "question": "Find the mode of the distribution: 20-25: 37, 25-30: 8, 30-35: 15, 35-40: 12",
+          "question": "A class of width 10 has class mark 30. What is its upper limit?",
           "options": [
-            "27.8",
-            "24.8",
-            "22.8",
-            "19.8"
+            "30",
+            "40",
+            "25",
+            "35"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The class is 25–35."
         },
         {
-          "question": "Find the mode of the distribution: 10-15: 18, 15-20: 9, 20-25: 11, 25-30: 31",
+          "question": "The class marks of a table are 15, 25, 35, 45. What is the class size?",
           "options": [
-            "28.96",
-            "26.96",
-            "24.96",
-            "23.96"
+            "15",
+            "5",
+            "10",
+            "20"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The difference between consecutive class marks."
         },
         {
-          "question": "Find the mode of the distribution: 20-25: 11, 25-30: 15, 30-35: 9, 35-40: 6, 40-45: 32",
+          "question": "Classes are written 10–19, 20–29, 30–39. What are the true limits of the class 20–29?",
           "options": [
-            "42.24",
-            "39.24",
-            "40.24",
-            "37.24"
+            "19.5–29.5",
+            "20–29",
+            "20–30",
+            "19–29"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Subtract 0.5 from each lower limit and add 0.5 to each upper limit to close the gaps."
         },
         {
-          "question": "Find the mode of the distribution: 0-5: 14, 5-10: 44, 10-15: 10, 15-20: 30",
+          "question": "In the assumed mean method, Σfᵢdᵢ = 0. What is the mean?",
           "options": [
-            "7.34",
-            "10.34",
-            "4.34",
-            "2.34"
+            "0",
+            "The assumed mean a",
+            "Σfᵢ",
+            "a ÷ 2"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Mean = a + 0/Σf = a."
         }
       ]
     },
     {
       "week": 47,
-      "topic": "Statistics - Graphical Methods",
+      "topic": "Statistics - Mode of Grouped Data",
       "questions": [
         {
-          "question": "An ogive is a graph of:",
+          "question": "What is the modal class of grouped data?",
           "options": [
-            "Class marks",
-            "Cumulative frequency",
-            "Relative frequency",
-            "Frequency"
+            "The middle class",
+            "The class with the highest class mark",
+            "The class with the highest frequency",
+            "The class containing n/2"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Mode means 'most frequent'."
         },
         {
-          "question": "The intersection of 'less than' and 'more than' ogives gives:",
+          "question": "What is the formula for the mode of grouped data?",
           "options": [
-            "The mode",
-            "The range",
-            "The median",
-            "The mean"
+            "l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h",
+            "l + [(f₁ − f₀)/(f₁ − f₂)] × h",
+            "l + [(n/2 − cf)/f] × h",
+            "l + [(f₁ + f₀)/(2f₁ + f₀ + f₂)] × h"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The formula l + [(n/2 − cf)/f] × h is for the median."
         },
         {
-          "question": "In a frequency polygon, the class mark is plotted against:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 3, 7, 12, 8, 5. What is the modal class?",
           "options": [
-            "Upper limit",
-            "Frequency",
-            "Class width",
-            "Cumulative frequency"
+            "10–20",
+            "30–40",
+            "40–50",
+            "20–30"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Its frequency, 12, is the highest."
         },
         {
-          "question": "A histogram represents data using:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 3, 7, 12, 8, 5. What is the mode?",
           "options": [
-            "Separated bars",
-            "Adjacent rectangles with no gaps",
-            "A line graph",
-            "A pie chart"
+            "25",
+            "230/9 ≈ 25.56",
+            "26.25",
+            "185/7 ≈ 26.43"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "l = 20, f₁ = 12, f₀ = 7, f₂ = 8, h = 10: 20 + (5/9) × 10 = 230/9."
         },
         {
-          "question": "The x-axis of a less-than ogive represents:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 8, 12, 10, 5. What is the mode?",
           "options": [
-            "Upper class boundaries",
-            "Class marks",
-            "Frequencies",
-            "Lower class boundaries"
+            "25.5",
+            "155/6 ≈ 25.83",
+            "28",
+            "80/3 ≈ 26.67"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "l = 20, f₁ = 12, f₀ = 8, f₂ = 10: 20 + (4/6) × 10 = 80/3."
         },
         {
-          "question": "The y-axis of a cumulative frequency curve represents:",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 6, 10, 14, 12, 8. What is the mode, to 2 decimal places?",
           "options": [
-            "Cumulative frequency",
-            "Class intervals",
-            "Class marks",
-            "Frequency"
+            "52.40",
+            "53.33",
+            "50.00",
+            "56.00"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "l = 40, f₁ = 14, f₀ = 10, f₂ = 12, h = 20: 40 + (4/6) × 20 = 160/3."
         },
         {
-          "question": "The median can be found graphically using:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 9, 15, 11, 10. What is the mode?",
           "options": [
-            "Histograms only",
-            "Pie charts",
-            "Ogive curves",
-            "Bar charts"
+            "26",
+            "27.4",
+            "25",
+            "82/3 ≈ 27.33"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "l = 20, f₁ = 15, f₀ = 9, f₂ = 11: 20 + (6/10) × 10 = 26."
         },
         {
-          "question": "Find the mean of the grouped data: 5-15: 18, 15-25: 19, 25-35: 19, 35-45: 6, 45-55: 18",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 2, 5, 8, 3, 2. What is the mode?",
           "options": [
-            "31.38",
-            "28.38",
-            "29.38",
-            "27.38"
+            "24",
+            "25",
+            "23.75",
+            "22.5"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "l = 20, f₁ = 8, f₀ = 5, f₂ = 3: 20 + (3/8) × 10 = 23.75."
         },
         {
-          "question": "Find the mean of the grouped data: 0-10: 5, 10-20: 15, 20-30: 8, 30-40: 12",
+          "question": "Classes 10–15, 15–20, 20–25, 25–30, 30–35 have frequencies 3, 5, 9, 7, 6. What is the mode?",
           "options": [
-            "16.75",
-            "21.75",
-            "26.75",
-            "20.75"
+            "70/3 ≈ 23.33",
+            "22.5",
+            "23.83",
+            "24.5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "l = 20, f₁ = 9, f₀ = 5, f₂ = 7, h = 5: 20 + (4/6) × 5 = 70/3."
         },
         {
-          "question": "Find the mean of the grouped data: 0-5: 16, 5-10: 20, 10-15: 7, 15-20: 18, 20-25: 14",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 17, 28, 32, 24, 19. What is the mode, to 2 decimal places?",
           "options": [
-            "11.1",
-            "7.1",
-            "12.1",
-            "17.1"
+            "50.00",
+            "49.38",
+            "45.00",
+            "46.67"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "l = 40, f₁ = 32, f₀ = 28, f₂ = 24, h = 20: 40 + (4/12) × 20 = 140/3."
         },
         {
-          "question": "Find the mean of the grouped data: 0-10: 13, 10-20: 13, 20-30: 18, 30-40: 19, 40-50: 20",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 17, 28, 32, 24, 19. What is the modal class?",
           "options": [
-            "24.41",
-            "27.41",
-            "26.41",
-            "30.41"
+            "20–40",
+            "40–60",
+            "60–80",
+            "80–100"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Its frequency, 32, is the highest."
         },
         {
-          "question": "Find the mean of the grouped data: 5-15: 4, 15-25: 7, 25-35: 14, 35-45: 12, 45-55: 17",
+          "question": "In the mode formula, what is f₀?",
           "options": [
-            "34.74",
-            "38.74",
-            "35.74",
-            "40.74"
+            "The frequency of the first class",
+            "The frequency of the modal class",
+            "The frequency of the class just before the modal class",
+            "The frequency of the class just after the modal class"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "f₁ is the modal class, f₀ the one before and f₂ the one after."
         },
         {
-          "question": "Find the mean of the grouped data: 0-5: 4, 5-10: 13, 10-15: 7, 15-20: 17",
+          "question": "In the mode formula, what is f₂?",
           "options": [
-            "17.01",
-            "9.01",
-            "15.01",
-            "12.01"
+            "The frequency of the last class",
+            "The frequency of the class just after the modal class",
+            "The frequency of the modal class",
+            "The frequency of the class just before the modal class"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "f₂ is the frequency of the class succeeding the modal class."
         },
         {
-          "question": "Find the mean of the grouped data: 5-10: 17, 10-15: 20, 15-20: 8, 20-25: 20, 25-30: 12",
+          "question": "In the mode formula, what is h?",
           "options": [
-            "16.85",
-            "15.85",
-            "11.85",
-            "13.85"
+            "The class size",
+            "The highest frequency",
+            "The total frequency",
+            "The upper limit of the modal class"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "h is the width of each class."
         },
         {
-          "question": "Find the mean of the grouped data: 5-15: 7, 15-25: 17, 25-35: 13, 35-45: 6, 45-55: 18, 55-65: 4",
+          "question": "Classes 10–20, 20–30, 30–40, 40–50, 50–60 have frequencies 4, 6, 10, 6, 4. What is the mode?",
           "options": [
-            "37.54",
-            "35.54",
-            "31.54",
-            "33.54"
+            "30",
+            "40",
+            "10",
+            "35"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "f₀ = f₂, so the mode is the midpoint of the modal class 30–40."
         },
         {
-          "question": "Find the mean of the grouped data: 5-10: 14, 10-15: 5, 15-20: 13, 20-25: 4, 25-30: 9",
+          "question": "A shop wants to stock the most popular shoe size. Which measure should it use?",
           "options": [
-            "11.28",
-            "15.28",
-            "13.28",
-            "16.28"
+            "Mean",
+            "Median",
+            "Mode",
+            "Range"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The most popular size is the one that occurs most often."
         },
         {
-          "question": "Find the mean of the grouped data: 10-15: 15, 15-20: 9, 20-25: 18, 25-30: 13, 30-35: 19, 35-40: 4",
+          "question": "For the modal class, l = 40, f₁ = 20, f₀ = 12, f₂ = 14 and h = 10. What is the mode?",
           "options": [
-            "24.04",
-            "25.04",
-            "23.04",
-            "28.04"
+            "40 + 40/7 ≈ 45.71",
+            "44",
+            "40 + 20/7 ≈ 42.86",
+            "48"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "40 + [8/(40 − 26)] × 10 = 40 + 80/14 = 40 + 40/7."
         },
         {
-          "question": "Find the mean of the grouped data: 5-15: 3, 15-25: 12, 25-35: 14, 35-45: 14, 45-55: 12",
+          "question": "For the modal class, l = 10, f₁ = 16, f₀ = 10, f₂ = 8 and h = 5. What is the mode?",
           "options": [
-            "33.64",
-            "29.64",
-            "35.64",
-            "34.64"
+            "13",
+            "10 + 15/7 ≈ 12.14",
+            "10 + 5/7 ≈ 10.71",
+            "12.5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "10 + [6/(32 − 18)] × 5 = 10 + 30/14."
         },
         {
-          "question": "Find the mean of the grouped data: 10-20: 12, 20-30: 8, 30-40: 16, 40-50: 16, 50-60: 7",
+          "question": "If f₀ = f₂, where does the mode lie?",
           "options": [
-            "33.66",
-            "35.66",
-            "37.66",
-            "34.66"
+            "At the lower limit of the modal class",
+            "At the upper limit of the modal class",
+            "Outside the modal class",
+            "At the midpoint of the modal class"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(f₁ − f₀)/(2f₁ − 2f₀) = 1/2, so the mode is l + h/2."
         },
         {
-          "question": "Find the mean of the grouped data: 0-5: 11, 5-10: 16, 10-15: 8, 15-20: 20, 20-25: 17",
+          "question": "Where does the mode given by the formula lie?",
           "options": [
-            "15.61",
-            "11.61",
-            "13.61",
-            "17.61"
+            "Always at the class mark",
+            "Always in the class after the modal class",
+            "Within the modal class",
+            "Anywhere in the data"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Since f₁ ≥ f₀ and f₁ ≥ f₂, the fraction is between 0 and 1."
         },
         {
-          "question": "Find the mean of the grouped data: 5-15: 12, 15-25: 12, 25-35: 18, 35-45: 20",
+          "question": "What is the mode of 2, 3, 3, 5, 7, 3, 5?",
           "options": [
-            "31.42",
-            "28.42",
-            "25.42",
-            "27.42"
+            "3",
+            "5",
+            "4",
+            "7"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "3 occurs three times, more than any other value."
         },
         {
-          "question": "Find the mean of the grouped data: 5-15: 18, 15-25: 6, 25-35: 12, 35-45: 16, 45-55: 8, 55-65: 18",
+          "question": "If f₀ > f₂, the mode lies in which part of the modal class?",
           "options": [
-            "35.64",
-            "36.64",
-            "38.64",
-            "30.64"
+            "The upper half",
+            "The lower half",
+            "Exactly at the midpoint",
+            "Outside the class"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(f₁ − f₀)/(2f₁ − f₀ − f₂) < 1/2 exactly when f₀ > f₂."
         },
         {
-          "question": "Find the mean of the grouped data: 10-20: 18, 20-30: 6, 30-40: 14, 40-50: 19, 50-60: 3",
+          "question": "For the modal class, l = 60, f₁ = 25, f₀ = 15, f₂ = 20 and h = 20. What is the mode, to 2 decimal places?",
           "options": [
-            "30.17",
-            "31.17",
-            "34.17",
-            "32.17"
+            "70.00",
+            "65.00",
+            "80.00",
+            "73.33"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "60 + [10/15] × 20 = 60 + 40/3 = 220/3."
         },
         {
-          "question": "Find the mean of the grouped data: 5-10: 8, 10-15: 4, 15-20: 11, 20-25: 14, 25-30: 16",
+          "question": "Using the empirical relation 3 Median = Mode + 2 Mean, find the median when the mode is 24 and the mean is 30.",
           "options": [
-            "15.95",
-            "19.95",
-            "23.95",
-            "18.95"
+            "28",
+            "27",
+            "26",
+            "29"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "3 Median = 24 + 60 = 84."
         },
         {
-          "question": "Find the mean of the grouped data: 10-15: 8, 15-20: 6, 20-25: 8, 25-30: 20, 30-35: 13, 35-40: 13",
+          "question": "Which statement about the mode is false?",
           "options": [
-            "26.13",
-            "30.13",
-            "27.13",
-            "22.13"
+            "It is the most frequent value",
+            "For grouped data it is found from the modal class",
+            "It always equals the mean",
+            "It can be found for non-numerical data"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Mean and mode are generally different; they are equal only for special (e.g. symmetric) data."
         }
       ]
     },
     {
       "week": 48,
-      "topic": "Statistics - Ogive",
+      "topic": "Statistics - Median of Grouped Data",
       "questions": [
         {
-          "question": "A 'less than' ogive is:",
+          "question": "How is the median class of grouped data found?",
           "options": [
-            "A parabola",
-            "An increasing curve",
-            "A decreasing curve",
-            "A straight line"
+            "It is the class with the highest frequency in the table",
+            "It is always the middle class of the table, whatever the data",
+            "It is the first class whose cumulative frequency is at least n/2",
+            "It is the class with the largest class mark in the table"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The class with the highest frequency is the modal class."
         },
         {
-          "question": "A 'more than' ogive is:",
+          "question": "What is the formula for the median of grouped data?",
           "options": [
-            "A parabola",
-            "A decreasing curve",
-            "A straight line",
-            "An increasing curve"
+            "l + [(n/2 − cf)/f] × h",
+            "l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h",
+            "Σfᵢxᵢ / Σfᵢ",
+            "l + [(cf − n/2)/f] × h"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "l, f and h belong to the median class; cf is the cumulative frequency before it."
         },
         {
-          "question": "The median of grouped data using ogive is found at:",
+          "question": "In the median formula, what is cf?",
           "options": [
-            "N on the y-axis",
-            "N on the x-axis",
-            "N/2 on the x-axis",
-            "N/2 on the y-axis"
+            "The cumulative frequency of the median class itself",
+            "The frequency of the median class only",
+            "The total frequency of all the classes",
+            "The cumulative frequency of the class before the median class"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "cf counts all observations below the median class."
         },
         {
-          "question": "For drawing a less than ogive, we use:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 9, 15, 11, 10. What is the median class?",
           "options": [
-            "Frequency",
-            "Upper class limits",
-            "Class marks",
-            "Lower class limits"
+            "10–20",
+            "20–30",
+            "30–40",
+            "40–50"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "n/2 = 25. Cumulative frequencies 5, 14, 29, ...; 29 is the first that reaches 25."
         },
         {
-          "question": "For drawing a more than ogive, we use:",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 9, 15, 11, 10. What is the median?",
           "options": [
-            "Upper class limits",
-            "Frequency",
-            "Lower class limits",
-            "Class marks"
+            "26",
+            "27.4",
+            "82/3 ≈ 27.33",
+            "25"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "l = 20, cf = 14, f = 15, h = 10: 20 + (11/15) × 10 = 82/3."
         },
         {
-          "question": "Given the distribution: 20-30: 9, 30-40: 19, 40-50: 25, 50-60: 18. What is the cumulative frequency for the class 'less than 50'?",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 8, 12, 10, 5. What is the median?",
           "options": [
-            "61",
-            "53",
-            "58",
-            "48"
+            "25.5",
+            "155/6 ≈ 25.83",
+            "80/3 ≈ 26.67",
+            "25"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "n/2 = 20; cf before 20–30 is 13; 20 + (7/12) × 10 = 155/6."
         },
         {
-          "question": "Given the distribution: 0-10: 15, 10-20: 16, 20-30: 9, 30-40: 19, 40-50: 10. What is the cumulative frequency for the class 'less than 50'?",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 6, 10, 14, 12, 8. What is the median?",
           "options": [
-            "69",
-            "59",
-            "75",
-            "72"
+            "370/7 ≈ 52.86",
+            "52.4",
+            "160/3 ≈ 53.33",
+            "50"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "n/2 = 25; cf before 40–60 is 16; 40 + (9/14) × 20 = 370/7."
         },
         {
-          "question": "Given the distribution: 20-30: 20, 30-40: 4, 40-50: 5, 50-60: 13, 60-70: 18. What is the cumulative frequency for the class 'less than 40'?",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 2, 5, 8, 3, 2. What is the median?",
           "options": [
-            "34",
-            "30",
             "24",
-            "21"
+            "25",
+            "22.5",
+            "23.75"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "n/2 = 10; cf before 20–30 is 7; 20 + (3/8) × 10 = 23.75."
         },
         {
-          "question": "Given the distribution: 10-20: 9, 20-30: 5, 30-40: 18, 40-50: 24, 50-60: 14. What is the cumulative frequency for the class 'less than 40'?",
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 17, 28, 32, 24, 19. What is the median?",
           "options": [
+            "50",
+            "140/3 ≈ 46.67",
+            "49.375",
+            "48.75"
+          ],
+          "answer": "C",
+          "explanation": "n/2 = 60; cf before 40–60 is 45; 40 + (15/32) × 20 = 49.375."
+        },
+        {
+          "question": "Classes 0–20, 20–40, 40–60, 60–80, 80–100 have frequencies 17, 28, 32, 24, 19. What is the median class?",
+          "options": [
+            "40–60",
+            "20–40",
+            "60–80",
+            "0–20"
+          ],
+          "answer": "A",
+          "explanation": "n/2 = 60. Cumulative frequencies 17, 45, 77, ...; 77 is the first to reach 60."
+        },
+        {
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 9, 15, 11, 10. What are the cumulative frequencies?",
+          "options": [
+            "5, 9, 15, 11, 10",
+            "5, 14, 29, 40, 50",
+            "5, 14, 24, 35, 45",
+            "50, 45, 36, 21, 10"
+          ],
+          "answer": "B",
+          "explanation": "Add each frequency to the running total."
+        },
+        {
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50, 50–60 have frequencies 5, x, 20, 15, y, 5. The total is 60 and the median is 28.5. Find x and y.",
+          "options": [
+            "x = 7, y = 8",
+            "x = 5, y = 10",
+            "x = 10, y = 5",
+            "x = 8, y = 7"
+          ],
+          "answer": "D",
+          "explanation": "x + y = 15. Median class 20–30: 28.5 = 20 + [(30 − 5 − x)/20] × 10 gives x = 8, so y = 7."
+        },
+        {
+          "question": "A data set has a few very large values. Which measure of central tendency is usually best?",
+          "options": [
+            "Mean",
+            "Range",
+            "Median",
+            "Sum"
+          ],
+          "answer": "C",
+          "explanation": "The median is not pulled by extreme values."
+        },
+        {
+          "question": "For grouped data with n = 50, what is n/2?",
+          "options": [
+            "25",
+            "25.5",
+            "50",
+            "24"
+          ],
+          "answer": "A",
+          "explanation": "For grouped data we use n/2 directly."
+        },
+        {
+          "question": "For the median class, l = 30, n = 60, cf = 22, f = 16 and h = 10. What is the median?",
+          "options": [
+            "32",
             "35",
-            "40",
-            "24",
-            "32"
+            "38",
+            "30.5"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "30 + [(30 − 22)/16] × 10 = 35."
         },
         {
-          "question": "Given the distribution: 20-30: 24, 30-40: 5, 40-50: 6, 50-60: 7, 60-70: 15, 70-80: 15. What is the cumulative frequency for the class 'less than 80'?",
+          "question": "For the median class, l = 145, n = 51, cf = 22, f = 7 and h = 5. What is the median?",
           "options": [
-            "80",
-            "67",
-            "64",
-            "72"
+            "146",
+            "149",
+            "145.5",
+            "147.5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "145 + [(25.5 − 22)/7] × 5 = 145 + 2.5."
         },
         {
-          "question": "Given the distribution: 10-20: 22, 20-30: 15, 30-40: 6, 40-50: 10. What is the cumulative frequency for the class 'less than 40'?",
+          "question": "Classes 10–20, 20–30, 30–40, 40–50, 50–60 have frequencies 4, 6, 10, 6, 4. Which statement is true?",
           "options": [
-            "43",
-            "51",
-            "40",
-            "46"
+            "Mean = median = mode = 35",
+            "Mean > median > mode",
+            "Mean < median < mode",
+            "Only the median is 35"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The distribution is symmetric about 35."
         },
         {
-          "question": "Given the distribution: 10-20: 24, 20-30: 22, 30-40: 15, 40-50: 18, 50-60: 19. What is the cumulative frequency for the class 'less than 50'?",
+          "question": "Classes are written 1–10, 11–20, 21–30. What are the true limits of the class 11–20?",
           "options": [
-            "71",
-            "82",
-            "74",
-            "79"
+            "11–20",
+            "10–20",
+            "10.5–20.5",
+            "11–21"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Subtract 0.5 from the lower limit and add 0.5 to the upper limit."
         },
         {
-          "question": "Given the distribution: 10-20: 23, 20-30: 7, 30-40: 3, 40-50: 6. What is the cumulative frequency for the class 'less than 50'?",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 9, 15, 11, 10. What is the cumulative frequency of the class 30–40?",
           "options": [
-            "39",
-            "49",
+            "11",
             "29",
-            "33"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Given the distribution: 0-10: 22, 10-20: 22, 20-30: 6, 30-40: 5, 40-50: 24. What is the cumulative frequency for the class 'less than 50'?",
-          "options": [
-            "79",
-            "74",
-            "82",
-            "76"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Given the distribution: 20-30: 20, 30-40: 20, 40-50: 3, 50-60: 4, 60-70: 16. What is the cumulative frequency for the class 'less than 40'?",
-          "options": [
             "40",
-            "50",
-            "37",
-            "46"
+            "50"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "5 + 9 + 15 + 11 = 40."
         },
         {
-          "question": "Given the distribution: 0-10: 25, 10-20: 15, 20-30: 18, 30-40: 6, 40-50: 21. What is the cumulative frequency for the class 'less than 50'?",
+          "question": "Which measure of central tendency is the middle value of the ordered data?",
           "options": [
-            "79",
-            "91",
-            "88",
-            "85"
+            "Median",
+            "Mean",
+            "Mode",
+            "Class mark"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Half of the observations lie below the median and half above."
         },
         {
-          "question": "Given the distribution: 10-20: 15, 20-30: 22, 30-40: 24, 40-50: 14, 50-60: 12, 60-70: 13. What is the cumulative frequency for the class 'less than 30'?",
+          "question": "Classes 0–10, 10–20, 20–30, 30–40, 40–50 have frequencies 5, 8, 12, 10, 5. The mean is 25.5, the median 155/6 and the mode 80/3. Which order is correct?",
           "options": [
-            "27",
-            "37",
-            "47",
-            "43"
+            "Mode < median < mean",
+            "Median < mean < mode",
+            "Mean = median = mode",
+            "Mean < median < mode"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "25.5 < 25.83 < 26.67."
         },
         {
-          "question": "Given the distribution: 10-20: 14, 20-30: 16, 30-40: 14, 40-50: 4, 50-60: 24. What is the cumulative frequency for the class 'less than 40'?",
+          "question": "If the median class is the first class, what is cf in the formula?",
           "options": [
-            "50",
-            "34",
-            "41",
-            "44"
+            "The frequency of the first class",
+            "0",
+            "n/2",
+            "1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "No observations come before the first class."
         },
         {
-          "question": "Given the distribution: 10-20: 3, 20-30: 20, 30-40: 13, 40-50: 4. What is the cumulative frequency for the class 'less than 40'?",
+          "question": "Classes 10–15, 15–20, 20–25, 25–30, 30–35 have frequencies 3, 5, 9, 7, 6. What is the median?",
           "options": [
-            "39",
-            "36",
-            "44",
-            "41"
+            "23.83",
+            "70/3 ≈ 23.33",
+            "22.5",
+            "215/9 ≈ 23.89"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "n/2 = 15; cf before 20–25 is 8; 20 + (7/9) × 5 = 215/9."
         },
         {
-          "question": "Given the distribution: 20-30: 21, 30-40: 3, 40-50: 13, 50-60: 15, 60-70: 21. What is the cumulative frequency for the class 'less than 70'?",
+          "question": "For the median class, l = 50, n = 100, cf = 42, f = 16 and h = 10. What is the median?",
           "options": [
-            "70",
-            "78",
-            "73",
-            "65"
+            "58",
+            "55",
+            "52",
+            "50.8"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "50 + [(50 − 42)/16] × 10 = 55."
         },
         {
-          "question": "Given the distribution: 10-20: 19, 20-30: 24, 30-40: 13, 40-50: 8, 50-60: 22. What is the cumulative frequency for the class 'less than 50'?",
+          "question": "In a cumulative frequency table, what is the last cumulative frequency always equal to?",
           "options": [
-            "61",
-            "64",
-            "67",
-            "59"
+            "The total frequency n",
+            "The highest frequency",
+            "n/2",
+            "The number of classes"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "Given the distribution: 20-30: 12, 30-40: 11, 40-50: 4, 50-60: 12. What is the cumulative frequency for the class 'less than 60'?",
-          "options": [
-            "42",
-            "44",
-            "34",
-            "39"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Given the distribution: 20-30: 11, 30-40: 5, 40-50: 21, 50-60: 19, 60-70: 18. What is the cumulative frequency for the class 'less than 70'?",
-          "options": [
-            "74",
-            "69",
-            "66",
-            "71"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Given the distribution: 10-20: 20, 20-30: 13, 30-40: 9, 40-50: 16, 50-60: 15, 60-70: 11. What is the cumulative frequency for the class 'less than 70'?",
-          "options": [
-            "92",
-            "87",
-            "84",
-            "89"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Given the distribution: 20-30: 9, 30-40: 24, 40-50: 17, 50-60: 11, 60-70: 23. What is the cumulative frequency for the class 'less than 70'?",
-          "options": [
-            "78",
-            "84",
-            "74",
-            "90"
-          ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is the running total of every frequency."
         }
       ]
     },

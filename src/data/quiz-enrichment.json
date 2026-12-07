@@ -6356,48 +6356,48 @@
         ]
       },
       "44": {
-        "introduction": "Volume measures the space inside a 3D shape, while surface area covers the outside. These measurements are essential in packaging, construction, and understanding the physical world.",
+        "introduction": "Many everyday objects are made by joining two basic solids: a cone on a hemisphere, a hemisphere on a cylinder, or a cube with a hemisphere on top. To find the total surface area, add only the surfaces you can see and leave out the faces that are joined together. This week you practise deciding which surfaces count and then using the formulas for each part.",
         "learningObjectives": [
-          "Calculate volume of cubes, cuboids, and cylinders",
-          "Find surface area of 3D shapes",
-          "Apply volume and surface area formulas",
-          "Solve practical mensuration problems"
+          "Identify the visible surfaces of a combination of two solids",
+          "Use curved surface area formulas for the cylinder, cone and hemisphere",
+          "Find the slant height of a cone with Pythagoras' theorem",
+          "Calculate total surface areas of combined solids"
         ]
       },
       "45": {
-        "introduction": "Statistics and data handling help you collect, organise, and interpret information. These skills are essential for making sense of the data-rich world around us.",
+        "introduction": "Unlike surface area, the volume of a solid made by joining two solids is simply the sum of their volumes; if one solid is cut out of another, subtract. This week you use the volume formulas for the cuboid, cylinder, cone and hemisphere to find the volumes of toys, vessels, capsules and other combined shapes.",
         "learningObjectives": [
-          "Find the mean of data sets",
-          "Read and interpret graphs and charts",
-          "Calculate mean, median, and mode",
-          "Organise data in tables and frequency distributions"
+          "Recall the volume formulas for the cylinder, cone, hemisphere and cuboid",
+          "Add volumes when two solids are joined",
+          "Subtract volumes when one solid is removed from another",
+          "Solve everyday problems on the capacity of combined vessels"
         ]
       },
       "46": {
-        "introduction": "Statistics and data handling help you collect, organise, and interpret information. These skills are essential for making sense of the data-rich world around us.",
+        "introduction": "For grouped data we assume that every value in a class sits at its class mark (the midpoint). The mean is then Σfᵢxᵢ / Σfᵢ. When the class marks are large, the assumed mean method makes the arithmetic easier: choose a class mark a, find dᵢ = xᵢ − a, and use mean = a + Σfᵢdᵢ / Σfᵢ. Both methods give the same answer.",
         "learningObjectives": [
-          "Find the mode of data sets",
-          "Read and interpret graphs and charts",
-          "Calculate mean, median, and mode",
-          "Organise data in tables and frequency distributions"
+          "Find class marks of grouped data",
+          "Calculate the mean by the direct method",
+          "Calculate the mean by the assumed mean method",
+          "Find a missing frequency when the mean is known"
         ]
       },
       "47": {
-        "introduction": "Statistics and data handling help you collect, organise, and interpret information. These skills are essential for making sense of the data-rich world around us.",
+        "introduction": "The mode is the value that occurs most often. For grouped data, first find the modal class, the class with the highest frequency. Then use Mode = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h, where l is the lower limit of the modal class, h is the class size, f₁ is the modal class frequency, and f₀ and f₂ are the frequencies of the classes before and after it.",
         "learningObjectives": [
-          "Find the mean of data sets",
-          "Find the median of data sets",
-          "Read and interpret graphs and charts",
-          "Calculate mean, median, and mode"
+          "Identify the modal class",
+          "State the meaning of l, h, f₁, f₀ and f₂ in the mode formula",
+          "Calculate the mode of grouped data",
+          "Interpret the mode in everyday situations"
         ]
       },
       "48": {
-        "introduction": "Statistics and data handling help you collect, organise, and interpret information. These skills are essential for making sense of the data-rich world around us.",
+        "introduction": "The median is the middle value of the data. For grouped data, make a cumulative frequency column, find n/2, and locate the median class: the first class whose cumulative frequency is at least n/2. Then use Median = l + [(n/2 − cf)/f] × h, where cf is the cumulative frequency of the class before the median class and f is the median class frequency. This week also compares the mean, median and mode.",
         "learningObjectives": [
-          "Find the median of data sets",
-          "Read and interpret graphs and charts",
-          "Calculate mean, median, and mode",
-          "Organise data in tables and frequency distributions"
+          "Build a cumulative frequency table",
+          "Identify the median class using n/2",
+          "Calculate the median of grouped data",
+          "Choose the most suitable measure of central tendency"
         ]
       },
       "49": {
