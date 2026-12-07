@@ -11,7 +11,7 @@ export async function GET(req: Request) {
   if (!process.env.CRON_SECRET || req.headers.get("authorization") !== `Bearer ${process.env.CRON_SECRET}`) {
     return NextResponse.json({ ok: false }, { status: 401 });
   }
-  if (!pushConfigured() || process.env.NEXT_PUBLIC_PUSH_ENABLED !== "1") return NextResponse.json({ ok: false, reason: "disabled" });
+  if (!pushConfigured() || (process.env.NEXT_PUBLIC_PUSH_ENABLED ?? "").trim() !== "1") return NextResponse.json({ ok: false, reason: "disabled" });
   const subs = await allSubscriptions();
   let sent = 0, removed = 0, failed = 0;
   for (const s of subs) {

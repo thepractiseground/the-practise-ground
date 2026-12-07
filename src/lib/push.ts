@@ -9,7 +9,7 @@ const TOPICS_KEY = "tpg_reminder_topics_v1";
 
 export function pushAvailable(): boolean {
   return (
-    process.env.NEXT_PUBLIC_PUSH_ENABLED === "1" &&
+    (process.env.NEXT_PUBLIC_PUSH_ENABLED ?? "").trim() === "1" &&
     !!process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY &&
     typeof window !== "undefined" &&
     "serviceWorker" in navigator &&
