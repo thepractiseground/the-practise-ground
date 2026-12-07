@@ -73597,1025 +73597,1125 @@
     },
     {
       "week": 26,
-      "topic": "Triangles - BPT Theorem",
+      "topic": "Coordinate Geometry - The Distance Formula",
       "questions": [
         {
-          "question": "BPT states: line parallel to one side of triangle:",
+          "question": "What is the distance between P(x₁, y₁) and Q(x₂, y₂)?",
           "options": [
-            "Divides other two sides proportionally",
-            "Creates equal triangles",
-            "Is perpendicular",
-            "Bisects them"
+            "(x₂ − x₁) + (y₂ − y₁)",
+            "√[(x₂ − x₁)² + (y₂ − y₁)²]",
+            "√[(x₂ + x₁)² + (y₂ + y₁)²]",
+            "(x₂ − x₁)² + (y₂ − y₁)²"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The horizontal and vertical gaps are the legs of a right triangle; PQ is its hypotenuse."
         },
         {
-          "question": "In △ABC, DE∥BC, D on AB, E on AC:",
+          "question": "What is the distance of the point P(x, y) from the origin?",
           "options": [
-            "AD = AE",
-            "AD/AB = AE/BC",
-            "AD/DB = AE/EC",
-            "DB = EC"
+            "x + y",
+            "√(x + y)",
+            "x² + y²",
+            "√(x² + y²)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Use the distance formula with (0, 0) as the other point."
         },
         {
-          "question": "Converse of BPT: proportional division means:",
+          "question": "Find the distance between (2, 3) and (4, 1).",
           "options": [
-            "Triangle is isosceles",
-            "Line is parallel to third side",
-            "Sides are equal",
-            "Line is perpendicular"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=3, DB=9, AE=4. Find EC.",
-          "options": [
-            "13",
-            "9",
-            "15",
-            "12"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=4, DB=4, AE=6. Find EC.",
-          "options": [
-            "6",
-            "9",
-            "5",
-            "7"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=2, DB=6, AE=7. Find EC.",
-          "options": [
-            "22",
-            "21",
-            "18",
-            "24"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=3, DB=5, AE=3. Find EC.",
-          "options": [
-            "5",
-            "8",
-            "7",
-            "6"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=2, DB=4, AE=8. Find EC.",
-          "options": [
-            "18",
-            "13",
-            "15",
-            "16"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=2, DB=10, AE=3. Find EC.",
-          "options": [
-            "13",
-            "12",
-            "15",
-            "18"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=8, DB=8, AE=3. Find EC.",
-          "options": [
-            "3",
-            "1",
-            "5",
-            "6"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=8, DB=7, AE=8. Find EC.",
-          "options": [
-            "9",
-            "6",
-            "7",
-            "10"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=3, DB=9, AE=6. Find EC.",
-          "options": [
-            "15",
-            "18",
-            "21",
-            "19"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=9, DB=9, AE=4. Find EC.",
-          "options": [
-            "7",
-            "5",
-            "6",
-            "4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=2, DB=10, AE=5. Find EC.",
-          "options": [
-            "22",
-            "24",
-            "28",
-            "25"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=9, DB=9, AE=5. Find EC.",
-          "options": [
-            "8",
-            "5",
-            "6",
-            "7"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=5, DB=10, AE=3. Find EC.",
-          "options": [
-            "6",
-            "9",
-            "5",
-            "7"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=6, DB=3, AE=2. Find EC.",
-          "options": [
-            "4",
             "2",
-            "1",
-            "3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=10, DB=2, AE=10. Find EC.",
-          "options": [
+            "2√2",
             "4",
-            "3",
-            "2",
-            "1"
+            "√6"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "√[(4 − 2)² + (1 − 3)²] = √(4 + 4) = √8 = 2√2."
         },
         {
-          "question": "In △ABC, DE∥BC. AD=5, DB=8, AE=5. Find EC.",
+          "question": "Find the distance between (−5, 7) and (−1, 3).",
           "options": [
+            "4√2",
             "8",
-            "10",
-            "6",
-            "9"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=8, DB=4, AE=8. Find EC.",
-          "options": [
-            "7",
-            "6",
-            "5",
-            "4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=8, DB=3, AE=8. Find EC.",
-          "options": [
-            "5",
-            "3",
-            "6",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=2, DB=7, AE=4. Find EC.",
-          "options": [
-            "13",
-            "12",
-            "14",
-            "15"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=10, DB=5, AE=6. Find EC.",
-          "options": [
-            "6",
-            "5",
-            "1",
-            "3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=2, DB=4, AE=5. Find EC.",
-          "options": [
-            "9",
-            "10",
-            "12",
-            "13"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In △ABC, DE∥BC. AD=6, DB=4, AE=6. Find EC.",
-          "options": [
             "4",
-            "6",
+            "2√2"
+          ],
+          "answer": "A",
+          "explanation": "√[(−1 + 5)² + (3 − 7)²] = √(16 + 16) = √32 = 4√2."
+        },
+        {
+          "question": "Find the distance between (a, b) and (−a, −b).",
+          "options": [
+            "√(a² + b²)",
+            "2(a + b)",
+            "2√(a² + b²)",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "√[(−2a)² + (−2b)²] = √(4a² + 4b²) = 2√(a² + b²)."
+        },
+        {
+          "question": "Find the distance between (0, 0) and (36, 15).",
+          "options": [
+            "39",
+            "51",
+            "21",
+            "√51"
+          ],
+          "answer": "A",
+          "explanation": "√(36² + 15²) = √(1296 + 225) = √1521 = 39."
+        },
+        {
+          "question": "Find the distance between (3, 4) and the origin.",
+          "options": [
             "7",
+            "√7",
+            "25",
             "5"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√(9 + 16) = √25 = 5."
+        },
+        {
+          "question": "Find the distance between (−3, 0) and (5, 0).",
+          "options": [
+            "2",
+            "8",
+            "√34",
+            "64"
+          ],
+          "answer": "B",
+          "explanation": "Both points lie on the x-axis, so the distance is |5 − (−3)| = 8."
+        },
+        {
+          "question": "Find the distance between (1, −2) and (1, 6).",
+          "options": [
+            "4",
+            "√65",
+            "8",
+            "6"
+          ],
+          "answer": "C",
+          "explanation": "The points have the same x-coordinate, so the distance is |6 − (−2)| = 8."
+        },
+        {
+          "question": "Find the distance between (−6, 7) and (−1, −5).",
+          "options": [
+            "12",
+            "13",
+            "√145",
+            "17"
+          ],
+          "answer": "B",
+          "explanation": "√[5² + (−12)²] = √(25 + 144) = √169 = 13."
+        },
+        {
+          "question": "Find the distance between (2, −3) and (−1, 1).",
+          "options": [
+            "5",
+            "√7",
+            "√5",
+            "7"
+          ],
+          "answer": "A",
+          "explanation": "√[(−3)² + 4²] = √25 = 5."
+        },
+        {
+          "question": "Find the distance between (7, −4) and (−5, 1).",
+          "options": [
+            "12",
+            "√13",
+            "15",
+            "13"
+          ],
+          "answer": "D",
+          "explanation": "√[(−12)² + 5²] = √169 = 13."
+        },
+        {
+          "question": "Find x if the distance between (x, 4) and (2, 1) is 5.",
+          "options": [
+            "6 only",
+            "−2 only",
+            "6 or −2",
+            "3 or 1"
+          ],
+          "answer": "C",
+          "explanation": "(x − 2)² + 9 = 25 gives (x − 2)² = 16, so x − 2 = ±4."
+        },
+        {
+          "question": "Find y if the distance between P(2, −3) and Q(10, y) is 10.",
+          "options": [
+            "3 or −9",
+            "3 only",
+            "−3 or 9",
+            "7 or −13"
+          ],
+          "answer": "A",
+          "explanation": "64 + (y + 3)² = 100 gives (y + 3)² = 36, so y = 3 or −9."
+        },
+        {
+          "question": "Find the distance between (a sin θ, 0) and (0, a cos θ).",
+          "options": [
+            "a²",
+            "a",
+            "a(sin θ + cos θ)",
+            "√a"
+          ],
+          "answer": "B",
+          "explanation": "√(a² sin² θ + a² cos² θ) = √(a²) = a, using sin² θ + cos² θ = 1."
+        },
+        {
+          "question": "Which point is closer to the origin: A(3, 4) or B(−5, 1)?",
+          "options": [
+            "B, at distance √26",
+            "A, at distance 7",
+            "They are equally far",
+            "A, at distance 5"
+          ],
+          "answer": "D",
+          "explanation": "OA = 5 and OB = √26 ≈ 5.1."
+        },
+        {
+          "question": "Town B is 3 km east and 4 km north of town A. A straight road joins them. How long is it?",
+          "options": [
+            "7 km",
+            "1 km",
+            "5 km",
+            "12 km"
+          ],
+          "answer": "C",
+          "explanation": "Place A at (0, 0) and B at (3, 4): AB = √(9 + 16) = 5 km."
+        },
+        {
+          "question": "Find the distance between (−1, −1) and (2, 3).",
+          "options": [
+            "5",
+            "√7",
+            "4",
+            "√13"
+          ],
+          "answer": "A",
+          "explanation": "√(3² + 4²) = 5."
+        },
+        {
+          "question": "Find the distance between (0, 5) and (−5, 0).",
+          "options": [
+            "10",
+            "5√2",
+            "5",
+            "√10"
+          ],
+          "answer": "B",
+          "explanation": "√(25 + 25) = √50 = 5√2."
+        },
+        {
+          "question": "Find the distance between (1, 1) and (−2, −3).",
+          "options": [
+            "√5",
+            "7",
+            "√17",
+            "5"
+          ],
+          "answer": "D",
+          "explanation": "√[(−3)² + (−4)²] = 5."
+        },
+        {
+          "question": "The distance of (k, 3) from the origin is 5. What can k be?",
+          "options": [
+            "4 or −4",
+            "4 only",
+            "2 or −2",
+            "√34"
+          ],
+          "answer": "A",
+          "explanation": "k² + 9 = 25 gives k² = 16."
+        },
+        {
+          "question": "Find the distance between (4, 5) and (4, −3).",
+          "options": [
+            "2",
+            "√80",
+            "8",
+            "64"
+          ],
+          "answer": "C",
+          "explanation": "Same x-coordinate: |5 − (−3)| = 8."
+        },
+        {
+          "question": "Find the distance between (−2, −3) and (3, 9).",
+          "options": [
+            "5",
+            "12",
+            "13",
+            "√26"
+          ],
+          "answer": "C",
+          "explanation": "√(5² + 12²) = √169 = 13."
+        },
+        {
+          "question": "Which formula gives the distance between two points on the x-axis, (x₁, 0) and (x₂, 0)?",
+          "options": [
+            "|x₂ − x₁|",
+            "x₂ + x₁",
+            "√(x₂² + x₁²)",
+            "(x₂ − x₁)²"
+          ],
+          "answer": "A",
+          "explanation": "The vertical gap is 0, so the formula reduces to √[(x₂ − x₁)²] = |x₂ − x₁|."
+        },
+        {
+          "question": "Find the distance between (5, −2) and (−3, 4).",
+          "options": [
+            "√20",
+            "14",
+            "8",
+            "10"
+          ],
+          "answer": "D",
+          "explanation": "√[(−8)² + 6²] = √100 = 10."
         }
       ]
     },
     {
       "week": 27,
-      "topic": "Triangles - Pythagoras Theorem",
+      "topic": "Coordinate Geometry - Using the Distance Formula",
       "questions": [
         {
-          "question": "Right triangle: hypotenuse 10, one leg 8. Other leg?",
+          "question": "Are the points (1, 5), (2, 3) and (−2, −11) collinear?",
           "options": [
-            "9",
-            "6",
-            "5",
-            "7"
+            "Yes, because they all have different x-coordinates",
+            "No, because no distance equals the sum of the other two",
+            "Yes, because the distances are all whole numbers",
+            "No, because one point has negative coordinates"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The distances are √5, √212 and √265. √5 + √212 ≈ 16.8 ≠ √265 ≈ 16.3, so they do not lie on one line."
         },
         {
-          "question": "Right triangle legs 15 and 36. Hypotenuse?",
+          "question": "Three points A, B and C are collinear (with B between A and C) exactly when:",
           "options": [
-            "40",
-            "41",
-            "39",
-            "36"
+            "AB = BC = AC",
+            "AB × BC = AC",
+            "AB + BC = AC",
+            "AB² + BC² = AC²"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "If B lies on the segment AC, the two shorter distances add up to the longest."
         },
         {
-          "question": "Right triangle legs 24 and 45. Hypotenuse?",
+          "question": "Are (1, −1), (5, 2) and (9, 5) collinear?",
           "options": [
-            "52",
-            "53",
-            "51",
-            "48"
+            "No, since the distances are 5, 5 and 10",
+            "Yes, since 5 + 5 = 10",
+            "No, since 5 ≠ 10",
+            "Yes, since the points have odd x-coordinates"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "AB = √(16 + 9) = 5, BC = 5, AC = √(64 + 36) = 10, and AB + BC = AC."
         },
         {
-          "question": "Right triangle legs 21 and 72. Hypotenuse?",
+          "question": "What kind of triangle has vertices (5, −2), (6, 4) and (7, −2)?",
           "options": [
-            "74",
-            "73",
-            "72",
-            "75"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Right triangle legs 9 and 40. Hypotenuse?",
-          "options": [
-            "43",
-            "41",
-            "39",
-            "40"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Right triangle legs 18 and 24. Hypotenuse?",
-          "options": [
-            "30",
-            "28",
-            "32",
-            "27"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Right triangle legs 10 and 24. Hypotenuse?",
-          "options": [
-            "24",
-            "28",
-            "26",
-            "27"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Right triangle: hypotenuse 40, one leg 32. Other leg?",
-          "options": [
-            "21",
-            "22",
-            "24",
-            "27"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Right triangle legs 30 and 40. Hypotenuse?",
-          "options": [
-            "50",
-            "48",
-            "53",
-            "52"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Right triangle: hypotenuse 58, one leg 42. Other leg?",
-          "options": [
-            "41",
-            "43",
-            "40",
-            "39"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Hypotenuse² = :",
-          "options": [
-            "Sum of squares of other two sides",
-            "Sum of sides",
-            "Difference of squares",
-            "Product"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Sides 5,12,13 → triangle is:",
-          "options": [
-            "Right-angled",
-            "Acute",
-            "Equilateral",
-            "Obtuse"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If a²+b²>c², triangle is:",
-          "options": [
-            "Right",
-            "Acute",
             "Isosceles",
-            "Obtuse"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If a²+b²<c², triangle is:",
-          "options": [
-            "Acute",
             "Equilateral",
-            "Obtuse",
-            "Right"
+            "Right-angled with unequal legs",
+            "Scalene"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Sides: √37, √37 and 2. Two sides are equal."
         },
         {
-          "question": "Rectangle sides 6,8 → diagonal:",
+          "question": "Is the triangle with vertices A(1, 2), B(4, 6) and C(8, 3) right-angled?",
+          "options": [
+            "No: all sides are different",
+            "Yes: AB = BC = AC",
+            "No: it is equilateral",
+            "Yes: AB² + BC² = AC²"
+          ],
+          "answer": "D",
+          "explanation": "AB² = 25, BC² = 25, AC² = 50. Since 25 + 25 = 50, the angle at B is 90°. It is also isosceles."
+        },
+        {
+          "question": "Which point on the x-axis is equidistant from (2, −5) and (−2, 9)?",
+          "options": [
+            "(7, 0)",
+            "(0, 2)",
+            "(−7, 0)",
+            "(−2, 0)"
+          ],
+          "answer": "C",
+          "explanation": "(x − 2)² + 25 = (x + 2)² + 81 gives −8x = 56, so x = −7."
+        },
+        {
+          "question": "Which point on the y-axis is equidistant from A(6, 5) and B(−4, 3)?",
+          "options": [
+            "(0, 9)",
+            "(0, −9)",
+            "(0, 4)",
+            "(9, 0)"
+          ],
+          "answer": "A",
+          "explanation": "36 + (y − 5)² = 16 + (y − 3)² gives −4y = −36, so y = 9."
+        },
+        {
+          "question": "Do (−1, −2), (1, 0), (−1, 2) and (−3, 0) form a square?",
+          "options": [
+            "No: the sides are unequal",
+            "Yes: four equal sides and two equal diagonals",
+            "No: it is a rhombus that is not a square",
+            "Yes: but only because the points are symmetric"
+          ],
+          "answer": "B",
+          "explanation": "Each side is √8 and each diagonal is 4. Equal sides and equal diagonals mean a square."
+        },
+        {
+          "question": "Do (−3, 5), (3, 1), (0, 3) and (−1, −4) form a quadrilateral?",
+          "options": [
+            "Yes, they form a square with equal sides",
+            "Yes, they form a parallelogram",
+            "Yes, they form a rhombus with equal sides",
+            "No, because (−3, 5), (0, 3) and (3, 1) are collinear"
+          ],
+          "answer": "D",
+          "explanation": "Distances √13 + √13 = √52 = 2√13, so (0, 3) lies on the segment joining the other two. Three collinear points cannot form a quadrilateral."
+        },
+        {
+          "question": "What figure do (4, 5), (7, 6), (4, 3) and (1, 2) form, taken in order?",
+          "options": [
+            "A square",
+            "A rectangle",
+            "A parallelogram",
+            "A rhombus"
+          ],
+          "answer": "C",
+          "explanation": "Opposite sides are equal (√10 and √18), adjacent sides differ, and the diagonals differ (2 and √52). So it is a parallelogram, but not a rectangle or rhombus."
+        },
+        {
+          "question": "If the point (x, y) is equidistant from (3, 6) and (−3, 4), which relation holds?",
+          "options": [
+            "3x + y = 5",
+            "x + 3y = 5",
+            "3x − y = 5",
+            "x − 3y = 5"
+          ],
+          "answer": "A",
+          "explanation": "(x − 3)² + (y − 6)² = (x + 3)² + (y − 4)² gives −12x − 4y = −20, so 3x + y = 5."
+        },
+        {
+          "question": "Q(0, 1) is equidistant from P(5, −3) and R(x, 6). What can x be?",
+          "options": [
+            "4 only",
+            "4 or −4",
+            "5 or −5",
+            "0"
+          ],
+          "answer": "B",
+          "explanation": "PQ² = 25 + 16 = 41 and QR² = x² + 25. So x² = 16."
+        },
+        {
+          "question": "A(3, 2) and B(−2, 1) are two vertices. Which third point C makes △ABC isosceles with CA = CB?",
+          "options": [
+            "Only the midpoint of AB itself",
+            "Only the origin, since it is fixed",
+            "Any point on the line through A and B",
+            "Any point on the perpendicular bisector of AB"
+          ],
+          "answer": "D",
+          "explanation": "Points equidistant from A and B lie on the perpendicular bisector of AB."
+        },
+        {
+          "question": "For which value of k are A(3, 0), B(6, 4) and C(−1, k) such that AB = AC?",
+          "options": [
+            "3 or −3",
+            "5 only",
+            "4 or −4",
+            "0"
+          ],
+          "answer": "A",
+          "explanation": "AB = 5. AC² = 16 + k² = 25 gives k = ±3."
+        },
+        {
+          "question": "The vertices of a triangle are (0, 0), (4, 0) and (2, 2√3). What kind of triangle is it?",
+          "options": [
+            "Isosceles but not equilateral",
+            "Right-angled",
+            "Equilateral",
+            "Scalene"
+          ],
+          "answer": "C",
+          "explanation": "Each side is 4: 4, √(4 + 12) = 4 and √(4 + 12) = 4."
+        },
+        {
+          "question": "What is the perimeter of the triangle with vertices (0, 4), (0, 0) and (3, 0)?",
           "options": [
             "7",
-            "48",
-            "14",
-            "10"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Ladder 13m, foot 5m from wall. Height:",
-          "options": [
-            "12 m",
-            "8 m",
-            "10 m",
-            "14 m"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Sides 9,12,15 form a:",
-          "options": [
-            "Right triangle",
-            "Obtuse triangle",
-            "Acute triangle",
-            "Not a triangle"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Diagonal of square with side 10:",
-          "options": [
             "10",
-            "5√2",
-            "20",
-            "10√2"
+            "12",
+            "5"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Sides 4, 3 and √(9 + 16) = 5. Perimeter = 12."
         },
         {
-          "question": "In right △ with legs 9 and 12, hypotenuse =",
+          "question": "ABCD has A(1, 1), B(4, 1), C(4, 3), D(1, 3). What is it?",
           "options": [
-            "15",
-            "10",
-            "21",
-            "18"
+            "A rectangle",
+            "A square",
+            "A rhombus",
+            "A trapezium only"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Opposite sides are 3 and 2 and the diagonals are both √13: a rectangle that is not a square."
         },
         {
-          "question": "In right △ with hypotenuse 25, leg 7, other leg =",
+          "question": "A rhombus is identified from distances by:",
           "options": [
-            "20",
-            "24",
-            "18",
-            "22"
+            "four equal sides and equal diagonals",
+            "equal diagonals only",
+            "two pairs of unequal sides",
+            "four equal sides and unequal diagonals"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Equal sides with equal diagonals would make it a square."
         },
         {
-          "question": "In right △ with legs 20 and 21, hypotenuse =",
+          "question": "The centre of a circle is (2a, a − 7) and it passes through (11, −9). Its diameter is 10√2. What can a be?",
           "options": [
-            "28",
-            "29",
-            "30",
-            "41"
+            "5 only",
+            "3 or 5",
+            "3 only",
+            "−3 or −5"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Radius² = 50: (2a − 11)² + (a − 7 + 9)² = 50 gives 5a² − 40a + 75 = 0, so a² − 8a + 15 = 0 and a = 3 or 5."
         },
         {
-          "question": "In right △ with hypotenuse 10, leg 6, other leg =",
+          "question": "Which point is equidistant from (0, 0), (4, 0) and (0, 6)?",
           "options": [
-            "8",
-            "4",
+            "(4, 6)",
+            "(1, 1)",
+            "(2, 2)",
+            "(2, 3)"
+          ],
+          "answer": "D",
+          "explanation": "(2, 3) is √13 from each point. It is the midpoint of the hypotenuse of the right triangle."
+        },
+        {
+          "question": "Ayush walks from A(1, 1) to B(4, 5) and then to C(10, 5). How far does he walk?",
+          "options": [
+            "√97 units",
+            "11 units",
+            "10 units",
+            "12 units"
+          ],
+          "answer": "B",
+          "explanation": "AB = 5 and BC = 6, so the total is 11. (The straight-line distance AC = √97 would be shorter.)"
+        },
+        {
+          "question": "Is (0, 0), (5, 5) and (−5, 5) a right-angled triangle?",
+          "options": [
+            "Yes, with the right angle at the origin",
+            "No, it is equilateral",
+            "Yes, with the right angle at (5, 5)",
+            "No, it is scalene"
+          ],
+          "answer": "A",
+          "explanation": "Sides √50, √50 and 10. 50 + 50 = 100, so the right angle is opposite the side of length 10, at (0, 0)."
+        },
+        {
+          "question": "Points P(−1, 0), Q(3, 1), R(2, 2) and S(−2, 1) form which figure?",
+          "options": [
+            "A square",
+            "A rectangle",
+            "A parallelogram",
+            "A rhombus"
+          ],
+          "answer": "C",
+          "explanation": "PQ = RS = √17 and QR = SP = √2, but the diagonals PR = √13 and QS = 5 differ, and adjacent sides differ."
+        },
+        {
+          "question": "What is the radius of the circle with centre (−1, 2) passing through (2, 6)?",
+          "options": [
+            "5",
+            "√13",
             "7",
-            "9"
+            "25"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "√(3² + 4²) = 5."
         },
         {
-          "question": "Diagonal of rectangle 9×12 =",
+          "question": "Which test shows that A, B and C are not collinear?",
           "options": [
-            "15",
-            "10.5",
-            "18",
-            "21"
+            "All three distances are equal to zero",
+            "The largest distance equals the sum of the other two",
+            "Two of the points coincide",
+            "The largest distance is less than the sum of the other two"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "Is 8,15,17 a Pythagorean triple?",
-          "options": [
-            "Only if scaled",
-            "Cannot tell",
-            "No",
-            "Yes"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In right △ with legs 15 and 20, hypotenuse =",
-          "options": [
-            "25",
-            "20",
-            "30",
-            "35"
-          ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "If the longest side is shorter than the sum of the other two, the points form a genuine triangle."
         }
       ]
     },
     {
       "week": 28,
-      "topic": "Triangles - Areas",
+      "topic": "Coordinate Geometry - The Section Formula",
       "questions": [
         {
-          "question": "△ABC~△DEF, sides ratio 2:4. Area △ABC=144cm². Area △DEF?",
+          "question": "The point dividing the join of (x₁, y₁) and (x₂, y₂) internally in the ratio m₁ : m₂ is:",
           "options": [
-            "581 cm²",
-            "596 cm²",
-            "556 cm²",
-            "576 cm²"
+            "((m₁x₁ + m₂x₂)/(m₁ + m₂), (m₁y₁ + m₂y₂)/(m₁ + m₂))",
+            "((m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂))",
+            "((m₁x₂ − m₂x₁)/(m₁ − m₂), (m₁y₂ − m₂y₁)/(m₁ − m₂))",
+            "((x₁ + x₂)/2, (y₁ + y₂)/2)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Each ratio number multiplies the coordinate of the far end: m₁ goes with (x₂, y₂)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 3:1. Area △ABC=144cm². Area △DEF?",
+          "question": "What are the coordinates of the midpoint of the join of (x₁, y₁) and (x₂, y₂)?",
           "options": [
-            "16 cm²",
-            "11 cm²",
-            "36 cm²",
-            "21 cm²"
+            "((x₂ − x₁)/2, (y₂ − y₁)/2)",
+            "(x₁ + x₂, y₁ + y₂)",
+            "((x₁ + y₁)/2, (x₂ + y₂)/2)",
+            "((x₁ + x₂)/2, (y₁ + y₂)/2)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The midpoint divides the segment in the ratio 1 : 1."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 2:1. Area △ABC=100cm². Area △DEF?",
+          "question": "Find the point dividing the join of (−1, 7) and (4, −3) in the ratio 2 : 3.",
           "options": [
-            "35 cm²",
-            "5 cm²",
-            "25 cm²",
-            "15 cm²"
+            "(2, 1)",
+            "(1.5, 2)",
+            "(1, 3)",
+            "(3, 1)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "x = (2 × 4 + 3 × (−1))/5 = 1 and y = (2 × (−3) + 3 × 7)/5 = 3."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 3:6. Area △ABC=36cm². Area △DEF?",
+          "question": "Find the point dividing the join of (4, −3) and (8, 5) in the ratio 3 : 1.",
           "options": [
-            "149 cm²",
-            "144 cm²",
-            "154 cm²",
-            "134 cm²"
+            "(7, 3)",
+            "(5, −1)",
+            "(6, 1)",
+            "(7, 1)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "x = (3 × 8 + 1 × 4)/4 = 7 and y = (3 × 5 + 1 × (−3))/4 = 3."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:4. Area △ABC=81cm². Area △DEF?",
+          "question": "What is the midpoint of the join of (2, −6) and (−4, 8)?",
           "options": [
-            "1306 cm²",
-            "1301 cm²",
-            "1291 cm²",
-            "1296 cm²"
+            "(1, −1)",
+            "(−1, 1)",
+            "(−3, 7)",
+            "(−1, 2)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "((2 − 4)/2, (−6 + 8)/2) = (−1, 1)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 6:5. Area △ABC=36cm². Area △DEF?",
+          "question": "What is the midpoint of the join of (−5, 3) and (7, −9)?",
           "options": [
-            "5 cm²",
-            "35 cm²",
-            "25 cm²",
-            "15 cm²"
+            "(6, −6)",
+            "(−1, 3)",
+            "(2, −3)",
+            "(1, −3)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "((−5 + 7)/2, (3 − 9)/2) = (1, −3)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:3. Area △ABC=144cm². Area △DEF?",
+          "question": "Find the points of trisection of the join of (4, −1) and (−2, −3).",
           "options": [
-            "1296 cm²",
-            "1301 cm²",
-            "1291 cm²",
-            "1306 cm²"
+            "(2, −5/3) and (0, −7/3)",
+            "(1, −2) and (−1, −2)",
+            "(2, −2) and (0, −2)",
+            "(3, −4/3) and (−1, −8/3)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The trisection points divide the segment in the ratios 1 : 2 and 2 : 1."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:4. Area △ABC=25cm². Area △DEF?",
+          "question": "In what ratio does (−1, 6) divide the join of (−3, 10) and (6, −8)?",
           "options": [
-            "400 cm²",
-            "410 cm²",
-            "420 cm²",
-            "380 cm²"
+            "7 : 2",
+            "1 : 3",
+            "2 : 7",
+            "2 : 5"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Take the ratio as k : 1: (6k − 3)/(k + 1) = −1 gives 7k = 2, so k = 2/7."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:5. Area △ABC=64cm². Area △DEF?",
+          "question": "In what ratio does the x-axis divide the join of A(1, −5) and B(−4, 5)?",
           "options": [
-            "1595 cm²",
-            "1580 cm²",
-            "1600 cm²",
-            "1590 cm²"
+            "1 : 2",
+            "2 : 1",
+            "1 : 1",
+            "5 : 4"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "On the x-axis y = 0: (5k − 5)/(k + 1) = 0 gives k = 1. The point is (−3/2, 0)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 2:1. Area △ABC=36cm². Area △DEF?",
+          "question": "In what ratio does the y-axis divide the join of (5, −6) and (−1, −4)?",
           "options": [
-            "9 cm²",
-            "19 cm²",
-            "4 cm²",
-            "14 cm²"
+            "5 : 1",
+            "1 : 5",
+            "6 : 1",
+            "1 : 6"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "On the y-axis x = 0: (−k + 5)/(k + 1) = 0 gives k = 5. The point is (0, −13/3)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:6. Area △ABC=36cm². Area △DEF?",
+          "question": "If (1, 2), (4, y), (x, 6) and (3, 5) are the vertices of a parallelogram taken in order, what are x and y?",
           "options": [
-            "1306 cm²",
-            "1291 cm²",
-            "1301 cm²",
-            "1296 cm²"
+            "x = 3, y = 6",
+            "x = 6, y = 1",
+            "x = 2, y = 3",
+            "x = 6, y = 3"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The diagonals bisect each other: ((1 + x)/2, 4) = ((4 + 3)/2, (y + 5)/2). So x = 6 and y = 3."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 6:3. Area △ABC=16cm². Area △DEF?",
+          "question": "A is (−2, 2) and C is (2, 8). P divides AC so that AP = (3/7)AC. What is P?",
           "options": [
-            "4 cm²",
-            "24 cm²",
-            "9 cm²",
-            "14 cm²"
+            "(2/7, 32/7)",
+            "(−2/7, 32/7)",
+            "(−2/7, 20/7)",
+            "(−6/7, 26/7)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "AP : PC = 3 : 4. x = (3 × 2 + 4 × (−2))/7 = −2/7, y = (3 × 8 + 4 × 2)/7 = 32/7."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 3:5. Area △ABC=36cm². Area △DEF?",
+          "question": "If A(2, −2) and B(−7, 4), which point is one of the points of trisection of AB?",
           "options": [
-            "110 cm²",
-            "90 cm²",
-            "80 cm²",
-            "100 cm²"
+            "(−2, 1)",
+            "(0, 1)",
+            "(−5, 2)",
+            "(−1, 0)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Ratio 1 : 2 gives ((−7 + 4)/3, (4 − 4)/3) = (−1, 0). The other is (−4, 2)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 4:5. Area △ABC=144cm². Area △DEF?",
+          "question": "If the midpoint of the join of (3, 4) and (k, 7) is (x, y) with 2x + 2y + 1 = 0, what is k?",
           "options": [
-            "235 cm²",
-            "205 cm²",
-            "230 cm²",
-            "225 cm²"
+            "15",
+            "−15",
+            "−22",
+            "−8"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x = (3 + k)/2 and y = 11/2. Then (3 + k) + 11 + 1 = 0, so k = −15."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 6:3. Area △ABC=144cm². Area △DEF?",
+          "question": "If (2, 3) is the midpoint of the join of (a, 5) and (7, b), what are a and b?",
           "options": [
-            "36 cm²",
-            "46 cm²",
-            "56 cm²",
-            "41 cm²"
+            "a = −3, b = 1",
+            "a = 3, b = −1",
+            "a = −3, b = −1",
+            "a = 9, b = 8"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "(a + 7)/2 = 2 gives a = −3; (5 + b)/2 = 3 gives b = 1."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:2. Area △ABC=100cm². Area △DEF?",
+          "question": "Find the coordinates of the points dividing the join of A(−2, 2) and B(2, 8) into four equal parts. Which is the middle one?",
           "options": [
-            "410 cm²",
-            "420 cm²",
-            "400 cm²",
-            "380 cm²"
+            "(−1, 3.5)",
+            "(1, 6.5)",
+            "(0, 5)",
+            "(0, 4)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The middle point is the midpoint: ((−2 + 2)/2, (2 + 8)/2) = (0, 5)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 5:3. Area △ABC=25cm². Area △DEF?",
+          "question": "The centre of a circle is (2, −3) and one end of a diameter is (1, 4). What is the other end?",
           "options": [
-            "9 cm²",
-            "4 cm²",
-            "14 cm²",
-            "19 cm²"
+            "(3, −10)",
+            "(1, −7)",
+            "(−3, 10)",
+            "(3, 1)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The centre is the midpoint: (1 + x)/2 = 2 gives x = 3; (4 + y)/2 = −3 gives y = −10."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 2:1. Area △ABC=144cm². Area △DEF?",
+          "question": "Find the point on the x-axis that divides the join of (2, −3) and (5, 6) internally. In what ratio?",
           "options": [
-            "46 cm²",
-            "36 cm²",
-            "41 cm²",
-            "56 cm²"
+            "2 : 1",
+            "3 : 6",
+            "1 : 3",
+            "1 : 2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(6k − 3)/(k + 1) = 0 gives k = 1/2, so the ratio is 1 : 2. The point is (3, 0)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:6. Area △ABC=81cm². Area △DEF?",
+          "question": "A(4, 2), B(6, 5) and C(1, 4) are vertices of △ABC. What are the coordinates of the midpoint D of BC?",
           "options": [
-            "2916 cm²",
-            "2926 cm²",
-            "2921 cm²",
-            "2906 cm²"
+            "(5, 7/2)",
+            "(7/2, 9/2)",
+            "(5/2, 3)",
+            "(7, 9)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "D = ((6 + 1)/2, (5 + 4)/2) = (7/2, 9/2)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 4:3. Area △ABC=64cm². Area △DEF?",
+          "question": "Using the same triangle, the point P on AD with AP : PD = 2 : 1 is the centroid. What is P?",
           "options": [
-            "56 cm²",
-            "46 cm²",
-            "36 cm²",
-            "41 cm²"
+            "(4, 4)",
+            "(11/2, 11/2)",
+            "(11/3, 11/3)",
+            "(3, 11/3)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "P = ((2 × 7/2 + 4)/3, (2 × 9/2 + 2)/3) = (11/3, 11/3)."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 4:2. Area △ABC=64cm². Area △DEF?",
+          "question": "What are the coordinates of the centroid of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃)?",
           "options": [
-            "21 cm²",
-            "36 cm²",
-            "11 cm²",
-            "16 cm²"
+            "((x₁ + x₂ + x₃)/2, (y₁ + y₂ + y₃)/2)",
+            "((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)",
+            "(x₁ + x₂ + x₃, y₁ + y₂ + y₃)",
+            "((x₁ + x₂)/3, (y₁ + y₂)/3)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The centroid divides each median in the ratio 2 : 1, which gives the average of the three vertices."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 2:5. Area △ABC=100cm². Area △DEF?",
+          "question": "In what ratio does P(4, m) divide the join of A(2, 3) and B(6, −3)? Also find m.",
           "options": [
-            "625 cm²",
-            "635 cm²",
-            "645 cm²",
-            "630 cm²"
+            "1 : 1, and m = 0",
+            "1 : 2, and m = 1",
+            "2 : 1, and m = −1",
+            "1 : 3, and m = 3/2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x: (6k + 2)/(k + 1) = 4 gives k = 1. Then m = (−3 + 3)/2 = 0."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 4:6. Area △ABC=100cm². Area △DEF?",
+          "question": "If P(9a − 2, −b) divides the join of A(3a + 1, −3) and B(8a, 5) in the ratio 3 : 1, what are a and b?",
           "options": [
-            "205 cm²",
-            "230 cm²",
-            "235 cm²",
-            "225 cm²"
+            "a = −1, b = 3",
+            "a = 3, b = 1",
+            "a = 1, b = 3",
+            "a = 1, b = −3"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "x: (24a + 3a + 1)/4 = 9a − 2 gives 27a + 1 = 36a − 8, so a = 1. y: (15 − 3)/4 = 3 = −b, so b = −3."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 1:3. Area △ABC=100cm². Area △DEF?",
+          "question": "A line meets the y-axis and x-axis at P and Q. If (2, −5) is the midpoint of PQ, what are P and Q?",
           "options": [
-            "920 cm²",
-            "880 cm²",
-            "910 cm²",
-            "900 cm²"
+            "P(0, −5), Q(2, 0)",
+            "P(0, 10), Q(−4, 0)",
+            "P(0, −10), Q(4, 0)",
+            "P(4, 0), Q(0, −10)"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "P = (0, p) and Q = (q, 0). The midpoint gives q/2 = 2 and p/2 = −5."
         },
         {
-          "question": "△ABC~△DEF, sides ratio 3:1. Area △ABC=81cm². Area △DEF?",
+          "question": "The midpoint of AB is (0, 0) and A is (3, −4). What is B?",
           "options": [
-            "14 cm²",
-            "9 cm²",
-            "4 cm²",
-            "19 cm²"
+            "(−3, 4)",
+            "(3, 4)",
+            "(−3, −4)",
+            "(6, −8)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(3 + x)/2 = 0 and (−4 + y)/2 = 0 give B = (−3, 4)."
         }
       ]
     },
     {
       "week": 29,
-      "topic": "Trigonometry - Ratios",
+      "topic": "Coordinate Geometry - Mixed Problems",
       "questions": [
         {
-          "question": "sin 30° = ?",
+          "question": "Three vertices of parallelogram ABCD are A(1, 2), B(4, 3) and C(6, 6). What is D?",
           "options": [
-            "1/2",
-            "√3/2",
-            "1/√2",
-            "1"
+            "(9, 7)",
+            "(−1, 1)",
+            "(3, 5)",
+            "(5, 4)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The diagonals bisect each other: midpoint of AC = (7/2, 4) = midpoint of BD, so D = (7 − 4, 8 − 3) = (3, 5)."
         },
         {
-          "question": "cos 60° = ?",
+          "question": "What are the coordinates of a point on the x-axis?",
           "options": [
-            "1/2",
-            "√3/2",
-            "0",
-            "1"
+            "(0, y)",
+            "(x, x)",
+            "(x, 0)",
+            "(0, 0) only"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Every point on the x-axis has y-coordinate 0."
         },
         {
-          "question": "sin 60° = ?",
+          "question": "What are the coordinates of a point on the y-axis?",
           "options": [
-            "1/2",
-            "√3/2",
-            "1/√2",
-            "√3"
+            "(0, y)",
+            "(x, 0)",
+            "(y, y)",
+            "(1, y)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Every point on the y-axis has x-coordinate 0."
         },
         {
-          "question": "cos 30° = ?",
+          "question": "A(0, 6) and B(8, 0). What is the length of the median from the origin O to AB in △OAB?",
           "options": [
-            "1/2",
-            "1/√3",
-            "1",
-            "√3/2"
+            "10",
+            "4",
+            "7",
+            "5"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The midpoint of AB is (4, 3), and its distance from O is √(16 + 9) = 5. (It equals half the hypotenuse.)"
         },
         {
-          "question": "sin 45° = ?",
+          "question": "The vertices of △ABC are A(0, −1), B(2, 1) and C(0, 3). What is the length of the median from A?",
           "options": [
-            "1/2",
-            "√3/2",
-            "1",
-            "1/√2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "tan 45° = ?",
-          "options": [
-            "1",
-            "0",
-            "√3",
-            "1/√3"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "tan 30° = ?",
-          "options": [
-            "√3",
-            "1",
-            "1/2",
-            "1/√3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "tan 60° = ?",
-          "options": [
-            "1/√3",
-            "√3",
-            "1",
-            "√3/2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "sin 90° = ?",
-          "options": [
-            "0",
-            "1/2",
-            "Not defined",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "cos 90° = ?",
-          "options": [
-            "1",
-            "1/2",
-            "0",
-            "Not defined"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "tan 0° = ?",
-          "options": [
-            "1",
-            "0",
-            "√3",
-            "Not defined"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "tan 90° is:",
-          "options": [
-            "0",
-            "1",
-            "Not defined",
-            "√3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "cosec 30° = ?",
-          "options": [
-            "1/2",
             "√2",
-            "2",
-            "2/√3"
+            "√10",
+            "4",
+            "2√2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The midpoint of BC is (1, 2). The distance from A(0, −1) is √(1 + 9) = √10."
         },
         {
-          "question": "sec 60° = ?",
+          "question": "Which point is the midpoint of the line segment joining (a, b) and (b, a)?",
           "options": [
-            "1/2",
-            "√3",
-            "2",
-            "2/√3"
+            "((a − b)/2, (b − a)/2)",
+            "(a + b, a + b)",
+            "(a, a)",
+            "((a + b)/2, (a + b)/2)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Average each coordinate: ((a + b)/2, (b + a)/2)."
         },
         {
-          "question": "cot 45° = ?",
+          "question": "Is A(−2, −1), B(4, 0), C(3, 3), D(−3, 2) a parallelogram?",
           "options": [
+            "No: the four sides are all different lengths",
+            "Yes: the diagonals AC and BD have the same midpoint",
+            "Yes: it is a square with four equal sides",
+            "No: because the two diagonals are equal"
+          ],
+          "answer": "B",
+          "explanation": "Midpoint of AC = (1/2, 1) and midpoint of BD = (1/2, 1). Diagonals that bisect each other mean a parallelogram."
+        },
+        {
+          "question": "A circle has centre (3, −4) and passes through (6, 0). What is its radius?",
+          "options": [
+            "5",
+            "7",
+            "√7",
+            "25"
+          ],
+          "answer": "A",
+          "explanation": "√(3² + 4²) = 5."
+        },
+        {
+          "question": "Does the point (−2, 0) lie inside, on or outside the circle with centre (3, −4) and radius 5?",
+          "options": [
+            "Inside, since its distance from the centre is less than 5",
+            "On the circle, since its distance from the centre is exactly 5",
+            "Outside, since its distance from the centre is √41 > 5",
+            "Inside, since every point on the x-axis is inside"
+          ],
+          "answer": "C",
+          "explanation": "Distance² = 25 + 16 = 41, and √41 ≈ 6.4 is more than 5."
+        },
+        {
+          "question": "A(3, 4), B(−1, 2). Which point on the y-axis is equidistant from A and B?",
+          "options": [
+            "(0, 5)",
+            "(0, 3)",
+            "(0, −5)",
+            "(1, 3)"
+          ],
+          "answer": "A",
+          "explanation": "9 + (y − 4)² = 1 + (y − 2)² gives −4y = −20, y = 5."
+        },
+        {
+          "question": "If A(−2, 1), B(a, 0), C(4, b) and D(1, 2) form a parallelogram in order, what are a and b?",
+          "options": [
+            "a = 1, b = 3",
+            "a = −1, b = 1",
+            "a = 3, b = 1",
+            "a = 1, b = 1"
+          ],
+          "answer": "D",
+          "explanation": "The diagonals bisect each other. Midpoint of AC = (1, (1 + b)/2) and midpoint of BD = ((a + 1)/2, 1). So a = 1 and b = 1."
+        },
+        {
+          "question": "The points (1, 2), (2, 4) and (3, 6) lie on which line?",
+          "options": [
+            "y = x + 1",
+            "y = 2x",
+            "y = x/2",
+            "x + y = 6"
+          ],
+          "answer": "B",
+          "explanation": "Each y-coordinate is twice the x-coordinate."
+        },
+        {
+          "question": "The midpoints of the sides of a triangle are (3, 4), (4, 1) and (2, 0). What is one vertex?",
+          "options": [
+            "(3, 3)",
+            "(4, 2)",
+            "(1, 3)",
+            "(2, 1)"
+          ],
+          "answer": "C",
+          "explanation": "Vertices are found as P + Q − R from the midpoints: (3 + 2 − 4, 4 + 0 − 1) = (1, 3). The others are (5, 5) and (3, −3)."
+        },
+        {
+          "question": "Find the ratio in which the line segment joining (−3, 10) and (6, −8) is divided by (−1, 6), and the type of division.",
+          "options": [
+            "7 : 2 internally",
+            "2 : 7 internally",
+            "2 : 7 externally",
+            "1 : 2 internally"
+          ],
+          "answer": "B",
+          "explanation": "Using k : 1, (6k − 3)/(k + 1) = −1 gives k = 2/7. The ratio is positive, so the division is internal."
+        },
+        {
+          "question": "What is the distance between the points (0, −5) and the midpoint of (4, 3) and (−4, 3)?",
+          "options": [
+            "8",
+            "3",
+            "5",
+            "√73"
+          ],
+          "answer": "A",
+          "explanation": "The midpoint is (0, 3). The distance from (0, −5) is 8."
+        },
+        {
+          "question": "Which of these points lies on the perpendicular bisector of the join of (0, 0) and (4, 0)?",
+          "options": [
+            "(4, 2)",
+            "(0, 2)",
+            "(3, 0)",
+            "(2, 7)"
+          ],
+          "answer": "D",
+          "explanation": "Points equidistant from (0, 0) and (4, 0) have x = 2."
+        },
+        {
+          "question": "A(1, 1), B(3, 2) and C(5, 3). What does the distance formula show about these points?",
+          "options": [
+            "They form an equilateral triangle",
+            "They form a right triangle",
+            "They are collinear, since AB + BC = AC",
+            "They form an isosceles triangle with AB ≠ BC"
+          ],
+          "answer": "C",
+          "explanation": "AB = BC = √5 and AC = √20 = 2√5 = AB + BC."
+        },
+        {
+          "question": "The diagonals of a rhombus join (2, 0) to (6, 0) and (4, −3) to (4, 3). What is the side of the rhombus?",
+          "options": [
+            "√13",
+            "5",
+            "√7",
+            "13"
+          ],
+          "answer": "A",
+          "explanation": "The diagonals meet at (4, 0). Half-diagonals are 2 and 3, so the side is √(4 + 9) = √13."
+        },
+        {
+          "question": "A point P divides the join of A(2, 1) and B(5, −8) so that AP/AB = 1/3. P lies on the line 2x − y + k = 0. What is k?",
+          "options": [
+            "8",
+            "−8",
+            "−6",
+            "4"
+          ],
+          "answer": "B",
+          "explanation": "AP : PB = 1 : 2, so P = ((5 + 4)/3, (−8 + 2)/3) = (3, −2). Then 6 + 2 + k = 0, k = −8."
+        },
+        {
+          "question": "Which statement is true for the points A(5, 0), B(0, 5) and C(−5, 0)?",
+          "options": [
+            "△ABC is equilateral with all sides equal",
+            "A, B and C are collinear on one line",
+            "△ABC is scalene with no equal sides",
+            "△ABC is right-angled and isosceles"
+          ],
+          "answer": "D",
+          "explanation": "AB = BC = √50 and AC = 10. Since 50 + 50 = 100, the angle at B is 90°."
+        },
+        {
+          "question": "What is the distance between (−1, 3) and its reflection in the x-axis?",
+          "options": [
+            "2",
             "0",
-            "1",
-            "√3",
-            "1/√3"
+            "6",
+            "√10"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The reflection is (−1, −3), so the distance is |3 − (−3)| = 6."
         },
         {
-          "question": "In right △ABC, right-angled at B, AB = 3, BC = 4, AC = 5. sin A = ?",
+          "question": "If the distance between (4, p) and (1, 0) is 5, what is p?",
           "options": [
-            "3/5",
-            "3/4",
-            "4/3",
-            "4/5"
+            "4 or −4",
+            "4 only",
+            "3 or −3",
+            "5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "9 + p² = 25 gives p² = 16."
         },
         {
-          "question": "In right △ABC, right-angled at B, AB = 3, BC = 4, AC = 5. cos A = ?",
+          "question": "The coordinates of the centroid of a triangle are (1, 3). Two vertices are (−7, 6) and (8, 5). What is the third vertex?",
           "options": [
-            "4/5",
-            "3/5",
-            "4/3",
-            "5/3"
+            "(1, 3)",
+            "(2, −2)",
+            "(−2, 2)",
+            "(2, 2)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(−7 + 8 + x)/3 = 1 gives x = 2; (6 + 5 + y)/3 = 3 gives y = −2."
         },
         {
-          "question": "In right △ABC, right-angled at B, AB = 3, BC = 4, AC = 5. tan A = ?",
+          "question": "Which formula would you use to find where a line segment is cut in the ratio 3 : 5?",
           "options": [
-            "4/3",
-            "3/4",
-            "3/5",
-            "4/5"
+            "The distance formula",
+            "Pythagoras' theorem",
+            "The midpoint formula",
+            "The section formula"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The section formula finds the point that divides a segment in a given ratio."
         },
         {
-          "question": "In right △PQR, right-angled at Q, PQ = 5, QR = 12, PR = 13. sin P = ?",
+          "question": "A(2, 9), B(a, 5) and C(5, 5) are vertices of a triangle with a right angle at B. What is a?",
           "options": [
-            "12/13",
-            "5/13",
-            "5/12",
-            "13/12"
+            "2",
+            "5",
+            "9",
+            "−2"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "In right △PQR, right-angled at Q, PQ = 5, QR = 12, PR = 13. tan R = ?",
-          "options": [
-            "5/12",
-            "12/5",
-            "5/13",
-            "12/13"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If sin A = 3/5 (A acute), then cosec A = ?",
-          "options": [
-            "4/5",
-            "5/3",
-            "3/4",
-            "5/4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If cos A = 4/5 (A acute), then sec A = ?",
-          "options": [
-            "3/5",
-            "4/3",
-            "5/4",
-            "5/3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If tan A = 1 (A acute), then A = ?",
-          "options": [
-            "45°",
-            "30°",
-            "60°",
-            "90°"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If sin A = 1/2 (A acute), then A = ?",
-          "options": [
-            "45°",
-            "60°",
-            "90°",
-            "30°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "tan A is equal to:",
-          "options": [
-            "cos A / sin A",
-            "1 / sin A",
-            "sin A / cos A",
-            "sin A × cos A"
-          ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "For a right angle at B: AB² + BC² = AC². (a − 2)² + 16 + (5 − a)² = 9 + 16 gives a² − 7a + 10 = 0, so a = 2 or 5. a = 5 would make B = C, so a = 2."
         }
       ]
     },
