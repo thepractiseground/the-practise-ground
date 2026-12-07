@@ -75845,1281 +75845,1406 @@
     },
     {
       "week": 34,
-      "topic": "Heights and Distances - Angle of Depression",
+      "topic": "Introduction to Trigonometry - Trigonometric Identities",
       "questions": [
         {
-          "question": "From the top of a 10 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Which identity is true for all acute angles A?",
           "options": [
-            "30",
-            "26.0",
-            "10√3",
-            "5"
+            "sin A + cos A = 1",
+            "sin² A − cos² A = 1",
+            "sin² A + cos² A = 2",
+            "sin² A + cos² A = 1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "In a right triangle, (opposite/hyp)² + (adjacent/hyp)² = (opp² + adj²)/hyp² = 1 by Pythagoras."
         },
         {
-          "question": "From the top of a 80 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Dividing sin² A + cos² A = 1 by cos² A gives:",
           "options": [
-            "240",
-            "80√3",
-            "160",
-            "40"
+            "tan² A − 1 = sec² A",
+            "tan² A + 1 = sec² A",
+            "1 + cot² A = cosec² A",
+            "tan² A + 1 = cosec² A"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "sin² A/cos² A = tan² A and 1/cos² A = sec² A."
         },
         {
-          "question": "From the top of a 120 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "Dividing sin² A + cos² A = 1 by sin² A gives:",
           "options": [
-            "240",
-            "360",
-            "180.0",
-            "120"
+            "1 + tan² A = sec² A",
+            "cot² A − 1 = cosec² A",
+            "1 + cot² A = cosec² A",
+            "1 + cot² A = sec² A"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "cos² A/sin² A = cot² A and 1/sin² A = cosec² A."
         },
         {
-          "question": "From the top of a 100 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "What is sec² A − tan² A equal to?",
           "options": [
-            "110",
-            "300",
-            "50",
-            "100/√3"
+            "0",
+            "1",
+            "−1",
+            "2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Rearranging 1 + tan² A = sec² A."
         },
         {
-          "question": "From the top of a 75 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "What is cosec² A − cot² A equal to?",
           "options": [
-            "85",
-            "75",
-            "225",
-            "37"
+            "1",
+            "0",
+            "cosec A",
+            "−1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Rearranging 1 + cot² A = cosec² A."
         },
         {
-          "question": "From the top of a 15 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (1 + tan² A) cos² A.",
           "options": [
-            "15√2",
-            "15",
-            "22.5",
-            "25"
+            "sin² A",
+            "tan² A",
+            "sec² A",
+            "1"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1 + tan² A = sec² A, and sec² A × cos² A = 1."
         },
         {
-          "question": "From the top of a 30 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "Simplify 9 sec² A − 9 tan² A.",
           "options": [
-            "30",
-            "90",
-            "15",
-            "30√2"
+            "1",
+            "0",
+            "9",
+            "18"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "9(sec² A − tan² A) = 9 × 1 = 9."
         },
         {
-          "question": "From the top of a 120 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (1 + tan θ + sec θ)(1 + cot θ − cosec θ).",
           "options": [
-            "120√2",
-            "130",
-            "120/√3",
-            "103.9"
+            "2",
+            "1",
+            "0",
+            "−1"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Write in sin and cos: [(cos θ + sin θ + 1)/cos θ][(sin θ + cos θ − 1)/sin θ] = [(sin θ + cos θ)² − 1]/(sin θ cos θ) = 2 sin θ cos θ/(sin θ cos θ) = 2."
         },
         {
-          "question": "From the top of a 80 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "Express sin A in terms of cot A.",
           "options": [
-            "80/√3",
-            "80√2",
-            "69.3",
-            "40"
+            "√(1 + cot² A)",
+            "1/√(1 + cot² A)",
+            "cot A/√(1 + cot² A)",
+            "1/(1 + cot A)"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "cosec² A = 1 + cot² A, so sin A = 1/cosec A = 1/√(1 + cot² A)."
         },
         {
-          "question": "From the top of a 120 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Express cos A in terms of sin A.",
           "options": [
-            "120√3",
-            "360",
-            "130",
-            "120√2"
+            "1 − sin A",
+            "√(1 + sin² A)",
+            "1/sin A",
+            "√(1 − sin² A)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "cos² A = 1 − sin² A, and cos A > 0 for an acute angle."
         },
         {
-          "question": "From the top of a 50 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Express tan A in terms of sec A.",
           "options": [
-            "60",
-            "150",
-            "50√3",
-            "100"
+            "sec A − 1",
+            "√(1 − sec² A)",
+            "√(sec² A − 1)",
+            "1/sec A"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "tan² A = sec² A − 1."
         },
         {
-          "question": "From the top of a 25 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "Simplify sin A × cosec A.",
           "options": [
-            "12",
-            "25√2",
-            "25",
-            "37.5"
+            "1",
+            "sin² A",
+            "0",
+            "cos A"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "cosec A = 1/sin A."
         },
         {
-          "question": "From the top of a 10 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (sec A + tan A)(1 − sin A).",
           "options": [
-            "10√2",
-            "5",
-            "10/√3",
-            "20"
+            "sec A",
+            "cos A",
+            "sin A",
+            "1"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "[(1 + sin A)/cos A](1 − sin A) = (1 − sin² A)/cos A = cos² A/cos A = cos A."
         },
         {
-          "question": "From the top of a 150 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (1 − cos² A) cosec² A.",
           "options": [
-            "150/√3",
-            "75",
-            "160",
-            "129.9"
+            "sin² A",
+            "cos² A",
+            "0",
+            "1"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "1 − cos² A = sin² A, and sin² A × cosec² A = 1."
         },
         {
-          "question": "From the top of a 20 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "Simplify sin² A + sin² A tan² A.",
           "options": [
-            "17.3",
-            "10",
-            "40",
-            "20/√3"
+            "tan² A",
+            "sin² A",
+            "sec² A",
+            "1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "sin² A(1 + tan² A) = sin² A sec² A = sin² A/cos² A = tan² A."
         },
         {
-          "question": "From the top of a 50 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (1 + cot² A) sin² A.",
           "options": [
-            "50",
-            "25",
-            "60",
-            "50√2"
+            "cos² A",
+            "cot² A",
+            "1",
+            "cosec² A"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "1 + cot² A = cosec² A, and cosec² A sin² A = 1."
         },
         {
-          "question": "From the top of a 10 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "If sin θ = 0.6 for an acute angle θ, what is cos θ?",
           "options": [
-            "15.0",
-            "30",
-            "5",
-            "10"
+            "0.4",
+            "0.36",
+            "0.8",
+            "0.64"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "cos² θ = 1 − 0.36 = 0.64, so cos θ = 0.8."
         },
         {
-          "question": "From the top of a 15 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "If sec A = 5/4, what is tan A?",
           "options": [
-            "25",
-            "15/√3",
-            "7",
-            "15√2"
+            "3/4",
+            "4/3",
+            "1/4",
+            "9/16"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "tan² A = 25/16 − 1 = 9/16."
         },
         {
-          "question": "From the top of a 25 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "If cosec θ = 13/12, what is cot θ?",
           "options": [
-            "64.9",
-            "25√3",
-            "12",
-            "25√2"
+            "12/5",
+            "1/12",
+            "25/144",
+            "5/12"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "cot² θ = 169/144 − 1 = 25/144."
         },
         {
-          "question": "From the top of a 75 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "For which values of A is the identity sin² A + cos² A = 1 true?",
           "options": [
-            "225",
-            "75/√3",
-            "75√2",
-            "150"
+            "Only for A = 45°",
+            "For every angle A",
+            "Only for acute angles less than 45°",
+            "Only for A = 0° and A = 90°"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "An identity holds for all values of the angle for which both sides are defined."
         },
         {
-          "question": "From the top of a 15 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Which of these is not an identity?",
           "options": [
-            "30",
-            "39.0",
-            "25",
-            "15√3"
+            "sin² A + cos² A = 1",
+            "sec² A − tan² A = 1",
+            "cosec² A − cot² A = 1",
+            "sin A + cos A = 1"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "At A = 45°, sin A + cos A = √2 ≠ 1."
         },
         {
-          "question": "From the top of a 100 m building, the angle of depression to a point on the ground is 45°. Find the distance of the point from the base of the building.",
+          "question": "If tan A + cot A = 2, what is tan² A + cot² A?",
           "options": [
-            "50",
-            "100",
-            "200",
-            "110"
+            "4",
+            "2",
+            "0",
+            "1"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(tan A + cot A)² = tan² A + cot² A + 2, so 4 = tan² A + cot² A + 2."
         },
         {
-          "question": "From the top of a 75 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Simplify tan² A − sec² A.",
           "options": [
-            "194.9",
-            "85",
-            "150",
-            "75√3"
+            "−1",
+            "1",
+            "0",
+            "2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "From 1 + tan² A = sec² A, tan² A − sec² A = −1."
         },
         {
-          "question": "From the top of a 40 m building, the angle of depression to a point on the ground is 60°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (sin A + cos A)² + (sin A − cos A)².",
           "options": [
-            "34.6",
-            "40/√3",
-            "40√2",
-            "80"
+            "1",
+            "0",
+            "2",
+            "4 sin A cos A"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Expanding gives 2(sin² A + cos² A) = 2."
         },
         {
-          "question": "From the top of a 20 m building, the angle of depression to a point on the ground is 30°. Find the distance of the point from the base of the building.",
+          "question": "Simplify (sec² A − 1)(cosec² A − 1).",
           "options": [
-            "10",
-            "30",
-            "20√3",
-            "20√2"
+            "1",
+            "0",
+            "tan² A",
+            "sec² A"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "(sec² A − 1)(cosec² A − 1) = tan² A × cot² A = 1."
         }
       ]
     },
     {
       "week": 35,
-      "topic": "Heights and Distances - Mixed Angles",
+      "topic": "Introduction to Trigonometry - Proving Identities",
       "questions": [
         {
-          "question": "A person standing 10 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "When proving an identity, which approach is correct?",
           "options": [
-            "10",
-            "20",
-            "10/√3",
-            "30"
+            "Transform one side until it equals the other side",
+            "Assume the identity is true and square both sides",
+            "Substitute one angle and stop if it works",
+            "Move every term to one side and set it to 0"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Checking one angle shows only that the identity is not obviously false; it does not prove it for all angles."
         },
         {
-          "question": "A person standing 100 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "(1 − cos A)(1 + cos A) equals:",
           "options": [
-            "100/√3",
-            "200",
-            "100√2",
-            "100"
+            "cos² A",
+            "sin² A",
+            "1",
+            "tan² A"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(1 − cos A)(1 + cos A) = 1 − cos² A = sin² A."
         },
         {
-          "question": "A person standing 100 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "(sec A − 1)(sec A + 1) equals:",
           "options": [
-            "100√2",
-            "188.2",
-            "200",
-            "100√3"
+            "sec² A",
+            "1",
+            "cot² A",
+            "tan² A"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "sec² A − 1 = tan² A."
         },
         {
-          "question": "A person standing 100 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "Simplify (cosec θ − cot θ)².",
           "options": [
-            "300",
-            "50",
-            "100",
-            "115"
+            "(1 + cos θ)/(1 − cos θ)",
+            "1 − cos θ",
+            "(1 − cos θ)/(1 + cos θ)",
+            "cos² θ"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "(1/sin θ − cos θ/sin θ)² = (1 − cos θ)²/sin² θ = (1 − cos θ)²/[(1 − cos θ)(1 + cos θ)] = (1 − cos θ)/(1 + cos θ)."
         },
         {
-          "question": "A person standing 60 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify cos A/(1 + sin A) + (1 + sin A)/cos A.",
           "options": [
-            "60",
-            "60√3",
-            "180",
-            "120"
+            "2 sec A",
+            "2 cos A",
+            "sec A",
+            "2 cosec A"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Combine: [cos² A + (1 + sin A)²]/[cos A(1 + sin A)] = (2 + 2 sin A)/[cos A(1 + sin A)] = 2/cos A."
         },
         {
-          "question": "A person standing 15 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "Simplify tan θ/(1 − cot θ) + cot θ/(1 − tan θ).",
           "options": [
-            "45",
-            "23.7",
-            "15/√3",
-            "15"
+            "sec θ cosec θ",
+            "1 + sec θ cosec θ",
+            "1 − sec θ cosec θ",
+            "tan θ + cot θ"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Writing in sin and cos and factorising sin³ θ − cos³ θ gives (1 + sin θ cos θ)/(sin θ cos θ) = 1 + sec θ cosec θ."
         },
         {
-          "question": "A person standing 20 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "Simplify (1 + sec A)/sec A.",
           "options": [
-            "10",
-            "20",
-            "60",
-            "40"
+            "sin A/(1 − cos A)",
+            "cos² A/(1 − sin A)",
+            "1 − cos A",
+            "sin² A/(1 − cos A)"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(1 + sec A)/sec A = cos A + 1 = (1 − cos² A)/(1 − cos A) = sin² A/(1 − cos A)."
         },
         {
-          "question": "A person standing 120 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify √[(1 + sin A)/(1 − sin A)] for an acute angle A.",
           "options": [
-            "120√2",
-            "360",
-            "60",
-            "120√3"
+            "sec A + tan A",
+            "sec A − tan A",
+            "cosec A + cot A",
+            "1 + tan A"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Multiply inside by (1 + sin A)/(1 + sin A): √[(1 + sin A)²/cos² A] = (1 + sin A)/cos A = sec A + tan A."
         },
         {
-          "question": "A person standing 25 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "Simplify (sin θ − 2 sin³ θ)/(2 cos³ θ − cos θ).",
           "options": [
-            "75",
-            "25√2",
-            "12",
-            "25"
+            "cot θ",
+            "sin θ",
+            "tan θ",
+            "1"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "sin θ(1 − 2 sin² θ)/[cos θ(2 cos² θ − 1)]. Since 1 − 2 sin² θ = 2 cos² θ − 1, this is tan θ."
         },
         {
-          "question": "A person standing 30 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "Simplify (sin A + cosec A)² + (cos A + sec A)².",
           "options": [
-            "60",
-            "30",
-            "30√2",
-            "90"
+            "5 + tan² A + cot² A",
+            "9",
+            "7 + tan² A + cot² A",
+            "7 + sec² A"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Expanding gives sin² A + cos² A + 4 + cosec² A + sec² A = 5 + (1 + cot² A) + (1 + tan² A) = 7 + tan² A + cot² A."
         },
         {
-          "question": "A person standing 10 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify (cosec A − sin A)(sec A − cos A).",
           "options": [
-            "30",
-            "20",
-            "32.3",
-            "10√3"
+            "1/(tan A + cot A)",
+            "tan A + cot A",
+            "sin A + cos A",
+            "1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "(cos² A/sin A)(sin² A/cos A) = sin A cos A, and 1/(tan A + cot A) = sin A cos A/(sin² A + cos² A) = sin A cos A."
         },
         {
-          "question": "A person standing 50 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify (1 + tan² A)/(1 + cot² A).",
           "options": [
-            "101.6",
-            "50√3",
-            "50",
-            "50√2"
+            "cot² A",
+            "1",
+            "sec² A",
+            "tan² A"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "sec² A/cosec² A = sin² A/cos² A = tan² A."
         },
         {
-          "question": "A person standing 80 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify (cos A − sin A + 1)/(cos A + sin A − 1).",
           "options": [
-            "80√3",
-            "80",
-            "40",
-            "80√2"
+            "sec A + tan A",
+            "cosec A + cot A",
+            "cosec A − cot A",
+            "1"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Divide numerator and denominator by sin A: (cot A + cosec A − 1)/(cot A − cosec A + 1). Using cosec² A − cot² A = 1 to replace the 1 in the numerator and factorising leads to cosec A + cot A."
         },
         {
-          "question": "A person standing 120 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "Simplify (sin A − cos A + 1)/(sin A + cos A − 1).",
           "options": [
-            "60",
-            "240",
-            "120/√3",
-            "120"
+            "sec A − tan A",
+            "1/(cosec A − cot A)",
+            "tan A",
+            "1/(sec A − tan A)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Divide by cos A to get (tan A − 1 + sec A)/(tan A + 1 − sec A), then use sec² A − tan² A = 1. The result is sec A + tan A = 1/(sec A − tan A)."
         },
         {
-          "question": "A person standing 30 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "Which step is used to simplify 1/(1 + sin A) + 1/(1 − sin A)?",
           "options": [
-            "90",
-            "30√2",
-            "60",
-            "30/√3"
+            "Cancel the 1s in both denominators",
+            "Use the common denominator 1 − sin² A",
+            "Square each fraction separately",
+            "Replace each sin A by cos A"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The sum is 2/(1 − sin² A) = 2/cos² A = 2 sec² A."
         },
         {
-          "question": "A person standing 60 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "Simplify 1/(1 + sin A) + 1/(1 − sin A).",
           "options": [
-            "180",
-            "49.6",
-            "60/√3",
-            "60"
+            "2 sec² A",
+            "2 cos² A",
+            "2",
+            "sec² A"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "[(1 − sin A) + (1 + sin A)]/(1 − sin² A) = 2/cos² A."
         },
         {
-          "question": "A person standing 40 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "Simplify sin⁴ A − cos⁴ A.",
           "options": [
-            "80",
-            "38.1",
-            "40",
-            "40/√3"
+            "1",
+            "sin² A + cos² A",
+            "sin² A − cos² A",
+            "2 sin² A"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "(sin² A − cos² A)(sin² A + cos² A) = sin² A − cos² A."
         },
         {
-          "question": "A person standing 40 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify sec⁴ A − sec² A.",
           "options": [
-            "40",
-            "20",
-            "120",
-            "40√3"
+            "tan⁴ A + tan² A",
+            "tan⁴ A − tan² A",
+            "sec² A",
+            "1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "sec² A(sec² A − 1) = (1 + tan² A)tan² A."
         },
         {
-          "question": "A person standing 15 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "Simplify cot A − tan A in terms of sin and cos.",
           "options": [
-            "15√3",
-            "45",
-            "15√2",
-            "41.0"
+            "(sin² A − cos² A)/(sin A cos A)",
+            "1/(sin A cos A)",
+            "cos A − sin A",
+            "(cos² A − sin² A)/(sin A cos A)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "cos A/sin A − sin A/cos A = (cos² A − sin² A)/(sin A cos A)."
         },
         {
-          "question": "A person standing 25 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "If x = a sec θ and y = b tan θ, which relation is true?",
           "options": [
-            "75",
-            "25",
-            "12",
-            "25√3"
+            "x²/a² + y²/b² = 1",
+            "x²/a² − y²/b² = 1",
+            "x/a − y/b = 1",
+            "x² − y² = a² − b²"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "sec² θ − tan² θ = 1."
         },
         {
-          "question": "A person standing 15 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "If x = a cos θ and y = b sin θ, which relation is true?",
           "options": [
-            "15",
-            "15√2",
-            "45",
-            "30"
+            "x²/a² − y²/b² = 1",
+            "x + y = a + b",
+            "x²/a² + y²/b² = 1",
+            "x² + y² = 1"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "cos² θ + sin² θ = 1."
         },
         {
-          "question": "A person standing 60 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "If sec θ + tan θ = p, what is sec θ − tan θ?",
           "options": [
-            "30",
-            "60",
-            "60√2",
-            "180"
+            "p",
+            "1/p",
+            "p − 1",
+            "−p"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(sec θ + tan θ)(sec θ − tan θ) = sec² θ − tan² θ = 1."
         },
         {
-          "question": "A person standing 80 m from a tower observes its top at an angle of elevation of 45°. Find the height of the tower.",
+          "question": "If cosec θ − cot θ = 1/3, what is cosec θ + cot θ?",
           "options": [
-            "240",
-            "80",
-            "40",
-            "160"
+            "3",
+            "1/3",
+            "−3",
+            "2/3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(cosec θ − cot θ)(cosec θ + cot θ) = 1."
         },
         {
-          "question": "A person standing 30 m from a tower observes its top at an angle of elevation of 60°. Find the height of the tower.",
+          "question": "If sin θ + cos θ = √2, what is sin θ cos θ?",
           "options": [
-            "90",
-            "15",
-            "60",
-            "30√3"
+            "1",
+            "√2/2",
+            "2",
+            "1/2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Square: 1 + 2 sin θ cos θ = 2, so sin θ cos θ = 1/2. (θ = 45°.)"
         },
         {
-          "question": "A person standing 20 m from a tower observes its top at an angle of elevation of 30°. Find the height of the tower.",
+          "question": "Simplify (1 − sin A)/(1 + sin A).",
           "options": [
-            "20√2",
-            "26.6",
-            "20",
-            "20/√3"
+            "(sec A + tan A)²",
+            "sec² A − tan² A",
+            "(sec A − tan A)²",
+            "(1 − tan A)²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Multiply top and bottom by (1 − sin A): (1 − sin A)²/(1 − sin² A) = (1 − sin A)²/cos² A = (sec A − tan A)²."
         }
       ]
     },
     {
       "week": 36,
-      "topic": "Heights and Distances - Word Problems",
+      "topic": "Some Applications of Trigonometry - Angle of Elevation",
       "questions": [
         {
-          "question": "A ladder 25 m long leans against a wall making an angle of 30° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "What is the angle of elevation of an object?",
           "options": [
-            "12.5 m",
-            "19.75 m",
-            "7.25 m",
-            "8.38 m"
+            "The angle between the line of sight and the horizontal, when the object is above eye level",
+            "The angle between the line of sight and the vertical",
+            "The angle between the line of sight and the horizontal, when the object is below eye level",
+            "The angle between the object and the ground"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Elevation means you raise your eyes from the horizontal to see the object."
         },
         {
-          "question": "A ladder 75 m long leans against a wall making an angle of 45° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "The Sun's elevation is 60° and a tower's shadow is 10 m long. How tall is the tower?",
           "options": [
-            "23.52 m",
-            "38.77 m",
-            "77.55 m",
-            "53.03 m"
+            "10/√3 m",
+            "20 m",
+            "10√3 m",
+            "5√3 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "tan 60° = h/10, so h = 10√3 m."
         },
         {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 60 m tall cliff is 45°. Find the distance between the lighthouse and the cliff.",
+          "question": "A kite's string is 60 m long and makes 60° with the ground. How high is the kite (string taut)?",
           "options": [
-            "122 m",
+            "30 m",
+            "60√3 m",
+            "30√3 m",
+            "20√3 m"
+          ],
+          "answer": "C",
+          "explanation": "sin 60° = h/60, so h = 60 × √3/2 = 30√3 m."
+        },
+        {
+          "question": "From a point 30 m from the foot of a tower, the elevation of the top is 30°. How tall is the tower?",
+          "options": [
+            "10√3 m",
+            "30√3 m",
+            "15 m",
+            "10 m"
+          ],
+          "answer": "A",
+          "explanation": "tan 30° = h/30, so h = 30/√3 = 10√3 m."
+        },
+        {
+          "question": "A 10 m ladder leans against a wall, making 60° with the ground. How high up the wall does it reach?",
+          "options": [
+            "5 m",
+            "10√3 m",
+            "20/√3 m",
+            "5√3 m"
+          ],
+          "answer": "D",
+          "explanation": "sin 60° = h/10, so h = 5√3 m."
+        },
+        {
+          "question": "The elevation of the top of a 20 m tree from a point on the ground is 45°. How far is the point from the tree?",
+          "options": [
+            "20√3 m",
+            "20 m",
+            "10 m",
+            "20/√3 m"
+          ],
+          "answer": "B",
+          "explanation": "tan 45° = 1, so the distance equals the height."
+        },
+        {
+          "question": "A 6 m pole casts a 2√3 m shadow. What is the Sun's elevation?",
+          "options": [
+            "30°",
+            "45°",
+            "90°",
+            "60°"
+          ],
+          "answer": "D",
+          "explanation": "tan θ = 6/(2√3) = √3, so θ = 60°."
+        },
+        {
+          "question": "A tower is 50√3 m tall. What is the elevation of its top from a point 50 m from its foot?",
+          "options": [
+            "30°",
+            "60°",
+            "45°",
+            "75°"
+          ],
+          "answer": "B",
+          "explanation": "tan θ = 50√3/50 = √3."
+        },
+        {
+          "question": "A pole's shadow is exactly as long as the pole. What is the Sun's elevation?",
+          "options": [
+            "45°",
+            "30°",
+            "60°",
+            "90°"
+          ],
+          "answer": "A",
+          "explanation": "tan θ = 1."
+        },
+        {
+          "question": "A pole's shadow is √3 times its height. What is the Sun's elevation?",
+          "options": [
+            "45°",
+            "60°",
+            "30°",
+            "15°"
+          ],
+          "answer": "C",
+          "explanation": "tan θ = h/(√3 h) = 1/√3."
+        },
+        {
+          "question": "A 1.5 m tall observer stands 28.5 m from a chimney. The elevation of its top from her eyes is 45°. How tall is the chimney?",
+          "options": [
+            "30 m",
+            "28.5 m",
             "27 m",
-            "45 m",
-            "60 m"
+            "28.5√3 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Height above eye level = 28.5 m (tan 45° = 1). Add the eye height: 28.5 + 1.5 = 30 m."
         },
         {
-          "question": "A kite is flying at a height of 15 m. The string attached to it makes an angle of 45° with the ground. Find the length of the string.",
+          "question": "A kite is 60 m above the ground and its string makes 60° with the ground. How long is the string?",
           "options": [
-            "26.82 m",
-            "11.91 m",
-            "21.21 m",
-            "23.51 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A kite is flying at a height of 40 m. The string attached to it makes an angle of 45° with the ground. Find the length of the string.",
-          "options": [
-            "28.29 m",
-            "72.71 m",
-            "25.29 m",
-            "56.57 m"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A kite is flying at a height of 75 m. The string attached to it makes an angle of 45° with the ground. Find the length of the string.",
-          "options": [
-            "106.07 m",
-            "77.55 m",
-            "49.03 m",
-            "133.59 m"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A kite is flying at a height of 10 m. The string attached to it makes an angle of 30° with the ground. Find the length of the string.",
-          "options": [
-            "20 m",
-            "26 m",
-            "17 m",
-            "45 m"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "A ladder 20 m long leans against a wall making an angle of 60° with the ground. Find the height at which the ladder touches the wall.",
-          "options": [
-            "30.64 m",
-            "11.66 m",
-            "17.32 m",
-            "23.65 m"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A kite is flying at a height of 25 m. The string attached to it makes an angle of 30° with the ground. Find the length of the string.",
-          "options": [
-            "42.5 m",
-            "50 m",
-            "22 m",
-            "75 m"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A ladder 15 m long leans against a wall making an angle of 60° with the ground. Find the height at which the ladder touches the wall.",
-          "options": [
-            "21.24 m",
-            "13 m",
-            "1.5 m",
-            "25.98 m"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A kite is flying at a height of 60 m. The string attached to it makes an angle of 30° with the ground. Find the length of the string.",
-          "options": [
-            "85 m",
+            "30√3 m",
             "120 m",
-            "152 m",
-            "153 m"
+            "60√3 m",
+            "40√3 m"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "sin 60° = 60/L, so L = 120/√3 = 40√3 m."
         },
         {
-          "question": "A ladder 10 m long leans against a wall making an angle of 45° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "A slide's top is 1.5 m high and it is inclined at 30° to the ground. How long is the slide?",
           "options": [
-            "7.07 m",
-            "8.61 m",
-            "13.61 m",
-            "11.84 m"
+            "1.5√3 m",
+            "3 m",
+            "0.75 m",
+            "√3 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "sin 30° = 1.5/L, so L = 3 m."
         },
         {
-          "question": "A ladder 60 m long leans against a wall making an angle of 45° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "A tree breaks; its top touches the ground 8 m from the foot, making 30° with the ground. What was the tree's full height?",
           "options": [
-            "42.43 m",
-            "27.82 m",
-            "87.86 m",
-            "81.86 m"
+            "8 m",
+            "16/√3 m",
+            "8√3 m",
+            "16 m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Standing part = 8 tan 30° = 8/√3; broken part = 8/cos 30° = 16/√3. Total = 24/√3 = 8√3 m."
         },
         {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 40 m tall cliff is 45°. Find the distance between the lighthouse and the cliff.",
+          "question": "As you walk towards a tower, what happens to the elevation of its top?",
           "options": [
-            "81 m",
-            "40 m",
-            "25 m",
-            "80 m"
+            "It decreases",
+            "It increases",
+            "It stays the same",
+            "It becomes 45° and stays there"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "tan θ = h/d grows as the distance d gets smaller."
         },
         {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 75 m tall cliff is 45°. Find the distance between the lighthouse and the cliff.",
+          "question": "Which ratio links a height and a horizontal distance?",
           "options": [
-            "75 m",
-            "59.25 m",
-            "60.25 m",
-            "115.5 m"
+            "tan",
+            "sin",
+            "cos",
+            "sec"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "tan θ = opposite/adjacent = height/horizontal distance."
         },
         {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 40 m tall cliff is 30°. Find the distance between the lighthouse and the cliff.",
+          "question": "Which ratio links a height and the length of a taut kite string?",
           "options": [
-            "29.64 m",
-            "48.96 m",
-            "37.64 m",
-            "69.28 m"
+            "tan",
+            "cos",
+            "cot",
+            "sin"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The string is the hypotenuse; sin θ = opposite/hypotenuse."
         },
         {
-          "question": "A kite is flying at a height of 100 m. The string attached to it makes an angle of 60° with the ground. Find the length of the string.",
+          "question": "The top of a 10 m pole is seen at 30° elevation. How far from the pole is the observer?",
           "options": [
-            "169.2 m",
-            "115.47 m",
-            "52.73 m",
-            "91.6 m"
+            "10/√3 m",
+            "5 m",
+            "10√3 m",
+            "20 m"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "tan 30° = 10/d, so d = 10√3 m."
         },
         {
-          "question": "A ladder 75 m long leans against a wall making an angle of 60° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "Taking √3 ≈ 1.732, what is 20√3 m to two decimal places?",
           "options": [
-            "97.43 m",
-            "84.19 m",
-            "36.48 m",
-            "64.95 m"
+            "34.64 m",
+            "34.46 m",
+            "17.32 m",
+            "35.64 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "20 × 1.732 = 34.64."
         },
         {
-          "question": "A ladder 15 m long leans against a wall making an angle of 30° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "The Sun's elevation is 30° and a tower's shadow is 45 m. How tall is the tower?",
           "options": [
-            "16 m",
-            "1.75 m",
-            "7.5 m",
-            "11 m"
+            "45√3 m",
+            "15√3 m",
+            "22.5 m",
+            "15 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "tan 30° = h/45, so h = 45/√3 = 15√3 m."
         },
         {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 20 m tall cliff is 60°. Find the distance between the lighthouse and the cliff.",
+          "question": "An electrician needs to reach a point 3.7 m high using a ladder inclined at 60° to the ground. How long must the ladder be?",
           "options": [
-            "11.55 m",
-            "24.1 m",
-            "23.1 m",
-            "10.78 m"
+            "3.7√3 m (about 6.41 m)",
+            "7.4 m",
+            "3.7/√3 m (about 2.14 m)",
+            "7.4/√3 m (about 4.27 m)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "sin 60° = 3.7/L, so L = 3.7 × 2/√3 = 7.4/√3 ≈ 4.27 m."
         },
         {
-          "question": "A kite is flying at a height of 20 m. The string attached to it makes an angle of 30° with the ground. Find the length of the string.",
+          "question": "If the elevation of a top is 45°, which statement is true?",
           "options": [
-            "40 m",
-            "80 m",
-            "33 m",
-            "81 m"
+            "The height is twice the horizontal distance",
+            "The line of sight is equal to the height",
+            "The height above eye level equals the distance",
+            "The height is √3 times the horizontal distance"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "tan 45° = 1."
         },
         {
-          "question": "A ladder 40 m long leans against a wall making an angle of 30° with the ground. Find the height at which the ladder touches the wall.",
+          "question": "A kite's string is 100 m long and makes 30° with the ground. How high is the kite?",
           "options": [
-            "14 m",
-            "20 m",
-            "29 m",
-            "13 m"
+            "50 m",
+            "50√3 m",
+            "100√3 m",
+            "200 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "sin 30° = h/100, so h = 50 m."
         },
         {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 50 m tall cliff is 60°. Find the distance between the lighthouse and the cliff.",
+          "question": "A tower of height h has an elevation of 60° from point A on the ground. How far is A from the foot?",
           "options": [
-            "38.09 m",
-            "17.65 m",
-            "23.65 m",
-            "28.87 m"
+            "h√3",
+            "h/√3",
+            "h/2",
+            "2h"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "tan 60° = h/d, so d = h/√3."
         },
         {
-          "question": "A kite is flying at a height of 100 m. The string attached to it makes an angle of 45° with the ground. Find the length of the string.",
+          "question": "A 15 m ladder reaches the top of a wall and makes 30° with the wall. How far is its foot from the wall?",
           "options": [
-            "213.13 m",
-            "65.71 m",
-            "176.77 m",
-            "141.42 m"
+            "7.5√3 m",
+            "15√3 m",
+            "5√3 m",
+            "7.5 m"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "From the foot of a lighthouse, the angle of elevation of the top of a 50 m tall cliff is 30°. Find the distance between the lighthouse and the cliff.",
-          "options": [
-            "177.2 m",
-            "86.6 m",
-            "43.3 m",
-            "111.25 m"
-          ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The angle with the ground is 60°; distance = 15 cos 60° = 7.5 m. (Equivalently 15 sin 30°.)"
         }
       ]
     },
     {
       "week": 37,
-      "topic": "Circles - Tangent Properties",
+      "topic": "Some Applications of Trigonometry - Angle of Depression",
       "questions": [
         {
-          "question": "Tangent touches circle at:",
+          "question": "What is the angle of depression of an object?",
           "options": [
-            "Two points",
-            "No point",
-            "Centre",
-            "Exactly one point"
+            "The angle between the vertical and the line of sight",
+            "The angle between the horizontal and the line of sight, when the object is below eye level",
+            "The angle between the line of sight and the ground at the object",
+            "The angle between the horizontal and the line of sight, when the object is above eye level"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "You lower your eyes from the horizontal to see the object."
         },
         {
-          "question": "Tangent is ___ to radius at contact:",
+          "question": "Why is the angle of depression from A to B equal to the angle of elevation from B to A?",
           "options": [
-            "Equal",
-            "Parallel",
-            "Perpendicular",
-            "Bisecting"
+            "They are alternate angles",
+            "They are vertically opposite angles",
+            "They are complementary angles",
+            "They are corresponding angles"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The horizontal at A is parallel to the ground through B; the line of sight is a transversal."
         },
         {
-          "question": "Angle between tangent and radius at contact:",
+          "question": "From the top of a 75 m lighthouse, the depression of a ship is 30°. How far is the ship from the lighthouse?",
+          "options": [
+            "75/√3 m",
+            "75 m",
+            "75√3 m",
+            "150 m"
+          ],
+          "answer": "C",
+          "explanation": "tan 30° = 75/d, so d = 75√3 m."
+        },
+        {
+          "question": "From the top of a 60 m cliff, the depression of a boat is 45°. How far is the boat from the cliff?",
+          "options": [
+            "60 m",
+            "60√3 m",
+            "30 m",
+            "60/√3 m"
+          ],
+          "answer": "A",
+          "explanation": "tan 45° = 1, so the distance equals the height."
+        },
+        {
+          "question": "From the top of a 20 m tower, the depression of a car is 60°. How far is the car from the tower?",
+          "options": [
+            "20√3 m",
+            "10 m",
+            "40 m",
+            "20/√3 m"
+          ],
+          "answer": "D",
+          "explanation": "tan 60° = 20/d, so d = 20/√3 = 20√3/3 m."
+        },
+        {
+          "question": "From a window 15 m above the ground, the depression of a point on the ground is 30°. How far is the point from the wall?",
+          "options": [
+            "15/√3 m",
+            "15√3 m",
+            "30 m",
+            "7.5 m"
+          ],
+          "answer": "B",
+          "explanation": "tan 30° = 15/d, so d = 15√3 m."
+        },
+        {
+          "question": "A balloon is 100 m above the ground. The depression of a point on the ground is 45°. What is the horizontal distance to the point?",
+          "options": [
+            "100√3 m",
+            "50 m",
+            "100 m",
+            "100/√3 m"
+          ],
+          "answer": "C",
+          "explanation": "tan 45° = 1."
+        },
+        {
+          "question": "From the top of a building 10√3 m tall, the depression of a point is 60°. How far is the point from the building?",
+          "options": [
+            "30 m",
+            "10 m",
+            "10√3 m",
+            "20 m"
+          ],
+          "answer": "B",
+          "explanation": "tan 60° = 10√3/d, so d = 10 m."
+        },
+        {
+          "question": "A tower is 50√3 m tall and a point on the ground is 50 m from its foot. What is the depression of the point from the top?",
+          "options": [
+            "60°",
+            "30°",
+            "45°",
+            "90°"
+          ],
+          "answer": "A",
+          "explanation": "tan θ = 50√3/50 = √3."
+        },
+        {
+          "question": "A cliff is 40 m tall and a boat is 40√3 m from its foot. What is the depression of the boat from the top?",
           "options": [
             "45°",
-            "90°",
-            "180°",
-            "0°"
+            "60°",
+            "15°",
+            "30°"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "tan θ = 40/(40√3) = 1/√3."
         },
         {
-          "question": "Tangents from external point:",
+          "question": "A pilot flying at 1500 m sees a ship at a depression of 30°. What is the horizontal distance to the ship?",
           "options": [
-            "1",
-            "3",
-            "Infinite",
-            "2"
+            "1500/√3 m",
+            "750 m",
+            "1500√3 m",
+            "3000 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "tan 30° = 1500/d, so d = 1500√3 m."
         },
         {
-          "question": "Tangent length from external point:",
+          "question": "From the top of a 30 m tower, the depression of a point is 30°. How long is the line of sight to the point?",
           "options": [
-            "d-r",
-            "d+r",
-            "√(d²-r²)",
-            "√(d²+r²)"
+            "60 m",
+            "30√3 m",
+            "15 m",
+            "20√3 m"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "sin 30° = 30/L, so L = 60 m."
         },
         {
-          "question": "Two tangents from external point are:",
+          "question": "Taking √3 ≈ 1.732, what is 75√3 m to one decimal place?",
           "options": [
-            "Perpendicular",
-            "Unequal",
-            "Equal in length",
-            "Parallel"
+            "43.3 m",
+            "129.9 m",
+            "129.0 m",
+            "130.9 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "75 × 1.732 = 129.9."
         },
         {
-          "question": "At a point on circle, tangents possible:",
+          "question": "If the depression of a point is 45°, which statement is true?",
           "options": [
-            "None",
-            "Exactly one",
-            "Infinite",
-            "Two"
+            "The horizontal distance is twice the height",
+            "The line of sight equals the height",
+            "The height is √3 times the distance",
+            "The horizontal distance equals the height"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "tan 45° = 1."
         },
         {
-          "question": "Tangent from point 17cm from centre, radius 8cm. Length?",
+          "question": "As a car drives straight towards a tower, what happens to its angle of depression seen from the top?",
           "options": [
-            "19 cm",
-            "11 cm",
-            "14 cm",
-            "15 cm"
+            "It decreases",
+            "It stays the same",
+            "It increases",
+            "It first increases, then decreases"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "tan θ = h/d increases as d decreases."
         },
         {
-          "question": "Tangent from point 26cm from centre, radius 10cm. Length?",
+          "question": "Which statement about the angle of depression is false?",
           "options": [
-            "28 cm",
-            "24 cm",
-            "22 cm",
-            "23 cm"
+            "It is measured from the vertical through the observer",
+            "It is measured from the horizontal through the observer",
+            "It equals the elevation of the observer seen from the object",
+            "It increases as the object comes closer"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It is always measured from the horizontal line at the observer's eye."
         },
         {
-          "question": "Tangent from point 15cm from centre, radius 9cm. Length?",
+          "question": "A man on a 12 m cliff sees a boat at a depression of 30°. How far is the boat from the cliff?",
           "options": [
-            "14 cm",
-            "8 cm",
-            "10 cm",
-            "12 cm"
+            "12/√3 m",
+            "12√3 m",
+            "6 m",
+            "24 m"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "tan 30° = 12/d, so d = 12√3 m."
         },
         {
-          "question": "Tangent from point 25cm from centre, radius 15cm. Length?",
+          "question": "From a window 6 m above the ground, the depression of a car is 60°. How far is the car from the wall?",
           "options": [
-            "20 cm",
-            "22 cm",
-            "21 cm",
-            "19 cm"
+            "6√3 m",
+            "3 m",
+            "12 m",
+            "2√3 m"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "tan 60° = 6/d, so d = 6/√3 = 2√3 m."
         },
         {
-          "question": "Tangent from point 13cm from centre, radius 5cm. Length?",
+          "question": "A helicopter hovers 200 m above the ground. The depression of its landing point is 30°. What is the horizontal distance to the landing point?",
           "options": [
-            "10 cm",
-            "8 cm",
-            "14 cm",
-            "12 cm"
+            "200√3 m",
+            "200/√3 m",
+            "100 m",
+            "400 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "tan 30° = 200/d, so d = 200√3 m."
         },
         {
-          "question": "Tangent from point 13cm from centre, radius 12cm. Length?",
+          "question": "A point is 25 m from the foot of a tower and its depression from the top is 60°. How tall is the tower?",
           "options": [
-            "5 cm",
-            "6 cm",
-            "9 cm",
-            "3 cm"
+            "25/√3 m",
+            "50 m",
+            "25√3 m",
+            "12.5 m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "tan 60° = h/25, so h = 25√3 m."
         },
         {
-          "question": "Tangent from point 10cm from centre, radius 6cm. Length?",
+          "question": "In a depression problem, where does the angle of depression appear inside the right triangle?",
           "options": [
-            "10 cm",
-            "9 cm",
-            "8 cm",
-            "12 cm"
+            "At the foot of the tower",
+            "At the observer, between the vertical and the line of sight",
+            "At the object, between the ground and the line of sight",
+            "It never appears inside the triangle"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "By alternate angles, the angle at the object equals the angle of depression."
         },
         {
-          "question": "Tangent from point 5cm from centre, radius 4cm. Length?",
+          "question": "From the top of a 50 m building, the depression of a point is 45°. How long is the line of sight?",
           "options": [
-            "1 cm",
-            "3 cm",
-            "4 cm",
-            "7 cm"
+            "50√2 m",
+            "50 m",
+            "100 m",
+            "25√2 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "sin 45° = 50/L, so L = 50√2 m."
         },
         {
-          "question": "Tangent from point 20cm from centre, radius 12cm. Length?",
+          "question": "A bird sits on top of a 9 m pole and sees a worm on the ground at a depression of 30°. How far is the worm from the bird (line of sight)?",
           "options": [
-            "12 cm",
-            "16 cm",
-            "15 cm",
-            "14 cm"
+            "9√3 m",
+            "4.5 m",
+            "9 m",
+            "18 m"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "sin 30° = 9/L, so L = 18 m."
         },
         {
-          "question": "Tangent from point 10cm from centre, radius 6cm:",
+          "question": "From the top of a 30 m tower, a point on the ground has a depression of 60°. Taking √3 ≈ 1.732, how far is the point from the foot (nearest metre)?",
           "options": [
-            "4 cm",
-            "12 cm",
-            "8 cm",
-            "6 cm"
+            "52 m",
+            "17 m",
+            "15 m",
+            "26 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "d = 30/√3 = 10√3 ≈ 17.32 m."
         },
         {
-          "question": "Tangent from point 13cm from centre, radius 5cm:",
+          "question": "An observer at the top of a building sees a car at a depression of 30°. Later the depression is 45°. What has happened?",
           "options": [
-            "10 cm",
-            "8 cm",
-            "14 cm",
-            "12 cm"
+            "The car has moved away from the building",
+            "The car has not moved",
+            "The building has become taller",
+            "The car has moved closer to the building"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Tangent from point 15cm from centre, radius 9cm:",
-          "options": [
-            "12 cm",
-            "6 cm",
-            "18 cm",
-            "10 cm"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Tangent from point 17cm from centre, radius 8cm:",
-          "options": [
-            "9 cm",
-            "12 cm",
-            "15 cm",
-            "13 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Tangent from point 25cm from centre, radius 7cm:",
-          "options": [
-            "26 cm",
-            "20 cm",
-            "18 cm",
-            "24 cm"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If tangent = 8cm and radius = 6cm, distance from centre:",
-          "options": [
-            "10 cm",
-            "8 cm",
-            "12 cm",
-            "14 cm"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If tangent = 12cm and radius = 5cm, distance from centre:",
-          "options": [
-            "15 cm",
-            "7 cm",
-            "17 cm",
-            "13 cm"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If tangent = 24cm and radius = 7cm, distance from centre:",
-          "options": [
-            "28 cm",
-            "17 cm",
-            "31 cm",
-            "25 cm"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If tangent = 15cm and radius = 8cm, distance from centre:",
-          "options": [
-            "23 cm",
-            "20 cm",
-            "13 cm",
-            "17 cm"
-          ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A larger angle of depression means a smaller horizontal distance."
         }
       ]
     },
     {
       "week": 38,
-      "topic": "Circles - Number of Tangents",
+      "topic": "Some Applications of Trigonometry - Problems with Two Triangles",
       "questions": [
         {
-          "question": "From point inside circle, tangents:",
+          "question": "The elevation of a tower's top is 30°. After walking 20 m towards it, the elevation is 60°. How tall is the tower?",
           "options": [
-            "2",
-            "1",
-            "0",
-            "Infinite"
+            "20√3 m",
+            "10√3 m",
+            "10 m",
+            "20 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Let the second distance be d: h = d√3 and h = (d + 20)/√3. So 3d = d + 20, d = 10 and h = 10√3 m."
         },
         {
-          "question": "From point on circle, tangents:",
+          "question": "In the previous problem (30° then 60° after walking 20 m), how far is the second point from the tower?",
           "options": [
-            "0",
-            "1",
-            "2",
-            "Infinite"
+            "10 m",
+            "20 m",
+            "10√3 m",
+            "30 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "From 3d = d + 20, d = 10 m."
         },
         {
-          "question": "From point outside circle, tangents:",
+          "question": "From a point on the ground, the elevations of the bottom and top of a transmission tower on a 20 m building are 45° and 60°. How tall is the tower?",
           "options": [
-            "1",
-            "Infinite",
-            "0",
-            "2"
+            "20√3 m",
+            "20(√3 + 1) m",
+            "20 m",
+            "20(√3 − 1) m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Distance = 20 m (45°). Top height = 20√3. Tower = 20√3 − 20 = 20(√3 − 1) m."
         },
         {
-          "question": "Common tangents to non-intersecting circles:",
+          "question": "A 1.6 m statue stands on a pedestal. From a point on the ground, the elevation of the statue's top is 60° and of the pedestal's top is 45°. How tall is the pedestal?",
           "options": [
-            "2",
+            "1.6√3 m",
+            "0.8(√3 − 1) m",
+            "0.8(√3 + 1) m",
+            "1.6 m"
+          ],
+          "answer": "C",
+          "explanation": "Pedestal h = distance d (45°). Then h + 1.6 = h√3, so h = 1.6/(√3 − 1) = 0.8(√3 + 1) m."
+        },
+        {
+          "question": "Two poles of equal height stand on either side of an 80 m road. From a point between them, the elevations of their tops are 60° and 30°. How tall are the poles?",
+          "options": [
+            "20√3 m",
+            "40√3 m",
+            "20 m",
+            "40 m"
+          ],
+          "answer": "A",
+          "explanation": "h = x√3 and h = (80 − x)/√3. So 3x = 80 − x, x = 20 and h = 20√3 m."
+        },
+        {
+          "question": "In the previous problem (80 m road, 60° and 30°), how far is the point from each pole?",
+          "options": [
+            "40 m and 40 m",
+            "20 m and 60 m",
+            "30 m and 50 m",
+            "10 m and 70 m"
+          ],
+          "answer": "B",
+          "explanation": "x = 20 m from the 60° pole, so 80 − 20 = 60 m from the other."
+        },
+        {
+          "question": "From the top of a 7 m building, the elevation of a tower's top is 60° and the depression of its foot is 45°. How tall is the tower?",
+          "options": [
+            "7√3 m",
+            "7(√3 − 1) m",
+            "14 m",
+            "7(√3 + 1) m"
+          ],
+          "answer": "D",
+          "explanation": "Distance = 7 m (45°). Part above the building's top = 7√3. Total = 7 + 7√3 = 7(√3 + 1) m."
+        },
+        {
+          "question": "From the top of a 75 m lighthouse, two ships on the same side, one behind the other, have depressions 30° and 45°. How far apart are they?",
+          "options": [
+            "75√3 m",
+            "75(√3 + 1) m",
+            "75(√3 − 1) m",
+            "75 m"
+          ],
+          "answer": "C",
+          "explanation": "Distances are 75√3 and 75. Difference = 75(√3 − 1) m."
+        },
+        {
+          "question": "A car drives straight towards a tower at a steady speed. The depression from the top changes from 30° to 60° in 6 seconds. How many more seconds until it reaches the tower?",
+          "options": [
             "3",
-            "1",
+            "6",
+            "2",
             "4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Distances are h√3 and h/√3; the car covers 2h/√3 in 6 s, so it covers the remaining h/√3 in 3 s."
         },
         {
-          "question": "Common tangents to externally touching circles:",
+          "question": "A tower's shadow is 40 m longer when the Sun's elevation is 30° than when it is 60°. How tall is the tower?",
           "options": [
-            "4",
-            "2",
-            "3",
-            "1"
+            "40√3 m",
+            "20√3 m",
+            "20 m",
+            "40 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "h√3 − h/√3 = 40, so 2h/√3 = 40 and h = 20√3 m."
         },
         {
-          "question": "Two intersecting circles have common tangents:",
+          "question": "A tower is 50 m tall. The elevation of the tower's top from the foot of a building is 60°, and of the building's top from the tower's foot is 30°. How tall is the building?",
           "options": [
-            "1",
-            "3",
-            "4",
-            "2"
+            "50√3 m",
+            "25 m",
+            "50 m",
+            "50/3 m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Distance d = 50/√3. Building = d tan 30° = (50/√3)(1/√3) = 50/3 ≈ 16.67 m."
         },
         {
-          "question": "Internally touching circles have tangents:",
+          "question": "From a point on a bridge 3 m above a river, the depressions of the two banks on opposite sides are 30° and 45°. How wide is the river?",
           "options": [
-            "3",
-            "1",
-            "0",
-            "2"
+            "3(1 + √3) m",
+            "3√3 m",
+            "3(√3 − 1) m",
+            "6 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Distances are 3√3 and 3 on opposite sides, so width = 3 + 3√3 m."
         },
         {
-          "question": "Concentric circles have common tangents:",
+          "question": "The elevation of a tower's top is 60°. After walking 30 m directly away, it is 30°. How tall is the tower?",
           "options": [
-            "0",
-            "2",
-            "1",
-            "Infinite"
+            "30√3 m",
+            "15 m",
+            "15√3 m",
+            "10√3 m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "h√3 − h/√3 = 30, so 2h/√3 = 30 and h = 15√3 m."
         },
         {
-          "question": "∠APB=60° (tangents from P), ∠AOB=",
+          "question": "An aeroplane at 1000 m is directly above a road. Two points on the road on opposite sides of it have depressions 60° and 45°. How far apart are the points?",
           "options": [
-            "150°",
-            "90°",
-            "60°",
-            "120°"
+            "1000(√3 − 1) m",
+            "2000 m",
+            "1000(1 + 1/√3) m",
+            "1000√3 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Distances are 1000/√3 and 1000. They are on opposite sides, so add them."
         },
         {
-          "question": "∠AOB=100° (tangents from P), ∠APB=",
+          "question": "Taking √3 ≈ 1.732, what is 10√3 m to two decimal places?",
           "options": [
-            "80°",
-            "90°",
-            "50°",
-            "100°"
+            "17.32 m",
+            "17.23 m",
+            "5.77 m",
+            "27.32 m"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "10 × 1.732 = 17.32."
         },
         {
-          "question": "∠APB=90° (tangents), ∠AOB=",
+          "question": "What is the key step in a two-triangle height problem?",
           "options": [
-            "90°",
-            "180°",
-            "135°",
-            "45°"
+            "Add the two angles and use a single ratio for the sum",
+            "Average the two angles and use one triangle",
+            "Use only the triangle that has the larger angle",
+            "Write an equation for each triangle and solve them together"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The shared side (height or distance) links the two triangles."
         },
         {
-          "question": "∠APB + ∠AOB =",
+          "question": "An aeroplane flying horizontally at 1500√3 m has an elevation of 60° from a point on the ground; 15 seconds later the elevation is 30°. How far has it flown?",
           "options": [
-            "180°",
-            "360°",
-            "270°",
-            "90°"
+            "1500 m",
+            "3000 m",
+            "4500 m",
+            "1500√3 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Horizontal distances are 1500√3/√3 = 1500 and 1500√3 × √3 = 4500. It flew 4500 − 1500 = 3000 m."
         },
         {
-          "question": "PA,PB tangents, radius 15cm, PA=20cm. Find OP.",
+          "question": "In the previous problem (3000 m in 15 seconds), what is the aeroplane's speed?",
           "options": [
-            "25 cm",
-            "23 cm",
-            "22 cm",
-            "28 cm"
+            "200 km/h",
+            "540 km/h",
+            "1200 km/h",
+            "720 km/h"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "3000 m in 15 s is 200 m/s; 200 × 3.6 = 720 km/h."
         },
         {
-          "question": "PA,PB tangents, radius 12cm, PA=16cm. Find OP.",
+          "question": "From the top of a 60 m building, the depressions of the top and bottom of a tower are 30° and 60°. How tall is the tower?",
           "options": [
-            "19 cm",
-            "21 cm",
-            "20 cm",
-            "23 cm"
+            "20 m",
+            "40 m",
+            "20√3 m",
+            "30 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Distance = 60/√3 = 20√3. Drop to the tower's top = 20√3 × (1/√3) = 20 m. Tower = 60 − 20 = 40 m."
         },
         {
-          "question": "PA,PB tangents, radius 8cm, PA=15cm. Find OP.",
+          "question": "In the previous problem (60 m building, 30° and 60°), how far apart are the building and tower?",
           "options": [
-            "19 cm",
-            "17 cm",
-            "15 cm",
-            "14 cm"
+            "20√3 m",
+            "60√3 m",
+            "20 m",
+            "40 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "tan 60° = 60/d, so d = 60/√3 = 20√3 m."
         },
         {
-          "question": "PA,PB tangents, radius 12cm, PA=5cm. Find OP.",
+          "question": "A man on a ship's deck 10 m above the water sees the top of a hill at 60° elevation and its base at 30° depression. How tall is the hill?",
           "options": [
-            "14 cm",
-            "10 cm",
-            "12 cm",
-            "13 cm"
+            "30 m",
+            "10√3 m",
+            "40 m",
+            "20 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Distance = 10√3 (30° depression). Part above eye level = 10√3 × √3 = 30. Hill = 30 + 10 = 40 m."
         },
         {
-          "question": "PA,PB tangents, radius 6cm, PA=8cm. Find OP.",
+          "question": "In the previous problem (deck 10 m high, 60° and 30°), how far is the ship from the hill?",
           "options": [
-            "12 cm",
-            "9 cm",
-            "8 cm",
-            "10 cm"
+            "10√3 m",
+            "30 m",
+            "10 m",
+            "40 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "tan 30° = 10/d, so d = 10√3 m."
         },
         {
-          "question": "PA,PB tangents, radius 9cm, PA=12cm. Find OP.",
+          "question": "The elevation of a tower's top is 30°. After walking 10 m towards it, the elevation is 45°. How tall is the tower?",
           "options": [
-            "15 cm",
-            "14 cm",
-            "18 cm",
-            "12 cm"
+            "10√3 m",
+            "5(√3 − 1) m",
+            "10 m",
+            "5(√3 + 1) m"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "h = d and h√3 = d + 10. So h(√3 − 1) = 10, h = 10/(√3 − 1) = 5(√3 + 1) ≈ 13.66 m."
         },
         {
-          "question": "PA,PB tangents, radius 15cm, PA=8cm. Find OP.",
+          "question": "A tower is 50 m tall. The elevation of a hill's top from the tower's foot is 60°, and of the tower's top from the hill's foot is 30°. How tall is the hill?",
           "options": [
-            "17 cm",
-            "19 cm",
-            "14 cm",
-            "15 cm"
+            "50√3 m",
+            "150 m",
+            "100 m",
+            "50/3 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "tan 30° = 50/d gives d = 50√3. Hill = d tan 60° = 50√3 × √3 = 150 m."
         },
         {
-          "question": "∠APB=40° (tangents from P), ∠AOB=",
+          "question": "From a point 20 m from a building, the elevation of its top is 45° and of the top of a flagstaff on it is 60°. How long is the flagstaff?",
           "options": [
-            "140°",
-            "90°",
-            "40°",
-            "80°"
+            "20√3 m",
+            "20 m",
+            "20(√3 − 1) m",
+            "20(√3 + 1) m"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "∠AOB=140° (tangents), ∠APB=",
-          "options": [
-            "90°",
-            "70°",
-            "140°",
-            "40°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "∠APB=50° (tangents), ∠AOB=",
-          "options": [
-            "100°",
-            "90°",
-            "130°",
-            "50°"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "PA is a tangent from P, A is the point of contact, PA=3cm, OP=5cm. Radius=",
-          "options": [
-            "5 cm",
-            "8 cm",
-            "4 cm",
-            "3 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "PA tangent, PA=15cm, OP=17cm. Radius=",
-          "options": [
-            "2 cm",
-            "12 cm",
-            "8 cm",
-            "15 cm"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "OA=radius=r, ∠OAP (A is tangency point)=",
-          "options": [
-            "0°",
-            "90°",
-            "60°",
-            "45°"
-          ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Building = 20 m; top of flagstaff = 20√3 m. Flagstaff = 20√3 − 20 m."
         }
       ]
     },
