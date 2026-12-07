@@ -586,7 +586,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 1, topic: "Relations (types, equivalence)", quizPath: "/quiz/maths/12/1" },
           { subject: "Physics", quizWeek: 1, topic: "Electric Charges and Fields – Electric Charge and Coulomb's Law", quizPath: "/quiz/physics/12/1" },
           { subject: "Chemistry", quizWeek: 1, topic: "Solutions – Types of Solutions and Expressing Concentration", quizPath: "/quiz/chemistry/12/1" },
-          { subject: "Biology", quizWeek: 1, topic: "Reproduction in Organisms – Asexual & Sexual", quizPath: "/quiz/biology/12/1" },
+          { subject: "Biology", quizWeek: 1, topic: "Sexual Reproduction in Flowering Plants – The Stamen, Microsporangium and Pollen Grain", quizPath: "/quiz/biology/12/1" },
         ],
       },
       {
@@ -597,7 +597,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 5, topic: "Matrix Operations (addition, scalar multiplication)", quizPath: "/quiz/maths/12/5" },
           { subject: "Physics", quizWeek: 7, topic: "Current Electricity – Electric Current, Ohm's Law, Drift Velocity and Mobility", quizPath: "/quiz/physics/12/7" },
           { subject: "Chemistry", quizWeek: 6, topic: "Electrochemistry – The Nernst Equation, Gibbs Energy and Equilibrium Constant", quizPath: "/quiz/chemistry/12/6" },
-          { subject: "Biology", quizWeek: 9, topic: "Principles of Inheritance – Mendel's Laws", quizPath: "/quiz/biology/12/9" },
+          { subject: "Biology", quizWeek: 11, topic: "Principles of Inheritance and Variation – Mendel's Experiments and the Monohybrid Cross", quizPath: "/quiz/biology/12/11" },
         ],
       },
       {
@@ -608,7 +608,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 12, topic: "Continuity of Functions", quizPath: "/quiz/maths/12/12" },
           { subject: "Physics", quizWeek: 9, topic: "Current Electricity – Kirchhoff's Rules and the Wheatstone Bridge", quizPath: "/quiz/physics/12/9" },
           { subject: "Chemistry", quizWeek: 9, topic: "Chemical Kinetics – Rate of a Reaction and the Rate Law", quizPath: "/quiz/chemistry/12/9" },
-          { subject: "Biology", quizWeek: 14, topic: "Pedigree Analysis, Genetic Disorders", quizPath: "/quiz/biology/12/14" },
+          { subject: "Biology", quizWeek: 16, topic: "Principles of Inheritance and Variation – Mutation, Pedigree Analysis and Genetic Disorders", quizPath: "/quiz/biology/12/16" },
         ],
       },
       {
@@ -619,7 +619,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 14, topic: "Derivatives of Standard Functions", quizPath: "/quiz/maths/12/14" },
           { subject: "Physics", quizWeek: 11, topic: "Moving Charges and Magnetism – Biot–Savart Law, Circular Loop, Ampère's Law and the Solenoid", quizPath: "/quiz/physics/12/11" },
           { subject: "Chemistry", quizWeek: 13, topic: "The d- and f-Block Elements – Position, Electronic Configuration and Physical Properties", quizPath: "/quiz/chemistry/12/13" },
-          { subject: "Biology", quizWeek: 18, topic: "Molecular Basis of Inheritance – Translation, Genetic Code", quizPath: "/quiz/biology/12/18" },
+          { subject: "Biology", quizWeek: 22, topic: "Molecular Basis of Inheritance – Translation", quizPath: "/quiz/biology/12/22" },
         ],
       },
       {
@@ -630,7 +630,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 18, topic: "Maxima and Minima", quizPath: "/quiz/maths/12/18" },
           { subject: "Physics", quizWeek: 24, topic: "Ray Optics and Optical Instruments – Refraction and Total Internal Reflection", quizPath: "/quiz/physics/12/24" },
           { subject: "Chemistry", quizWeek: 18, topic: "Coordination Compounds – Werner's Theory and Key Terms", quizPath: "/quiz/chemistry/12/18" },
-          { subject: "Biology", quizWeek: 22, topic: "Evolution – Darwin's Theory, Natural Selection", quizPath: "/quiz/biology/12/22" },
+          { subject: "Biology", quizWeek: 26, topic: "Evolution – Adaptive Radiation and Darwin's Theory of Natural Selection", quizPath: "/quiz/biology/12/26" },
         ],
       },
       {
@@ -641,7 +641,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 25, topic: "Differential Equations – Variable Separable", quizPath: "/quiz/maths/12/25" },
           { subject: "Physics", quizWeek: 31, topic: "Dual Nature of Radiation and Matter – Electron Emission and the Photoelectric Effect", quizPath: "/quiz/physics/12/31" },
           { subject: "Chemistry", quizWeek: 25, topic: "Haloalkanes – Physical Properties and Nucleophilic Substitution (SN1 and SN2)", quizPath: "/quiz/chemistry/12/25" },
-          { subject: "Biology", quizWeek: 25, topic: "Human Health – Immunity (Innate, Acquired)", quizPath: "/quiz/biology/12/25" },
+          { subject: "Biology", quizWeek: 30, topic: "Human Health and Disease – Immunity", quizPath: "/quiz/biology/12/30" },
         ],
       },
       {
@@ -652,7 +652,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 30, topic: "Bayes' Theorem", quizPath: "/quiz/maths/12/30" },
           { subject: "Physics", quizWeek: 34, topic: "Atoms – The Bohr Model and the Hydrogen Spectrum", quizPath: "/quiz/physics/12/34" },
           { subject: "Chemistry", quizWeek: 32, topic: "Ethers – Preparation, Properties and Reactions", quizPath: "/quiz/chemistry/12/32" },
-          { subject: "Biology", quizWeek: 30, topic: "Strategies for Enhancement in Food Production", quizPath: "/quiz/biology/12/30" },
+          { subject: "Biology", quizWeek: 38, topic: "Biotechnology and its Applications – Applications in Agriculture", quizPath: "/quiz/biology/12/38" },
         ],
       },
       {
@@ -663,7 +663,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
           { subject: "Maths", quizWeek: 27, topic: "Linear Programming – Applications", quizPath: "/quiz/maths/12/27" },
           { subject: "Physics", quizWeek: 52, topic: "Revision – Final Mixed Paper", quizPath: "/quiz/physics/12/52" },
           { subject: "Chemistry", quizWeek: 52, topic: "Final Mixed Paper – Grade 12 Chemistry", quizPath: "/quiz/chemistry/12/52" },
-          { subject: "Biology", quizWeek: 52, topic: "Grand Revision", quizPath: "/quiz/biology/12/52" },
+          { subject: "Biology", quizWeek: 52, topic: "Revision – Final Mixed Paper (Grade 12 Biology)", quizPath: "/quiz/biology/12/52" },
         ],
       },
     ],
