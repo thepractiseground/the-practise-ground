@@ -81186,2049 +81186,2249 @@
   "11": [
     {
       "week": 1,
-      "topic": "Sets – Concepts, Notation & Types of Sets",
+      "topic": "Sets - Representation, Empty, Finite, Infinite and Equal Sets",
       "questions": [
         {
-          "question": "Which of the following is a well-defined set?",
+          "question": "Which of these collections is a set?",
           "options": [
-            "Set of beautiful flowers",
-            "Set of even prime numbers",
-            "Set of tall students in class",
-            "Set of good books"
+            "The five most talented cricketers",
+            "The vowels of the English alphabet",
+            "The tall students of a class",
+            "The interesting books in a library"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A set needs a definite rule for membership. 'Vowels' is exact; 'talented', 'tall' and 'interesting' depend on opinion."
         },
         {
-          "question": "The set of natural numbers is denoted by:",
+          "question": "If A = {1, 3, 5, 7}, which statement is true?",
           "options": [
-            "W",
-            "Z",
-            "N",
-            "R"
+            "4 ∈ A",
+            "7 ∉ A",
+            "1 ∉ A",
+            "5 ∈ A"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "5 is listed in A, so 5 ∈ A. 4 is not in A, and 1 and 7 are in A."
         },
         {
-          "question": "Write the set {1, 4, 9, 16, 25} in set-builder notation.",
+          "question": "What is the roster form of {x : x is a natural number and x² < 20}?",
           "options": [
-            "{x : x = n², n ∈ N, 1 ≤ n ≤ 5}",
-            "{x : x = n², n ∈ W, n < 6}",
-            "{x : x² is odd, x ∈ N}",
-            "{x : x ∈ N, x < 26}"
+            "{0, 1, 2, 3, 4}",
+            "{1, 2, 3, 4}",
+            "{1, 2, 3, 4, 5}",
+            "{1, 4, 9, 16}"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1² = 1, 2² = 4, 3² = 9 and 4² = 16 are below 20, but 5² = 25 is not. Natural numbers start at 1."
         },
         {
-          "question": "The set {x : x ∈ R, x² = -1} is:",
+          "question": "What is the roster form of the set of letters in the word SCHOOL?",
           "options": [
-            "Unit set",
-            "Empty set",
-            "Infinite set",
-            "Finite set with 2 elements"
+            "{S, C, H, O, L}",
+            "{S, C, H, O, O, L}",
+            "{S, C, H, L}",
+            "{C, H, O, L}"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Each element is listed once, so the repeated O appears only once."
         },
         {
-          "question": "How many elements does the set {2, 3, 5, 7, 11} have?",
+          "question": "Which is the set-builder form of {2, 4, 6, 8, 10}?",
           "options": [
-            "3",
-            "4",
-            "6",
-            "5"
+            "{x : x = 2n, n ∈ N}",
+            "{x : x = n + 2, n ∈ N, n ≤ 5}",
+            "{x : x = 2n, n ∈ N, n ≤ 5}",
+            "{x : x is even, x < 10}"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "n = 1, 2, 3, 4, 5 gives 2, 4, 6, 8, 10. The set {x : x even, x < 10} misses 10 (and includes negatives if x is any integer)."
         },
         {
-          "question": "Which set is a subset of {1, 2, 3, 4}?",
+          "question": "Which of these is the empty set?",
           "options": [
-            "{1, 2, 3}",
-            "{0, 1, 2}",
-            "{1, 2, 5}",
-            "{1, 2, 3, 4, 5}"
+            "{x : x ∈ N and 2 < x < 3}",
+            "{x : x ∈ N and x < 2}",
+            "{0}",
+            "{x : x is an even prime}"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "No natural number lies strictly between 2 and 3. {x ∈ N : x < 2} = {1}, {0} has one element, and 2 is an even prime."
         },
         {
-          "question": "The set of whole numbers is denoted by:",
-          "options": [
-            "N",
-            "Z",
-            "W",
-            "Q"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "A set with exactly one element is called:",
-          "options": [
-            "Empty set",
-            "Singleton set",
-            "Finite set",
-            "Universal set"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The cardinality of the set {x : x² - 5x + 6 = 0, x ∈ R} is:",
+          "question": "How many elements does the set {0} have?",
           "options": [
             "0",
+            "2",
+            "It is the empty set",
+            "1"
+          ],
+          "answer": "D",
+          "explanation": "{0} contains the number 0, so it has one element. The empty set ∅ has no elements."
+        },
+        {
+          "question": "Which of these sets is infinite?",
+          "options": [
+            "{x : x is a month of the year}",
+            "{x : x is a point on a line segment AB}",
+            "{x : x ∈ N, x < 1000}",
+            "{x : x is a letter of the alphabet}"
+          ],
+          "answer": "B",
+          "explanation": "A line segment contains infinitely many points. The other sets have 12, 999 and 26 elements."
+        },
+        {
+          "question": "Which of these sets is finite?",
+          "options": [
+            "The set of prime numbers",
+            "The set of multiples of 7",
+            "The set of prime factors of 210",
+            "{x : x ∈ R, 0 < x < 1}"
+          ],
+          "answer": "C",
+          "explanation": "210 = 2 × 3 × 5 × 7, so the set is {2, 3, 5, 7}. There are infinitely many primes, multiples of 7, and reals between 0 and 1."
+        },
+        {
+          "question": "If A = {x : x is a letter of the word FOLLOW}, what is n(A)?",
+          "options": [
+            "6",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": "B",
+          "explanation": "The distinct letters are F, O, L, W, so n(A) = 4."
+        },
+        {
+          "question": "Which pair of sets is equal?",
+          "options": [
+            "{1, 2, 3} and {3, 1, 2}",
+            "{1, 2} and {1, 2, 3}",
+            "{0} and ∅",
+            "{a, b} and {a, b, c}"
+          ],
+          "answer": "A",
+          "explanation": "Two sets are equal when they have exactly the same elements; order does not matter."
+        },
+        {
+          "question": "Are A = {x : x is a letter of LOYAL} and B = {x : x is a letter of ALLOY} equal?",
+          "options": [
+            "No, LOYAL has two L's",
+            "No, the letters are in a different order",
+            "No, B has more elements",
+            "Yes, both are {L, O, Y, A}"
+          ],
+          "answer": "D",
+          "explanation": "Both words use exactly the letters A, L, O, Y. Repeats and order do not change a set."
+        },
+        {
+          "question": "Is {x : x² = 4, x ∈ Z} equal to {2}?",
+          "options": [
+            "Yes, both have the element 2",
+            "No, it is the empty set",
+            "No, it is {−2, 2}",
+            "No, it is {4}"
+          ],
+          "answer": "C",
+          "explanation": "Both 2 and −2 are integers whose square is 4, so the set is {−2, 2}, which is not equal to {2}."
+        },
+        {
+          "question": "Which set is a singleton set?",
+          "options": [
+            "{x : x ∈ N and x² = 9}",
+            "{x : x ∈ Z and x² = 9}",
+            "{x : x ∈ N and x < 1}",
+            "{x : x is an odd prime}"
+          ],
+          "answer": "A",
+          "explanation": "Among natural numbers only 3 satisfies x² = 9. In integers −3 also works; the third set is empty; the last is infinite."
+        },
+        {
+          "question": "What is n(∅)?",
+          "options": [
             "1",
-            "3",
-            "2"
+            "0",
+            "∅",
+            "Not defined"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The empty set has no elements, so its number of elements is 0."
         },
         {
-          "question": "Which of the following is a finite set?",
+          "question": "A = {x : x ∈ Z, −2 ≤ x < 3}. What is the roster form of A?",
           "options": [
-            "{x : x ∈ N, x > 100}",
-            "{x : x ∈ Z, x² < 100}",
-            "{x : x ∈ R, 0 < x < 1}",
-            "{x : x ∈ Q, 1 < x < 2}"
+            "{−1, 0, 1, 2}",
+            "{−2, −1, 0, 1, 2, 3}",
+            "{−1, 0, 1, 2, 3}",
+            "{−2, −1, 0, 1, 2}"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "−2 is included (≤) but 3 is not (<)."
         },
         {
-          "question": "The set of integers is denoted by:",
+          "question": "Which is the set-builder form of {1, 4, 9, 16, 25}?",
           "options": [
-            "N",
-            "W",
-            "Z",
-            "P"
+            "{x : x = 2n, n ∈ N, n ≤ 5}",
+            "{x : x = n² + 1, n ∈ N}",
+            "{x : x = n², n ∈ N, n ≤ 5}",
+            "{x : x is odd, x ≤ 25}"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Squaring n = 1, 2, 3, 4, 5 gives 1, 4, 9, 16, 25."
         },
         {
-          "question": "Two sets A and B are equal if:",
+          "question": "Which is the roster form of {x : x is a positive divisor of 12}?",
           "options": [
-            "They have the same number of elements",
-            "A and B are non-empty",
-            "A and B have at least one common element",
-            "A ⊆ B and B ⊆ A"
+            "{1, 2, 3, 4, 6, 12}",
+            "{2, 3, 4, 6}",
+            "{1, 2, 3, 4, 6}",
+            "{12, 24, 36, …}"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The positive divisors of 12 are 1, 2, 3, 4, 6 and 12. Multiples of 12 are a different set."
         },
         {
-          "question": "{a, b, c} is a subset of which set?",
+          "question": "Which statement about ∅ and {∅} is correct?",
           "options": [
-            "{a, b, c, d}",
-            "{a, b}",
-            "{b, c}",
-            "{a, c, e}"
+            "Both have no elements at all",
+            "∅ has no elements, {∅} has one element",
+            "Both have exactly one element",
+            "∅ and {∅} are equal sets"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "{∅} is a set whose only element is the empty set, so n({∅}) = 1."
         },
         {
-          "question": "The number of subsets of a set with 3 elements is:",
+          "question": "Which collection is NOT well defined?",
           "options": [
-            "3",
-            "8",
-            "6",
-            "9"
+            "The chapters of a maths book",
+            "The months with 31 days",
+            "The planets of the solar system",
+            "The difficult chapters of a maths book"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Whether a chapter is 'difficult' depends on the reader, so membership is not definite."
         },
         {
-          "question": "Which of the following best describes the set {π, e, √2}?",
+          "question": "For A = {2, 3, 5, 7, 11}, which description in set-builder form is correct?",
           "options": [
-            "Set of prime numbers",
-            "Set of rational numbers",
-            "Set of irrational numbers",
-            "Set of integers"
+            "{x : x is a prime number less than 12}",
+            "{x : x is an odd number less than 12}",
+            "{x : x is a prime number less than 11}",
+            "{x : x is a prime number and x ≤ 13}"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The primes below 12 are 2, 3, 5, 7, 11. 'Less than 11' drops 11; '≤ 13' adds 13; 2 is not odd."
         },
         {
-          "question": "The set of real numbers is denoted by:",
+          "question": "Which set equals {x : x ∈ R, x² − 5x + 6 = 0}?",
           "options": [
-            "N",
-            "Z",
-            "Q",
-            "R"
+            "{−2, −3}",
+            "{1, 6}",
+            "{2, 3}",
+            "{6}"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "x² − 5x + 6 = (x − 2)(x − 3), so the solutions are 2 and 3."
         },
         {
-          "question": "Is {0} an empty set?",
+          "question": "Which of these sets is empty?",
           "options": [
-            "No, it is a singleton set containing 0",
-            "Yes, because it contains only zero",
-            "It depends on context",
-            "No valid answer"
+            "{x : x ∈ R and x² = 1}",
+            "{x : x ∈ R and x² = 0}",
+            "{x : x ∈ R and x² = −1}",
+            "{x : x ∈ Z and x² < 1}"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "No real number has a negative square. The others are {−1, 1}, {0} and {0}."
         },
         {
-          "question": "Convert the set-builder form {x : x = 2n, n ∈ N, n ≤ 4} to roster form:",
+          "question": "Which set is infinite?",
           "options": [
-            "{1, 2, 3, 4}",
-            "{0, 2, 4, 6, 8}",
-            "{2, 4, 6, 8}",
-            "{2, 4, 6, 8, 10}"
+            "{x : x ∈ Z, x < 5}",
+            "{x : x ∈ N, x < 5}",
+            "{x : x ∈ W, x < 5}",
+            "{x : x ∈ Z, −5 < x < 5}"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Integers less than 5 go on forever: 4, 3, 2, …, −100, … The other three sets are finite."
         },
         {
-          "question": "Which is the roster form of the set of vowels in the English alphabet?",
+          "question": "A = {1, 2, 3} and B = {x : x ∈ N, x ≤ k}. For which value of k is A = B?",
           "options": [
-            "{a, e, i, o, u, y}",
-            "{a, e, i, o, u}",
-            "{a, e, i, o}",
-            "{a, b, c, d, e}"
+            "2",
+            "4",
+            "1",
+            "3"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "A set that contains all sets under consideration is called:",
-          "options": [
-            "Universal set",
-            "Improper set",
-            "Proper set",
-            "Power set"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The power set of {1, 2} is:",
-          "options": [
-            "{∅, {1}, {2}}",
-            "{1, 2}",
-            "{{1}, {2}}",
-            "{∅, {1}, {2}, {1,2}}"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "How many proper subsets does {a, b, c} have?",
-          "options": [
-            "3",
-            "7",
-            "6",
-            "8"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The set {x : x ∈ N, 2 < x < 3} is:",
-          "options": [
-            "Empty",
-            "Finite with 1 element",
-            "Infinite",
-            "Singleton"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If A = {1, 2, 3} and B = {2, 3, 4}, then A = B is:",
-          "options": [
-            "True",
-            "Partially true",
-            "Cannot be determined",
-            "False"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The symbol ∈ means:",
-          "options": [
-            "Is a subset of",
-            "Is not an element of",
-            "Is an element of",
-            "Is equal to"
-          ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "With k = 3, B = {1, 2, 3} = A. Any other k changes the elements."
         }
       ]
     },
     {
       "week": 2,
-      "topic": "Sets – Operations (Union, Intersection, Complement, Difference) & Venn Diagrams",
+      "topic": "Sets - Subsets and Intervals",
       "questions": [
         {
-          "question": "If A = {1, 2, 3} and B = {2, 3, 4}, find A ∪ B:",
+          "question": "If A = {1, 2} and B = {1, 2, 3}, which statement is true?",
           "options": [
-            "{2, 3}",
-            "{1, 2, 3, 4}",
-            "{1, 2, 3}",
-            "{1, 4}"
+            "B ⊂ A",
+            "A ⊂ B",
+            "A = B",
+            "A ⊄ B"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Every element of A (1 and 2) is in B, so A ⊂ B. B has 3, which is not in A."
         },
         {
-          "question": "If A = {1, 2, 3} and B = {2, 3, 4}, find A ∩ B:",
+          "question": "Which statement is true for every set A?",
           "options": [
-            "{1, 2, 3, 4}",
-            "{2, 3}",
-            "{1, 4}",
-            "{3}"
+            "A ⊂ ∅",
+            "∅ ∈ A",
+            "∅ ⊂ A",
+            "A ∈ A"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The empty set has no element that could fail to be in A, so it is a subset of every set."
         },
         {
-          "question": "If A = {1, 2, 3, 4, 5} and B = {4, 5, 6}, find A - B:",
+          "question": "Is {a, e} a subset of {x : x is a vowel of the English alphabet}?",
           "options": [
-            "{6}",
-            "{4, 5}",
-            "{1, 2, 3}",
-            "{1, 2, 3, 6}"
+            "No, a subset must have the same number of elements",
+            "Yes, both a and e are vowels",
+            "No, the second set has more elements",
+            "Only if order matches"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Every element of {a, e} is a vowel, so it is a subset."
         },
         {
-          "question": "If U = {1, 2, 3, 4, 5} and A = {2, 4}, find A' (complement of A):",
+          "question": "Let A = {1, {2, 3}, 4}. Which statement is true?",
           "options": [
-            "{2, 4}",
-            "{3, 4, 5}",
-            "{1, 2, 3}",
-            "{1, 3, 5}"
+            "{2, 3} ∈ A",
+            "2 ∈ A",
+            "{2, 3} ⊂ A",
+            "3 ∈ A"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The set {2, 3} is itself one element of A. The numbers 2 and 3 are not elements of A on their own, so {2, 3} ⊄ A."
         },
         {
-          "question": "If A = {a, b, c} and B = {c, d, e}, find B - A:",
+          "question": "If A ⊂ B and B ⊂ A, what can we conclude?",
           "options": [
-            "{d, e}",
-            "{c}",
-            "{a, b, d, e}",
-            "{a, b}"
+            "A = ∅",
+            "A ⊂ B but A ≠ B",
+            "B is infinite",
+            "A = B"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Each set contains every element of the other, so they have exactly the same elements."
         },
         {
-          "question": "Which property states A ∪ B = B ∪ A?",
+          "question": "Which chain of subsets is correct?",
           "options": [
-            "Associative property",
-            "Identity property",
-            "Distributive property",
-            "Commutative property"
+            "Z ⊂ N ⊂ Q ⊂ R",
+            "N ⊂ Q ⊂ Z ⊂ R",
+            "N ⊂ Z ⊂ Q ⊂ R",
+            "R ⊂ Q ⊂ Z ⊂ N"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Natural numbers are integers, integers are rationals, and rationals are reals."
         },
         {
-          "question": "If A ∩ B = ∅, then A and B are:",
+          "question": "T is the set of irrational numbers. Which statement is true?",
           "options": [
-            "Equal sets",
-            "Disjoint sets",
-            "Subsets",
-            "Universal sets"
+            "T ⊂ R and Q ∩ T = ∅",
+            "T ⊂ Q and Q ⊂ R",
+            "Q ⊂ T and T ⊂ R",
+            "T = R and Q ⊂ R"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Irrationals are real numbers, and no number is both rational and irrational."
         },
         {
-          "question": "De Morgan's Law states: (A ∪ B)' = ?",
+          "question": "Which interval is the set {x : x ∈ R, −3 < x < 5}?",
           "options": [
-            "A' ∪ B'",
-            "A ∩ B",
-            "A' ∩ B'",
-            "A ∪ B"
+            "[−3, 5]",
+            "(−3, 5)",
+            "[−3, 5)",
+            "(−3, 5]"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Both ends are strict inequalities, so both brackets are round: the open interval (−3, 5)."
         },
         {
-          "question": "If A ⊆ B, then A ∪ B equals:",
+          "question": "Which set is the interval [2, 7)?",
           "options": [
-            "A",
+            "{x : x ∈ R, 2 < x ≤ 7}",
+            "{x : x ∈ R, 2 ≤ x ≤ 7}",
+            "{x : x ∈ N, 2 ≤ x < 7}",
+            "{x : x ∈ R, 2 ≤ x < 7}"
+          ],
+          "answer": "D",
+          "explanation": "The square bracket includes 2 and the round bracket excludes 7. An interval contains all real numbers in the range, not just natural numbers."
+        },
+        {
+          "question": "Which number belongs to the interval (0, 1]?",
+          "options": [
+            "0",
+            "−0.5",
+            "1",
+            "1.01"
+          ],
+          "answer": "C",
+          "explanation": "(0, 1] means 0 < x ≤ 1. 1 is included; 0 is excluded."
+        },
+        {
+          "question": "Which interval represents {x : x ∈ R, x ≥ 4}?",
+          "options": [
+            "[4, ∞)",
+            "(4, ∞)",
+            "[4, ∞]",
+            "(−∞, 4]"
+          ],
+          "answer": "A",
+          "explanation": "4 is included, so the bracket is square. Infinity is never included, so that end is always round."
+        },
+        {
+          "question": "What is the length of the interval [−2, 6]?",
+          "options": [
+            "4",
+            "8",
+            "6",
+            "9"
+          ],
+          "answer": "B",
+          "explanation": "The length of an interval is the upper end minus the lower end: 6 − (−2) = 8."
+        },
+        {
+          "question": "Which of the following is NOT a subset of {1, 3, 5}?",
+          "options": [
+            "{1}",
+            "{3, 5}",
             "∅",
-            "A ∩ B",
-            "B"
+            "{1, 2}"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "2 is not an element of {1, 3, 5}, so {1, 2} is not a subset."
         },
         {
-          "question": "If A ⊆ B, then A ∩ B equals:",
+          "question": "A = {x : x is an even natural number} and B = {x : x is a natural number divisible by 4}. Which is true?",
           "options": [
-            "B - A",
-            "B",
-            "A",
-            "A ∪ B"
+            "B ⊂ A",
+            "A ⊂ B",
+            "A = B",
+            "A and B have no common element"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Every multiple of 4 is even, but 2 and 6 are even and not multiples of 4."
         },
         {
-          "question": "For any set A, A ∪ A' equals:",
+          "question": "Which set is a proper subset of {a, b, c}?",
           "options": [
-            "∅",
-            "Universal set U",
-            "A",
-            "Undefined"
+            "{a, b, c}",
+            "{a, b, c, d}",
+            "{a, c}",
+            "{d}"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "A proper subset is a subset that is not equal to the whole set. {a, b, c} is a subset but not proper."
         },
         {
-          "question": "For any set A, A ∩ A' equals:",
+          "question": "Which interval is the same as {x : x ∈ R, x < −1}?",
           "options": [
-            "∅",
-            "A'",
-            "A",
-            "U"
+            "(−∞, −1]",
+            "(−1, ∞)",
+            "(−∞, −1)",
+            "[−1, ∞)"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Every real number below −1, with −1 excluded."
         },
         {
-          "question": "If A = {1, 2, 3} and B = {3, 4, 5}, find (A ∪ B) - (A ∩ B):",
+          "question": "Write {x : x ∈ R, −4 < x ≤ 6} as an interval.",
           "options": [
-            "{1, 2}",
-            "{3}",
-            "{1, 2, 3, 4, 5}",
-            "{1, 2, 4, 5}"
+            "(−4, 6]",
+            "[−4, 6)",
+            "(−4, 6)",
+            "[−4, 6]"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "−4 is excluded (round bracket) and 6 is included (square bracket)."
         },
         {
-          "question": "In a Venn diagram, the overlapping region of two circles represents:",
+          "question": "Write [−3, 0) in set-builder form.",
           "options": [
-            "Intersection",
-            "Union",
-            "Complement",
-            "Difference"
+            "{x : x ∈ R, −3 < x ≤ 0}",
+            "{x : x ∈ R, −3 < x < 0}",
+            "{x : x ∈ Z, −3 ≤ x < 0}",
+            "{x : x ∈ R, −3 ≤ x < 0}"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Square bracket: −3 is included. Round bracket: 0 is excluded. Intervals contain real numbers."
         },
         {
-          "question": "If n(A) = 5, n(B) = 7, and n(A ∩ B) = 2, find n(A ∪ B):",
+          "question": "Which statement about {1, 2, 3} is false?",
           "options": [
-            "7",
-            "10",
-            "12",
-            "14"
+            "{1} ⊂ {1, 2, 3}",
+            "{1} ∈ {1, 2, 3}",
+            "1 ∈ {1, 2, 3}",
+            "{1, 2} ⊂ {1, 2, 3}"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The elements of {1, 2, 3} are the numbers 1, 2 and 3, not the set {1}. So {1} is a subset, not an element."
         },
         {
-          "question": "The associative property for union states: (A ∪ B) ∪ C = ?",
+          "question": "If A = {x : x is a square} and B = {x : x is a rectangle}, which is true (all shapes in a plane)?",
           "options": [
-            "A ∪ (B ∪ C)",
-            "(A ∩ B) ∪ C",
-            "A ∩ (B ∪ C)",
-            "A ∪ B"
+            "B ⊂ A",
+            "A = B",
+            "A and B have no common element",
+            "A ⊂ B"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Every square is a rectangle, but not every rectangle is a square."
         },
         {
-          "question": "If A = {x, y, z} and B = {y, z, w}, then A ∩ B is:",
+          "question": "Which of these is the closed interval from 1 to 5?",
           "options": [
-            "{x, y, z, w}",
-            "{x, w}",
-            "{y, z}",
-            "{x, y, z}"
+            "(1, 5)",
+            "[1, 5]",
+            "[1, 5)",
+            "{1, 2, 3, 4, 5}"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A closed interval includes both ends and every real number between. {1, 2, 3, 4, 5} only has five numbers."
         },
         {
-          "question": "The distributive law states: A ∩ (B ∪ C) = ?",
+          "question": "If A ⊂ B and B ⊂ C, which must be true?",
           "options": [
-            "A ∪ B ∩ C",
-            "A ∩ B ∩ C",
-            "(A ∩ B) ∪ (A ∩ C)",
-            "(A ∪ B) ∩ C"
+            "A ⊂ C",
+            "C ⊂ A",
+            "A = C",
+            "B = C"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Any element of A is in B, and so it is also in C."
         },
         {
-          "question": "If U = {1, 2, 3, 4, 5, 6}, A = {1, 3, 5}, B = {2, 3, 4}, find (A ∩ B)':",
+          "question": "Which number lies in both (1, 4) and [3, 6]?",
           "options": [
-            "{3}",
-            "{1, 5}",
-            "{2, 4}",
-            "{1, 2, 4, 5, 6}"
+            "1",
+            "4",
+            "3.5",
+            "6"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "3.5 satisfies 1 < 3.5 < 4 and 3 ≤ 3.5 ≤ 6. 4 is excluded from (1, 4); 1 is excluded too; 6 is not below 4."
         },
         {
-          "question": "For any set A, A - A equals:",
+          "question": "Which is true for the set W of whole numbers and the set N of natural numbers?",
           "options": [
-            "A",
-            "∅",
-            "A'",
-            "U"
+            "N ⊂ W, and N ≠ W",
+            "W ⊂ N",
+            "N = W",
+            "N and W have no common element"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "W = {0, 1, 2, …} contains every natural number, and also 0, which is not natural."
         },
         {
-          "question": "If A = {1, 2, 3}, then A - ∅ equals:",
+          "question": "Is the interval (2, 3) a finite set?",
           "options": [
-            "A",
-            "∅",
-            "Undefined",
-            "Universal set"
+            "Yes, it has only its two end points",
+            "Yes, it has exactly one element",
+            "Yes, because both ends are finite",
+            "No, it contains infinitely many real numbers"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "The number of elements in A ∪ B is given by:",
-          "options": [
-            "n(A) + n(B) - n(A ∩ B)",
-            "n(A) + n(B)",
-            "n(A) - n(B)",
-            "n(A) × n(B)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In a Venn diagram of two sets, the region outside both circles represents:",
-          "options": [
-            "A ∪ B",
-            "A ∩ B",
-            "A - B",
-            "(A ∪ B)'"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If A = {prime numbers less than 10} and B = {odd numbers less than 10}, find A - B:",
-          "options": [
-            "{3, 5, 7}",
-            "{1, 3, 5, 7}",
-            "{2}",
-            "{1, 9}"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "De Morgan's Law states: (A ∩ B)' = ?",
-          "options": [
-            "A' ∩ B'",
-            "A' ∪ B'",
-            "A ∪ B",
-            "A - B"
-          ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Between 2 and 3 there are infinitely many reals, such as 2.1, 2.01, 2.001, …"
         }
       ]
     },
     {
       "week": 3,
-      "topic": "Relations – Cartesian Product, Domain, Range, Co-domain",
+      "topic": "Sets - Universal Set, Venn Diagrams, Union, Intersection and Difference",
       "questions": [
         {
-          "question": "If A = {1, 2} and B = {a, b}, then A × B contains how many ordered pairs?",
+          "question": "A = {1, 2, 3} and B = {3, 4, 5}. What is A ∪ B?",
           "options": [
-            "4",
-            "2",
-            "6",
-            "8"
+            "{3}",
+            "{1, 2, 3, 4, 5}",
+            "{1, 2, 4, 5}",
+            "{1, 2, 3, 3, 4, 5}"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The union contains every element in A or B, each listed once."
         },
         {
-          "question": "For A = {1, 2} and B = {a, b}, find A × B:",
+          "question": "A = {1, 2, 3} and B = {3, 4, 5}. What is A ∩ B?",
           "options": [
-            "{(1,a), (1,b), (2,a), (2,b)}",
-            "{(a,1), (a,2), (b,1), (b,2)}",
-            "{1, 2, a, b}",
-            "{(1,a), (2,b)}"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If A × B has 12 elements and |A| = 3, then |B| = ?",
-          "options": [
-            "3",
-            "9",
-            "4",
-            "36"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If A × B = B × A, then:",
-          "options": [
-            "A = B",
-            "A and B are disjoint",
-            "This is always true",
-            "At least one of them is empty or A = B"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "A relation R from set A to set B is a:",
-          "options": [
-            "Subset of A",
-            "Subset of A × B",
-            "Subset of B",
-            "Function from A to B"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For relation R = {(1,2), (2,3), (3,4)}, the domain is:",
-          "options": [
-            "{1, 2, 3}",
-            "{2, 3, 4}",
-            "{1, 2, 3, 4}",
+            "{1, 2, 3, 4, 5}",
+            "∅",
+            "{1, 2}",
             "{3}"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "3 is the only element in both sets."
         },
         {
-          "question": "For relation R = {(1,2), (2,3), (3,4)}, the range is:",
+          "question": "A = {1, 2, 3, 4} and B = {2, 4, 6}. What is A − B?",
           "options": [
-            "{1, 2, 3}",
-            "{2, 3, 4}",
-            "{1, 2, 3, 4}",
-            "{1, 3}"
+            "{6}",
+            "{2, 4}",
+            "{1, 3}",
+            "{1, 3, 6}"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "A − B keeps the elements of A that are not in B."
         },
         {
-          "question": "The co-domain of a relation is:",
+          "question": "A = {1, 2, 3, 4} and B = {2, 4, 6}. What is B − A?",
           "options": [
-            "The same as range",
-            "The set of actual output values",
-            "The set of all possible output values",
-            "Always equal to domain"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For R = {(a,1), (b,2), (c,2)}, identify which of these is true:",
-          "options": [
-            "Range has 3 elements",
-            "Domain = {1, 2}, Range = {a, b, c}",
-            "Domain and Range are equal",
-            "Domain = {a, b, c}, Range = {1, 2}"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If A = {1, 2, 3} and B = {x, y}, how many relations exist from A to B?",
-          "options": [
-            "2⁶",
-            "2³",
-            "6",
-            "3²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The ordered pair (a, b) is equal to (c, d) if and only if:",
-          "options": [
-            "a = c",
-            "a = c and b = d",
-            "b = d",
-            "a = d and b = c"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For A = {2, 3, 4} and B = {4, 6, 8, 9}, relation R: 'a divides b'. Find domain of R:",
-          "options": [
-            "{4, 6, 8}",
-            "{4, 6, 8, 9}",
-            "{2, 3}",
-            "{2, 3, 4}"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In the relation R = {(1,1), (2,4), (3,9)}, if the co-domain is {1, 4, 9, 16}, then range is:",
-          "options": [
-            "{1, 4, 9, 16}",
-            "{1, 9}",
-            "{1, 4, 9}",
-            "{4}"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If n(A) = m and n(B) = n, then the number of relations from A to B is:",
-          "options": [
-            "m + n",
-            "2^(m+n)",
-            "m × n",
-            "2^(mn)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "For A = {1, 2} and B = {3, 4, 5}, find B × A:",
-          "options": [
-            "{(1,3), (1,4), (1,5), (2,3), (2,4), (2,5)}",
-            "{(1,3), (2,4)}",
-            "{(3,1), (3,2), (4,1), (4,2), (5,1), (5,2)}",
-            "{3, 4, 5, 1, 2}"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If A = {-1, 0, 1} and R = {(a, a²) : a ∈ A}, then R is:",
-          "options": [
-            "{(-1,-1), (0,0), (1,1)}",
-            "{(-1,1), (0,0), (1,1)}",
-            "{(1,1), (0,0)}",
-            "{(0,0)}"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The range of a relation is always:",
-          "options": [
-            "A subset of co-domain",
-            "Equal to domain",
-            "Larger than co-domain",
-            "Equal to co-domain"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For relation R on set A = {1, 2, 3} defined by R = {(x,y) : x + y = 4}, find R:",
-          "options": [
-            "{(1,1), (2,2), (3,3)}",
-            "{(1,3), (2,2), (3,1)}",
-            "{(2,2)}",
-            "{(1,3)}"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If R is a relation from A to B, then R ⊆ ?",
-          "options": [
-            "A × B",
-            "B",
-            "A",
-            "A ∪ B"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "An inverse relation R⁻¹ is obtained by:",
-          "options": [
-            "Multiplying by -1",
-            "Taking complement of R",
-            "Reversing the order of elements in each ordered pair",
-            "Taking square root"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If R = {(1,2), (2,3), (3,1)}, then R⁻¹ = ?",
-          "options": [
-            "{(-1,-2), (-2,-3), (-3,-1)}",
-            "{(1,2), (2,3), (3,1)}",
-            "{(1,1), (2,2), (3,3)}",
-            "{(2,1), (3,2), (1,3)}"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The identity relation on A = {1, 2, 3} is:",
-          "options": [
-            "{1, 2, 3}",
-            "{(1,1), (2,2), (3,3)}",
-            "{(1,2), (2,3), (3,1)}",
+            "{6}",
+            "{1, 3}",
+            "{2, 4}",
             "∅"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "6 is the only element of B that is not in A. In general A − B ≠ B − A."
         },
         {
-          "question": "For A = {1, 2, 3, 4}, the universal relation from A to A is:",
+          "question": "Which pair of sets is disjoint?",
           "options": [
-            "The identity relation",
-            "The empty set",
-            "A subset of A with 3 elements",
-            "A × A"
+            "{1, 2, 3} and {3, 4, 5}",
+            "{1, 3, 5} and {2, 4, 6}",
+            "{a, b} and {b, c}",
+            "{0, 2, 4} and {0, 1, 3}"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Disjoint sets have no common element: their intersection is ∅."
         },
         {
-          "question": "The number of ordered pairs in R = A × A when n(A) = 3 is:",
+          "question": "For any sets A and B, which law is true?",
           "options": [
-            "3",
-            "6",
-            "9",
-            "27"
+            "A − B = B − A",
+            "A ∪ B = A ∩ B",
+            "A ∩ B = A − B",
+            "A ∪ B = B ∪ A"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Union is commutative. Difference is not."
         },
         {
-          "question": "If (x+1, y) = (3, 4), then x = ? and y = ?",
+          "question": "Which is true for any set A?",
           "options": [
-            "x = 2, y = 4",
-            "x = 3, y = 4",
-            "x = 4, y = 3",
-            "x = 1, y = 2"
+            "A ∪ ∅ = A",
+            "A ∩ ∅ = A",
+            "A ∪ ∅ = ∅",
+            "A ∪ A = ∅"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "∅ is the identity for union. Also A ∩ ∅ = ∅ and A ∪ A = A."
+        },
+        {
+          "question": "Which is true for any set A inside the universal set U?",
+          "options": [
+            "A ∪ U = A",
+            "A ∩ U = U",
+            "A ∩ U = A",
+            "A ∩ U = ∅"
+          ],
+          "answer": "C",
+          "explanation": "Every element of A is in U, so the common part is A itself. U is the identity for intersection."
+        },
+        {
+          "question": "Which is the distributive law?",
+          "options": [
+            "A ∩ (B ∪ C) = (A ∪ B) ∩ (A ∪ C)",
+            "A ∩ (B ∪ C) = (A ∩ B) ∩ C",
+            "A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)",
+            "A ∩ (B ∪ C) = A ∪ (B ∩ C)"
+          ],
+          "answer": "C",
+          "explanation": "Intersection distributes over union. The other law is A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)."
+        },
+        {
+          "question": "If A ⊂ B, what is A ∪ B?",
+          "options": [
+            "B",
+            "A",
+            "∅",
+            "A − B"
+          ],
+          "answer": "A",
+          "explanation": "All elements of A are already in B, so adding them changes nothing."
+        },
+        {
+          "question": "If A ⊂ B, what is A ∩ B?",
+          "options": [
+            "B",
+            "∅",
+            "B − A",
+            "A"
+          ],
+          "answer": "D",
+          "explanation": "Every element of A is in B, so the common part is all of A."
+        },
+        {
+          "question": "A = {x : x is a natural number less than 7} and B = {x : x is an odd natural number less than 10}. What is A ∩ B?",
+          "options": [
+            "{1, 3, 5, 7, 9}",
+            "{1, 3, 5}",
+            "{1, 2, 3, 4, 5, 6}",
+            "{1, 3, 5, 7}"
+          ],
+          "answer": "B",
+          "explanation": "A = {1, …, 6} and B = {1, 3, 5, 7, 9}. The common elements are 1, 3 and 5."
+        },
+        {
+          "question": "Using the same sets (A = {1, …, 6} and B = {1, 3, 5, 7, 9}), what is A − B?",
+          "options": [
+            "{7, 9}",
+            "{1, 3, 5}",
+            "{2, 4, 6, 7, 9}",
+            "{2, 4, 6}"
+          ],
+          "answer": "D",
+          "explanation": "Remove from A the elements 1, 3 and 5 that are also in B."
+        },
+        {
+          "question": "Which is always true?",
+          "options": [
+            "(A − B) ∪ B = A",
+            "(A − B) ∩ B = ∅",
+            "A − B = A",
+            "(A − B) ∩ A = ∅"
+          ],
+          "answer": "B",
+          "explanation": "A − B contains no element of B. (A − B) ∪ B equals A ∪ B, which may be bigger than A."
+        },
+        {
+          "question": "For any two sets A and B, which three sets are pairwise disjoint?",
+          "options": [
+            "A − B, A ∩ B and B − A",
+            "A, B and A ∩ B",
+            "A ∪ B, A and B",
+            "A − B, A and B − A"
+          ],
+          "answer": "A",
+          "explanation": "In a Venn diagram these are the three separate regions of A ∪ B: only A, both, only B."
+        },
+        {
+          "question": "For any two sets A and B, which is true?",
+          "options": [
+            "A ∪ B = (A − B) ∪ (B − A) ∪ U′",
+            "A ∪ B = (A ∩ B) ∪ (A − B) ∪ A′",
+            "A ∪ B = (A − B) ∪ (A ∩ B) ∪ (B − A)",
+            "A ∪ B = (A − B) ∩ (A ∩ B) ∩ (B − A)"
+          ],
+          "answer": "C",
+          "explanation": "The union is made of the three regions: only A, both, only B."
+        },
+        {
+          "question": "A = [2, 6] and B = (4, 9). What is A ∩ B?",
+          "options": [
+            "(4, 6]",
+            "[4, 6]",
+            "(2, 9)",
+            "[2, 9)"
+          ],
+          "answer": "A",
+          "explanation": "Common reals satisfy 4 < x ≤ 6: 4 is not in B, and 6 is in both."
+        },
+        {
+          "question": "A = [2, 6] and B = (4, 9). What is A ∪ B?",
+          "options": [
+            "(2, 9)",
+            "[2, 9]",
+            "(4, 6]",
+            "[2, 9)"
+          ],
+          "answer": "D",
+          "explanation": "Together they cover every real from 2 (included) up to 9 (excluded)."
+        },
+        {
+          "question": "Which universal set is the best choice when studying the sets of even and odd natural numbers?",
+          "options": [
+            "{1, 2, 3}",
+            "N, the set of natural numbers",
+            "The set of prime numbers",
+            "∅"
+          ],
+          "answer": "B",
+          "explanation": "The universal set must contain every element under discussion: here all natural numbers."
+        },
+        {
+          "question": "In a Venn diagram of two overlapping sets A and B, the region inside A but outside B represents",
+          "options": [
+            "A ∩ B",
+            "B − A",
+            "A − B",
+            "A ∪ B"
+          ],
+          "answer": "C",
+          "explanation": "Elements in A and not in B make up A − B."
+        },
+        {
+          "question": "If A ∩ B = ∅, then A − B equals",
+          "options": [
+            "B",
+            "A",
+            "∅",
+            "A ∪ B"
+          ],
+          "answer": "B",
+          "explanation": "No element of A is in B, so nothing is removed from A."
+        },
+        {
+          "question": "Which is the associative law for union?",
+          "options": [
+            "(A ∪ B) ∪ C = A ∪ (B ∪ C)",
+            "A ∪ (B ∩ C) = (A ∪ B) ∩ C",
+            "A ∪ B = B ∪ A",
+            "A ∪ A = A"
+          ],
+          "answer": "A",
+          "explanation": "Associativity means the grouping does not matter. A ∪ B = B ∪ A is commutativity, and A ∪ A = A is idempotence."
+        },
+        {
+          "question": "A = {a, b, c, d}, B = {c, d, e} and C = {d, e, f}. What is A ∩ (B ∪ C)?",
+          "options": [
+            "{d}",
+            "{c, d, e, f}",
+            "{a, b, c, d, e, f}",
+            "{c, d}"
+          ],
+          "answer": "D",
+          "explanation": "B ∪ C = {c, d, e, f}. Its common elements with A are c and d."
+        },
+        {
+          "question": "With A = {a, b, c, d}, B = {c, d, e} and C = {d, e, f}, what is (A ∩ B) ∩ C?",
+          "options": [
+            "{c, d}",
+            "{d, e}",
+            "{d}",
+            "∅"
+          ],
+          "answer": "C",
+          "explanation": "A ∩ B = {c, d}, and only d is in C."
+        },
+        {
+          "question": "A is the set of students in a class who play cricket and B those who play football. What does A ∩ B represent?",
+          "options": [
+            "Students who play both games",
+            "Students who play at least one game",
+            "Students who play only cricket",
+            "Students who play neither game"
+          ],
+          "answer": "A",
+          "explanation": "Intersection means belonging to both sets."
         }
       ]
     },
     {
       "week": 4,
-      "topic": "Functions – Types (One-one, Onto, Bijective), Domain & Range",
+      "topic": "Sets - Complement of a Set and Its Properties",
       "questions": [
         {
-          "question": "A function f: A → B is one-one (injective) if:",
+          "question": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} and A = {1, 3, 5, 7, 9}. What is A′?",
           "options": [
-            "f(a₁) = f(a₂) implies a₁ = a₂",
-            "f(a₁) = f(a₂) for some a₁ ≠ a₂",
-            "Every element in B has a pre-image",
-            "f(a) = a for every a in A"
+            "{1, 3, 5, 7, 9}",
+            "{1, 2, 3, 4, 5}",
+            "{2, 4, 6, 8, 10}",
+            "∅"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A′ contains the elements of U that are not in A."
         },
         {
-          "question": "A function f: A → B is onto (surjective) if:",
+          "question": "Which is true for any set A in U?",
           "options": [
-            "Every element in A maps to B",
-            "Every element in B has at least one pre-image",
-            "f is one-one",
-            "Range ≠ Co-domain"
+            "A ∩ A′ = U",
+            "A ∪ A′ = ∅",
+            "A ∪ A′ = U",
+            "A ∪ A′ = A"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Every element of U is either in A or not in A."
         },
         {
-          "question": "A function is bijective if it is:",
+          "question": "For any set A in U, what is A ∩ A′?",
           "options": [
-            "One-one only",
-            "Onto only",
-            "Both one-one and onto",
-            "Neither one-one nor onto"
+            "A ∩ A′ = ∅",
+            "A ∩ A′ = U",
+            "A ∩ A′ = A",
+            "A ∩ A′ = A′"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "No element can be in A and outside A at the same time."
         },
         {
-          "question": "For f: {1, 2, 3} → {4, 5, 6} defined by f(x) = x + 3, the function is:",
+          "question": "What is (A′)′?",
           "options": [
-            "One-one but not onto",
-            "Bijective",
-            "Onto but not one-one",
-            "Neither one-one nor onto"
+            "A′",
+            "U",
+            "∅",
+            "A"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Taking the complement twice returns the original set."
         },
         {
-          "question": "For f: R → R defined by f(x) = x², the function is:",
+          "question": "What is U′?",
           "options": [
-            "One-one and onto",
-            "One-one but not onto",
-            "Onto but not one-one",
-            "Neither one-one nor onto"
+            "U",
+            "∅",
+            "{0}",
+            "Not defined"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Nothing in U lies outside U."
         },
         {
-          "question": "For f: R → [0, ∞) defined by f(x) = x², the function is:",
+          "question": "Which is one of De Morgan's laws?",
           "options": [
-            "Onto but not one-one",
-            "One-one but not onto",
-            "One-one and onto",
-            "Neither"
+            "(A ∪ B)′ = A′ ∪ B′",
+            "(A ∩ B)′ = A′ ∩ B′",
+            "(A ∪ B)′ = A ∩ B",
+            "(A ∪ B)′ = A′ ∩ B′"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Not in (A or B) means not in A and not in B."
         },
         {
-          "question": "For f: [0, ∞) → [0, ∞) defined by f(x) = x², the function is:",
+          "question": "Which is the other De Morgan's law?",
           "options": [
-            "One-one but not onto",
-            "Bijective",
-            "Onto but not one-one",
-            "Neither"
+            "(A ∩ B)′ = A′ ∩ B′",
+            "(A ∩ B)′ = A′ ∪ B′",
+            "(A ∩ B)′ = A ∪ B",
+            "(A ∩ B)′ = A′ − B′"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Not in (A and B) means outside A or outside B."
         },
         {
-          "question": "The domain of f(x) = 1/(x-2) is:",
+          "question": "Which is equal to A − B for sets inside U?",
           "options": [
-            "R",
-            "[0, ∞)",
-            "R - {0}",
-            "R - {2}"
+            "A ∩ B′",
+            "A ∪ B′",
+            "A′ ∩ B",
+            "A′ ∪ B"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "A − B is the part of A that is outside B, that is A ∩ B′."
         },
         {
-          "question": "The domain of f(x) = √(x-3) is:",
+          "question": "U = {a, b, c, d, e, f, g, h} and A = {a, b, c}. What is n(A′)?",
           "options": [
-            "R",
-            "(-∞, 3]",
-            "[3, ∞)",
-            "R - {3}"
+            "3",
+            "8",
+            "5",
+            "11"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A′ = {d, e, f, g, h}, which has 8 − 3 = 5 elements."
         },
         {
-          "question": "For f(x) = 2x + 1 with domain {1, 2, 3}, the range is:",
+          "question": "U = N and A = {x : x is an even natural number}. What is A′?",
           "options": [
-            "{1, 2, 3}",
-            "{1, 3, 5}",
-            "{2, 4, 6}",
-            "{3, 5, 7}"
+            "{x : x is an odd natural number}",
+            "{x : x is a prime number}",
+            "∅",
+            "{0}"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Natural numbers that are not even are odd."
         },
         {
-          "question": "A function must satisfy:",
+          "question": "U is the set of all triangles and A is the set of triangles with at least one angle different from 60°. What is A′?",
           "options": [
-            "Range = Co-domain",
-            "Each element in co-domain has pre-image",
-            "Each element in domain has exactly one image",
-            "Domain ≠ Co-domain"
+            "The set of right triangles",
+            "The set of isosceles triangles",
+            "∅",
+            "The set of equilateral triangles"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A triangle not in A has every angle equal to 60°, so it is equilateral."
         },
         {
-          "question": "For f: {1, 2, 3} → {a, b} defined by f = {(1,a), (2,b), (3,a)}, the function is:",
+          "question": "U = {1, 2, 3, 4, 5, 6}, A = {2, 3} and B = {3, 4, 5}. What is (A ∪ B)′?",
           "options": [
-            "Surjective",
-            "Injective",
-            "Bijective",
-            "Not a function"
+            "{3}",
+            "{1, 6}",
+            "{1, 2, 4, 5, 6}",
+            "{2, 3, 4, 5}"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A ∪ B = {2, 3, 4, 5}. The rest of U is {1, 6}."
         },
         {
-          "question": "If a function is bijective, then:",
+          "question": "With U = {1, 2, 3, 4, 5, 6}, A = {2, 3} and B = {3, 4, 5}, what is (A ∩ B)′?",
           "options": [
-            "Its inverse does not exist",
-            "Its inverse exists and is also a function",
-            "It is onto but not one-one",
-            "Its range is empty"
+            "{1, 6}",
+            "{1, 4, 5, 6}",
+            "{1, 2, 4, 5, 6}",
+            "{2, 4, 5, 6}"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "A ∩ B = {3}, so its complement is every other element of U."
         },
         {
-          "question": "For f: R → R defined by f(x) = 3x - 2, the function is:",
+          "question": "With U = {1, 2, 3, 4, 5, 6}, A = {2, 3} and B = {3, 4, 5}, what is A′ ∩ B′?",
           "options": [
-            "Neither",
-            "Injective but not surjective",
-            "Surjective but not injective",
-            "Bijective"
+            "{1, 4, 5, 6}",
+            "{1, 6}",
+            "{3}",
+            "{1, 2, 4, 5, 6}"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "A′ = {1, 4, 5, 6} and B′ = {1, 2, 6}, so the common part is {1, 6}, which matches (A ∪ B)′."
         },
         {
-          "question": "For f: N → N defined by f(x) = 2x, the function is:",
+          "question": "If A ⊂ B, which must be true?",
           "options": [
-            "Bijective",
-            "Injective but not surjective",
-            "Surjective but not injective",
-            "Neither"
+            "B′ ⊂ A′",
+            "A′ ⊂ B′",
+            "A′ = B′",
+            "A′ ∩ B′ = ∅"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Anything outside B is also outside A, because A sits inside B."
         },
         {
-          "question": "The domain of f(x) = √(x² - 4) is:",
+          "question": "U = {x : x ∈ N, x ≤ 9} and A = {x : x is a prime number in U}. What is A′?",
           "options": [
-            "R",
-            "[-2, 2]",
-            "(-∞, -2] ∪ [2, ∞)",
-            "R - {-2, 2}"
+            "{2, 3, 5, 7}",
+            "{4, 6, 8, 9}",
+            "{1, 2, 4, 6, 8}",
+            "{1, 4, 6, 8, 9}"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A = {2, 3, 5, 7}. Note that 1 is not prime, so it belongs to A′."
         },
         {
-          "question": "For f(x) = |x| with domain R, the range is:",
+          "question": "Which expression equals (A′ ∪ B′)′?",
           "options": [
-            "[0, ∞)",
-            "R",
-            "(-∞, 0]",
-            "R - {0}"
+            "A ∪ B",
+            "A′ ∩ B′",
+            "A ∩ B",
+            "A − B"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "By De Morgan, A′ ∪ B′ = (A ∩ B)′; taking the complement again gives A ∩ B."
         },
         {
-          "question": "If f is bijective from A to B, then f⁻¹ is bijective from:",
+          "question": "In a Venn diagram, the region outside both circles A and B (but inside U) is",
           "options": [
-            "A to A",
-            "B to B",
-            "B to A",
-            "A to B"
+            "(A ∪ B)′",
+            "A ∩ B",
+            "A′ ∪ B′",
+            "A − B"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "That region contains elements in neither A nor B."
         },
         {
-          "question": "The domain of f(x) = log(x) is:",
+          "question": "What is ∅′?",
           "options": [
+            "∅",
+            "U",
+            "{∅}",
+            "Not defined"
+          ],
+          "answer": "B",
+          "explanation": "Every element of U lies outside the empty set."
+        },
+        {
+          "question": "U = {1, 2, 3, …, 10} and A = {x : x is a multiple of 3 in U}. What is A′?",
+          "options": [
+            "{3, 6, 9}",
+            "{1, 2, 4, 5, 7, 8}",
+            "{2, 4, 6, 8, 10}",
+            "{1, 2, 4, 5, 7, 8, 10}"
+          ],
+          "answer": "D",
+          "explanation": "A = {3, 6, 9}, so A′ is the other seven elements of U, including 10."
+        },
+        {
+          "question": "For any set A in U, what is A ∪ U?",
+          "options": [
+            "A",
+            "∅",
+            "U",
+            "A′"
+          ],
+          "answer": "C",
+          "explanation": "U already contains every element of A."
+        },
+        {
+          "question": "For sets in U, which is always true?",
+          "options": [
+            "A′ − B′ = B − A",
+            "A′ − B′ = A − B",
+            "A′ − B′ = A ∩ B",
+            "A′ − B′ = ∅"
+          ],
+          "answer": "A",
+          "explanation": "A′ − B′ = A′ ∩ (B′)′ = A′ ∩ B = B − A."
+        },
+        {
+          "question": "U is the set of letters of the English alphabet and A is the set of vowels. How many elements does A′ have?",
+          "options": [
+            "5",
+            "21",
+            "26",
+            "20"
+          ],
+          "answer": "B",
+          "explanation": "There are 26 letters and 5 vowels, so 21 consonants."
+        },
+        {
+          "question": "Which set equals (A ∩ B′)′?",
+          "options": [
+            "A′ ∩ B",
+            "A ∪ B′",
+            "A ∩ B",
+            "A′ ∪ B"
+          ],
+          "answer": "D",
+          "explanation": "By De Morgan, (A ∩ B′)′ = A′ ∪ (B′)′ = A′ ∪ B."
+        },
+        {
+          "question": "U = R and A = [0, ∞). What is A′?",
+          "options": [
+            "(−∞, 0)",
+            "(−∞, 0]",
             "(0, ∞)",
-            "R",
-            "[0, ∞)",
-            "R - {1}"
+            "∅"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "For f: Z → Z defined by f(x) = x + 1, the function is:",
-          "options": [
-            "Neither",
-            "Injective only",
-            "Surjective only",
-            "Bijective"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If f(x) = 1/x, then the range of f is:",
-          "options": [
-            "R",
-            "R - {0}",
-            "[0, ∞)",
-            "(-∞, 0)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "A function f from A to B is NOT well-defined if:",
-          "options": [
-            "Some element in A has more than one image",
-            "Some element in A has no image",
-            "The co-domain is not specified",
-            "The range equals co-domain"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For the identity function f: A → A defined by f(x) = x, which is true?",
-          "options": [
-            "It is only surjective",
-            "It is only injective",
-            "It is always bijective",
-            "It may not be a function"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The domain of f(x) = √(1 - x²) is:",
-          "options": [
-            "R",
-            "[-1, 1]",
-            "(0, 1)",
-            "R - {-1, 1}"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If f: {a, b, c} → {1, 2, 3, 4} is an injective function, then it is:",
-          "options": [
-            "Also surjective",
-            "Not a function",
-            "Bijective",
-            "Not surjective"
-          ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Reals not in [0, ∞) are the negative numbers. 0 belongs to A, so it is excluded from A′."
         }
       ]
     },
     {
       "week": 5,
-      "topic": "Trigonometric Functions – Angles, Degree & Radian Measure",
+      "topic": "Relations - Ordered Pairs and Cartesian Product of Sets",
       "questions": [
         {
-          "question": "Convert 45° to radians:",
+          "question": "If (x + 1, y − 2) = (3, 1), what are x and y?",
           "options": [
-            "π/2",
-            "π/6",
-            "π/3",
-            "π/4"
+            "x = 2, y = 3",
+            "x = 3, y = 1",
+            "x = 4, y = −1",
+            "x = 2, y = −1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Ordered pairs are equal when their first entries are equal and their second entries are equal: x + 1 = 3 and y − 2 = 1."
         },
         {
-          "question": "Convert π/3 radians to degrees:",
+          "question": "A = {1, 2} and B = {a, b}. What is A × B?",
           "options": [
-            "30°",
-            "45°",
-            "60°",
-            "90°"
+            "{(a, 1), (b, 1), (a, 2), (b, 2)}",
+            "{(1, a), (2, b)}",
+            "{(1, a), (1, b), (2, a), (2, b)}",
+            "{1, 2, a, b}"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A × B pairs every element of A (first) with every element of B (second)."
         },
         {
-          "question": "Convert 180° to radians:",
+          "question": "If n(A) = 3 and n(B) = 4, what is n(A × B)?",
           "options": [
-            "π",
-            "π/2",
-            "2π",
-            "π/4"
+            "12",
+            "7",
+            "4",
+            "81"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "n(A × B) = n(A) × n(B) = 3 × 4."
         },
         {
-          "question": "Convert π radians to degrees:",
+          "question": "Is (2, 5) the same ordered pair as (5, 2)?",
           "options": [
-            "90°",
-            "360°",
-            "270°",
-            "180°"
+            "Yes, they have the same entries",
+            "Yes, if both are natural numbers",
+            "Only in R × R",
+            "No, the order of entries matters"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "(a, b) = (c, d) only when a = c and b = d; here 2 ≠ 5."
         },
         {
-          "question": "The relation between degree and radian is:",
+          "question": "If A = ∅ and B = {1, 2}, what is A × B?",
           "options": [
-            "180° = 2π radians",
-            "180° = π radians",
-            "90° = π radians",
-            "360° = π radians"
+            "{(1, 2)}",
+            "∅",
+            "{1, 2}",
+            "{(∅, 1), (∅, 2)}"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "There is no first entry to choose, so there are no ordered pairs."
         },
         {
-          "question": "Convert 90° to radians:",
+          "question": "If A = {1, 2, 3}, how many elements does A × A have?",
           "options": [
-            "π/6",
-            "π/4",
-            "π/3",
-            "π/2"
+            "6",
+            "3",
+            "9",
+            "27"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "n(A × A) = 3 × 3 = 9."
         },
         {
-          "question": "Convert π/6 radians to degrees:",
+          "question": "If A × B = {(p, q), (p, r), (m, q), (m, r)}, what are A and B?",
           "options": [
-            "15°",
-            "45°",
-            "30°",
-            "60°"
+            "A = {q, r}, B = {p, m}",
+            "A = {p, m}, B = {q, r}",
+            "A = {p, q}, B = {m, r}",
+            "A = {p, r}, B = {m, q}"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A is the set of first entries and B is the set of second entries."
         },
         {
-          "question": "Convert 360° to radians:",
+          "question": "If (a/3 + 1, b − 2/3) = (5/3, 1/3), what are a and b?",
           "options": [
-            "π",
-            "2π",
-            "3π",
-            "4π"
+            "a = 2, b = 1",
+            "a = 5, b = 1/3",
+            "a = 6, b = 1",
+            "a = 2, b = −1/3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "a/3 + 1 = 5/3 gives a/3 = 2/3, so a = 2. b − 2/3 = 1/3 gives b = 1."
         },
         {
-          "question": "Convert 2π/3 radians to degrees:",
+          "question": "A = {1, 2} and B = {3, 4}. Which ordered pair is in B × A?",
           "options": [
-            "120°",
-            "90°",
-            "60°",
-            "150°"
+            "(1, 3)",
+            "(2, 4)",
+            "(1, 2)",
+            "(3, 1)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "In B × A the first entry comes from B and the second from A."
         },
         {
-          "question": "Convert 120° to radians:",
+          "question": "When is A × B = B × A?",
           "options": [
-            "π/3",
-            "5π/6",
-            "3π/4",
-            "2π/3"
+            "Always",
+            "Never",
+            "When A = B, or when A or B is empty",
+            "Only when A and B are disjoint"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "If a ∈ A and b ∈ B, (a, b) ∈ B × A needs a ∈ B and b ∈ A. That forces A = B unless one set is empty."
         },
         {
-          "question": "An angle of 1 radian equals approximately:",
+          "question": "A × A has 9 elements, two of which are (−1, 0) and (0, 1). What is A?",
           "options": [
-            "30°",
-            "45°",
-            "57.3°",
-            "90°"
+            "{−1, 0, 1}",
+            "{−1, 0}",
+            "{0, 1}",
+            "{−1, 1}"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "n(A)² = 9, so n(A) = 3, and the entries −1, 0 and 1 must all be in A."
         },
         {
-          "question": "What is 3π/2 radians in degrees?",
+          "question": "What does R × R represent?",
           "options": [
-            "180°",
-            "270°",
-            "225°",
-            "315°"
+            "All real numbers on the number line",
+            "All points of the coordinate plane",
+            "All points on the x-axis only",
+            "All points in three-dimensional space"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Each point of the plane corresponds to an ordered pair (x, y) of real numbers."
         },
         {
-          "question": "Convert 270° to radians:",
+          "question": "What does R × R × R represent?",
           "options": [
-            "3π/2",
-            "3π/4",
-            "5π/4",
-            "7π/4"
+            "All points of the coordinate plane",
+            "All real numbers on a line",
+            "All ordered pairs of real numbers",
+            "All points in three-dimensional space"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "R × R × R = {(x, y, z) : x, y, z ∈ R}, the set of points in space."
         },
         {
-          "question": "What is 5π/4 radians in degrees?",
+          "question": "A = {1, 2}, B = {3}, C = {4, 5}. How many elements does A × B × C have?",
           "options": [
-            "250°",
-            "240°",
-            "225°",
-            "270°"
+            "5",
+            "3",
+            "4",
+            "8"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "n(A × B × C) = 2 × 1 × 2 = 4."
         },
         {
-          "question": "Convert 30° to radians:",
+          "question": "A = {1, 2}. Which is an element of A × A × A?",
           "options": [
-            "π/2",
-            "π/4",
-            "π/3",
-            "π/6"
+            "(1, 2, 1)",
+            "(1, 2)",
+            "(1, 3, 2)",
+            "{1, 2, 1}"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Its elements are ordered triples whose entries all come from A. 3 is not in A, and {1, 2, 1} is a set, not a triple."
         },
         {
-          "question": "What is π/2 radians in degrees?",
+          "question": "If A = {a, b} and n(A × B) = 6, what is n(B)?",
           "options": [
-            "30°",
-            "90°",
-            "60°",
-            "45°"
+            "4",
+            "3",
+            "6",
+            "12"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "n(A) × n(B) = 6 and n(A) = 2."
         },
         {
-          "question": "An acute angle measure cannot exceed:",
+          "question": "A = {1, 2, 3} and B = {3, 4}. How many ordered pairs in A × B have equal entries?",
           "options": [
-            "Both 90° and π/2 are correct",
-            "180°",
-            "π/2",
-            "90°"
+            "0",
+            "2",
+            "3",
+            "1"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Only (3, 3) has equal entries, since 3 is the only common element."
         },
         {
-          "question": "Convert 7π/6 radians to degrees:",
+          "question": "A = {x : x ∈ N, x ≤ 2} and B = {0}. What is A × B?",
           "options": [
-            "210°",
-            "180°",
-            "240°",
-            "300°"
+            "{(1, 0), (2, 0)}",
+            "{(0, 1), (0, 2)}",
+            "{(1, 0), (2, 0), (0, 0)}",
+            "∅"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A = {1, 2}, so pair each with 0 as the second entry."
         },
         {
-          "question": "What is 11π/6 radians in degrees?",
+          "question": "Which statement is true for non-empty sets A and B with A ≠ B?",
           "options": [
-            "300°",
-            "330°",
-            "315°",
-            "345°"
+            "A × B = B × A",
+            "A × B = ∅",
+            "A × B ≠ B × A",
+            "n(A × B) ≠ n(B × A)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The pairs are reversed, so the sets differ. They still have the same number of elements."
         },
         {
-          "question": "Convert 315° to radians:",
+          "question": "A = {1, 2}, B = {1, 2, 3, 4}, C = {5, 6}. What is n(A × (B ∩ C))?",
           "options": [
-            "5π/4",
-            "5π/3",
-            "7π/4",
-            "4π/3"
+            "2",
+            "8",
+            "0",
+            "4"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "B ∩ C = ∅, so A × ∅ = ∅ has no elements."
         },
         {
-          "question": "A straight angle measures:",
+          "question": "A = {1, 2}, B = {2, 3}, C = {3, 4}. What is A × (B ∩ C)?",
           "options": [
-            "90°",
-            "π/2 radians",
-            "360°",
-            "180°"
+            "{(1, 3), (2, 3)}",
+            "{(1, 2), (2, 2)}",
+            "{(3, 1), (3, 2)}",
+            "{(1, 3), (2, 4)}"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "B ∩ C = {3}, so pair 1 and 2 with 3."
         },
         {
-          "question": "A right angle measures:",
+          "question": "Which is true for all sets A, B and C?",
           "options": [
-            "π/2 radians",
-            "π/4 radians",
-            "π radians",
-            "π/3 radians"
+            "A × (B ∪ C) = (A × B) ∩ (A × C)",
+            "A × (B ∪ C) = (A ∪ B) × C",
+            "A × (B ∪ C) = A × B × C",
+            "A × (B ∪ C) = (A × B) ∪ (A × C)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Cartesian product distributes over union: a pair (a, x) with x in B or C is in A × B or A × C."
         },
         {
-          "question": "Convert 150° to radians:",
+          "question": "If n(A) = 2 and n(B) = 3, how many elements does B × A × A have?",
           "options": [
-            "4π/3",
-            "2π/3",
-            "7π/6",
-            "5π/6"
+            "7",
+            "12",
+            "18",
+            "8"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "3 × 2 × 2 = 12."
         },
         {
-          "question": "What is 3π/4 radians in degrees?",
+          "question": "If (2x, x + y) = (6, 2), what is y?",
           "options": [
-            "225°",
-            "180°",
-            "135°",
-            "270°"
+            "1",
+            "3",
+            "−3",
+            "−1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "2x = 6 gives x = 3, and 3 + y = 2 gives y = −1."
         },
         {
-          "question": "The conversion factor from radians to degrees is:",
+          "question": "The point (3, −2) lies in which subset of R × R?",
           "options": [
-            "π/180",
-            "180/π",
-            "π/360",
-            "360/π"
+            "{(x, y) : x < 0, y > 0}",
+            "{(x, y) : x > 0, y < 0}",
+            "{(x, y) : x > 0, y > 0}",
+            "{(x, y) : x < 0, y < 0}"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Its first entry 3 is positive and its second entry −2 is negative (fourth quadrant)."
         }
       ]
     },
     {
       "week": 6,
-      "topic": "Trigonometric Functions – Values, Signs in Quadrants",
+      "topic": "Relations - Definition, Arrow Diagrams, Domain, Co-domain and Range",
       "questions": [
         {
-          "question": "sin(0°) equals:",
+          "question": "What is a relation from A to B?",
+          "options": [
+            "Any subset of A × B",
+            "Any subset of A ∪ B",
+            "The set A × B only",
+            "Any element of A × B"
+          ],
+          "answer": "A",
+          "explanation": "A relation picks out some of the ordered pairs (a, b), so it is a subset of A × B."
+        },
+        {
+          "question": "A = {1, 2, 3, 4} and R = {(x, y) : y = x + 1, x, y ∈ A}. What is R?",
+          "options": [
+            "{(1, 2), (2, 3), (3, 4), (4, 5)}",
+            "{(2, 1), (3, 2), (4, 3)}",
+            "{(1, 1), (2, 2), (3, 3)}",
+            "{(1, 2), (2, 3), (3, 4)}"
+          ],
+          "answer": "D",
+          "explanation": "y must also lie in A, so x = 4 is excluded because 5 ∉ A."
+        },
+        {
+          "question": "For R = {(1, 2), (2, 3), (3, 4)}, what is the domain?",
+          "options": [
+            "{2, 3, 4}",
+            "{1, 2, 3, 4}",
+            "{1, 2, 3}",
+            "{1, 4}"
+          ],
+          "answer": "C",
+          "explanation": "The domain is the set of first entries."
+        },
+        {
+          "question": "For R = {(1, 2), (2, 3), (3, 4)}, what is the range?",
+          "options": [
+            "{2, 3, 4}",
+            "{1, 2, 3}",
+            "{1, 2, 3, 4}",
+            "{2, 4}"
+          ],
+          "answer": "A",
+          "explanation": "The range is the set of second entries."
+        },
+        {
+          "question": "If n(A) = 2 and n(B) = 3, how many relations are there from A to B?",
+          "options": [
+            "6",
+            "64",
+            "8",
+            "32"
+          ],
+          "answer": "B",
+          "explanation": "A × B has 6 elements, and each subset is a relation, so there are 2⁶ = 64."
+        },
+        {
+          "question": "A relation R from A to B has co-domain",
+          "options": [
+            "A",
+            "the range of R",
+            "A × B",
+            "B"
+          ],
+          "answer": "D",
+          "explanation": "The co-domain of a relation from A to B is the whole set B; the range is a subset of it."
+        },
+        {
+          "question": "Which is always true for a relation R from A to B?",
+          "options": [
+            "Co-domain ⊂ range",
+            "Range = co-domain",
+            "Range ⊂ co-domain",
+            "Domain = co-domain"
+          ],
+          "answer": "C",
+          "explanation": "The images that actually occur form part of B."
+        },
+        {
+          "question": "R = {(x, x³) : x is a prime number less than 6}. What is R in roster form?",
+          "options": [
+            "{(2, 8), (3, 27), (5, 125)}",
+            "{(2, 8), (3, 27), (5, 125), (7, 343)}",
+            "{(1, 1), (2, 8), (3, 27), (5, 125)}",
+            "{(2, 6), (3, 9), (5, 15)}"
+          ],
+          "answer": "A",
+          "explanation": "The primes below 6 are 2, 3 and 5; cube each one."
+        },
+        {
+          "question": "R is defined on Z by R = {(a, b) : b = a²}. What is the image of −3?",
+          "options": [
+            "−9",
+            "9",
+            "3",
+            "−3"
+          ],
+          "answer": "B",
+          "explanation": "The image of −3 is (−3)² = 9."
+        },
+        {
+          "question": "R = {(x, y) : x + 2y = 8, x, y ∈ N}. What is the domain of R?",
+          "options": [
+            "{1, 2, 3}",
+            "{2, 4, 6, 8}",
+            "{1, 2, 3, 4}",
+            "{2, 4, 6}"
+          ],
+          "answer": "D",
+          "explanation": "y = (8 − x)/2 must be a natural number: x = 2, 4, 6 give y = 3, 2, 1."
+        },
+        {
+          "question": "For the same R = {(x, y) : x + 2y = 8, x, y ∈ N}, what is the range?",
+          "options": [
+            "{1, 2, 3}",
+            "{2, 4, 6}",
+            "{1, 2, 3, 4}",
+            "{0, 1, 2, 3}"
+          ],
+          "answer": "A",
+          "explanation": "The pairs are (2, 3), (4, 2) and (6, 1)."
+        },
+        {
+          "question": "In an arrow diagram of a relation from A to B, an arrow from a to b means",
+          "options": [
+            "(b, a) belongs to the relation",
+            "a = b",
+            "(a, b) belongs to the relation",
+            "a and b are in both sets"
+          ],
+          "answer": "C",
+          "explanation": "Arrows go from first entries in A to their images in B."
+        },
+        {
+          "question": "A = {1, 2, 3, 5} and B = {4, 6, 9}. R = {(x, y) : x − y is odd, x ∈ A, y ∈ B}. How many pairs are in R?",
+          "options": [
+            "6",
+            "12",
+            "7",
+            "5"
+          ],
+          "answer": "C",
+          "explanation": "Odd difference means one is odd and one even. (1, 4), (1, 6), (2, 9), (3, 4), (3, 6), (5, 4), (5, 6): 7 pairs."
+        },
+        {
+          "question": "R = {(x, x + 5) : x ∈ {0, 1, 2, 3, 4, 5}}. What is the range?",
+          "options": [
+            "{5, 6, 7, 8, 9, 10}",
+            "{0, 1, 2, 3, 4, 5}",
+            "{5, 10}",
+            "{6, 7, 8, 9, 10}"
+          ],
+          "answer": "A",
+          "explanation": "Add 5 to each element of the domain."
+        },
+        {
+          "question": "If A = {1, 2}, how many relations are there on A (from A to A)?",
+          "options": [
+            "4",
+            "8",
+            "2",
+            "16"
+          ],
+          "answer": "D",
+          "explanation": "A × A has 4 elements, so there are 2⁴ = 16 subsets."
+        },
+        {
+          "question": "R = {(a, b) : a, b ∈ N and a divides b, b ≤ 6} with a = 2. Which values of b are related to 2?",
+          "options": [
+            "1 and 2",
+            "2, 4 and 6",
+            "2 and 4",
+            "4 and 6"
+          ],
+          "answer": "B",
+          "explanation": "2 divides 2, 4 and 6, which are the multiples of 2 up to 6."
+        },
+        {
+          "question": "A relation R on A = {1, 2, 3, …, 14} is R = {(x, y) : 3x − y = 0}. What is R?",
+          "options": [
+            "{(3, 1), (6, 2), (9, 3), (12, 4)}",
+            "{(1, 3), (2, 6), (3, 9), (4, 12), (5, 15)}",
+            "{(1, 3), (2, 6), (3, 9)}",
+            "{(1, 3), (2, 6), (3, 9), (4, 12)}"
+          ],
+          "answer": "D",
+          "explanation": "y = 3x must also lie in A, so x can be 1 to 4 (15 is not in A)."
+        },
+        {
+          "question": "For R = {(1, 3), (2, 6), (3, 9), (4, 12)} on A = {1, …, 14}, which set is the co-domain?",
+          "options": [
+            "{3, 6, 9, 12}",
+            "{1, 2, 3, …, 14}",
+            "{1, 2, 3, 4}",
+            "{1, 3, 6, 9, 12}"
+          ],
+          "answer": "B",
+          "explanation": "For a relation on A the co-domain is A itself. {3, 6, 9, 12} is the range."
+        },
+        {
+          "question": "Which subset is NOT a relation from A = {1, 2} to B = {x, y}?",
+          "options": [
+            "{(x, 1)}",
+            "∅",
+            "{(1, x)}",
+            "{(1, x), (2, y)}"
+          ],
+          "answer": "A",
+          "explanation": "(x, 1) has its first entry from B, so it is not in A × B. The empty set is a valid relation."
+        },
+        {
+          "question": "R = {(x, y) : y = x − 1, x ∈ {1, 2, 3}, y ∈ Z}. What is R?",
+          "options": [
+            "{(0, 1), (1, 2), (2, 3)}",
+            "{(2, 1), (3, 2)}",
+            "{(1, 0), (2, 1), (3, 2)}",
+            "{(1, 2), (2, 3), (3, 4)}"
+          ],
+          "answer": "C",
+          "explanation": "Subtract 1 from each x; 0 is an integer, so (1, 0) is included."
+        },
+        {
+          "question": "The relation R = {(1, 1), (2, 4), (3, 9), (4, 16)} can be written in set-builder form as",
+          "options": [
+            "{(x, x²) : x ∈ {1, 2, 3, 4}}",
+            "{(x, 2x) : x ∈ {1, 2, 3, 4}}",
+            "{(x², x) : x ∈ {1, 2, 3, 4}}",
+            "{(x, x + 3) : x ∈ N}"
+          ],
+          "answer": "A",
+          "explanation": "Each second entry is the square of the first."
+        },
+        {
+          "question": "A relation from A to B is shown by arrows 1 → a, 1 → b, 2 → b. Which statement is true?",
+          "options": [
+            "2 has two images, a and b",
+            "a is the image of 2 only",
+            "The range of R is {1, 2}",
+            "1 has two images, a and b"
+          ],
+          "answer": "D",
+          "explanation": "The pairs are (1, a), (1, b) and (2, b). The range is {a, b}."
+        },
+        {
+          "question": "A relation R on N is defined by aRb when b = 2a. Is (3, 6) ∈ R?",
+          "options": [
+            "No, since 3 ≠ 2 × 6",
+            "Yes, since 6 = 2 × 3",
+            "Yes, since 3 + 6 is odd",
+            "No, since 6 is not prime"
+          ],
+          "answer": "B",
+          "explanation": "aRb holds when b equals twice a; 6 = 2 × 3."
+        },
+        {
+          "question": "If n(A × B) = 0 and A ≠ ∅, how many relations are there from A to B?",
           "options": [
             "0",
+            "2",
             "1",
-            "-1",
-            "undefined"
+            "Infinitely many"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Then B = ∅ and A × B = ∅. Its only subset, ∅, is the one relation."
         },
         {
-          "question": "cos(0°) equals:",
+          "question": "For the relation R = {(x, y) : x² + y² = 25, x, y ∈ W}, which pair is in R?",
           "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
+            "(2, 5)",
+            "(3, 4)",
+            "(1, 5)",
+            "(5, 5)"
           ],
-          "answer": "B"
-        },
-        {
-          "question": "tan(0°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "sin(90°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "cos(90°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "sin(180°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "cos(180°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "sin(45°) equals:",
-          "options": [
-            "1/2",
-            "√2/2",
-            "√3/2",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "cos(45°) equals:",
-          "options": [
-            "1/2",
-            "√2/2",
-            "√3/2",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "tan(45°) equals:",
-          "options": [
-            "0",
-            "1/2",
-            "1",
-            "√2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "sin(30°) equals:",
-          "options": [
-            "√2/2",
-            "1/2",
-            "√3/2",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "cos(30°) equals:",
-          "options": [
-            "1/2",
-            "√2/2",
-            "√3/2",
-            "1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "sin(60°) equals:",
-          "options": [
-            "1/2",
-            "√2/2",
-            "√3/2",
-            "1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "cos(60°) equals:",
-          "options": [
-            "1/2",
-            "√2/2",
-            "√3/2",
-            "1"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "tan(60°) equals:",
-          "options": [
-            "1/√3",
-            "1",
-            "√3",
-            "√2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In the first quadrant, all trigonometric functions are:",
-          "options": [
-            "Positive",
-            "Negative",
-            "Zero",
-            "Undefined"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "In the second quadrant, sine is ____ and cosine is ____:",
-          "options": [
-            "Positive, Positive",
-            "Negative, Negative",
-            "Positive, Negative",
-            "Negative, Positive"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "In the third quadrant, sine and cosine are both:",
-          "options": [
-            "Positive",
-            "Negative",
-            "One positive, one negative",
-            "Zero"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In the fourth quadrant, sine is ____ and cosine is ____:",
-          "options": [
-            "Positive, Positive",
-            "Negative, Negative",
-            "Negative, Positive",
-            "Positive, Negative"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "tan(90°) is:",
-          "options": [
-            "0",
-            "1",
-            "undefined",
-            "-1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "cot(0°) is:",
-          "options": [
-            "0",
-            "1",
-            "undefined",
-            "-1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "sec(0°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "cosec(90°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "sin(270°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "cos(270°) equals:",
-          "options": [
-            "0",
-            "1",
-            "-1",
-            "undefined"
-          ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "3² + 4² = 9 + 16 = 25."
         }
       ]
     },
     {
       "week": 7,
-      "topic": "Trigonometric Identities & Equations",
+      "topic": "Functions - Function as a Relation, Domain and Range",
       "questions": [
         {
-          "question": "The fundamental identity sin²θ + cos²θ equals:",
+          "question": "Which relation from A = {1, 2, 3} to B = {a, b} is a function?",
           "options": [
-            "1",
+            "{(1, a), (2, a), (3, b)}",
+            "{(1, a), (1, b), (2, a), (3, b)}",
+            "{(1, a), (2, b)}",
+            "{(1, a), (2, b), (3, a), (3, b)}"
+          ],
+          "answer": "A",
+          "explanation": "Every element of A must have exactly one image. Here 1, 2 and 3 each appear once as a first entry."
+        },
+        {
+          "question": "Why is {(2, 1), (5, 1), (8, 1), (2, 4)} not a function?",
+          "options": [
+            "1 is the image of three elements",
+            "2 has two different images",
+            "The range has only two elements",
+            "8 has no image"
+          ],
+          "answer": "B",
+          "explanation": "A function cannot send one input to two outputs; (2, 1) and (2, 4) do that."
+        },
+        {
+          "question": "Is {(1, 5), (2, 5), (3, 5)} a function?",
+          "options": [
+            "No, the image 5 repeats",
+            "No, the range must have three elements",
+            "Only if 5 is in the domain",
+            "Yes, each input has exactly one image"
+          ],
+          "answer": "D",
+          "explanation": "Different inputs may share an image; what is not allowed is one input with two images."
+        },
+        {
+          "question": "f(x) = x² − 3x + 2. What is f(−1)?",
+          "options": [
+            "6",
             "0",
             "2",
-            "-1"
+            "−2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "f(−1) = 1 + 3 + 2 = 6."
         },
         {
-          "question": "1 + tan²θ equals:",
+          "question": "What is the domain of f(x) = 1/(x − 3)?",
           "options": [
-            "cot²θ",
-            "sec²θ",
-            "cosec²θ",
-            "sin²θ"
+            "R",
+            "R − {−3}",
+            "R − {3}",
+            "(3, ∞)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The formula fails only when the denominator is zero, at x = 3."
         },
         {
-          "question": "1 + cot²θ equals:",
+          "question": "What is the domain of f(x) = √(x − 2)?",
           "options": [
-            "sec²θ",
-            "tan²θ",
-            "cosec²θ",
-            "sin²θ"
+            "(2, ∞)",
+            "R",
+            "[2, ∞)",
+            "(−∞, 2]"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The square root of a real number needs x − 2 ≥ 0."
         },
         {
-          "question": "sin(A + B) equals:",
+          "question": "What is the range of f(x) = x² for x ∈ R?",
           "options": [
-            "cosA cosB - sinA sinB",
-            "sinA cosB - cosA sinB",
-            "sinA cosB + sinA sinB",
-            "sinA cosB + cosA sinB"
+            "[0, ∞)",
+            "R",
+            "(0, ∞)",
+            "(−∞, 0]"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Squares are never negative, and every non-negative number is a square (including 0)."
         },
         {
-          "question": "cos(A + B) equals:",
+          "question": "What is the domain of f(x) = (x² + 2x + 1)/(x² − 8x + 12)?",
           "options": [
-            "cosA cosB + sinA sinB",
-            "cosA cosB - sinA sinB",
-            "sinA cosB + cosA sinB",
-            "sinA cosB - cosA sinB"
+            "R − {−1}",
+            "R − {−2, −6}",
+            "R",
+            "R − {2, 6}"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "x² − 8x + 12 = (x − 2)(x − 6) is zero at 2 and 6."
         },
         {
-          "question": "sin(A - B) equals:",
+          "question": "What is the range of f(x) = 2 − 3x for x ∈ R?",
           "options": [
-            "sinA cosB + cosA sinB",
-            "sinA sinB - cosA cosB",
-            "sinA cosB - cosA sinB",
-            "cosA cosB + sinA sinB"
+            "[2, ∞)",
+            "R",
+            "(−∞, 2]",
+            "R − {2}"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Every real y is reached at x = (2 − y)/3."
         },
         {
-          "question": "cos(A - B) equals:",
+          "question": "What is the domain of f(x) = √(9 − x²)?",
           "options": [
-            "cosA cosB + sinA sinB",
-            "cosA cosB - sinA sinB",
-            "sinA cosB + cosA sinB",
-            "tanA + tanB"
+            "(−3, 3)",
+            "[0, 3]",
+            "R − {−3, 3}",
+            "[−3, 3]"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "We need 9 − x² ≥ 0, so x² ≤ 9."
         },
         {
-          "question": "sin(2θ) equals:",
+          "question": "What is the range of f(x) = √(9 − x²)?",
           "options": [
-            "2cos²θ",
-            "sin²θ + cos²θ",
-            "2sin²θ",
-            "2sinθ cosθ"
+            "[−3, 3]",
+            "[0, 3]",
+            "[0, 9]",
+            "(0, 3)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "9 − x² takes every value from 0 to 9, so its square root runs from 0 to 3."
         },
         {
-          "question": "cos(2θ) in terms of sin θ only is:",
+          "question": "What is the range of f(x) = 1 − |x − 2|?",
           "options": [
-            "1 − 2sin²θ",
-            "2sin²θ − 1",
-            "1 + 2sin²θ",
-            "1 − sin²θ"
+            "(−∞, 1]",
+            "[1, ∞)",
+            "R",
+            "[0, 1]"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "|x − 2| ≥ 0, so f(x) ≤ 1, with equality at x = 2, and f takes every smaller value."
         },
         {
-          "question": "tan(2θ) equals:",
+          "question": "f(x) = x² and g(x) = 2x + 1. For which real x is f(x) = g(x)?",
           "options": [
-            "tanθ/2",
-            "2tanθ/(1 + tan²θ)",
-            "2tanθ/(1 - tan²θ)",
-            "2sin2θ/cos2θ"
+            "x = 1 or x = −1",
+            "x = 0",
+            "x = 1 ± √2",
+            "No real x"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "x² = 2x + 1 gives x² − 2x − 1 = 0, so x = 1 ± √2."
         },
         {
-          "question": "sin(2θ) can also be written as:",
+          "question": "A function f: R → R is f(x) = 3x − 4. Which x has image 11?",
           "options": [
-            "sin²θ + cos²θ",
-            "2cos²θ",
-            "2tanθ/(1 - tan²θ)",
-            "Both 2sinθ cosθ and 2tanθ/(1 + tan²θ)"
+            "5",
+            "29",
+            "7/3",
+            "3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "3x − 4 = 11 gives x = 5."
         },
         {
-          "question": "The identity sin(90° - θ) equals:",
+          "question": "What is the domain of f(x) = 1/√(x − 1)?",
           "options": [
-            "sinθ",
-            "cosθ",
-            "-sinθ",
-            "-cosθ"
+            "[1, ∞)",
+            "R − {1}",
+            "(−∞, 1)",
+            "(1, ∞)"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "We need x − 1 > 0: the root must exist and must not be zero in the denominator."
         },
         {
-          "question": "The identity cos(90° - θ) equals:",
+          "question": "f(x) = (x − 1)/(x + 1), x ≠ −1. What is f(1/2)?",
           "options": [
-            "sinθ",
-            "cosθ",
-            "-sinθ",
-            "-cosθ"
+            "1/3",
+            "−1/3",
+            "−3",
+            "3"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(1/2 − 1)/(1/2 + 1) = (−1/2)/(3/2) = −1/3."
         },
         {
-          "question": "The identity sin(90° + θ) equals:",
+          "question": "Which relation is a function from R to R?",
           "options": [
-            "cosθ",
-            "sinθ",
-            "-sinθ",
-            "-cosθ"
+            "{(x, y) : y² = x}",
+            "{(x, y) : x² + y² = 1}",
+            "{(x, y) : y = x² + 1}",
+            "{(x, y) : x = 3}"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Each x gives one y = x² + 1. For y² = x, x = 4 gives y = ±2; the circle and x = 3 also fail."
         },
         {
-          "question": "tan(A + B) equals:",
+          "question": "The image of the domain under f is called its",
           "options": [
-            "(tanA + tanB)/(1 + tanA tanB)",
-            "(tanA - tanB)/(1 + tanA tanB)",
-            "(tanA + tanB)/(1 - tanA tanB)",
-            "tanA + tanB"
+            "co-domain",
+            "range",
+            "domain",
+            "pre-image"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The range is the set of all images f(x). The co-domain is the set the function maps into."
         },
         {
-          "question": "Solve sin(x) = 1/2 for 0° ≤ x ≤ 360°:",
+          "question": "f = {(1, 1), (2, 3), (0, −1), (−1, −3)} is a linear function f(x) = ax + b. What are a and b?",
           "options": [
-            "30°, 210°",
-            "30°, 150°",
-            "45°, 135°",
-            "60°, 120°"
+            "a = 2, b = −1",
+            "a = 1, b = 0",
+            "a = 3, b = −1",
+            "a = 2, b = 1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "f(0) = −1 gives b = −1, and f(1) = a − 1 = 1 gives a = 2. Check: f(2) = 3, f(−1) = −3."
         },
         {
-          "question": "Solve cos(x) = 1/2 for 0° ≤ x ≤ 360°:",
+          "question": "What is the range of f(x) = 1/x² for x ≠ 0?",
           "options": [
-            "30°, 330°",
-            "30°, 150°",
-            "45°, 315°",
-            "60°, 300°"
+            "[0, ∞)",
+            "R − {0}",
+            "(1, ∞)",
+            "(0, ∞)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1/x² is always positive and can be any positive value, but it is never 0."
         },
         {
-          "question": "Solve tan(x) = 1 for 0° ≤ x ≤ 360°:",
+          "question": "A function f: {1, 2, 3} → {4, 5, 6, 7} has f(1) = 4, f(2) = 6, f(3) = 4. What is the range?",
           "options": [
-            "135°, 225°",
-            "45°, 135°",
-            "45°, 225°",
-            "90°, 270°"
+            "{4, 5, 6, 7}",
+            "{4, 6, 4}",
+            "{4, 6}",
+            "{1, 2, 3}"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The range is the set of images that actually occur."
         },
         {
-          "question": "The general solution of sin(θ) = 0 is:",
+          "question": "What is the domain of f(x) = √(x² − 4)?",
           "options": [
-            "θ = nπ",
-            "θ = π/2 + nπ",
-            "θ = 2nπ",
-            "θ = π + 2nπ"
+            "(−∞, −2] ∪ [2, ∞)",
+            "[−2, 2]",
+            "(−∞, −2) ∪ (2, ∞)",
+            "R − {−2, 2}"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x² − 4 ≥ 0 when x ≤ −2 or x ≥ 2."
         },
         {
-          "question": "Solve cos(x) = -1/2 for 0° ≤ x ≤ 360°:",
+          "question": "If f(x) = x + 1/x, what is f(x) − f(1/x)?",
           "options": [
-            "60°, 300°",
-            "45°, 315°",
-            "30°, 330°",
-            "120°, 240°"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The identity cosec²θ - cot²θ equals:",
-          "options": [
+            "2x",
             "0",
-            "1",
-            "-1",
-            "sin²θ"
+            "2/x",
+            "1"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "f(1/x) = 1/x + x, which is the same as f(x)."
         },
         {
-          "question": "sin(180° + θ) equals:",
+          "question": "For f(x) = x², what is [f(1.1) − f(1)]/(1.1 − 1)?",
           "options": [
-            "sinθ",
-            "-cosθ",
-            "cosθ",
-            "-sinθ"
+            "0.21",
+            "2",
+            "1.21",
+            "2.1"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "f(1.1) = 1.21, so (1.21 − 1)/0.1 = 2.1."
         },
         {
-          "question": "cos(180° + θ) equals:",
+          "question": "What is the range of f(x) = x/|x| for x ≠ 0?",
           "options": [
-            "-cosθ",
-            "cosθ",
-            "sinθ",
-            "-sinθ"
+            "R",
+            "{1}",
+            "{−1, 1}",
+            "[−1, 1]"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "sin(180° - θ) equals:",
-          "options": [
-            "cosθ",
-            "-sinθ",
-            "sinθ",
-            "-cosθ"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "cos(180° - θ) equals:",
-          "options": [
-            "cosθ",
-            "-cosθ",
-            "sinθ",
-            "-sinθ"
-          ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "For x > 0 the value is 1 and for x < 0 it is −1."
         }
       ]
     },
     {
       "week": 8,
-      "topic": "Trigonometric Functions – Graphs & Properties",
+      "topic": "Functions - Standard Real Functions, Graphs and Algebra of Functions",
       "questions": [
         {
-          "question": "The period of sin(x) is:",
+          "question": "What is the range of the identity function f(x) = x on R?",
           "options": [
-            "π",
-            "π/2",
-            "2π",
-            "2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The period of cos(x) is:",
-          "options": [
-            "π",
-            "2π",
-            "π/2",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The period of tan(x) is:",
-          "options": [
-            "2π",
-            "4π",
-            "π/2",
-            "π"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The range of sin(x) is:",
-          "options": [
-            "[-1, 1]",
-            "[0, 1]",
+            "{0}",
             "[0, ∞)",
+            "{1}",
             "R"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Every real number is its own image."
         },
         {
-          "question": "The range of cos(x) is:",
-          "options": [
-            "[0, 1]",
-            "[0, ∞)",
-            "[-1, 1]",
-            "R"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The range of tan(x) is:",
+          "question": "What is the range of the constant function f(x) = 3 on R?",
           "options": [
             "R",
-            "[0, 1]",
-            "[-1, 1]",
-            "[0, ∞)"
+            "{3}",
+            "[3, ∞)",
+            "{0, 3}"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Every input gives the same output, 3."
         },
         {
-          "question": "sin(x) is discontinuous at:",
+          "question": "What is |−7| + |4|?",
           "options": [
-            "x = nπ",
-            "sin(x) is continuous everywhere",
-            "x = π/2 + nπ",
-            "x = 0"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "tan(x) is discontinuous at:",
-          "options": [
-            "x = nπ",
-            "Everywhere",
-            "x = 2nπ",
-            "x = π/2 + nπ"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The maximum value of sin(x) is:",
-          "options": [
-            "0",
-            "-1",
-            "1",
-            "π"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The minimum value of cos(x) is:",
-          "options": [
-            "-1",
-            "1",
-            "0",
-            "π"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The function sin(x) is an ____ function:",
-          "options": [
-            "Even",
-            "Neither",
-            "Odd",
-            "Both"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The function cos(x) is an ____ function:",
-          "options": [
-            "Both",
-            "Odd",
-            "Neither",
-            "Even"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The function tan(x) is an ____ function:",
-          "options": [
-            "Even",
-            "Odd",
-            "Neither",
-            "Both"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The period of sin(2x) is:",
-          "options": [
-            "π",
-            "2π",
-            "π/2",
-            "4π"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The period of cos(x/2) is:",
-          "options": [
-            "π",
-            "2π",
-            "π/2",
-            "4π"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The amplitude of y = 3sin(x) is:",
-          "options": [
-            "1",
+            "−3",
             "3",
+            "−11",
+            "11"
+          ],
+          "answer": "D",
+          "explanation": "|−7| = 7 and |4| = 4."
+        },
+        {
+          "question": "What is the range of the modulus function f(x) = |x|?",
+          "options": [
+            "R",
+            "[0, ∞)",
+            "(0, ∞)",
+            "{−1, 0, 1}"
+          ],
+          "answer": "B",
+          "explanation": "|x| is never negative and takes the value 0 at x = 0."
+        },
+        {
+          "question": "The signum function f(x) = |x|/x for x ≠ 0, f(0) = 0. What is its range?",
+          "options": [
+            "{−1, 0, 1}",
+            "{−1, 1}",
+            "R",
+            "[−1, 1]"
+          ],
+          "answer": "A",
+          "explanation": "It is 1 for positive x, −1 for negative x, and 0 at x = 0."
+        },
+        {
+          "question": "What is [2.7], where [x] is the greatest integer function?",
+          "options": [
+            "3",
+            "2.7",
             "2",
-            "π"
+            "0.7"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "[x] is the greatest integer less than or equal to x."
         },
         {
-          "question": "The amplitude of y = -2cos(x) is:",
+          "question": "What is [−2.3]?",
           "options": [
-            "1",
-            "-2",
+            "−3",
+            "−2",
             "2",
-            "π"
+            "−2.3"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The greatest integer not exceeding −2.3 is −3, because −2 is larger than −2.3."
         },
         {
-          "question": "sin(x) is increasing on the interval:",
-          "options": [
-            "[3π/2, 2π]",
-            "[π/2, π]",
-            "[π, 3π/2]",
-            "[0, π/2]"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "cos(x) is decreasing on the interval:",
-          "options": [
-            "[0, π]",
-            "[π/2, π]",
-            "[0, π/2]",
-            "[π, 2π]"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The domain of sin(x) is:",
-          "options": [
-            "[0, 2π]",
-            "R",
-            "[-1, 1]",
-            "[0, 1]"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The domain of cos(x) is:",
-          "options": [
-            "[0, 2π]",
-            "[-1, 1]",
-            "R",
-            "[0, 1]"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The domain of tan(x) is:",
+          "question": "What is the range of the greatest integer function f(x) = [x] on R?",
           "options": [
             "R",
-            "R - {nπ}",
-            "[-1, 1]",
-            "R - {π/2 + nπ}"
+            "N",
+            "[0, ∞)",
+            "Z"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Its values are always integers, and every integer n is reached (at x = n)."
         },
         {
-          "question": "sin(x) has zeros at:",
+          "question": "Which is the domain of f(x) = logₑ x?",
           "options": [
-            "x = nπ",
-            "x = π/2 + nπ",
-            "x = π/4 + nπ",
-            "x = 2nπ"
+            "R",
+            "(0, ∞)",
+            "[0, ∞)",
+            "R − {0}"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Logarithms are defined only for positive numbers."
         },
         {
-          "question": "cos(x) has zeros at:",
+          "question": "Which is the range of f(x) = aˣ, a > 0, a ≠ 1?",
           "options": [
-            "x = nπ",
-            "x = 2nπ",
-            "x = π/2 + nπ",
-            "x = π/4 + nπ"
+            "R",
+            "[0, ∞)",
+            "(0, ∞)",
+            "[1, ∞)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "An exponential with positive base is always positive and takes every positive value."
         },
         {
-          "question": "For the function y = a·sin(bx + c) + d, 'a' represents:",
+          "question": "The graph of y = 2ˣ passes through which point for every base?",
           "options": [
-            "Period",
-            "Amplitude",
-            "Phase shift",
-            "Vertical shift"
+            "(1, 0)",
+            "(0, 1)",
+            "(0, 0)",
+            "(1, 1)"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "a⁰ = 1 for any positive base a."
+        },
+        {
+          "question": "The graph of y = log₁₀ x passes through which point?",
+          "options": [
+            "(1, 0)",
+            "(0, 1)",
+            "(0, 0)",
+            "(10, 10)"
+          ],
+          "answer": "A",
+          "explanation": "log₁₀ 1 = 0."
+        },
+        {
+          "question": "What is the domain of the rational function f(x) = (x + 1)/(x² − 1)?",
+          "options": [
+            "R − {1}",
+            "R − {−1}",
+            "R",
+            "R − {−1, 1}"
+          ],
+          "answer": "D",
+          "explanation": "The denominator x² − 1 is zero at x = 1 and x = −1. Even though the fraction simplifies, the original formula is undefined at both."
+        },
+        {
+          "question": "f(x) = x² and g(x) = 2x + 1. What is (f + g)(x)?",
+          "options": [
+            "x² − 2x − 1",
+            "2x³ + x²",
+            "x² + 2x + 1",
+            "x² + 2x"
+          ],
+          "answer": "C",
+          "explanation": "(f + g)(x) = f(x) + g(x)."
+        },
+        {
+          "question": "f(x) = x² and g(x) = 2x + 1. What is (f − g)(x)?",
+          "options": [
+            "x² − 2x − 1",
+            "x² + 2x + 1",
+            "2x + 1 − x²",
+            "x² − 2x + 1"
+          ],
+          "answer": "A",
+          "explanation": "Subtract the whole of g(x): x² − (2x + 1)."
+        },
+        {
+          "question": "f(x) = x² and g(x) = 2x + 1. What is (fg)(x)?",
+          "options": [
+            "x² + 2x + 1",
+            "2x³ + x²",
+            "2x³ + 1",
+            "2x² + x"
+          ],
+          "answer": "B",
+          "explanation": "x²(2x + 1) = 2x³ + x²."
+        },
+        {
+          "question": "f(x) = x² and g(x) = 2x + 1. What is the domain of (f/g)(x)?",
+          "options": [
+            "R",
+            "R − {0}",
+            "R − {1/2}",
+            "R − {−1/2}"
+          ],
+          "answer": "D",
+          "explanation": "(f/g)(x) = x²/(2x + 1) is undefined where g(x) = 0, at x = −1/2."
+        },
+        {
+          "question": "f(x) = √x and g(x) = x, both on [0, ∞). What is (f + g)(4)?",
+          "options": [
+            "8",
+            "4",
+            "6",
+            "20"
+          ],
+          "answer": "C",
+          "explanation": "f(4) + g(4) = 2 + 4."
+        },
+        {
+          "question": "f(x) = x + 1 and g(x) = 2x − 3. What is (f/g)(2)?",
+          "options": [
+            "3",
+            "1/3",
+            "−3",
+            "3/2"
+          ],
+          "answer": "A",
+          "explanation": "f(2) = 3 and g(2) = 1, so (f/g)(2) = 3."
+        },
+        {
+          "question": "Which function's graph is a V shape with its corner at the origin?",
+          "options": [
+            "f(x) = x²",
+            "f(x) = |x|",
+            "f(x) = [x]",
+            "f(x) = x"
+          ],
+          "answer": "B",
+          "explanation": "|x| equals x for x ≥ 0 and −x for x < 0: two straight rays meeting at (0, 0)."
+        },
+        {
+          "question": "Which graph looks like a staircase?",
+          "options": [
+            "f(x) = |x|",
+            "f(x) = x³",
+            "f(x) = eˣ",
+            "f(x) = [x]"
+          ],
+          "answer": "D",
+          "explanation": "[x] is constant on each interval [n, n + 1) and jumps by 1 at each integer."
+        },
+        {
+          "question": "What is the value of [x] for x in [3, 4)?",
+          "options": [
+            "3",
+            "4",
+            "x",
+            "3.5"
+          ],
+          "answer": "A",
+          "explanation": "Every number from 3 up to (but not including) 4 has greatest integer 3."
+        },
+        {
+          "question": "Which describes the graph of y = x³?",
+          "options": [
+            "It is a parabola opening upwards",
+            "It is a V shape with corner at 0",
+            "It always rises and passes through the origin",
+            "It never crosses the x-axis"
+          ],
+          "answer": "C",
+          "explanation": "x³ is negative for x < 0, zero at 0 and positive for x > 0, and always increasing."
+        },
+        {
+          "question": "What is the domain of f(x) = |x| + [x]?",
+          "options": [
+            "[0, ∞)",
+            "Z",
+            "R",
+            "R − {0}"
+          ],
+          "answer": "C",
+          "explanation": "Both |x| and [x] are defined for every real number, so their sum is too."
+        },
+        {
+          "question": "Which statement about y = logₑ x is true?",
+          "options": [
+            "It is negative for 0 < x < 1",
+            "It is defined for x = 0",
+            "It is always positive",
+            "Its range is (0, ∞)"
+          ],
+          "answer": "A",
+          "explanation": "logₑ x < 0 when x is between 0 and 1, equals 0 at x = 1, and its range is all of R."
         }
       ]
     },

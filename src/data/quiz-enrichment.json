@@ -6439,67 +6439,75 @@
     },
     "11": {
       "1": {
-        "introduction": "Sets is a core topic in Grade 11 mathematics covering Concepts, Notation, Types of Sets. A strong foundation in sets is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A set is a well-defined collection of objects. Sets can be written in roster form, where every element is listed, or in set-builder form, where a rule describes the elements. This week covers well-defined collections, the symbols ∈ and ∉, the empty set, finite and infinite sets, and when two sets are equal.",
         "learningObjectives": [
-          "Get to grips with the key parts of Sets: Concepts, Notation and Types of Sets",
-          "Practise exam-style questions on Sets",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Decide whether a collection is well defined and so forms a set",
+          "Write sets in roster form and in set-builder form",
+          "Identify empty, singleton, finite and infinite sets",
+          "Decide whether two sets are equal"
         ]
       },
       "2": {
-        "introduction": "Sets is a core topic in Grade 11 mathematics covering Operations (Union, Intersection, Complement, Difference. A strong foundation in sets is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A is a subset of B when every element of A is also in B. Every set is a subset of itself, and the empty set is a subset of every set. Among subsets of the real numbers, intervals are especially useful: open, closed and half-open intervals give a compact way to describe all real numbers between two values.",
         "learningObjectives": [
-          "Review the essentials of Sets: Operations (Union, Intersection, Complement, Difference) and Venn Diagrams",
-          "Tackle multiple-choice questions on Sets",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the symbols ⊂ and ⊄ correctly",
+          "Recognise proper subsets and use A ⊂ B and B ⊂ A ⇒ A = B",
+          "Know the chain N ⊂ Z ⊂ Q ⊂ R and T ⊂ R",
+          "Write and read open, closed and half-open intervals"
         ]
       },
       "3": {
-        "introduction": "Relations is a core topic in Grade 11 mathematics covering Cartesian Product, Domain, Range, Co-domain. A strong foundation in relations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The universal set U contains every element under discussion, and Venn diagrams show sets as regions inside a rectangle for U. This week covers the union A ∪ B (elements in A or B), the intersection A ∩ B (elements in both), disjoint sets, the difference A − B, and the laws these operations obey.",
         "learningObjectives": [
-          "Explore the main topics in Relations: Cartesian Product, Domain, Range and Co-domain",
-          "Work through exam-style MCQs on Relations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Choose a suitable universal set and draw Venn diagrams",
+          "Find A ∪ B, A ∩ B and A − B for given sets",
+          "Recognise disjoint sets",
+          "Use the commutative, associative, idempotent, identity and distributive laws"
         ]
       },
       "4": {
-        "introduction": "Functions is a core topic in Grade 11 mathematics covering Types (One-one, Onto, Bijective, Domain. A strong foundation in functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The complement A′ of a set A is everything in the universal set U that is not in A, so A′ = U − A. Complements obey neat laws: A ∪ A′ = U, A ∩ A′ = ∅, (A′)′ = A, and De Morgan's laws, which turn the complement of a union into an intersection of complements and the other way round.",
         "learningObjectives": [
-          "Understand the core ideas of Functions: Types (One-one, Onto, Bijective), Domain and Range",
-          "Practise exam-style questions on Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the complement of a set within a given universal set",
+          "Use the complement laws A ∪ A′ = U and A ∩ A′ = ∅",
+          "Apply De Morgan's laws (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′",
+          "Use (A′)′ = A, U′ = ∅ and ∅′ = U"
         ]
       },
       "5": {
-        "introduction": "Trigonometric Functions is a core topic in Grade 11 mathematics covering Angles, Degree, Radian Measure. A strong foundation in trigonometric functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "An ordered pair (a, b) has a first and a second entry, so (a, b) and (b, a) are different unless a = b. The Cartesian product A × B is the set of all ordered pairs (a, b) with a in A and b in B. If A has p elements and B has q, then A × B has pq elements. R × R is the coordinate plane and R × R × R is three-dimensional space.",
         "learningObjectives": [
-          "Get to grips with the key parts of Trigonometric Functions: Angles, Degree and Radian Measure",
-          "Tackle multiple-choice questions on Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the equality of ordered pairs to find unknowns",
+          "List the elements of A × B",
+          "Use n(A × B) = n(A) × n(B)",
+          "Recognise R × R and R × R × R"
         ]
       },
       "6": {
-        "introduction": "Trigonometric Functions is a core topic in Grade 11 mathematics covering Values, Signs in Quadrants. A strong foundation in trigonometric functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A relation R from a set A to a set B is any subset of A × B. If (a, b) ∈ R we say a is related to b and call b the image of a. The domain is the set of first entries, the co-domain is B, and the range is the set of second entries actually used. Relations can be shown in roster form, set-builder form or as arrow diagrams.",
         "learningObjectives": [
-          "Review the essentials of Trigonometric Functions: Values and Signs in Quadrants",
-          "Work through exam-style MCQs on Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Define a relation as a subset of A × B",
+          "Write a relation in roster form from a rule",
+          "Find the domain, co-domain and range of a relation",
+          "Count the number of relations from A to B"
         ]
       },
       "7": {
-        "introduction": "This quiz focuses on Trigonometric Identities & Equations — an important area in Grade 11 mathematics. A strong foundation in trigonometric identities & equations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A function from A to B is a relation in which every element of A has exactly one image in B. This week covers how to tell whether a relation is a function, f(x) notation, and how to find the domain and range of real-valued functions. For real functions the domain is the set of real x for which the formula makes sense.",
         "learningObjectives": [
-          "Understand the key ideas of Trigonometric Identities & Equations",
-          "Practise exam-style questions on Trigonometric Identities & Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Decide whether a relation is a function",
+          "Evaluate f(x) for given inputs",
+          "Find the domain of real functions involving fractions and square roots",
+          "Find the range of simple real functions"
         ]
       },
       "8": {
-        "introduction": "Trigonometric Functions is a core topic in Grade 11 mathematics covering Graphs, Properties. A strong foundation in trigonometric functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Some real functions appear again and again: identity, constant, polynomial, rational, modulus, signum, greatest integer, exponential and logarithmic functions. Each has a typical graph, domain and range. Real functions can also be added, subtracted, multiplied and divided, giving (f + g)(x), (f − g)(x), (fg)(x) and (f/g)(x).",
         "learningObjectives": [
-          "Understand the core ideas of Trigonometric Functions: Graphs and Properties",
-          "Tackle multiple-choice questions on Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recognise the identity, constant, modulus, signum and greatest integer functions",
+          "State the domain and range of standard functions",
+          "Know the shapes of exponential and logarithmic graphs",
+          "Find f + g, f − g, fg and f/g for real functions"
         ]
       },
       "9": {
