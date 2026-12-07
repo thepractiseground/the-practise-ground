@@ -4,6 +4,7 @@ export interface MathsQuestion {
   question: string;
   options: string[];
   answer: string;
+  explanation?: string;
 }
 
 export interface MathsWeek {

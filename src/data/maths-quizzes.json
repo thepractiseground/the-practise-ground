@@ -66572,1025 +66572,1125 @@
   "10": [
     {
       "week": 1,
-      "topic": "Real Numbers - Euclid's Division Algorithm",
+      "topic": "Real Numbers - Fundamental Theorem of Arithmetic",
       "questions": [
         {
-          "question": "Find HCF of 110 and 50 using Euclid's algorithm.",
+          "question": "The Fundamental Theorem of Arithmetic says that every composite number can be expressed as a product of primes:",
           "options": [
-            "13",
+            "in exactly two different ways, apart from the order",
+            "in exactly one way, apart from the order of the factors",
+            "in many different ways, depending on the method used",
+            "only if the number is even and greater than 2"
+          ],
+          "answer": "B",
+          "explanation": "The factorisation is unique: 60 is always 2² × 3 × 5, whichever order you find the factors in."
+        },
+        {
+          "question": "What is the prime factorisation of 140?",
+          "options": [
+            "2 × 5 × 14",
+            "2² × 35",
+            "2³ × 5 × 7",
+            "2² × 5 × 7"
+          ],
+          "answer": "D",
+          "explanation": "140 = 2 × 70 = 2 × 2 × 35 = 2² × 5 × 7. Factors such as 14 and 35 are not prime, so they must be broken down further."
+        },
+        {
+          "question": "What is the prime factorisation of 156?",
+          "options": [
+            "2 × 3 × 26",
+            "2² × 3 × 13",
+            "2² × 39",
+            "2³ × 3 × 13"
+          ],
+          "answer": "B",
+          "explanation": "156 = 2 × 78 = 2 × 2 × 39 = 2² × 3 × 13."
+        },
+        {
+          "question": "What is the prime factorisation of 3825?",
+          "options": [
+            "3² × 5² × 17",
+            "3 × 5² × 51",
+            "3² × 5 × 85",
+            "3² × 5³ × 17"
+          ],
+          "answer": "A",
+          "explanation": "3825 ÷ 3 = 1275, ÷ 3 = 425, ÷ 5 = 85, ÷ 5 = 17. So 3825 = 3² × 5² × 17."
+        },
+        {
+          "question": "What is the prime factorisation of 5005?",
+          "options": [
+            "5 × 7 × 11 × 17",
+            "5 × 7 × 143",
+            "5 × 7 × 11 × 13",
+            "5 × 7 × 13 × 13"
+          ],
+          "answer": "C",
+          "explanation": "5005 = 5 × 1001 and 1001 = 7 × 11 × 13. All four factors are prime."
+        },
+        {
+          "question": "What is the prime factorisation of 7429?",
+          "options": [
+            "17 × 19 × 23",
+            "13 × 19 × 31",
+            "17 × 437",
+            "11 × 19 × 37"
+          ],
+          "answer": "A",
+          "explanation": "7429 ÷ 17 = 437 and 437 = 19 × 23. Check: 17 × 19 = 323 and 323 × 23 = 7429."
+        },
+        {
+          "question": "Which of these numbers is neither prime nor composite?",
+          "options": [
+            "2",
             "9",
-            "15",
-            "10"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find HCF of 451 and 303 using Euclid's algorithm.",
-          "options": [
-            "1",
-            "6",
-            "4",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find HCF of 172 and 10 using Euclid's algorithm.",
-          "options": [
-            "1",
-            "3",
-            "7",
-            "2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the remainder when 468 is divided by 60.",
-          "options": [
-            "51",
-            "45",
-            "47",
-            "48"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Using Euclid's division lemma on 397 ÷ 170, what is the quotient?",
-          "options": [
-            "2",
-            "1",
-            "3",
-            "4"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the remainder when 232 is divided by 216.",
-          "options": [
-            "15",
-            "13",
-            "18",
-            "16"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find HCF of 95 and 81 using Euclid's algorithm.",
-          "options": [
-            "1",
-            "2",
-            "6",
-            "4"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find HCF of 122 and 92 using Euclid's algorithm.",
-          "options": [
-            "7",
-            "3",
-            "2",
+            "0 and 2",
             "1"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A prime has exactly two factors and a composite has more than two. The number 1 has only one factor, so it is neither."
         },
         {
-          "question": "Find the remainder when 236 is divided by 128.",
+          "question": "Which number is the only even prime?",
           "options": [
-            "105",
-            "107",
-            "111",
-            "108"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the remainder when 494 is divided by 69.",
-          "options": [
-            "11",
-            "9",
-            "12",
-            "13"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find HCF of 482 and 225 using Euclid's algorithm.",
-          "options": [
-            "6",
-            "1",
             "4",
-            "2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Using Euclid's division lemma on 344 ÷ 124, what is the quotient?",
-          "options": [
-            "3",
-            "4",
-            "1",
-            "2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the remainder when 417 is divided by 328.",
-          "options": [
-            "87",
-            "86",
-            "89",
-            "88"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Find HCF of 167 and 41 using Euclid's algorithm.",
-          "options": [
-            "1",
-            "6",
-            "4",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the remainder when 415 is divided by 289.",
-          "options": [
-            "126",
-            "123",
-            "128",
-            "125"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find HCF of 330 and 266 using Euclid's algorithm.",
-          "options": [
             "2",
-            "1",
+            "0",
+            "6"
+          ],
+          "answer": "B",
+          "explanation": "Every other even number is divisible by 2 as well as by 1 and itself, so it is composite."
+        },
+        {
+          "question": "Can 6ⁿ end with the digit 0 for any natural number n?",
+          "options": [
+            "Yes, when n is a multiple of 5",
+            "Yes, when n is an even number",
+            "No, because 6ⁿ has no prime factor 5",
+            "No, because 6ⁿ is always an odd number"
+          ],
+          "answer": "C",
+          "explanation": "A number ending in 0 must be divisible by 2 and 5. Since 6ⁿ = 2ⁿ × 3ⁿ, the only primes are 2 and 3, and by uniqueness 5 can never appear."
+        },
+        {
+          "question": "Can 4ⁿ end with the digit 0 for any natural number n?",
+          "options": [
+            "Yes, when n is a multiple of 10",
+            "No, because 4ⁿ = 2²ⁿ has no factor 5",
+            "Yes, for every n greater than 5",
+            "No, because 4ⁿ always ends in 4"
+          ],
+          "answer": "B",
+          "explanation": "4ⁿ = 2²ⁿ contains only the prime 2. Without a factor 5 it cannot be a multiple of 10. (It ends in 4 or 6, not always 4.)"
+        },
+        {
+          "question": "Why is 7 × 11 × 13 + 13 a composite number?",
+          "options": [
+            "It equals 13 × (7 × 11 + 1) = 13 × 78",
+            "It is an even number greater than 2",
+            "It equals 7 × (11 × 13 + 1) = 7 × 144",
+            "Every sum of two products is composite"
+          ],
+          "answer": "A",
+          "explanation": "Taking 13 out as a common factor gives 13 × 78, so the number has factors other than 1 and itself. It equals 1014."
+        },
+        {
+          "question": "Why is 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 a composite number?",
+          "options": [
+            "It equals 7 × (6 × 5 × 4 × 3 × 2 + 1)",
+            "It is an even number greater than 2",
+            "Every factorial plus a prime is composite",
+            "It equals 5 × (7 × 6 × 4 × 3 × 2 × 1 + 1)"
+          ],
+          "answer": "D",
+          "explanation": "5 is a factor of both terms, so the sum is 5 × 1009 = 5045, which has 5 as a factor."
+        },
+        {
+          "question": "If n = 2³ × 3² × 5, how many factors (divisors) does n have?",
+          "options": [
+            "6",
+            "30",
+            "24",
+            "18"
+          ],
+          "answer": "C",
+          "explanation": "Add one to each power and multiply: (3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24."
+        },
+        {
+          "question": "What is the smallest number by which 1176 must be multiplied to make it a perfect square?",
+          "options": [
+            "6",
+            "2",
             "3",
             "7"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "1176 = 2³ × 3 × 7². The powers of 2 and 3 are odd, so multiply by 2 × 3 = 6 to get 2⁴ × 3² × 7² = 7056 = 84²."
         },
         {
-          "question": "Find the remainder when 153 is divided by 85.",
+          "question": "What is the smallest number by which 2400 must be divided to make it a perfect square?",
           "options": [
-            "67",
-            "70",
-            "71",
-            "68"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the remainder when 385 is divided by 315.",
-          "options": [
-            "68",
-            "70",
-            "73",
-            "67"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the remainder when 183 is divided by 134.",
-          "options": [
-            "47",
-            "49",
-            "48",
-            "52"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the remainder when 475 is divided by 158.",
-          "options": [
-            "3",
-            "0",
-            "1",
-            "4"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Find HCF of 402 and 376 using Euclid's algorithm.",
-          "options": [
-            "7",
             "2",
-            "3",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Using Euclid's division lemma on 267 ÷ 255, what is the quotient?",
-          "options": [
-            "1",
-            "2",
-            "3",
-            "4"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find HCF of 99 and 34 using Euclid's algorithm.",
-          "options": [
-            "4",
-            "6",
-            "1",
-            "2"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Using Euclid's division lemma on 57 ÷ 15, what is the quotient?",
-          "options": [
             "6",
             "3",
-            "5",
-            "1"
+            "24"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "2400 = 2⁵ × 3 × 5². Divide by 2 × 3 = 6 to get 400 = 2⁴ × 5² = 20²."
         },
         {
-          "question": "Using Euclid's division lemma on 362 ÷ 111, what is the quotient?",
+          "question": "In a factor tree, 2 × 2 × 2 × 7 × 11 is the final row. Which number is at the top?",
           "options": [
-            "6",
-            "1",
-            "5",
-            "3"
+            "308",
+            "1232",
+            "154",
+            "616"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "2³ × 7 × 11 = 8 × 77 = 616."
+        },
+        {
+          "question": "A number in prime-factor form is 2⁴ × 3 × 5². What is the number?",
+          "options": [
+            "600",
+            "2400",
+            "1200",
+            "240"
+          ],
+          "answer": "C",
+          "explanation": "16 × 3 × 25 = 48 × 25 = 1200."
+        },
+        {
+          "question": "Which statement about prime factorisation is true?",
+          "options": [
+            "Two different numbers cannot have the same prime factorisation",
+            "A prime number has at least two different prime factors",
+            "The prime factorisation of 1 is 1 × 1",
+            "Every even number has exactly one prime factor"
+          ],
+          "answer": "A",
+          "explanation": "Uniqueness works both ways: each prime factorisation describes exactly one number, so different numbers have different factorisations."
+        },
+        {
+          "question": "If p is a prime number and p divides a², which of these must be true?",
+          "options": [
+            "p divides a only if a is even",
+            "p divides a",
+            "p² divides a",
+            "a must be a prime number"
+          ],
+          "answer": "B",
+          "explanation": "This follows from the Fundamental Theorem of Arithmetic: the primes in a² are the same as the primes in a, just with doubled powers. It is used to prove that √2 is irrational."
+        },
+        {
+          "question": "Which of these is a prime number?",
+          "options": [
+            "91",
+            "87",
+            "119",
+            "97"
+          ],
+          "answer": "D",
+          "explanation": "91 = 7 × 13, 87 = 3 × 29 and 119 = 7 × 17. 97 has no prime factor up to √97 ≈ 9.8 (2, 3, 5, 7 do not divide it)."
+        },
+        {
+          "question": "Which of these numbers has exactly three different prime factors?",
+          "options": [
+            "30",
+            "16",
+            "36",
+            "49"
+          ],
+          "answer": "A",
+          "explanation": "30 = 2 × 3 × 5 has three different primes. 16 = 2⁴, 36 = 2² × 3², 49 = 7²."
+        },
+        {
+          "question": "To check whether 221 is prime, you only need to test prime divisors up to:",
+          "options": [
+            "110, since 221 ÷ 2 is about 110",
+            "221, since every number must be tried",
+            "14, since √221 is about 14.9",
+            "22, since 221 ÷ 10 is about 22"
+          ],
+          "answer": "C",
+          "explanation": "If 221 had a factor larger than √221, it would also need one smaller than √221. Testing up to 13 finds 221 = 13 × 17."
+        },
+        {
+          "question": "Expressed in prime factors, 2⁵ × 3² × 7 means the number is:",
+          "options": [
+            "1008",
+            "4032",
+            "2016",
+            "672"
+          ],
+          "answer": "C",
+          "explanation": "32 × 9 = 288 and 288 × 7 = 2016."
+        },
+        {
+          "question": "Is 1729 a prime or a composite number?",
+          "options": [
+            "Composite, since 1729 = 7 × 13 × 19",
+            "Prime, since it has no factor up to 10",
+            "Composite, since 1729 = 3 × 577",
+            "Prime, since it ends in the digit 9"
+          ],
+          "answer": "A",
+          "explanation": "7 × 13 = 91 and 91 × 19 = 1729. (1729 is not divisible by 3: its digit sum is 19.)"
+        },
+        {
+          "question": "A number N = 2ᵃ × 5ᵇ, where a and b are natural numbers. Which of these must be true?",
+          "options": [
+            "N is an odd number",
+            "N is a perfect square",
+            "N is always a prime number",
+            "N ends in the digit 0"
+          ],
+          "answer": "D",
+          "explanation": "Because a ≥ 1 and b ≥ 1, N contains 2 × 5 = 10 as a factor, so its last digit is 0."
         }
       ]
     },
     {
       "week": 2,
-      "topic": "Real Numbers - HCF and LCM",
+      "topic": "Real Numbers - HCF and LCM by Prime Factorisation",
       "questions": [
         {
-          "question": "Find the LCM of 151 and 80.",
+          "question": "Find the HCF of 96 and 404 by prime factorisation.",
           "options": [
-            "12100",
-            "12075",
-            "12080",
-            "12090"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Find the LCM of 182 and 161.",
-          "options": [
-            "4196",
-            "4186",
-            "4176",
-            "4191"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the HCF of 133 and 162.",
-          "options": [
+            "8",
+            "4",
             "2",
-            "6",
-            "1",
-            "4"
+            "12"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "96 = 2⁵ × 3 and 404 = 2² × 101. The only common prime is 2, and its smaller power is 2², so HCF = 4."
         },
         {
-          "question": "Find the HCF of 183 and 52.",
+          "question": "Find the LCM of 96 and 404.",
           "options": [
-            "1",
+            "4848",
+            "38784",
+            "9696",
+            "2424"
+          ],
+          "answer": "C",
+          "explanation": "Use HCF × LCM = product: LCM = 96 × 404 ÷ 4 = 38784 ÷ 4 = 9696."
+        },
+        {
+          "question": "Find the HCF of 6, 72 and 120.",
+          "options": [
+            "12",
             "6",
             "2",
-            "4"
+            "24"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "6 = 2 × 3, 72 = 2³ × 3², 120 = 2³ × 3 × 5. Smallest powers of the common primes: 2¹ × 3¹ = 6."
         },
         {
-          "question": "Find the HCF of 111 and 50.",
+          "question": "Find the LCM of 6, 72 and 120.",
           "options": [
-            "6",
-            "4",
-            "1",
-            "2"
+            "360",
+            "720",
+            "120",
+            "1440"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Take the greatest power of each prime: 2³ × 3² × 5 = 8 × 9 × 5 = 360."
         },
         {
-          "question": "Find the HCF of 111 and 30.",
-          "options": [
-            "3",
-            "6",
-            "4",
-            "8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the LCM of 18 and 18.",
-          "options": [
-            "18",
-            "13",
-            "8",
-            "28"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the HCF of 127 and 95.",
-          "options": [
-            "4",
-            "1",
-            "6",
-            "2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the HCF of 51 and 163.",
+          "question": "Find the HCF of 12, 15 and 21.",
           "options": [
             "1",
             "6",
-            "4",
-            "2"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the HCF of 129 and 165.",
-          "options": [
-            "4",
-            "6",
-            "8",
+            "21",
             "3"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "12 = 2² × 3, 15 = 3 × 5, 21 = 3 × 7. The only prime common to all three is 3."
         },
         {
-          "question": "Find the HCF of 20 and 62.",
+          "question": "Find the LCM of 12, 15 and 21.",
           "options": [
-            "3",
-            "7",
-            "1",
-            "2"
+            "1260",
+            "210",
+            "420",
+            "3780"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "LCM = 2² × 3 × 5 × 7 = 420."
         },
         {
-          "question": "Find the HCF of 127 and 176.",
+          "question": "Find the LCM of 17, 23 and 29.",
           "options": [
+            "11339",
+            "391",
+            "667",
+            "1173"
+          ],
+          "answer": "A",
+          "explanation": "The three numbers are distinct primes, so their LCM is their product: 17 × 23 × 29 = 11339 (and their HCF is 1)."
+        },
+        {
+          "question": "Find the HCF of 26 and 91.",
+          "options": [
+            "7",
+            "13",
+            "26",
+            "1"
+          ],
+          "answer": "B",
+          "explanation": "26 = 2 × 13 and 91 = 7 × 13. The common prime is 13."
+        },
+        {
+          "question": "The HCF of two numbers is 9 and their LCM is 360. If one number is 45, what is the other?",
+          "options": [
+            "81",
+            "40",
+            "90",
+            "72"
+          ],
+          "answer": "D",
+          "explanation": "For two numbers, HCF × LCM = product. 9 × 360 = 3240 and 3240 ÷ 45 = 72."
+        },
+        {
+          "question": "Given that HCF(306, 657) = 9, find LCM(306, 657).",
+          "options": [
+            "11169",
+            "44676",
+            "22338",
+            "2754"
+          ],
+          "answer": "C",
+          "explanation": "LCM = 306 × 657 ÷ 9 = 201042 ÷ 9 = 22338."
+        },
+        {
+          "question": "Two numbers have product 1080 and HCF 6. What is their LCM?",
+          "options": [
+            "180",
+            "6480",
+            "90",
+            "360"
+          ],
+          "answer": "A",
+          "explanation": "LCM = product ÷ HCF = 1080 ÷ 6 = 180."
+        },
+        {
+          "question": "Can two numbers have HCF 16 and LCM 380?",
+          "options": [
+            "Yes, any HCF and LCM are possible",
+            "No, because the HCF must divide the LCM",
+            "Yes, if both numbers are even",
+            "No, because 380 is not a perfect square"
+          ],
+          "answer": "B",
+          "explanation": "The HCF is a factor of both numbers, and each number is a factor of the LCM, so the HCF must divide the LCM. 380 ÷ 16 = 23.75 is not a whole number."
+        },
+        {
+          "question": "For three numbers a, b and c, which statement is correct?",
+          "options": [
+            "HCF × LCM always equals a × b × c",
+            "LCM is always equal to a × b × c",
+            "HCF is always equal to 1",
+            "HCF × LCM is not always equal to a × b × c"
+          ],
+          "answer": "D",
+          "explanation": "The product rule works only for two numbers. For 6, 72 and 120: HCF × LCM = 6 × 360 = 2160, but 6 × 72 × 120 = 51840."
+        },
+        {
+          "question": "If a = p³q² and b = p²q⁴, where p and q are primes, what is HCF(a, b)?",
+          "options": [
+            "p²q²",
+            "p³q⁴",
+            "p²q⁴",
+            "pq"
+          ],
+          "answer": "A",
+          "explanation": "The HCF takes the smaller power of each prime: p² (from 3 and 2) and q² (from 2 and 4)."
+        },
+        {
+          "question": "If a = p³q² and b = p²q⁴, where p and q are primes, what is LCM(a, b)?",
+          "options": [
+            "p²q²",
+            "p⁵q⁶",
+            "p³q⁴",
+            "p³q²"
+          ],
+          "answer": "C",
+          "explanation": "The LCM takes the greater power of each prime: p³ and q⁴."
+        },
+        {
+          "question": "Three bells ring at intervals of 6, 8 and 12 minutes. They ring together at 9:00 a.m. When will they next ring together?",
+          "options": [
+            "9:48 a.m.",
+            "9:12 a.m.",
+            "9:24 a.m.",
+            "10:00 a.m."
+          ],
+          "answer": "C",
+          "explanation": "This needs the LCM, the first time that is a multiple of all three intervals: LCM(6, 8, 12) = 24 minutes."
+        },
+        {
+          "question": "Sonia takes 18 minutes to drive one round of a field and Ravi takes 12 minutes. They start together at the same point in the same direction. After how many minutes do they meet again at the start?",
+          "options": [
+            "36",
             "6",
-            "1",
-            "4",
-            "2"
+            "30",
+            "216"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "They meet when both have completed a whole number of rounds: LCM(18, 12) = 36 minutes."
         },
         {
-          "question": "Find the HCF of 45 and 177.",
+          "question": "An army band of 616 members marches behind a group of 32 members. Both groups march in the same number of columns. What is the maximum number of columns?",
           "options": [
             "4",
-            "8",
-            "3",
-            "6"
+            "16",
+            "32",
+            "8"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The number of columns must divide both 616 and 32, and we want the largest, so find the HCF. 616 = 2³ × 7 × 11 and 32 = 2⁵, so HCF = 2³ = 8."
         },
         {
-          "question": "Find the LCM of 111 and 81.",
+          "question": "A room is 8.25 m long and 6.75 m wide. What is the length of the longest rod that can measure both dimensions exactly?",
           "options": [
-            "3007",
-            "2987",
-            "2997",
-            "3017"
+            "25 cm",
+            "75 cm",
+            "15 cm",
+            "1 m 5 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Work in centimetres: HCF(825, 675). 825 = 3 × 5² × 11 and 675 = 3³ × 5², so HCF = 3 × 25 = 75 cm."
         },
         {
-          "question": "Find the LCM of 90 and 59.",
+          "question": "What is the smallest number that leaves remainder 0 when divided by each of 12, 16 and 24?",
           "options": [
-            "5310",
-            "5320",
-            "5300",
-            "5305"
+            "96",
+            "24",
+            "192",
+            "48"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The smallest common multiple is the LCM: 12 = 2² × 3, 16 = 2⁴, 24 = 2³ × 3, so LCM = 2⁴ × 3 = 48."
         },
         {
-          "question": "Find the LCM of 139 and 118.",
+          "question": "What is the smallest number which, when divided by 12, 16 and 24, leaves remainder 5 each time?",
           "options": [
-            "16412",
-            "16407",
-            "16402",
-            "16397"
+            "43",
+            "53",
+            "48",
+            "101"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Find LCM(12, 16, 24) = 48, then add the remainder: 48 + 5 = 53."
         },
         {
-          "question": "Find the LCM of 144 and 135.",
+          "question": "What is the largest number that divides 70 and 125, leaving remainders 5 and 8 respectively?",
           "options": [
-            "2165",
-            "2170",
-            "2155",
-            "2160"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the HCF of 36 and 66.",
-          "options": [
-            "7",
-            "9",
+            "13",
+            "65",
             "5",
-            "6"
+            "117"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The number divides 70 − 5 = 65 and 125 − 8 = 117 exactly. HCF(65, 117) = 13."
         },
         {
-          "question": "Find the LCM of 177 and 96.",
+          "question": "If HCF(a, b) = 1, the numbers a and b are called:",
           "options": [
-            "5669",
-            "5684",
-            "5664",
-            "5644"
+            "both prime",
+            "both even",
+            "co-prime",
+            "perfect squares"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Co-prime numbers share no common factor except 1. They need not be prime themselves: 8 and 15 are co-prime."
         },
         {
-          "question": "Find the HCF of 52 and 102.",
+          "question": "For two co-prime numbers a and b, what is LCM(a, b)?",
           "options": [
-            "7",
-            "3",
+            "a × b",
             "1",
-            "2"
+            "a + b",
+            "the larger of a and b"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "With HCF = 1, the rule HCF × LCM = a × b gives LCM = a × b. For example, LCM(8, 15) = 120."
         },
         {
-          "question": "Find the HCF of 154 and 157.",
+          "question": "What is the HCF of 2⁴ × 3² × 5 and 2² × 3³ × 7?",
           "options": [
-            "1",
-            "6",
-            "2",
-            "4"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the HCF of 183 and 154.",
-          "options": [
+            "12",
+            "180",
             "4",
-            "2",
-            "6",
-            "1"
+            "36"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the HCF of 123 and 55.",
-          "options": [
-            "4",
-            "2",
-            "6",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the HCF of 177 and 173.",
-          "options": [
-            "2",
-            "1",
-            "6",
-            "4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the HCF of 86 and 92.",
-          "options": [
-            "7",
-            "2",
-            "3",
-            "1"
-          ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Common primes are 2 and 3. Smaller powers: 2² × 3² = 4 × 9 = 36. The primes 5 and 7 are not common."
         }
       ]
     },
     {
       "week": 3,
-      "topic": "Real Numbers - Rational and Irrational Numbers",
+      "topic": "Real Numbers - Proving Irrationality",
       "questions": [
         {
-          "question": "Classify √2:",
+          "question": "A number is irrational if:",
           "options": [
-            "Whole number",
-            "Integer",
-            "Rational",
-            "Irrational"
+            "it can be written as p/q, where p and q are integers and q ≠ 0",
+            "it cannot be written as p/q, where p and q are integers and q ≠ 0",
+            "it is a negative number that is not a whole number",
+            "it is a fraction whose denominator is a prime number"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Rational numbers are exactly those of the form p/q. Irrational numbers are the real numbers that cannot be written this way."
         },
         {
-          "question": "Classify √4:",
+          "question": "Which of these numbers is irrational?",
           "options": [
-            "Irrational",
-            "Neither",
-            "Rational",
-            "Complex"
+            "√16",
+            "0.75",
+            "22/7",
+            "√5"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "√16 = 4, 0.75 = 3/4 and 22/7 are all ratios of integers. 5 is not a perfect square, so √5 is irrational. (22/7 is only an approximation of π.)"
         },
         {
-          "question": "Classify √3:",
+          "question": "Which of these numbers is rational?",
           "options": [
-            "Rational",
-            "Integer",
-            "Natural",
-            "Irrational"
+            "√2 + 1",
+            "3√3",
+            "√49 / 7",
+            "π"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "√49 / 7 = 7/7 = 1, which is rational. The other three are irrational."
         },
         {
-          "question": "Classify π:",
+          "question": "To prove √2 is irrational, we begin by assuming that:",
           "options": [
-            "Rational",
-            "Natural number",
-            "Irrational",
-            "Integer"
+            "√2 = a/b, where a and b are co-prime integers and b ≠ 0",
+            "√2 = a/b, where a and b are both even integers",
+            "√2 is a terminating decimal number",
+            "√2 = a × b, where a and b are both prime numbers"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "This is proof by contradiction: assume √2 is rational, written in lowest terms (a and b co-prime), and show that this leads to something impossible."
         },
         {
-          "question": "Classify 22/7:",
+          "question": "In the proof that √2 is irrational, after squaring √2 = a/b we get 2b² = a². What can we conclude?",
           "options": [
-            "Rational",
-            "Transcendental",
-            "Irrational",
-            "Neither"
+            "a must be an odd number",
+            "2 divides a², so 2 divides a",
+            "b must be equal to 2",
+            "a and b must both be odd"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "a² is a multiple of 2. Since 2 is prime, if it divides a² it divides a (a result of the Fundamental Theorem of Arithmetic)."
         },
         {
-          "question": "Classify 0.333...:",
+          "question": "In the proof for √2, we write a = 2c and get 2b² = 4c², so b² = 2c². What is the contradiction?",
           "options": [
-            "Complex",
-            "Neither",
-            "Irrational",
-            "Rational"
+            "b must then be zero, which is not allowed",
+            "a² must be negative, which is impossible",
+            "c must be larger than a, which is impossible",
+            "2 divides both a and b, but a and b were co-prime"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "b² = 2c² means 2 divides b too. Then 2 is a common factor of a and b, contradicting the assumption that they had no common factor except 1."
         },
         {
-          "question": "Classify √7:",
+          "question": "If p is a prime and p divides a², which of these does the proof of irrationality rely on?",
           "options": [
-            "Irrational",
-            "Whole number",
-            "Integer",
-            "Rational"
+            "p divides a",
+            "p divides a + 1",
+            "a is equal to p",
+            "p² is equal to a"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "This is the key fact (Theorem 1.2 in NCERT). It lets us move from 'p divides a²' to 'p divides a'."
         },
         {
-          "question": "Classify √16:",
+          "question": "The same proof method shows √3 is irrational. Which prime plays the role that 2 plays in the √2 proof?",
           "options": [
-            "Irrational",
-            "Rational",
-            "Complex",
-            "Natural"
+            "2",
+            "9",
+            "3",
+            "6"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "From 3b² = a², 3 divides a². Since 3 is prime, 3 divides a, and then 3 also divides b, which gives the contradiction."
         },
         {
-          "question": "Classify √11:",
+          "question": "Why does the √2-style proof fail if you try it on √4?",
           "options": [
-            "Irrational",
-            "Rational",
-            "Natural",
-            "Integer"
+            "The proof only works for odd numbers",
+            "√4 cannot be squared",
+            "4 is not prime, and √4 = 2 is in fact rational",
+            "√4 is a negative number"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "√4 = 2 = 2/1 is rational. The proof needs a prime p so that p dividing a² forces p to divide a; 4 dividing a² does not force 4 to divide a."
         },
         {
-          "question": "Classify 2+√3:",
+          "question": "Which statement is true?",
           "options": [
-            "Irrational",
-            "Integer",
-            "Rational",
-            "Whole number"
+            "The sum of a rational and an irrational number is irrational",
+            "The sum of two irrational numbers is always irrational",
+            "The product of two irrational numbers is always irrational",
+            "The sum of a rational and an irrational number is rational"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "If r + x were rational with r rational, then x = (r + x) − r would be rational. The other two 'always' statements fail: √2 + (−√2) = 0 and √2 × √2 = 2."
         },
         {
-          "question": "Classify √50:",
+          "question": "To prove 5 − √3 is irrational, assume 5 − √3 = a/b. What follows?",
           "options": [
-            "Natural",
-            "Rational",
-            "Integer",
-            "Irrational"
+            "√3 = a/b − 5, which would make √3 negative",
+            "a and b must both be equal to 5",
+            "5 must be an irrational number",
+            "√3 = 5 − a/b, which would make √3 rational"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Rearranging gives √3 = (5b − a)/b, a ratio of integers. That contradicts the fact that √3 is irrational, so 5 − √3 is irrational."
         },
         {
-          "question": "Classify 0.101001000100001...:",
+          "question": "Which of these is irrational?",
           "options": [
-            "Terminating",
-            "Repeating",
-            "Rational",
-            "Irrational"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Sum of rational and irrational is:",
-          "options": [
-            "Always rational",
-            "Always irrational",
-            "Integer",
-            "Sometimes rational"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Product of non-zero rational and irrational is:",
-          "options": [
-            "Always irrational",
-            "Zero",
-            "Always rational",
-            "Sometimes rational"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Between two rationals exist:",
-          "options": [
-            "Finitely many",
-            "No irrationals",
-            "One irrational",
-            "Infinitely many irrationals"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Decimal expansion of irrational is:",
-          "options": [
-            "Finite",
-            "Non-terminating non-repeating",
-            "Non-terminating repeating",
-            "Terminating"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "√2 × √2 =",
-          "options": [
-            "√4 (irrational)",
-            "√2",
-            "4",
-            "2 (rational)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If p is prime, √p is:",
-          "options": [
-            "Rational",
-            "Integer",
-            "Whole number",
-            "Irrational"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Product of two irrationals is:",
-          "options": [
-            "Not always irrational",
-            "Always irrational",
-            "Zero",
-            "Always rational"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "3√2 + 2√2 =",
-          "options": [
-            "5√4",
-            "√10",
-            "6√2",
-            "5√2"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "(√5)² =",
-          "options": [
-            "5",
-            "1/5",
-            "√5",
-            "25"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "√8 simplified =",
-          "options": [
-            "√4",
-            "4√2",
-            "2√2",
-            "8"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "√18 + √2 =",
-          "options": [
-            "5√2",
+            "√2 × √8",
             "3√2",
-            "4√2",
-            "√20"
+            "(√3)²",
+            "√12 / √3"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "√2 × √8 = √16 = 4, (√3)² = 3 and √12/√3 = √4 = 2 are all rational. 3√2 is a non-zero rational times an irrational, so it is irrational."
         },
         {
-          "question": "√12 simplified =",
+          "question": "Which of these is rational?",
           "options": [
-            "4√3",
-            "3√2",
+            "(2 + √3) + √3",
+            "(2 + √3)² − 4",
+            "√3 / (2 + √3)",
+            "(2 + √3)(2 − √3)"
+          ],
+          "answer": "D",
+          "explanation": "(2 + √3)(2 − √3) = 4 − 3 = 1. But (2 + √3)² = 7 + 4√3 is irrational."
+        },
+        {
+          "question": "What is (√5 + √2)(√5 − √2)?",
+          "options": [
+            "7, which is rational",
+            "3, which is rational",
+            "√3, which is irrational",
+            "3 + 2√10, which is irrational"
+          ],
+          "answer": "B",
+          "explanation": "Using (a + b)(a − b) = a² − b²: 5 − 2 = 3."
+        },
+        {
+          "question": "Is 1/√2 rational or irrational?",
+          "options": [
+            "Irrational, because it equals √2/2",
+            "Rational, because it is a fraction",
+            "Rational, because it equals 0.5",
+            "Irrational, because 2 is even"
+          ],
+          "answer": "A",
+          "explanation": "1/√2 = √2/2. If it were rational, √2 = 2 × (1/√2) would be rational, which is false."
+        },
+        {
+          "question": "Which statement about 0.101001000100001… (the number of zeros grows by one each time) is correct?",
+          "options": [
+            "It is rational, because it only uses the digits 0 and 1",
+            "It is rational, because it has a clear pattern",
+            "It is irrational, because the decimal never ends and never repeats",
+            "It is irrational, because it is less than 1"
+          ],
+          "answer": "C",
+          "explanation": "A pattern is not the same as a repeating block. Rational numbers have decimals that end or repeat a fixed block; this one does neither."
+        },
+        {
+          "question": "Which of these is a rational number between √2 and √3?",
+          "options": [
+            "1.5",
+            "√2.5",
+            "1.4",
+            "1.8"
+          ],
+          "answer": "A",
+          "explanation": "√2 ≈ 1.414 and √3 ≈ 1.732. 1.5 = 3/2 lies between them. 1.4 is too small, 1.8 is too large, and √2.5 is irrational."
+        },
+        {
+          "question": "If x = 2 + √5, which expression is rational?",
+          "options": [
+            "x − 2",
+            "2x",
+            "x²",
+            "x + (2 − √5)"
+          ],
+          "answer": "D",
+          "explanation": "x + (2 − √5) = 4. But x − 2 = √5, 2x = 4 + 2√5 and x² = 9 + 4√5 are irrational."
+        },
+        {
+          "question": "What is √3 × √12?",
+          "options": [
+            "√15",
             "6",
-            "2√3"
+            "36",
+            "3√2"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "√3 × √12 = √36 = 6, a rational number, even though both factors are irrational."
         },
         {
-          "question": "(2+√3)(2-√3) =",
+          "question": "Which statement is false?",
           "options": [
-            "4+3",
-            "√3",
-            "1",
-            "7"
+            "Every integer is a rational number",
+            "π is an irrational number",
+            "Every irrational number is a surd such as √2",
+            "√7 is an irrational number"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "π is irrational but is not the square root of any rational number. So not every irrational number is a surd."
+        },
+        {
+          "question": "A student says: '√9 is irrational because it has a square root sign.' What is wrong with this?",
+          "options": [
+            "Nothing, the statement is correct",
+            "√9 = 3, which is rational",
+            "√9 is negative",
+            "Square roots are never rational"
+          ],
+          "answer": "B",
+          "explanation": "Only square roots of numbers that are not perfect squares (like √2, √3, √5) are irrational. √9 = 3 = 3/1."
+        },
+        {
+          "question": "If a is a non-zero rational number and √b is irrational, then a√b is:",
+          "options": [
+            "always irrational",
+            "always rational",
+            "rational only when a is negative",
+            "always a whole number"
+          ],
+          "answer": "A",
+          "explanation": "If a√b = r were rational, then √b = r/a would be rational, a contradiction."
+        },
+        {
+          "question": "What is the value of (3 + √2) + (3 − √2)?",
+          "options": [
+            "2√2",
+            "9",
+            "6 + 2√2",
+            "6"
+          ],
+          "answer": "D",
+          "explanation": "The √2 terms cancel: 3 + 3 = 6. The sum of two irrational numbers can be rational."
+        },
+        {
+          "question": "In the proof that √5 is irrational, we reach 5b² = a². Which statement comes next?",
+          "options": [
+            "5 divides b, so b = 5",
+            "a must be equal to 5",
+            "5 divides a², so 5 divides a",
+            "a² must be an even number"
+          ],
+          "answer": "C",
+          "explanation": "5 is prime, so 5 | a² gives 5 | a. Then a = 5c, so 5b² = 25c², b² = 5c², and 5 | b: a contradiction with a, b co-prime."
+        },
+        {
+          "question": "Which of these square roots is irrational?",
+          "options": [
+            "√8",
+            "√0.36",
+            "√(9/4)",
+            "√1.21"
+          ],
+          "answer": "A",
+          "explanation": "√0.36 = 0.6, √(9/4) = 3/2 and √1.21 = 1.1. √8 = 2√2 is irrational."
         }
       ]
     },
     {
       "week": 4,
-      "topic": "Real Numbers - Decimal Expansions",
+      "topic": "Polynomials - Degree and Geometrical Meaning of Zeroes",
       "questions": [
         {
-          "question": "The decimal expansion of 1/3 is:",
+          "question": "What is the degree of the polynomial 4x³ − 2x² + 7?",
           "options": [
-            "Non-terminating non-repeating",
-            "Terminating",
-            "Cannot determine",
-            "Non-terminating repeating"
+            "2",
+            "7",
+            "3",
+            "4"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "The degree is the highest power of x with a non-zero coefficient. Here that is x³."
         },
         {
-          "question": "The decimal expansion of 1/8 is:",
+          "question": "Which of these is a quadratic polynomial?",
           "options": [
-            "Terminating",
-            "Non-terminating non-repeating",
-            "Non-terminating repeating",
-            "Cannot determine"
+            "2x − 5",
+            "x³ + 1",
+            "2x² − 5x + 3",
+            "1/x² + 2"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "A quadratic polynomial has degree 2. 1/x² is not a polynomial because the power of x is negative."
         },
         {
-          "question": "The decimal expansion of 1/7 is:",
+          "question": "Which of these is not a polynomial?",
           "options": [
-            "Terminating",
-            "Cannot determine",
-            "Non-terminating repeating",
-            "Non-terminating non-repeating"
+            "x + 1/x",
+            "x² − √3",
+            "5",
+            "√2 x + 1"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "1/x = x⁻¹ has a negative power. Coefficients may be irrational (like √3 or √2), and a constant such as 5 is a polynomial of degree 0."
         },
         {
-          "question": "The decimal expansion of 3/4 is:",
+          "question": "A cubic polynomial has degree:",
           "options": [
-            "Cannot determine",
-            "Terminating",
-            "Non-terminating non-repeating",
-            "Non-terminating repeating"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The decimal expansion of 2/11 is:",
-          "options": [
-            "Non-terminating repeating",
-            "Cannot determine",
-            "Terminating",
-            "Non-terminating non-repeating"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The decimal expansion of 7/20 is:",
-          "options": [
-            "Non-terminating repeating",
-            "Cannot determine",
-            "Non-terminating non-repeating",
-            "Terminating"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The decimal expansion of 1/6 is:",
-          "options": [
-            "Non-terminating non-repeating",
-            "Non-terminating repeating",
-            "Cannot determine",
-            "Terminating"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The decimal expansion of 9/16 is:",
-          "options": [
-            "Cannot determine",
-            "Terminating",
-            "Non-terminating non-repeating",
-            "Non-terminating repeating"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The decimal expansion of 5/12 is:",
-          "options": [
-            "Non-terminating repeating",
-            "Terminating",
-            "Non-terminating non-repeating",
-            "Cannot determine"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The decimal expansion of 3/25 is:",
-          "options": [
-            "Terminating",
-            "Cannot determine",
-            "Non-terminating non-repeating",
-            "Non-terminating repeating"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The decimal expansion of 7/8 is:",
-          "options": [
-            "Cannot determine",
-            "Non-terminating repeating",
-            "Terminating",
-            "Non-terminating non-repeating"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The decimal expansion of 4/9 is:",
-          "options": [
-            "Non-terminating repeating",
-            "Cannot determine",
-            "Terminating",
-            "Non-terminating non-repeating"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Express 1/8 as decimal.",
-          "options": [
-            "0.125",
-            "0.12",
-            "0.1125",
-            "0.15"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Express 7/25 as decimal.",
-          "options": [
-            "0.29",
-            "0.025",
-            "0.28",
-            "0.27"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Express 13/50 as decimal.",
-          "options": [
-            "0.27",
-            "0.26",
-            "0.13",
-            "0.025"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "17/8 as decimal is:",
-          "options": [
-            "2.125",
-            "2.25",
-            "2.175",
-            "2.0125"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "p/q terminates iff q has factors:",
-          "options": [
-            "2 and/or 3",
-            "5 and/or 7",
-            "Any prime",
-            "Only 2 and/or 5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Which terminates? 1/3, 1/5, 1/7, 1/9",
-          "options": [
-            "1/9",
-            "1/7",
-            "1/3",
-            "1/5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "0.6̄ as fraction:",
-          "options": [
-            "3/5",
+            "2",
             "1",
-            "2/3",
-            "1/3"
+            "4",
+            "3"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Linear = degree 1, quadratic = degree 2, cubic = degree 3."
         },
         {
-          "question": "0.3̄ as fraction:",
+          "question": "What is the zero of the linear polynomial 2x + 6?",
           "options": [
-            "3/10",
-            "1/10",
-            "2/3",
-            "1/3"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Which has non-terminating repeating: 3/8, 5/6, 7/20, 9/25?",
-          "options": [
-            "3/8",
-            "5/6",
-            "9/25",
-            "7/20"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "23/200 as decimal:",
-          "options": [
-            "1.15",
-            "0.115",
-            "0.1115",
-            "0.0115"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Which denominator gives terminating: 6, 8, 9, 12?",
-          "options": [
+            "3",
+            "−3",
             "6",
-            "9",
-            "12",
+            "−6"
+          ],
+          "answer": "B",
+          "explanation": "Solve 2x + 6 = 0: x = −6/2 = −3."
+        },
+        {
+          "question": "The zero of ax + b (a ≠ 0) is:",
+          "options": [
+            "b/a",
+            "−a/b",
+            "a/b",
+            "−b/a"
+          ],
+          "answer": "D",
+          "explanation": "ax + b = 0 gives x = −b/a. A linear polynomial has exactly one zero."
+        },
+        {
+          "question": "If p(x) = x² − 3x − 4, what is p(−1)?",
+          "options": [
+            "−6",
+            "0",
+            "2",
+            "−2"
+          ],
+          "answer": "B",
+          "explanation": "p(−1) = 1 + 3 − 4 = 0. So −1 is a zero of p(x)."
+        },
+        {
+          "question": "Which pair gives both zeroes of x² − 3x − 4?",
+          "options": [
+            "4 and −1",
+            "−4 and 1",
+            "4 and 1",
+            "−4 and −1"
+          ],
+          "answer": "A",
+          "explanation": "x² − 3x − 4 = (x − 4)(x + 1). It is zero when x = 4 or x = −1."
+        },
+        {
+          "question": "Geometrically, the zeroes of p(x) are:",
+          "options": [
+            "the y-coordinates where the graph meets the y-axis",
+            "the highest and lowest points of the graph",
+            "the x-coordinates where the graph of y = p(x) meets the x-axis",
+            "the points where the graph meets the line y = x"
+          ],
+          "answer": "C",
+          "explanation": "At a zero, p(x) = 0, which means y = 0: the point lies on the x-axis."
+        },
+        {
+          "question": "The graph of y = ax + b (a ≠ 0) is a straight line. How many points does it share with the x-axis?",
+          "options": [
+            "Exactly one",
+            "None",
+            "Exactly two",
+            "Infinitely many"
+          ],
+          "answer": "A",
+          "explanation": "A non-horizontal line crosses the x-axis once, matching the single zero −b/a."
+        },
+        {
+          "question": "The graph of a quadratic polynomial is a parabola. What is the greatest number of zeroes it can have?",
+          "options": [
+            "1",
+            "3",
+            "Infinitely many",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "A parabola can meet the x-axis at two points, touch it at one point, or not meet it at all."
+        },
+        {
+          "question": "The graph of y = p(x) touches the x-axis at exactly one point. If p(x) is quadratic, how many zeroes does it have?",
+          "options": [
+            "Two different zeroes, one on each side",
+            "One (the two equal zeroes coincide)",
+            "No zeroes, since it does not cross the axis",
+            "Three zeroes, counting the vertex"
+          ],
+          "answer": "B",
+          "explanation": "Touching means one point of contact, for example y = (x − 2)², which has the single zero 2 (counted twice)."
+        },
+        {
+          "question": "The parabola y = x² + 1 lies completely above the x-axis. How many zeroes does x² + 1 have?",
+          "options": [
+            "One",
+            "Two",
+            "None",
+            "Infinitely many"
+          ],
+          "answer": "C",
+          "explanation": "x² + 1 ≥ 1 for every real x, so it is never 0. The graph never meets the x-axis."
+        },
+        {
+          "question": "A cubic polynomial can have at most how many zeroes?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "6"
+          ],
+          "answer": "B",
+          "explanation": "In general, a polynomial of degree n has at most n zeroes. The graph of a cubic meets the x-axis at most 3 times."
+        },
+        {
+          "question": "The graph of y = p(x) cuts the x-axis at x = −2, 0 and 3. How many zeroes does p(x) have?",
+          "options": [
+            "3",
+            "2",
+            "1",
+            "5"
+          ],
+          "answer": "A",
+          "explanation": "Count the points where the graph meets the x-axis: three points, so three zeroes: −2, 0 and 3."
+        },
+        {
+          "question": "For y = ax² + bx + c with a > 0, the parabola:",
+          "options": [
+            "opens downwards",
+            "is a straight line",
+            "always passes through the origin",
+            "opens upwards"
+          ],
+          "answer": "D",
+          "explanation": "When a > 0 the arms point up (∪ shape). When a < 0 they point down (∩ shape)."
+        },
+        {
+          "question": "Which polynomial has the zeroes 0 and 5?",
+          "options": [
+            "x² + 5x",
+            "x² − 5",
+            "x² − 5x",
+            "x − 5"
+          ],
+          "answer": "C",
+          "explanation": "x² − 5x = x(x − 5), which is zero at x = 0 and x = 5."
+        },
+        {
+          "question": "If p(x) = 2x² − 8, what are its zeroes?",
+          "options": [
+            "2 and −2",
+            "4 and −4",
+            "2 only",
+            "8 and −8"
+          ],
+          "answer": "A",
+          "explanation": "2x² − 8 = 0 gives x² = 4, so x = 2 or x = −2."
+        },
+        {
+          "question": "Is x = 3 a zero of p(x) = x³ − 27?",
+          "options": [
+            "No, because p(3) = 9",
+            "Yes, because 3³ − 27 = 0",
+            "No, because p(3) = −24",
+            "Yes, because 3 divides 27"
+          ],
+          "answer": "B",
+          "explanation": "Substituting gives 27 − 27 = 0."
+        },
+        {
+          "question": "A polynomial of degree 0, such as p(x) = 7, is called:",
+          "options": [
+            "a linear polynomial",
+            "the zero polynomial",
+            "a quadratic polynomial",
+            "a constant polynomial"
+          ],
+          "answer": "D",
+          "explanation": "A non-zero constant has degree 0 and no zeroes. The zero polynomial, p(x) = 0, has no defined degree."
+        },
+        {
+          "question": "The graph of a polynomial meets the x-axis at 4 points. What is the smallest possible degree of the polynomial?",
+          "options": [
+            "3",
+            "2",
+            "4",
             "8"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Four zeroes need degree at least 4, because a polynomial of degree n has at most n zeroes."
         },
         {
-          "question": "0.121212... as fraction:",
+          "question": "What is the value of p(x) = 3x² − 2x + 1 at x = 2?",
           "options": [
-            "4/33",
-            "12/90",
-            "12/100",
-            "121/999"
+            "9",
+            "13",
+            "5",
+            "17"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "3(4) − 2(2) + 1 = 12 − 4 + 1 = 9."
         },
         {
-          "question": "0.142857142857... equals:",
+          "question": "For which value of k is x = 1 a zero of x² + kx − 4?",
           "options": [
-            "1/6",
-            "1/9",
-            "1/7",
-            "1/8"
+            "−3",
+            "3",
+            "4",
+            "5"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "1 + k − 4 = 0 gives k = 3."
+        },
+        {
+          "question": "The parabola y = −x² + 4 opens downwards. Where does it meet the x-axis?",
+          "options": [
+            "At x = 4 and x = −4",
+            "At x = 0 and x = 4",
+            "It never meets the x-axis",
+            "At x = 2 and x = −2"
+          ],
+          "answer": "D",
+          "explanation": "−x² + 4 = 0 gives x² = 4, so x = ±2."
+        },
+        {
+          "question": "Which statement about the graph y = x² − 6x + 9 is true?",
+          "options": [
+            "It touches the x-axis at x = 3",
+            "It cuts the x-axis at x = 3 and x = −3",
+            "It never meets the x-axis",
+            "It cuts the x-axis at x = 9"
+          ],
+          "answer": "A",
+          "explanation": "x² − 6x + 9 = (x − 3)², which is 0 only at x = 3. The vertex sits on the x-axis."
         }
       ]
     },
