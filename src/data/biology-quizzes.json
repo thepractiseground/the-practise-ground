@@ -24732,1025 +24732,1125 @@
     },
     {
       "week": 37,
-      "topic": "Organisms and Populations - Organism & Environment, Adaptations",
+      "topic": "Biotechnology: Principles and Processes – Isolating DNA, PCR, Bioreactors and Downstream Processing",
       "questions": [
         {
-          "question": "What is an organism in ecological terms?",
+          "question": "To release DNA from bacterial cells, the cell wall is broken down using the enzyme:",
           "options": [
-            "A component of soil",
-            "A group of species living together",
-            "A type of food source",
-            "A living individual capable of independent physiological functions"
+            "cellulase",
+            "lysozyme",
+            "chitinase",
+            "ligase"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Each type of cell wall needs its own enzyme."
         },
         {
-          "question": "What is the relationship between an organism and its environment?",
+          "question": "To release DNA from plant cells, the cell wall is broken down using:",
           "options": [
-            "Organisms have no influence on their environment",
-            "Organisms are shaped by and adapt to their environment; environment provides resources and challenges",
-            "Environment only affects plant organisms",
-            "The relationship is one-directional from organism to environment"
+            "cellulase",
+            "lysozyme",
+            "chitinase",
+            "ribonuclease"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Plant cell walls are made mainly of cellulose."
         },
         {
-          "question": "What is a morphological adaptation?",
+          "question": "To release DNA from fungal cells, the cell wall is broken down using:",
           "options": [
-            "Structural or physical features that help an organism survive in its environment",
-            "Changes in an organism's color throughout its lifetime",
-            "The process of learning behaviors",
-            "The development of new organs during reproduction"
+            "cellulase",
+            "lysozyme",
+            "chitinase",
+            "protease"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Fungal cell walls contain chitin."
         },
         {
-          "question": "Which of the following is an example of a physiological adaptation?",
+          "question": "During isolation of DNA, RNA is removed by treatment with:",
           "options": [
-            "Body size of an organism",
-            "Leaf shape in plants",
-            "Ability to digest a specific food source",
-            "Camouflage coloration"
+            "ribonuclease",
+            "protease",
+            "lysozyme",
+            "ligase"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Proteins are removed by treatment with protease."
         },
         {
-          "question": "What is a behavioral adaptation?",
+          "question": "Purified DNA finally precipitates out after the addition of:",
           "options": [
-            "A learned skill taught by other organisms",
-            "A physical change in body structure",
-            "A response to immediate environmental stimulus only",
-            "An inherited behavior pattern that increases chances of survival and reproduction"
+            "hot water",
+            "sodium chloride",
+            "ethidium bromide",
+            "chilled ethanol"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "It is seen as a collection of fine threads in the suspension."
         },
         {
-          "question": "Which of the following is an example of behavioral adaptation?",
+          "question": "Removing the precipitated threads of DNA from the suspension is called:",
           "options": [
-            "Migration patterns of birds during seasons",
-            "Development of thick fur in mammals",
-            "Increase in plant leaf size",
-            "Change in water pH"
+            "elution",
+            "spooling",
+            "annealing",
+            "ligation"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The DNA is then used for recombinant work."
         },
         {
-          "question": "What is convergent evolution?",
+          "question": "PCR stands for:",
           "options": [
-            "Evolution occurring only in isolated populations",
-            "Evolution of organisms becoming more different over time",
-            "Evolution where all species become identical",
-            "Evolution of similar traits in unrelated species due to similar environmental pressures"
+            "protein chain reaction",
+            "primer copying replication",
+            "polymerase chain reaction",
+            "plasmid cloning reaction"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "It makes many copies of a gene in vitro."
         },
         {
-          "question": "Which is an example of convergent evolution?",
+          "question": "In PCR, the double-stranded DNA is first separated into single strands by heating. This step is called:",
           "options": [
-            "Increase in brain size across all mammals",
-            "Wings in birds and insects evolving separately for flight",
-            "Loss of limbs in all aquatic animals",
-            "Development of flowering in all plants"
+            "annealing",
+            "denaturation",
+            "extension",
+            "ligation"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is followed by annealing and extension."
         },
         {
-          "question": "What are environmental factors that influence organisms?",
+          "question": "In PCR, small chemically synthesised oligonucleotides that are complementary to regions of the DNA are called:",
           "options": [
-            "Only the presence of food",
-            "Only temperature",
-            "Temperature, light, water, soil, atmosphere, and other biotic factors",
-            "Only rainfall"
+            "primers",
+            "probes",
+            "vectors",
+            "plasmids"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "They bind to the template in the annealing step."
         },
         {
-          "question": "What is abiotic adaptation?",
+          "question": "The thermostable DNA polymerase used in PCR is isolated from the bacterium:",
           "options": [
-            "Adaptation to living organisms only",
-            "Adaptation to non-living environmental factors like temperature, water availability, or light",
-            "The process of eating non-living matter",
-            "Development in response to gravity"
+            "Escherichia coli",
+            "Bacillus thuringiensis",
+            "Agrobacterium tumefaciens",
+            "Thermus aquaticus"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is called Taq polymerase."
         },
         {
-          "question": "What is biotic adaptation?",
+          "question": "Taq polymerase is used in PCR because it:",
           "options": [
-            "Adaptation to interactions with other living organisms in the environment",
-            "Adaptation to non-living factors",
-            "Adaptation to seasonal changes",
-            "Adaptation to soil composition"
+            "works only at very low temperatures near freezing",
+            "breaks DNA into many small fragments at random",
+            "stays active at the high temperatures used in PCR",
+            "joins Okazaki fragments together on the lagging strand"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is not destroyed by the heating step."
         },
         {
-          "question": "Which is an example of morphological adaptation for desert survival?",
+          "question": "Repeated cycles of PCR can amplify a DNA segment to approximately:",
           "options": [
-            "Large leaves for maximum photosynthesis",
-            "Thin, transparent skin for temperature regulation",
-            "Thick, waxy skin to reduce water loss",
-            "Numerous small pores for water absorption"
+            "a billion times",
+            "ten times",
+            "a hundred times",
+            "a thousand times"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The amplified fragment can be ligated with a vector for cloning."
         },
         {
-          "question": "What is camouflage as an adaptation?",
+          "question": "The correct order of steps in each PCR cycle is:",
           "options": [
-            "Development of toxins in organisms",
-            "A type of protective armor",
-            "Ability to change body size rapidly",
-            "Coloration or pattern that matches the environment to avoid predation or to enable predation"
+            "annealing, denaturation, extension",
+            "denaturation, annealing, extension",
+            "extension, annealing, denaturation",
+            "denaturation, extension, annealing"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The steps are repeated many times."
         },
         {
-          "question": "What is mimicry in organisms?",
+          "question": "Large vessels in which raw materials are biologically converted into specific products using microbial, plant, animal or human cells are called:",
           "options": [
-            "Development of the same color as surroundings",
-            "The ability to copy sounds exactly",
-            "Resemblance to another organism or environmental object for protection or advantage",
-            "The process of learning from other organisms"
+            "centrifuges",
+            "spectrometers",
+            "incubators",
+            "bioreactors"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "They can process large volumes of culture."
         },
         {
-          "question": "What is an example of Batesian mimicry?",
+          "question": "Bioreactors typically have a volume of:",
           "options": [
-            "An organism changing color daily",
-            "Two poisonous species resembling each other",
-            "Identical twins looking alike",
-            "A harmless species resembling a harmful or poisonous species"
+            "1–10 millilitres",
+            "1–2 litres",
+            "100–1000 litres",
+            "100–1000 kilolitres"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This is needed to produce large quantities of products."
         },
         {
-          "question": "What is the difference between adaptation and acclimation?",
+          "question": "The most commonly used bioreactors are of the:",
           "options": [
-            "Adaptation is evolutionary and heritable; acclimation is individual and non-heritable response to environment",
-            "Adaptation occurs only in animals; acclimation in plants",
-            "They are synonymous terms",
-            "Acclimation is more permanent than adaptation"
+            "stirring type",
+            "shaking type only",
+            "freezing type",
+            "boiling type"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "A stirred-tank bioreactor is usually cylindrical or has a curved base."
         },
         {
-          "question": "What is ecotype?",
+          "question": "A stirrer in a stirred-tank bioreactor:",
           "options": [
-            "A type of ecosystem",
-            "A population of a species adapted to specific local environmental conditions",
-            "A species that survives in all environments",
-            "A geographic distribution pattern"
+            "kills all unwanted bacteria in the tank",
+            "mixes the contents and spreads oxygen",
+            "separates DNA fragments by their size",
+            "adds new genes to the growing cells"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "In the sparged stirred-tank type, sterile air bubbles are also passed through."
         },
         {
-          "question": "Which of the following is an example of physiological adaptation?",
+          "question": "A bioreactor has an agitator system, an oxygen delivery system, a foam control system, a temperature control system, a pH control system and:",
           "options": [
-            "Spotted coloration in leopards",
-            "Production of antifreeze proteins in arctic fish",
-            "Hibernation behavior in bears",
-            "High altitude hunting techniques"
+            "a gene gun",
+            "an electrophoresis tank",
+            "a centrifuge only",
+            "sampling ports"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Sampling ports allow small volumes of culture to be withdrawn."
         },
         {
-          "question": "What does natural selection act upon?",
+          "question": "The processes of separation and purification of the product after biosynthesis are collectively called:",
           "options": [
-            "Variations in traits within a population that affect survival and reproduction",
-            "Individual organisms learning new behaviors",
-            "Random environmental changes",
-            "Intentional changes made by organisms"
+            "downstream processing",
+            "upstream processing",
+            "transformation",
+            "insertional inactivation"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The product is then formulated with suitable preservatives."
         },
         {
-          "question": "How do adaptations arise in populations?",
+          "question": "Before a drug made by recombinant DNA technology is marketed, it has to undergo:",
           "options": [
-            "Spontaneous appearance of useful traits",
-            "Organisms deliberately developing adaptations when needed",
-            "Through natural selection where beneficial traits become more common over generations",
-            "Direct adaptation during an organism's lifetime passed to offspring"
+            "no testing of any kind at all",
+            "only a simple taste test",
+            "thorough clinical trials",
+            "only a check of its colour"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Strict quality control testing is also needed."
         },
         {
-          "question": "What is the role of variation in adaptation?",
+          "question": "In a continuous culture system, the used medium is drained out from one side while fresh medium is added from the other. This keeps the cells in their:",
           "options": [
-            "Variation only occurs in animals",
-            "Variation prevents any adaptation from occurring",
-            "All organisms in a population have identical variation",
-            "Genetic variation provides raw material upon which natural selection acts"
+            "stationary phase, with no further growth",
+            "death phase, with no living cells left",
+            "most active log (exponential) phase",
+            "lag phase, before any cell division"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This produces a larger biomass and higher yields."
         },
         {
-          "question": "What is an example of an adaptation to aquatic environments?",
+          "question": "Small volumes of culture medium can be used to grow cells, but for large-scale production of products such as enzymes and antibiotics one needs:",
           "options": [
-            "Deep roots for water absorption",
-            "Long hair for insulation",
-            "Thick skin for temperature regulation",
-            "Streamlined body shape and fins for efficient swimming"
+            "bioreactors",
+            "test tubes",
+            "Petri dishes",
+            "microscopes"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Bioreactors give optimal growth conditions."
         },
         {
-          "question": "What is the significance of studying adaptations in organisms?",
+          "question": "The optimum conditions maintained in a bioreactor include temperature, pH, substrate, salts, vitamins and:",
           "options": [
-            "Understanding how organisms solve survival problems provides insights into evolution and ecology",
-            "Adaptations have no scientific significance",
-            "It only matters for organisms in extreme environments",
-            "Studying adaptations prevents extinction"
+            "light only",
+            "sound",
+            "magnetism",
+            "oxygen"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "These conditions help achieve the desired product."
         },
         {
-          "question": "What is an example of a biochemical adaptation?",
+          "question": "After obtaining a foreign gene product (recombinant protein) from a host, the next steps are:",
           "options": [
-            "Development of spines in plants",
-            "Production of venom in snakes for hunting and defense",
-            "Change in body coloration",
-            "Migration during seasons"
+            "mutation, selection and breeding",
+            "separation, purification and formulation",
+            "transcription and translation only",
+            "cutting and ligation only"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This is downstream processing."
         },
         {
-          "question": "How does the environment exert selection pressure on organisms?",
+          "question": "If a protein-encoding gene is expressed in a heterologous host, the protein is called a:",
           "options": [
-            "By ensuring all organisms survive equally",
-            "By directly changing organism genetics during their lifetime",
-            "By reducing survival chances for organisms lacking beneficial traits, favoring those with beneficial adaptations",
-            "By eliminating variation in populations"
+            "native protein",
+            "denatured protein",
+            "structural protein",
+            "recombinant protein"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Cells carrying cloned genes of interest can be grown on a large scale."
         }
       ]
     },
     {
       "week": 38,
-      "topic": "Organisms and Populations - Population Attributes, Growth Models",
+      "topic": "Biotechnology and its Applications – Applications in Agriculture",
       "questions": [
         {
-          "question": "What is a population in ecology?",
+          "question": "The three options for increasing food production are agro-chemical based agriculture, organic agriculture and:",
           "options": [
-            "A group of organisms of the same species living in the same geographic area at the same time",
-            "All organisms living in an ecosystem",
-            "A group of different species",
-            "A single organism and its offspring"
+            "slash-and-burn agriculture in cleared forests",
+            "genetically engineered crop-based agriculture",
+            "collection of wild plants from natural forests",
+            "hydroponics without any soil"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "GM crops are one of these options."
         },
         {
-          "question": "What is population density?",
+          "question": "Plants, bacteria, fungi and animals whose genes have been altered by manipulation are called:",
           "options": [
-            "The rate of population growth",
-            "The total number of organisms in a population",
-            "The number of individuals per unit area or volume",
-            "The distance between individuals"
+            "genetically modified organisms (GMOs)",
+            "naturally selected wild organisms",
+            "hybrid organisms from normal crosses",
+            "polyploid organisms with extra chromosome sets"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "GM plants have been useful in many ways."
         },
         {
-          "question": "What is population growth rate?",
+          "question": "An example of GM food with enhanced nutritional value is golden rice, which is enriched with:",
           "options": [
-            "The rate at which a population increases in size over time",
-            "The age of the oldest individual in a population",
-            "The total number of organisms",
-            "The geographic area occupied by a population"
+            "vitamin C",
+            "iron",
+            "calcium",
+            "vitamin A"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Golden rice was developed to fight vitamin A deficiency."
         },
         {
-          "question": "What is the formula for exponential growth?",
+          "question": "GM crops have helped to reduce:",
           "options": [
-            "Nt = N0 + t",
-            "Nt = N0 * e^(rt), where Nt is population size at time t",
-            "Nt = N0 / t",
-            "Nt = N0 * 2t"
+            "the use of seeds",
+            "the amount of crop produced",
+            "reliance on chemical pesticides",
+            "the nutritional value of food"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "They are pest-resistant."
         },
         {
-          "question": "What is exponential growth in a population?",
+          "question": "GM crops have been made more tolerant to abiotic stresses such as:",
           "options": [
-            "Growth limited by resources",
-            "Growth that remains constant over time",
-            "Decrease in population size gradually",
-            "Growth where population size doubles at regular intervals, resulting in J-shaped curve"
+            "cold, drought, salt and heat",
+            "insects, nematodes and other pests",
+            "viruses and bacteria",
+            "fungi and weeds"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "These are non-living factors."
         },
         {
-          "question": "What conditions favor exponential growth?",
+          "question": "Bt toxin is produced by a bacterium called:",
           "options": [
-            "Extreme environmental conditions",
-            "Limited resources and many predators",
-            "High population density",
-            "Abundant resources, no predation, suitable environment, and no disease"
+            "Agrobacterium tumefaciens",
+            "Bacillus thuringiensis",
+            "Thermus aquaticus",
+            "Escherichia coli"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Bt is short for its name."
         },
         {
-          "question": "What is logistic growth in a population?",
+          "question": "Bt toxin is effective against insects such as lepidopterans (tobacco budworm, armyworm), coleopterans (beetles) and:",
           "options": [
-            "Growth that always accelerates",
-            "Growth that starts exponentially but slows as carrying capacity is approached, resulting in S-shaped curve",
-            "Growth that immediately stops",
-            "Growth that remains linear forever"
+            "arachnids (spiders, mites)",
+            "annelids (earthworms, leeches)",
+            "molluscs (snails, slugs)",
+            "dipterans (flies, mosquitoes)"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "B. thuringiensis forms protein crystals that kill these insects."
         },
         {
-          "question": "What is carrying capacity (K)?",
+          "question": "The Bt toxin protein exists in the bacterium as an:",
           "options": [
-            "The minimum population needed for survival",
-            "The initial population size",
-            "The maximum population size that an environment can sustain indefinitely",
-            "The rate of population growth"
+            "fully active toxin",
+            "digestive enzyme",
+            "inactive protoxin",
+            "antibody"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "This is why the bacterium is not killed by its own toxin."
         },
         {
-          "question": "What is the formula for logistic growth?",
+          "question": "Once an insect eats the inactive Bt toxin, it is converted into an active form because of the:",
           "options": [
-            "dN/dt = rN(1 - N/K), where r is intrinsic rate and K is carrying capacity",
-            "dN/dt = rN",
-            "dN/dt = K - N",
-            "dN/dt = N/K"
+            "alkaline pH of the gut",
+            "acidic pH of the gut",
+            "high temperature of the gut",
+            "low oxygen in the gut"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The alkaline pH solubilises the crystals."
         },
         {
-          "question": "What is natality in a population?",
+          "question": "The activated Bt toxin binds to the surface of the midgut epithelial cells of the insect and:",
           "options": [
-            "The death rate in a population",
-            "The number of births per unit time in a population",
-            "The movement of organisms into a population",
-            "The movement of organisms out of a population"
+            "helps the insect digest more food",
+            "creates pores that cause swelling, lysis and death",
+            "turns the insect into a pupa",
+            "makes the insect resistant to other toxins"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "The insect larva dies."
         },
         {
-          "question": "What is mortality in a population?",
+          "question": "The Bt toxin genes are named:",
           "options": [
-            "Immigration rate",
-            "The birth rate",
-            "The number of deaths per unit time in a population",
-            "Emigration rate"
+            "lac genes",
+            "ori genes",
+            "rop genes",
+            "cry genes"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "There are a number of them."
         },
         {
-          "question": "What is immigration in population ecology?",
+          "question": "The proteins encoded by the genes cryIAc and cryIIAb control:",
           "options": [
-            "The death of individuals",
-            "The movement of organisms out of a population",
-            "The birth of new individuals",
-            "The movement of organisms into a population from other areas"
+            "cotton bollworms",
+            "corn borers",
+            "root nematodes",
+            "aphids and mosquitoes"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "These genes are used in Bt cotton."
         },
         {
-          "question": "What is emigration in population ecology?",
+          "question": "The protein encoded by the gene cryIAb controls:",
           "options": [
-            "The movement of organisms out of a population to other areas",
-            "The movement of organisms into a population",
-            "The reproduction of organisms",
-            "The death of organisms"
+            "cotton bollworms",
+            "nematodes",
+            "corn borer",
+            "mosquito larvae"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It is used in Bt corn."
         },
         {
-          "question": "What is age structure of a population?",
+          "question": "Bt toxin gene has been cloned and expressed in plants to give resistance to insects without the need for:",
           "options": [
-            "The average age of reproduction",
-            "The total age of all individuals combined",
-            "The proportion of individuals of different ages within a population",
-            "The age of the oldest individual"
+            "water",
+            "fertilisers",
+            "insecticides",
+            "sunlight"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "In effect, the plant becomes a biopesticide."
         },
         {
-          "question": "What is a population pyramid?",
+          "question": "The nematode Meloidogyne incognita infects the roots of:",
           "options": [
-            "A measurement of population density",
-            "A graph showing the age and sex distribution of a population",
-            "A formula for calculating growth rate",
-            "A type of vegetation pattern"
+            "tobacco plants",
+            "rice plants",
+            "cotton plants",
+            "wheat plants"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "It causes a great reduction in yield."
         },
         {
-          "question": "What does an expanding pyramid shape indicate about a population?",
+          "question": "A novel strategy used to prevent infestation of tobacco by the nematode Meloidogyne incognita is:",
           "options": [
-            "High birth rate and high proportion of young individuals, indicating rapid growth",
-            "Stable population with equal age distribution",
-            "Declining population with few births",
-            "Stationary population"
+            "Bt toxin production",
+            "gene gun bombardment",
+            "insertional inactivation",
+            "RNA interference (RNAi)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It silences a specific mRNA of the nematode."
         },
         {
-          "question": "What is the intrinsic rate of increase (r) in a population?",
+          "question": "RNA interference takes place in all eukaryotic organisms as a method of:",
           "options": [
-            "The carrying capacity divided by population size",
-            "The actual growth rate observed in nature",
-            "The death rate minus birth rate",
-            "The maximum potential rate of increase of a population under ideal conditions"
+            "DNA replication",
+            "cellular defence",
+            "protein synthesis",
+            "cell division"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "It involves silencing of a specific mRNA."
         },
         {
-          "question": "What is density-dependent factor in population regulation?",
+          "question": "In RNAi, a specific mRNA is silenced because of a complementary:",
           "options": [
-            "A factor that affects only large organisms",
-            "A factor unrelated to population density",
-            "A factor that always increases population size",
-            "A limiting factor whose effect increases as population density increases"
+            "single-stranded DNA molecule",
+            "protein molecule",
+            "lipid molecule",
+            "double-stranded RNA (dsRNA) molecule"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "The dsRNA binds to and prevents translation of the mRNA."
         },
         {
-          "question": "Which is an example of a density-dependent limiting factor?",
+          "question": "The source of the complementary RNA in natural RNAi could be infection by viruses having RNA genomes or:",
           "options": [
-            "Volcanic eruption",
-            "Sudden temperature change",
-            "Disease and parasitism increasing in high-density populations",
-            "Earthquake"
+            "mitochondria and chloroplasts",
+            "mobile genetic elements (transposons)",
+            "ribosomes and tRNAs",
+            "plasmids of bacteria that infect the plant"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "They replicate via an RNA intermediate."
         },
         {
-          "question": "What is a density-independent factor in population regulation?",
+          "question": "To make tobacco plants resistant to nematodes, nematode-specific genes were introduced using:",
           "options": [
-            "A limiting factor whose effect is independent of population density",
-            "A factor that depends on population size",
-            "A factor affecting only plants",
-            "A factor that always increases birth rate"
+            "Agrobacterium vectors",
+            "Bt toxin genes",
+            "retroviral vectors",
+            "heat shock with calcium ions"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The genes produced both sense and antisense RNA in the host."
         },
         {
-          "question": "Which is an example of a density-independent limiting factor?",
+          "question": "The sense and antisense RNA strands produced in the transgenic tobacco plant:",
           "options": [
-            "Competition for food",
-            "Natural disasters like hurricanes or floods",
-            "Predation rate",
-            "Parasitism"
+            "make Bt toxin",
+            "kill the plant cells",
+            "form dsRNA and start RNAi",
+            "form new chromosomes"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The nematode's mRNA is silenced."
         },
         {
-          "question": "What is r-selection and K-selection in populations?",
+          "question": "As a result of RNAi, the nematode parasite in the transgenic tobacco host:",
           "options": [
-            "r-selection favors rapid reproduction; K-selection favors efficiency near carrying capacity",
-            "Both refer to the same selection process",
-            "K-selection involves rapid reproduction",
-            "r-selection occurs only in plants"
+            "could not survive",
+            "grew much faster",
+            "laid more eggs",
+            "became resistant"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The transgenic plant was protected from the parasite."
         },
         {
-          "question": "What characteristics do r-selected species typically have?",
+          "question": "GM crops can help to reduce post-harvest losses and also:",
           "options": [
-            "Low reproductive rate, long lifespan, large body size, few offspring",
-            "High reproductive rate, short lifespan, small body size, many offspring",
-            "Monogamous behavior",
-            "Extended parental care"
+            "increase the use of chemical pesticides",
+            "lower the nutritional value of the food crops",
+            "reduce the overall crop yield in each season",
+            "increase efficiency of mineral usage by plants"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "This prevents early exhaustion of soil fertility."
         },
         {
-          "question": "What characteristics do K-selected species typically have?",
+          "question": "GM plants have been used to create tailor-made plants to supply alternative resources to industries in the form of starches, fuels and:",
           "options": [
-            "Multiple births at once",
-            "High reproductive rate, short lifespan, small body size",
-            "No parental care",
-            "Low reproductive rate, long lifespan, large body size, few but well-cared offspring"
+            "metals",
+            "pharmaceuticals",
+            "plastics from oil",
+            "rocks"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "This is another advantage of GM crops."
         },
         {
-          "question": "What does the equation Nt = N0 + (B - D + I - E)t represent?",
+          "question": "Bt cotton is resistant to insect pests because it:",
           "options": [
-            "The exponential growth formula",
-            "The carrying capacity of an environment",
-            "Change in population size based on births, deaths, immigration, and emigration",
-            "The age structure of a population"
+            "is sprayed with insecticide daily",
+            "has a thicker leaf cuticle only",
+            "makes Bt toxin in its own cells",
+            "grows faster than the insects"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The toxin kills the larvae that feed on it."
         }
       ]
     },
     {
       "week": 39,
-      "topic": "Organisms and Populations - Population Interactions (Mutualism, Competition, Predation, Parasitism)",
+      "topic": "Biotechnology and its Applications – Medicine, Transgenic Animals and Ethical Issues",
       "questions": [
         {
-          "question": "What is interspecific competition?",
+          "question": "Insulin used for diabetes was earlier extracted from the pancreas of slaughtered cattle and pigs. A problem with this insulin was that it:",
           "options": [
-            "Competition between different species for the same resources",
-            "Competition between members of the same species",
-            "Cooperation between different species",
-            "Predation of one species by another"
+            "was far too cheap to produce",
+            "was identical to human insulin",
+            "caused allergies in some patients",
+            "contained no protein at all"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Human insulin made by genetic engineering avoids this."
         },
         {
-          "question": "What is intraspecific competition?",
+          "question": "Insulin consists of two short polypeptide chains, A and B, linked by:",
           "options": [
-            "Competition between members of the same species for resources",
-            "Competition between different species",
-            "Cooperation within a species",
-            "Predation within a species"
+            "disulphide bridges",
+            "peptide bonds only",
+            "hydrogen bonds only",
+            "phosphodiester bonds"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The chains are not linked by peptide bonds."
         },
         {
-          "question": "What is competitive exclusion principle?",
+          "question": "In mammals, insulin is synthesised as a pro-hormone containing an extra stretch called the:",
           "options": [
-            "All species can coexist indefinitely",
-            "Two species with identical resource requirements cannot coexist; one will outcompete the other",
-            "Competition increases population size",
-            "Predators prevent competition"
+            "A peptide",
+            "C peptide",
+            "B peptide",
+            "D peptide"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "It is removed during maturation."
         },
         {
-          "question": "What is ecological niche?",
+          "question": "In 1983, the American company that prepared two DNA sequences corresponding to the A and B chains of human insulin and introduced them into plasmids of E. coli was:",
           "options": [
-            "The food chain position",
-            "The geographic area where a species lives",
-            "The specific role and position of a species in its environment, including resources used and habitat",
-            "The population size of a species"
+            "Monsanto",
+            "Pfizer",
+            "Bayer",
+            "Eli Lilly"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The A and B chains were produced separately and then combined."
         },
         {
-          "question": "What is predation?",
+          "question": "Gene therapy is a collection of methods that allows the correction of a gene defect diagnosed in a:",
           "options": [
-            "Parasitic relationship",
-            "Cooperation between organisms",
-            "Competition for territory",
-            "An interaction where one organism (predator) feeds on another (prey)"
+            "child or embryo",
+            "bacterial colony",
+            "virus particle",
+            "plant seedling"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Genes are inserted into a person's cells to treat a disease."
         },
         {
-          "question": "How do predator-prey populations interact?",
+          "question": "The first clinical gene therapy was given in 1990 to a 4-year-old girl with a deficiency of:",
           "options": [
-            "Populations remain constant",
-            "Both populations increase indefinitely",
-            "Predator population increases after prey population increases, then decreases when prey becomes scarce",
-            "Predators prevent prey from reproducing"
+            "insulin from the pancreas",
+            "human growth hormone",
+            "adenosine deaminase (ADA)",
+            "haemoglobin"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "ADA is crucial for the immune system to function."
         },
         {
-          "question": "What is parasitism?",
+          "question": "ADA deficiency is caused by the deletion of the gene for adenosine deaminase and affects the:",
           "options": [
-            "A relationship where one organism (parasite) benefits while the other (host) is harmed",
-            "A mutually beneficial relationship",
-            "A predatory relationship",
-            "Competition for food"
+            "skeletal system",
+            "digestive system",
+            "immune system",
+            "excretory system"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "It can sometimes be treated by bone marrow transplantation or enzyme replacement therapy."
         },
         {
-          "question": "What is a parasite?",
+          "question": "In gene therapy for ADA deficiency, lymphocytes from the patient's blood are grown in culture and a functional ADA cDNA is introduced into them using a:",
           "options": [
-            "An organism that predates other organisms",
-            "An organism that lives on or in a host and feeds on its tissues or fluids",
-            "An organism that produces its own food",
-            "An organism that decomposes dead matter"
+            "retroviral vector",
+            "Ti plasmid",
+            "gene gun",
+            "bacteriophage only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The cells are then returned to the patient."
         },
         {
-          "question": "What is mutualism?",
+          "question": "Genetically engineered lymphocytes are not immortal, so the patient with ADA deficiency needs:",
           "options": [
-            "A parasitic relationship",
-            "A relationship where one benefits and the other is harmed",
-            "A relationship with no benefit to either organism",
-            "A symbiotic relationship where both organisms benefit"
+            "only one infusion for life",
+            "no further treatment",
+            "a bone marrow transplant every day",
+            "periodic infusion of such lymphocytes"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "A permanent cure might be possible if the gene is introduced into cells at an early embryonic stage."
         },
         {
-          "question": "Which is an example of mutualism?",
+          "question": "Very low concentrations of a bacterium or virus can be detected by amplifying their nucleic acid using:",
           "options": [
-            "Tapeworm in human intestine",
-            "Lion hunting zebra",
-            "Mosquito feeding on blood",
-            "Flowering plants and their pollinators"
+            "ELISA",
+            "PCR",
+            "Widal test",
+            "X-rays"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "PCR is used to detect HIV in suspected AIDS patients."
         },
         {
-          "question": "What is commensalism?",
+          "question": "ELISA is based on the principle of:",
           "options": [
-            "A relationship where one organism benefits while the other is neither benefited nor harmed",
-            "A mutually beneficial relationship",
-            "A parasitic relationship",
-            "A predatory relationship"
+            "DNA replication in vitro",
+            "protein synthesis on ribosomes",
+            "photosynthesis",
+            "antigen–antibody interaction"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "It detects the presence of antigens or of antibodies made against the pathogen."
         },
         {
-          "question": "Which is an example of commensalism?",
+          "question": "A single-stranded DNA or RNA tagged with a radioactive molecule, used to find a mutated gene, is called a:",
           "options": [
-            "Tapeworm in intestine",
-            "Bee pollinating flowers",
-            "Bird nesting in a tree without harming the tree",
-            "Predator eating prey"
+            "primer",
+            "probe",
+            "vector",
+            "plasmid"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A mutated gene will not appear on the photographic film because it does not pair with the probe."
         },
         {
-          "question": "What is a symbiotic relationship?",
+          "question": "Animals that have had their DNA manipulated to possess and express an extra (foreign) gene are called:",
           "options": [
-            "Competition between species",
-            "A close association between two different species living together",
-            "Predatory interaction",
-            "Reproduction between species"
+            "transgenic animals",
+            "hybrid animals",
+            "cloned animals",
+            "mutant animals"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Over 95% of all existing transgenic animals are mice."
         },
         {
-          "question": "What is an obligate symbiosis?",
+          "question": "Transgenic animals have been made to study how genes contribute to diseases such as cancer, cystic fibrosis, rheumatoid arthritis and:",
           "options": [
-            "A relationship where organisms cannot survive without each other",
-            "A relationship that is optional",
-            "A temporary partnership",
-            "A relationship that harms both organisms"
+            "the common cold",
+            "ringworm",
+            "Alzheimer's disease",
+            "typhoid"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "This helps in the study of new treatments."
         },
         {
-          "question": "What is resource partitioning?",
+          "question": "Transgenic animals that produce useful biological products can make a protein called α-1-antitrypsin, which is used to treat:",
           "options": [
-            "Complete elimination of competition",
-            "Equal distribution of resources to all species",
-            "Monopolization of resources by one species",
-            "Division of resources among species to reduce direct competition"
+            "emphysema",
+            "diabetes",
+            "malaria",
+            "anaemia"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Biological products can be expensive to make by other methods."
         },
         {
-          "question": "How does resource partitioning reduce competition?",
+          "question": "Rosie, the first transgenic cow, was produced in:",
           "options": [
-            "It increases the total resources available",
-            "Species use different resources or the same resources at different times or places",
-            "It prevents all feeding behavior",
-            "It eliminates the need for food"
+            "1983",
+            "1990",
+            "2003",
+            "1997"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Her milk contained a human protein."
         },
         {
-          "question": "What is predator-prey coevolution?",
+          "question": "Rosie produced milk containing the human protein:",
           "options": [
-            "Loss of adaptations over time",
-            "Evolution of one species independent of others",
-            "Evolution of adaptations in both predator and prey in response to each other",
-            "Random changes in both populations"
+            "insulin",
+            "α-lactalbumin",
+            "α-1-antitrypsin",
+            "interferon"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Her milk was nutritionally more balanced for human babies than natural cow milk."
         },
         {
-          "question": "How does predation affect prey population dynamics?",
+          "question": "Rosie's milk contained the human protein at a concentration of about:",
           "options": [
-            "Predation increases reproduction in prey",
-            "Predation increases prey population",
-            "Predation has no effect on population size",
-            "Predation reduces prey population, providing a limiting factor on population growth"
+            "24 grams per litre",
+            "0.24 grams per litre",
+            "2.4 grams per litre",
+            "240 grams per litre"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "This was the first such transgenic cow."
         },
         {
-          "question": "What is the relationship between population cycles and predator-prey interactions?",
+          "question": "Transgenic mice are being developed for use in testing the safety of:",
           "options": [
-            "Population cycles result from time-lag in predator response to prey population changes",
-            "Population cycles are random and unrelated to predation",
-            "Only predators show population cycles",
-            "Cycles do not occur in nature"
+            "chemical fertilisers",
+            "the polio vaccine",
+            "pesticide sprays",
+            "cosmetic dyes"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "If successful, they could replace the use of monkeys for this."
         },
         {
-          "question": "What is the effect of parasites on host population?",
+          "question": "In India, the organisation that makes decisions about the validity of GM research and the safety of introducing GM organisms for public services is:",
           "options": [
-            "Parasites have no effect on host population",
-            "Parasites increase host reproductive success",
-            "Parasites reduce host population size and can serve as a limiting factor",
-            "Parasites always kill the host immediately"
+            "GEAC (Genetic Engineering Appraisal Committee)",
+            "NACO (National AIDS Control Organisation)",
+            "KVIC (Khadi and Village Industries Commission)",
+            "IARI (Indian Agricultural Research Institute)"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is set up by the Indian Government."
         },
         {
-          "question": "What is a host-parasite coevolution?",
+          "question": "The use of bio-resources by multinational companies and other organisations without proper authorisation or compensation is called:",
           "options": [
-            "Parasites gaining immunity to host defenses",
-            "Evolution of resistance in hosts and virulence in parasites in response to each other",
-            "Hosts losing all defensive mechanisms",
-            "Parasites and hosts becoming identical"
+            "biopatent",
+            "biofortification",
+            "biocontrol",
+            "biopiracy"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Industrialised nations often exploit the bio-resources of developing nations."
         },
         {
-          "question": "What is an example of an ectoparasite?",
+          "question": "In 1997, an American company got patent rights on a variety of basmati rice through the:",
           "options": [
-            "Lice living on the skin of a host",
-            "Tapeworm in intestines",
-            "Virus inside cells",
-            "Fungus in lungs"
+            "Indian Patent Office",
+            "Indian Council of Agricultural Research",
+            "US Patent and Trademark Office",
+            "World Health Organization"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The new variety had been derived from Indian farmers' varieties."
         },
         {
-          "question": "What is an example of an endoparasite?",
+          "question": "India is estimated to have about how many varieties of rice?",
           "options": [
-            "Flea on a dog",
-            "Tick attached to skin",
-            "Tapeworm living inside the human intestine",
-            "Mite in ear"
+            "200 000",
+            "200",
+            "2000",
+            "20"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Basmati is among the most distinct, with 27 documented varieties in India."
         },
         {
-          "question": "How do mycorrhizal associations represent mutualism?",
+          "question": "The Indian Parliament has cleared the second amendment of the Indian Patents Bill to take care of issues such as:",
           "options": [
-            "Fungi parasitize plant roots",
-            "Fungi help plants absorb nutrients; plants provide carbohydrates to fungi",
-            "Fungi compete with plants for nutrients",
-            "Fungi produce toxins"
+            "the price of rice in local shops and markets",
+            "patent terms and emergency provisions",
+            "the colour and shape of rice grains for export",
+            "the export of fish and other sea foods abroad"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This helps prevent unauthorised exploitation of bio-resources."
         },
         {
-          "question": "What is the significance of studying population interactions in ecology?",
+          "question": "Transgenic animals are also used for chemical safety testing, which is also known as:",
           "options": [
-            "Only theoretical significance",
-            "Predictions are always 100% accurate",
-            "Population interactions have no practical importance",
-            "Understanding how species coexist and maintain ecosystem stability and biodiversity"
+            "paternity testing",
+            "eyesight testing",
+            "pregnancy testing",
+            "toxicity testing"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Results can be obtained in less time with them."
         }
       ]
     },
     {
       "week": 40,
-      "topic": "Ecosystem - Structure and Function, Energy Flow",
+      "topic": "Organisms and Populations – Population Attributes and Population Growth",
       "questions": [
         {
-          "question": "What is an ecosystem?",
+          "question": "If there are 20 lotus plants in a pond last year and 8 new plants are added by reproduction, the birth rate is:",
           "options": [
-            "A group of organisms of the same species",
-            "A functional unit comprising living organisms and their physical environment interacting together",
-            "Only the plant community",
-            "A geographic region"
+            "0.4 offspring per lotus per year",
+            "8 offspring per lotus per year",
+            "0.8 offspring per lotus per year",
+            "2.5 offspring per lotus per year"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "8 ÷ 20 = 0.4."
         },
         {
-          "question": "What are the biotic components of an ecosystem?",
+          "question": "If 4 individuals in a laboratory population of 40 fruit flies died during a specified interval, the death rate is:",
           "options": [
-            "Only plants",
-            "All living organisms including plants, animals, and microorganisms",
-            "Only animals",
-            "Non-living physical factors"
+            "4 individuals per fruit fly per week",
+            "0.4 individuals per fruit fly per week",
+            "10 individuals per fruit fly per week",
+            "0.1 individuals per fruit fly per week"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "4 ÷ 40 = 0.1."
         },
         {
-          "question": "What are the abiotic components of an ecosystem?",
+          "question": "The ratio of males to females in a population is called the:",
           "options": [
-            "Non-living physical and chemical factors like temperature, water, light, and soil",
-            "All organisms",
-            "Only plants",
-            "Only animals"
+            "birth rate",
+            "sex ratio",
+            "age ratio",
+            "carrying capacity"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "For example, 60% females and 40% males."
         },
         {
-          "question": "What is a producer in an ecosystem?",
+          "question": "An age pyramid for a growing human population is:",
           "options": [
-            "An organism that breaks down dead matter",
-            "An organism that consumes other organisms",
-            "An organism that produces its own food through photosynthesis or chemosynthesis",
-            "An organism that stores energy"
+            "bell-shaped (stable)",
+            "urn-shaped (declining)",
+            "rectangular (stable)",
+            "triangular (expanding)"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "There are many young individuals."
         },
         {
-          "question": "What is a consumer in an ecosystem?",
+          "question": "An age pyramid for a stable population is:",
           "options": [
-            "An organism that absorbs sunlight",
-            "An organism that produces its own food",
-            "An organism that lives in soil",
-            "An organism that feeds on other organisms or organic matter for energy"
+            "triangular",
+            "bell-shaped",
+            "urn-shaped",
+            "inverted triangle"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The numbers of young and middle-aged individuals are similar."
         },
         {
-          "question": "What is a primary consumer?",
+          "question": "An age pyramid for a declining population is:",
           "options": [
-            "A herbivore that feeds directly on producers",
-            "An organism that eats meat",
-            "An organism that decomposes matter",
-            "A plant that consumes animals"
+            "urn-shaped",
+            "triangular",
+            "bell-shaped",
+            "rectangular"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "There are fewer young individuals than older ones."
         },
         {
-          "question": "What is a secondary consumer?",
+          "question": "When it is difficult to count individuals, population size may be indicated by percent cover or:",
           "options": [
-            "An organism that decomposes organic matter",
-            "An organism that feeds on plants",
-            "An organism that produces its own food",
-            "A carnivore that feeds on primary consumers"
+            "birth rate",
+            "sex ratio",
+            "biomass",
+            "age pyramid"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "For example, 200 Parthenium plants and one huge banyan tree are better compared by cover."
         },
         {
-          "question": "What is a decomposer in an ecosystem?",
+          "question": "Tiger census in national parks and tiger reserves is often based on:",
           "options": [
-            "An organism that consumes other animals",
-            "An organism that produces food",
-            "An organism that breaks down dead organic matter and recycles nutrients",
-            "An organism that stores energy"
+            "pug marks and faecal pellets",
+            "counting every tiger directly",
+            "the number of trees in the reserve",
+            "the amount of rainfall per year"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "These are indirect indicators."
         },
         {
-          "question": "Which of the following is an example of a decomposer?",
+          "question": "The four basic processes that change the size of a population are natality, mortality, immigration and:",
           "options": [
-            "Grass",
-            "Bacteria and fungi",
-            "Rabbit",
-            "Eagle"
+            "mutation",
+            "speciation",
+            "succession",
+            "emigration"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Natality and immigration increase population size."
         },
         {
-          "question": "What is energy flow in an ecosystem?",
+          "question": "If N is the population density at time t, its density at time t + 1 is:",
           "options": [
-            "The transfer of energy from one trophic level to another through feeding relationships",
-            "The movement of water through organisms",
-            "The cycling of nutrients",
-            "The distribution of organisms"
+            "Nₜ₊₁ = Nₜ − [(B + I) + (D + E)]",
+            "Nₜ₊₁ = Nₜ + [(B + I) − (D + E)]",
+            "Nₜ₊₁ = Nₜ + [(B + D) − (I + E)]",
+            "Nₜ₊₁ = Nₜ × [(B + I) − (D + E)]"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "B is births, I immigration, D deaths and E emigration."
         },
         {
-          "question": "What is the first law of thermodynamics in relation to ecosystems?",
+          "question": "When resources in the habitat are unlimited, a population grows:",
           "options": [
-            "Energy is always lost as heat",
-            "Energy is neither created nor destroyed but transformed from one form to another",
-            "All energy is used by organisms",
-            "Energy is created by organisms"
+            "logistically",
+            "not at all",
+            "exponentially",
+            "in a straight line"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Each species can realise its full potential to grow."
         },
         {
-          "question": "What percentage of energy is transferred from one trophic level to the next?",
+          "question": "The equation for exponential growth is:",
           "options": [
-            "Approximately 100%",
-            "Approximately 50%",
-            "Approximately 10% (90% is lost as heat and metabolic processes)",
-            "Approximately 75%"
+            "dN/dt = rN(K − N)/K",
+            "dN/dt = rN",
+            "dN/dt = K/N",
+            "dN/dt = N − r"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "r is the intrinsic rate of natural increase."
         },
         {
-          "question": "Why is energy lost between trophic levels?",
+          "question": "In the exponential growth equation, r stands for the:",
           "options": [
-            "Energy escapes to space",
-            "Organisms deliberately waste energy",
-            "Energy is stored in bones and shells",
-            "Energy is used for respiration, movement, and heat loss; not all biomass is consumed"
+            "intrinsic rate of natural increase",
+            "carrying capacity of the habitat",
+            "number of individuals at the start",
+            "number of individuals that emigrate"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "It is a very important parameter for assessing biotic or abiotic impacts on growth."
         },
         {
-          "question": "What is gross primary productivity (GPP)?",
+          "question": "The r value for the Norway rat is 0.015 and for the flour beetle it is:",
           "options": [
-            "The energy lost to decomposers",
-            "The energy consumed by all organisms",
-            "The total amount of energy captured by producers through photosynthesis",
-            "The energy in herbivores"
+            "0.015",
+            "1.2",
+            "0.0205",
+            "0.12"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "In 1981, the r value for the human population in India was 0.0205."
         },
         {
-          "question": "What is net primary productivity (NPP)?",
+          "question": "When the population density is plotted against time, exponential growth gives a:",
           "options": [
-            "The total energy captured by all organisms",
-            "GPP minus respiration; the energy available for growth and reproduction",
-            "The energy consumed by herbivores",
-            "The energy in decomposers"
+            "S-shaped curve",
+            "straight line",
+            "J-shaped curve",
+            "bell-shaped curve"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Growth accelerates over time."
         },
         {
-          "question": "What is secondary productivity?",
+          "question": "The integral form of the exponential growth equation is:",
           "options": [
-            "The rate of biomass increase in consumer trophic levels",
-            "The energy captured by plants",
-            "The energy lost as heat",
-            "The energy in decomposers"
+            "Nₜ = N₀eʳᵗ",
+            "Nₜ = N₀ + rt",
+            "Nₜ = N₀ − eʳᵗ",
+            "Nₜ = rt/N₀"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "N₀ is the population density at time zero and e is the base of natural logarithms."
         },
         {
-          "question": "How many trophic levels can typically be supported in an ecosystem?",
+          "question": "In nature, a given habitat has enough resources to support a maximum possible number, beyond which no further growth is possible. This limit is the:",
           "options": [
-            "Only 1 level",
-            "Unlimited number of levels",
-            "Only 2 levels",
-            "Usually 3-5 levels due to energy loss at each transfer"
+            "intrinsic rate (r)",
+            "carrying capacity (K)",
+            "birth rate (B)",
+            "natality (N)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Logistic growth slows as the population approaches K."
         },
         {
-          "question": "What is an omnivore in an ecosystem?",
+          "question": "A population growing in a habitat with limited resources shows a lag phase, then acceleration and deceleration, and finally an asymptote. This is:",
           "options": [
-            "An organism that feeds only on plants",
-            "An organism that feeds on both plants and animals",
-            "An organism that feeds only on animals",
-            "An organism that produces its own food"
+            "exponential growth",
+            "linear growth",
+            "zero growth from the start",
+            "logistic growth"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "It is also called Verhulst–Pearl logistic growth."
         },
         {
-          "question": "What is ecosystem function?",
+          "question": "The equation for logistic growth is:",
           "options": [
-            "The number of species",
-            "The size of the ecosystem",
-            "The process of energy flow and nutrient cycling that sustains the ecosystem",
-            "The geographic location"
+            "dN/dt = rN",
+            "dN/dt = rK/N",
+            "dN/dt = rN(K − N)/K",
+            "dN/dt = N(K + r)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "As N approaches K, the growth rate approaches zero."
         },
         {
-          "question": "What is standing crop or standing biomass?",
+          "question": "When population density is plotted against time, logistic growth gives a:",
           "options": [
-            "The annual production",
-            "The rate of energy flow",
-            "The number of trophic levels",
-            "The total amount of living biomass in an ecosystem at any given time"
+            "sigmoid (S-shaped) curve",
+            "J-shaped (exponential) curve",
+            "U-shaped curve",
+            "straight line"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "This is considered a more realistic model."
         },
         {
-          "question": "How does energy availability limit the number of trophic levels?",
+          "question": "Which kind of growth model is considered more realistic for most populations?",
           "options": [
-            "Only about 10% of energy transfers to the next level, making higher levels unsustainable",
-            "Energy increases at each level",
-            "All energy is equally distributed",
-            "Energy limits only producers"
+            "exponential growth",
+            "logistic growth",
+            "linear growth",
+            "no growth"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Resources for growth are finite and become limiting sooner or later."
         },
         {
-          "question": "What is the role of photosynthesis in energy flow?",
+          "question": "Some organisms breed only once in their lifetime. Examples are Pacific salmon fish and:",
           "options": [
-            "It captures solar energy and converts it to chemical energy in organic compounds",
-            "It uses existing chemical energy",
-            "It releases energy to space",
-            "It consumes organic matter"
+            "most birds",
+            "most mammals",
+            "humans",
+            "bamboo"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Most birds and mammals breed many times."
         },
         {
-          "question": "What is respiration in relation to energy flow?",
+          "question": "Organisms such as oysters and pelagic fishes produce:",
           "options": [
-            "The process of storing energy",
-            "The process of producing organic compounds",
-            "The process of absorbing oxygen",
-            "The process where organisms release energy from organic compounds for use in life processes"
+            "a large number of small-sized offspring",
+            "a small number of large-sized offspring",
+            "only one offspring in a lifetime",
+            "no offspring at all"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Birds and mammals produce a small number of large-sized offspring."
         },
         {
-          "question": "What would be the effect of removing all decomposers from an ecosystem?",
+          "question": "In a population, natality refers to the number of:",
           "options": [
-            "Energy flow would increase",
-            "Nutrient cycling would stop and dead organic matter would accumulate",
-            "Producers would grow faster",
-            "Consumers would have more food"
+            "deaths during a given period",
+            "individuals that leave the habitat",
+            "births during a given period",
+            "individuals that arrive from elsewhere"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Mortality refers to deaths."
         },
         {
-          "question": "How is energy lost from an ecosystem?",
+          "question": "Immigration refers to the number of individuals of the same species that:",
           "options": [
-            "Only through decomposers",
-            "Energy cannot be lost from an ecosystem",
-            "Through respiration, heat loss, and incomplete consumption of organisms",
-            "Only through herbivores"
+            "have left the habitat for elsewhere",
+            "have died during a given period",
+            "have come into the habitat from elsewhere",
+            "have been born during a given period"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Emigration refers to those that left."
         }
       ]
     },
