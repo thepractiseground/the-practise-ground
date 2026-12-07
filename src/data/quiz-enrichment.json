@@ -6781,19 +6781,21 @@
         ]
       },
       "39": {
-        "introduction": "Probability is a core topic in Grade 11 mathematics covering Axiomatic Approach, Addition Theorem. A strong foundation in probability is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "lim(x→a) f(x) = L means f(x) gets as close as we like to L when x is close enough to a (but not equal to a). The limit exists when the left-hand and right-hand limits are equal. Limits of sums, differences, products and quotients follow simple rules. Polynomials can be evaluated directly, rational functions of the form 0/0 are simplified by factorising, and lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹.",
         "learningObjectives": [
-          "Explore the main topics in Probability: Axiomatic Approach and Addition Theorem",
-          "Work through exam-style MCQs on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Explain a limit intuitively and compare left- and right-hand limits",
+          "Use the algebra of limits",
+          "Evaluate limits of polynomials and rational functions",
+          "Use lim(x→a) (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹"
         ]
       },
       "40": {
-        "introduction": "Probability is a core topic in Grade 11 mathematics covering Conditional Probability, Multiplication Rule. A strong foundation in probability is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Two key trigonometric limits are lim(x→0) sin x/x = 1 and lim(x→0) (1 − cos x)/x = 0, with x in radians. For exponential and logarithmic functions, lim(x→0) (eˣ − 1)/x = 1 and lim(x→0) logₑ(1 + x)/x = 1. Many other limits reduce to these by rewriting or substituting, for example lim(x→0) sin ax/sin bx = a/b.",
         "learningObjectives": [
-          "Understand the core ideas of Probability: Conditional Probability and Multiplication Rule",
-          "Practise exam-style questions on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use lim(x→0) sin x/x = 1 and lim(x→0) (1 − cos x)/x = 0",
+          "Evaluate limits such as sin ax/bx and tan x/x",
+          "Use lim(x→0) (eˣ − 1)/x = 1 and lim(x→0) logₑ(1 + x)/x = 1",
+          "Rewrite expressions to reduce them to standard limits"
         ]
       },
       "41": {

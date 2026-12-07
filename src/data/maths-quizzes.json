@@ -91864,513 +91864,563 @@
     },
     {
       "week": 39,
-      "topic": "Probability – Axiomatic Approach, Addition Theorem",
+      "topic": "Limits - Intuitive Idea and Limits of Polynomial and Rational Functions",
       "questions": [
         {
-          "question": "Probability of an event A is defined as:",
+          "question": "What is lim(x→3) (x + 3)?",
           "options": [
-            "P(A) = 1/n",
-            "P(A) = Total outcomes / Favorable outcomes",
-            "P(A) = Number of favorable outcomes / Total outcomes",
-            "P(A) = Favorable outcomes × Total outcomes"
+            "3",
+            "0",
+            "6",
+            "9"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "A polynomial's limit equals its value: 3 + 3."
         },
         {
-          "question": "The addition theorem of probability states:",
+          "question": "What is lim(x→π) (x − 22/7)?",
           "options": [
-            "P(A + B) = P(A) + P(B)",
-            "P(A ∩ B) = P(A) × P(B)",
-            "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)",
-            "P(A') = 1 - P(A)"
+            "π − 22/7",
+            "0",
+            "22/7",
+            "π"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Substitute x = π directly."
         },
         {
-          "question": "For mutually exclusive events, P(A ∪ B) =:",
+          "question": "What is lim(x→1) (x² + 2x − 1)?",
           "options": [
-            "P(A) + P(B)",
-            "P(A) + P(B) - P(A ∩ B)",
-            "P(A) × P(B)",
-            "P(A) - P(B)"
+            "1",
+            "2",
+            "0",
+            "4"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "1 + 2 − 1 = 2."
         },
         {
-          "question": "If P(A) = 0.3 and P(B) = 0.4 with A and B mutually exclusive, then P(A ∪ B) =:",
+          "question": "What is lim(x→3) (x² − 9)/(x − 3)?",
           "options": [
-            "0.12",
-            "0.7",
-            "0.58",
-            "0.1"
+            "0",
+            "3",
+            "Does not exist",
+            "6"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(x − 3)(x + 3)/(x − 3) = x + 3 for x ≠ 3, which tends to 6."
         },
         {
-          "question": "The axiomatic definition of probability requires:",
+          "question": "What is lim(x→2) (x² − 4)/(x³ − 4x² + 4x)?",
           "options": [
-            "P(A) ≤ 0 for every event",
-            "P(S) = 0",
-            "P(A ∪ B) = P(A) + P(B) for all events",
-            "P(A) ≥ 0, P(S) = 1, and additivity for mutually exclusive events"
+            "Does not exist",
+            "Equals 1",
+            "Equals 0",
+            "Equals 2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x³ − 4x² + 4x = x(x − 2)². After cancelling one factor: (x + 2)/(x(x − 2)), which blows up near 2."
         },
         {
-          "question": "If events A and B are not mutually exclusive, P(A ∪ B) = P(A) + P(B) - P(A ∩ B). This implies:",
+          "question": "What is lim(x→1) (x¹⁵ − 1)/(x¹⁰ − 1)?",
           "options": [
-            "One must occur",
-            "They are independent",
-            "Both can occur together",
-            "Both are certain"
+            "1",
+            "15",
+            "3/2",
+            "2/3"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Divide top and bottom by x − 1: the limits are 15 and 10, giving 15/10."
         },
         {
-          "question": "For any event A, P(A) always lies between:",
+          "question": "What is lim(x→a) (xⁿ − aⁿ)/(x − a)?",
           "options": [
-            "-1 and 1",
-            "0 and 1",
-            "0 and ∞",
-            "1 and 2"
+            "naⁿ",
+            "aⁿ⁻¹",
+            "naⁿ⁻¹",
+            "n"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This standard result follows from factorising xⁿ − aⁿ."
         },
         {
-          "question": "P(S), where S is the sample space, equals:",
+          "question": "What is lim(x→2) (x⁵ − 32)/(x − 2)?",
+          "options": [
+            "80",
+            "16",
+            "32",
+            "5"
+          ],
+          "answer": "A",
+          "explanation": "5 × 2⁴ = 80."
+        },
+        {
+          "question": "What is lim(x→0) [(x + 1)⁵ − 1]/x?",
           "options": [
             "1",
             "0",
-            "0.5",
-            "∞"
+            "10",
+            "5"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Put y = x + 1 → 1: (y⁵ − 1)/(y − 1) → 5 × 1⁴."
         },
         {
-          "question": "If A and B are mutually exclusive events with P(A) = 0.5 and P(B) = 0.3, then P(A ∩ B) =:",
+          "question": "f(x) = 2x + 3 for x ≤ 0 and f(x) = 3(x + 1) for x > 0. What is lim(x→0) f(x)?",
           "options": [
-            "0.15",
-            "0.2",
-            "0.8",
+            "0",
+            "3",
+            "Does not exist",
+            "6"
+          ],
+          "answer": "B",
+          "explanation": "Left-hand limit 3 and right-hand limit 3 are equal."
+        },
+        {
+          "question": "f(x) = x² − 1 for x ≤ 1 and f(x) = −x² − 1 for x > 1. Does lim(x→1) f(x) exist?",
+          "options": [
+            "Yes, it exists and equals 0",
+            "Yes, it exists and equals −2",
+            "Yes, it exists and equals −1",
+            "No, the left limit is 0 and the right limit is −2"
+          ],
+          "answer": "D",
+          "explanation": "The one-sided limits differ, so the limit does not exist."
+        },
+        {
+          "question": "f(x) = |x|/x for x ≠ 0. What is lim(x→0) f(x)?",
+          "options": [
+            "Equals 0",
+            "Does not exist",
+            "Equals 1",
+            "Equals −1"
+          ],
+          "answer": "B",
+          "explanation": "The left-hand limit is −1 and the right-hand limit is 1."
+        },
+        {
+          "question": "What is lim(x→0) |x|?",
+          "options": [
+            "0",
+            "1",
+            "Does not exist",
+            "−1"
+          ],
+          "answer": "A",
+          "explanation": "Both one-sided limits are 0."
+        },
+        {
+          "question": "If lim(x→a) f(x) = 3 and lim(x→a) g(x) = −2, what is lim(x→a) [f(x)g(x)]?",
+          "options": [
+            "1",
+            "5",
+            "−6",
+            "−3/2"
+          ],
+          "answer": "C",
+          "explanation": "The limit of a product is the product of the limits."
+        },
+        {
+          "question": "If lim(x→a) f(x) = 3 and lim(x→a) g(x) = −2, what is lim(x→a) [f(x)/g(x)]?",
+          "options": [
+            "−3/2",
+            "−6",
+            "1",
+            "−2/3"
+          ],
+          "answer": "A",
+          "explanation": "The limit of a quotient is the quotient of the limits, when the bottom limit is not 0."
+        },
+        {
+          "question": "What is lim(x→4) (4x + 3)/(x − 2)?",
+          "options": [
+            "19",
+            "0",
+            "Does not exist",
+            "19/2"
+          ],
+          "answer": "D",
+          "explanation": "Substitute: 19/2."
+        },
+        {
+          "question": "What is lim(x→0) [ax + b]/[cx + 1]?",
+          "options": [
+            "a/c",
+            "b",
+            "a + b",
             "0"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Substitute x = 0."
         },
         {
-          "question": "The sum of probabilities of all events in sample space equals:",
+          "question": "What is lim(x→1) (ax² + bx + c)/(cx² + bx + a), given a + b + c ≠ 0?",
+          "options": [
+            "a/c",
+            "0",
+            "1",
+            "c/a"
+          ],
+          "answer": "C",
+          "explanation": "Substituting x = 1 gives (a + b + c)/(c + b + a)."
+        },
+        {
+          "question": "What is lim(x→−2) (1/x + 1/2)/(x + 2)?",
+          "options": [
+            "1/4",
+            "−1/4",
+            "0",
+            "−1/2"
+          ],
+          "answer": "B",
+          "explanation": "(1/x + 1/2) = (x + 2)/(2x), so the expression is 1/(2x) → −1/4."
+        },
+        {
+          "question": "What is lim(z→1) (z^(1/3) − 1)/(z^(1/6) − 1)?",
+          "options": [
+            "2",
+            "1/2",
+            "1",
+            "3"
+          ],
+          "answer": "A",
+          "explanation": "Divide top and bottom by z − 1: (z^(1/3) − 1)/(z − 1) → 1/3 and (z^(1/6) − 1)/(z − 1) → 1/6, so the limit is (1/3)/(1/6) = 2."
+        },
+        {
+          "question": "What is lim(x→1) (x² − 1)/(x − 1)?",
           "options": [
             "0",
             "1",
-            "n (number of outcomes)",
-            "∞"
+            "Does not exist",
+            "2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "x + 1 → 2."
         },
         {
-          "question": "For events A and B, if P(A ∪ B) = 0.7, P(A) = 0.4, P(B) = 0.5, then P(A ∩ B) =:",
+          "question": "f(x) = mx² + n for x < 0, nx + m for 0 ≤ x ≤ 1, nx³ + m for x > 1. For which m and n does lim(x→0) f(x) exist?",
           "options": [
-            "0.6",
-            "0.15",
-            "0.2",
-            "0.35"
+            "Any m and n",
+            "m = −n",
+            "m = n",
+            "m = 0 only"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The left limit at 0 is n and the right limit is m, so the limit exists when m = n."
         },
         {
-          "question": "For three mutually exclusive events A, B, C: P(A ∪ B ∪ C) =:",
-          "options": [
-            "P(A) + P(B) + P(C)",
-            "P(A) + P(B) + P(C) - P(A ∩ B) - P(B ∩ C)",
-            "P(A)×P(B)×P(C)",
-            "P(A) + P(B) + P(C) - 2P(A ∩ B ∩ C)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "De Morgan's Law states: (A ∪ B)' =:",
-          "options": [
-            "A' ∪ B'",
-            "A ∪ B",
-            "A ∩ B",
-            "A' ∩ B'"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "De Morgan's Law states: (A ∩ B)' =:",
-          "options": [
-            "A' ∩ B'",
-            "A ∩ B",
-            "A' ∪ B'",
-            "A ∪ B"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If two events A and B have P(A) = 0.6, P(B) = 0.4, and they are independent, then P(A ∩ B) =:",
-          "options": [
-            "1",
-            "0.24",
-            "0.2",
-            "0.1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "When two events are independent, P(A ∩ B) =:",
-          "options": [
-            "P(A) × P(B)",
-            "P(A) + P(B)",
-            "P(A) - P(B)",
-            "P(A)/P(B)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The probability that event A does NOT occur is:",
-          "options": [
-            "P(A)",
-            "1 + P(A)",
-            "P(A) - 1",
-            "P(A') = 1 - P(A)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If P(A ∪ B) = 0.9 and P(A) = 0.5, P(B) = 0.6, are A and B mutually exclusive?",
-          "options": [
-            "Yes",
-            "Cannot determine",
-            "No",
-            "Always exclusive"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For complementary events A and A', P(A ∩ A') =:",
+          "question": "What is lim(x→0) x(1 + x)?",
           "options": [
             "0",
             "1",
-            "0.5",
-            "P(A)"
+            "2",
+            "Does not exist"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Substitute x = 0."
         },
         {
-          "question": "For complementary events A and A', P(A ∪ A') =:",
+          "question": "What does lim(x→a⁺) f(x) mean?",
           "options": [
-            "0",
-            "2P(A)",
-            "0.5",
-            "1"
+            "The value f(a) itself",
+            "The limit as x → a from the right (x > a)",
+            "The limit as x → a from the left (x < a)",
+            "The largest value of f near a"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The superscript + means approaching from the right."
         },
         {
-          "question": "The addition theorem for three events is: P(A ∪ B ∪ C) =:",
-          "options": [
-            "P(A) + P(B) + P(C)",
-            "P(A) + P(B) + P(C) - P(A ∩ B) - P(B ∩ C) - P(A ∩ C) + P(A ∩ B ∩ C)",
-            "P(A) + P(B) + P(C) - P(A ∩ B) - P(B ∩ C) - P(A ∩ C)",
-            "P(A)P(B)P(C)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If A ⊆ B, then P(A ∪ B) =:",
-          "options": [
-            "P(A) + P(B)",
-            "P(B)",
-            "P(A)",
-            "P(A) - P(B)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "In a probability space, if A and B are any two events, then P(A) + P(A') =:",
+          "question": "What is lim(x→0) (x³ − 3x + 1)/(x − 1)?",
           "options": [
             "1",
-            "P(B)",
-            "P(A ∪ B)",
-            "∞"
+            "0",
+            "3",
+            "−1"
           ],
-          "answer": "A"
-        },
-        {
-          "question": "The axiom that states P(S) = 1, where S is sample space, is called:",
-          "options": [
-            "Non-negativity",
-            "Additivity",
-            "Normalization",
-            "Exclusivity"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For three events, P(A ∪ B ∪ C) uses the formula with terms:",
-          "options": [
-            "3 terms",
-            "4 terms",
-            "8 terms",
-            "7 terms"
-          ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Substitute x = 0: 1/(−1)."
         }
       ]
     },
     {
       "week": 40,
-      "topic": "Probability – Conditional Probability & Multiplication Rule",
+      "topic": "Limits - Trigonometric, Exponential and Logarithmic Functions",
       "questions": [
         {
-          "question": "Conditional probability P(A|B) is defined as:",
-          "options": [
-            "P(A and B)",
-            "P(A) + P(B)",
-            "P(A ∩ B) / P(B), provided P(B) ≠ 0",
-            "P(A) × P(B)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The multiplication rule states: P(A ∩ B) =:",
-          "options": [
-            "P(A) + P(B)",
-            "P(A) × P(B|A)",
-            "P(A) × P(B)",
-            "P(A|B)"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For independent events A and B, P(A|B) =:",
-          "options": [
-            "P(B)",
-            "P(A ∩ B)",
-            "P(A)",
-            "0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Bayes' Theorem states:",
-          "options": [
-            "P(A|B) = P(B|A) × P(A) / P(B)",
-            "P(A|B) = P(B|A)",
-            "P(A|B) = P(A) × P(B)",
-            "P(A|B) + P(B|A) = 1"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If A and B are independent events, then P(A|B) =:",
-          "options": [
-            "P(B)",
-            "P(A ∩ B)",
-            "1",
-            "P(A)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "The law of total probability states: P(A) =:",
-          "options": [
-            "Σ P(A|Bᵢ) × P(Bᵢ)",
-            "P(A) × P(B)",
-            "P(A|B)",
-            "P(A ∩ B)"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If P(A) = 0.3, P(B) = 0.5, and A and B are independent, then P(A ∩ B) =:",
-          "options": [
-            "0.35",
-            "0.8",
-            "0.2",
-            "0.15"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If P(A|B) = 0.6 and P(B) = 0.4, then P(A ∩ B) =:",
-          "options": [
-            "1",
-            "0.24",
-            "0.6",
-            "0.4"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "For two events A and B, if they are mutually exclusive, then P(A|B) =:",
-          "options": [
-            "P(A)",
-            "1",
-            "0",
-            "P(B)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Conditional probability P(A|B) is NOT defined when:",
-          "options": [
-            "A and B are independent",
-            "P(A) = 0",
-            "P(B) = 0",
-            "P(A ∩ B) = 0"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If P(B|A) = 0.8, P(A) = 0.5, then P(A ∩ B) =:",
-          "options": [
-            "0.8",
-            "0.4",
-            "0.3",
-            "0.5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "The multiplication rule for three events: P(A ∩ B ∩ C) =:",
-          "options": [
-            "P(A) × P(B) × P(C)",
-            "P(A ∪ B ∪ C)",
-            "P(A) + P(B) + P(C)",
-            "P(A) × P(B|A) × P(C|A ∩ B)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "If P(A) = 0.6 and P(B|A) = 0.5, what is P(A ∩ B)?",
-          "options": [
-            "0.3",
-            "0.6",
-            "0.5",
-            "0.11"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "For independent events, the multiplication rule simplifies to:",
-          "options": [
-            "P(A ∩ B) = P(A) × P(B)",
-            "P(A ∩ B) = P(A) + P(B)",
-            "P(A ∩ B) = P(A|B)",
-            "P(A ∩ B) = 0"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "P(B|A) can be calculated using:",
-          "options": [
-            "P(A) × P(B)",
-            "P(A ∩ B)",
-            "P(A ∩ B) / P(A), provided P(A) ≠ 0",
-            "P(A) / P(B)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "If events are independent, then P(B|A) =:",
-          "options": [
-            "0",
-            "P(A)",
-            "1",
-            "P(B)"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "In Bayes' theorem, P(A|B) depends on:",
-          "options": [
-            "P(B|A) only",
-            "P(A), P(B|A), and P(B)",
-            "P(A) and P(B|A)",
-            "P(B) only"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If A and B are exhaustive and mutually exclusive, then P(A ∪ B) =:",
-          "options": [
-            "0",
-            "P(A) + P(B)",
-            "1",
-            "P(A|B)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "For mutually exclusive events A and B, P(A|B) =:",
+          "question": "What is lim(x→0) sin x/x (x in radians)?",
           "options": [
             "1",
             "0",
-            "P(A)",
-            "undefined"
+            "Does not exist",
+            "π/180"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "This is the fundamental trigonometric limit."
         },
         {
-          "question": "If P(A|B) = 0.7 and P(B) = 0.3, then P(A ∩ B) =:",
+          "question": "What is lim(x→0) sin 4x/sin 2x?",
           "options": [
-            "0.21",
-            "0.7",
-            "0.3",
+            "1/2",
+            "4",
+            "1",
+            "2"
+          ],
+          "answer": "D",
+          "explanation": "(sin 4x/4x)(2x/sin 2x)(4x/2x) → 1 × 1 × 2."
+        },
+        {
+          "question": "What is lim(x→0) sin ax/bx?",
+          "options": [
+            "b/a",
+            "a/b",
+            "1",
+            "ab"
+          ],
+          "answer": "B",
+          "explanation": "(sin ax/ax)(a/b) → a/b."
+        },
+        {
+          "question": "What is lim(x→0) tan x/x?",
+          "options": [
+            "0",
+            "Does not exist",
+            "π/4",
             "1"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "(sin x/x)(1/cos x) → 1 × 1."
         },
         {
-          "question": "The complement of conditional probability: P(A'|B) =:",
+          "question": "What is lim(x→0) (1 − cos x)/x?",
           "options": [
-            "1 - P(A)",
-            "P(B)",
-            "P(B|A)",
-            "1 - P(A|B)"
+            "1",
+            "0",
+            "1/2",
+            "Does not exist"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "(1 − cos x)/x = 2 sin²(x/2)/x = sin(x/2) × [sin(x/2)/(x/2)] → 0 × 1."
         },
         {
-          "question": "If P(B|A) = 0.5 and P(A) = 0.8, is P(A ∩ B) = 0.4?",
+          "question": "What is lim(x→0) (1 − cos 2x)/x²?",
           "options": [
-            "Need P(B)",
-            "No",
-            "Cannot determine",
-            "Yes"
+            "2",
+            "1",
+            "1/2",
+            "4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1 − cos 2x = 2 sin²x, so the expression is 2(sin x/x)² → 2."
         },
         {
-          "question": "Given P(A) = 0.4, P(B) = 0.3, and P(A ∩ B) = 0.1, then P(A|B) =:",
+          "question": "What is lim(x→0) sin ax/sin bx (a, b ≠ 0)?",
           "options": [
+            "b/a",
+            "1",
+            "a/b",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "Multiply and divide by ax and bx."
+        },
+        {
+          "question": "What is lim(x→0) (cos x)/(π − x)?",
+          "options": [
+            "1/π",
+            "0",
+            "1",
+            "π"
+          ],
+          "answer": "A",
+          "explanation": "Direct substitution: cos 0/(π − 0)."
+        },
+        {
+          "question": "What is lim(x→0) x sec x?",
+          "options": [
+            "1",
+            "Does not exist",
+            "∞",
+            "0"
+          ],
+          "answer": "D",
+          "explanation": "x/cos x → 0/1."
+        },
+        {
+          "question": "What is lim(x→0) (sin ax + bx)/(ax + sin bx) (a + b ≠ 0)?",
+          "options": [
+            "a/b",
+            "1",
+            "0",
+            "b/a"
+          ],
+          "answer": "B",
+          "explanation": "Divide top and bottom by x: (a + b)/(a + b)."
+        },
+        {
+          "question": "What is lim(x→0) x cot x?",
+          "options": [
+            "0",
+            "Does not exist",
+            "1",
+            "π"
+          ],
+          "answer": "C",
+          "explanation": "x cos x/sin x = cos x × (x/sin x) → 1."
+        },
+        {
+          "question": "What is lim(x→0) (eˣ − 1)/x?",
+          "options": [
+            "0",
+            "1",
+            "e",
+            "Does not exist"
+          ],
+          "answer": "B",
+          "explanation": "This is the standard exponential limit."
+        },
+        {
+          "question": "What is lim(x→0) logₑ(1 + x)/x?",
+          "options": [
+            "1",
+            "0",
+            "e",
+            "logₑ 2"
+          ],
+          "answer": "A",
+          "explanation": "This is the standard logarithmic limit."
+        },
+        {
+          "question": "What is lim(x→0) (e³ˣ − 1)/x?",
+          "options": [
+            "1",
             "1/3",
-            "0.4",
-            "0.1",
-            "0.3"
+            "e³",
+            "3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "3 × (e³ˣ − 1)/(3x) → 3."
         },
         {
-          "question": "Bayes' theorem is particularly useful for:",
+          "question": "What is lim(x→0) logₑ(1 + 2x)/x?",
           "options": [
-            "Computing joint probability",
-            "Updating probabilities based on new information",
-            "Finding conditional independence",
-            "Computing sample space"
+            "1",
+            "1/2",
+            "2",
+            "logₑ 2"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "2 × logₑ(1 + 2x)/(2x) → 2."
         },
         {
-          "question": "If P(A) = 0.5, P(B) = 0.6, and A and B are independent, P(A ∪ B) = :",
+          "question": "What is lim(x→0) (e^(x+2) − e²)/x?",
           "options": [
-            "0.3",
-            "0.95",
-            "0.8",
-            "1.1"
+            "e²",
+            "1",
+            "0",
+            "2e"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "e²(eˣ − 1)/x → e²."
+        },
+        {
+          "question": "What is lim(x→0) (1 − cos x)/x²?",
+          "options": [
+            "1",
+            "1/2",
+            "0",
+            "2"
+          ],
+          "answer": "B",
+          "explanation": "2 sin²(x/2)/x² = (1/2)[sin(x/2)/(x/2)]² → 1/2."
+        },
+        {
+          "question": "What is lim(x→0) sin x/(sin 3x)?",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "1/3"
+          ],
+          "answer": "D",
+          "explanation": "Use sin ax/sin bx → a/b with a = 1, b = 3."
+        },
+        {
+          "question": "What is lim(x→0) (cos 2x − 1)/(cos x − 1)?",
+          "options": [
+            "2",
+            "1/2",
+            "4",
+            "1/4"
+          ],
+          "answer": "C",
+          "explanation": "−2 sin²x/(−2 sin²(x/2)) = [sin x/x]²/[sin(x/2)/(x/2)]² × 4 → 4."
+        },
+        {
+          "question": "What is lim(x→π/2) tan 2x/(x − π/2)?",
+          "options": [
+            "2",
+            "1/2",
+            "−2",
+            "0"
+          ],
+          "answer": "A",
+          "explanation": "Put y = x − π/2 → 0: tan 2x = tan(π + 2y) = tan 2y, and tan 2y/y → 2."
+        },
+        {
+          "question": "What is lim(x→0) (ax + x cos x)/(b sin x)?",
+          "options": [
+            "a/b",
+            "(a + 1)/b",
+            "(a − 1)/b",
+            "1"
+          ],
+          "answer": "B",
+          "explanation": "Divide by x: (a + cos x)/(b sin x/x) → (a + 1)/b."
+        },
+        {
+          "question": "Why must x be in radians for lim(x→0) sin x/x = 1?",
+          "options": [
+            "Because degrees are always larger",
+            "It is true in any unit of angle",
+            "Because sin x is a periodic function",
+            "Its proof uses arc length, which needs radians"
+          ],
+          "answer": "D",
+          "explanation": "In degrees the limit would be π/180."
+        },
+        {
+          "question": "What is lim(x→0) x²cos(1/x)?",
+          "options": [
+            "0",
+            "1",
+            "Does not exist",
+            "−1"
+          ],
+          "answer": "A",
+          "explanation": "|x² cos(1/x)| ≤ x² → 0."
+        },
+        {
+          "question": "What is lim(x→0) (eˣ − e⁻ˣ)/x?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "e"
+          ],
+          "answer": "C",
+          "explanation": "(eˣ − 1)/x + (1 − e⁻ˣ)/x → 1 + 1."
+        },
+        {
+          "question": "What is lim(x→0) sin(πx)/x?",
+          "options": [
+            "1",
+            "1/π",
+            "π",
+            "0"
+          ],
+          "answer": "C",
+          "explanation": "π × sin(πx)/(πx) → π."
         }
       ]
     },
