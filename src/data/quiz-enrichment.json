@@ -6700,27 +6700,30 @@
         ]
       },
       "30": {
-        "introduction": "3D Geometry is a core topic in Grade 11 mathematics covering Distance Formula, Section Formula, Centroid. A strong foundation in 3d geometry is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The slope of a line is m = tan θ, where θ is the angle the line makes with the positive x-axis. Through two points it is m = (y₂ − y₁)/(x₂ − x₁). Parallel lines have equal slopes, perpendicular lines have slopes with product −1, and the acute angle θ between lines with slopes m₁ and m₂ satisfies tan θ = |(m₂ − m₁)/(1 + m₁m₂)|. This week also recalls the distance and section formulae.",
         "learningObjectives": [
-          "Review the essentials of 3D Geometry: Distance Formula, Section Formula and Centroid",
-          "Work through exam-style MCQs on 3D Geometry",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the slope from an angle of inclination or from two points",
+          "Use slopes to test for parallel and perpendicular lines",
+          "Find the angle between two lines from their slopes",
+          "Use slopes to test whether three points are collinear"
         ]
       },
       "31": {
-        "introduction": "Limits is a core topic in Grade 11 mathematics covering Intuitive Concept, Algebra of Limits. A strong foundation in limits is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A line can be written in several standard forms: horizontal and vertical lines y = a and x = b, the point-slope form y − y₀ = m(x − x₀), the two-point form, the slope-intercept form y = mx + c, and the intercept form x/a + y/b = 1. Choosing the right form depends on what is known about the line: a point and a slope, two points, or the intercepts on the axes.",
         "learningObjectives": [
-          "Explore the main topics in Limits: Intuitive Concept and Algebra of Limits",
-          "Practise exam-style questions on Limits",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Write equations of lines parallel to the axes",
+          "Use the point-slope and two-point forms",
+          "Use the slope-intercept form y = mx + c",
+          "Use the intercept form x/a + y/b = 1"
         ]
       },
       "32": {
-        "introduction": "Limits is a core topic in Grade 11 mathematics covering Standard Results (sin x/x, eˣ - 1)/x, sin x/x, (eˣ - 1. A strong foundation in limits is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The perpendicular distance of the point (x₁, y₁) from the line Ax + By + C = 0 is d = |Ax₁ + By₁ + C|/√(A² + B²). In particular the distance from the origin is |C|/√(A² + B²), and the distance between parallel lines Ax + By + C₁ = 0 and Ax + By + C₂ = 0 is |C₁ − C₂|/√(A² + B²). These formulae answer many questions about heights of triangles, closest points and parallel boundaries.",
         "learningObjectives": [
-          "Understand the core ideas of Limits: Standard Results (sin x/x, (eˣ - 1)/x)",
-          "Tackle multiple-choice questions on Limits",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use d = |Ax₁ + By₁ + C|/√(A² + B²)",
+          "Find the distance of a line from the origin",
+          "Find the distance between two parallel lines",
+          "Apply distances to triangles and other figures"
         ]
       },
       "33": {
