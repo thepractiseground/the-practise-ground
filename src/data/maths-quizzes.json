@@ -67696,1025 +67696,1125 @@
     },
     {
       "week": 5,
-      "topic": "Polynomials - Zeroes of Polynomials",
+      "topic": "Polynomials - Zeroes and Coefficients of a Quadratic",
       "questions": [
         {
-          "question": "Find the zeroes of x² + 6x + 5.",
+          "question": "What are the zeroes of x² − 2x − 8?",
           "options": [
-            "-6 and 2",
-            "-5 and -1",
-            "-1 and 7",
-            "-1 and 1"
+            "4 and −2",
+            "−4 and 2",
+            "8 and −1",
+            "2 and 4"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Split −2x as −4x + 2x: x² − 4x + 2x − 8 = (x − 4)(x + 2). Zeroes: 4 and −2."
         },
         {
-          "question": "Find the zeroes of x² - 19x + 90.",
+          "question": "What are the zeroes of 4s² − 4s + 1?",
           "options": [
-            "-5 and 6",
-            "1 and 7",
-            "3 and 5",
-            "9 and 10"
+            "1 and 1/4",
+            "−1/2 and −1/2",
+            "1/2 and 1/2",
+            "2 and 2"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "4s² − 4s + 1 = (2s − 1)². Both zeroes equal 1/2. Check: sum = 1 = −(−4)/4 and product = 1/4."
         },
         {
-          "question": "Find the zeroes of x² - x - 42.",
+          "question": "What are the zeroes of 6x² − 3 − 7x?",
           "options": [
-            "-10 and -5",
-            "-7 and 6",
-            "-6 and 7",
-            "-10 and 10"
+            "3/2 and −1/3",
+            "−3/2 and 1/3",
+            "3 and −1/2",
+            "1/2 and −3"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Rewrite as 6x² − 7x − 3 = (2x − 3)(3x + 1). Zeroes: 3/2 and −1/3."
         },
         {
-          "question": "Find the zeroes of x² + 5x + 4.",
-          "options": [
-            "-6 and -3",
-            "9 and 9",
-            "-6 and 7",
-            "-4 and -1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the zeroes of x² + 15x + 56.",
-          "options": [
-            "-8 and -7",
-            "-7 and 10",
-            "-2 and 2",
-            "-1 and 9"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the zeroes of x² - 49.",
-          "options": [
-            "1 and 8",
-            "-3 and 6",
-            "1 and 4",
-            "-7 and 7"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the zeroes of x² - 4x - 5.",
-          "options": [
-            "-1 and 5",
-            "-3 and -2",
-            "3 and 6",
-            "-5 and 0"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the zeroes of x² - 2x.",
+          "question": "What are the zeroes of 4u² + 8u?",
           "options": [
             "0 and 2",
-            "-5 and -4",
-            "-3 and 4",
-            "1 and 1"
+            "−4 and −8",
+            "2 and −2",
+            "0 and −2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "4u² + 8u = 4u(u + 2). Zeroes: 0 and −2. Here c = 0, so the product of zeroes is 0."
         },
         {
-          "question": "Find the zeroes of x² + 10x + 24.",
+          "question": "What are the zeroes of t² − 15?",
           "options": [
-            "-6 and 3",
-            "4 and 8",
-            "-2 and 0",
-            "-6 and -4"
+            "15 and −15",
+            "√15 and −√15",
+            "√15 only",
+            "15 and 1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "t² = 15 gives t = ±√15. The sum is 0 = −0/1 and the product is −15 = −15/1."
         },
         {
-          "question": "Find the zeroes of x² - 2x - 8.",
+          "question": "What are the zeroes of 3x² − x − 4?",
           "options": [
-            "-6 and 7",
-            "-2 and 4",
-            "-2 and 10",
-            "-3 and 0"
+            "−4/3 and 1",
+            "4 and −3",
+            "4/3 and −1",
+            "1/3 and −4"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "3x² − 4x + 3x − 4 = x(3x − 4) + 1(3x − 4) = (3x − 4)(x + 1)."
         },
         {
-          "question": "Find the zeroes of x² + 3x + 2.",
+          "question": "For ax² + bx + c with zeroes α and β, what is α + β?",
           "options": [
-            "-2 and -1",
-            "4 and 8",
-            "2 and 10",
-            "-10 and 2"
+            "b/a",
+            "−b/a",
+            "c/a",
+            "−c/a"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Expanding a(x − α)(x − β) = ax² − a(α + β)x + aαβ and comparing with bx gives α + β = −b/a."
         },
         {
-          "question": "Find the zeroes of x² + 7x.",
+          "question": "For ax² + bx + c with zeroes α and β, what is αβ?",
           "options": [
-            "-7 and 0",
-            "5 and 10",
-            "6 and 7",
-            "-4 and 3"
+            "c/a",
+            "−c/a",
+            "−b/a",
+            "b/c"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Comparing the constant terms: aαβ = c, so αβ = c/a."
         },
         {
-          "question": "Find the zeroes of x² + 7x - 18.",
+          "question": "What is the sum of the zeroes of 2x² − 8x + 6?",
           "options": [
-            "-9 and 2",
-            "-6 and -2",
-            "-10 and -5",
-            "-2 and 7"
+            "−4",
+            "3",
+            "8",
+            "4"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "α + β = −b/a = −(−8)/2 = 4. (The zeroes are 1 and 3.)"
         },
         {
-          "question": "Find the zeroes of x² + 10x.",
+          "question": "What is the product of the zeroes of 2x² − 8x + 6?",
           "options": [
-            "-9 and -3",
-            "-2 and 0",
-            "-7 and 10",
-            "-10 and 0"
+            "−3",
+            "4",
+            "3",
+            "6"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "αβ = c/a = 6/2 = 3. Check: 1 × 3 = 3."
         },
         {
-          "question": "Find the zeroes of x² - 4x - 12.",
+          "question": "What is the sum of the zeroes of 5x² + 3x − 2?",
           "options": [
-            "-4 and 7",
-            "-8 and 1",
-            "9 and 10",
-            "-2 and 6"
+            "−3/5",
+            "3/5",
+            "−2/5",
+            "2/5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "α + β = −b/a = −3/5."
         },
         {
-          "question": "Find the zeroes of x² + 3x.",
+          "question": "What is the product of the zeroes of 5x² + 3x − 2?",
           "options": [
-            "-8 and -1",
-            "-3 and 0",
-            "-5 and 9",
-            "-4 and 4"
+            "2/5",
+            "−2/5",
+            "−3/5",
+            "−5/2"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "αβ = c/a = −2/5. (The zeroes are 2/5 and −1.)"
         },
         {
-          "question": "Find the zeroes of x² + 17x + 70.",
+          "question": "If one zero of x² + kx + 6 is 2, what is k?",
           "options": [
-            "-10 and -7",
-            "6 and 7",
-            "-9 and -5",
-            "-2 and 3"
+            "5",
+            "−3",
+            "4",
+            "−5"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Substitute x = 2: 4 + 2k + 6 = 0, so 2k = −10 and k = −5."
         },
         {
-          "question": "Find the zeroes of x² - x.",
+          "question": "If one zero of x² − 5x + 6 is 2, what is the other zero?",
           "options": [
-            "0 and 5",
-            "0 and 9",
-            "0 and 1",
-            "-2 and 5"
+            "−3",
+            "6",
+            "3",
+            "−2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The product of the zeroes is 6, so the other zero is 6 ÷ 2 = 3. (Or use the sum: 5 − 2 = 3.)"
         },
         {
-          "question": "Find the zeroes of x² + 16x + 60.",
+          "question": "The zeroes of x² + 7x + 10 are both:",
           "options": [
-            "-10 and -6",
-            "1 and 5",
-            "-2 and 4",
-            "-4 and 1"
+            "negative",
+            "positive",
+            "zero",
+            "of opposite signs"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Product = 10 > 0, so they have the same sign. Sum = −7 < 0, so both are negative: −2 and −5."
         },
         {
-          "question": "Find the zeroes of x² - 9x.",
+          "question": "If the zeroes of ax² + bx + c have opposite signs (a ≠ 0), which must be true?",
           "options": [
-            "0 and 9",
-            "0 and 5",
-            "-8 and -5",
-            "0 and 1"
+            "a and c have the same sign",
+            "a and c have opposite signs",
+            "b must be zero",
+            "a and b have opposite signs"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Opposite signs mean αβ = c/a < 0, so c and a have opposite signs."
         },
         {
-          "question": "Find the zeroes of x² - 3x - 70.",
+          "question": "For which value of k are the zeroes of x² + (k − 3)x − 5 equal in size but opposite in sign?",
           "options": [
-            "-10 and 4",
-            "-7 and 10",
-            "-4 and 9",
-            "-4 and -3"
+            "−3",
+            "5",
+            "0",
+            "3"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Zeroes α and −α have sum 0, so −(k − 3) = 0, giving k = 3. The polynomial becomes x² − 5, with zeroes √5 and −√5."
         },
         {
-          "question": "Find the zeroes of x² - 2x - 24.",
+          "question": "If one zero of 3x² + 8x + k is the reciprocal of the other, what is k?",
           "options": [
-            "-2 and 5",
-            "-4 and 6",
-            "-6 and 7",
-            "0 and 1"
+            "3",
+            "8",
+            "1/3",
+            "−3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Zeroes α and 1/α have product 1. So c/a = k/3 = 1, giving k = 3."
         },
         {
-          "question": "Find the zeroes of x² - 3x - 54.",
+          "question": "What are the zeroes of x² − 2x − 15, and does their sum equal −b/a?",
           "options": [
-            "-6 and 7",
-            "-6 and -6",
-            "-9 and 8",
-            "-6 and 9"
+            "5 and 3; yes, the sum is 8",
+            "−5 and 3; yes, the sum is −2",
+            "5 and −3; yes, the sum is 2",
+            "15 and −1; no, the sum is 14"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "(x − 5)(x + 3) = 0 gives 5 and −3. Sum = 2 and −b/a = −(−2)/1 = 2. Product = −15 = c/a."
         },
         {
-          "question": "Find the zeroes of x² + 11x + 30.",
+          "question": "If one zero of 2x² − 3x + k is 2, what is the other zero?",
           "options": [
-            "-2 and 7",
-            "-6 and -5",
-            "-5 and 4",
-            "-6 and 1"
+            "1/2",
+            "−2",
+            "−1/2",
+            "3/2"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "The sum of the zeroes is −(−3)/2 = 3/2, so the other zero is 3/2 − 2 = −1/2. (Then k = 2 × 2 × (−1/2) = −2.)"
         },
         {
-          "question": "Find the zeroes of x² + x - 56.",
+          "question": "What is the sum of the zeroes of x² − 3?",
           "options": [
-            "-6 and 6",
-            "-6 and 0",
-            "3 and 4",
-            "-8 and 7"
+            "0",
+            "3",
+            "−3",
+            "√3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "b = 0, so α + β = −0/1 = 0. The zeroes are √3 and −√3."
+        },
+        {
+          "question": "If α and β are the zeroes of x² − 6x + 8, what is α² + β²?",
+          "options": [
+            "36",
+            "28",
+            "52",
+            "20"
+          ],
+          "answer": "D",
+          "explanation": "α² + β² = (α + β)² − 2αβ = 6² − 2 × 8 = 36 − 16 = 20. (The zeroes are 2 and 4: 4 + 16 = 20.)"
+        },
+        {
+          "question": "If α and β are the zeroes of x² − 6x + 8, what is 1/α + 1/β?",
+          "options": [
+            "4/3",
+            "3/4",
+            "1/8",
+            "6"
+          ],
+          "answer": "B",
+          "explanation": "1/α + 1/β = (α + β)/(αβ) = 6/8 = 3/4."
+        },
+        {
+          "question": "Which statement about a quadratic polynomial with real coefficients is true?",
+          "options": [
+            "It always has exactly 2 different zeroes",
+            "It can have 3 real zeroes",
+            "It always has at least one zero",
+            "It can have 0, 1 or 2 real zeroes"
+          ],
+          "answer": "D",
+          "explanation": "The parabola may cross the x-axis twice, touch it once, or miss it entirely, as x² + 1 does."
+        },
+        {
+          "question": "If the sum of the zeroes of kx² + 2x + 3k equals their product, what is k?",
+          "options": [
+            "2/3",
+            "−2/3",
+            "3/2",
+            "−3/2"
+          ],
+          "answer": "B",
+          "explanation": "Sum = −2/k and product = 3k/k = 3. Setting −2/k = 3 gives k = −2/3."
         }
       ]
     },
     {
       "week": 6,
-      "topic": "Polynomials - Zeroes and Coefficients",
+      "topic": "Polynomials - Forming a Quadratic from its Zeroes",
       "questions": [
         {
-          "question": "Zeroes of a quadratic are -7 and -5. Product of zeroes?",
+          "question": "Which quadratic polynomial has sum of zeroes 1/4 and product of zeroes −1?",
           "options": [
-            "34",
-            "35",
+            "4x² − x − 4",
+            "4x² + x − 4",
+            "x² − 4x − 1",
+            "4x² − x + 4"
+          ],
+          "answer": "A",
+          "explanation": "x² − Sx + P = x² − (1/4)x − 1. Multiply by 4: 4x² − x − 4."
+        },
+        {
+          "question": "Which quadratic polynomial has sum of zeroes √2 and product 1/3?",
+          "options": [
+            "3x² + 3√2x + 1",
+            "x² − √2x − 3",
+            "3x² − √2x + 3",
+            "3x² − 3√2x + 1"
+          ],
+          "answer": "D",
+          "explanation": "x² − √2x + 1/3, multiplied by 3, gives 3x² − 3√2x + 1."
+        },
+        {
+          "question": "Which quadratic polynomial has sum of zeroes 0 and product √5?",
+          "options": [
+            "x² − √5",
+            "x² + √5x",
+            "x² + √5",
+            "x² − √5x"
+          ],
+          "answer": "C",
+          "explanation": "x² − 0·x + √5 = x² + √5. (It has no real zeroes, but its zeroes still have sum 0 and product √5.)"
+        },
+        {
+          "question": "Which quadratic polynomial has sum of zeroes 1 and product 1?",
+          "options": [
+            "x² − x + 1",
+            "x² + x + 1",
+            "x² − x − 1",
+            "x² + x − 1"
+          ],
+          "answer": "A",
+          "explanation": "x² − Sx + P with S = 1 and P = 1."
+        },
+        {
+          "question": "Which quadratic polynomial has sum of zeroes −1/4 and product 1/4?",
+          "options": [
+            "4x² − x + 1",
+            "4x² + x + 1",
+            "4x² + x − 1",
+            "x² + 4x + 4"
+          ],
+          "answer": "B",
+          "explanation": "x² + (1/4)x + 1/4, multiplied by 4: 4x² + x + 1."
+        },
+        {
+          "question": "Which quadratic polynomial has sum of zeroes 4 and product 1?",
+          "options": [
+            "x² + 4x + 1",
+            "x² − x + 4",
+            "x² + x − 4",
+            "x² − 4x + 1"
+          ],
+          "answer": "D",
+          "explanation": "S = 4, P = 1, so x² − 4x + 1."
+        },
+        {
+          "question": "Which quadratic polynomial has zeroes 3 and −5?",
+          "options": [
+            "x² − 2x − 15",
+            "x² + 2x + 15",
+            "x² + 2x − 15",
+            "x² − 8x + 15"
+          ],
+          "answer": "C",
+          "explanation": "Sum = −2, product = −15. So x² − (−2)x + (−15) = x² + 2x − 15. Check: (x − 3)(x + 5)."
+        },
+        {
+          "question": "Which quadratic polynomial has zeroes 2 + √3 and 2 − √3?",
+          "options": [
+            "x² − 4x + 1",
+            "x² + 4x + 1",
+            "x² − 4x − 1",
+            "x² − 2x + 3"
+          ],
+          "answer": "A",
+          "explanation": "Sum = 4 and product = 4 − 3 = 1. So x² − 4x + 1."
+        },
+        {
+          "question": "Which quadratic polynomial has zeroes 1/2 and −2?",
+          "options": [
+            "2x² − 3x − 2",
+            "2x² + 3x − 2",
+            "2x² + 3x + 2",
+            "x² + 3x − 1"
+          ],
+          "answer": "B",
+          "explanation": "Sum = −3/2, product = −1. x² + (3/2)x − 1, times 2: 2x² + 3x − 2."
+        },
+        {
+          "question": "Which quadratic polynomial has both zeroes equal to −3?",
+          "options": [
+            "x² − 6x + 9",
+            "x² + 9",
+            "x² + 3x + 9",
+            "x² + 6x + 9"
+          ],
+          "answer": "D",
+          "explanation": "Sum = −6, product = 9. So x² + 6x + 9 = (x + 3)²."
+        },
+        {
+          "question": "How many quadratic polynomials have zeroes 1 and 4?",
+          "options": [
+            "Infinitely many: k(x² − 5x + 4) for any k ≠ 0",
+            "Exactly one: x² − 5x + 4",
+            "Exactly two: x² ± 5x + 4",
+            "None, because 1 and 4 are not prime"
+          ],
+          "answer": "A",
+          "explanation": "Multiplying by a non-zero constant does not change the zeroes, so 2x² − 10x + 8 also works."
+        },
+        {
+          "question": "If α and β are the zeroes of x² − 5x + 6, what is α² + β²?",
+          "options": [
+            "25",
+            "19",
+            "13",
+            "37"
+          ],
+          "answer": "C",
+          "explanation": "α² + β² = (α + β)² − 2αβ = 25 − 12 = 13. (Zeroes 2 and 3: 4 + 9 = 13.)"
+        },
+        {
+          "question": "If α and β are the zeroes of x² − 7x + 10, what is (α − β)²?",
+          "options": [
+            "49",
+            "29",
+            "9",
+            "89"
+          ],
+          "answer": "C",
+          "explanation": "(α − β)² = (α + β)² − 4αβ = 49 − 40 = 9. (Zeroes 5 and 2: difference 3.)"
+        },
+        {
+          "question": "If α and β are the zeroes of 2x² − 4x + 1, what is 1/α + 1/β?",
+          "options": [
+            "4",
+            "1/4",
+            "2",
+            "−4"
+          ],
+          "answer": "A",
+          "explanation": "α + β = 2 and αβ = 1/2. 1/α + 1/β = (α + β)/(αβ) = 2 ÷ 1/2 = 4."
+        },
+        {
+          "question": "If α and β are the zeroes of x² + x − 6, what is α²β + αβ²?",
+          "options": [
+            "−6",
             "36",
-            "32"
+            "−1",
+            "6"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "α²β + αβ² = αβ(α + β) = (−6)(−1) = 6. (Zeroes 2 and −3: 4(−3) + 2(9) = 6.)"
         },
         {
-          "question": "Zeroes of a quadratic are -3 and 8. Sum of zeroes?",
+          "question": "If α and β are the zeroes of x² − 4x + 3, which polynomial has zeroes 2α and 2β?",
           "options": [
-            "8",
-            "7",
+            "x² − 4x + 6",
+            "x² − 8x + 12",
+            "x² − 8x + 6",
+            "2x² − 4x + 3"
+          ],
+          "answer": "B",
+          "explanation": "New sum = 2(α + β) = 8; new product = 4αβ = 12. So x² − 8x + 12. (Zeroes 2, 6.)"
+        },
+        {
+          "question": "If α and β are the zeroes of x² − 3x + 2, which polynomial has zeroes 1/α and 1/β?",
+          "options": [
+            "x² − 3x + 2",
+            "x² + 3x + 2",
+            "2x² + 3x − 1",
+            "2x² − 3x + 1"
+          ],
+          "answer": "D",
+          "explanation": "Sum = (α + β)/(αβ) = 3/2 and product = 1/(αβ) = 1/2. x² − (3/2)x + 1/2, times 2: 2x² − 3x + 1. (Zeroes 1 and 1/2.)"
+        },
+        {
+          "question": "If α and β are the zeroes of x² − 2x − 3, which polynomial has zeroes α + 1 and β + 1?",
+          "options": [
+            "x² − 2x − 2",
+            "x² − 4x",
+            "x² − 4x − 3",
+            "x² − 4x + 1"
+          ],
+          "answer": "B",
+          "explanation": "α + β = 2 and αβ = −3. New sum = 2 + 2 = 4. New product = αβ + (α + β) + 1 = −3 + 2 + 1 = 0. So x² − 4x. (Zeroes 3 and −1 become 4 and 0.)"
+        },
+        {
+          "question": "A quadratic has zeroes whose sum is 6 and whose difference is 2. What is the polynomial?",
+          "options": [
+            "x² − 6x + 8",
+            "x² − 6x + 2",
+            "x² + 6x + 8",
+            "x² − 2x + 6"
+          ],
+          "answer": "A",
+          "explanation": "The zeroes are 4 and 2 (sum 6, difference 2). Product = 8, so x² − 6x + 8."
+        },
+        {
+          "question": "If one zero of x² − 6x + k is twice the other, what is k?",
+          "options": [
             "6",
-            "5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Zeroes of a quadratic are -2 and -3. Sum of zeroes?",
-          "options": [
-            "-5",
-            "-3",
-            "-4",
-            "-8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Zeroes of a quadratic are -2 and 3. Sum of zeroes?",
-          "options": [
-            "1",
-            "-2",
-            "0",
+            "9",
+            "8",
             "4"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Zeroes α and 2α: 3α = 6 so α = 2, and k = α × 2α = 2 × 4 = 8."
         },
         {
-          "question": "Zeroes of a quadratic are 6 and 3. Sum of zeroes?",
+          "question": "Which polynomial has zeroes −√3 and √3?",
           "options": [
-            "9",
-            "12",
-            "10",
-            "6"
+            "x² − 3",
+            "x² + 3",
+            "x² − √3",
+            "x² − 2√3x"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Sum = 0, product = −3. So x² − 3."
         },
         {
-          "question": "Zeroes of a quadratic are 7 and -6. Sum of zeroes?",
+          "question": "Which polynomial has zeroes 0 and −7?",
           "options": [
-            "4",
-            "0",
-            "1",
-            "-2"
+            "x² − 7x",
+            "x² + 7",
+            "x² − 7",
+            "x² + 7x"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Sum = −7, product = 0. So x² + 7x = x(x + 7)."
         },
         {
-          "question": "Zeroes of a quadratic are 3 and -3. Sum of zeroes?",
+          "question": "If α and β are the zeroes of x² − 3x − 10, what is α/β + β/α?",
           "options": [
-            "-2",
-            "1",
-            "0",
-            "-3"
+            "29/10",
+            "−29/10",
+            "−9/10",
+            "3/10"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "α/β + β/α = (α² + β²)/(αβ). α² + β² = 9 + 20 = 29 and αβ = −10. So −29/10."
         },
         {
-          "question": "Zeroes of a quadratic are -2 and 5. Sum of zeroes?",
+          "question": "A quadratic polynomial has α + β = −3 and αβ = 2. Which of these is it?",
           "options": [
-            "3",
-            "0",
-            "5",
-            "6"
+            "x² − 3x + 2",
+            "x² + 2x − 3",
+            "x² + 3x + 2",
+            "x² + 3x − 2"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "x² − (−3)x + 2 = x² + 3x + 2 = (x + 1)(x + 2)."
         },
         {
-          "question": "Zeroes of a quadratic are 1 and 3. Product of zeroes?",
+          "question": "If the zeroes of x² + px + q are 2 and 5, what are p and q?",
           "options": [
-            "8",
-            "-2",
-            "6",
-            "3"
+            "p = 7, q = 10",
+            "p = −7, q = 10",
+            "p = −7, q = −10",
+            "p = 10, q = −7"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Zeroes of a quadratic are 0 and 3. Product of zeroes?",
-          "options": [
-            "5",
-            "-3",
-            "0",
-            "-5"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Zeroes of a quadratic are -1 and 3. Product of zeroes?",
-          "options": [
-            "-8",
-            "-3",
-            "-4",
-            "-2"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Zeroes of a quadratic are 2 and 0. Sum of zeroes?",
-          "options": [
-            "2",
-            "0",
-            "5",
-            "1"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Zeroes of a quadratic are 8 and 8. Sum of zeroes?",
-          "options": [
-            "15",
-            "16",
-            "13",
-            "18"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Zeroes of a quadratic are -6 and -7. Sum of zeroes?",
-          "options": [
-            "-14",
-            "-13",
-            "-15",
-            "-11"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Zeroes of a quadratic are 4 and 6. Product of zeroes?",
-          "options": [
-            "19",
-            "21",
-            "27",
-            "24"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Zeroes of a quadratic are -4 and -8. Sum of zeroes?",
-          "options": [
-            "-14",
-            "-13",
-            "-12",
-            "-15"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Zeroes of a quadratic are 0 and -8. Sum of zeroes?",
-          "options": [
-            "-5",
-            "-6",
-            "-11",
-            "-8"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Zeroes of a quadratic are 2 and -4. Product of zeroes?",
-          "options": [
-            "-3",
-            "-5",
-            "-8",
-            "-13"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Zeroes of a quadratic are 6 and -1. Product of zeroes?",
-          "options": [
-            "-6",
-            "-11",
-            "-3",
-            "-5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Zeroes of a quadratic are 5 and -7. Product of zeroes?",
-          "options": [
-            "-32",
-            "-35",
-            "-36",
-            "-30"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Zeroes of a quadratic are 6 and -2. Sum of zeroes?",
-          "options": [
-            "4",
-            "6",
-            "7",
-            "5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Zeroes of a quadratic are 7 and 8. Sum of zeroes?",
-          "options": [
-            "13",
-            "12",
-            "15",
-            "18"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Zeroes of a quadratic are -7 and 8. Product of zeroes?",
-          "options": [
-            "-57",
-            "-56",
-            "-55",
-            "-61"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Zeroes of a quadratic are 8 and 2. Product of zeroes?",
-          "options": [
-            "21",
-            "16",
-            "13",
-            "15"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Zeroes of a quadratic are 3 and 8. Sum of zeroes?",
-          "options": [
-            "13",
-            "12",
-            "9",
-            "11"
-          ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Sum 7 = −p gives p = −7; product 10 = q."
         }
       ]
     },
     {
       "week": 7,
-      "topic": "Polynomials - Division Algorithm",
+      "topic": "Pair of Linear Equations - Graphical Method",
       "questions": [
         {
-          "question": "If p(x)=g(x)·q(x)+r(x), deg(r) is:",
+          "question": "Which of these is a linear equation in two variables?",
           "options": [
-            "Equal to deg(p)",
-            "Less than deg(g)",
-            "Greater than deg(g)",
-            "Equal to deg(g)"
+            "2x + 3y = 7",
+            "x² + y = 4",
+            "xy = 6",
+            "x + 1/y = 2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Both variables appear only to the power 1 and are not multiplied together."
         },
         {
-          "question": "When x³+1 is divided by x+1, remainder:",
+          "question": "The graph of a linear equation in two variables is:",
           "options": [
-            "0",
-            "2",
-            "-1",
-            "1"
+            "a parabola",
+            "a straight line",
+            "a circle",
+            "a single point"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Every solution (x, y) of ax + by + c = 0 lies on one straight line, and every point on that line is a solution."
         },
         {
-          "question": "When x²+3x+2 is divided by x+1, quotient:",
+          "question": "How many solutions does a single linear equation such as x + y = 5 have?",
           "options": [
-            "x + 3",
-            "x + 1",
-            "x - 2",
-            "x + 2"
+            "Exactly one solution",
+            "Exactly two solutions",
+            "No solution at all",
+            "Infinitely many"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Every point on the line works: (0, 5), (1, 4), (2.5, 2.5) and so on."
         },
         {
-          "question": "Remainder when x³-3x²+3x-1 ÷ (x-1):",
+          "question": "Two lines intersect at exactly one point. The pair of equations has:",
           "options": [
-            "1",
-            "-1",
-            "0",
-            "2"
+            "a unique solution",
+            "no solution",
+            "infinitely many solutions",
+            "exactly two solutions"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The intersection point is the only (x, y) that lies on both lines."
         },
         {
-          "question": "If x²-5x+6 ÷ (x-2), remainder:",
+          "question": "Two lines are parallel and distinct. The pair of equations has:",
           "options": [
-            "2",
-            "-2",
-            "0",
-            "1"
+            "a unique solution",
+            "infinitely many solutions",
+            "no solution",
+            "exactly two solutions"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Parallel lines never meet, so no point satisfies both equations."
         },
         {
-          "question": "Degree of remainder must be:",
+          "question": "Two lines coincide (lie on top of each other). The pair of equations has:",
           "options": [
-            "Less than divisor degree",
-            "Always zero",
-            "Greater",
-            "Equal"
+            "no solution",
+            "a unique solution",
+            "infinitely many solutions",
+            "exactly two solutions"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Every point on the common line satisfies both equations."
         },
         {
-          "question": "When 2x³+x²-5x+2 ÷ (x-1), remainder:",
+          "question": "A pair of linear equations is called consistent if it has:",
           "options": [
-            "1",
-            "2",
-            "0",
-            "-2"
+            "at least one solution",
+            "no solution",
+            "exactly two solutions",
+            "only negative solutions"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Consistent means there is a solution: either a unique one (intersecting lines) or infinitely many (coincident lines)."
         },
         {
-          "question": "Remainder when x² - 3x - 5 is divided by (x - 2):",
+          "question": "A pair of linear equations with no solution is called:",
           "options": [
-            "-5",
-            "-3",
-            "-8",
-            "-7"
+            "consistent",
+            "dependent",
+            "coincident",
+            "inconsistent"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Inconsistent pairs are represented by parallel lines."
         },
         {
-          "question": "Remainder when x² + 2 is divided by (x - 2):",
+          "question": "The lines x + y = 5 and x − y = 1 meet at which point?",
           "options": [
-            "7",
-            "10",
-            "5",
-            "6"
+            "(2, 3)",
+            "(3, 2)",
+            "(4, 1)",
+            "(5, 0)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Check (3, 2): 3 + 2 = 5 and 3 − 2 = 1. Both equations hold."
         },
         {
-          "question": "Remainder when x² - 5x - 1 is divided by (x + 2):",
+          "question": "The lines 2x + y = 6 and 2x − y = 2 meet at which point?",
           "options": [
-            "9",
-            "15",
-            "12",
-            "13"
+            "(1, 4)",
+            "(3, 0)",
+            "(2, −2)",
+            "(2, 2)"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Check (2, 2): 4 + 2 = 6 and 4 − 2 = 2."
         },
         {
-          "question": "Remainder when x² - 5x - 1 is divided by (x - 2):",
+          "question": "Where does the line 2x + 3y = 12 cut the x-axis?",
           "options": [
-            "-3",
-            "-5",
-            "-8",
-            "-7"
+            "(0, 4)",
+            "(6, 0)",
+            "(4, 0)",
+            "(0, 6)"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "On the x-axis y = 0, so 2x = 12 and x = 6."
         },
         {
-          "question": "Remainder when x² - 4x + 3 is divided by (x - 1):",
+          "question": "Where does the line 2x + 3y = 12 cut the y-axis?",
           "options": [
-            "-2",
-            "0",
-            "1",
-            "-4"
+            "(0, 4)",
+            "(6, 0)",
+            "(0, 6)",
+            "(4, 0)"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "On the y-axis x = 0, so 3y = 12 and y = 4."
         },
         {
-          "question": "Remainder when x² + 3x is divided by (x - 1):",
+          "question": "Which point lies on the line 3x − 2y = 4?",
           "options": [
-            "5",
-            "4",
-            "6",
-            "0"
+            "(1, 2)",
+            "(0, 2)",
+            "(2, 1)",
+            "(2, −1)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "3(2) − 2(1) = 6 − 2 = 4. The other points give −1, −4 and 8."
         },
         {
-          "question": "Remainder when x² + 5x + 4 is divided by (x + 2):",
+          "question": "The lines x = 3 and y = −2 meet at:",
           "options": [
-            "0",
-            "-3",
-            "-2",
-            "-4"
+            "(3, −2)",
+            "(−2, 3)",
+            "(3, 2)",
+            "(0, 0)"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x = 3 is a vertical line and y = −2 is a horizontal line. They cross where both conditions hold."
         },
         {
-          "question": "Remainder when x² + 3x is divided by (x + 1):",
+          "question": "The graph of y = 0 is:",
           "options": [
-            "-3",
-            "-2",
-            "0",
-            "-4"
+            "the y-axis",
+            "the line y = x",
+            "a single point at the origin",
+            "the x-axis"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Every point with y-coordinate 0 lies on the x-axis."
         },
         {
-          "question": "Remainder when x² - 5x is divided by (x - 2):",
+          "question": "The lines x + 2y = 4 and 2x + 4y = 12 are:",
           "options": [
-            "-4",
-            "-6",
-            "-5",
-            "-8"
+            "intersecting at (0, 2)",
+            "parallel, so there is no solution",
+            "coincident, so there are infinitely many solutions",
+            "perpendicular, meeting at the origin"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Halving the second gives x + 2y = 6. Same left side, different right side: parallel lines."
         },
         {
-          "question": "Remainder when x² + 2x - 3 is divided by (x - 3):",
+          "question": "The lines x + 2y = 4 and 2x + 4y = 8 are:",
           "options": [
-            "8",
-            "13",
-            "12",
-            "10"
+            "parallel, so there is no solution at all",
+            "intersecting, so there is exactly one solution",
+            "coincident, so there are infinitely many solutions",
+            "perpendicular, so they meet only at (2, 1)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Halving the second gives x + 2y = 4, the same equation, so the lines are identical."
         },
         {
-          "question": "Remainder when x² + 3x - 4 is divided by (x + 3):",
+          "question": "The lines x − y = 1 and x + y = 7 and the x-axis form a triangle. What are the vertices on the x-axis?",
           "options": [
-            "-5",
-            "-8",
-            "-4",
-            "-3"
+            "(0, −1) and (0, 7)",
+            "(1, 0) and (7, 0)",
+            "(1, 0) and (4, 3)",
+            "(−1, 0) and (7, 0)"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Set y = 0: x − 0 = 1 gives x = 1, and x + 0 = 7 gives x = 7. The third vertex is the intersection (4, 3)."
         },
         {
-          "question": "Remainder when x² + 5x + 1 is divided by (x - 1):",
+          "question": "10 students took part in a quiz. There were 4 more girls than boys. If x = number of girls and y = number of boys, which pair models this?",
           "options": [
-            "7",
-            "6",
-            "5",
-            "9"
+            "x + y = 10 and x − y = 4",
+            "x + y = 4 and x − y = 10",
+            "x − y = 10 and x + y = 4",
+            "x + y = 10 and y − x = 4"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Total is 10, and girls exceed boys by 4. Solving gives 7 girls and 3 boys."
         },
         {
-          "question": "Remainder when x² - 4x + 5 is divided by (x + 3):",
+          "question": "5 pencils and 7 pens cost ₹50, and 7 pencils and 5 pens cost ₹46. If a pencil costs ₹x and a pen ₹y, which is the first equation?",
           "options": [
-            "24",
-            "28",
-            "26",
-            "22"
+            "7x + 5y = 50",
+            "5x + 7y = 46",
+            "12x + 12y = 96",
+            "5x + 7y = 50"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "5 pencils at ₹x and 7 pens at ₹y total ₹50. (Solving both gives x = 3, y = 5.)"
         },
         {
-          "question": "Remainder when x² + x - 2 is divided by (x - 1):",
+          "question": "Which point is the solution of y = 2x and x + y = 6?",
           "options": [
-            "-2",
-            "0",
-            "1",
-            "-4"
+            "(4, 2)",
+            "(3, 3)",
+            "(2, 4)",
+            "(1, 5)"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "Substitute y = 2x: 3x = 6, x = 2, y = 4."
         },
         {
-          "question": "Remainder when x² - 2x + 5 is divided by (x - 3):",
+          "question": "A pair of lines is drawn and they never meet however far they are extended. Which description fits?",
           "options": [
-            "8",
-            "9",
-            "6",
-            "12"
+            "Inconsistent pair with parallel lines",
+            "Consistent pair with a unique solution",
+            "Consistent pair with coincident lines",
+            "Inconsistent pair with intersecting lines"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Lines that never meet are parallel: no common solution, so the pair is inconsistent."
         },
         {
-          "question": "Remainder when x² - 4x - 4 is divided by (x + 3):",
+          "question": "The line 3x + 4y = 12 and the coordinate axes form a triangle. What is its area?",
           "options": [
-            "18",
-            "21",
-            "17",
-            "13"
+            "12 square units",
+            "6 square units",
+            "7 square units",
+            "24 square units"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "The intercepts are (4, 0) and (0, 3). Area = ½ × 4 × 3 = 6."
         },
         {
-          "question": "Remainder when x² - x - 5 is divided by (x - 1):",
+          "question": "On a graph, two lines meet at (−1, 3). Which statement is correct?",
           "options": [
-            "-6",
-            "-4",
-            "-5",
-            "-3"
+            "x = 3, y = −1 satisfies both equations",
+            "The equations have no solution",
+            "Only one of the equations has a solution",
+            "x = −1, y = 3 satisfies both equations"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "The intersection point lies on both lines, so its coordinates satisfy both equations."
         },
         {
-          "question": "Remainder when x² + 4x - 4 is divided by (x + 2):",
+          "question": "Which equation's graph passes through the origin?",
           "options": [
-            "-10",
-            "-8",
-            "-4",
-            "-6"
+            "y = 3x + 1",
+            "x + y = 3",
+            "y = 3x",
+            "2x − y = 5"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "At (0, 0): 0 = 3 × 0 is true. The others give 0 = 1, 0 = 3 and 0 = 5."
         }
       ]
     },
     {
       "week": 8,
-      "topic": "Polynomials - Factorization",
+      "topic": "Pair of Linear Equations - Conditions for Solutions",
       "questions": [
         {
-          "question": "Factorise: x² - 11x + 30",
+          "question": "For a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0, a unique solution exists when:",
           "options": [
-            "(x + 2)(x + 2)",
-            "(x + 7)(x - 1)",
-            "(x + 5)(x + 6)",
-            "(x - 5)(x - 6)"
+            "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+            "a₁/a₂ = b₁/b₂ = c₁/c₂",
+            "c₁/c₂ = 0",
+            "a₁/a₂ ≠ b₁/b₂"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Different ratios mean the lines have different slopes, so they intersect at exactly one point."
         },
         {
-          "question": "Factorise: x² - 6x + 5",
+          "question": "The pair has no solution (parallel lines) when:",
           "options": [
-            "(x + 1)(x + 2)",
-            "(x + 8)(x + 5)",
-            "(x - 5)(x - 8)",
-            "(x - 1)(x - 5)"
+            "a₁/a₂ ≠ b₁/b₂",
+            "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+            "a₁/a₂ = b₁/b₂ = c₁/c₂",
+            "a₁/a₂ = c₁/c₂ ≠ b₁/b₂"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Equal slopes but different intercepts: the lines are parallel and distinct."
         },
         {
-          "question": "Factorise: x² - 3x + 2",
+          "question": "The pair has infinitely many solutions (coincident lines) when:",
           "options": [
-            "(x + 6)(x - 2)",
-            "(x - 1)(x - 2)",
-            "(x + 8)(x + 5)",
-            "(x + 5)(x - 5)"
+            "a₁/a₂ ≠ b₁/b₂",
+            "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+            "b₁/b₂ = c₁/c₂ ≠ a₁/a₂",
+            "a₁/a₂ = b₁/b₂ = c₁/c₂"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "One equation is a multiple of the other, so they describe the same line."
         },
         {
-          "question": "Factorise: x² - 25",
+          "question": "What kind of lines are 5x − 4y + 8 = 0 and 7x + 6y − 9 = 0?",
           "options": [
-            "(x + 1)(x - 3)",
-            "(x + 2)(x - 6)",
-            "(x + 5)(x + 5)",
-            "(x + 5)(x - 5)"
+            "Parallel",
+            "Intersecting",
+            "Coincident",
+            "Perpendicular to both axes"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "a₁/a₂ = 5/7 and b₁/b₂ = −4/6 = −2/3. These are different, so the lines intersect."
         },
         {
-          "question": "Factorise: x² + 3x - 10",
+          "question": "What kind of lines are 9x + 3y + 12 = 0 and 18x + 6y + 24 = 0?",
           "options": [
-            "(x + 7)(x + 6)",
-            "(x + 8)(x - 3)",
-            "(x - 5)(x + 2)",
-            "(x + 5)(x - 2)"
+            "Coincident",
+            "Intersecting",
+            "Parallel",
+            "Perpendicular"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "All three ratios equal 1/2: 9/18 = 3/6 = 12/24."
         },
         {
-          "question": "Factorise: x² - x - 30",
+          "question": "What kind of lines are 6x − 3y + 10 = 0 and 2x − y + 9 = 0?",
           "options": [
-            "(x + 5)(x - 6)",
-            "(x + 5)(x - 5)",
-            "(x - 8)(x + 7)",
-            "(x - 6)(x - 5)"
+            "Intersecting",
+            "Coincident",
+            "Parallel",
+            "Perpendicular"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "a₁/a₂ = 3, b₁/b₂ = 3, but c₁/c₂ = 10/9. So a₁/a₂ = b₁/b₂ ≠ c₁/c₂."
         },
         {
-          "question": "Factorise: x² - 4x - 32",
+          "question": "Is the pair 3x + 2y = 5 and 2x − 3y = 7 consistent?",
           "options": [
-            "(x + 4)(x - 8)",
-            "(x + 2)(x - 6)",
-            "(x + 8)(x + 5)",
-            "(x + 4)(x + 2)"
+            "Yes, it has a unique solution",
+            "No, the lines are parallel",
+            "Yes, the lines coincide",
+            "No, the lines coincide"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "3/2 ≠ 2/(−3), so the lines intersect at one point: consistent."
         },
         {
-          "question": "Factorise: x² + 10x + 24",
+          "question": "Is the pair 2x − 3y = 8 and 4x − 6y = 9 consistent?",
           "options": [
-            "(x + 6)(x + 4)",
-            "(x + 5)(x + 2)",
-            "(x + 7)(x + 6)",
-            "(x - 6)(x - 4)"
+            "Yes, it has a unique solution",
+            "Yes, there are infinitely many solutions",
+            "No, the lines coincide",
+            "No, the lines are parallel"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "2/4 = −3/−6 = 1/2, but 8/9 ≠ 1/2. Parallel lines: inconsistent."
         },
         {
-          "question": "Factorise: x² + 8x + 7",
+          "question": "Is the pair (3/2)x + (5/3)y = 7 and 9x − 10y = 14 consistent?",
           "options": [
-            "(x + 2)(x - 6)",
-            "(x + 7)(x + 1)",
-            "(x + 5)(x + 1)",
-            "(x - 7)(x - 4)"
+            "No, the lines are parallel",
+            "Yes, it has a unique solution",
+            "Yes, the lines coincide",
+            "No, there is no solution"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "a₁/a₂ = (3/2)/9 = 1/6 and b₁/b₂ = (5/3)/(−10) = −1/6. They differ, so the lines intersect."
         },
         {
-          "question": "Factorise: x² + x - 2",
+          "question": "Is the pair x + y = 5 and 2x + 2y = 10 consistent?",
           "options": [
-            "(x + 2)(x - 1)",
-            "(x + 1)(x - 1)",
-            "(x - 2)(x + 6)",
-            "(x - 2)(x + 1)"
+            "No, the lines are parallel",
+            "Yes, with a unique solution",
+            "Yes, with infinitely many solutions",
+            "No, the lines never meet"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The second equation is twice the first, so the lines coincide."
         },
         {
-          "question": "Factorise: x² - 7x + 10",
+          "question": "For which value of k does the pair x + 2y = 3 and 5x + ky = 7 have no solution?",
           "options": [
-            "(x - 1)(x + 3)",
-            "(x + 2)(x + 5)",
-            "(x - 2)(x + 5)",
-            "(x - 2)(x - 5)"
+            "5",
+            "10",
+            "2",
+            "15"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Need 1/5 = 2/k ≠ 3/7. So k = 10, and 1/5 ≠ 3/7 holds."
         },
         {
-          "question": "Factorise: x² + 15x + 56",
+          "question": "For which value of k does the pair kx + 3y = k − 3 and 12x + ky = k have no solution?",
           "options": [
-            "(x + 7)(x - 3)",
-            "(x + 5)(x - 1)",
-            "(x + 5)(x - 5)",
-            "(x + 8)(x + 7)"
+            "−6",
+            "6",
+            "±6",
+            "3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "k/12 = 3/k gives k² = 36, so k = 6 or −6. For k = 6, b₁/b₂ = 3/6 = 1/2 and c₁/c₂ = 3/6 = 1/2 (coincident), so reject it. For k = −6, c₁/c₂ = −9/−6 = 3/2 ≠ −1/2. So k = −6."
         },
         {
-          "question": "Factorise: x² + 2x - 3",
+          "question": "For which value of k does the pair 2x + 3y = 7 and (k − 1)x + (k + 2)y = 3k have infinitely many solutions?",
           "options": [
-            "(x + 8)(x - 2)",
-            "(x + 3)(x - 1)",
-            "(x + 2)(x + 2)",
-            "(x + 1)(x + 7)"
+            "3",
+            "5",
+            "1",
+            "7"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2/(k − 1) = 3/(k + 2) gives 2k + 4 = 3k − 3, so k = 7. Check: 2/6 = 3/9 = 7/21 = 1/3."
         },
         {
-          "question": "Factorise: x² + 9x + 20",
+          "question": "For which value of k does the pair x − 2y = 3 and 3x + ky = 1 have a unique solution?",
           "options": [
-            "(x - 8)(x + 4)",
-            "(x - 7)(x - 5)",
-            "(x + 8)(x - 4)",
-            "(x + 5)(x + 4)"
+            "Only k = −6",
+            "Only k = 6",
+            "Any k except −6",
+            "Any k except 6"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "A unique solution needs 1/3 ≠ −2/k, which means k ≠ −6."
         },
         {
-          "question": "Factorise: x² + 3x - 4",
+          "question": "For which value of k are 3x + y = 1 and (2k − 1)x + (k − 1)y = 2k + 1 parallel?",
           "options": [
-            "(x - 8)(x + 1)",
-            "(x - 4)(x + 3)",
-            "(x + 4)(x - 1)",
-            "(x - 5)(x + 2)"
+            "2",
+            "1",
+            "−2",
+            "1/2"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "3/(2k − 1) = 1/(k − 1) gives 3k − 3 = 2k − 1, so k = 2. Then c₁/c₂ = 1/5 ≠ 1/1, so the lines are parallel."
         },
         {
-          "question": "Factorise: x² + 8x + 15",
+          "question": "If the lines 4x + py + 8 = 0 and 2x + 2y + 2 = 0 are parallel, what is p?",
           "options": [
-            "(x + 2)(x - 3)",
-            "(x + 4)(x - 7)",
-            "(x + 5)(x + 3)",
-            "(x + 4)(x + 2)"
+            "2",
+            "4",
+            "8",
+            "1"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "4/2 = p/2 gives p = 4. Then c₁/c₂ = 8/2 = 4 ≠ 2, so they are parallel, not coincident."
         },
         {
-          "question": "Factorise: x² + x - 30",
+          "question": "For the pair 2x + 3y = 9 and 4x + 6y = 18, which statement is true?",
           "options": [
-            "(x - 8)(x + 4)",
-            "(x + 6)(x - 5)",
-            "(x + 7)(x + 2)",
-            "(x + 8)(x + 5)"
+            "The pair has no solution, as the lines never meet",
+            "The pair has exactly one solution, at (0, 3)",
+            "The lines are parallel but a distance apart",
+            "Every solution of the first is a solution of the second"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The second equation is 2 × the first, so they are the same line."
         },
         {
-          "question": "Factorise: x² - 2x - 3",
+          "question": "Given 2x + 3y − 8 = 0, which second equation makes the pair inconsistent?",
           "options": [
-            "(x - 6)(x - 7)",
-            "(x + 4)(x + 3)",
-            "(x + 1)(x - 3)",
-            "(x - 1)(x + 3)"
+            "4x + 6y − 16 = 0",
+            "3x + 2y − 8 = 0",
+            "4x + 6y − 9 = 0",
+            "x + y − 4 = 0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Doubling the x and y coefficients but not the constant (−16) gives parallel lines. 4x + 6y − 16 = 0 would coincide."
         },
         {
-          "question": "Factorise: x² - 3x - 4",
+          "question": "Given 2x + 3y − 8 = 0, which second equation gives coincident lines?",
           "options": [
-            "(x + 7)(x - 3)",
-            "(x + 1)(x - 4)",
-            "(x + 8)(x - 4)",
-            "(x - 1)(x + 4)"
+            "6x + 9y − 24 = 0",
+            "6x + 9y − 8 = 0",
+            "2x − 3y − 8 = 0",
+            "3x + 2y − 12 = 0"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "6x + 9y − 24 = 0 is 3 × the first equation."
         },
         {
-          "question": "Factorise: x² - 9x + 14",
+          "question": "Given 2x + 3y − 8 = 0, which second equation gives intersecting lines?",
           "options": [
-            "(x - 2)(x - 7)",
-            "(x + 3)(x + 3)",
-            "(x - 8)(x + 4)",
-            "(x - 7)(x + 8)"
+            "4x + 6y − 5 = 0",
+            "x − y + 1 = 0",
+            "6x + 9y − 24 = 0",
+            "2x + 3y + 1 = 0"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "2/1 ≠ 3/(−1), so the slopes differ and the lines meet at one point."
         },
         {
-          "question": "Factorise: x² + 14x + 48",
+          "question": "If a₁/a₂ = b₁/b₂, which of these can you be sure of?",
           "options": [
-            "(x + 8)(x + 6)",
-            "(x + 6)(x - 2)",
-            "(x + 7)(x + 8)",
-            "(x + 5)(x - 1)"
+            "The lines intersect at exactly one point",
+            "The lines are always parallel and distinct",
+            "The lines always coincide with each other",
+            "The lines are either parallel or coincident"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Equal ratios mean equal slopes. You must also compare c₁/c₂ to decide between parallel and coincident."
         },
         {
-          "question": "Factorise: x² + 2x - 24",
+          "question": "Half the perimeter of a rectangular garden is 36 m, and the length is 4 m more than the width. Which pair models this?",
           "options": [
-            "(x + 7)(x - 1)",
-            "(x + 5)(x - 5)",
-            "(x - 6)(x + 4)",
-            "(x + 6)(x - 4)"
+            "l + w = 36 and l − w = 4",
+            "2l + 2w = 36 and l − w = 4",
+            "l + w = 18 and l − w = 4",
+            "l + w = 36 and w − l = 4"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Half the perimeter is l + w. Solving gives l = 20 m and w = 16 m."
         },
         {
-          "question": "Factorise: x² - x - 56",
+          "question": "For which value of c does the pair x + y = 2 and 2x + 2y = c have infinitely many solutions?",
           "options": [
-            "(x - 3)(x - 7)",
-            "(x - 5)(x + 2)",
-            "(x - 4)(x + 5)",
-            "(x + 7)(x - 8)"
+            "2",
+            "1",
+            "4",
+            "8"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "1/2 = 1/2 = 2/c gives c = 4."
         },
         {
-          "question": "Factorise: x² - 10x + 24",
+          "question": "The pair y = 2x + 1 and y = 2x − 3 has how many solutions?",
           "options": [
-            "(x + 7)(x - 6)",
-            "(x + 2)(x - 3)",
-            "(x - 4)(x - 6)",
-            "(x - 4)(x - 1)"
+            "One",
+            "Two",
+            "None",
+            "Infinitely many"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Same slope 2, different y-intercepts 1 and −3: parallel lines."
         },
         {
-          "question": "Factorise: x² + 2x - 8",
+          "question": "The pair y = 2x + 1 and y = −x + 4 has how many solutions?",
           "options": [
-            "(x + 4)(x - 2)",
-            "(x - 4)(x + 5)",
-            "(x + 8)(x - 3)",
-            "(x - 4)(x + 2)"
+            "One",
+            "None",
+            "Two",
+            "Infinitely many"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Different slopes (2 and −1): the lines cross once, at (1, 3)."
         }
       ]
     },

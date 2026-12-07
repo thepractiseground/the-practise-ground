@@ -6005,39 +6005,39 @@
         ]
       },
       "5": {
-        "introduction": "Polynomials are expressions with multiple terms involving variables raised to different powers. Understanding how to add, subtract, multiply, and factor polynomials is fundamental to advanced algebra.",
+        "introduction": "For a quadratic polynomial ax² + bx + c with zeroes α and β, the sum of the zeroes is α + β = −b/a and the product is αβ = c/a. This week you find zeroes by splitting the middle term and check these relationships.",
         "learningObjectives": [
-          "Identify the degree and terms of polynomials",
-          "Add, subtract, and multiply polynomials",
-          "Factorise polynomial expressions",
-          "Apply the remainder and factor theorems"
+          "Find the zeroes of a quadratic polynomial by factorising",
+          "Use α + β = −b/a and αβ = c/a",
+          "Verify the relationship between zeroes and coefficients",
+          "Find an unknown coefficient from information about the zeroes"
         ]
       },
       "6": {
-        "introduction": "Polynomials are expressions with multiple terms involving variables raised to different powers. Understanding how to add, subtract, multiply, and factor polynomials is fundamental to advanced algebra.",
+        "introduction": "If you know the sum S and product P of the zeroes, a quadratic with those zeroes is k(x² − Sx + P) for any non-zero k. This week you build quadratics from given zeroes or from their sum and product, and evaluate expressions such as α² + β² without finding α and β.",
         "learningObjectives": [
-          "Identify the degree and terms of polynomials",
-          "Add, subtract, and multiply polynomials",
-          "Factorise polynomial expressions",
-          "Apply the remainder and factor theorems"
+          "Write a quadratic polynomial given its two zeroes",
+          "Write a quadratic polynomial given the sum and product of its zeroes",
+          "Evaluate symmetric expressions in α and β using α + β and αβ",
+          "Recognise that a quadratic with given zeroes is unique only up to a constant factor"
         ]
       },
       "7": {
-        "introduction": "Polynomials are expressions with multiple terms involving variables raised to different powers. Understanding how to add, subtract, multiply, and factor polynomials is fundamental to advanced algebra.",
+        "introduction": "Each linear equation in two variables is a straight line. Drawing two lines on the same axes shows whether they intersect at one point (a unique solution), are parallel (no solution) or coincide (infinitely many solutions). This week you read solutions from graphs and connect the picture to consistency.",
         "learningObjectives": [
-          "Identify the degree and terms of polynomials",
-          "Add, subtract, and multiply polynomials",
-          "Factorise polynomial expressions",
-          "Apply the remainder and factor theorems"
+          "Recognise a linear equation in two variables and its straight-line graph",
+          "Read the solution of a pair of equations from the point of intersection",
+          "Link intersecting, parallel and coincident lines to the number of solutions",
+          "Use the words consistent and inconsistent correctly"
         ]
       },
       "8": {
-        "introduction": "Factors and multiples reveal the building blocks of numbers. Understanding HCF and LCM helps you simplify fractions, find common denominators, and solve real-world problems.",
+        "introduction": "You can tell how many solutions a pair a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 has without drawing a graph, just by comparing the ratios a₁/a₂, b₁/b₂ and c₁/c₂. This week you use these ratio tests and find values of k that make a pair consistent or inconsistent.",
         "learningObjectives": [
-          "Find factors and multiples of numbers",
-          "Calculate HCF using factor methods",
-          "Find LCM of two or more numbers",
-          "Apply HCF and LCM in word problems"
+          "Compare the ratios a₁/a₂, b₁/b₂ and c₁/c₂ for a pair of equations",
+          "Predict intersecting, parallel or coincident lines from the ratios",
+          "Find a value of k that gives no solution or infinitely many solutions",
+          "Connect each ratio condition to consistency"
         ]
       },
       "9": {
