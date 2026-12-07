@@ -72192,1281 +72192,1406 @@
     },
     {
       "week": 21,
-      "topic": "Coordinate Geometry - Distance Formula",
+      "topic": "Arithmetic Progressions - Mixed Practice",
       "questions": [
         {
-          "question": "Find distance between (0, 1) and (2, 3)",
+          "question": "What is the middle term of the AP 6, 13, 20, …, 216?",
           "options": [
-            "√18",
-            "√8",
-            "√6",
-            "√14"
+            "104",
+            "118",
+            "97",
+            "111"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "216 = 6 + (n − 1)7 gives n = 31, so the middle term is the 16th: 6 + 15 × 7 = 111."
         },
         {
-          "question": "Find distance between (1, 2) and (3, 4)",
+          "question": "What are the two middle terms of the AP −11, −7, −3, …, 49?",
           "options": [
-            "√10",
-            "√18",
-            "√8",
-            "√6"
+            "13 and 17",
+            "21 and 25",
+            "17 and 21",
+            "15 and 19"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "49 = −11 + (n − 1)4 gives n = 16. The middle terms are the 8th and 9th: −11 + 28 = 17 and −11 + 32 = 21."
         },
         {
-          "question": "Find distance between (2, 3) and (4, 5)",
+          "question": "What is the 11th term from the end of the AP 10, 7, 4, …, −62?",
           "options": [
-            "√8",
-            "√10",
-            "√14",
-            "√6"
+            "−32",
+            "−35",
+            "−29",
+            "−20"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Counting backwards from −62 with d = +3: −62 + 10 × 3 = −32."
         },
         {
-          "question": "Find distance between (3, 4) and (5, 6)",
+          "question": "Three numbers in AP are best written as:",
           "options": [
-            "√10",
-            "√8",
-            "√14",
-            "√12"
+            "a, ad, ad²",
+            "a − d, a, a + d",
+            "a, a + 1, a + 2",
+            "a − 1, a, a + 1"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "This symmetric choice makes their sum 3a, so a can be found straight away."
         },
         {
-          "question": "Find distance between (4, 5) and (6, 7)",
+          "question": "The sum of three numbers in AP is 27 and the sum of their squares is 293. What are the numbers?",
           "options": [
-            "√18",
-            "√10",
-            "√12",
-            "√8"
+            "2, 9 and 16",
+            "3, 9 and 15",
+            "5, 9 and 13",
+            "4, 9 and 14"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "3a = 27 gives a = 9. (9 − d)² + 81 + (9 + d)² = 243 + 2d² = 293, so d² = 25 and d = ±5. Check: 16 + 81 + 196 = 293."
         },
         {
-          "question": "Find distance between (5, 6) and (7, 8)",
+          "question": "Four numbers in AP are best written as:",
           "options": [
-            "√8",
-            "√12",
-            "√18",
-            "√6"
+            "a − 3d, a − d, a + d, a + 3d",
+            "a, a + d, a + 2d, a + 3d",
+            "a − 2d, a − d, a + d, a + 2d",
+            "a − 4d, a − 2d, a + 2d, a + 4d"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "These have common difference 2d and sum 4a."
         },
         {
-          "question": "Find distance between (6, 7) and (8, 9)",
+          "question": "Find the sum of all two-digit odd numbers.",
           "options": [
-            "√10",
-            "√18",
-            "√12",
-            "√8"
+            "2500",
+            "2450",
+            "2475",
+            "4950"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "11 + 13 + … + 99 has n = 45 terms. S = 45/2 (11 + 99) = 2475."
         },
         {
-          "question": "Find distance between (7, 8) and (9, 10)",
+          "question": "Find the sum of all multiples of 4 between 10 and 250.",
           "options": [
-            "√12",
-            "√10",
-            "√8",
-            "√6"
+            "7620",
+            "7440",
+            "7800",
+            "7560"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The multiples are 12, 16, …, 248. 248 = 12 + (n − 1)4 gives n = 60. S = 30(12 + 248) = 7800."
         },
         {
-          "question": "Find distance between (8, 9) and (10, 11)",
+          "question": "The sum of the 4th and 8th terms of an AP is 24, and the sum of the 6th and 10th terms is 44. What is the first term?",
           "options": [
-            "√14",
-            "√8",
-            "√6",
-            "√10"
+            "−13",
+            "13",
+            "−8",
+            "5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "2a + 10d = 24 and 2a + 14d = 44 give 4d = 20, d = 5 and a = −13."
         },
         {
-          "question": "Find distance between (9, 10) and (11, 12)",
+          "question": "If the 3rd term of an AP is 16 and the 7th term exceeds the 5th by 12, what is the first term?",
           "options": [
-            "√6",
-            "√8",
-            "√18",
-            "√12"
+            "6",
+            "10",
+            "−2",
+            "4"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2d = 12 gives d = 6, so a = 16 − 12 = 4. The AP is 4, 10, 16, 22, …"
         },
         {
-          "question": "Find distance between (10, 11) and (12, 13)",
+          "question": "If Sₙ denotes the sum of n terms of an AP, which expression gives the nth term?",
           "options": [
-            "√8",
-            "√10",
-            "√6",
-            "√18"
+            "Sₙ + Sₙ₋₁",
+            "Sₙ − Sₙ₋₁",
+            "Sₙ / n",
+            "Sₙ₊₁ − Sₙ₋₁"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "The first n terms minus the first n − 1 terms leaves just the nth term."
         },
         {
-          "question": "Find distance between (11, 12) and (13, 14)",
+          "question": "The sum of the first 7 terms of an AP is 49 and the sum of the first 17 terms is 289. What is the sum of the first n terms?",
           "options": [
-            "√6",
-            "√18",
-            "√14",
-            "√8"
+            "n(n + 1)",
+            "7n",
+            "2n² − n",
+            "n²"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "7/2 (2a + 6d) = 49 gives a + 3d = 7; 17/2 (2a + 16d) = 289 gives a + 8d = 17. So d = 2, a = 1, and Sₙ = n/2 [2 + 2(n − 1)] = n²."
         },
         {
-          "question": "Find distance between (12, 13) and (14, 15)",
+          "question": "If the nth term of an AP is 2n + 1, what is the sum of its first 20 terms?",
           "options": [
-            "√10",
-            "√14",
-            "√8",
-            "√12"
+            "420",
+            "440",
+            "460",
+            "220"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "a₁ = 3 and a₂₀ = 41. S₂₀ = 10(3 + 41) = 440."
         },
         {
-          "question": "Find distance between (13, 14) and (15, 16)",
+          "question": "For which value of k are k + 2, 4k − 6 and 3k − 2 consecutive terms of an AP?",
           "options": [
-            "√8",
-            "√14",
-            "√18",
-            "√12"
+            "3",
+            "2",
+            "4",
+            "5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "2(4k − 6) = (k + 2) + (3k − 2) gives 8k − 12 = 4k, so k = 3. The terms are 5, 6, 7."
         },
         {
-          "question": "Find distance between (14, 15) and (16, 17)",
+          "question": "How many terms of the AP 63, 60, 57, … are needed for a sum of 693?",
           "options": [
-            "√6",
-            "√8",
-            "√14",
-            "√12"
+            "21 only",
+            "22 only",
+            "21 or 22",
+            "11 or 42"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "n/2 [126 − 3(n − 1)] = 693 gives n² − 43n + 462 = 0 = (n − 21)(n − 22). The 22nd term is 0, so both sums are 693."
         },
         {
-          "question": "Find distance between (15, 16) and (17, 18)",
+          "question": "The first term of an AP is 5, the last term is 45 and the sum is 400. What is the common difference?",
           "options": [
-            "√14",
-            "√18",
-            "√12",
-            "√8"
+            "8/3",
+            "3",
+            "5/2",
+            "2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "n/2 (5 + 45) = 400 gives n = 16. Then 45 = 5 + 15d, so d = 40/15 = 8/3."
         },
         {
-          "question": "Find distance between (16, 17) and (18, 19)",
+          "question": "The sum of the first 15 multiples of 8 is:",
           "options": [
-            "√6",
-            "√10",
-            "√8",
-            "√12"
+            "120",
+            "1920",
+            "900",
+            "960"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "8 + 16 + … + 120 = 15/2 (8 + 120) = 960."
         },
         {
-          "question": "Find distance between (17, 18) and (19, 20)",
+          "question": "If the sum of the first n terms of an AP is 3n² + n, what is its 2nd term?",
           "options": [
-            "√18",
-            "√8",
-            "√10",
-            "√14"
+            "14",
+            "10",
+            "4",
+            "6"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "S₁ = 4 and S₂ = 14, so a₂ = 14 − 4 = 10. (d = 6.)"
         },
         {
-          "question": "Find distance between (18, 19) and (20, 21)",
+          "question": "An AP has a = 12, d = −3. Which is the first negative term?",
           "options": [
-            "√18",
-            "√12",
-            "√8",
-            "√10"
+            "5th term, 0",
+            "4th term, 3",
+            "6th term, −3",
+            "7th term, −6"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "12, 9, 6, 3, 0, −3: the 6th term is the first below zero."
         },
         {
-          "question": "Find distance between (19, 20) and (21, 22)",
+          "question": "If the 10th term of an AP is 52 and the 16th term is 82, what is the 32nd term?",
           "options": [
-            "√10",
-            "√14",
-            "√18",
-            "√8"
+            "157",
+            "162",
+            "167",
+            "152"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "6d = 30, so d = 5 and a = 52 − 45 = 7. a₃₂ = 7 + 31 × 5 = 162."
         },
         {
-          "question": "Find distance between (20, 21) and (22, 23)",
+          "question": "How many terms of the AP −6, −11/2, −5, … give a sum of −25?",
           "options": [
-            "√8",
-            "√10",
-            "√6",
-            "√12"
+            "5 or 20",
+            "5 only",
+            "20 only",
+            "10 or 15"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "d = 1/2. n/2 [−12 + (n − 1)/2] = −25 gives n² − 25n + 100 = 0 = (n − 5)(n − 20)."
         },
         {
-          "question": "Find distance between (21, 22) and (23, 24)",
+          "question": "Which of these could be the sum of the first n terms of an AP for all n?",
           "options": [
-            "√18",
-            "√8",
-            "√10",
-            "√12"
+            "Sₙ = 2ⁿ + 3n",
+            "Sₙ = n³ + n",
+            "Sₙ = 1/n + 2n",
+            "Sₙ = 2n² + 3n"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The sum of an AP is always of the form An² + Bn (a quadratic in n with no constant term)."
         },
         {
-          "question": "Find distance between (22, 23) and (24, 25)",
+          "question": "Find the sum of the first 51 terms of an AP whose 2nd and 3rd terms are 14 and 18.",
           "options": [
-            "√10",
-            "√14",
-            "√8",
-            "√18"
+            "5508",
+            "5712",
+            "5610",
+            "2805"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "d = 4 and a = 10. S₅₁ = 51/2 [20 + 50 × 4] = 51 × 110 = 5610."
         },
         {
-          "question": "Find distance between (23, 24) and (25, 26)",
+          "question": "The 4th term of an AP is zero. Which is true?",
           "options": [
-            "√6",
-            "√14",
-            "√12",
-            "√8"
+            "The 25th term is three times the 11th term",
+            "The 25th term is twice the 11th term",
+            "The 11th term is zero too",
+            "Every term after the 4th is zero"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a + 3d = 0 gives a = −3d. Then a₁₁ = 7d and a₂₅ = 21d = 3 × a₁₁."
         },
         {
-          "question": "Find distance between (24, 25) and (26, 27)",
+          "question": "If the sum of the first 14 terms of an AP is 1050 and its first term is 10, what is its 20th term?",
           "options": [
-            "√8",
-            "√6",
-            "√18",
-            "√12"
+            "190",
+            "200",
+            "210",
+            "180"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "7(20 + 13d) = 1050 gives 13d = 130, d = 10. a₂₀ = 10 + 19 × 10 = 200."
         }
       ]
     },
     {
       "week": 22,
-      "topic": "Coordinate Geometry - Section Formula",
+      "topic": "Triangles - Similar Figures",
       "questions": [
         {
-          "question": "Find the coordinates of the point dividing the join of (5, 2) and (0, 12) internally in the ratio 4:1.",
+          "question": "Two figures are similar if they have:",
           "options": [
-            "(3, 11)",
-            "(4, 7)",
-            "(1, 10)",
-            "(4, 13)"
+            "the same size and exactly the same shape",
+            "the same area but possibly a different shape",
+            "the same shape, but not necessarily the same size",
+            "the same perimeter and also the same area"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Similar figures are enlargements or reductions of each other. Congruent figures also have the same size."
         },
         {
-          "question": "Point P divides the segment from (2, 4) to (6, -4) in the ratio 3:1 internally. Find P.",
+          "question": "Which pair of figures is always similar?",
           "options": [
-            "(9, -4)",
-            "(1, 0)",
-            "(5, -2)",
-            "(8, 0)"
+            "Any two circles",
+            "Any two rectangles",
+            "Any two triangles",
+            "Any two rhombuses"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "All circles have the same shape. Rectangles and rhombuses can differ in proportions or angles."
         },
         {
-          "question": "The point dividing (4, 12) and (-12, 8) in ratio 3:1 is:",
+          "question": "Which pair of triangles is always similar?",
           "options": [
-            "(-9, 8)",
-            "(-8, 9)",
-            "(-11, 6)",
-            "(-6, 13)"
+            "Any two isosceles triangles",
+            "Any two right triangles",
+            "Any two scalene triangles",
+            "Any two equilateral triangles"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "All equilateral triangles have angles of 60° and sides in the ratio 1 : 1 : 1."
         },
         {
-          "question": "What are the coordinates of the point that divides (8, -5) and (8, 5) in the ratio 4:1?",
+          "question": "All squares are:",
           "options": [
-            "(10, 6)",
-            "(4, 0)",
-            "(8, 3)",
-            "(7, 1)"
+            "congruent",
+            "similar",
+            "neither similar nor congruent",
+            "similar only if their areas are equal"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Every square has 90° angles and equal sides, so any two are in proportion."
         },
         {
-          "question": "In what point does the ratio 4:2 divide the join of (11, 12) and (8, 9)?",
+          "question": "All congruent figures are similar, but similar figures:",
           "options": [
-            "(10, 7)",
-            "(9, 10)",
-            "(10, 11)",
-            "(13, 12)"
+            "are always congruent",
+            "never have equal angles",
+            "must have equal areas",
+            "need not be congruent"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Congruent figures are similar with scale factor 1."
         },
         {
-          "question": "Find the coordinates of the point dividing the join of (8, 9) and (-2, -6) internally in the ratio 6:4.",
+          "question": "Two polygons with the same number of sides are similar if:",
           "options": [
-            "(2, 0)",
-            "(3, -2)",
-            "(1, -2)",
-            "(-2, -1)"
+            "corresponding angles are equal, whatever the side lengths",
+            "corresponding angles are equal and corresponding sides are in the same ratio",
+            "corresponding sides are in the same ratio, whatever the angles",
+            "they have the same perimeter and the same number of sides"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "For polygons in general, both conditions are needed. (For triangles, one condition implies the other.)"
         },
         {
-          "question": "Point P divides the segment from (-3, 5) to (11, 5) in the ratio 3:4 internally. Find P.",
+          "question": "A square and a rectangle (not a square) both have all angles equal to 90°. Are they similar?",
           "options": [
-            "(2, 8)",
-            "(4, 3)",
-            "(0, 2)",
-            "(3, 5)"
+            "No, because their sides are not in the same ratio",
+            "Yes, because their angles are equal",
+            "Yes, because both have four sides",
+            "No, because their angles are different"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Equal angles alone are not enough for quadrilaterals."
         },
         {
-          "question": "The point dividing (2, 10) and (-7, 4) in ratio 2:1 is:",
+          "question": "A square and a rhombus (not a square) have sides in the same ratio. Are they similar?",
           "options": [
-            "(-8, 3)",
-            "(-6, 8)",
-            "(-7, 7)",
-            "(-4, 6)"
+            "Yes, because their sides are proportional",
+            "Yes, because both are parallelograms",
+            "No, because their angles are not equal",
+            "No, because their sides are different"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "A rhombus can have angles such as 60° and 120°, so proportional sides alone are not enough."
         },
         {
-          "question": "What are the coordinates of the point that divides (1, 1) and (11, 11) in the ratio 4:6?",
+          "question": "Quadrilateral PQRS ~ ABCD with PQ = 6 cm and AB = 4 cm. If QR = 9 cm, what is BC?",
           "options": [
-            "(2, 8)",
-            "(5, 5)",
-            "(9, 6)",
-            "(7, 1)"
+            "6 cm",
+            "13.5 cm",
+            "4 cm",
+            "7 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Scale factor ABCD : PQRS = 4/6 = 2/3. BC = 9 × 2/3 = 6 cm."
         },
         {
-          "question": "In what point does the ratio 3:6 divide the join of (9, 5) and (-6, -7)?",
+          "question": "A photograph 10 cm × 15 cm is enlarged so that its shorter side becomes 25 cm. What is the longer side?",
           "options": [
-            "(7, -1)",
-            "(7, 5)",
-            "(5, -2)",
-            "(4, 1)"
+            "30 cm",
+            "40 cm",
+            "35 cm",
+            "37.5 cm"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Scale factor = 25/10 = 2.5. Longer side = 15 × 2.5 = 37.5 cm."
         },
         {
-          "question": "Find the coordinates of the point dividing the join of (12, 0) and (6, 9) internally in the ratio 3:6.",
+          "question": "Two similar triangles have corresponding sides 4 cm and 10 cm. What is the ratio of their perimeters?",
           "options": [
-            "(10, 3)",
-            "(11, 0)",
-            "(12, 4)",
-            "(7, 7)"
+            "4 : 25",
+            "2 : 5",
+            "16 : 100",
+            "5 : 2"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Perimeters are in the same ratio as corresponding sides: 4 : 10 = 2 : 5."
         },
         {
-          "question": "Point P divides the segment from (11, 1) to (1, 11) in the ratio 2:3 internally. Find P.",
+          "question": "A map uses the scale 1 : 50000. Two towns are 6 cm apart on the map. What is the real distance?",
           "options": [
-            "(7, 5)",
-            "(9, 6)",
-            "(4, 3)",
-            "(5, 2)"
+            "30 km",
+            "300 m",
+            "3 km",
+            "0.3 km"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "6 cm × 50000 = 300000 cm = 3000 m = 3 km. The map and the land are similar figures."
         },
         {
-          "question": "The point dividing (-1, 2) and (-7, -10) in ratio 1:2 is:",
+          "question": "Which statement about similar figures is false?",
           "options": [
-            "(-4, 0)",
-            "(-1, 1)",
-            "(-3, -2)",
-            "(-4, -5)"
+            "All circles are similar",
+            "All rectangles are similar",
+            "All squares are similar",
+            "All equilateral triangles are similar"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "A 1 × 1 rectangle and a 1 × 3 rectangle have equal angles but different shapes."
         },
         {
-          "question": "What are the coordinates of the point that divides (5, 5) and (2, 11) in the ratio 6:3?",
+          "question": "Two polygons are similar with scale factor 3. A side of the smaller one is 5 cm. What is the corresponding side of the larger one?",
           "options": [
-            "(4, 7)",
-            "(1, 7)",
-            "(3, 9)",
-            "(-1, 10)"
+            "15 cm",
+            "8 cm",
+            "5/3 cm",
+            "45 cm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Multiply by the scale factor: 5 × 3 = 15 cm."
         },
         {
-          "question": "In what point does the ratio 6:2 divide the join of (11, -10) and (7, -10)?",
+          "question": "In similar triangles ABC and DEF, ∠A = 50° and ∠B = 70°. What is ∠F?",
           "options": [
-            "(7, -7)",
-            "(6, -13)",
-            "(6, -9)",
-            "(8, -10)"
+            "50°",
+            "70°",
+            "120°",
+            "60°"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Corresponding angles are equal, so ∠F = ∠C = 180° − 50° − 70° = 60°."
         },
         {
-          "question": "Find the coordinates of the point dividing the join of (11, 11) and (-9, 7) internally in the ratio 3:1.",
+          "question": "The notation △ABC ~ △PQR tells you that:",
           "options": [
-            "(-4, 8)",
-            "(-5, 6)",
-            "(-3, 12)",
-            "(-1, 5)"
+            "A corresponds to R, B to Q and C to P",
+            "the triangles are congruent",
+            "A corresponds to P, B to Q and C to R",
+            "AB = PQ, BC = QR and CA = RP"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The order of the letters fixes which vertices correspond."
         },
         {
-          "question": "Point P divides the segment from (8, -9) to (-12, -5) in the ratio 3:1 internally. Find P.",
+          "question": "If △ABC ~ △PQR, which ratio is correct?",
           "options": [
-            "(-5, -9)",
-            "(-7, -6)",
-            "(-6, -10)",
-            "(-9, -9)"
+            "AB/PQ = BC/QR = CA/RP",
+            "AB/QR = BC/RP = CA/PQ",
+            "AB/PQ = BC/RP = CA/QR",
+            "AB × PQ = BC × QR"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Corresponding sides join corresponding vertices: AB ↔ PQ, BC ↔ QR, CA ↔ RP."
         },
         {
-          "question": "The point dividing (-12, 1) and (9, -6) in ratio 6:1 is:",
+          "question": "△ABC ~ △DEF with AB = 3 cm, BC = 4 cm, CA = 5 cm and DE = 6 cm. What is EF?",
           "options": [
-            "(9, -4)",
-            "(6, -5)",
-            "(2, -6)",
-            "(3, -2)"
+            "7 cm",
+            "8 cm",
+            "10 cm",
+            "12 cm"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Scale factor = 6/3 = 2, so EF = 2 × BC = 8 cm."
         },
         {
-          "question": "What are the coordinates of the point that divides (-8, -11) and (-2, 1) in the ratio 3:6?",
+          "question": "In the same pair (AB = 3, BC = 4, CA = 5, DE = 6), what is FD?",
           "options": [
-            "(-6, -7)",
-            "(-3, -10)",
-            "(-9, -10)",
-            "(-8, -9)"
+            "8 cm",
+            "6 cm",
+            "9 cm",
+            "10 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "FD corresponds to CA: 2 × 5 = 10 cm."
         },
         {
-          "question": "Find the point dividing (-6, 7) and (7, -4) externally in ratio 4:3.",
+          "question": "A model car is made at a scale of 1 : 20. The real car is 4 m long. How long is the model?",
           "options": [
-            "(44, -36)",
-            "(47, -42)",
-            "(46, -37)",
-            "(45, -38)"
+            "80 cm",
+            "2 cm",
+            "20 cm",
+            "8 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "400 cm ÷ 20 = 20 cm."
         },
         {
-          "question": "Find the point dividing (8, 1) and (-4, -1) externally in ratio 5:3.",
+          "question": "Two similar rectangles have lengths 8 cm and 12 cm. The smaller has width 6 cm. What is the larger one's width?",
           "options": [
-            "(-25, -7)",
-            "(-21, 1)",
-            "(-27, 1)",
-            "(-22, -4)"
+            "9 cm",
+            "10 cm",
+            "4 cm",
+            "18 cm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Scale factor = 12/8 = 3/2. Width = 6 × 3/2 = 9 cm."
         },
         {
-          "question": "Find the point dividing (2, -1) and (-5, 0) externally in ratio 3:2.",
+          "question": "Are two right triangles always similar?",
           "options": [
-            "(-21, 1)",
-            "(-19, 2)",
-            "(-24, -1)",
-            "(-21, -3)"
+            "Yes, because both have a 90° angle",
+            "No, the other two angles may differ",
+            "Yes, because all triangles are similar",
+            "No, because right triangles are never similar"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "A 30°-60°-90° triangle and a 45°-45°-90° triangle are both right triangles but not similar."
         },
         {
-          "question": "Find the point dividing (5, 7) and (-6, -1) externally in ratio 3:2.",
+          "question": "A tree's shadow and a pole's shadow are measured at the same time. Why are the two triangles formed similar?",
           "options": [
-            "(-30, -12)",
-            "(-26, -16)",
-            "(-30, -19)",
-            "(-28, -17)"
+            "The tree and the pole have the same height",
+            "The shadows have the same length",
+            "Both triangles have the same area",
+            "The sun's rays meet the ground at the same angle"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "Both triangles have a right angle and the same angle of elevation of the sun, so their angles are equal."
         },
         {
-          "question": "Find the point dividing (4, -1) and (-6, -7) externally in ratio 3:1.",
+          "question": "Two regular hexagons have sides 3 cm and 5 cm. Which statement is true?",
           "options": [
-            "(-10, -13)",
-            "(-10, -9)",
-            "(-11, -10)",
-            "(-14, -9)"
+            "They are similar with scale factor 5/3",
+            "They are congruent",
+            "They are not similar",
+            "They are similar with scale factor 2"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "All regular polygons with the same number of sides are similar: equal angles (120°) and proportional sides."
         },
         {
-          "question": "Find the point dividing (6, 6) and (-4, -1) externally in ratio 4:2.",
+          "question": "If two triangles are similar with ratio of sides 1 : 1, they are:",
           "options": [
-            "(-14, -8)",
-            "(-11, -6)",
-            "(-17, -11)",
-            "(-19, -5)"
+            "not similar",
+            "right triangles",
+            "congruent",
+            "always equilateral"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "Scale factor 1 means equal corresponding sides, which is congruence."
         }
       ]
     },
     {
       "week": 23,
-      "topic": "Coordinate Geometry - Midpoint and Area",
+      "topic": "Triangles - Basic Proportionality Theorem",
       "questions": [
         {
-          "question": "Find the midpoint of the line segment joining (8, 1) and (4, 7).",
+          "question": "The Basic Proportionality Theorem states that if a line is drawn parallel to one side of a triangle intersecting the other two sides at distinct points, then:",
           "options": [
-            "(5, 2)",
-            "(8, 6)",
-            "(4, 5)",
-            "(6, 4)"
+            "the line is half the length of the third side",
+            "the triangle is divided into two equal areas",
+            "the other two sides are divided in the same ratio",
+            "the two sides cut are equal in length"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "If DE ∥ BC in △ABC, then AD/DB = AE/EC."
         },
         {
-          "question": "Find the midpoint of the line segment joining (-8, -2) and (-4, 10).",
+          "question": "The Basic Proportionality Theorem is also known as:",
           "options": [
-            "(-6, 4)",
-            "(-7, 3)",
-            "(-5, 2)",
-            "(-5, 3)"
+            "Thales' theorem",
+            "Pythagoras' theorem",
+            "Euclid's theorem",
+            "the midpoint theorem"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "It is named after the Greek mathematician Thales."
         },
         {
-          "question": "Find the midpoint of the line segment joining (2, -9) and (8, 7).",
+          "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 1.5 cm, DB = 3 cm and AE = 1 cm, what is EC?",
           "options": [
-            "(5, -1)",
-            "(7, 1)",
-            "(6, -3)",
-            "(4, 0)"
+            "4.5 cm",
+            "1.5 cm",
+            "3 cm",
+            "2 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "AD/DB = AE/EC gives 1.5/3 = 1/EC, so EC = 2 cm."
         },
         {
-          "question": "Find the midpoint of the line segment joining (9, 0) and (-5, 2).",
+          "question": "In △ABC, DE ∥ BC. If AD = 4 cm, DB = 6 cm and AE = 5 cm, what is EC?",
           "options": [
-            "(4, -1)",
-            "(4, 2)",
-            "(2, 1)",
-            "(3, 2)"
+            "4.8 cm",
+            "7.5 cm",
+            "3 cm",
+            "8 cm"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "4/6 = 5/EC gives EC = 30/4 = 7.5 cm."
         },
         {
-          "question": "Find the midpoint of the line segment joining (-4, -10) and (4, 0).",
+          "question": "In △ABC, DE ∥ BC, AD = x, DB = x − 2, AE = x + 2 and EC = x − 1. What is x?",
           "options": [
-            "(0, -5)",
-            "(2, -3)",
-            "(-2, -6)",
-            "(2, -6)"
+            "2",
+            "3",
+            "4",
+            "5"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "x/(x − 2) = (x + 2)/(x − 1) gives x² − x = x² − 4, so x = 4."
         },
         {
-          "question": "Find the midpoint of the line segment joining (-1, -8) and (1, 4).",
+          "question": "The converse of the Basic Proportionality Theorem says that if a line divides two sides of a triangle in the same ratio, then:",
           "options": [
-            "(1, 0)",
-            "(1, -1)",
-            "(-1, -3)",
-            "(0, -2)"
+            "the line bisects the third side",
+            "the line is parallel to the third side",
+            "the line is perpendicular to the third side",
+            "the triangle is isosceles"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "If AD/DB = AE/EC, then DE ∥ BC."
         },
         {
-          "question": "Find the midpoint of the line segment joining (-1, 10) and (-9, -8).",
+          "question": "In △PQR, E and F lie on PQ and PR. PE = 3.9 cm, EQ = 3 cm, PF = 3.6 cm, FR = 2.4 cm. Is EF ∥ QR?",
           "options": [
-            "(-6, -1)",
-            "(-3, 3)",
-            "(-5, 1)",
-            "(-6, 3)"
+            "No, since 3.9/3 = 1.3 but 3.6/2.4 = 1.5",
+            "Yes, since both ratios equal 1.3",
+            "Yes, since both ratios equal 1.5",
+            "No, since EQ is shorter than FR"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The ratios differ, so by the converse EF is not parallel to QR."
         },
         {
-          "question": "Find the midpoint of the line segment joining (6, 0) and (-8, 2).",
+          "question": "In △PQR, PE = 4 cm, QE = 4.5 cm, PF = 8 cm, RF = 9 cm (E on PQ, F on PR). Is EF ∥ QR?",
           "options": [
-            "(-2, 3)",
-            "(-1, 1)",
-            "(-3, 0)",
-            "(0, 0)"
+            "No, since PE = 4 cm but PF = 8 cm",
+            "No, since QE = 4.5 cm but RF = 9 cm",
+            "Yes, since PE + QE is about PF",
+            "Yes, since both ratios equal 8/9"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "PE/EQ = 4/4.5 = 8/9 and PF/FR = 8/9. The ratios are equal, so EF ∥ QR."
         },
         {
-          "question": "Find the midpoint of the line segment joining (3, 7) and (5, 7).",
+          "question": "In △PQR, PQ = 1.28 cm, PR = 2.56 cm, PE = 0.18 cm, PF = 0.36 cm (E on PQ, F on PR). Is EF ∥ QR?",
           "options": [
-            "(4, 7)",
-            "(5, 5)",
-            "(2, 9)",
-            "(3, 6)"
+            "No, since PE ≠ PF",
+            "No, since PR is twice PQ",
+            "Yes, since PE/PQ = PF/PR = 9/64",
+            "Yes, since PE + PF = 0.54 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "0.18/1.28 = 0.36/2.56 = 9/64. Equal ratios mean EF ∥ QR."
         },
         {
-          "question": "Find the midpoint of the line segment joining (-2, -10) and (-4, 8).",
+          "question": "If DE ∥ BC in △ABC, which ratio is also true?",
           "options": [
-            "(-3, -1)",
-            "(-5, 1)",
-            "(-1, 0)",
-            "(-5, -3)"
+            "AD/AB = AE/AC",
+            "AD/AC = AE/AB",
+            "AD/DE = AB/AC",
+            "DB/AD = AC/AE"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "From AD/DB = AE/EC, adding 1 to the reciprocals gives AB/AD = AC/AE."
         },
         {
-          "question": "Find the midpoint of the line segment joining (-10, -1) and (4, 7).",
+          "question": "In △ABC, DE ∥ BC with AD/DB = 2/3. If AC = 10 cm, what is AE?",
           "options": [
-            "(-1, 4)",
-            "(-3, 3)",
-            "(-4, 2)",
-            "(-1, 5)"
+            "6 cm",
+            "4 cm",
+            "5 cm",
+            "20/3 cm"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "AE/AC = AD/AB = 2/5, so AE = 4 cm."
         },
         {
-          "question": "Find the midpoint of the line segment joining (8, 9) and (0, -3).",
+          "question": "The line joining the midpoints of two sides of a triangle is parallel to the third side. This follows from:",
           "options": [
-            "(5, 2)",
-            "(3, 5)",
-            "(4, 3)",
-            "(5, 4)"
+            "Pythagoras' theorem for right triangles",
+            "the angle-sum property of a triangle",
+            "the SSS congruence rule for triangles",
+            "the converse of the Basic Proportionality Theorem"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "Midpoints divide both sides in the ratio 1 : 1, so the line is parallel to the third side."
         },
         {
-          "question": "Find the midpoint of the line segment joining (7, 3) and (3, 7).",
+          "question": "A line through the midpoint of one side of a triangle, parallel to another side, bisects the third side. Which theorem proves this?",
           "options": [
-            "(3, 7)",
-            "(5, 5)",
-            "(4, 7)",
-            "(4, 6)"
+            "The converse of Pythagoras' theorem",
+            "The SAS similarity criterion",
+            "The Basic Proportionality Theorem",
+            "The angle bisector theorem"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "AD/DB = 1 forces AE/EC = 1."
         },
         {
-          "question": "Find the midpoint of the line segment joining (6, 5) and (4, -7).",
+          "question": "ABCD is a trapezium with AB ∥ DC, and its diagonals meet at O. Which is true?",
           "options": [
-            "(5, -1)",
-            "(6, 1)",
-            "(7, 0)",
-            "(4, 0)"
+            "AO/BO = CO/DO",
+            "AO = CO",
+            "AO/CO = DO/AO",
+            "AO × BO = CO × DO"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "△AOB ~ △COD (alternate angles), so AO/CO = BO/DO, which rearranges to AO/BO = CO/DO."
         },
         {
-          "question": "Find the midpoint of the line segment joining (10, 5) and (4, -5).",
+          "question": "In trapezium ABCD (AB ∥ DC), a line EF ∥ AB meets AD at E and BC at F. If AE/ED = 2/3, what is BF/FC?",
           "options": [
-            "(7, 0)",
-            "(8, -1)",
-            "(6, 2)",
-            "(6, -2)"
+            "3/2",
+            "2/3",
+            "2/5",
+            "3/5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Draw the diagonal AC and apply the theorem in both triangles: AE/ED = AG/GC = BF/FC."
         },
         {
-          "question": "Find the midpoint of the line segment joining (8, 5) and (-2, -9).",
+          "question": "In △ABC, DE ∥ BC with AD = 2 cm and AB = 6 cm. What fraction of AC is AE?",
           "options": [
-            "(1, -3)",
-            "(4, -4)",
-            "(1, -1)",
-            "(3, -2)"
+            "1/2",
+            "2/3",
+            "1/4",
+            "1/3"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "AE/AC = AD/AB = 2/6 = 1/3."
         },
         {
-          "question": "Find the area of the triangle with vertices (-6, -6), (0, -4), and (4, -4).",
+          "question": "In △ABC, DE ∥ BC, AD = 3 cm, DB = 5 cm and EC = 7.5 cm. What is AE?",
           "options": [
-            "5 sq units",
-            "7 sq units",
-            "4 sq units",
-            "10 sq units"
+            "4.5 cm",
+            "12.5 cm",
+            "5 cm",
+            "3.5 cm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "3/5 = AE/7.5 gives AE = 4.5 cm."
         },
         {
-          "question": "Find the area of the triangle with vertices (-6, -3), (5, 6), and (8, 5).",
+          "question": "In △ABC, D and E are points on AB and AC with AD = 6, DB = 9, AE = 8, EC = 12. Which is true?",
           "options": [
-            "13 sq units",
-            "19 sq units",
-            "23 sq units",
-            "20 sq units"
+            "DE ⊥ BC",
+            "DE = BC",
+            "DE ∥ BC",
+            "D and E are midpoints"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "6/9 = 8/12 = 2/3, so by the converse, DE ∥ BC."
         },
         {
-          "question": "Find the area of the triangle with vertices (-1, 8), (-3, 4), and (-3, -4).",
+          "question": "In △ABC, AD = 2.5 cm, DB = 3 cm, AE = 3.5 cm and EC = 4.2 cm (D on AB, E on AC). Is DE ∥ BC?",
           "options": [
-            "8 sq units",
-            "5 sq units",
-            "4 sq units",
-            "14 sq units"
+            "No, since 2.5 ≠ 3.5",
+            "No, since 3 ≠ 4.2",
+            "Yes, since both ratios equal 5/6",
+            "Yes, since AD + AE = 6 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "2.5/3 = 5/6 and 3.5/4.2 = 5/6."
         },
         {
-          "question": "Find the area of the triangle with vertices (5, 1), (7, -6), and (3, 0).",
+          "question": "In △ABC, a line parallel to BC cuts AB at D so that AD = DB. What can be said about where it meets AC?",
           "options": [
-            "5 sq units",
-            "14 sq units",
-            "8 sq units",
-            "4 sq units"
+            "It meets AC at its midpoint",
+            "It meets AC at C",
+            "It never meets AC",
+            "It meets AC one-third of the way along"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "AD/DB = 1, so AE/EC = 1."
         },
         {
-          "question": "Find the area of the triangle with vertices (2, 4), (0, 4), and (3, -5).",
+          "question": "In the proof of the Basic Proportionality Theorem, which fact about triangles is used?",
           "options": [
-            "8 sq units",
-            "9 sq units",
-            "7 sq units",
-            "4 sq units"
+            "The angles of any triangle always add up to 180°",
+            "The longest side is always opposite the largest angle",
+            "Congruent triangles always have equal perimeters",
+            "Triangles on the same base between the same parallels have equal areas"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "The proof compares the areas of △BDE and △DEC, which share the base DE and lie between DE and BC."
         },
         {
-          "question": "Find the area of the triangle with vertices (6, 1), (-6, 5), and (7, -4).",
+          "question": "In △ABC, DE ∥ BC and AD : DB = 3 : 1. If AE = 6 cm, what is AC?",
           "options": [
-            "25 sq units",
-            "27 sq units",
-            "31 sq units",
-            "28 sq units"
+            "2 cm",
+            "8 cm",
+            "9 cm",
+            "24 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "AE/EC = 3, so EC = 2 cm and AC = 6 + 2 = 8 cm."
         },
         {
-          "question": "Find the area of the triangle with vertices (2, 5), (-5, -8), and (-5, 0).",
+          "question": "In △ABC, DE ∥ BC. If AD = 8 cm, AB = 12 cm and AE = 12 cm, what is CE?",
           "options": [
-            "32 sq units",
-            "28 sq units",
-            "34 sq units",
-            "31 sq units"
+            "18 cm",
+            "4 cm",
+            "8 cm",
+            "6 cm"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "AD/AB = AE/AC gives 8/12 = 12/AC, so AC = 18 cm and CE = 6 cm."
         },
         {
-          "question": "Find the area of the triangle with vertices (7, -5), (1, 5), and (-6, -5).",
+          "question": "O is any point inside △PQR. D, E and F are on OP, OQ and OR so that DE ∥ PQ and EF ∥ QR. Which is true?",
           "options": [
-            "66 sq units",
-            "65 sq units",
-            "63 sq units",
-            "67 sq units"
+            "DF ⊥ PR",
+            "DF ∥ PR",
+            "DE = EF",
+            "DF = PR"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "BPT in △OPQ gives OD/DP = OE/EQ, and in △OQR gives OE/EQ = OF/FR. So OD/DP = OF/FR, and by the converse DF ∥ PR."
         },
         {
-          "question": "Find the area of the triangle with vertices (-3, -3), (2, 5), and (6, -1).",
+          "question": "Which of these is not a valid use of the Basic Proportionality Theorem?",
           "options": [
-            "30 sq units",
-            "37 sq units",
-            "31 sq units",
-            "35 sq units"
+            "Finding the third side of a right triangle from two sides",
+            "Finding EC when DE ∥ BC and AD, DB, AE are known",
+            "Proving the midpoint line is parallel to the base",
+            "Showing a line through a trapezium divides the legs proportionally"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Finding a side of a right triangle uses Pythagoras' theorem, not proportionality."
         }
       ]
     },
     {
       "week": 24,
-      "topic": "Coordinate Geometry - Mixed",
+      "topic": "Triangles - Criteria for Similarity (AA, SSS, SAS)",
       "questions": [
         {
-          "question": "Find the distance between the points (4, -8) and (10, -8).",
+          "question": "If two angles of one triangle equal two angles of another, the triangles are similar by:",
+          "options": [
+            "the SSS criterion",
+            "the SAS criterion",
+            "the RHS criterion",
+            "the AA criterion"
+          ],
+          "answer": "D",
+          "explanation": "The third angles are then equal too (angle sum 180°), so this is the AAA criterion in short form."
+        },
+        {
+          "question": "If the sides of one triangle are proportional to the sides of another, the triangles are similar by:",
+          "options": [
+            "the AA criterion",
+            "the SAS criterion",
+            "the SSS criterion",
+            "the ASA criterion"
+          ],
+          "answer": "C",
+          "explanation": "AB/DE = BC/EF = CA/FD implies △ABC ~ △DEF."
+        },
+        {
+          "question": "If one angle of a triangle equals one angle of another and the sides including these angles are proportional, the triangles are similar by:",
+          "options": [
+            "the SAS criterion",
+            "the SSS criterion",
+            "the AA criterion",
+            "the RHS criterion"
+          ],
+          "answer": "A",
+          "explanation": "For example, ∠A = ∠D and AB/DE = AC/DF gives △ABC ~ △DEF."
+        },
+        {
+          "question": "In △ABC and △PQR, ∠A = 60°, ∠B = 80°, ∠P = 60° and ∠Q = 80°. Which is true?",
+          "options": [
+            "△ABC ~ △QRP by AA",
+            "△ABC ~ △PQR by AA",
+            "△ABC ≅ △PQR by ASA",
+            "The triangles are not similar"
+          ],
+          "answer": "B",
+          "explanation": "Two pairs of equal angles, matched A ↔ P and B ↔ Q."
+        },
+        {
+          "question": "△ABC has sides 2, 2.5, 3 cm and △DEF has sides 4, 5, 6 cm, with AB = 2, BC = 2.5, CA = 3 and DE = 4, EF = 5, FD = 6. Which is true?",
+          "options": [
+            "△ABC ~ △EFD by SSS",
+            "△ABC ≅ △DEF",
+            "The triangles are not similar",
+            "△ABC ~ △DEF by SSS"
+          ],
+          "answer": "D",
+          "explanation": "2/4 = 2.5/5 = 3/6 = 1/2."
+        },
+        {
+          "question": "△LMP has LM = 2.7, MP = 2, PL = 3 and △DEF has DE = 4, EF = 5, FD = 6. Are they similar?",
+          "options": [
+            "Yes, by SSS with all ratios equal to 1/2",
+            "Yes, by AA, as two angles must match",
+            "No, because the side ratios are not all equal",
+            "Yes, by SAS, as two sides are in ratio"
+          ],
+          "answer": "C",
+          "explanation": "Sorting the sides: 2, 2.7, 3 against 4, 5, 6 gives 1/2, 0.54 and 1/2. The ratios are not all equal."
+        },
+        {
+          "question": "In △PQR, ∠P = 70°, PQ = 2.5 cm, PR = 5 cm. In △LMN, ∠L = 70°, LM = 5 cm, LN = 10 cm. Which is true?",
+          "options": [
+            "△PQR ~ △LMN by SAS",
+            "△PQR ~ △LMN by SSS",
+            "△PQR ≅ △LMN by SAS",
+            "They are not similar"
+          ],
+          "answer": "A",
+          "explanation": "∠P = ∠L, and PQ/LM = PR/LN = 1/2."
+        },
+        {
+          "question": "In △ABC, ∠A = 80°, AB = 2, AC = 3. In △DEF, ∠D = 70°, DE = 4, DF = 6. Are they similar?",
+          "options": [
+            "Yes, by SAS with the sides in ratio 1/2",
+            "No, because the included angles are not equal",
+            "Yes, by SSS, as all three sides match",
+            "Yes, by AA, as the angles are close"
+          ],
+          "answer": "B",
+          "explanation": "The sides are proportional, but SAS needs the included angles to be equal too."
+        },
+        {
+          "question": "Why is 'AA' enough for triangles but not for quadrilaterals?",
+          "options": [
+            "Quadrilaterals have no angles that can be compared",
+            "Triangles always have three equal sides anyway",
+            "AA is in fact not enough for triangles either",
+            "In a triangle two angles fix the third, and equal angles force proportional sides"
+          ],
+          "answer": "D",
+          "explanation": "For triangles, equal angles guarantee proportional sides. A rectangle and a square show this fails for quadrilaterals."
+        },
+        {
+          "question": "In the figure, △ODC ~ △OBA, ∠BOC = 125° and ∠CDO = 70°. What is ∠OAB?",
+          "options": [
+            "55°",
+            "70°",
+            "125°",
+            "35°"
+          ],
+          "answer": "A",
+          "explanation": "∠DOC = 180° − 125° = 55°, so ∠DCO = 180° − 70° − 55° = 55°. Corresponding angle ∠OAB = ∠OCD = 55°."
+        },
+        {
+          "question": "Diagonals AC and BD of trapezium ABCD (AB ∥ DC) meet at O. By which criterion is △AOB ~ △COD?",
+          "options": [
+            "SSS, using equal diagonals",
+            "SAS, using equal sides",
+            "AA, using alternate angles",
+            "RHS, using right angles"
+          ],
+          "answer": "C",
+          "explanation": "∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles), so the triangles are similar."
+        },
+        {
+          "question": "A girl 90 cm tall walks away from a lamp-post 3.6 m high at 1.2 m/s. How long is her shadow after 4 seconds?",
+          "options": [
+            "4.8 m",
+            "1.2 m",
+            "1.6 m",
+            "2.4 m"
+          ],
+          "answer": "C",
+          "explanation": "She is 4.8 m from the post. With shadow x: 0.9/x = 3.6/(4.8 + x), so 3.6x = 4.32 + 0.9x and x = 1.6 m."
+        },
+        {
+          "question": "A vertical pole 6 m tall casts a 4 m shadow. At the same time a tower casts a 28 m shadow. How tall is the tower?",
+          "options": [
+            "42 m",
+            "18.7 m",
+            "36 m",
+            "24 m"
+          ],
+          "answer": "A",
+          "explanation": "The triangles are similar (AA). 6/4 = h/28, so h = 42 m."
+        },
+        {
+          "question": "In △ABC, D is on BC with ∠ADC = ∠BAC. Which similarity is correct?",
+          "options": [
+            "△ADC ~ △ABC",
+            "△ADC ~ △CAB",
+            "△ADC ~ △BCA",
+            "△ADC ~ △BAC"
+          ],
+          "answer": "D",
+          "explanation": "∠ADC = ∠BAC and ∠C is common, so D ↔ A, C ↔ C and A ↔ B."
+        },
+        {
+          "question": "Using △ADC ~ △BAC from the previous situation, which relation follows?",
+          "options": [
+            "CA² = CB + CD",
+            "CA² = CB × CD",
+            "AB² = BD × BC",
+            "AD² = BD × DC"
+          ],
+          "answer": "B",
+          "explanation": "CA/CB = CD/CA gives CA² = CB × CD."
+        },
+        {
+          "question": "Two triangles are similar. Their corresponding sides are 6 cm and 9 cm, and the smaller triangle's other sides are 8 cm and 10 cm. What are the larger triangle's other sides?",
+          "options": [
+            "11 cm and 13 cm",
+            "16 cm and 20 cm",
+            "10.5 cm and 12.5 cm",
+            "12 cm and 15 cm"
+          ],
+          "answer": "D",
+          "explanation": "Scale factor 9/6 = 3/2: 8 × 1.5 = 12 and 10 × 1.5 = 15."
+        },
+        {
+          "question": "△ABC ~ △DEF with AB = 4, BC = 6, DE = 6. What is EF?",
           "options": [
             "8",
-            "7",
             "9",
-            "6"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the distance between the points (4, 5) and (0, 8).",
-          "options": [
-            "7",
-            "5",
-            "6",
-            "1"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the distance between the points (-2, -8) and (10, 1).",
-          "options": [
-            "11",
-            "16",
-            "19",
-            "15"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the distance between the points (-1, -6) and (2, -6).",
-          "options": [
-            "2",
             "4",
-            "3",
-            "1"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Find the distance between the points (-8, -7) and (-6, -7).",
-          "options": [
-            "2",
-            "3",
-            "4",
-            "5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the distance between the points (6, -4) and (2, -1).",
-          "options": [
-            "2",
-            "3",
-            "8",
-            "5"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the distance between the points (3, -3) and (-9, -3).",
-          "options": [
-            "12",
-            "11",
-            "16",
-            "8"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the distance between the points (-2, 6) and (-8, -2).",
-          "options": [
-            "12",
-            "9",
-            "10",
-            "6"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Find the distance between the points (-10, -9) and (-10, -3).",
-          "options": [
-            "3",
-            "6",
-            "7",
-            "5"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the distance between the points (-3, 0) and (-3, 3).",
-          "options": [
-            "3",
-            "2",
-            "7",
-            "5"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Find the distance between the points (10, -10) and (0, -10).",
-          "options": [
-            "6",
-            "10",
-            "9",
-            "14"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Find the distance between the points (0, 2) and (0, 0).",
-          "options": [
-            "4",
-            "6",
-            "2",
-            "3"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Find the distance between the points (-7, -6) and (-7, -10).",
-          "options": [
-            "3",
-            "2",
-            "5",
-            "4"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the distance between the points (-8, -10) and (-8, -4).",
-          "options": [
-            "7",
-            "4",
-            "9",
-            "6"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Find the distance between the points (-9, 4) and (-9, -5).",
-          "options": [
-            "10",
-            "9",
-            "11",
             "12"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "AB/DE = BC/EF gives 4/6 = 6/EF, so EF = 9."
         },
         {
-          "question": "Find the distance between the points (5, 7) and (5, 1).",
+          "question": "If △ABC ~ △PQR with ∠A = 45° and ∠R = 75°, what is ∠B?",
           "options": [
-            "6",
-            "4",
-            "7",
-            "5"
+            "60°",
+            "45°",
+            "75°",
+            "105°"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "∠C = ∠R = 75°, so ∠B = 180° − 45° − 75° = 60°."
         },
         {
-          "question": "Are the points (-1, 3), (-5, -2), and (-17, -17) collinear?",
+          "question": "In △ABC, DE ∥ BC with D on AB and E on AC. Which similarity is true?",
           "options": [
-            "Cannot be determined",
-            "No, area = 16",
-            "Yes, area = 0",
-            "No, area = 8"
+            "△ADE ~ △ACB",
+            "△ADE ~ △BCA",
+            "△ADE ~ △ABC",
+            "△ADE ≅ △ABC"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "∠A is common and ∠ADE = ∠ABC (corresponding angles), so AA applies."
         },
         {
-          "question": "Are the points (4, 0), (0, 4), and (-4, 8) collinear?",
+          "question": "Two isosceles triangles have equal vertical angles. Which is true?",
           "options": [
-            "Yes, area = 0",
-            "Cannot be determined",
-            "No, area = 20",
-            "No, area = 7"
+            "They are similar",
+            "They are congruent",
+            "They are not similar",
+            "Their areas are equal"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Equal vertical angles make the base angles equal too, so AA applies."
         },
         {
-          "question": "Are the points (2, 3), (-1, -3), and (-7, -15) collinear?",
+          "question": "Which information is not enough to prove two triangles similar?",
           "options": [
-            "No, area = 2",
-            "Yes, area = 0",
-            "Cannot be determined",
-            "No, area = 12"
+            "Two pairs of equal angles",
+            "All three sides in proportion",
+            "One equal angle with the including sides in proportion",
+            "One pair of equal angles only"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "One equal angle alone allows many shapes."
         },
         {
-          "question": "Are the points (-5, 3), (2, -5), and (16, -21) collinear?",
+          "question": "In right triangles ABC (right angle at B) and PQR (right angle at Q), ∠A = ∠P. Which is true?",
           "options": [
-            "No, area = 5",
-            "No, area = 13",
-            "Cannot be determined",
-            "Yes, area = 0"
+            "△ABC ~ △QPR by AA",
+            "△ABC ~ △PQR by AA",
+            "△ABC ≅ △PQR by RHS",
+            "They are not similar"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "∠B = ∠Q = 90° and ∠A = ∠P give two pairs of equal angles."
         },
         {
-          "question": "Are the points (0, -5), (-5, -3), and (-20, 3) collinear?",
+          "question": "If △ABC ~ △DEF and AB/DE = 2/5, what is the ratio BC : EF?",
           "options": [
-            "Cannot be determined",
-            "No, area = 4",
-            "Yes, area = 0",
-            "No, area = 12"
+            "5 : 2",
+            "4 : 25",
+            "2 : 5",
+            "1 : 1"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "All corresponding sides have the same ratio."
         },
         {
-          "question": "Are the points (5, 1), (4, -4), and (2, -14) collinear?",
+          "question": "CD and GH bisect ∠ACB and ∠EGF of similar triangles △ABC ~ △FEG (D on AB, H on FE). Which ratio is equal to CD/GH?",
           "options": [
-            "Yes, area = 0",
-            "Cannot be determined",
-            "No, area = 16",
-            "No, area = 6"
+            "AB/EG",
+            "AC/FG",
+            "AC/EF",
+            "BC/FE"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "△ACD ~ △FGH (AA: ∠A = ∠F and half-angles at C and G are equal), so CD/GH = AC/FG."
         },
         {
-          "question": "Are the points (5, 2), (5, 0), and (5, -2) collinear?",
+          "question": "Which of these is a valid similarity criterion for triangles?",
           "options": [
-            "No, area = 10",
-            "Cannot be determined",
-            "No, area = 20",
-            "Yes, area = 0"
+            "SAS similarity",
+            "ASS similarity",
+            "SSA similarity",
+            "AAS similarity with one side"
           ],
-          "answer": "D"
-        },
-        {
-          "question": "Are the points (1, -1), (-1, -3), and (-3, -5) collinear?",
-          "options": [
-            "No, area = 2",
-            "No, area = 20",
-            "Yes, area = 0",
-            "Cannot be determined"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Are the points (-3, 4), (0, 4), and (3, 4) collinear?",
-          "options": [
-            "No, area = 18",
-            "Yes, area = 0",
-            "Cannot be determined",
-            "No, area = 3"
-          ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The valid criteria are AA (AAA), SSS and SAS. There is no 'side-side-angle' criterion."
         }
       ]
     },
     {
       "week": 25,
-      "topic": "Triangles - Similarity Criteria",
+      "topic": "Triangles - Applying Similarity",
       "questions": [
         {
-          "question": "Two triangles are similar if corresponding angles are:",
+          "question": "A 1.5 m tall student casts a 2 m shadow. At the same time a building casts a 24 m shadow. How tall is the building?",
           "options": [
-            "Supplementary",
-            "Equal",
-            "In ratio 2:1",
-            "Complementary"
+            "32 m",
+            "18 m",
+            "16 m",
+            "20 m"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "1.5/2 = h/24, so h = 18 m."
         },
         {
-          "question": "AAA similarity says:",
+          "question": "A flagpole casts a 12 m shadow when a 2 m stick casts a 1.5 m shadow. How tall is the flagpole?",
           "options": [
-            "Equal perimeter → similar",
-            "Equal angles → similar",
-            "Equal sides → similar",
-            "Equal area → similar"
+            "9 m",
+            "18 m",
+            "14 m",
+            "16 m"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "2/1.5 = h/12, so h = 16 m."
         },
         {
-          "question": "SSS similarity: triangles similar if:",
+          "question": "A lamp is 6 m above the ground. A man 1.5 m tall stands 9 m from the foot of the lamp-post. How long is his shadow?",
           "options": [
-            "Two sides proportional",
-            "One pair proportional",
-            "All sides equal",
-            "All sides proportional"
+            "3 m",
+            "2.25 m",
+            "4.5 m",
+            "6 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "1.5/x = 6/(9 + x) gives 1.5(9 + x) = 6x, so 13.5 = 4.5x and x = 3 m."
         },
         {
-          "question": "Similar triangles have same:",
+          "question": "To find a river's width, a surveyor finds two similar triangles with sides 10 m and 4 m matching the river width w and 6 m. What is w?",
           "options": [
-            "Area",
-            "Size",
-            "Perimeter",
-            "Shape"
+            "24 m",
+            "2.4 m",
+            "15 m",
+            "12 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "w/6 = 10/4, so w = 15 m."
         },
         {
-          "question": "Congruent triangles are always:",
+          "question": "A mirror on the ground is 3 m from a tree and 1.2 m from a person whose eyes are 1.6 m above the ground. The person sees the treetop in the mirror. How tall is the tree?",
           "options": [
-            "Similar",
-            "Not similar",
-            "Different shape",
-            "Unrelated"
+            "2.25 m",
+            "4.8 m",
+            "4 m",
+            "3.6 m"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The angles of incidence and reflection are equal, so the triangles are similar: h/3 = 1.6/1.2, h = 4 m."
         },
         {
-          "question": "Two equilateral triangles are always:",
+          "question": "In △ABC, DE ∥ BC with AD = 3 cm, DB = 2 cm and DE = 4.5 cm. What is BC?",
           "options": [
-            "Cannot tell",
-            "Neither",
-            "Similar",
-            "Congruent"
+            "7.5 cm",
+            "6.75 cm",
+            "3 cm",
+            "9 cm"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "△ADE ~ △ABC, so DE/BC = AD/AB = 3/5. BC = 4.5 × 5/3 = 7.5 cm."
         },
         {
-          "question": "Ratio of areas of similar triangles with sides 2:3:",
+          "question": "In △PQR, ST ∥ QR with PS = 4 cm, SQ = 6 cm and QR = 15 cm. What is ST?",
           "options": [
-            "4:9",
-            "6:9",
-            "8:27",
-            "2:3"
+            "10 cm",
+            "9 cm",
+            "4 cm",
+            "6 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "ST/QR = PS/PQ = 4/10, so ST = 6 cm."
         },
         {
-          "question": "If sides ratio is 1:1, triangles are:",
+          "question": "A ladder leans against a wall. A rung 1 m from the foot of the ladder is 0.8 m above the ground. If the ladder is 5 m long, how high up the wall does it reach?",
           "options": [
-            "Congruent",
-            "Only similar",
-            "Neither",
-            "Cannot tell"
+            "4.5 m",
+            "4 m",
+            "3 m",
+            "6.25 m"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Triangles formed by the rung and the whole ladder are similar: h/5 = 0.8/1, so h = 4 m."
         },
         {
-          "question": "△ABC ~ △DEF. AB=8, BC=6, DE=16. Find EF.",
+          "question": "In right △ABC with the right angle at B, BD ⊥ AC. Which pair of triangles is similar?",
           "options": [
-            "8",
-            "13",
-            "10",
-            "12"
+            "△ADB and △CBA with A ↔ B",
+            "△ABD and △BCA with D ↔ A",
+            "No two of the triangles are similar",
+            "△ADB and △ABC"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "∠A is common and ∠ADB = ∠ABC = 90°, so △ADB ~ △ABC by AA."
         },
         {
-          "question": "△ABC ~ △DEF. AB=5, BC=4, DE=20. Find EF.",
+          "question": "In right △ABC (right angle at B) with BD ⊥ AC, AD = 4 cm and DC = 9 cm. What is BD?",
           "options": [
-            "12",
-            "18",
-            "15",
-            "16"
+            "6.5 cm",
+            "6 cm",
+            "36 cm",
+            "5 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "△ADB ~ △BDC, so AD/BD = BD/DC and BD² = 4 × 9 = 36."
         },
         {
-          "question": "△ABC ~ △DEF. AB=10, BC=5, DE=50. Find EF.",
+          "question": "A pole 12 m tall casts a shadow 8 m long. A nearby tree casts a 20 m shadow at the same time. How tall is the tree?",
           "options": [
-            "27",
-            "25",
-            "21",
-            "24"
+            "30 m",
+            "13.3 m",
+            "24 m",
+            "32 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "12/8 = h/20, so h = 30 m."
         },
         {
-          "question": "△ABC ~ △DEF. AB=8, BC=9, DE=16. Find EF.",
+          "question": "△ABC ~ △DEF. The perimeter of △ABC is 30 cm and that of △DEF is 45 cm. If AB = 8 cm, what is DE?",
           "options": [
-            "22",
-            "19",
-            "18",
-            "16"
+            "5.3 cm",
+            "10 cm",
+            "12 cm",
+            "15 cm"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Perimeters are in the ratio of sides: 30/45 = 8/DE, so DE = 12 cm."
         },
         {
-          "question": "△ABC ~ △DEF. AB=4, BC=4, DE=20. Find EF.",
+          "question": "Two poles 6 m and 11 m tall stand on level ground 12 m apart. A wire joins their tops. Which method gives the wire's length?",
           "options": [
-            "18",
-            "20",
-            "24",
-            "21"
+            "Pythagoras with legs 12 m and 5 m",
+            "Similarity with ratio 6 : 11",
+            "Adding the two heights",
+            "The Basic Proportionality Theorem"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The wire is the hypotenuse of a right triangle with legs 12 m and 11 − 6 = 5 m, so it is 13 m."
         },
         {
-          "question": "△ABC ~ △DEF. AB=9, BC=7, DE=18. Find EF.",
+          "question": "In a pair of similar triangles the scale factor is 3 : 4. A side of the smaller is 9 cm. What is the corresponding side of the larger?",
           "options": [
-            "14",
-            "18",
-            "12",
-            "13"
+            "6.75 cm",
+            "13 cm",
+            "16 cm",
+            "12 cm"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "9 × 4/3 = 12 cm."
         },
         {
-          "question": "△ABC ~ △DEF. AB=4, BC=8, DE=16. Find EF.",
+          "question": "A model of a building is 30 cm tall at a scale of 1 : 150. How tall is the real building?",
           "options": [
-            "36",
-            "34",
-            "32",
-            "28"
+            "4.5 m",
+            "45 m",
+            "450 m",
+            "5 m"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "30 × 150 = 4500 cm = 45 m."
         },
         {
-          "question": "△ABC ~ △DEF. AB=3, BC=6, DE=12. Find EF.",
+          "question": "In △ABC, P and Q are on AB and AC with PQ ∥ BC, and AP : PB = 1 : 2. What fraction of BC is PQ?",
           "options": [
-            "23",
-            "22",
-            "24",
-            "28"
+            "1/2",
+            "2/3",
+            "1/3",
+            "1/4"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "AP/AB = 1/3, so PQ/BC = 1/3."
         },
         {
-          "question": "△ABC ~ △DEF. AB=4, BC=3, DE=8. Find EF.",
+          "question": "E is a point on side AD of parallelogram ABCD, extended beyond D, and BE meets CD at F. Which pair of triangles is similar?",
           "options": [
-            "10",
-            "7",
-            "6",
-            "5"
+            "△ABE and △BCF with A ↔ B",
+            "△ABE and △CFB",
+            "△ABE and △FCB with E ↔ C",
+            "No pair of triangles is similar"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "∠A = ∠C (opposite angles of a parallelogram) and ∠AEB = ∠CBF (alternate angles, AE ∥ BC)."
         },
         {
-          "question": "△ABC ~ △DEF. AB=10, BC=7, DE=40. Find EF.",
+          "question": "Two triangles have angles 40°, 60°, 80° and 80°, 40°, 60°. Which correspondence shows they are similar?",
           "options": [
-            "24",
-            "27",
-            "28",
-            "32"
+            "Match the 40°, 60° and 80° angles with each other",
+            "Match the angles in the order they are listed",
+            "They cannot be similar",
+            "Match only the largest angles"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "Equal angles must correspond, whatever order the angles were listed in."
         },
         {
-          "question": "△ABC ~ △DEF. AB=7, BC=4, DE=14. Find EF.",
+          "question": "A ramp rises 1.5 m over a horizontal distance of 6 m. A similar ramp has horizontal distance 10 m. How high does it rise?",
           "options": [
-            "6",
-            "9",
-            "12",
-            "8"
+            "3 m",
+            "1.9 m",
+            "4 m",
+            "2.5 m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "1.5/6 = h/10, so h = 2.5 m."
         },
         {
-          "question": "△ABC ~ △DEF. AB=3, BC=4, DE=12. Find EF.",
+          "question": "Why can a short stick be used to measure the height of a tall tree on a sunny day?",
           "options": [
-            "15",
-            "12",
-            "18",
-            "16"
+            "The stick and the tree are always the same height",
+            "Shadows are always the same length as each other",
+            "The stick and tree with their shadows form similar triangles",
+            "The tree's shadow is always equal to its height"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Both triangles have a right angle and the same angle of the sun's rays."
         },
         {
-          "question": "△ABC ~ △DEF. AB=5, BC=3, DE=20. Find EF.",
+          "question": "In △ABC, DE ∥ BC, AD = 2.4 cm, AE = 3.2 cm and EC = 4.8 cm. What is AB?",
           "options": [
-            "10",
-            "13",
-            "8",
-            "12"
+            "6 cm",
+            "7.2 cm",
+            "3.6 cm",
+            "5.6 cm"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "AD/DB = AE/EC gives DB = 2.4 × 4.8/3.2 = 3.6 cm, so AB = 6 cm."
         },
         {
-          "question": "△ABC ~ △DEF. AB=7, BC=5, DE=35. Find EF.",
+          "question": "AB ∥ CD, and the lines AD and BC meet at O. If AO = 3 cm, OD = 9 cm and AB = 2 cm, what is CD?",
           "options": [
-            "24",
-            "21",
-            "27",
-            "25"
+            "4.5 cm",
+            "6 cm",
+            "18 cm",
+            "3 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "△OAB ~ △ODC (vertically opposite and alternate angles), so CD/AB = OD/OA = 3. CD = 6 cm."
         },
         {
-          "question": "△ABC ~ △DEF. AB=10, BC=9, DE=20. Find EF.",
+          "question": "In the same figure (AB ∥ CD, AD and BC meet at O, OA/OD = 1/3), if OB = 2.5 cm what is OC?",
           "options": [
-            "16",
-            "22",
-            "18",
-            "19"
+            "0.83 cm",
+            "5 cm",
+            "10 cm",
+            "7.5 cm"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "OB/OC = OA/OD = 1/3, so OC = 7.5 cm."
         },
         {
-          "question": "△ABC ~ △DEF. AB=7, BC=10, DE=21. Find EF.",
+          "question": "A tree breaks and its top touches the ground. Which theorem, not similarity, would you use to find where it broke?",
           "options": [
-            "34",
-            "32",
-            "30",
-            "28"
+            "The Basic Proportionality Theorem",
+            "The AA similarity criterion",
+            "Pythagoras' theorem",
+            "The SSS similarity criterion"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "The broken part, the standing part and the ground form one right triangle; no second triangle is involved."
         },
         {
-          "question": "△ABC ~ △DEF. AB=6, BC=9, DE=18. Find EF.",
+          "question": "If two triangles are similar and the ratio of corresponding altitudes is 3 : 5, what is the ratio of corresponding sides?",
           "options": [
-            "23",
-            "27",
-            "28",
-            "31"
+            "3 : 5",
+            "9 : 25",
+            "5 : 3",
+            "√3 : √5"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "In similar triangles every corresponding length (side, altitude, median, perimeter) is in the same ratio."
         }
       ]
     },
