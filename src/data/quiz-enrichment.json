@@ -6610,35 +6610,39 @@
         ]
       },
       "20": {
-        "introduction": "Sequences is a core topic in Grade 11 mathematics covering Geometric Progression (GP, Sum to n terms, GP. A strong foundation in sequences is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "If one event can happen in m ways and, after it, a second event can happen in n ways, then the two events in order can happen in m × n ways. This fundamental principle of counting extends to any number of events. It lets us count codes, number plates, signals, routes and arrangements without listing every case.",
         "learningObjectives": [
-          "Understand the core ideas of Sequences: Geometric Progression (GP) and Sum to n terms",
-          "Tackle multiple-choice questions on Sequences",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State and apply the fundamental principle of counting",
+          "Count arrangements with and without repetition",
+          "Count numbers formed from given digits under conditions",
+          "Count codes, signals and routes"
         ]
       },
       "21": {
-        "introduction": "Series is a core topic in Grade 11 mathematics covering Sum of Special Series (Σn, Σn², Σn³, Σn. A strong foundation in series is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A permutation is an arrangement in a definite order. The number of permutations of n different objects taken r at a time, without repetition, is ⁿPᵣ = n!/(n − r)!, where n! = 1 × 2 × … × n and 0! = 1. With repetition allowed the count is nʳ. This week practises factorials and the permutation formula.",
         "learningObjectives": [
-          "Get to grips with the key parts of Series: Sum of Special Series (Σn, Σn², Σn³)",
-          "Work through exam-style MCQs on Series",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Evaluate and simplify factorials, using 0! = 1",
+          "Use ⁿPᵣ = n!/(n − r)! for arrangements without repetition",
+          "Use nʳ for arrangements with repetition",
+          "Solve equations involving ⁿPᵣ"
         ]
       },
       "22": {
-        "introduction": "This quiz focuses on Arithmetic-Geometric Progressions & Mixed Series — an important area in Grade 11 mathematics. A strong foundation in arithmetic-geometric progressions & mixed series is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "When some objects are alike, swapping them gives no new arrangement. The number of permutations of n objects, where p₁ are of one kind, p₂ of another and so on, is n!/(p₁! p₂! …). This week applies the formula to letters of words and adds conditions such as letters that must stay together, words that must begin or end with a given letter, and vowels in fixed places.",
         "learningObjectives": [
-          "Understand the key ideas of Arithmetic-Geometric Progressions & Mixed Series",
-          "Practise exam-style questions on Arithmetic-Geometric Progressions & Mixed Series",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use n!/(p₁! p₂! … pₖ!) when some objects are identical",
+          "Count arrangements where certain objects stay together",
+          "Count arrangements that start or end with given letters",
+          "Count arrangements with vowels or digits in specified places"
         ]
       },
       "23": {
-        "introduction": "Straight Lines is a core topic in Grade 11 mathematics covering Slope, Various Forms of Equation. A strong foundation in straight lines is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A combination is a selection where order does not matter. The number of ways to choose r objects from n different objects is ⁿCᵣ = n!/(r!(n − r)!) = ⁿPᵣ/r!. Useful facts are ⁿCᵣ = ⁿCₙ₋ᵣ and ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ. This week covers committees, teams, selections with conditions, and problems that combine selection with arrangement.",
         "learningObjectives": [
-          "Explore the main topics in Straight Lines: Slope and Various Forms of Equation",
-          "Tackle multiple-choice questions on Straight Lines",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Tell when a problem needs a combination rather than a permutation",
+          "Use ⁿCᵣ = n!/(r!(n − r)!) and ⁿPᵣ = r! × ⁿCᵣ",
+          "Use ⁿCᵣ = ⁿCₙ₋ᵣ and ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ",
+          "Solve selection problems with conditions such as 'at least'"
         ]
       },
       "24": {
