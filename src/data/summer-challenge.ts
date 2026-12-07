@@ -413,7 +413,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Foundations",
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Tense Consistency & Sequence", quizPath: "/quiz/10/1" },
-          { subject: "Maths", quizWeek: 1, topic: "Real Numbers — Euclid's Division", quizPath: "/quiz/maths/10/1" },
+          { subject: "Maths", quizWeek: 1, topic: "Real Numbers — Fundamental Theorem of Arithmetic", quizPath: "/quiz/maths/10/1" },
           { subject: "Science", quizWeek: 1, topic: "Chemical Reactions and Equations", quizPath: "/quiz/science/10/1" },
         ],
       },
@@ -422,7 +422,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Grammar & Polynomials",
         subjects: [
           { subject: "English", quizWeek: 4, topic: "Narration (Reported Speech)", quizPath: "/quiz/10/4" },
-          { subject: "Maths", quizWeek: 5, topic: "Polynomials — Zeroes", quizPath: "/quiz/maths/10/5" },
+          { subject: "Maths", quizWeek: 5, topic: "Polynomials — Zeroes and Coefficients", quizPath: "/quiz/maths/10/5" },
           { subject: "Science", quizWeek: 4, topic: "Acids, Bases and Salts", quizPath: "/quiz/science/10/4" },
         ],
       },
@@ -431,7 +431,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Editing & Equations",
         subjects: [
           { subject: "English", quizWeek: 6, topic: "Editing & Omission", quizPath: "/quiz/10/6" },
-          { subject: "Maths", quizWeek: 9, topic: "Linear Equations — Graphical", quizPath: "/quiz/maths/10/9" },
+          { subject: "Maths", quizWeek: 7, topic: "Linear Equations — Graphical Method", quizPath: "/quiz/maths/10/7" },
           { subject: "Science", quizWeek: 16, topic: "Life Processes — Nutrition", quizPath: "/quiz/science/10/16" },
         ],
       },
@@ -449,7 +449,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Comprehension & Trigonometry",
         subjects: [
           { subject: "English", quizWeek: 12, topic: "Reading Comprehension & Inference", quizPath: "/quiz/10/12" },
-          { subject: "Maths", quizWeek: 29, topic: "Trigonometry — Ratios", quizPath: "/quiz/maths/10/29" },
+          { subject: "Maths", quizWeek: 30, topic: "Trigonometry — Ratios", quizPath: "/quiz/maths/10/30" },
           { subject: "Science", quizWeek: 30, topic: "Light — Reflection", quizPath: "/quiz/science/10/30" },
         ],
       },
@@ -458,7 +458,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Discourse & Geometry",
         subjects: [
           { subject: "English", quizWeek: 18, topic: "Discourse Markers & Cohesion", quizPath: "/quiz/10/18" },
-          { subject: "Maths", quizWeek: 25, topic: "Triangles — Similarity", quizPath: "/quiz/maths/10/25" },
+          { subject: "Maths", quizWeek: 24, topic: "Triangles — Similarity Criteria", quizPath: "/quiz/maths/10/24" },
           { subject: "Science", quizWeek: 36, topic: "Electricity — Current and Circuits", quizPath: "/quiz/science/10/36" },
         ],
       },
@@ -467,7 +467,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Writing & Statistics",
         subjects: [
           { subject: "English", quizWeek: 13, topic: "Vocabulary in Context & Word Formation", quizPath: "/quiz/10/13" },
-          { subject: "Maths", quizWeek: 45, topic: "Statistics — Mean (Grouped Data)", quizPath: "/quiz/maths/10/45" },
+          { subject: "Maths", quizWeek: 46, topic: "Statistics — Mean (Grouped Data)", quizPath: "/quiz/maths/10/46" },
           { subject: "Science", quizWeek: 27, topic: "Heredity", quizPath: "/quiz/science/10/27" },
         ],
       },
@@ -476,7 +476,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Review & Probability",
         subjects: [
           { subject: "English", quizWeek: 25, topic: "Integrated Grammar Review", quizPath: "/quiz/10/25" },
-          { subject: "Maths", quizWeek: 49, topic: "Probability — Classical", quizPath: "/quiz/maths/10/49" },
+          { subject: "Maths", quizWeek: 49, topic: "Probability — Theoretical", quizPath: "/quiz/maths/10/49" },
           { subject: "Science", quizWeek: 43, topic: "Our Environment", quizPath: "/quiz/science/10/43" },
         ],
       },
