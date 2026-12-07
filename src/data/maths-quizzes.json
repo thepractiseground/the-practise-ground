@@ -94955,769 +94955,844 @@
     },
     {
       "week": 50,
-      "topic": "Revision – Algebra (Complex Numbers, Sequences, Binomial)",
+      "topic": "Revision 1 - Sets, Relations, Functions, Trigonometry and Complex Numbers",
       "questions": [
         {
-          "question": "A complex number is of the form:",
+          "question": "U = {1, 2, …, 8}, A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. What is (A ∪ B)′?",
           "options": [
-            "a + bi",
-            "a - bi",
-            "a × bi",
-            "a / bi"
+            "{3, 4}",
+            "{7, 8}",
+            "{1, 2, 5, 6}",
+            "{5, 6, 7, 8}"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "A ∪ B = {1, …, 6}, so the complement in U is {7, 8}."
         },
         {
-          "question": "In a + bi, i² =:",
+          "question": "With U = {1, …, 8}, A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, what is A′ ∪ B′?",
           "options": [
-            "1",
-            "i",
+            "{7, 8}",
+            "{3, 4}",
+            "{1, 2, 7, 8}",
+            "{1, 2, 5, 6, 7, 8}"
+          ],
+          "answer": "D",
+          "explanation": "By De Morgan this is (A ∩ B)′ = {3, 4}′."
+        },
+        {
+          "question": "Which interval is {x ∈ R : −2 ≤ x < 5} ∩ {x ∈ R : x > 1}?",
+          "options": [
+            "(1, 5)",
+            "[−2, 5)",
+            "[1, 5)",
+            "(1, 5]"
+          ],
+          "answer": "A",
+          "explanation": "Common values satisfy 1 < x < 5."
+        },
+        {
+          "question": "If n(A) = 4 and n(B) = 2, how many relations are there from A to B?",
+          "options": [
+            "8",
+            "16",
+            "256",
+            "64"
+          ],
+          "answer": "C",
+          "explanation": "n(A × B) = 8, so there are 2⁸ relations."
+        },
+        {
+          "question": "R = {(x, y) : y = x², x ∈ {−2, −1, 0, 1, 2}}. What is the range of R?",
+          "options": [
+            "{−2, −1, 0, 1, 2}",
+            "{−4, −1, 0, 1, 4}",
+            "{0, 1, 4}",
+            "{1, 4}"
+          ],
+          "answer": "C",
+          "explanation": "Squares of the domain values are 4, 1, 0, 1, 4."
+        },
+        {
+          "question": "What is the domain of f(x) = √(4 − x)?",
+          "options": [
+            "(−∞, 4]",
+            "[4, ∞)",
+            "(−∞, 4)",
+            "R"
+          ],
+          "answer": "A",
+          "explanation": "We need 4 − x ≥ 0."
+        },
+        {
+          "question": "What is the domain of f(x) = 1/(x² − 9)?",
+          "options": [
+            "R − {3}",
+            "R − {9}",
+            "(−3, 3)",
+            "R − {−3, 3}"
+          ],
+          "answer": "D",
+          "explanation": "x² − 9 = 0 at x = ±3."
+        },
+        {
+          "question": "What is [−0.5] + [0.5] for the greatest integer function?",
+          "options": [
             "0",
-            "-1"
+            "−1",
+            "1",
+            "−0.5"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "[−0.5] = −1 and [0.5] = 0."
         },
         {
-          "question": "The modulus of z = a + bi is:",
+          "question": "f(x) = 2x − 1 and g(x) = x². What is (f · g)(2)?",
           "options": [
-            "√(a² + b²)",
-            "a + b",
-            "a - b",
-            "a² + b²"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "The conjugate of z = a + bi is:",
-          "options": [
-            "a + bi",
-            "a - bi",
-            "-a + bi",
-            "a + b"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If z = 3 + 4i, then |z| =:",
-          "options": [
-            "25",
             "7",
-            "5",
+            "9",
+            "6",
             "12"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "f(2) = 3 and g(2) = 4."
         },
         {
-          "question": "A sequence is:",
+          "question": "Convert 210° to radians.",
           "options": [
-            "Random numbers",
-            "All even numbers",
-            "Set of numbers",
-            "Numbers in a specific order"
+            "5π/6",
+            "7π/6",
+            "7π/3",
+            "6π/7"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "210 × π/180 = 7π/6."
         },
         {
-          "question": "An arithmetic sequence has:",
+          "question": "What is cos 750°?",
           "options": [
-            "Equal ratios",
-            "Common difference",
-            "Equal first terms",
-            "Random difference"
+            "√3/2",
+            "1/2",
+            "−√3/2",
+            "−1/2"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "750° = 720° + 30°."
         },
         {
-          "question": "nth term of AP: aₙ =:",
+          "question": "If sin x = −12/13 and x is in the fourth quadrant, what is tan x?",
           "options": [
-            "a + nd",
-            "a × nd",
-            "a + (n-1)d",
-            "a / nd"
+            "12/5",
+            "−5/12",
+            "−12/5",
+            "5/12"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "cos x = 5/13 (positive in the fourth quadrant)."
         },
         {
-          "question": "Sum of n terms of AP: Sₙ =:",
+          "question": "What is sin 105°?",
           "options": [
-            "n/2 (2a + (n-1)d)",
-            "n(a + d)",
-            "a × n",
-            "n² × d"
+            "(√6 + √2)/4",
+            "(√6 − √2)/4",
+            "(√3 − 1)/2",
+            "√3/2"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "sin(60° + 45°) = (√3/2)(1/√2) + (1/2)(1/√2)."
         },
         {
-          "question": "A geometric sequence has:",
+          "question": "What is cos 2x if tan x = 2?",
           "options": [
-            "Common ratio",
-            "Common difference",
-            "Equal terms",
-            "No pattern"
+            "3/5",
+            "4/5",
+            "−4/5",
+            "−3/5"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "(1 − tan²x)/(1 + tan²x) = (1 − 4)/5."
         },
         {
-          "question": "nth term of GP: aₙ =:",
+          "question": "What is sin 3x when sin x = 1/2?",
           "options": [
-            "r × n",
-            "ar^n",
-            "a + r^n",
-            "ar^(n-1)"
+            "1/2",
+            "1",
+            "3/2",
+            "−1"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "3(1/2) − 4(1/8) = 3/2 − 1/2 = 1."
         },
         {
-          "question": "Sum of n terms of GP (r ≠ 1): Sₙ =:",
-          "options": [
-            "ar^n",
-            "a/(1 - r)",
-            "a(r^n - 1)/(r - 1)",
-            "n/2 (a + l)"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Sum of infinite GP (|r| < 1) =:",
-          "options": [
-            "ar/(1 - r)",
-            "a/(1 - r)",
-            "a(1 - r)",
-            "∞"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "Binomial Theorem states:",
-          "options": [
-            "(a + b)² = a² + 2ab + b²",
-            "a × b = b × a",
-            "(a + b)^n = Σ C(n,r) a^(n-r) b^r",
-            "a + b = b + a"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "C(n, r) = :",
-          "options": [
-            "n!/(n-r)!",
-            "n!/(r!(n-r)!)",
-            "n!/(r!)",
-            "n × r!"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "C(n, 0) =:",
+          "question": "What is cos 35° + cos 85° + cos 155°?",
           "options": [
             "1",
-            "0",
-            "n",
-            "n!"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "C(n, n) =:",
-          "options": [
-            "0",
-            "n!",
-            "n",
-            "1"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "C(n, r) = C(n, ?)",
-          "options": [
-            "r",
-            "n - r",
-            "n + r",
-            "n/r"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "(x + y)³ =:",
-          "options": [
-            "x³ + 3xy² + y³",
-            "x³ + y³",
-            "x³ + 3xy + y³",
-            "x³ + 3x²y + 3xy² + y³"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "General term in (a + b)^n =:",
-          "options": [
-            "C(n, r) a^(n-r) b^r",
-            "C(n, r) a^r b^(n-r)",
-            "a^n + b^n",
-            "C(n, r) ab"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "Number of terms in (a + b)^n =:",
-          "options": [
-            "n",
-            "n - 1",
-            "n + 1",
-            "2n"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "Middle term in (a + b)^(2n) =:",
-          "options": [
-            "2nth term",
-            "nth term",
-            "(n+1)th term",
-            "(2n+1)th term"
-          ],
-          "answer": "C"
-        },
-        {
-          "question": "The ratio in 1 + 1/2 + 1/4 + ... is:",
-          "options": [
-            "2",
             "1/2",
-            "1/4",
-            "3"
-          ],
-          "answer": "B"
-        },
-        {
-          "question": "If 2, x, 8 are in GP, then x =:",
-          "options": [
-            "4",
-            "5",
-            "6",
-            "10"
-          ],
-          "answer": "A"
-        },
-        {
-          "question": "If 1, 2, 3, ... are in AP, then common difference =:",
-          "options": [
             "0",
-            "3",
-            "2",
-            "1"
+            "√3/2"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "cos 35° + cos 85° = 2 cos 60° cos 25° = cos 25°, and cos 155° = −cos 25°."
+        },
+        {
+          "question": "What is i¹⁰³?",
+          "options": [
+            "i",
+            "−i",
+            "1",
+            "−1"
+          ],
+          "answer": "B",
+          "explanation": "103 = 4 × 25 + 3, so i¹⁰³ = i³."
+        },
+        {
+          "question": "What is (2 − i)(3 + 2i)?",
+          "options": [
+            "8 + i",
+            "6 − 2i",
+            "8 − i",
+            "4 + i"
+          ],
+          "answer": "A",
+          "explanation": "6 + 4i − 3i − 2i² = 8 + i."
+        },
+        {
+          "question": "What is the modulus of (3 + 4i)/(1 − i)?",
+          "options": [
+            "5",
+            "√2",
+            "5√2",
+            "5/√2"
+          ],
+          "answer": "D",
+          "explanation": "|3 + 4i|/|1 − i| = 5/√2."
+        },
+        {
+          "question": "What is the multiplicative inverse of 1 + 2i?",
+          "options": [
+            "(1 + 2i)/5",
+            "1 − 2i",
+            "(1 − 2i)/5",
+            "(1 − 2i)/3"
+          ],
+          "answer": "C",
+          "explanation": "z̄/|z|² with |z|² = 5."
+        },
+        {
+          "question": "What is the conjugate of 1/(2 + i)?",
+          "options": [
+            "(2 + i)/5",
+            "(2 − i)/5",
+            "2 − i",
+            "−2 − i"
+          ],
+          "answer": "A",
+          "explanation": "1/(2 + i) = (2 − i)/5, whose conjugate is (2 + i)/5."
+        },
+        {
+          "question": "If (a + 2) + (b − 1)i = 5 − 3i for real a, b, what is a + b?",
+          "options": [
+            "5",
+            "1",
+            "−1",
+            "7"
+          ],
+          "answer": "B",
+          "explanation": "a = 3 and b = −2."
+        },
+        {
+          "question": "In which quadrant of the Argand plane does −1 − i lie?",
+          "options": [
+            "First",
+            "Second",
+            "Fourth",
+            "Third"
+          ],
+          "answer": "D",
+          "explanation": "Its point is (−1, −1)."
+        },
+        {
+          "question": "Which relation from {1, 2, 3} to {a, b} is NOT a function?",
+          "options": [
+            "{(1, a), (2, a), (3, a)}",
+            "{(1, b), (2, a), (3, b)}",
+            "{(1, a), (2, b), (2, a), (3, b)}",
+            "{(1, a), (2, b), (3, a)}"
+          ],
+          "answer": "C",
+          "explanation": "2 has two images."
+        },
+        {
+          "question": "What is the range of f(x) = 3 + 2 sin x?",
+          "options": [
+            "[1, 5]",
+            "[−1, 1]",
+            "[3, 5]",
+            "[2, 3]"
+          ],
+          "answer": "A",
+          "explanation": "sin x ranges over [−1, 1], so 3 + 2 sin x ranges over [1, 5]."
         }
       ]
     },
     {
       "week": 51,
-      "topic": "Revision – Coordinate Geometry & Calculus",
+      "topic": "Revision 2 - Inequalities, Permutations and Combinations, Binomial Theorem, Sequences, Straight Lines",
       "questions": [
         {
-          "question": "Distance between (x₁, y₁) and (x₂, y₂) is:",
+          "question": "Solve 7 − 3x ≥ −8.",
           "options": [
-            "√[(x₂ - x₁)² + (y₂ - y₁)²]",
-            "(x₂ - x₁) + (y₂ - y₁)",
-            "|(x₂ - x₁)(y₂ - y₁)|",
-            "(x₂ - x₁)²"
+            "x ≥ 5",
+            "x ≤ 5",
+            "x ≤ −5",
+            "x ≥ −5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "−3x ≥ −15, and dividing by −3 reverses the sign."
         },
         {
-          "question": "Slope of line joining (x₁, y₁) and (x₂, y₂) is:",
+          "question": "Solve 1 < (2x + 3)/5 ≤ 3.",
           "options": [
-            "(y₂ - y₁)/(x₂ - x₁)",
-            "(x₂ - x₁)/(y₂ - y₁)",
-            "(x₂ + x₁)/(y₂ + y₁)",
-            "(y₂ + y₁)/(x₂ + x₁)"
+            "1 ≤ x < 6",
+            "−1 < x ≤ 6",
+            "1 < x ≤ 3",
+            "1 < x ≤ 6"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Multiply by 5: 5 < 2x + 3 ≤ 15, so 2 < 2x ≤ 12."
         },
         {
-          "question": "Equation of line with slope m and y-intercept c is:",
+          "question": "How many integers satisfy −3 < 2x − 1 ≤ 7?",
           "options": [
-            "x = my + c",
-            "y = mx + c",
-            "y = m + cx",
-            "x = y + m"
+            "4",
+            "5",
+            "6",
+            "8"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "−2 < 2x ≤ 8 gives −1 < x ≤ 4: x = 0, 1, 2, 3, 4."
         },
         {
-          "question": "Equation of line in general form is:",
+          "question": "In how many ways can the letters of TRIANGLE be arranged?",
           "options": [
-            "y = mx + c",
-            "y² = 4ax",
-            "x/a + y/b = 1",
-            "ax + by + c = 0"
+            "40320",
+            "5040",
+            "20160",
+            "8"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "8 distinct letters: 8!."
         },
         {
-          "question": "If lines are parallel, then:",
+          "question": "How many distinct arrangements of the letters of BALLOON are there?",
           "options": [
-            "m₁ = 1/m₂",
-            "m₁ × m₂ = 1",
-            "m₁ = m₂",
-            "m₁ × m₂ = -1"
+            "5040",
+            "2520",
+            "1260",
+            "630"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "7!/(2! 2!) for L × 2 and O × 2."
         },
         {
-          "question": "If lines are perpendicular, then:",
+          "question": "In how many ways can 2 boys and 2 girls be chosen from 6 boys and 5 girls?",
           "options": [
-            "m₁ = m₂",
-            "m₁ × m₂ = 1",
-            "m₁/m₂ = 1",
-            "m₁ × m₂ = -1"
+            "150",
+            "210",
+            "330",
+            "60"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "⁶C₂ × ⁵C₂ = 15 × 10."
         },
         {
-          "question": "Distance from (x₀, y₀) to line ax + by + c = 0 is:",
+          "question": "What is ⁹C₄ + ⁹C₅?",
           "options": [
-            "|ax₀ + by₀ + c| / √(a² + b²)",
-            "|ax₀ + by₀ + c|",
-            "|(ax₀ + by₀) / c|",
-            "(ax₀ + by₀)²"
+            "126",
+            "210",
+            "462",
+            "252"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Pascal's rule gives ¹⁰C₅ = 252."
         },
         {
-          "question": "Circle with center (h, k) and radius r: equation is:",
+          "question": "How many 3-digit numbers can be formed from 2, 3, 5, 7, 9 without repetition that are greater than 500?",
           "options": [
-            "(x - h)² - (y - k)² = r²",
-            "(x - h)² + (y - k)² = r²",
-            "x² + y² = r²",
-            "(x + h)² + (y + k)² = r²"
+            "60",
+            "36",
+            "24",
+            "48"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "Hundreds digit 5, 7 or 9 (3 ways), then 4 × 3 for the rest."
         },
         {
-          "question": "Parabola y² = 4ax opens towards:",
+          "question": "In how many ways can 6 people sit in a row if two particular people must sit together?",
           "options": [
-            "Left",
-            "Up",
-            "Right",
-            "Down"
+            "120",
+            "720",
+            "240",
+            "48"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Treat the pair as one unit: 5! × 2!."
         },
         {
-          "question": "Focus of y² = 4ax is at:",
+          "question": "What is the coefficient of x³ in (1 + 2x)⁵?",
           "options": [
-            "(0, 0)",
-            "(0, a)",
-            "(a, 0)",
-            "(-a, 0)"
+            "40",
+            "80",
+            "10",
+            "160"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "⁵C₃ × 2³ = 10 × 8."
         },
         {
-          "question": "Directrix of y² = 4ax is:",
+          "question": "How many terms are in the expansion of (x + 2y)¹²?",
           "options": [
-            "x = a",
-            "x = -a",
-            "y = a",
-            "y = -a"
+            "13",
+            "12",
+            "24",
+            "14"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "n + 1 terms."
         },
         {
-          "question": "Standard form of ellipse is:",
+          "question": "What is (1 + x)⁴ − (1 − x)⁴?",
           "options": [
-            "x²/a² + y²/b² = 1",
-            "x²/a² - y²/b² = 1",
-            "x² + y² = a²",
-            "y² = 4ax"
+            "8x",
+            "2 + 12x²",
+            "4x + 4x³",
+            "8x + 8x³"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Odd-power terms double: 2(4x + 4x³)."
         },
         {
-          "question": "Standard form of hyperbola is:",
+          "question": "What is (1.01)³ correct to the first three terms of the expansion?",
           "options": [
-            "x²/a² + y²/b² = 1",
-            "x² + y² = a²",
-            "y² = 4ax",
-            "x²/a² - y²/b² = 1"
+            "1.03",
+            "1.0301",
+            "1.0303",
+            "1.0003"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "1 + 3(0.01) + 3(0.0001) = 1.0303."
         },
         {
-          "question": "Derivative of x^n is:",
+          "question": "What is the 6th term of the G.P. 2, −6, 18, …?",
           "options": [
-            "x^(n-1)",
-            "n × x^n",
-            "nx^(n-1)",
-            "(n+1)x^n"
+            "−486",
+            "486",
+            "−162",
+            "1458"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "2 × (−3)⁵."
         },
         {
-          "question": "Integral of x^n is:",
+          "question": "What is the sum of the first 5 terms of 4, 2, 1, …?",
           "options": [
-            "x^(n+1)/n",
-            "x^(n+1)/(n+1)",
-            "nx^(n-1)",
-            "x^(n-1)/n"
+            "8",
+            "31/4",
+            "15/2",
+            "63/8"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "4(1 − (1/2)⁵)/(1/2) = 8 × 31/32."
         },
         {
-          "question": "∫ e^x dx =:",
+          "question": "What is the sum of the infinite G.P. 9 − 3 + 1 − 1/3 + …?",
           "options": [
-            "e^x + C",
-            "x × e^x",
-            "e^(x+1) + C",
-            "e^x / x"
+            "27/2",
+            "6",
+            "12",
+            "27/4"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "9/(1 + 1/3) = 27/4."
         },
         {
-          "question": "∫ (1/x) dx =:",
+          "question": "What is the G.M. of 3 and 27?",
           "options": [
-            "-1/x² + C",
-            "1/x² + C",
-            "-1/x + C",
-            "ln|x| + C"
+            "15",
+            "81",
+            "9",
+            "12"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "√81."
         },
         {
-          "question": "∫ sin x dx =:",
+          "question": "What is the slope of the line through (2, 7) and (−1, 1)?",
           "options": [
-            "cos x + C",
-            "-cos x + C",
-            "sin x + C",
-            "tan x + C"
+            "2",
+            "−2",
+            "1/2",
+            "6"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(1 − 7)/(−1 − 2) = −6/−3."
         },
         {
-          "question": "∫ cos x dx =:",
+          "question": "What is the equation of the line through (1, 4) with slope −2?",
           "options": [
-            "-sin x + C",
-            "-cos x + C",
-            "cos x + C",
-            "sin x + C"
+            "2x − y = −2",
+            "2x + y = 6",
+            "x + 2y = 9",
+            "y = −2x + 4"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "y − 4 = −2(x − 1), so y = −2x + 6."
         },
         {
-          "question": "∫ sec² x dx =:",
+          "question": "What is the equation of the line with intercepts 4 and −3 on the x- and y-axes?",
           "options": [
-            "cot x + C",
-            "-tan x + C",
-            "tan x + C",
-            "sin x + C"
+            "4x − 3y = 12",
+            "3x + 4y = 12",
+            "x/3 − y/4 = 1",
+            "3x − 4y = 12"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "x/4 + y/(−3) = 1; multiply by 12."
         },
         {
-          "question": "∫ a^x dx =:",
+          "question": "What is the distance of (2, 1) from 3x + 4y − 20 = 0?",
           "options": [
-            "a^x/log a + C",
-            "a^x log a + C",
-            "a^(x+1) + C",
-            "x × a^x"
+            "2",
+            "10",
+            "4",
+            "6/5"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "|6 + 4 − 20|/5 = 10/5."
         },
         {
-          "question": "d/dx(sin²x) =:",
+          "question": "What is the acute angle between y = x and y = −x?",
           "options": [
-            "sin 2x",
-            "2cos 2x",
-            "2sin x",
-            "sin x cos x"
+            "45°",
+            "0°",
+            "90°",
+            "60°"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "The slopes 1 and −1 multiply to −1."
         },
         {
-          "question": "d/dx(log x) =:",
+          "question": "Which line is perpendicular to 2x − 3y + 5 = 0?",
           "options": [
-            "log x",
-            "x",
-            "1/x",
-            "1"
+            "2x − 3y − 1 = 0",
+            "3x − 2y + 1 = 0",
+            "3x + 2y − 1 = 0",
+            "4x − 6y = 0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Slopes 2/3 and −3/2 multiply to −1."
         },
         {
-          "question": "Area under curve y = f(x) from a to b is:",
+          "question": "A ball is dropped from 12 m and each bounce reaches 3/4 of the previous height. What total distance does it travel?",
           "options": [
-            "f(b) - f(a)",
-            "∫ₐᵇ f(x) dx",
-            "∫ f(x) dx",
-            "f(a) + f(b)"
+            "84 m",
+            "48 m",
+            "96 m",
+            "72 m"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "12 + 2 × (9/(1 − 3/4)) = 12 + 72."
         },
         {
-          "question": "Volume of solid of revolution about x-axis is:",
+          "question": "What is the distance between the parallel lines 6x + 8y = 5 and 6x + 8y = 25?",
           "options": [
-            "∫ₐᵇ y dx",
-            "2π∫ₐᵇ y dx",
-            "∫ₐᵇ y² dx",
-            "π∫ₐᵇ y² dx"
+            "20",
+            "1",
+            "10",
+            "2"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "|25 − 5|/√(36 + 64) = 20/10."
         }
       ]
     },
     {
       "week": 52,
-      "topic": "Revision – Statistics, Probability & Applied Maths",
+      "topic": "Revision 3 - Conics, 3D Geometry, Limits, Derivatives, Statistics and Probability",
       "questions": [
         {
-          "question": "Mean of a dataset =:",
+          "question": "What are the centre and radius of x² + y² − 6x + 4y − 12 = 0?",
           "options": [
-            "Largest - Smallest",
-            "Middle value",
-            "Most frequent value",
-            "Sum of all values / Count"
+            "Centre (−3, 2), radius 5",
+            "Centre (3, −2), radius 5",
+            "Centre (3, −2), radius 12",
+            "Centre (6, −4), radius 5"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "(x − 3)² + (y + 2)² = 12 + 9 + 4 = 25."
         },
         {
-          "question": "Variance formula =:",
+          "question": "What is the focus of y² = −20x?",
           "options": [
-            "√(Σ(x - x̄)²/n)",
-            "Σ(x - x̄)/n",
-            "Σ(x - x̄)²/n",
-            "Σx/n"
+            "(5, 0)",
+            "(0, −5)",
+            "(−5, 0)",
+            "(−20, 0)"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "4a = 20 and the parabola opens to the left."
         },
         {
-          "question": "Standard Deviation =:",
+          "question": "What is the eccentricity of x²/169 + y²/144 = 1?",
           "options": [
-            "Variance",
-            "Variance/2",
-            "Variance²",
-            "√Variance"
+            "12/13",
+            "5/13",
+            "13/5",
+            "5/12"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "c = √(169 − 144) = 5 and a = 13."
         },
         {
-          "question": "P(A) + P(A') =:",
+          "question": "What are the foci of x²/16 − y²/9 = 1?",
           "options": [
-            "1",
-            "0",
-            "2",
-            "A"
+            "(±5, 0)",
+            "(±√7, 0)",
+            "(0, ±5)",
+            "(±4, 0)"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "c² = 16 + 9 = 25."
         },
         {
-          "question": "For independent events: P(A ∩ B) =:",
+          "question": "What is the length of the latus rectum of x² = 12y?",
           "options": [
-            "P(A) + P(B)",
-            "P(A) × P(B)",
-            "P(A|B)",
-            "P(A) - P(B)"
+            "3",
+            "6",
+            "24",
+            "12"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "4a = 12."
         },
         {
-          "question": "Conditional probability P(A|B) =:",
+          "question": "For the ellipse x²/9 + y²/25 = 1, what is the length of the minor axis?",
           "options": [
-            "P(A) + P(B)",
-            "P(A ∩ B) / P(B)",
-            "P(A ∩ B) + P(B)",
-            "P(B|A)"
+            "10",
+            "3",
+            "6",
+            "8"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "b = 3 (under x²), so 2b = 6."
         },
         {
-          "question": "Addition rule: P(A ∪ B) =:",
+          "question": "In which octant does (2, −3, −1) lie?",
           "options": [
-            "P(A) + P(B) - P(A ∩ B)",
-            "P(A) + P(B)",
-            "P(A) × P(B)",
-            "P(A|B)"
+            "Eighth",
+            "Fourth",
+            "Fifth",
+            "Seventh"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Signs (+, −, −)."
         },
         {
-          "question": "For mutually exclusive events: P(A ∪ B) =:",
+          "question": "What is the distance between (1, 2, 3) and (4, 6, 15)?",
           "options": [
-            "P(A) + P(B) - P(A ∩ B)",
-            "P(A) × P(B)",
-            "P(A) + P(B)",
+            "12",
+            "13",
+            "√170",
+            "5"
+          ],
+          "answer": "B",
+          "explanation": "√(9 + 16 + 144) = √169."
+        },
+        {
+          "question": "What is the distance of (−2, 1, 2) from the origin?",
+          "options": [
+            "5",
+            "√5",
+            "9",
+            "3"
+          ],
+          "answer": "D",
+          "explanation": "√(4 + 1 + 4)."
+        },
+        {
+          "question": "What is lim(x→2) (x³ − 8)/(x − 2)?",
+          "options": [
+            "4",
+            "8",
+            "12",
             "0"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "3 × 2² = 12."
         },
         {
-          "question": "Bayes' Theorem =:",
+          "question": "What is lim(x→0) sin 5x/3x?",
           "options": [
-            "P(A') = 1 - P(A)",
-            "P(A ∩ B) = P(A)P(B)",
-            "P(A ∪ B) = P(A) + P(B)",
-            "P(A|B) = P(B|A)P(A)/P(B)"
+            "5/3",
+            "3/5",
+            "1",
+            "15"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "(sin 5x/5x) × 5/3."
         },
         {
-          "question": "Mode is:",
+          "question": "What is lim(x→0) (e⁴ˣ − 1)/(2x)?",
           "options": [
-            "Average",
-            "Middle value",
-            "Most frequent value",
-            "Difference"
+            "4",
+            "2",
+            "1/2",
+            "1"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "(e⁴ˣ − 1)/(4x) × 4/2."
         },
         {
-          "question": "Median is:",
+          "question": "What is d/dx (4x³ − 5x + 2)?",
           "options": [
-            "Average value",
-            "Middle value",
-            "Most frequent",
-            "Range"
+            "12x² − 5x",
+            "4x² − 5",
+            "12x³ − 5",
+            "12x² − 5"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Term by term."
         },
         {
-          "question": "Range =:",
+          "question": "What is d/dx (x² tan x)?",
           "options": [
-            "Largest - Smallest",
-            "Average",
-            "Variance",
-            "Standard Deviation"
+            "2x tan x + x² sec²x",
+            "2x sec²x",
+            "x² sec²x",
+            "2x tan x − x² sec²x"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Product rule."
         },
         {
-          "question": "Mean Deviation about mean =:",
+          "question": "What is d/dx [(2x + 1)/(x + 3)]?",
           "options": [
-            "Σx/n",
-            "√(Σ(x - x̄)²/n)",
-            "Σ(x - x̄)/n",
-            "Σ|x - x̄|/n"
+            "−5/(x + 3)²",
+            "2",
+            "5/(x + 3)²",
+            "7/(x + 3)²"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "[2(x + 3) − (2x + 1)]/(x + 3)²."
         },
         {
-          "question": "Coefficient of Variation =:",
+          "question": "What is the slope of the tangent to y = cos x at x = π/6?",
           "options": [
-            "Mean/SD",
-            "SD/Mean × 100%",
-            "Variance/Mean",
-            "Range/Mean"
+            "1/2",
+            "−√3/2",
+            "−1/2",
+            "√3/2"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "y′ = −sin x = −1/2."
         },
         {
-          "question": "Profit % = :",
+          "question": "What is the range of 3, 8, 1, 15, 9?",
           "options": [
-            "(SP - CP)/SP × 100",
-            "SP/CP × 100",
-            "(SP - CP)/CP × 100",
-            "(CP - SP)/CP × 100"
+            "14",
+            "12",
+            "15",
+            "7"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "15 − 1."
         },
         {
-          "question": "Loss % = :",
+          "question": "What is the mean deviation about the mean of 3, 5, 7, 9, 11?",
           "options": [
-            "(CP - SP)/CP × 100",
-            "(SP - CP)/CP × 100",
-            "CP/SP × 100",
-            "(SP - CP)/SP × 100"
+            "2",
+            "3",
+            "12",
+            "2.4"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "The mean is 7; the absolute deviations 4, 2, 0, 2, 4 add to 12."
         },
         {
-          "question": "Simple Interest =:",
+          "question": "What is the variance of 3, 5, 7, 9, 11?",
           "options": [
-            "P / (R × T)",
-            "P + R + T",
-            "P × R / T",
-            "P × R × T / 100"
+            "2.4",
+            "8",
+            "2√2",
+            "40"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "Squared deviations 16, 4, 0, 4, 16 add to 40; 40/5."
         },
         {
-          "question": "Compound Interest Amount =:",
+          "question": "What is the standard deviation of 3, 5, 7, 9, 11?",
           "options": [
-            "P(1 + r/100)^n",
-            "P + I",
-            "P × r × n",
-            "P / (1 + r)^n"
+            "8",
+            "2.4",
+            "4",
+            "2√2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√8."
         },
         {
-          "question": "Discount % = :",
+          "question": "A die is thrown twice. What is the probability that the sum is 10 or more?",
           "options": [
-            "(Discount/CP) × 100",
-            "(Discount/MP) × 100",
-            "(Discount/SP) × 100",
-            "(MP/SP) × 100"
+            "1/12",
+            "1/6",
+            "5/36",
+            "1/4"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(4,6), (5,5), (6,4), (5,6), (6,5), (6,6): 6 out of 36."
         },
         {
-          "question": "Index Number =:",
+          "question": "If P(A) = 0.6, P(B) = 0.5 and P(A ∩ B) = 0.3, what is P(A ∪ B)?",
           "options": [
-            "Current price × 100",
-            "Base × 100",
-            "Base/Current × 100",
-            "(Current/Base) × 100"
+            "0.8",
+            "1.1",
+            "0.3",
+            "0.9"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "0.6 + 0.5 − 0.3."
         },
         {
-          "question": "EMI formula =:",
+          "question": "Three coins are tossed. What is the probability of at least one tail?",
           "options": [
-            "P + r + n",
-            "P × r × n",
-            "P × r / (1 - (1+r)^(-n))",
-            "P / (r × n)"
+            "1/8",
+            "3/8",
+            "7/8",
+            "1/2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "1 − P(HHH)."
         },
         {
-          "question": "GST is levied on:",
+          "question": "Two cards are drawn from a pack of 52. What is the probability that both are aces?",
           "options": [
-            "Goods only",
-            "Both goods and services",
-            "Services only",
-            "None"
+            "1/221",
+            "1/169",
+            "1/13",
+            "4/221"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "⁴C₂/⁵²C₂ = 6/1326."
         },
         {
-          "question": "Frequency polygon uses:",
+          "question": "A plane passes through the vertex of a double cone at an angle greater than the semi-vertical angle (β > α, β < 90°). What is the section?",
           "options": [
-            "Class boundaries",
-            "Frequencies",
-            "Class marks",
-            "Cumulative frequencies"
+            "A pair of lines",
+            "A straight line",
+            "An ellipse",
+            "A single point"
           ],
-          "answer": "C"
-        },
-        {
-          "question": "Histogram uses:",
-          "options": [
-            "Class marks",
-            "Midpoints",
-            "Frequencies",
-            "Class boundaries"
-          ],
-          "answer": "D"
-        },
-        {
-          "question": "Probability is always:",
-          "options": [
-            "Between 0 and 1",
-            "Greater than 1",
-            "Negative",
-            "Undefined"
-          ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "A degenerate conic: the point at the vertex."
         }
       ]
     }
