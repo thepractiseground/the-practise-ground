@@ -69944,1025 +69944,1125 @@
     },
     {
       "week": 13,
-      "topic": "Quadratic Equations - Factorisation",
+      "topic": "Quadratic Equations - Solving by Factorisation",
       "questions": [
         {
-          "question": "Solve x² − 4x + 3 = 0",
+          "question": "Solve x² − 3x − 10 = 0.",
           "options": [
-            "-3, -1",
-            "-3, 1",
-            "1, 3",
-            "-1, 3"
+            "x = −5 or x = 2",
+            "x = 5 or x = −2",
+            "x = 10 or x = −1",
+            "x = 5 or x = 2"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "Find two numbers with product −10 and sum −3: −5 and 2. So (x − 5)(x + 2) = 0."
         },
         {
-          "question": "Solve x² − 7x − 18 = 0",
+          "question": "Solve 2x² + x − 6 = 0.",
           "options": [
-            "-9, 2",
-            "-2, 9",
-            "-9, -2",
-            "2, 9"
+            "x = 3/2 or x = −2",
+            "x = −3/2 or x = 2",
+            "x = 3 or x = −2",
+            "x = 2 or x = 3"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "ac = −12: use 4 and −3. 2x² + 4x − 3x − 6 = 2x(x + 2) − 3(x + 2) = (2x − 3)(x + 2)."
         },
         {
-          "question": "Solve x² − 2x − 48 = 0",
+          "question": "Solve √2x² + 7x + 5√2 = 0.",
           "options": [
-            "-8, 6",
-            "-6, 8",
-            "-8, -6",
-            "6, 8"
+            "x = 5/√2 or x = √2",
+            "x = −5 or x = −2",
+            "x = −√2/5 or x = −1/√2",
+            "x = −5/√2 or x = −√2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "ac = 10: use 5 and 2. √2x² + 5x + 2x + 5√2 = x(√2x + 5) + √2(√2x + 5) = (√2x + 5)(x + √2)."
         },
         {
-          "question": "Solve x² − 8x + 15 = 0",
+          "question": "Solve 2x² − x + 1/8 = 0.",
           "options": [
-            "-5, -3",
-            "-5, 3",
-            "-3, 5",
-            "3, 5"
+            "x = 1/2 or x = 1/4",
+            "x = −1/4 (repeated root)",
+            "x = 1/4 (repeated root)",
+            "x = 1/8 or x = 1"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Multiply by 8: 16x² − 8x + 1 = 0 = (4x − 1)². Both roots are 1/4."
         },
         {
-          "question": "Solve x² − 6x + 5 = 0",
+          "question": "Solve 100x² − 20x + 1 = 0.",
           "options": [
-            "-5, -1",
-            "-5, 1",
-            "-1, 5",
-            "1, 5"
+            "x = 1/10 (repeated root)",
+            "x = 1/10 or x = 1/100",
+            "x = −1/10 (repeated root)",
+            "x = 1/20 or x = 1/5"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "100x² − 20x + 1 = (10x − 1)², so x = 1/10 twice."
         },
         {
-          "question": "Solve x² − 9x + 18 = 0",
+          "question": "Solve 6x² − x − 2 = 0.",
           "options": [
-            "-6, -3",
-            "3, 6",
-            "-6, 3",
-            "-3, 6"
+            "x = −2/3 or x = 1/2",
+            "x = 2/3 or x = −1/2",
+            "x = 2 or x = −1",
+            "x = 1/3 or x = −2"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "ac = −12: use −4 and 3. 6x² − 4x + 3x − 2 = 2x(3x − 2) + (3x − 2) = (3x − 2)(2x + 1)."
         },
         {
-          "question": "Solve x² − 3x − 54 = 0",
+          "question": "Solve 3x² − 2√6x + 2 = 0.",
           "options": [
-            "-6, 9",
-            "-9, 6",
-            "-9, -6",
-            "6, 9"
+            "x = √6 or x = 2",
+            "x = −√(2/3) (repeated root)",
+            "x = √2 or x = √3",
+            "x = √(2/3) (repeated root)"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "3x² − 2√6x + 2 = (√3x − √2)², so x = √2/√3 = √(2/3) twice."
         },
         {
-          "question": "Solve x² − x − 2 = 0",
+          "question": "Solve x² − 4x = 0.",
           "options": [
-            "-2, 1",
-            "-2, -1",
-            "-1, 2",
-            "1, 2"
+            "x = 4 only",
+            "x = 2 or x = −2",
+            "x = 0 or x = 4",
+            "x = 0 or x = −4"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "Take out the common factor: x(x − 4) = 0. Do not divide by x, or you lose the root 0."
         },
         {
-          "question": "Solve x² + 5x − 14 = 0",
+          "question": "Solve x² − 49 = 0.",
           "options": [
-            "-2, 7",
-            "-7, 2",
-            "-7, -2",
-            "2, 7"
+            "x = 7 or x = −7",
+            "x = 7 only",
+            "x = 49 or x = −49",
+            "x = 0 or x = 7"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "Difference of squares: (x − 7)(x + 7) = 0."
         },
         {
-          "question": "Solve x² − 3x − 4 = 0",
+          "question": "When splitting the middle term of ax² + bx + c, you look for two numbers whose:",
           "options": [
-            "-4, 1",
-            "-4, -1",
-            "-1, 4",
-            "1, 4"
+            "product is b and sum is ac",
+            "product is ac and sum is b",
+            "product is c and sum is a",
+            "sum is a + c and product is b"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "For 2x² + 7x + 3, ac = 6 and b = 7, so use 6 and 1: 2x² + 6x + x + 3 = (2x + 1)(x + 3)."
         },
         {
-          "question": "Solve x² + 5x + 6 = 0",
+          "question": "Solve 2x² + 7x + 3 = 0.",
           "options": [
-            "2, 3",
-            "-3, -2",
-            "-3, 2",
-            "-2, 3"
+            "x = 1/2 or x = 3",
+            "x = −3/2 or x = −1",
+            "x = −1/2 or x = 3",
+            "x = −1/2 or x = −3"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "(2x + 1)(x + 3) = 0 gives x = −1/2 or x = −3."
         },
         {
-          "question": "Solve x² − 12x + 35 = 0",
+          "question": "Solve x² + 5x + 6 = 0.",
           "options": [
-            "-7, -5",
-            "-7, 5",
-            "-5, 7",
-            "5, 7"
+            "x = −2 or x = −3",
+            "x = 2 or x = 3",
+            "x = −1 or x = −6",
+            "x = 2 or x = −3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "Product 6, sum 5: 2 and 3. (x + 2)(x + 3) = 0."
         },
         {
-          "question": "Solve x² − 13x + 42 = 0",
+          "question": "Solve x² − x − 12 = 0.",
           "options": [
-            "-7, -6",
-            "-7, 6",
-            "-6, 7",
-            "6, 7"
+            "x = −4 or x = 3",
+            "x = 6 or x = −2",
+            "x = 4 or x = −3",
+            "x = 12 or x = −1"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "Product −12, sum −1: −4 and 3. (x − 4)(x + 3) = 0."
         },
         {
-          "question": "Solve x² + 13x + 40 = 0",
+          "question": "Solve 3x² − 5x + 2 = 0.",
           "options": [
-            "5, 8",
-            "-8, 5",
-            "-8, -5",
-            "-5, 8"
+            "x = −1 or x = −2/3",
+            "x = 2 or x = 1/3",
+            "x = 1 or x = 2/3",
+            "x = 3 or x = 2"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "ac = 6, b = −5: use −3 and −2. 3x² − 3x − 2x + 2 = 3x(x − 1) − 2(x − 1) = (3x − 2)(x − 1)."
         },
         {
-          "question": "Solve x² − 13x + 36 = 0",
+          "question": "Solve 4x² − 4x − 3 = 0.",
           "options": [
-            "-9, -4",
-            "4, 9",
-            "-9, 4",
-            "-4, 9"
+            "x = 3/2 or x = −1/2",
+            "x = −3/2 or x = 1/2",
+            "x = 3 or x = −1",
+            "x = 3/4 or x = −1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "ac = −12, b = −4: use −6 and 2. 4x² − 6x + 2x − 3 = 2x(2x − 3) + (2x − 3) = (2x − 3)(2x + 1)."
         },
         {
-          "question": "Solve x² − 5x + 4 = 0",
+          "question": "Solve x − 1/x = 3/2 (x ≠ 0).",
           "options": [
-            "1, 4",
-            "-4, -1",
-            "-4, 1",
-            "-1, 4"
+            "x = −2 or x = 1/2",
+            "x = 3 or x = −1/3",
+            "x = 1 or x = −1",
+            "x = 2 or x = −1/2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "Multiply by 2x: 2x² − 2 = 3x, so 2x² − 3x − 2 = 0 = (2x + 1)(x − 2)."
         },
         {
-          "question": "Solve x² + x − 12 = 0",
+          "question": "Solve 1/(x + 4) − 1/(x − 7) = 11/30 (x ≠ −4, 7).",
           "options": [
-            "-3, 4",
-            "-4, -3",
-            "3, 4",
-            "-4, 3"
+            "x = −1 or x = −2",
+            "x = 1 or x = 2",
+            "x = 4 or x = 7",
+            "x = 3 or x = 30"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The left side is −11/((x + 4)(x − 7)). So (x + 4)(x − 7) = −30, giving x² − 3x + 2 = 0 = (x − 1)(x − 2)."
         },
         {
-          "question": "Solve x² − 2x − 35 = 0",
+          "question": "Find two consecutive positive integers whose product is 306.",
           "options": [
-            "-5, 7",
-            "-7, 5",
-            "-7, -5",
-            "5, 7"
+            "16 and 17",
+            "18 and 19",
+            "15 and 16",
+            "17 and 18"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "x(x + 1) = 306 gives x² + x − 306 = 0 = (x + 18)(x − 17). Take the positive root x = 17."
         },
         {
-          "question": "Solve x² − 7x + 6 = 0",
+          "question": "The product of two consecutive positive odd integers is 63. What are they?",
           "options": [
-            "1, 6",
-            "-6, -1",
-            "-6, 1",
-            "-1, 6"
+            "5 and 7",
+            "7 and 9",
+            "9 and 11",
+            "3 and 21"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "x(x + 2) = 63 gives x² + 2x − 63 = 0 = (x + 9)(x − 7). So x = 7."
         },
         {
-          "question": "Solve x² − 11x + 30 = 0",
+          "question": "A rectangular field has area 528 m² and its length is one more than twice its breadth. What is its breadth?",
           "options": [
-            "-6, -5",
-            "-6, 5",
-            "-5, 6",
-            "5, 6"
+            "16 m",
+            "33 m",
+            "22 m",
+            "12 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "x(2x + 1) = 528 gives 2x² + x − 528 = 0 = (2x + 33)(x − 16). Breadth = 16 m, length = 33 m."
         },
         {
-          "question": "Solve x² − 11x + 28 = 0",
+          "question": "The altitude of a right triangle is 7 cm less than its base and the hypotenuse is 13 cm. What is the base?",
           "options": [
-            "4, 7",
-            "-7, -4",
-            "-7, 4",
-            "-4, 7"
+            "5 cm",
+            "13 cm",
+            "12 cm",
+            "7 cm"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "x² + (x − 7)² = 169 gives x² − 7x − 60 = 0 = (x − 12)(x + 5). So the base is 12 cm and the altitude 5 cm."
         },
         {
-          "question": "Solve x² + 3x − 10 = 0",
+          "question": "Why must a negative root sometimes be rejected in a word problem?",
           "options": [
-            "-5, 2",
-            "-2, 5",
-            "-5, -2",
-            "2, 5"
+            "Lengths, ages and counts cannot be negative",
+            "Negative roots are always calculation errors",
+            "Quadratic equations never have negative roots",
+            "The question asks only for the larger root"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "The algebra gives both roots, but the context decides which one makes sense."
         },
         {
-          "question": "Solve x² − 8x + 12 = 0",
+          "question": "Solve (x − 3)(x + 5) = 0.",
           "options": [
-            "-6, -2",
-            "-6, 2",
-            "2, 6",
-            "-2, 6"
+            "x = −3 or x = 5",
+            "x = 3 or x = 5",
+            "x = −15",
+            "x = 3 or x = −5"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "A product is zero only if one factor is zero: x − 3 = 0 or x + 5 = 0."
         },
         {
-          "question": "Solve x² + 8x + 15 = 0",
+          "question": "Solve 5x² = 3x.",
           "options": [
-            "-5, -3",
-            "3, 5",
-            "-5, 3",
-            "-3, 5"
+            "x = 3/5 only",
+            "x = 0 or x = 3/5",
+            "x = 0 or x = 5/3",
+            "x = 3 or x = 5"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "5x² − 3x = 0 gives x(5x − 3) = 0."
         },
         {
-          "question": "Solve x² + 2x − 3 = 0",
+          "question": "Solve 9x² − 12x + 4 = 0.",
           "options": [
-            "-1, 3",
-            "-3, -1",
-            "-3, 1",
-            "1, 3"
+            "x = −2/3 (repeated root)",
+            "x = 2/3 or x = 3/2",
+            "x = 2/3 (repeated root)",
+            "x = 4/9 or x = 1"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "9x² − 12x + 4 = (3x − 2)²."
         }
       ]
     },
     {
       "week": 14,
-      "topic": "Quadratic Equations - Completing the Square",
+      "topic": "Quadratic Equations - The Quadratic Formula",
       "questions": [
         {
-          "question": "Solve by completing the square: x² - 6x - 55 = 0",
+          "question": "What is the quadratic formula for the roots of ax² + bx + c = 0?",
           "options": [
-            "-6 and 12",
-            "-5 and 11",
-            "-2 and 12",
-            "-7 and 13"
+            "x = (b ± √(b² − 4ac)) / 2a",
+            "x = (−b ± √(b² + 4ac)) / 2a",
+            "x = (−b ± √(b² − 4ac)) / 2a",
+            "x = (−b ± √(b² − 4ac)) / a"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "This is sometimes called Sridharacharya's formula. The whole numerator is divided by 2a."
         },
         {
-          "question": "Solve by completing the square: x² - 4x + 3 = 0",
+          "question": "Use the formula to solve x² − 5x + 6 = 0.",
           "options": [
-            "0 and 3",
-            "-1 and 1",
-            "0 and 2",
-            "1 and 3"
+            "x = 3 or x = 2",
+            "x = −3 or x = −2",
+            "x = 6 or x = −1",
+            "x = 5 or x = 1"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "a = 1, b = −5, c = 6. b² − 4ac = 25 − 24 = 1. x = (5 ± 1)/2 = 3 or 2."
         },
         {
-          "question": "Solve by completing the square: x² + 8x - 20 = 0",
+          "question": "Solve x² + 4x − 5 = 0 using the formula.",
           "options": [
-            "-11 and -1",
-            "-10 and 2",
-            "-9 and 3",
-            "-13 and 4"
+            "x = −1 or x = 5",
+            "x = 1 or x = −5",
+            "x = 5 or x = 4",
+            "x = −1 or x = −5"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "b² − 4ac = 16 + 20 = 36. x = (−4 ± 6)/2 = 1 or −5."
         },
         {
-          "question": "Solve by completing the square: x² + 2x - 35 = 0",
+          "question": "Solve 2x² − 7x + 3 = 0 using the formula.",
           "options": [
-            "-7 and 5",
-            "-6 and 2",
-            "-10 and 2",
-            "-5 and 6"
+            "x = −3 or x = −1/2",
+            "x = 7 or x = 3",
+            "x = 3/2 or x = 1",
+            "x = 3 or x = 1/2"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "b² − 4ac = 49 − 24 = 25. x = (7 ± 5)/4 = 3 or 1/2."
         },
         {
-          "question": "Solve by completing the square: x² + 10x + 9 = 0",
+          "question": "Solve x² − 2x − 1 = 0.",
           "options": [
-            "-10 and -2",
-            "-8 and -3",
-            "-9 and -1",
-            "-8 and -4"
+            "x = 1 + √2 or x = 1 − √2",
+            "x = 2 + √2 or x = 2 − √2",
+            "x = −1 + √2 or x = −1 − √2",
+            "x = 1 + √8 or x = 1 − √8"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "b² − 4ac = 4 + 4 = 8. x = (2 ± √8)/2 = (2 ± 2√2)/2 = 1 ± √2."
         },
         {
-          "question": "Solve by completing the square: x² - 2x - 35 = 0",
+          "question": "Solve x² + 4x + 1 = 0.",
           "options": [
-            "-8 and 4",
-            "-4 and 5",
-            "-5 and 7",
-            "-3 and 6"
+            "x = 2 + √3 or x = 2 − √3",
+            "x = −4 + √3 or x = −4 − √3",
+            "x = −2 + √3 or x = −2 − √3",
+            "x = −2 + √12 or x = −2 − √12"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "b² − 4ac = 16 − 4 = 12. x = (−4 ± 2√3)/2 = −2 ± √3."
         },
         {
-          "question": "Solve by completing the square: x² + 6x - 55 = 0",
+          "question": "Solve 4x² + 4√3x + 3 = 0.",
           "options": [
-            "-11 and 5",
-            "-10 and 4",
-            "-12 and 8",
-            "-14 and 6"
+            "x = √3/2 (repeated root)",
+            "x = −√3 or x = √3",
+            "x = −√3/2 (repeated root)",
+            "x = −3/2 or x = −1/2"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "b² − 4ac = 48 − 48 = 0, so x = −4√3/8 = −√3/2 twice."
         },
         {
-          "question": "Solve by completing the square: x² - 6x = 0",
+          "question": "Solve 2x² + x − 4 = 0.",
           "options": [
-            "1 and 7",
-            "-1 and 5",
-            "2 and 4",
-            "0 and 6"
+            "x = (−1 + √33)/4 or x = (−1 − √33)/4",
+            "x = (1 + √33)/4 or x = (1 − √33)/4",
+            "x = (−1 + √31)/4 or x = (−1 − √31)/4",
+            "x = (−1 + √33)/2 or x = (−1 − √33)/2"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "b² − 4ac = 1 + 32 = 33. x = (−1 ± √33)/4."
         },
         {
-          "question": "Solve by completing the square: x² + 8x - 9 = 0",
+          "question": "For 3x² − 5x − 2 = 0, which values of a, b and c go into the formula?",
           "options": [
-            "-12 and 0",
-            "-9 and 1",
-            "-11 and 0",
-            "-7 and -2"
+            "a = 3, b = 5, c = 2",
+            "a = 3, b = −5, c = 2",
+            "a = −3, b = 5, c = −2",
+            "a = 3, b = −5, c = −2"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "Keep the signs: the equation is 3x² + (−5)x + (−2) = 0."
         },
         {
-          "question": "Solve by completing the square: x² + 10x + 16 = 0",
+          "question": "What is the value of b² − 4ac for 3x² − 5x − 2 = 0?",
           "options": [
-            "-10 and -4",
-            "-8 and -2",
-            "-9 and -5",
-            "-10 and -3"
+            "1",
+            "49",
+            "−1",
+            "25"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "(−5)² − 4(3)(−2) = 25 + 24 = 49."
         },
         {
-          "question": "Solve by completing the square: x² + 2x - 3 = 0",
+          "question": "Solve 3x² − 5x − 2 = 0.",
           "options": [
-            "-3 and 1",
-            "-6 and 2",
-            "-1 and 0",
-            "-2 and 2"
+            "x = −2 or x = 1/3",
+            "x = 2/3 or x = −1",
+            "x = 5 or x = −2",
+            "x = 2 or x = −1/3"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "x = (5 ± 7)/6 = 2 or −1/3."
         },
         {
-          "question": "Solve by completing the square: x² - 8x - 9 = 0",
+          "question": "A common mistake when using the formula on x² − 6x + 4 = 0 is to write −b as:",
           "options": [
-            "-4 and 6",
-            "-2 and 10",
-            "-1 and 9",
-            "-3 and 12"
+            "6 instead of −6",
+            "−6 instead of 6",
+            "4 instead of −4",
+            "−4 instead of 4"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "b = −6, so −b = 6. Getting this sign wrong flips both roots. The correct roots are 3 ± √5."
         },
         {
-          "question": "Solve by completing the square: x² + 12x = 0",
+          "question": "Solve x² − 6x + 4 = 0.",
           "options": [
-            "-14 and 2",
-            "-15 and 2",
-            "-9 and -1",
-            "-12 and 0"
+            "x = 3 + √5 or x = 3 − √5",
+            "x = −3 + √5 or x = −3 − √5",
+            "x = 6 + √20 or x = 6 − √20",
+            "x = 3 + √13 or x = 3 − √13"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "b² − 4ac = 36 − 16 = 20. x = (6 ± 2√5)/2 = 3 ± √5."
         },
         {
-          "question": "Solve by completing the square: x² - 8x - 20 = 0",
+          "question": "Solve x² + x − 1 = 0.",
           "options": [
-            "-3 and 11",
-            "0 and 8",
-            "0 and 13",
-            "-2 and 10"
+            "x = (1 + √5)/2 or x = (1 − √5)/2",
+            "x = (−1 + √3)/2 or x = (−1 − √3)/2",
+            "x = (−1 + √5)/2 or x = (−1 − √5)/2",
+            "x = −1 + √5 or x = −1 − √5"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "b² − 4ac = 1 + 4 = 5. x = (−1 ± √5)/2."
         },
         {
-          "question": "Solve by completing the square: x² + 4x - 32 = 0",
+          "question": "If b² − 4ac < 0, what happens when you try to use the formula?",
           "options": [
-            "-5 and 1",
-            "-8 and 4",
-            "-11 and 1",
-            "-10 and 6"
+            "There are no real roots, as √(b² − 4ac) is not real",
+            "The roots are both zero, since D is negative",
+            "There is exactly one real root, equal to −b/2a",
+            "The roots are −b and b, as the square root vanishes"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "The square root of a negative number is not a real number, so the equation has no real solutions."
         },
         {
-          "question": "Solve by completing the square: x² + 2x - 48 = 0",
+          "question": "Solve x² + 3x + 5 = 0 for real values of x.",
           "options": [
-            "-7 and 5",
-            "-5 and 4",
-            "-8 and 6",
-            "-9 and 5"
+            "x = (−3 + √11)/2 or x = (−3 − √11)/2",
+            "x = −3 or x = −5",
+            "x = 1 or x = −5",
+            "There are no real roots"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "b² − 4ac = 9 − 20 = −11 < 0."
         },
         {
-          "question": "Solve by completing the square: x² + 6x + 5 = 0",
+          "question": "Solve 2x² − 2√2x + 1 = 0.",
           "options": [
-            "-5 and -1",
-            "-7 and 1",
-            "-4 and -3",
-            "-6 and -2"
+            "x = √2 or x = 1",
+            "x = 1/√2 (repeated root)",
+            "x = −1/√2 (repeated root)",
+            "x = 2 or x = 1/2"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "b² − 4ac = 8 − 8 = 0. x = 2√2/4 = √2/2 = 1/√2."
         },
         {
-          "question": "Solve by completing the square: x² + 4x - 12 = 0",
+          "question": "A motorboat's speed in still water is 18 km/h. It takes 1 hour longer to go 24 km upstream than to return downstream. What is the speed of the stream?",
           "options": [
-            "-6 and 2",
-            "-9 and 4",
-            "-4 and 5",
-            "-4 and 0"
+            "3 km/h",
+            "9 km/h",
+            "6 km/h",
+            "4 km/h"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "24/(18 − x) − 24/(18 + x) = 1 gives x² + 48x − 324 = 0. The formula gives x = 6 or −54; the speed must be positive."
         },
         {
-          "question": "Solve by completing the square: x² - 6x - 7 = 0",
+          "question": "Two water taps together fill a tank in 75/8 hours. The larger tap takes 10 hours less than the smaller one. How long does the smaller tap take alone?",
           "options": [
-            "-3 and 4",
-            "2 and 10",
-            "0 and 8",
-            "-1 and 7"
+            "15 hours",
+            "25 hours",
+            "10 hours",
+            "30 hours"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "1/x + 1/(x − 10) = 8/75 gives 4x² − 115x + 375 = 0. The formula gives x = 25 or 15/4; 15/4 is impossible (it would make the larger tap's time negative). So 25 hours (and 15 hours for the larger tap)."
         },
         {
-          "question": "Solve by completing the square: x² + 4x - 60 = 0",
+          "question": "The diagonal of a rectangular field is 60 m more than its shorter side, and the longer side is 30 m more than the shorter side. What is the shorter side?",
           "options": [
-            "-7 and 5",
-            "-9 and 4",
-            "-10 and 6",
-            "-7 and 3"
+            "90 m",
+            "120 m",
+            "60 m",
+            "150 m"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x² + (x + 30)² = (x + 60)² gives x² − 60x − 2700 = 0. x = (60 ± 120)/2 = 90 (rejecting −30). Sides 90 m and 120 m, diagonal 150 m."
         },
         {
-          "question": "Solve by completing the square: x² + 10x + 24 = 0",
+          "question": "The sum of the reciprocals of Rehman's ages 3 years ago and 5 years from now is 1/3. How old is he now?",
           "options": [
-            "-9 and -2",
-            "-6 and -4",
-            "-5 and -2",
-            "-6 and -5"
+            "5 years",
+            "3 years",
+            "9 years",
+            "7 years"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "1/(x − 3) + 1/(x + 5) = 1/3 gives x² − 4x − 21 = 0, so x = 7 or −3. Age must be positive."
         },
         {
-          "question": "Solve by completing the square: x² + 6x - 16 = 0",
+          "question": "Solve x² − 3x − 4 = 0 by the formula and state the larger root.",
           "options": [
-            "-10 and 1",
-            "-8 and 2",
-            "-9 and 1",
-            "-7 and 0"
+            "1",
+            "3",
+            "4",
+            "−1"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "b² − 4ac = 9 + 16 = 25. x = (3 ± 5)/2 = 4 or −1."
         },
         {
-          "question": "Solve by completing the square: x² + 2x - 15 = 0",
+          "question": "Solve 9x² + 6x + 1 = 0.",
           "options": [
-            "-8 and 0",
-            "-2 and 2",
-            "-8 and 6",
-            "-5 and 3"
+            "x = −1/3 (repeated root)",
+            "x = 1/3 (repeated root)",
+            "x = −1/9 or x = −1",
+            "x = −3 or x = −1/3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "b² − 4ac = 36 − 36 = 0, so x = −6/18 = −1/3."
         },
         {
-          "question": "Solve by completing the square: x² - 6x - 16 = 0",
+          "question": "Solve x² − 7 = 0 using the formula.",
           "options": [
-            "-2 and 8",
-            "1 and 11",
-            "-4 and 6",
-            "-5 and 7"
+            "x = 7 or x = −7",
+            "x = √7 or x = −√7",
+            "x = √7 only",
+            "There are no real roots"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "a = 1, b = 0, c = −7. b² − 4ac = 28. x = ±√28/2 = ±√7."
         },
         {
-          "question": "Solve by completing the square: x² + 6x - 27 = 0",
+          "question": "The sum of the areas of two squares is 468 m² and their perimeters differ by 24 m. What is the side of the larger square?",
           "options": [
-            "-6 and 4",
-            "-6 and 2",
-            "-9 and 3",
-            "-8 and 4"
+            "12 m",
+            "24 m",
+            "6 m",
+            "18 m"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "4x − 4y = 24 gives x = y + 6. Then (y + 6)² + y² = 468 gives y² + 6y − 216 = 0, so y = 12 and x = 18."
         }
       ]
     },
     {
       "week": 15,
-      "topic": "Quadratic Equations - Quadratic Formula",
+      "topic": "Quadratic Equations - Discriminant and Nature of Roots",
       "questions": [
         {
-          "question": "Using quadratic formula, solve: 2x² - 4x - 96 = 0",
+          "question": "The discriminant of ax² + bx + c = 0 is:",
           "options": [
-            "-7 and 10",
-            "-4 and 11",
-            "-6 and 8",
-            "-4 and 6"
+            "b² − 4ac",
+            "b² + 4ac",
+            "√(b² − 4ac)",
+            "4ac − b²"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "It is the expression under the square root in the quadratic formula."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 98 = 0",
+          "question": "If b² − 4ac > 0, the equation has:",
           "options": [
-            "-10 and 5",
-            "-10 and 9",
-            "-7 and 7",
-            "-8 and 8"
+            "two equal real roots",
+            "no real roots",
+            "exactly three real roots",
+            "two distinct real roots"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "√D is a positive real number, so ± gives two different values."
         },
         {
-          "question": "Using quadratic formula, solve: x² + x - 20 = 0",
+          "question": "If b² − 4ac = 0, the equation has:",
           "options": [
-            "-5 and 4",
-            "-4 and 5",
-            "-6 and 3",
-            "-3 and 5"
+            "two distinct real roots",
+            "two equal real roots",
+            "no real roots",
+            "only the root 0"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "Both roots equal −b/2a. The parabola just touches the x-axis."
         },
         {
-          "question": "Using quadratic formula, solve: 3x² - 18x - 21 = 0",
+          "question": "If b² − 4ac < 0, the equation has:",
           "options": [
-            "-1 and 7",
-            "0 and 9",
-            "-4 and 8",
-            "1 and 10"
+            "two equal real roots",
+            "two distinct real roots",
+            "one positive and one negative root",
+            "no real roots"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "√D is not a real number, so there is no real solution. The parabola does not meet the x-axis."
         },
         {
-          "question": "Using quadratic formula, solve: 3x² + 27x + 42 = 0",
+          "question": "What is the discriminant of 2x² − 4x + 3 = 0?",
           "options": [
-            "-7 and -2",
-            "-8 and -4",
-            "-9 and -1",
-            "-8 and 1"
+            "8",
+            "−8",
+            "40",
+            "−40"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(−4)² − 4(2)(3) = 16 − 24 = −8. So there are no real roots."
         },
         {
-          "question": "Using quadratic formula, solve: x² - 2x - 15 = 0",
+          "question": "What is the nature of the roots of 2x² − 3x + 5 = 0?",
           "options": [
-            "0 and 7",
-            "-3 and 5",
-            "-5 and 6",
-            "-4 and 4"
+            "No real roots",
+            "Two distinct real roots",
+            "Two equal real roots",
+            "One real root only"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "D = 9 − 40 = −31 < 0."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 16x + 14 = 0",
+          "question": "What is the nature of the roots of 3x² − 4√3x + 4 = 0?",
           "options": [
-            "4 and 5",
-            "1 and 7",
-            "-1 and 5",
-            "2 and 10"
+            "Two distinct real roots",
+            "No real roots",
+            "Two equal real roots",
+            "Two irrational unequal roots"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "D = 48 − 48 = 0. Both roots equal 4√3/6 = 2/√3."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 4x - 16 = 0",
+          "question": "What is the nature of the roots of 2x² − 6x + 3 = 0?",
           "options": [
-            "-1 and 3",
-            "0 and 1",
-            "-3 and 1",
-            "-2 and 4"
+            "Two distinct real roots",
+            "Two equal real roots",
+            "No real roots",
+            "Two equal roots of value 3"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "D = 36 − 24 = 12 > 0. The roots are (3 ± √3)/2."
         },
         {
-          "question": "Using quadratic formula, solve: x² - 2x - 35 = 0",
+          "question": "For which values of k does 2x² + kx + 3 = 0 have equal roots?",
           "options": [
-            "-6 and 4",
-            "-5 and 7",
-            "-8 and 6",
-            "-3 and 5"
+            "k = ±6",
+            "k = ±√6",
+            "k = 24",
+            "k = ±2√6"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "D = k² − 24 = 0 gives k² = 24, so k = ±√24 = ±2√6."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² + 10x + 12 = 0",
+          "question": "For which value of k does kx(x − 2) + 6 = 0 have equal roots?",
           "options": [
-            "-3 and -2",
-            "-6 and -1",
-            "-1 and 1",
-            "-5 and -2"
+            "3",
+            "6",
+            "0",
+            "−6"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "kx² − 2kx + 6 = 0. D = 4k² − 24k = 4k(k − 6) = 0. k = 0 makes it not quadratic, so k = 6."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² + 16x + 24 = 0",
+          "question": "For which values of k does x² − 2kx + 16 = 0 have equal roots?",
           "options": [
-            "-8 and -1",
-            "-6 and -2",
-            "-5 and -1",
-            "-9 and -3"
+            "k = 4 only",
+            "k = ±8",
+            "k = ±4",
+            "k = ±16"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "D = 4k² − 64 = 0 gives k² = 16."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 10x + 12 = 0",
+          "question": "Is it possible to design a rectangular mango grove whose length is twice its breadth and whose area is 800 m²?",
           "options": [
-            "5 and 6",
-            "2 and 3",
-            "0 and 3",
-            "1 and 4"
+            "No: the discriminant is negative",
+            "Yes: breadth 20 m and length 40 m",
+            "Yes: breadth 40 m and length 20 m",
+            "No: 800 is not a perfect square"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "x(2x) = 800 gives x² = 400, so x = 20 m. Length = 40 m."
         },
         {
-          "question": "Using quadratic formula, solve: 3x² + 6x - 105 = 0",
+          "question": "Two friends' ages add to 20, and 4 years ago the product of their ages was 48. Is this possible?",
           "options": [
-            "-10 and 3",
-            "-7 and 5",
-            "-9 and 8",
-            "-10 and 2"
+            "No: the resulting equation has a negative discriminant",
+            "Yes: they are 12 and 8 years old, since 12 + 8 = 20",
+            "Yes: they are 14 and 6 years old, as 14 + 6 = 20",
+            "No: two ages can never add up to exactly 20"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(x − 4)(16 − x) = 48 gives x² − 20x + 112 = 0. D = 400 − 448 = −48 < 0, so no real ages work."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 8x - 24 = 0",
+          "question": "Is it possible to design a rectangular park with perimeter 80 m and area 400 m²?",
           "options": [
-            "-1 and 7",
-            "-1 and 9",
-            "-1 and 8",
-            "-2 and 6"
+            "No: the discriminant is negative",
+            "Yes: it measures 30 m by 10 m",
+            "No: the perimeter is too small",
+            "Yes: it is a square of side 20 m"
           ],
-          "answer": "D"
+          "answer": "D",
+          "explanation": "l + b = 40 and lb = 400 give l² − 40l + 400 = 0. D = 0, so l = 20 and b = 20."
         },
         {
-          "question": "Using quadratic formula, solve: x² + x - 30 = 0",
+          "question": "For which values of k does x² + kx + 4 = 0 have two distinct real roots?",
           "options": [
-            "-4 and 7",
-            "-4 and 2",
-            "-6 and 5",
-            "-7 and 7"
+            "−4 < k < 4 only",
+            "k = 4 or k = −4 only",
+            "k > 4 or k < −4",
+            "k > 0 or k < −16"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "D = k² − 16 > 0 when k² > 16, that is k > 4 or k < −4."
         },
         {
-          "question": "Using quadratic formula, solve: 3x² - 39x + 126 = 0",
+          "question": "For which values of k does x² + 2x + k = 0 have no real roots?",
           "options": [
-            "4 and 8",
-            "6 and 7",
-            "5 and 5",
-            "6 and 8"
+            "k > 1",
+            "k < 1",
+            "k = 1",
+            "k > −1"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "D = 4 − 4k < 0 when k > 1."
         },
         {
-          "question": "Using quadratic formula, solve: x² - 6x = 0",
+          "question": "What is the discriminant of x² + x + 1 = 0?",
           "options": [
-            "-3 and 8",
-            "3 and 8",
-            "-1 and 9",
-            "0 and 6"
+            "3",
+            "−3",
+            "5",
+            "−5"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "1 − 4 = −3. The equation has no real roots."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 12x + 18 = 0",
+          "question": "If the roots of ax² + bx + c = 0 are equal, each root is:",
           "options": [
-            "1 and 5",
-            "2 and 4",
-            "3 (repeated root)",
-            "0 and 2"
+            "b/2a",
+            "−c/a",
+            "−b/a",
+            "−b/2a"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "With D = 0, the formula gives x = −b/2a twice."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² + 16x + 30 = 0",
+          "question": "If x² + 6x + c = 0 has equal roots, what is c?",
           "options": [
-            "-7 and -2",
-            "-5 and -3",
-            "-4 and -1",
-            "-6 and -4"
+            "6",
+            "36",
+            "9",
+            "3"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "D = 36 − 4c = 0 gives c = 9. The equation is (x + 3)² = 0."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² + 24x + 70 = 0",
+          "question": "If the equation (k + 4)x² + (k + 1)x + 1 = 0 has equal roots, what are the possible values of k?",
           "options": [
-            "-6 and -6",
-            "-8 and -5",
-            "-6 and -4",
-            "-7 and -5"
+            "k = 5 or k = −3",
+            "k = −5 or k = 3",
+            "k = 4 or k = −1",
+            "k = 1 or k = 15"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "D = (k + 1)² − 4(k + 4) = k² − 2k − 15 = (k − 5)(k + 3) = 0."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² + 10x - 28 = 0",
+          "question": "What is the nature of the roots of x² − 4x + 4 = 0?",
           "options": [
-            "-5 and 1",
-            "-4 and 3",
-            "-5 and 5",
-            "-7 and 2"
+            "Two distinct real roots",
+            "Two equal real roots",
+            "No real roots",
+            "One root, 4"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "D = 16 − 16 = 0. Both roots are 2."
         },
         {
-          "question": "Using quadratic formula, solve: 3x² - 48 = 0",
+          "question": "Which equation has two distinct real roots?",
           "options": [
-            "-6 and 1",
-            "-4 and 4",
-            "-1 and 2",
-            "-5 and 6"
+            "x² + 2x + 3 = 0",
+            "x² − 2x + 1 = 0",
+            "4x² + 4x + 1 = 0",
+            "x² − 3x − 1 = 0"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "D = 9 + 4 = 13 > 0. The others have D = −8, 0 and 0."
         },
         {
-          "question": "Using quadratic formula, solve: 2x² - 30x + 112 = 0",
+          "question": "If a and c have opposite signs in ax² + bx + c = 0, the roots are:",
           "options": [
-            "7 and 8",
-            "10 and 10",
-            "6 and 7",
-            "6 and 11"
+            "always real and distinct",
+            "always real and equal",
+            "never real at all",
+            "always both positive"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "Then −4ac > 0, so D = b² − 4ac > 0 whatever b is."
         },
         {
-          "question": "Using quadratic formula, solve: 3x² + 6x - 24 = 0",
+          "question": "For which value of p does px² − 4x + 1 = 0 have equal roots?",
           "options": [
-            "-1 and -1",
-            "-5 and 5",
-            "-4 and 2",
-            "-6 and 0"
+            "2",
+            "1",
+            "4",
+            "16"
           ],
-          "answer": "C"
+          "answer": "C",
+          "explanation": "D = 16 − 4p = 0 gives p = 4. The root is 1/2."
         },
         {
-          "question": "Using quadratic formula, solve: x² - 11x + 30 = 0",
+          "question": "A student says x² + 5 = 0 has roots ±√5. What is the error?",
           "options": [
-            "3 and 4",
-            "4 and 4",
-            "4 and 7",
-            "5 and 6"
+            "The roots should be +5 and −5, not ±√5",
+            "There is only one root, which is √5",
+            "D = −20 < 0, so there are no real roots",
+            "There is no error: ±√5 are the roots"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "x² = −5 has no real solution: a real square is never negative."
         }
       ]
     },
     {
       "week": 16,
-      "topic": "Quadratic Equations - Nature of Roots",
+      "topic": "Quadratic Equations - Word Problems",
       "questions": [
         {
-          "question": "Nature of roots of x² + 2x + 7 = 0:",
+          "question": "The product of two consecutive positive integers is 132. What is the larger integer?",
           "options": [
-            "No real roots",
-            "Cannot be determined",
-            "Real and equal",
-            "Real and distinct"
+            "12",
+            "11",
+            "13",
+            "66"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x(x + 1) = 132 gives x² + x − 132 = 0 = (x + 12)(x − 11). So the integers are 11 and 12."
         },
         {
-          "question": "Nature of roots of 2x² + 6x - 7 = 0:",
+          "question": "The sum of a number and its square is 90. If the number is positive, what is it?",
           "options": [
-            "Real and equal",
-            "No real roots",
-            "Real and distinct",
-            "Cannot be determined"
+            "10",
+            "45",
+            "8",
+            "9"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "x² + x − 90 = 0 = (x + 10)(x − 9). Positive root: 9."
         },
         {
-          "question": "Nature of roots of x² - 2x + 6 = 0:",
+          "question": "A rectangle's length is 3 cm more than its width and its area is 40 cm². What is its width?",
           "options": [
-            "Real and distinct",
-            "Real and equal",
-            "Cannot be determined",
-            "No real roots"
+            "8 cm",
+            "5 cm",
+            "4 cm",
+            "10 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "x(x + 3) = 40 gives x² + 3x − 40 = 0 = (x + 8)(x − 5). Width = 5 cm, length = 8 cm."
         },
         {
-          "question": "Nature of roots of 2x² - 5x - 1 = 0:",
+          "question": "A train travels 360 km at a uniform speed. If the speed were 5 km/h more, it would take 1 hour less. What is its speed?",
           "options": [
-            "Real and distinct",
-            "Real and equal",
-            "No real roots",
-            "Cannot be determined"
+            "45 km/h",
+            "36 km/h",
+            "40 km/h",
+            "60 km/h"
           ],
-          "answer": "A"
+          "answer": "C",
+          "explanation": "360/x − 360/(x + 5) = 1 gives x² + 5x − 1800 = 0 = (x + 45)(x − 40)."
         },
         {
-          "question": "Nature of roots of 2x² - 4x - 9 = 0:",
+          "question": "An aeroplane left 30 minutes late and increased its speed by 100 km/h to cover 1500 km on time. What was its usual speed?",
           "options": [
-            "No real roots",
-            "Cannot be determined",
-            "Real and equal",
-            "Real and distinct"
+            "600 km/h",
+            "500 km/h",
+            "750 km/h",
+            "400 km/h"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "1500/x − 1500/(x + 100) = 1/2 gives x² + 100x − 300000 = 0 = (x + 600)(x − 500)."
         },
         {
-          "question": "Nature of roots of x² + 9x + 5 = 0:",
+          "question": "A cottage industry makes x toys a day at ₹(55 − x) each, with total cost ₹750. How many toys can it make? (Choose a correct value.)",
           "options": [
-            "Real and distinct",
-            "No real roots",
-            "Real and equal",
-            "Cannot be determined"
+            "25 or 30",
+            "15 or 50",
+            "20 or 35",
+            "10 or 45"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x(55 − x) = 750 gives x² − 55x + 750 = 0 = (x − 25)(x − 30)."
         },
         {
-          "question": "Nature of roots of 2x² + 6x + 7 = 0:",
+          "question": "The difference of the squares of two positive numbers is 180, and the square of the smaller is 8 times the larger. What is the larger number?",
           "options": [
-            "Real and distinct",
-            "No real roots",
-            "Real and equal",
-            "Cannot be determined"
+            "12",
+            "15",
+            "30",
+            "18"
           ],
-          "answer": "B"
+          "answer": "D",
+          "explanation": "With larger x, smaller² = 8x. Then x² − 8x = 180 gives (x − 18)(x + 10) = 0. So x = 18 and the smaller number is √144 = 12."
         },
         {
-          "question": "Nature of roots of x² - 8x - 10 = 0:",
+          "question": "A rectangular park is to be designed with breadth 3 m less than its length, and area 4 m² more than that of an isosceles triangle with base equal to the breadth and height 12 m. What is the length?",
           "options": [
-            "Real and equal",
-            "No real roots",
-            "Cannot be determined",
-            "Real and distinct"
+            "10 m",
+            "12 m",
+            "7 m",
+            "4 m"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "x(x − 3) = ½(x − 3)(12) + 4 gives x² − 9x + 14 = 0, so x = 7 or 2. x = 2 would make the breadth negative. Check x = 7: breadth 4 m, park area 28 m² = triangle 24 m² + 4 m²."
         },
         {
-          "question": "Nature of roots of x² - 6x - 9 = 0:",
+          "question": "The sum of the squares of two consecutive odd positive integers is 202. What are they?",
           "options": [
-            "No real roots",
-            "Cannot be determined",
-            "Real and distinct",
-            "Real and equal"
+            "9 and 11",
+            "7 and 9",
+            "11 and 13",
+            "5 and 7"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "x² + (x + 2)² = 202 gives x² + 2x − 99 = 0 = (x + 11)(x − 9). So 81 + 121 = 202."
         },
         {
-          "question": "Nature of roots of 2x² - 2x + 5 = 0:",
+          "question": "Ankit is 6 years older than his sister. The product of their ages is 91. How old is his sister?",
           "options": [
-            "Real and distinct",
-            "Real and equal",
-            "No real roots",
-            "Cannot be determined"
+            "13",
+            "7",
+            "6",
+            "9"
           ],
-          "answer": "C"
+          "answer": "B",
+          "explanation": "x(x + 6) = 91 gives x² + 6x − 91 = 0 = (x + 13)(x − 7)."
         },
         {
-          "question": "Nature of roots of x² + 5x + 3 = 0:",
+          "question": "A two-digit number is 4 times the sum of its digits and 3 times their product. What is the number?",
           "options": [
-            "Real and distinct",
-            "Cannot be determined",
-            "No real roots",
-            "Real and equal"
+            "36",
+            "12",
+            "48",
+            "24"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "24: digit sum 6, 4 × 6 = 24; digit product 8, 3 × 8 = 24. Setting this up with digits x and y = 2x leads to 6x² − 12x = 0, so x = 2."
         },
         {
-          "question": "Nature of roots of 3x² - 5x - 9 = 0:",
+          "question": "A shopkeeper buys some books for ₹80. If he had bought 4 more for the same money, each would have cost ₹1 less. How many books did he buy?",
           "options": [
-            "Cannot be determined",
-            "Real and distinct",
-            "Real and equal",
-            "No real roots"
+            "20",
+            "12",
+            "16",
+            "8"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "80/x − 80/(x + 4) = 1 gives x² + 4x − 320 = 0 = (x + 20)(x − 16)."
         },
         {
-          "question": "Nature of roots of x² - 8x + 2 = 0:",
+          "question": "A pole is placed at a point P on the boundary of a circular park of diameter 13 m. The difference of its distances from the ends A and B of a diameter is 7 m. How far is P from the nearer end?",
           "options": [
-            "Real and equal",
-            "Cannot be determined",
-            "No real roots",
-            "Real and distinct"
+            "5 m",
+            "12 m",
+            "6 m",
+            "7 m"
           ],
-          "answer": "D"
+          "answer": "A",
+          "explanation": "The angle in a semicircle is 90°, so x² + (x + 7)² = 13². This gives x² + 7x − 60 = 0 = (x + 12)(x − 5). So 5 m and 12 m."
         },
         {
-          "question": "Nature of roots of 2x² - x - 4 = 0:",
+          "question": "A student's marks in Maths and English add to 30. With 2 more in Maths and 3 fewer in English, their product would be 210. What could his Maths marks be?",
           "options": [
-            "Real and distinct",
-            "No real roots",
-            "Cannot be determined",
-            "Real and equal"
+            "10 or 20",
+            "12 or 13",
+            "15 or 15",
+            "14 or 16"
           ],
-          "answer": "A"
+          "answer": "B",
+          "explanation": "(x + 2)(27 − x) = 210 gives x² − 25x + 156 = 0 = (x − 12)(x − 13)."
         },
         {
-          "question": "Nature of roots of x² - 9x - 8 = 0:",
+          "question": "A natural number added to 12 times its reciprocal gives 7. What is the number? (Choose a correct value.)",
           "options": [
-            "Cannot be determined",
-            "No real roots",
-            "Real and distinct",
-            "Real and equal"
+            "2 or 6",
+            "1 or 12",
+            "5 or 7",
+            "3 or 4"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "x + 12/x = 7 gives x² − 7x + 12 = 0 = (x − 3)(x − 4). Both work: 3 + 4 = 7 and 4 + 3 = 7."
         },
         {
-          "question": "Nature of roots of 3x² - 9x + 2 = 0:",
+          "question": "A square's side is increased by 2 cm and its area becomes 49 cm². What was the original side?",
           "options": [
-            "No real roots",
-            "Real and distinct",
-            "Real and equal",
-            "Cannot be determined"
+            "5 cm",
+            "7 cm",
+            "9 cm",
+            "3 cm"
           ],
-          "answer": "B"
+          "answer": "A",
+          "explanation": "(x + 2)² = 49 gives x + 2 = 7 (the side must be positive), so x = 5."
         },
         {
-          "question": "Nature of roots of x² - 10x + 10 = 0:",
+          "question": "The hypotenuse of a right triangle is 25 cm and one side is 5 cm longer than the other. What is the shorter side?",
           "options": [
-            "Cannot be determined",
-            "Real and distinct",
-            "Real and equal",
-            "No real roots"
+            "20 cm",
+            "10 cm",
+            "15 cm",
+            "5 cm"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "x² + (x + 5)² = 625 gives x² + 5x − 300 = 0 = (x + 20)(x − 15)."
         },
         {
-          "question": "Nature of roots of 3x² - 6x + 7 = 0:",
+          "question": "A cyclist travels 24 km. If her speed were 2 km/h less, the trip would take 1 hour longer. What is her speed?",
           "options": [
-            "Real and equal",
-            "No real roots",
-            "Cannot be determined",
-            "Real and distinct"
+            "6 km/h",
+            "12 km/h",
+            "8 km/h",
+            "10 km/h"
           ],
-          "answer": "B"
+          "answer": "C",
+          "explanation": "24/(x − 2) − 24/x = 1 gives x² − 2x − 48 = 0 = (x − 8)(x + 6)."
         },
         {
-          "question": "Nature of roots of 2x² - 9x - 8 = 0:",
+          "question": "The denominator of a fraction is 3 more than its numerator. The fraction plus its reciprocal equals 29/10. What is the fraction?",
           "options": [
-            "Real and distinct",
-            "Cannot be determined",
-            "Real and equal",
-            "No real roots"
+            "2/5",
+            "5/2",
+            "3/6",
+            "1/4"
           ],
-          "answer": "A"
+          "answer": "A",
+          "explanation": "x/(x + 3) + (x + 3)/x = 29/10 gives 3x² + 9x − 30 = 0 = 3(x + 5)(x − 2). So x = 2 and the fraction is 2/5."
         },
         {
-          "question": "Nature of roots of 2x² + 3x - 8 = 0:",
+          "question": "A group shares ₹500 equally. If there were 5 fewer people, each would get ₹5 more. How many people are there?",
           "options": [
-            "Real and distinct",
-            "No real roots",
-            "Cannot be determined",
-            "Real and equal"
+            "20",
+            "30",
+            "50",
+            "25"
           ],
-          "answer": "A"
+          "answer": "D",
+          "explanation": "500/(x − 5) − 500/x = 5 gives x² − 5x − 500 = 0 = (x − 25)(x + 20)."
         },
         {
-          "question": "Nature of roots of 3x² - 6x - 2 = 0:",
+          "question": "The perimeter of a right triangle is 60 cm and its hypotenuse is 25 cm. What is the longer of the other two sides?",
           "options": [
-            "Real and equal",
-            "No real roots",
-            "Cannot be determined",
-            "Real and distinct"
+            "15 cm",
+            "20 cm",
+            "24 cm",
+            "18 cm"
           ],
-          "answer": "D"
+          "answer": "B",
+          "explanation": "The other sides add to 35: x² + (35 − x)² = 625 gives x² − 35x + 300 = 0 = (x − 15)(x − 20)."
         },
         {
-          "question": "Nature of roots of x² - 2x + 2 = 0:",
+          "question": "Ritu's age 3 years ago times her age 5 years from now is 105. How old is she now?",
           "options": [
-            "Cannot be determined",
-            "Real and equal",
-            "No real roots",
-            "Real and distinct"
+            "8",
+            "12",
+            "7",
+            "10"
           ],
-          "answer": "C"
+          "answer": "D",
+          "explanation": "(x − 3)(x + 5) = 105 gives x² + 2x − 120 = 0 = (x + 12)(x − 10)."
         },
         {
-          "question": "Nature of roots of x² + 10 = 0:",
+          "question": "Two pipes together fill a tank in 6 hours. One pipe alone takes 5 hours less than the other. How long does the faster pipe take?",
           "options": [
-            "Cannot be determined",
-            "No real roots",
-            "Real and equal",
-            "Real and distinct"
+            "15 hours",
+            "10 hours",
+            "12 hours",
+            "6 hours"
           ],
-          "answer": "B"
+          "answer": "B",
+          "explanation": "1/x + 1/(x + 5) = 1/6 gives x² − 7x − 30 = 0 = (x − 10)(x + 3)."
         },
         {
-          "question": "Nature of roots of 2x² - 7x + 2 = 0:",
+          "question": "A rectangular garden is 20 m by 15 m. A path of uniform width w is laid inside along the edges, and the remaining area is 126 m². Which equation gives w?",
           "options": [
-            "Cannot be determined",
-            "No real roots",
-            "Real and distinct",
-            "Real and equal"
+            "(20 − 2w)(15 − 2w) = 126",
+            "(20 − w)(15 − w) = 126",
+            "(20 + 2w)(15 + 2w) = 126",
+            "20 × 15 − 2w = 126"
           ],
-          "answer": "C"
+          "answer": "A",
+          "explanation": "The inner rectangle loses w at each end, so its sides are 20 − 2w and 15 − 2w. Solving gives w = 3 m (14 m × 9 m = 126 m²)."
         },
         {
-          "question": "Nature of roots of 3x² - 7 = 0:",
+          "question": "In the garden problem (20 − 2w)(15 − 2w) = 126, why is w = 14.5 rejected?",
           "options": [
-            "Real and equal",
-            "No real roots",
-            "Cannot be determined",
-            "Real and distinct"
+            "It is not a whole number",
+            "It is larger than 3",
+            "It makes the inner sides negative",
+            "Quadratic roots are always whole numbers"
           ],
-          "answer": "D"
+          "answer": "C",
+          "explanation": "20 − 29 = −9 and 15 − 29 = −14. A path wider than half the garden is impossible."
         }
       ]
     },
