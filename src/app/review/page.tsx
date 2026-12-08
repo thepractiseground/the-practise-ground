@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ProgressTransfer from "@/components/ProgressTransfer";
 import ReviewSession from "@/components/ReviewSession";
 
 export const metadata: Metadata = {
@@ -17,6 +18,7 @@ export default function ReviewPage() {
           Questions you missed come back here after a gap. This is spaced practice, one of the best-proven ways to remember what you learn.
         </p>
         <ReviewSession />
+        <ProgressTransfer />
       </div>
     </div>
   );

@@ -96,7 +96,7 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
       )}
       {install === "ios" && (
         <p className="text-brand-navy text-sm">
-          <b>Keep The Practise Ground on your home screen:</b> tap the Share button (in Safari, or in the browser menu), then <b>Add to Home Screen</b>. The home-screen app keeps its own progress, separate from the browser.
+          <b>Keep The Practise Ground on your home screen:</b> tap the Share button (in Safari, or in the browser menu), then <b>Add to Home Screen</b>. The home-screen app keeps its own progress: use <b>Move my progress</b> on the Review page to bring it across.
         </p>
       )}
       {install === "mac" && (
