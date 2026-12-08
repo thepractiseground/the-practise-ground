@@ -105,7 +105,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Building Blocks",
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Sentences & Sentence Structure", quizPath: "/quiz/6/1" },
-          { subject: "Maths", quizWeek: 1, topic: "Integers: Number Line", quizPath: "/quiz/maths/6/1" },
+          { subject: "Maths", quizWeek: 41, topic: "Integers: Negative Numbers & Number Line", quizPath: "/quiz/maths/6/41" },
           { subject: "Science", quizWeek: 2, topic: "Components of Food", quizPath: "/quiz/science/6/2" },
         ],
       },
@@ -114,7 +114,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Parts of Speech & Operations",
         subjects: [
           { subject: "English", quizWeek: 3, topic: "Nouns", quizPath: "/quiz/6/3" },
-          { subject: "Maths", quizWeek: 4, topic: "BODMAS", quizPath: "/quiz/maths/6/4" },
+          { subject: "Maths", quizWeek: 1, topic: "Patterns: Number Sequences", quizPath: "/quiz/maths/6/1" },
           { subject: "Science", quizWeek: 7, topic: "Getting to Know Plants", quizPath: "/quiz/science/6/7" },
         ],
       },
@@ -123,7 +123,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Action & Fractions",
         subjects: [
           { subject: "English", quizWeek: 5, topic: "Verbs – Action, Linking, Helping", quizPath: "/quiz/6/5" },
-          { subject: "Maths", quizWeek: 7, topic: "Fractions: Compare, Add & Sub", quizPath: "/quiz/maths/6/7" },
+          { subject: "Maths", quizWeek: 33, topic: "Fractions: Add & Subtract", quizPath: "/quiz/maths/6/33" },
           { subject: "Science", quizWeek: 10, topic: "Motion and Measurement", quizPath: "/quiz/science/6/10" },
         ],
       },
@@ -132,7 +132,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Tenses & Decimals",
         subjects: [
           { subject: "English", quizWeek: 6, topic: "Verb Tenses – Present, Past, Future", quizPath: "/quiz/6/6" },
-          { subject: "Maths", quizWeek: 10, topic: "Decimals: Add, Subtract, Multiply & Convert", quizPath: "/quiz/maths/6/10" },
+          { subject: "Maths", quizWeek: 11, topic: "Number Play: Place Value & Large Numbers", quizPath: "/quiz/maths/6/11" },
           { subject: "Science", quizWeek: 11, topic: "Light, Shadows and Reflections", quizPath: "/quiz/science/6/11" },
         ],
       },
@@ -141,7 +141,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Agreement & Ratios",
         subjects: [
           { subject: "English", quizWeek: 7, topic: "Subject-Verb Agreement", quizPath: "/quiz/6/7" },
-          { subject: "Maths", quizWeek: 13, topic: "Ratio: Simplify", quizPath: "/quiz/maths/6/13" },
+          { subject: "Maths", quizWeek: 19, topic: "Prime Time: Factors & Multiples", quizPath: "/quiz/maths/6/19" },
           { subject: "Science", quizWeek: 12, topic: "Electricity and Circuits", quizPath: "/quiz/science/6/12" },
         ],
       },
@@ -150,7 +150,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Voice & Algebra",
         subjects: [
           { subject: "English", quizWeek: 19, topic: "Active & Passive Voice", quizPath: "/quiz/6/19" },
-          { subject: "Maths", quizWeek: 19, topic: "Algebra: Evaluate", quizPath: "/quiz/maths/6/19" },
+          { subject: "Maths", quizWeek: 27, topic: "Area: Rectangles & Squares", quizPath: "/quiz/maths/6/27" },
           { subject: "Science", quizWeek: 40, topic: "Living Creatures — Characteristics of Living Beings", quizPath: "/quiz/science/6/40" },
         ],
       },
@@ -159,7 +159,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Vocabulary & Shapes",
         subjects: [
           { subject: "English", quizWeek: 14, topic: "Synonyms & Antonyms", quizPath: "/quiz/6/14" },
-          { subject: "Maths", quizWeek: 25, topic: "Angles: Complement, Supplement & Triangle", quizPath: "/quiz/maths/6/25" },
+          { subject: "Maths", quizWeek: 8, topic: "Angles: Types of Angles", quizPath: "/quiz/maths/6/8" },
           { subject: "Science", quizWeek: 31, topic: "Temperature — Hot, Cold and Temperature Scales", quizPath: "/quiz/science/6/31" },
         ],
       },
@@ -168,7 +168,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Comprehension & Data",
         subjects: [
           { subject: "English", quizWeek: 29, topic: "Reading Comprehension", quizPath: "/quiz/6/29" },
-          { subject: "Maths", quizWeek: 37, topic: "Data: Mean, Median & Mode 1", quizPath: "/quiz/maths/6/37" },
+          { subject: "Maths", quizWeek: 17, topic: "Data: Reading Bar Graphs", quizPath: "/quiz/maths/6/17" },
           { subject: "Science", quizWeek: 34, topic: "States of Water — Evaporation and Condensation", quizPath: "/quiz/science/6/34" },
         ],
       },
