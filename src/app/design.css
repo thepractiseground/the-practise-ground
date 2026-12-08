@@ -269,3 +269,24 @@ html .tpg-explain { background: #fffbea; border: 2px solid #111; border-radius: 
 /* Hub page week cards */
 html .tpg-weeknum { background: var(--b-yellow); color: var(--b-ink); border: 2px solid var(--b-ink); font-family: var(--font-space), sans-serif; }
 html main .tpg-weekcard:hover { box-shadow: 0 6px 0 var(--b-ink); }
+
+/* Quiz hub heroes: yellow subject word, doodles + Mochi like the home hero */
+html .tpg-hl { color: var(--b-yellow); }
+.tpg-doodles-hub .d1 { left: 5%; top: 22%; }
+.tpg-doodles-hub .d2 { right: 22%; top: 12%; }
+.tpg-doodles-hub .d3 { left: 9%; bottom: 16%; }
+.tpg-doodles-hub .d4 { right: 15%; bottom: 14%; }
+.tpg-doodles-hub .d5 { left: 20%; top: 10%; }
+.tpg-doodles-hub .d6 { left: 22%; bottom: 10%; right: auto; }
+.tpg-doodles-hub .tpg-mochi-hero { right: 4%; bottom: 8%; }
+.tpg-doodles-hub .tpg-bubble { max-width: 170px; font-size: 13px; }
+@media (max-width: 1100px) {
+  .tpg-doodles-hub .tpg-mochi-hero .mochi { width: 64px; }
+}
+/* Phones: the hub header stays compact, so only a faint doodle or two. */
+@media (max-width: 900px) {
+  .tpg-doodles-hub .tpg-mochi-hero { display: none; }
+  html .tpg-doodles-hub .d1, html .tpg-doodles-hub .d4 { display: block; opacity: .35; }
+  .tpg-doodles-hub .d1 { left: 3%; top: 3%; }
+  .tpg-doodles-hub .d4 { right: 4%; bottom: 6%; }
+}

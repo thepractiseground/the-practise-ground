@@ -1,6 +1,7 @@
 import Link from "next/link";
 import WeekCard from "@/components/WeekCard";
 import HubStats from "@/components/HubStats";
+import HeroDoodles from "@/components/HeroDoodles";
 import ContinueBanner from "@/components/ContinueBanner";
 import { notFound } from "next/navigation";
 import { FRENCH_CEFR_LEVELS, FRENCH_LEVEL_INFO, getFrenchLevelWeeks } from "@/lib/cefr-french-quiz-data";
@@ -59,12 +60,13 @@ export default async function FrenchCefrLevelPage({ params }: Props) {
   return (
     <div className="bg-theme-gradient min-h-screen">
       {/* Hero */}
-      <section className="relative overflow-hidden py-12 sm:py-16">
+      <section className="tpg-hubhero relative overflow-hidden py-12 sm:py-16">
         <HeroImage
           src="/images/og/og-languages.png"
           alt="French CEFR grammar quiz practice"
           overlay={0.6}
         />
+        <HeroDoodles variant="hub" bubble="Start at Week 1, or jump to any topic!" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <nav className="text-white/70 text-sm mb-4">
             <Link href="/" className="hover:text-white">Home</Link>
@@ -74,7 +76,7 @@ export default async function FrenchCefrLevelPage({ params }: Props) {
             <span className="text-white">{info.label} {info.fullName}</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
-            🇫🇷 {info.label} — {info.fullName}
+            🇫🇷 {info.label} — <span className="tpg-hl">{info.fullName}</span>
           </h1>
           <HubStats items={[`${weeks.length} weekly quizzes`, `${totalQ.toLocaleString("en-IN")} questions`]} />
           <p className="text-white/70 max-w-2xl mx-auto mb-6 text-sm">

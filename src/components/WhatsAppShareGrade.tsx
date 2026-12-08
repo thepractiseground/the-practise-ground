@@ -21,7 +21,7 @@ export default function WhatsAppShareGrade({ grade, subject, totalQuestions, tot
     <div className="flex flex-wrap justify-center gap-3">
     <button
       onClick={handleShare}
-      className="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border-2 border-white/40 text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
+      className="w-full max-w-xs sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border-2 border-white/40 text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
       aria-label={`Share Grade ${grade} ${subject} quizzes on WhatsApp`}
     >
       <svg viewBox="0 0 24 24" className="w-4 h-4 shrink-0 text-[#7ee2a8]" fill="currentColor" aria-hidden="true">
@@ -36,7 +36,7 @@ export default function WhatsAppShareGrade({ grade, subject, totalQuestions, tot
       body={`${totalWeeks} weekly quizzes with ${totalQuestions.toLocaleString("en-IN")} questions. Free, instant results, no sign-up.`}
       location="grade_hub"
       variant="onDark"
-      className="border-2 border-white/40"
+      className="w-full max-w-xs sm:w-auto border-2 border-white/40"
     />
     </div>
   );

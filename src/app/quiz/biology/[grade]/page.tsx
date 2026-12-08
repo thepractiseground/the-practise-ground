@@ -1,6 +1,7 @@
 import Link from "next/link";
 import WeekCard from "@/components/WeekCard";
 import HubStats from "@/components/HubStats";
+import HeroDoodles from "@/components/HeroDoodles";
 import ContinueBanner from "@/components/ContinueBanner";
 import { notFound } from "next/navigation";
 import { BIOLOGY_GRADES, BIOLOGY_GRADE_INFO, getBiologyGradeWeeks } from "@/lib/biology-quiz-data";
@@ -49,12 +50,13 @@ export default async function BiologyGradePage({ params }: Props) {
   return (
     <div className="bg-theme-gradient min-h-screen">
       {/* Hero */}
-      <section className="relative overflow-hidden py-12 sm:py-16">
+      <section className="tpg-hubhero relative overflow-hidden py-12 sm:py-16">
         <HeroImage
           src="/images/og/og-science.png"
           alt="Biology quizzes illustration"
           overlay={0.6}
         />
+        <HeroDoodles variant="hub" bubble="Pick a week and beat your best score!" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <nav className="text-white/70 text-sm mb-4">
             <Link href="/" className="hover:text-white">Home</Link>
@@ -64,10 +66,10 @@ export default async function BiologyGradePage({ params }: Props) {
             <span className="text-white">Grade {grade}</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
-            Grade {grade} Biology Quizzes
+            Grade {grade} <span className="tpg-hl">Biology</span> Quizzes
           </h1>
           <HubStats items={[`Ages ${info.ageRange}`, `${weeks.length} weekly quizzes`, `${totalQ.toLocaleString("en-IN")} questions`]} />
-          <p className="text-white/80 max-w-3xl mx-auto mb-6">
+          <p className="text-white/80 text-sm sm:text-base max-w-3xl mx-auto mb-6">
             Topics: {info.topics}
           </p>
           <WhatsAppShareGrade
