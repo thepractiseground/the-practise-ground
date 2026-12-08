@@ -6909,431 +6909,471 @@
     },
     "12": {
       "1": {
-        "introduction": "Relations (types, equivalence) is a core topic in Grade 12 mathematics covering types, equivalence. A strong foundation in relations (types, equivalence) is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A relation R on a set A is any subset of A × A, and we write (a, b) ∈ R when a is related to b. R is reflexive if every element is related to itself, symmetric if (a, b) ∈ R always forces (b, a) ∈ R, and transitive if (a, b) and (b, c) in R force (a, c) ∈ R. The empty relation contains no pairs and the universal relation contains all of A × A.",
         "learningObjectives": [
-          "Understand the key ideas of Relations (types, equivalence)",
-          "Practise exam-style questions on Relations (types, equivalence)",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recognise empty, universal and identity relations on a set",
+          "Test a relation for reflexivity, symmetry and transitivity",
+          "Find the fewest pairs needed to give a relation a required property",
+          "Count relations on a finite set with a given property"
         ]
       },
       "2": {
-        "introduction": "Functions (one-one, onto, inverse) is a core topic in Grade 12 mathematics covering one-one, onto, inverse. A strong foundation in functions (one-one, onto, inverse) is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A relation that is reflexive, symmetric and transitive is called an equivalence relation. It sorts the elements of a set into equivalence classes, where [a] is the set of all elements related to a. Any two classes are either identical or disjoint, and together they cover the whole set, so they form a partition.",
         "learningObjectives": [
-          "Understand the key ideas of Functions (one-one, onto, inverse)",
-          "Tackle multiple-choice questions on Functions (one-one, onto, inverse)",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Decide whether a given relation is an equivalence relation",
+          "Find the equivalence class of an element",
+          "Use the fact that equivalence classes partition a set",
+          "Count equivalence relations and classes on small sets"
         ]
       },
       "3": {
-        "introduction": "This quiz focuses on Composition of Functions — an important area in Grade 12 mathematics. A strong foundation in composition of functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A function f : A → B is one-one (injective) if different inputs always give different outputs, that is, f(x₁) = f(x₂) forces x₁ = x₂. It is onto (surjective) if every element of the codomain B is the image of at least one element of A. A function that is both one-one and onto is called bijective.",
         "learningObjectives": [
-          "Understand the key ideas of Composition of Functions",
-          "Work through exam-style MCQs on Composition of Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Test whether a function is one-one using f(x₁) = f(x₂)",
+          "Test whether a function is onto by solving y = f(x) for x",
+          "See how changing the domain or codomain changes these properties",
+          "Count one-one, onto and bijective functions between finite sets"
         ]
       },
       "4": {
-        "introduction": "Matrices is a core topic in Grade 12 mathematics covering Introduction, Types. A strong foundation in matrices is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The trigonometric functions are not one-one on ℝ, so to define an inverse we restrict each to an interval where it is one-one and onto its range. That interval becomes the range, or principal value branch, of the inverse function: [−π/2, π/2] for sin⁻¹, [0, π] for cos⁻¹, (−π/2, π/2) for tan⁻¹ and (0, π) for cot⁻¹. The domain of sin⁻¹ and cos⁻¹ is [−1, 1], while tan⁻¹ and cot⁻¹ accept every real number.",
         "learningObjectives": [
-          "Understand the core ideas of Matrices: Introduction and Types",
-          "Practise exam-style questions on Matrices",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the principal value branch of each inverse trigonometric function",
+          "State the domain of each inverse trigonometric function",
+          "Find the domain of expressions such as sin⁻¹(2x − 1)",
+          "Decide whether a given angle can be a principal value"
         ]
       },
       "5": {
-        "introduction": "Matrix Operations (addition, scalar multiplication) is a core topic in Grade 12 mathematics covering addition, scalar multiplication. A strong foundation in matrix operations (addition, scalar multiplication) is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The principal value of an inverse trigonometric expression is the one angle in the principal value branch whose trigonometric ratio equals the given number. For example, sin⁻¹(−1/2) = −π/6 because −π/6 lies in [−π/2, π/2], while cos⁻¹(−1/2) = 2π/3 because the answer must lie in [0, π]. Always find the reference angle first and then place it in the correct branch.",
         "learningObjectives": [
-          "Understand the key ideas of Matrix Operations (addition, scalar multiplication)",
-          "Tackle multiple-choice questions on Matrix Operations (addition, scalar multiplication)",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find principal values of sin⁻¹, cos⁻¹ and tan⁻¹ at standard values",
+          "Find principal values of cot⁻¹, sec⁻¹ and cosec⁻¹",
+          "Handle negative arguments using the correct branch",
+          "Evaluate sums and differences of principal values"
         ]
       },
       "6": {
-        "introduction": "This quiz focuses on Matrix Multiplication — an important area in Grade 12 mathematics. A strong foundation in matrix multiplication is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The graph of an inverse trigonometric function is the mirror image, in the line y = x, of the matching trigonometric graph on its principal interval. Reading these graphs shows each function's domain, range, end points and asymptotes. Combined expressions such as cos(sin⁻¹(3/5)) or sin⁻¹(sin 4) are evaluated by finding the principal value first and remembering that the answer must lie in the principal branch.",
         "learningObjectives": [
-          "Understand the key ideas of Matrix Multiplication",
-          "Work through exam-style MCQs on Matrix Multiplication",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Describe the graphs of sin⁻¹ x, cos⁻¹ x, tan⁻¹ x and cot⁻¹ x",
+          "Read end points, intercepts and asymptotes from these graphs",
+          "Evaluate a trigonometric ratio of an inverse trigonometric value",
+          "Simplify expressions like sin⁻¹(sin θ) when θ is outside the principal branch"
         ]
       },
       "7": {
-        "introduction": "This quiz focuses on Transpose & Symmetric Matrices — an important area in Grade 12 mathematics. A strong foundation in transpose & symmetric matrices is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A matrix is a rectangular array of numbers, and a matrix with m rows and n columns has order m × n. The entry in row i and column j is written aᵢⱼ. Special types include row, column, square, diagonal, scalar, identity and zero matrices. Two matrices are equal only when they have the same order and every pair of corresponding entries is equal.",
         "learningObjectives": [
-          "Understand the key ideas of Transpose & Symmetric Matrices",
-          "Practise exam-style questions on Transpose & Symmetric Matrices",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the order of a matrix and locate the entry aᵢⱼ",
+          "Construct a matrix from a rule for aᵢⱼ",
+          "Identify row, column, square, diagonal, scalar, identity and zero matrices",
+          "Use equality of matrices to find unknown entries"
         ]
       },
       "8": {
-        "introduction": "This quiz focuses on Determinants - 2×2 and 3×3 — an important area in Grade 12 mathematics. A strong foundation in determinants is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Two matrices of the same order are added by adding their corresponding entries; matrices of different orders cannot be added. Multiplying a matrix by a scalar k multiplies every entry by k. These operations obey familiar rules such as A + B = B + A, (A + B) + C = A + (B + C), k(A + B) = kA + kB and (k + l)A = kA + lA, with the zero matrix O as the additive identity.",
         "learningObjectives": [
-          "Understand the core ideas of Determinants: 2×2 and 3×3",
-          "Tackle multiple-choice questions on Determinants",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Add and subtract matrices of the same order",
+          "Multiply a matrix by a scalar",
+          "Solve simple matrix equations for an unknown matrix or entry",
+          "Use the properties of matrix addition and scalar multiplication"
         ]
       },
       "9": {
-        "introduction": "This quiz focuses on Properties of Determinants — an important area in Grade 12 mathematics. A strong foundation in properties of determinants is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The product AB is defined only when the number of columns of A equals the number of rows of B; if A is m × n and B is n × p, then AB is m × p. The (i, j) entry of AB is found by multiplying row i of A with column j of B entry by entry and adding. Matrix multiplication is associative but not commutative, and two non-zero matrices can have the zero matrix as their product.",
         "learningObjectives": [
-          "Understand the key ideas of Properties of Determinants",
-          "Work through exam-style MCQs on Properties of Determinants",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Decide when a product is defined and find its order",
+          "Multiply matrices using the row-by-column rule",
+          "Show that AB and BA can differ and that AB = O need not mean A = O or B = O",
+          "Use matrix products to solve equations and find unknowns"
         ]
       },
       "10": {
-        "introduction": "This quiz focuses on Adjoint and Inverse of a Matrix — an important area in Grade 12 mathematics. A strong foundation in adjoint and inverse of a matrix is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The transpose Aᵀ is formed by turning the rows of A into columns, so an m × n matrix has an n × m transpose. A square matrix is symmetric if Aᵀ = A and skew-symmetric if Aᵀ = −A; every square matrix is the sum of the symmetric matrix (A + Aᵀ)/2 and the skew-symmetric matrix (A − Aᵀ)/2. A square matrix A is invertible if there is a matrix B with AB = BA = I, and such an inverse, when it exists, is unique.",
         "learningObjectives": [
-          "Understand the key ideas of Adjoint and Inverse of a Matrix",
-          "Practise exam-style questions on Adjoint and Inverse of a Matrix",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the transpose and use (A + B)ᵀ = Aᵀ + Bᵀ, (kA)ᵀ = kAᵀ and (AB)ᵀ = BᵀAᵀ",
+          "Recognise symmetric and skew-symmetric matrices and find missing entries",
+          "Write a square matrix as the sum of a symmetric and a skew-symmetric matrix",
+          "Check whether one matrix is the inverse of another and see why an inverse is unique"
         ]
       },
       "11": {
-        "introduction": "This quiz focuses on Applications of Matrices (solving equations) — an important area in Grade 12 mathematics. A strong foundation in applications of matrices (solving equations) is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Every square matrix has a number called its determinant, written |A| or det A. For a 2 × 2 matrix [[a, b], [c, d]] it is ad − bc. A 3 × 3 determinant is found by expanding along any row or column: multiply each element by the 2 × 2 determinant left after deleting its row and column, attach the signs + − + in a chessboard pattern, and add.",
         "learningObjectives": [
-          "Understand the key ideas of Applications of Matrices (solving equations)",
-          "Tackle multiple-choice questions on Applications of Matrices (solving equations)",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Evaluate 2 × 2 determinants using ad − bc",
+          "Expand a 3 × 3 determinant along any row or column with the correct signs",
+          "Choose the row or column with most zeros to reduce work",
+          "Solve simple equations in which the unknown appears inside a determinant"
         ]
       },
       "12": {
-        "introduction": "This quiz focuses on Continuity of Functions — an important area in Grade 12 mathematics. A strong foundation in continuity of functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The area of a triangle with vertices (x₁, y₁), (x₂, y₂) and (x₃, y₃) is ½|Δ|, where Δ = det [[x₁, y₁, 1], [x₂, y₂, 1], [x₃, y₃, 1]]; three points are collinear exactly when Δ = 0. The minor Mᵢⱼ of an element is the determinant left after deleting its row and column, and its cofactor is Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ. A determinant equals the sum of the elements of any row or column multiplied by their own cofactors.",
         "learningObjectives": [
-          "Understand the key ideas of Continuity of Functions",
-          "Work through exam-style MCQs on Continuity of Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the area of a triangle from its vertices using a determinant",
+          "Test collinearity and find the equation of a line through two points",
+          "Find minors and cofactors of elements of 2 × 2 and 3 × 3 matrices",
+          "Use cofactors to evaluate a determinant"
         ]
       },
       "13": {
-        "introduction": "This quiz focuses on Differentiability — an important area in Grade 12 mathematics. A strong foundation in differentiability is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The adjoint of a square matrix A, written adj A, is the transpose of the matrix of its cofactors. It satisfies A(adj A) = (adj A)A = |A| I. So when |A| ≠ 0 (A is non-singular), A has an inverse A⁻¹ = (1/|A|) adj A; when |A| = 0 (A is singular), no inverse exists.",
         "learningObjectives": [
-          "Understand the key ideas of Differentiability",
-          "Practise exam-style questions on Differentiability",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the adjoint of a 2 × 2 or 3 × 3 matrix from its cofactors",
+          "Use A(adj A) = |A| I and decide whether a matrix is invertible",
+          "Find the inverse of a matrix using A⁻¹ = (1/|A|) adj A",
+          "Use |AB| = |A||B| and (AB)⁻¹ = B⁻¹A⁻¹ in calculations"
         ]
       },
       "14": {
-        "introduction": "This quiz focuses on Derivatives of Standard Functions — an important area in Grade 12 mathematics. A strong foundation in derivatives of standard functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A system of linear equations can be written as AX = B. If |A| ≠ 0 the system is consistent with the unique solution X = A⁻¹B. If |A| = 0, work out (adj A)B: if it is not the zero matrix the system is inconsistent (no solution), and if it is zero the system has either infinitely many solutions or none. A consistent system is one with at least one solution.",
         "learningObjectives": [
-          "Understand the key ideas of Derivatives of Standard Functions",
-          "Tackle multiple-choice questions on Derivatives of Standard Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Write a system of linear equations in the matrix form AX = B",
+          "Decide whether a system is consistent using |A| and (adj A)B",
+          "Solve systems in two or three variables using X = A⁻¹B",
+          "Model word problems as linear systems and solve them"
         ]
       },
       "15": {
-        "introduction": "This quiz focuses on Chain Rule & Implicit Differentiation — an important area in Grade 12 mathematics. A strong foundation in chain rule & implicit differentiation is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A real function f is continuous at a point c of its domain if lim(x→c) f(x) exists and equals f(c); in practice, the left-hand limit, the right-hand limit and f(c) must all be equal. Polynomials, sin x, cos x, |x| and their sums, differences and products are continuous everywhere, and a quotient is continuous wherever the denominator is not zero. For piecewise functions, test continuity at the points where the rule changes.",
         "learningObjectives": [
-          "Understand the key ideas of Chain Rule & Implicit Differentiation",
-          "Work through exam-style MCQs on Chain Rule & Implicit Differentiation",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State and apply the definition of continuity at a point",
+          "Check continuity of piecewise, modulus and greatest integer functions",
+          "Find unknown constants that make a function continuous",
+          "Use the algebra of continuous functions to decide continuity"
         ]
       },
       "16": {
-        "introduction": "This quiz focuses on Applications of Derivatives - Rate of Change — an important area in Grade 12 mathematics. A strong foundation in applications of derivatives is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A function is differentiable at c when its left-hand and right-hand derivatives at c exist and are equal. Every differentiable function is continuous, but a continuous function need not be differentiable: |x| has a sharp corner at 0. The chain rule differentiates a function of a function: if y = f(u) and u = g(x), then dy/dx = (dy/du) × (du/dx).",
         "learningObjectives": [
-          "Understand the core ideas of Applications of Derivatives: Rate of Change",
-          "Practise exam-style questions on Applications of Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Check differentiability at a point using left-hand and right-hand derivatives",
+          "Relate differentiability and continuity",
+          "Differentiate composite functions using the chain rule",
+          "Combine the chain rule with the product and quotient rules"
         ]
       },
       "17": {
-        "introduction": "This quiz focuses on Increasing and Decreasing Functions — an important area in Grade 12 mathematics. A strong foundation in increasing and decreasing functions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The standard derivatives are d/dx sin⁻¹x = 1/√(1 − x²) and d/dx cos⁻¹x = −1/√(1 − x²) for −1 < x < 1, and d/dx tan⁻¹x = 1/(1 + x²) for all real x; with the chain rule these handle expressions like sin⁻¹(2x). When y is not given explicitly, as in x² + y² = 25, differentiate both sides with respect to x, treating y as a function of x (so d/dx y² = 2y dy/dx), and then solve for dy/dx.",
         "learningObjectives": [
-          "Understand the key ideas of Increasing and Decreasing Functions",
-          "Tackle multiple-choice questions on Increasing and Decreasing Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the derivatives of sin⁻¹x, cos⁻¹x and tan⁻¹x",
+          "Combine inverse trigonometric derivatives with the chain and product rules",
+          "Differentiate implicit relations between x and y",
+          "Find the slope of an implicit curve at a given point"
         ]
       },
       "18": {
-        "introduction": "This quiz focuses on Maxima and Minima — an important area in Grade 12 mathematics. A strong foundation in maxima and minima is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The exponential function eˣ is its own derivative, and the natural logarithm log x (base e, defined for x > 0) has derivative 1/x; throughout this week log means the natural log. With the chain rule, d/dx e^(f(x)) = f′(x) e^(f(x)) and d/dx log f(x) = f′(x)/f(x). For functions such as xˣ, or long products and quotients, take log of both sides first, differentiate, and multiply back by y: this is logarithmic differentiation.",
         "learningObjectives": [
-          "Understand the key ideas of Maxima and Minima",
-          "Work through exam-style MCQs on Maxima and Minima",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Differentiate exponential and logarithmic functions, including with the chain rule",
+          "Recall the domain and key properties of eˣ and log x",
+          "Use logarithmic differentiation for functions of the form [f(x)]^(g(x))",
+          "Use logarithmic differentiation for long products and quotients"
         ]
       },
       "19": {
-        "introduction": "This quiz focuses on Integration - Basic Rules — an important area in Grade 12 mathematics. A strong foundation in integration is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "When x and y are both given in terms of a parameter t, dy/dx = (dy/dt)/(dx/dt), provided dx/dt ≠ 0. The second order derivative d²y/dx² is the derivative of dy/dx with respect to x. For a parametric curve it is found as (d/dt of dy/dx) ÷ (dx/dt), not by dividing d²y/dt² by d²x/dt².",
         "learningObjectives": [
-          "Explore the main topics in Integration: Basic Rules",
-          "Practise exam-style questions on Integration",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find dy/dx for curves given in parametric form",
+          "Find second order derivatives of explicit functions",
+          "Find d²y/dx² for parametric curves correctly",
+          "Verify relations such as d²y/dx² + y = 0 involving y, dy/dx and d²y/dx²"
         ]
       },
       "20": {
-        "introduction": "This quiz focuses on Integration by Substitution — an important area in Grade 12 mathematics. A strong foundation in integration by substitution is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The derivative dy/dx measures how fast y changes compared with x. When two quantities both change with time t, the chain rule links their rates: dy/dt = (dy/dx)(dx/dt). A positive rate means the quantity is increasing and a negative rate means it is decreasing. In economics, the derivative of total cost or total revenue with respect to the number of units is called the marginal cost or marginal revenue.",
         "learningObjectives": [
-          "Understand the key ideas of Integration by Substitution",
-          "Tackle multiple-choice questions on Integration by Substitution",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Interpret dy/dx as the rate of change of y with respect to x",
+          "Use the chain rule to connect related rates with respect to time",
+          "Solve rate problems about circles, spheres, cubes, cones and ladders",
+          "Find marginal cost and marginal revenue"
         ]
       },
       "21": {
-        "introduction": "This quiz focuses on Integration by Parts — an important area in Grade 12 mathematics. A strong foundation in integration by parts is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A function is strictly increasing on an interval if larger inputs always give larger outputs, and strictly decreasing if larger inputs give smaller outputs. The sign of the derivative tells us which: if f′(x) > 0 throughout an open interval, f is strictly increasing there, and if f′(x) < 0, it is strictly decreasing. To find these intervals, solve f′(x) = 0, split the domain at those points and test the sign of f′ in each part. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the key ideas of Integration by Parts",
-          "Work through exam-style MCQs on Integration by Parts",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the sign of f′(x) to decide whether a function is increasing or decreasing",
+          "Find the intervals on which a polynomial or trigonometric function increases or decreases",
+          "Find the values of a constant for which a function is increasing on a given interval",
+          "Handle functions whose derivative is zero at isolated points"
         ]
       },
       "22": {
-        "introduction": "This quiz focuses on Definite Integrals — an important area in Grade 12 mathematics. A strong foundation in definite integrals is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A point c is a local maximum of f if f(c) is the largest value of f near c, and a local minimum if it is the smallest. At such a point of a differentiable function, f′(c) = 0. The first derivative test tells us which it is: if f′ changes from positive to negative as x increases through c, it is a local maximum; from negative to positive, a local minimum; and if f′ does not change sign, it is neither. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the key ideas of Definite Integrals",
-          "Practise exam-style questions on Definite Integrals",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the critical points of a function by solving f′(x) = 0",
+          "Use the change of sign of f′ to classify a critical point",
+          "Find local maximum and local minimum values",
+          "Recognise critical points that are neither maxima nor minima"
         ]
       },
       "23": {
-        "introduction": "This quiz focuses on Area Under Curves — an important area in Grade 12 mathematics. A strong foundation in area under curves is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The second derivative test classifies a critical point c (where f′(c) = 0): if f″(c) < 0 it is a local maximum, if f″(c) > 0 a local minimum, and if f″(c) = 0 the test fails and we fall back on the first derivative test. A continuous function on a closed interval [a, b] always attains an absolute maximum and an absolute minimum. To find them, evaluate f at every critical point inside the interval and at both end points, then pick the largest and smallest values.",
         "learningObjectives": [
-          "Understand the key ideas of Area Under Curves",
-          "Tackle multiple-choice questions on Area Under Curves",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Apply the second derivative test to classify critical points",
+          "Recognise when the second derivative test fails",
+          "Find the absolute maximum and minimum of a function on a closed interval",
+          "Distinguish local extreme values from absolute extreme values"
         ]
       },
       "24": {
-        "introduction": "This quiz focuses on Differential Equations - Formation — an important area in Grade 12 mathematics. A strong foundation in differential equations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Many real problems ask for the largest area, the least cost or the shortest distance. The method is always the same: name a variable, write the quantity to be optimised as a function of that one variable (using the given condition to remove any second variable), note the allowed range, then use f′ = 0 and the first or second derivative test. Finally check that the answer makes sense in the original situation.",
         "learningObjectives": [
-          "Understand the core ideas of Differential Equations: Formation",
-          "Work through exam-style MCQs on Differential Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Express a quantity to be optimised as a function of one variable",
+          "Use a constraint to eliminate the second variable",
+          "Find the maximum or minimum using the derivative tests",
+          "Solve problems on areas, volumes, distances and profit"
         ]
       },
       "25": {
-        "introduction": "Differential Equations is a core topic in Grade 12 mathematics covering Solving (variable separable, homogeneous, variable separable. A strong foundation in differential equations is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Integration reverses differentiation: if d/dx F(x) = f(x), then F is an antiderivative of f and we write ∫ f(x) dx = F(x) + C. The constant C appears because functions that differ by a constant have the same derivative. Every standard derivative gives a standard integral, for example ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1) and ∫ (1/x) dx = log|x| + C, where log means the natural logarithm.",
         "learningObjectives": [
-          "Get to grips with the key parts of Differential Equations: Solving (variable separable, homogeneous)",
-          "Practise exam-style questions on Differential Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recognise integration as the reverse of differentiation",
+          "Use the standard integrals of powers, exponential, trigonometric and inverse trigonometric functions",
+          "Integrate sums and constant multiples term by term",
+          "Find a particular antiderivative from a given condition"
         ]
       },
       "26": {
-        "introduction": "This quiz focuses on Linear Programming - Graphical Method — an important area in Grade 12 mathematics. A strong foundation in linear programming is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Substitution is the chain rule in reverse. If an integral has the form ∫ f(g(x)) g′(x) dx, put t = g(x), so dt = g′(x) dx, and the integral becomes ∫ f(t) dt. After integrating, replace t by g(x). Substitution also gives the standard results ∫ tan x dx = log|sec x| + C, ∫ cot x dx = log|sin x| + C, ∫ sec x dx = log|sec x + tan x| + C and ∫ cosec x dx = log|cosec x − cot x| + C, where log is the natural logarithm.",
         "learningObjectives": [
-          "Review the essentials of Linear Programming: Graphical Method",
-          "Tackle multiple-choice questions on Linear Programming",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Spot an inner function whose derivative is also present",
+          "Change the variable, including dx, and integrate in the new variable",
+          "Use the standard integrals of tan x, cot x, sec x and cosec x",
+          "Handle substitutions that need some rearranging, such as t = √x or t = x + a"
         ]
       },
       "27": {
-        "introduction": "This quiz focuses on Linear Programming - Applications — an important area in Grade 12 mathematics. A strong foundation in linear programming is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A few standard results handle any integral built from a quadratic: ∫ dx/(x² + a²) = (1/a) tan⁻¹(x/a) + C, ∫ dx/(x² − a²) = (1/2a) log|(x − a)/(x + a)| + C, ∫ dx/√(a² − x²) = sin⁻¹(x/a) + C and ∫ dx/√(x² ± a²) = log|x + √(x² ± a²)| + C, together with the formulas for ∫ √(a² − x²) dx and ∫ √(x² ± a²) dx. For a general quadratic ax² + bx + c, complete the square first; for a linear numerator px + q, split it into a multiple of the derivative of the quadratic plus a constant. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Explore the main topics in Linear Programming: Applications",
-          "Work through exam-style MCQs on Linear Programming",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recall the standard integrals involving x² ± a² and a² − x²",
+          "Complete the square to reduce ax² + bx + c to a standard form",
+          "Integrate (px + q)/(ax² + bx + c) and (px + q)/√(ax² + bx + c)",
+          "Integrate √(a² − x²), √(x² + a²) and √(x² − a²)"
         ]
       },
       "28": {
-        "introduction": "This quiz focuses on Probability - Conditional Probability — an important area in Grade 12 mathematics. A strong foundation in probability is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A proper rational function P(x)/Q(x), where the degree of P is less than that of Q, can be split into simpler fractions according to the factors of Q: A/(x − a) for each linear factor, A/(x − a) + B/(x − a)² for a repeated factor, and (Bx + C)/(x² + bx + c) for a quadratic factor that cannot be factorised. Each piece is then integrated using log or tan⁻¹ results. If the fraction is improper, divide first. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the core ideas of Probability: Conditional Probability",
-          "Practise exam-style questions on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Choose the correct form of partial fractions for a given denominator",
+          "Find the constants by substituting suitable values or comparing coefficients",
+          "Integrate rational functions with linear, repeated and quadratic factors",
+          "Reduce an improper rational function by division before splitting"
         ]
       },
       "29": {
-        "introduction": "This quiz focuses on Multiplication Theorem & Independent Events — an important area in Grade 12 mathematics. A strong foundation in multiplication theorem & independent events is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Integration by parts handles a product of two functions: ∫ u v dx = u ∫ v dx − ∫ (u′ ∫ v dx) dx. Choose as u the function that becomes simpler when differentiated; the ILATE order (Inverse trigonometric, Logarithmic, Algebraic, Trigonometric, Exponential) is a useful guide. A special case worth remembering is ∫ eˣ[f(x) + f′(x)] dx = eˣ f(x) + C. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the key ideas of Multiplication Theorem & Independent Events",
-          "Tackle multiple-choice questions on Multiplication Theorem & Independent Events",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State and apply the integration by parts formula",
+          "Choose the first function using the ILATE guide",
+          "Integrate log x, inverse trigonometric functions and repeated products by parts",
+          "Recognise and use ∫ eˣ[f(x) + f′(x)] dx = eˣ f(x) + C"
         ]
       },
       "30": {
-        "introduction": "This quiz focuses on Bayes' Theorem — an important area in Grade 12 mathematics. A strong foundation in bayes' theorem is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The definite integral ∫ₐᵇ f(x) dx is a number, not a family of functions. The Fundamental Theorem of Calculus says that if F is any antiderivative of a continuous function f on [a, b], then ∫ₐᵇ f(x) dx = F(b) − F(a); the constant C cancels. It also says that the area function A(x) = ∫ₐˣ f(t) dt has derivative A′(x) = f(x). When substituting in a definite integral, change the limits along with the variable. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the key ideas of Bayes' Theorem",
-          "Work through exam-style MCQs on Bayes' Theorem",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "State the Fundamental Theorem of Calculus and use F(b) − F(a)",
+          "Evaluate definite integrals of standard functions",
+          "Evaluate definite integrals using substitution, partial fractions and parts",
+          "Find an unknown limit or constant from the value of a definite integral"
         ]
       },
       "31": {
-        "introduction": "This quiz focuses on Random Variables & Probability Distributions — an important area in Grade 12 mathematics. A strong foundation in random variables & probability distributions is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Properties of definite integrals let us evaluate many integrals without finding an antiderivative. The most useful are: reversing the limits changes the sign; ∫ₐᵇ = ∫ₐᶜ + ∫ᶜᵇ; ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx, and in particular ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx; and on [−a, a] an even function gives 2∫₀ᵃ f(x) dx while an odd function gives 0. Splitting the interval at the points where the expression inside changes sign handles integrals of |f(x)|. Here log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the key ideas of Random Variables & Probability Distributions",
-          "Practise exam-style questions on Random Variables & Probability Distributions",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use the reversal and additivity properties of definite integrals",
+          "Apply ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx and ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx",
+          "Use even and odd functions on symmetric intervals",
+          "Evaluate integrals of modulus functions by splitting the interval"
         ]
       },
       "32": {
-        "introduction": "This quiz focuses on Binomial Distribution — an important area in Grade 12 mathematics. A strong foundation in binomial distribution is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "If y = f(x) is continuous and does not go below the x-axis on [a, b], the area between the curve, the x-axis and the lines x = a and x = b is ∫ₐᵇ f(x) dx. For a curve x = g(y) next to the y-axis between y = c and y = d, the area is the integral of g(y) dy from y = c to y = d. If part of the curve lies below the axis, that part's integral is negative, so we take its absolute value and add the pieces. This week applies the idea to straight lines and parabolas.",
         "learningObjectives": [
-          "Understand the key ideas of Binomial Distribution",
-          "Tackle multiple-choice questions on Binomial Distribution",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Set up a definite integral for the area under a line or parabola and the x-axis",
+          "Find areas between a curve and the y-axis by integrating with respect to y",
+          "Handle regions that lie below the x-axis by taking absolute values",
+          "Use symmetry of a parabola to simplify area calculations"
         ]
       },
       "33": {
-        "introduction": "This quiz focuses on Applied Maths - Modulo Arithmetic — an important area in Grade 12 mathematics. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "For the circle x² + y² = a², the upper half is y = √(a² − x²), and the key integral is ∫√(a² − x²) dx = (x/2)√(a² − x²) + (a²/2) sin⁻¹(x/a) + C. By symmetry, the whole area is four times the first-quadrant area, which gives πa². For the ellipse x²/a² + y²/b² = 1, the upper half is y = (b/a)√(a² − x²), and the same method gives the area πab.",
         "learningObjectives": [
-          "Get to grips with the key parts of Applied Maths: Modulo Arithmetic",
-          "Work through exam-style MCQs on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Use ∫√(a² − x²) dx to find areas of circles and parts of circles",
+          "Use symmetry to reduce a circle or ellipse area to a first-quadrant integral",
+          "Find the area of an ellipse in standard form and of parts of it",
+          "Find areas of regions of a circle or ellipse cut off by vertical lines"
         ]
       },
       "34": {
-        "introduction": "This quiz focuses on Applied Maths - Congruence Modulo — an important area in Grade 12 mathematics. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A differential equation links an unknown function with its derivatives. Its order is the order of the highest derivative present, and its degree, defined only when the equation is a polynomial in the derivatives, is the highest power of that highest-order derivative. A general solution contains as many arbitrary constants as the order, while a particular solution has fixed values for those constants, usually found from given conditions.",
         "learningObjectives": [
-          "Review the essentials of Applied Maths: Congruence Modulo",
-          "Practise exam-style questions on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the order and degree of a differential equation",
+          "Recognise when the degree of a differential equation is not defined",
+          "Verify that a given function is a solution of a differential equation",
+          "Find a particular solution from a general solution and a given condition"
         ]
       },
       "35": {
-        "introduction": "This quiz focuses on Applied Maths - Allegation and Mixture — an important area in Grade 12 mathematics. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A first-order equation dy/dx = F(x, y) is in variables separable form when F(x, y) = g(x)·h(y). We then write dy/h(y) = g(x) dx, integrate both sides and add one arbitrary constant to get the general solution. A given condition, such as y = 1 when x = 0, fixes the constant and gives a particular solution. Throughout, log means the natural logarithm.",
         "learningObjectives": [
-          "Explore the main topics in Applied Maths: Allegation and Mixture",
-          "Tackle multiple-choice questions on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recognise a differential equation whose variables can be separated",
+          "Separate the variables and integrate to find the general solution",
+          "Use a given condition to find a particular solution",
+          "Model growth and change problems with separable equations"
         ]
       },
       "36": {
-        "introduction": "Applied Maths is a core topic in Grade 12 mathematics covering Numerical Problems (boats, pipes, races, boats. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A function F(x, y) is homogeneous of degree n if F(λx, λy) = λⁿF(x, y). The equation dy/dx = F(x, y) is a homogeneous differential equation when F is homogeneous of degree 0, so that it can be written as a function of y/x. The substitution y = vx, with dy/dx = v + x dv/dx, turns it into an equation in v and x whose variables separate. Throughout, log means the natural logarithm.",
         "learningObjectives": [
-          "Understand the core ideas of Applied Maths: Numerical Problems (boats, pipes, races)",
-          "Work through exam-style MCQs on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Test whether a function is homogeneous and find its degree",
+          "Recognise a homogeneous differential equation",
+          "Use the substitution y = vx (or x = vy) to separate the variables",
+          "Find general and particular solutions of homogeneous equations"
         ]
       },
       "37": {
-        "introduction": "Applied Maths is a core topic in Grade 12 mathematics covering GST (Goods and Services Tax, Goods and Services Tax. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A first-order linear differential equation has the form dy/dx + Py = Q, where P and Q are functions of x or constants. Multiplying by the integrating factor (IF) e^(∫P dx) makes the left side the derivative of y × IF, so the solution is y × IF = ∫Q × IF dx + C. An equation of the form dx/dy + P₁x = Q₁, with P₁ and Q₁ functions of y, is solved the same way using IF = e^(∫P₁ dy). Throughout, log means the natural logarithm.",
         "learningObjectives": [
-          "Get to grips with the key parts of Applied Maths: GST (Goods and Services Tax)",
-          "Practise exam-style questions on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Recognise a linear differential equation and write it in standard form",
+          "Find the integrating factor e^(∫P dx) or e^(∫P₁ dy)",
+          "Solve linear equations using y × IF = ∫Q × IF dx + C",
+          "Find particular solutions of linear equations from given conditions"
         ]
       },
       "38": {
-        "introduction": "Applied Maths is a core topic in Grade 12 mathematics covering Banking (EMI calculations, EMI calculations. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A vector has both magnitude and direction; the vector r⃗ = xî + yĵ + zk̂ has magnitude |r⃗| = √(x² + y² + z²). If r⃗ makes angles α, β, γ with the positive x-, y- and z-axes, its direction cosines are l = cos α = x/|r⃗|, m = cos β = y/|r⃗| and n = cos γ = z/|r⃗|, and they always satisfy l² + m² + n² = 1. Any three numbers proportional to l, m, n are direction ratios. This week also covers the types of vectors: zero, unit, equal, negative, coinitial and collinear.",
         "learningObjectives": [
-          "Review the essentials of Applied Maths: Banking (EMI calculations)",
-          "Tackle multiple-choice questions on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Find the magnitude of a vector and the unit vector in its direction",
+          "Find the direction cosines and direction ratios of a vector",
+          "Use l² + m² + n² = 1 to find or test angles with the axes",
+          "Identify zero, unit, equal, negative, coinitial and collinear vectors"
         ]
       },
       "39": {
-        "introduction": "Applied Maths is a core topic in Grade 12 mathematics covering Compound Interest, Depreciation. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Vectors add by the triangle law (AB⃗ + BC⃗ = AC⃗) or, equivalently, the parallelogram law, and in components we simply add matching coefficients of î, ĵ and k̂. Multiplying a vector by a scalar λ scales its magnitude by |λ| and reverses its direction if λ < 0. If A and B have position vectors a⃗ and b⃗, the point dividing AB internally in the ratio m : n has position vector (mb⃗ + na⃗)/(m + n), and externally (mb⃗ − na⃗)/(m − n).",
         "learningObjectives": [
-          "Explore the main topics in Applied Maths: Compound Interest and Depreciation",
-          "Work through exam-style MCQs on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Add and subtract vectors using the triangle law and components",
+          "Multiply vectors by scalars and recognise collinear vectors",
+          "Find the vector joining two points from their position vectors",
+          "Use the section formula for internal and external division"
         ]
       },
       "40": {
-        "introduction": "Applied Maths is a core topic in Grade 12 mathematics covering Index Numbers (price, quantity, price. A strong foundation in applied maths is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The scalar (dot) product of a⃗ and b⃗ is a⃗ · b⃗ = |a⃗||b⃗| cos θ, where θ is the angle between them; in components it is a₁b₁ + a₂b₂ + a₃b₃. Two non-zero vectors are perpendicular exactly when a⃗ · b⃗ = 0, and a⃗ · a⃗ = |a⃗|². The projection of a⃗ on b⃗ is (a⃗ · b⃗)/|b⃗|, which measures how far a⃗ reaches along the direction of b⃗.",
         "learningObjectives": [
-          "Understand the core ideas of Applied Maths: Index Numbers (price, quantity)",
-          "Practise exam-style questions on Applied Maths",
-          "Build confidence with NCERT exercise and exemplar problems"
+          "Compute the dot product from components or from magnitudes and the angle",
+          "Find the angle between two vectors and test for perpendicularity",
+          "Find the projection of one vector on another",
+          "Use properties such as a⃗ · a⃗ = |a⃗|² to find magnitudes and angles"
         ]
       },
       "41": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The vector (cross) product a⃗ × b⃗ is a vector of magnitude |a⃗||b⃗| sin θ, perpendicular to both a⃗ and b⃗, with direction given by the right-hand rule. In components it is found from the determinant with rows î, ĵ, k̂; a₁, a₂, a₃; b₁, b₂, b₃. It is not commutative, since b⃗ × a⃗ = −(a⃗ × b⃗), and a⃗ × b⃗ = 0⃗ for non-zero vectors exactly when they are parallel. |a⃗ × b⃗| gives the area of the parallelogram with adjacent sides a⃗ and b⃗, and half of it gives the area of a triangle.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Compute a⃗ × b⃗ using components and the products of î, ĵ, k̂",
+          "Use |a⃗ × b⃗| = |a⃗||b⃗| sin θ to find angles and magnitudes",
+          "Find unit vectors perpendicular to two given vectors",
+          "Find areas of parallelograms and triangles using the cross product"
         ]
       },
       "42": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "If a directed line makes angles α, β and γ with the positive x-, y- and z-axes, then l = cos α, m = cos β and n = cos γ are its direction cosines, and they always satisfy l² + m² + n² = 1. Any three numbers a, b, c proportional to l, m, n are direction ratios; dividing each by √(a² + b² + c²) turns them back into direction cosines. For the line joining two points, the differences x₂ − x₁, y₂ − y₁, z₂ − z₁ give a set of direction ratios.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Find direction cosines from the angles a line makes with the axes",
+          "Convert direction ratios into direction cosines and back",
+          "Find direction ratios and direction cosines of the line joining two points",
+          "Use l² + m² + n² = 1 and proportional direction ratios to test lines and collinearity"
         ]
       },
       "43": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A line through the point with position vector a, parallel to the vector b, has vector equation r = a + λb. In Cartesian form, the line through (x₁, y₁, z₁) with direction ratios a, b, c is (x − x₁)/a = (y − y₁)/b = (z − z₁)/c. The angle θ between two lines is the angle between their direction vectors: cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²)).",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Write the vector and Cartesian equations of a line through a point parallel to a vector",
+          "Write the equation of a line through two given points",
+          "Read off a point and direction ratios from a line's equation",
+          "Find the angle between two lines and test for parallel and perpendicular lines"
         ]
       },
       "44": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "In space, two lines that are neither parallel nor intersecting are called skew lines. The shortest distance between them is measured along the common perpendicular. For lines r = a₁ + λb₁ and r = a₂ + μb₂ it equals |(b₁ × b₂) · (a₂ − a₁)| / |b₁ × b₂|, and for parallel lines r = a₁ + λb and r = a₂ + μb it equals |b × (a₂ − a₁)| / |b|. A shortest distance of zero for non-parallel lines means the lines intersect.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Recognise parallel, intersecting and skew lines in space",
+          "Find the shortest distance between two skew lines in vector or Cartesian form",
+          "Find the distance between two parallel lines",
+          "Use a zero shortest distance to test whether two lines intersect"
         ]
       },
       "45": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "A linear programming problem asks for the largest or smallest value of a linear objective function Z = ax + by when the decision variables x and y must satisfy linear inequalities called constraints. The points satisfying every constraint, including x ≥ 0 and y ≥ 0, form the feasible region, which may be bounded or unbounded, or even empty. This week is about translating situations into constraints and reading the feasible region and its corner points.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Use the terms objective function, decision variables, constraints and optimal solution correctly",
+          "Translate a word problem into linear constraints",
+          "Test points and identify the feasible region and its corner points",
+          "Classify a feasible region as bounded, unbounded or empty"
         ]
       },
       "46": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "To solve an LPP graphically, draw the feasible region, find its corner points and evaluate the objective function Z at each one. In a bounded region the largest and smallest of these values are the maximum and minimum. In an unbounded region, the best corner value M is optimal only if the open half-plane beyond Z = M has no feasible point; otherwise the optimum does not exist. If two corners give the same optimal value, every point on the segment joining them is also optimal.",
         "learningObjectives": [
-          "Distinguish between related concepts in practice",
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions"
+          "Solve two-variable LPPs by the corner point method",
+          "Handle unbounded feasible regions correctly",
+          "Recognise infeasible problems and problems with infinitely many optimal solutions",
+          "Formulate and solve simple manufacturing and diet problems"
         ]
       },
       "47": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The conditional probability of E given F is the probability that E occurs when we already know F has occurred: P(E|F) = P(E ∩ F)/P(F), provided P(F) ≠ 0. Knowing F shrinks the sample space to F, so we count only the outcomes of E that lie inside F. Conditional probability obeys the usual rules, for example P(E′|F) = 1 − P(E|F).",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Compute P(E|F) from P(E ∩ F) and P(F)",
+          "Find conditional probabilities by restricting the sample space",
+          "Apply conditional probability to dice, coins, cards and families",
+          "Use the properties of conditional probability"
         ]
       },
       "48": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "The multiplication theorem says P(E ∩ F) = P(E) P(F|E), and for three events P(E ∩ F ∩ G) = P(E) P(F|E) P(G|E ∩ F). Events E and F are independent when the occurrence of one does not change the probability of the other, which is equivalent to P(E ∩ F) = P(E) P(F). If E and F are independent, so are E and F′, E′ and F, and E′ and F′.",
         "learningObjectives": [
-          "Distinguish between related concepts in practice",
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions"
+          "Use the multiplication theorem for successive draws without replacement",
+          "Test whether two events are independent",
+          "Compute probabilities of 'both', 'neither' and 'at least one' for independent events",
+          "Distinguish independent events from mutually exclusive events"
         ]
       },
       "49": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Events E₁, E₂, …, Eₙ form a partition of the sample space when they are pairwise disjoint, together cover the whole sample space and each has non-zero probability. For any event A, the theorem of total probability gives P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + … + P(Eₙ)P(A|Eₙ). It is the natural tool for two-stage experiments: first choose a bag, machine or route, then observe the outcome.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Recognise a partition of the sample space",
+          "State the theorem of total probability",
+          "Apply it to two-stage experiments with bags, machines and tests",
+          "Use a tree of cases to organise the calculation"
         ]
       },
       "50": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "Bayes' theorem reverses a conditional probability: knowing how likely an observed event A is under each possible cause Eᵢ, it gives the probability of each cause once A has been observed. If E₁, …, Eₙ partition the sample space, then P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ). The denominator is just P(A) from the theorem of total probability, so each problem is a total-probability sum followed by one division.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "State Bayes' theorem and identify prior and posterior probabilities",
+          "Find the probability of a cause given an observed outcome",
+          "Apply Bayes' theorem to bags, machines, medical tests and reports",
+          "Interpret results such as false positives in screening tests"
         ]
       },
       "51": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "This revision test mixes the first half of the course: relations and functions, inverse trigonometric functions, matrices, determinants, continuity and differentiability, applications of derivatives and integrals. Each question is short, so work it out on paper before looking at the options. Use the explanations to spot which chapters need another look before the board exam.",
         "learningObjectives": [
-          "Distinguish between related concepts in practice",
-          "Explain the principles behind practice",
-          "Apply key formulas and equations for practice",
-          "Build confidence with practice through practice"
+          "Recall key results on relations, functions and principal values",
+          "Carry out matrix and determinant calculations accurately",
+          "Differentiate and apply derivatives to rates and extreme values",
+          "Evaluate standard indefinite and definite integrals"
         ]
       },
       "52": {
-        "introduction": "This quiz focuses on Practice — an important area in Grade 12 mathematics. A strong foundation in practice is critical for board exam success and prepares you for undergraduate mathematics and data science.",
+        "introduction": "This final paper mixes questions from the whole Class 12 syllabus in roughly the proportion of board marks: calculus carries the most weight, followed by vectors and three-dimensional geometry, algebra, relations and functions, probability and linear programming. Treat it as a timed practice paper. Afterwards, use the explanations to list the topics you still need to revise.",
         "learningObjectives": [
-          "Explain the principles behind practice",
-          "Understand core concepts of practice",
-          "Test your knowledge of practice through varied questions",
-          "Build confidence with practice through practice"
+          "Switch confidently between topics from all six units",
+          "Apply calculus results to continuity, derivatives, integrals, areas and differential equations",
+          "Use vector and 3D methods for projections, areas, angles and shortest distances",
+          "Solve short LPP and probability problems under exam conditions"
         ]
       }
     }
