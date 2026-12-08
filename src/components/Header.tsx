@@ -194,7 +194,7 @@ export default function Header() {
             <ReviewBadge />
           </nav>
 
-          <ReviewBadge className="md:hidden ml-auto mr-2 text-sm" />
+          <ReviewBadge className="md:hidden ml-auto mr-3 text-sm text-white" />
 
           {/* Mobile menu button */}
           <button
