@@ -1,5 +1,6 @@
 import Link from "next/link";
 import WeekCard from "@/components/WeekCard";
+import HubStats from "@/components/HubStats";
 import ContinueBanner from "@/components/ContinueBanner";
 import { notFound } from "next/navigation";
 import { CHEMISTRY_GRADES, CHEMISTRY_GRADE_INFO, getChemistryGradeWeeks } from "@/lib/chemistry-quiz-data";
@@ -65,10 +66,8 @@ export default async function ChemistryGradePage({ params }: Props) {
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
             Grade {grade} Chemistry Quizzes
           </h1>
-          <p className="text-white/90 text-lg mb-2">
-            Ages {info.ageRange} &middot; {weeks.length} weekly quizzes &middot; {totalQ.toLocaleString()} questions
-          </p>
-          <p className="text-white/80 mb-5">
+          <HubStats items={[`Ages ${info.ageRange}`, `${weeks.length} weekly quizzes`, `${totalQ.toLocaleString("en-IN")} questions`]} />
+          <p className="text-white/80 max-w-3xl mx-auto mb-6">
             Topics: {info.topics}
           </p>
           <WhatsAppShareGrade

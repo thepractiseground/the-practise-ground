@@ -1,5 +1,6 @@
 import Link from "next/link";
 import WeekCard from "@/components/WeekCard";
+import HubStats from "@/components/HubStats";
 import ContinueBanner from "@/components/ContinueBanner";
 import { notFound } from "next/navigation";
 import { GRADES, GRADE_INFO, getGradeWeeks } from "@/lib/quiz-data";
@@ -71,12 +72,7 @@ export default async function GradePage({ params }: Props) {
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
             Grade {grade} English Quizzes
           </h1>
-          <p className="text-white/90 text-lg mb-2">
-            Ages {info.ageRange} &middot; {weeks.length} weekly quizzes &middot; {totalQ.toLocaleString()} questions
-          </p>
-          <p className="text-white/80 mb-5">
-            Select a week below to start practising. Each quiz has 25 multiple-choice questions.
-          </p>
+          <HubStats items={[`Ages ${info.ageRange}`, `${weeks.length} weekly quizzes`, `${totalQ.toLocaleString("en-IN")} questions`]} />
           <WhatsAppShareGrade
             grade={grade}
             subject="English"

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import WeekCard from "@/components/WeekCard";
+import HubStats from "@/components/HubStats";
 import ContinueBanner from "@/components/ContinueBanner";
 import { notFound } from "next/navigation";
 import { GERMAN_CEFR_LEVELS, GERMAN_LEVEL_INFO, getGermanLevelWeeks } from "@/lib/cefr-german-quiz-data";
@@ -75,9 +76,7 @@ export default async function GermanCefrLevelPage({ params }: Props) {
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
             🇩🇪 {info.label} — {info.fullName}
           </h1>
-          <p className="text-white/90 text-lg mb-2">
-            {weeks.length} weekly quizzes &middot; {totalQ.toLocaleString()} questions
-          </p>
+          <HubStats items={[`${weeks.length} weekly quizzes`, `${totalQ.toLocaleString("en-IN")} questions`]} />
           <p className="text-white/70 max-w-2xl mx-auto mb-6 text-sm">
             {info.description}
           </p>
