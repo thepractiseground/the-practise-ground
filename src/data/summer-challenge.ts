@@ -259,7 +259,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Foundations",
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Types of Sentences & Functions", quizPath: "/quiz/8/1" },
-          { subject: "Maths", quizWeek: 1, topic: "Rational Numbers", quizPath: "/quiz/maths/8/1" },
+          { subject: "Maths", quizWeek: 1, topic: "Squares - Perfect Squares and Their Patterns", quizPath: "/quiz/maths/8/1" },
           { subject: "Science", quizWeek: 3, topic: "Microorganisms — The Invisible Living World", quizPath: "/quiz/science/8/3" },
         ],
       },
@@ -268,7 +268,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Grammar & Equations",
         subjects: [
           { subject: "English", quizWeek: 7, topic: "Verb Tenses – Simple, Continuous, Perfect", quizPath: "/quiz/8/7" },
-          { subject: "Maths", quizWeek: 4, topic: "Linear Equations", quizPath: "/quiz/maths/8/4" },
+          { subject: "Maths", quizWeek: 41, topic: "Algebra Play - Solving Linear Equations", quizPath: "/quiz/maths/8/41" },
           { subject: "Science", quizWeek: 8, topic: "Health — Hygiene, Immunity and Vaccination", quizPath: "/quiz/science/8/8" },
         ],
       },
@@ -277,7 +277,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Voice & Exponents",
         subjects: [
           { subject: "English", quizWeek: 11, topic: "Active & Passive Voice", quizPath: "/quiz/8/11" },
-          { subject: "Maths", quizWeek: 7, topic: "Powers & Exponents", quizPath: "/quiz/maths/8/7" },
+          { subject: "Maths", quizWeek: 5, topic: "Powers - Exponents and the Laws of Exponents", quizPath: "/quiz/maths/8/5" },
           { subject: "Science", quizWeek: 11, topic: "Electricity — Magnetic Effect of Current", quizPath: "/quiz/science/8/11" },
         ],
       },
@@ -286,7 +286,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Speech & Algebra",
         subjects: [
           { subject: "English", quizWeek: 12, topic: "Direct & Indirect Speech", quizPath: "/quiz/8/12" },
-          { subject: "Maths", quizWeek: 16, topic: "Algebraic Expressions", quizPath: "/quiz/maths/8/16" },
+          { subject: "Maths", quizWeek: 18, topic: "Algebra - Multiplying Algebraic Expressions", quizPath: "/quiz/maths/8/18" },
           { subject: "Science", quizWeek: 15, topic: "Forces — Contact Forces", quizPath: "/quiz/science/8/15" },
         ],
       },
@@ -295,7 +295,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Clauses & Percentage",
         subjects: [
           { subject: "English", quizWeek: 14, topic: "Clauses – Noun, Adjective, Adverb", quizPath: "/quiz/8/14" },
-          { subject: "Maths", quizWeek: 22, topic: "Percentage & Profit", quizPath: "/quiz/maths/8/22" },
+          { subject: "Maths", quizWeek: 25, topic: "Percentages - Fractions, Decimals and Percentages", quizPath: "/quiz/maths/8/25" },
           { subject: "Science", quizWeek: 22, topic: "Matter — Made of Particles", quizPath: "/quiz/science/8/22" },
         ],
       },
@@ -304,7 +304,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Non-finites & Geometry",
         subjects: [
           { subject: "English", quizWeek: 10, topic: "Non-finite Verbs", quizPath: "/quiz/8/10" },
-          { subject: "Maths", quizWeek: 31, topic: "Quadrilaterals", quizPath: "/quiz/maths/8/31" },
+          { subject: "Maths", quizWeek: 11, topic: "Quadrilaterals - Types and the Angle Sum Property", quizPath: "/quiz/maths/8/11" },
           { subject: "Science", quizWeek: 27, topic: "Mixtures and Separating Them", quizPath: "/quiz/science/8/27" },
         ],
       },
@@ -313,7 +313,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Vocabulary & Mensuration",
         subjects: [
           { subject: "English", quizWeek: 20, topic: "Synonyms & Antonyms", quizPath: "/quiz/8/20" },
-          { subject: "Maths", quizWeek: 37, topic: "Mensuration", quizPath: "/quiz/maths/8/37" },
+          { subject: "Maths", quizWeek: 44, topic: "Area - Trapeziums and General Quadrilaterals", quizPath: "/quiz/maths/8/44" },
           { subject: "Science", quizWeek: 31, topic: "Light — Reflection", quizPath: "/quiz/science/8/31" },
         ],
       },
@@ -322,7 +322,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Comprehension & Data",
         subjects: [
           { subject: "English", quizWeek: 31, topic: "Reading Comprehension", quizPath: "/quiz/8/31" },
-          { subject: "Maths", quizWeek: 43, topic: "Data Handling", quizPath: "/quiz/maths/8/43" },
+          { subject: "Maths", quizWeek: 38, topic: "Data - Reading and Drawing Line Graphs", quizPath: "/quiz/maths/8/38" },
           { subject: "Science", quizWeek: 39, topic: "Ecosystems — Food Chains, Webs and Energy", quizPath: "/quiz/science/8/39" },
         ],
       },
