@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { CHEMISTRY_GRADES, CHEMISTRY_GRADE_INFO, getChemistryGradeWeeks, getChemistryWeek, getAllChemistryGradeWeekPairs } from "@/lib/chemistry-quiz-data";
-import { getQuizEnrichment } from "@/lib/quiz-enrichment";
+import { getQuizEnrichment, firstSentences } from "@/lib/quiz-enrichment";
 import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const topic = weekData.topic || "Chemistry Practice";
   const enrichment = getQuizEnrichment("chemistry", grade, weekNum);
   const metaDesc = enrichment
-    ? `${enrichment.introduction.split('.').slice(0, 2).join('.')}. ${weekData.questions.length} free practice questions with instant scoring.`
+    ? `${firstSentences(enrichment.introduction)} ${weekData.questions.length} free practice questions with instant scoring.`
     : `Take this free Grade ${grade} Chemistry quiz on ${topic}. ${weekData.questions.length} multiple-choice questions with instant scoring. Perfect for students aged ${CHEMISTRY_GRADE_INFO[grade]?.ageRange}.`;
   return {
     title: `${topic} Quiz – Grade ${grade} Chemistry Practice`,

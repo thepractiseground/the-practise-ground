@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { MATHS_HIGHER_GRADES, MATHS_HIGHER_GRADE_INFO, getMathsHigherGradeWeeks, getMathsHigherWeek, getAllMathsHigherGradeWeekPairs } from "@/lib/maths-higher-quiz-data";
-import { getQuizEnrichment } from "@/lib/quiz-enrichment";
+import { getQuizEnrichment, firstSentences } from "@/lib/quiz-enrichment";
 import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const topic = weekData.topic || "Maths Higher Practice";
   const enrichment = getQuizEnrichment("maths-higher", grade, weekNum);
   const metaDesc = enrichment
-    ? `${enrichment.introduction.split('.').slice(0, 2).join('.')}. ${weekData.questions.length} free practice questions with instant scoring.`
+    ? `${firstSentences(enrichment.introduction)} ${weekData.questions.length} free practice questions with instant scoring.`
     : `Take this free Grade ${grade} Maths Higher quiz on ${topic}. ${weekData.questions.length} multiple-choice questions with instant scoring. Perfect for students aged ${MATHS_HIGHER_GRADE_INFO[grade]?.ageRange}.`;
   return {
     title: `${topic} Quiz – Grade ${grade} Maths Higher Practice`,

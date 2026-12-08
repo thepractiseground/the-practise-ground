@@ -40,3 +40,12 @@ export function getCefrEnrichment(
   const entry = cefrData[language]?.[level.toLowerCase()]?.[String(week)];
   return entry || null;
 }
+
+/** First n sentences of an intro, for meta descriptions. Splits only at sentence ends, so "5.47" or "e.g." mid-sentence stay intact. */
+export function firstSentences(text: string, n = 2): string {
+  const parts = text.trim().split(/(?<=[.!?])\s+(?=[A-Z0-9"'‘“(])/);
+  let out = parts.slice(0, n).join(" ");
+  // Keep search snippets short: drop the second sentence if the pair runs long.
+  if (n > 1 && out.length > 200) out = parts[0];
+  return /[.!?]$/.test(out) ? out : `${out}.`;
+}

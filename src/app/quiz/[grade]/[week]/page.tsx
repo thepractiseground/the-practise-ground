@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { GRADES, GRADE_INFO, getGradeWeeks, getWeek, getAllGradeWeekPairs } from "@/lib/quiz-data";
-import { getQuizEnrichment } from "@/lib/quiz-enrichment";
+import { getQuizEnrichment, firstSentences } from "@/lib/quiz-enrichment";
 import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const topic = weekData.topic || "English Practice";
   const enrichment = getQuizEnrichment("english", grade, weekNum);
   const metaDesc = enrichment
-    ? `${enrichment.introduction.split('.').slice(0, 2).join('.')}. ${weekData.questions.length} free practice questions with instant scoring.`
+    ? `${firstSentences(enrichment.introduction)} ${weekData.questions.length} free practice questions with instant scoring.`
     : `Take this free Grade ${grade} English quiz on ${topic}. ${weekData.questions.length} multiple-choice questions with instant scoring and explanations. Perfect for students aged ${GRADE_INFO[grade]?.ageRange}.`;
   return {
     title: CLASS_TITLE_TEST_GRADES.includes(grade)

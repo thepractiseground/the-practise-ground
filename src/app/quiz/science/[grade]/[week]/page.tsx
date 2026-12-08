@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { SCIENCE_GRADES, SCIENCE_GRADE_INFO, getScienceGradeWeeks, getScienceWeek, getAllScienceGradeWeekPairs } from "@/lib/science-quiz-data";
-import { getQuizEnrichment } from "@/lib/quiz-enrichment";
+import { getQuizEnrichment, firstSentences } from "@/lib/quiz-enrichment";
 import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const topic = weekData.topic || "Science Practice";
   const enrichment = getQuizEnrichment("science", grade, weekNum);
   const metaDesc = enrichment
-    ? `${enrichment.introduction.split('.').slice(0, 2).join('.')}. ${weekData.questions.length} free practice questions with instant scoring.`
+    ? `${firstSentences(enrichment.introduction)} ${weekData.questions.length} free practice questions with instant scoring.`
     : `Take this free Grade ${grade} Science quiz on ${topic}. ${weekData.questions.length} multiple-choice questions with instant scoring. Perfect for students aged ${SCIENCE_GRADE_INFO[grade]?.ageRange}.`;
   return {
     title: `${topic} Quiz – Grade ${grade} Science Practice`,
