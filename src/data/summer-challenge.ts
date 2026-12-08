@@ -132,7 +132,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Tenses & Decimals",
         subjects: [
           { subject: "English", quizWeek: 6, topic: "Verb Tenses – Present, Past, Future", quizPath: "/quiz/6/6" },
-          { subject: "Maths", quizWeek: 10, topic: "Decimals: +/-, × & Convert", quizPath: "/quiz/maths/6/10" },
+          { subject: "Maths", quizWeek: 10, topic: "Decimals: Add, Subtract, Multiply & Convert", quizPath: "/quiz/maths/6/10" },
           { subject: "Science", quizWeek: 11, topic: "Light, Shadows and Reflections", quizPath: "/quiz/science/6/11" },
         ],
       },

@@ -5,7 +5,10 @@
 - **Verify OG-image noindex on production**: OG images return `X-Robots-Tag: noindex`, normal quiz pages don't; www robots.txt lacks the two share-image Disallow lines.
 
 ## High priority
-1. **Quiz enrichment rewrite** (`src/data/quiz-enrichment.json`, shape `{subject:{grade:{week:{introduction, learningObjectives[]}}}}`): ~440 pages have templated/mismatched intros+objectives (english 413, maths 416, science 312, physics/chemistry/biology/maths-higher 104 each). Pilot on the 42 wrong English pages vs all — Ari hasn't chosen. Preview → approval → merge.
+1. **Quiz content gaps found in the Dec 2026 intro rewrite** (intros for all 461 templated weeks rewritten 9 Dec; 800+ flagged questions fixed; 77 labels made to match questions). Still open:
+   - Thin / near-duplicate drill weeks: Maths 6 w37–39, w49–52; Maths 7 w12 (21× n⁰), w22–24, w50–52; Maths 9 w16–18; off-topic items in Maths 6 w28–30, 34–36, 44–45 and Maths 7 w11, 33, 43–45.
+   - Duplicate English sets: G7 w20 = G8 w20 = G8 w48 = G9 w49; G9 w14 = w24 = G8 w29; G8 w50 ≈ G7 w40; G8 w52 repeats w51; G9 w52 repeats w46; G10 w7/25/47 and w24/44; many G6 weeks copy G5.
+   - English 10 labels not yet checked: w15, w18, w20 (clashes with w22), w36–38.
 2. **Exam-season bundles** (Class 10 Maths, Class 12 sciences) before early December.
 3. Retention follow-ups (see `RETENTION.md`).
 
