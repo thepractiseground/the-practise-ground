@@ -2050,7 +2050,7 @@
     },
     {
       "week": 9,
-      "topic": "Division (4-digit ÷ 1-2 digit)",
+      "topic": "Division (4-5 digit ÷ 2-digit)",
       "questions": [
         {
           "question": "What is 2632 ÷ 47",
@@ -2306,7 +2306,7 @@
     },
     {
       "week": 10,
-      "topic": "Division (4-digit ÷ 1-2 digit)",
+      "topic": "Division (4-5 digit ÷ 1-2 digit)",
       "questions": [
         {
           "question": "Find the quotient 22059 ÷ 57",
@@ -3945,7 +3945,7 @@
           "answer": "C"
         },
         {
-          "question": "Is 4/4 a proper or improper fraction?",
+          "question": "Is 9/4 a proper or improper fraction?",
           "options": [
             "Equivalent",
             "Mixed",
@@ -4075,7 +4075,7 @@
           "answer": "B"
         },
         {
-          "question": "Is 8/8 a proper or improper fraction?",
+          "question": "Is 11/8 a proper or improper fraction?",
           "options": [
             "Mixed",
             "Improper",
@@ -10754,7 +10754,7 @@
     },
     {
       "week": 43,
-      "topic": "Data Handling (pictographs, bar graphs)",
+      "topic": "Data Handling (data lists, totals)",
       "questions": [
         {
           "question": "Data: apples(19), oranges(5), bananas(18), mangoes(13). How many bananas?",
@@ -11010,7 +11010,7 @@
     },
     {
       "week": 44,
-      "topic": "Data Handling (pictographs, bar graphs)",
+      "topic": "Data Handling (data lists, totals)",
       "questions": [
         {
           "question": "Data: apples(9), oranges(15), bananas(12), mangoes(19). How many bananas?",
@@ -13572,7 +13572,7 @@
     },
     {
       "week": 2,
-      "topic": "Integers: Add & Sub",
+      "topic": "Integers: Count, Order & Add",
       "questions": [
         {
           "question": "How many integers lie strictly between -2 and 12?",
@@ -14852,7 +14852,7 @@
     },
     {
       "week": 7,
-      "topic": "Fractions: Compare",
+      "topic": "Fractions: Compare, Add & Sub",
       "questions": [
         {
           "question": "2/6 + 5/7 = ?",
@@ -15620,7 +15620,7 @@
     },
     {
       "week": 10,
-      "topic": "Decimals: +/-",
+      "topic": "Decimals: +/-, × & Convert",
       "questions": [
         {
           "question": "7.1 × 6 = ?",
@@ -15876,7 +15876,7 @@
     },
     {
       "week": 11,
-      "topic": "Decimals: *÷",
+      "topic": "Decimals: +/-, × & Tenths",
       "questions": [
         {
           "question": "1.27 + 4.02 = ?",
@@ -16132,7 +16132,7 @@
     },
     {
       "week": 12,
-      "topic": "Decimals: Convert",
+      "topic": "Decimals: Mixed (+, −, ×)",
       "questions": [
         {
           "question": "9.1 × 6 = ?",
@@ -16900,7 +16900,7 @@
     },
     {
       "week": 15,
-      "topic": "Ratio: Word Prob",
+      "topic": "Ratio: Share & Simplify",
       "questions": [
         {
           "question": "Simplify the ratio 10:8",
@@ -18436,7 +18436,7 @@
     },
     {
       "week": 21,
-      "topic": "Algebra: Simplify",
+      "topic": "Algebra: Evaluate & Solve",
       "questions": [
         {
           "question": "Evaluate 1x + 2 when x = 5.",
@@ -19460,7 +19460,7 @@
     },
     {
       "week": 25,
-      "topic": "Angles: Complement",
+      "topic": "Angles: Complement, Supplement & Triangle",
       "questions": [
         {
           "question": "Complement 51°?",
@@ -20241,12 +20241,12 @@
           "answer": "B"
         },
         {
-          "question": "triangle symmetry?",
+          "question": "Lines of symmetry in a scalene triangle?",
           "options": [
-            "5",
-            "4",
             "2",
-            "3"
+            "1",
+            "3",
+            "0"
           ],
           "answer": "D"
         },
@@ -20607,7 +20607,7 @@
           "answer": "D"
         },
         {
-          "question": "Letter b reflected becomes:",
+          "question": "Letter b reflected in a vertical mirror line becomes:",
           "options": [
             "d",
             "b",
@@ -20619,10 +20619,10 @@
         {
           "question": "Letter p reflected in horizontal line:",
           "options": [
-            "b",
+            "q",
             "p",
             "d",
-            "q"
+            "b"
           ],
           "answer": "D"
         },
@@ -20903,22 +20903,22 @@
           "answer": "D"
         },
         {
-          "question": "Which number has line symmetry? 1,2,3,5",
+          "question": "Which digit has line symmetry? 2, 3, 4, 7",
           "options": [
-            "1",
             "2",
+            "4",
             "3",
-            "5"
+            "7"
           ],
           "answer": "C"
         },
         {
-          "question": "Which digit has rotational symmetry? 1,6,8,7",
+          "question": "Which digit has rotational symmetry? 2, 6, 8, 7",
           "options": [
             "7",
             "6",
             "8",
-            "1"
+            "2"
           ],
           "answer": "C"
         },
@@ -20963,12 +20963,12 @@
           "answer": "D"
         },
         {
-          "question": "A pentagon (irregular) has:",
+          "question": "A regular pentagon has:",
           "options": [
-            "Usually no symmetry",
-            "Always rotational",
-            "Both",
-            "Always line symmetry"
+            "Both line and rotational symmetry",
+            "Rotational symmetry only",
+            "Line symmetry only",
+            "Neither"
           ],
           "answer": "A"
         },
@@ -22519,7 +22519,7 @@
           "answer": "C"
         },
         {
-          "question": "Which Platonic solid has triangular faces only?",
+          "question": "Which Platonic solid has exactly 4 triangular faces?",
           "options": [
             "Tetrahedron",
             "Dodecahedron",
@@ -22532,7 +22532,7 @@
     },
     {
       "week": 37,
-      "topic": "Data: Mean",
+      "topic": "Data: Mean, Median & Mode 1",
       "questions": [
         {
           "question": "Mode: 20,20,6,9,8?",
@@ -22788,7 +22788,7 @@
     },
     {
       "week": 38,
-      "topic": "Data: Median",
+      "topic": "Data: Mean, Median & Mode 2",
       "questions": [
         {
           "question": "Median: 6,6,8,11,21?",
@@ -23044,7 +23044,7 @@
     },
     {
       "week": 39,
-      "topic": "Data: Mode",
+      "topic": "Data: Mean, Median & Mode 3",
       "questions": [
         {
           "question": "Mode: 5,5,15,17,8?",
@@ -25604,7 +25604,7 @@
     },
     {
       "week": 49,
-      "topic": "Mixed Geometry 1",
+      "topic": "Polygon Angles, Coordinates & Sums",
       "questions": [
         {
           "question": "4-gon interior?",
@@ -25860,7 +25860,7 @@
     },
     {
       "week": 50,
-      "topic": "Mixed Geometry 2",
+      "topic": "Coordinates (x) & Five-Number Sums",
       "questions": [
         {
           "question": "Sum: 14,40,36,43,42?",
@@ -26116,7 +26116,7 @@
     },
     {
       "week": 51,
-      "topic": "Mixed Geometry 3",
+      "topic": "Coordinates (x) & Five-Number Sums",
       "questions": [
         {
           "question": "Point (3,4) x?",
@@ -26372,7 +26372,7 @@
     },
     {
       "week": 52,
-      "topic": "Mixed Review",
+      "topic": "Review: Coordinates & Addition",
       "questions": [
         {
           "question": "Point (10,1) x?",
@@ -26886,7 +26886,7 @@
     },
     {
       "week": 2,
-      "topic": "Integers: Divide",
+      "topic": "Integers: Multiply & Divide",
       "questions": [
         {
           "question": "(-15) × (-5) = ?",
@@ -27142,7 +27142,7 @@
     },
     {
       "week": 3,
-      "topic": "Integers: Word Prob",
+      "topic": "Integers: Divide & Multiply",
       "questions": [
         {
           "question": "27 ÷ 9 = ?",
@@ -27398,7 +27398,7 @@
     },
     {
       "week": 4,
-      "topic": "Fractions: Multiply",
+      "topic": "Fractions: Divide, Multiply & Decimals",
       "questions": [
         {
           "question": "2/2 ÷ 1/3 = ?",
@@ -27654,7 +27654,7 @@
     },
     {
       "week": 5,
-      "topic": "Fractions: Divide",
+      "topic": "Fractions: Multiply, Divide & Decimals",
       "questions": [
         {
           "question": "4/5 × 2/5 = ?",
@@ -29190,7 +29190,7 @@
     },
     {
       "week": 11,
-      "topic": "Exponents: Negative",
+      "topic": "Exponents: Powers & Negative Powers",
       "questions": [
         {
           "question": "Write 3^(-2) as a fraction.",
@@ -30214,7 +30214,7 @@
     },
     {
       "week": 15,
-      "topic": "Algebra: Coeff",
+      "topic": "Algebra: Like Terms & Coefficients",
       "questions": [
         {
           "question": "Simplify 3a + 6 + 2a + 4",
@@ -30470,7 +30470,7 @@
     },
     {
       "week": 16,
-      "topic": "Equations: One-Step",
+      "topic": "Equations: One-Step, Two-Step & Both Sides",
       "questions": [
         {
           "question": "5x=85",
@@ -30726,7 +30726,7 @@
     },
     {
       "week": 17,
-      "topic": "Equations: Two-Step",
+      "topic": "Equations: Both Sides & Two-Step",
       "questions": [
         {
           "question": "Solve: 2x + 3 = 11 + x",
@@ -32006,7 +32006,7 @@
     },
     {
       "week": 22,
-      "topic": "Percent: Profit/Loss",
+      "topic": "Percent: Profit, Discount & Interest",
       "questions": [
         {
           "question": "Original 431, discount 25%, final?",
@@ -32262,7 +32262,7 @@
     },
     {
       "week": 23,
-      "topic": "Percent: Discount",
+      "topic": "Percent: Interest, Discount & Profit",
       "questions": [
         {
           "question": "Cost 158, profit 25%, sell?",
@@ -32518,7 +32518,7 @@
     },
     {
       "week": 24,
-      "topic": "Percent: Interest",
+      "topic": "Percent: Profit (with Discount & Interest)",
       "questions": [
         {
           "question": "Principal 701, rate 5%, time 3y, interest?",
@@ -34054,7 +34054,7 @@
     },
     {
       "week": 30,
-      "topic": "Triangles: Congr",
+      "topic": "Triangles: Exterior Angle & Angle Sum",
       "questions": [
         {
           "question": "The two interior opposite angles of a triangle are 49° and 78°. The exterior angle is:",
@@ -35078,7 +35078,7 @@
     },
     {
       "week": 34,
-      "topic": "Circles: Circum",
+      "topic": "Circles & Rectangles: Area, Circumference",
       "questions": [
         {
           "question": "Area of a rectangle 12 cm × 6 cm?",
@@ -35334,7 +35334,7 @@
     },
     {
       "week": 35,
-      "topic": "Circles: Area",
+      "topic": "Area: Rectangles & Circles",
       "questions": [
         {
           "question": "Circumference of a circle with radius 8 cm (π = 3.14)?",
@@ -35590,7 +35590,7 @@
     },
     {
       "week": 36,
-      "topic": "Shapes: Area",
+      "topic": "Area: Rectangles",
       "questions": [
         {
           "question": "Area of a rectangle 7 cm × 8 cm?",
@@ -36358,7 +36358,7 @@
     },
     {
       "week": 39,
-      "topic": "Surface Area",
+      "topic": "Volume: Cuboids",
       "questions": [
         {
           "question": "Volume of a cuboid 6 cm × 5 cm × 3 cm?",
@@ -37385,7 +37385,7 @@
       "topic": "Symmetry: Rotat",
       "questions": [
         {
-          "question": "Hexagon reflection lines?",
+          "question": "Lines of symmetry in a regular hexagon?",
           "options": [
             "8",
             "7",
@@ -37415,7 +37415,7 @@
           "answer": "A"
         },
         {
-          "question": "triangle rotational order?",
+          "question": "Rotational symmetry order of a fan with 3 identical, evenly spaced blades?",
           "options": [
             "4",
             "3",
@@ -37801,7 +37801,7 @@
           "answer": "C"
         },
         {
-          "question": "Letter O has ___ line(s) of symmetry:",
+          "question": "Letter O, drawn as an oval taller than it is wide, has ___ line(s) of symmetry:",
           "options": [
             "Infinite",
             "0",
@@ -38067,12 +38067,12 @@
           "answer": "D"
         },
         {
-          "question": "If a figure has n lines of symmetry, its rotational order is:",
+          "question": "A figure has rotational symmetry of order 1. This means it:",
           "options": [
-            "Always n",
-            "At least n",
-            "Cannot determine",
-            "n/2"
+            "Has no lines of symmetry",
+            "Only looks the same after a full 360° turn",
+            "Has exactly one line of symmetry",
+            "Is a circle"
           ],
           "answer": "B"
         },
@@ -38918,7 +38918,7 @@
     },
     {
       "week": 49,
-      "topic": "Mixed: Angles",
+      "topic": "Mixed: Sums & Angles",
       "questions": [
         {
           "question": "Sum 33,14,36,48,10?",
@@ -39011,12 +39011,12 @@
           "answer": "C"
         },
         {
-          "question": "Regular 7-gon interior?",
+          "question": "Regular 9-gon interior?",
           "options": [
-            "128°",
-            "138°",
-            "52°",
-            "118°"
+            "140°",
+            "150°",
+            "40°",
+            "130°"
           ],
           "answer": "A"
         },
@@ -39174,7 +39174,7 @@
     },
     {
       "week": 50,
-      "topic": "Mixed: Polygon",
+      "topic": "Mixed: Reflex Angles & Sums",
       "questions": [
         {
           "question": "Sum 32,50,47,49,10?",
@@ -39430,7 +39430,7 @@
     },
     {
       "week": 51,
-      "topic": "Mixed: Transform",
+      "topic": "Mixed: Reflex Angles & Sums",
       "questions": [
         {
           "question": "Angle 54°, reflex?",
@@ -39686,7 +39686,7 @@
     },
     {
       "week": 52,
-      "topic": "Mixed: Review",
+      "topic": "Review: Reflex Angles & Sums",
       "questions": [
         {
           "question": "Angle 38°, reflex?",
@@ -40745,7 +40745,7 @@
           "answer": "C"
         },
         {
-          "question": "Solve: 2/4x = 48",
+          "question": "Solve: (1/2)x = 48",
           "options": [
             "24",
             "104",
@@ -40865,7 +40865,7 @@
           "answer": "B"
         },
         {
-          "question": "Solve: 2/4x = 17",
+          "question": "Solve: (1/2)x = 17",
           "options": [
             "9",
             "34",
@@ -40925,7 +40925,7 @@
           "answer": "B"
         },
         {
-          "question": "Solve: 2/5x = 46",
+          "question": "Solve: (2/5)x = 46",
           "options": [
             "18",
             "11",
@@ -41051,7 +41051,7 @@
           "answer": "C"
         },
         {
-          "question": "Solve: 2/4x = 36",
+          "question": "Solve: (1/2)x = 36",
           "options": [
             "18",
             "72",
@@ -41161,7 +41161,7 @@
           "answer": "D"
         },
         {
-          "question": "Solve: 2/3x = 14",
+          "question": "Solve: (2/3)x = 14",
           "options": [
             "22",
             "9",
@@ -41287,12 +41287,12 @@
           "answer": "D"
         },
         {
-          "question": "Solve: 10x = 20",
+          "question": "Solve: 10x = 70",
           "options": [
-            "10",
-            "30",
-            "20",
-            "2"
+            "60",
+            "80",
+            "70",
+            "7"
           ],
           "answer": "D"
         },
@@ -41367,12 +41367,12 @@
           "answer": "C"
         },
         {
-          "question": "Solve: 7x + 7 = 21",
+          "question": "Solve: 7x + 7 = 42",
           "options": [
-            "2",
+            "5",
             "4",
-            "14",
-            "5"
+            "35",
+            "6"
           ],
           "answer": "A"
         },
@@ -41397,22 +41397,22 @@
           "answer": "B"
         },
         {
-          "question": "Solve: 8x = 16",
+          "question": "Solve: 8x = 56",
           "options": [
-            "8",
-            "24",
-            "2",
-            "16"
+            "48",
+            "64",
+            "7",
+            "56"
           ],
           "answer": "C"
         },
         {
-          "question": "Solve: 7x = 14",
+          "question": "Solve: 7x = 63",
           "options": [
-            "7",
-            "21",
-            "14",
-            "2"
+            "56",
+            "70",
+            "63",
+            "9"
           ],
           "answer": "D"
         },
@@ -41437,12 +41437,12 @@
           "answer": "B"
         },
         {
-          "question": "Solve: 4/2x = 48",
+          "question": "Solve: (4/3)x = 32",
           "options": [
-            "17",
-            "200",
+            "18",
+            "36",
             "24",
-            "96"
+            "32"
           ],
           "answer": "C"
         },
@@ -41457,12 +41457,12 @@
           "answer": "D"
         },
         {
-          "question": "Solve: 5x + 5 = 15",
+          "question": "Solve: 5x + 5 = 40",
           "options": [
-            "4",
-            "10",
-            "2",
-            "12"
+            "6",
+            "35",
+            "7",
+            "8"
           ],
           "answer": "C"
         },
@@ -44755,11 +44755,11 @@
           "answer": "B"
         },
         {
-          "question": "Factorise: 7x + 3 = ?",
+          "question": "Factorise if possible: 7x + 3",
           "options": [
             "x(7 + 3)",
             "10(x + 1)",
-            "1(7x + 3)",
+            "Not possible (no common factor)",
             "7(3x + 1)"
           ],
           "answer": "C"
@@ -44891,9 +44891,9 @@
           "answer": "B"
         },
         {
-          "question": "Factorise: 8x + 5 = ?",
+          "question": "Factorise if possible: 8x + 5",
           "options": [
-            "1(8x + 5)",
+            "Not possible (no common factor)",
             "8(5x + 1)",
             "13(x + 1)",
             "x(8 + 5)"
@@ -45107,10 +45107,10 @@
           "answer": "D"
         },
         {
-          "question": "Factorise: 3x + 2 = ?",
+          "question": "Factorise if possible: 3x + 2",
           "options": [
             "5(x + 1)",
-            "1(3x + 2)",
+            "Not possible (no common factor)",
             "x(3 + 2)",
             "3(2x + 1)"
           ],
@@ -45137,12 +45137,12 @@
           "answer": "D"
         },
         {
-          "question": "Factorise: 9x + 7 = ?",
+          "question": "Factorise if possible: 9x + 7",
           "options": [
             "x(9 + 7)",
             "9(7x + 1)",
             "16(x + 1)",
-            "1(9x + 7)"
+            "Not possible (no common factor)"
           ],
           "answer": "D"
         },
@@ -45167,21 +45167,21 @@
           "answer": "B"
         },
         {
-          "question": "Factorise: 8x + 7 = ?",
+          "question": "Factorise if possible: 8x + 7",
           "options": [
             "8(7x + 1)",
-            "1(8x + 7)",
+            "Not possible (no common factor)",
             "x(8 + 7)",
             "15(x + 1)"
           ],
           "answer": "B"
         },
         {
-          "question": "Factorise: 2x + 5 = ?",
+          "question": "Factorise if possible: 2x + 5",
           "options": [
             "2(5x + 1)",
             "7(x + 1)",
-            "1(2x + 5)",
+            "Not possible (no common factor)",
             "x(2 + 5)"
           ],
           "answer": "C"
@@ -45217,9 +45217,9 @@
           "answer": "B"
         },
         {
-          "question": "Factorise: 2x + 3 = ?",
+          "question": "Factorise if possible: 2x + 3",
           "options": [
-            "1(2x + 3)",
+            "Not possible (no common factor)",
             "x(2 + 3)",
             "2(3x + 1)",
             "5(x + 1)"
@@ -45307,11 +45307,11 @@
           "answer": "C"
         },
         {
-          "question": "Factorise: 3x + 4 = ?",
+          "question": "Factorise if possible: 3x + 4",
           "options": [
             "x(3 + 4)",
             "7(x + 1)",
-            "1(3x + 4)",
+            "Not possible (no common factor)",
             "3(4x + 1)"
           ],
           "answer": "C"
@@ -49163,7 +49163,7 @@
       "topic": "Mensuration",
       "questions": [
         {
-          "question": "Perimeter rectangle 15×8cm = ?",
+          "question": "Perimeter rectangle 15×8cm = ? (in cm)",
           "options": [
             "23",
             "120",
@@ -49173,7 +49173,7 @@
           "answer": "C"
         },
         {
-          "question": "Circumference circle r=9cm (π≈3.14) = ?",
+          "question": "Circumference circle r=9cm = ? (in terms of π, in cm)",
           "options": [
             "254.34",
             "81π",
@@ -49183,27 +49183,27 @@
           "answer": "C"
         },
         {
-          "question": "Area circle r=8cm (π≈3.14) = ?",
+          "question": "Area circle r=8cm = ? (in terms of π, in cm²)",
           "options": [
             "25.12",
             "64π",
-            "2π8",
+            "8π",
             "16π"
           ],
           "answer": "B"
         },
         {
-          "question": "Area circle r=7cm (π≈3.14) = ?",
+          "question": "Area circle r=7cm = ? (in terms of π, in cm²)",
           "options": [
             "14π",
             "49π",
             "21.98",
-            "2π7"
+            "7π"
           ],
           "answer": "B"
         },
         {
-          "question": "Area rectangle 18×5cm = ?",
+          "question": "Area rectangle 18×5cm = ? (in cm²)",
           "options": [
             "23",
             "90",
@@ -49213,7 +49213,7 @@
           "answer": "B"
         },
         {
-          "question": "Perimeter rectangle 16×6cm = ?",
+          "question": "Perimeter rectangle 16×6cm = ? (in cm)",
           "options": [
             "96",
             "36",
@@ -49223,17 +49223,17 @@
           "answer": "C"
         },
         {
-          "question": "Area circle r=3cm (π≈3.14) = ?",
+          "question": "Area circle r=3cm = ? (in terms of π, in cm²)",
           "options": [
             "6π",
             "9π",
-            "2π3",
+            "3π",
             "9.42"
           ],
           "answer": "B"
         },
         {
-          "question": "Circumference circle r=10cm (π≈3.14) = ?",
+          "question": "Circumference circle r=10cm = ? (in terms of π, in cm)",
           "options": [
             "314.0",
             "10π",
@@ -49243,7 +49243,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 10×6cm = ?",
+          "question": "Area rectangle 10×6cm = ? (in cm²)",
           "options": [
             "60",
             "32",
@@ -49253,7 +49253,7 @@
           "answer": "A"
         },
         {
-          "question": "Area rectangle 18×19cm = ?",
+          "question": "Area rectangle 18×19cm = ? (in cm²)",
           "options": [
             "377",
             "74",
@@ -49273,7 +49273,7 @@
           "answer": "A"
         },
         {
-          "question": "Area triangle base 9cm, height 11cm = ?",
+          "question": "Area triangle base 9cm, height 11cm = ? (in cm²)",
           "options": [
             "99",
             "20",
@@ -49283,7 +49283,7 @@
           "answer": "C"
         },
         {
-          "question": "Circumference circle r=4cm (π≈3.14) = ?",
+          "question": "Circumference circle r=4cm = ? (in terms of π, in cm)",
           "options": [
             "50.24",
             "4π",
@@ -49293,7 +49293,7 @@
           "answer": "C"
         },
         {
-          "question": "Perimeter rectangle 7×6cm = ?",
+          "question": "Perimeter rectangle 7×6cm = ? (in cm)",
           "options": [
             "26",
             "13",
@@ -49303,17 +49303,17 @@
           "answer": "A"
         },
         {
-          "question": "Area circle r=5cm (π≈3.14) = ?",
+          "question": "Area circle r=5cm = ? (in terms of π, in cm²)",
           "options": [
             "15.7",
-            "2π5",
+            "5π",
             "10π",
             "25π"
           ],
           "answer": "D"
         },
         {
-          "question": "Circumference circle r=6cm (π≈3.14) = ?",
+          "question": "Circumference circle r=6cm = ? (in terms of π, in cm)",
           "options": [
             "36π",
             "12π",
@@ -49323,7 +49323,7 @@
           "answer": "B"
         },
         {
-          "question": "Area rectangle 20×7cm = ?",
+          "question": "Area rectangle 20×7cm = ? (in cm²)",
           "options": [
             "181",
             "54",
@@ -49333,7 +49333,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 12×11cm = ?",
+          "question": "Area rectangle 12×11cm = ? (in cm²)",
           "options": [
             "46",
             "23",
@@ -49343,7 +49343,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 19×16cm = ?",
+          "question": "Area rectangle 19×16cm = ? (in cm²)",
           "options": [
             "70",
             "35",
@@ -49353,7 +49353,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 7×5cm = ?",
+          "question": "Area rectangle 7×5cm = ? (in cm²)",
           "options": [
             "35",
             "24",
@@ -49363,7 +49363,7 @@
           "answer": "A"
         },
         {
-          "question": "Area triangle base 15cm, height 17cm = ?",
+          "question": "Area triangle base 15cm, height 17cm = ? (in cm²)",
           "options": [
             "255",
             "32",
@@ -49373,7 +49373,7 @@
           "answer": "C"
         },
         {
-          "question": "Perimeter rectangle 12×17cm = ?",
+          "question": "Perimeter rectangle 12×17cm = ? (in cm)",
           "options": [
             "204",
             "43",
@@ -49383,7 +49383,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 13×15cm = ?",
+          "question": "Area rectangle 13×15cm = ? (in cm²)",
           "options": [
             "56",
             "28",
@@ -49393,7 +49393,7 @@
           "answer": "D"
         },
         {
-          "question": "Perimeter rectangle 9×12cm = ?",
+          "question": "Perimeter rectangle 9×12cm = ? (in cm)",
           "options": [
             "108",
             "21",
@@ -49403,7 +49403,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 11×15cm = ?",
+          "question": "Area rectangle 11×15cm = ? (in cm²)",
           "options": [
             "165",
             "26",
@@ -49419,7 +49419,7 @@
       "topic": "Mensuration",
       "questions": [
         {
-          "question": "Circumference circle r=8cm (π≈3.14) = ?",
+          "question": "Circumference circle r=8cm = ? (in terms of π, in cm)",
           "options": [
             "64π",
             "8π",
@@ -49429,7 +49429,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 13×12cm = ?",
+          "question": "Area rectangle 13×12cm = ? (in cm²)",
           "options": [
             "156",
             "50",
@@ -49439,7 +49439,7 @@
           "answer": "A"
         },
         {
-          "question": "Area rectangle 16×7cm = ?",
+          "question": "Area rectangle 16×7cm = ? (in cm²)",
           "options": [
             "138",
             "46",
@@ -49449,7 +49449,7 @@
           "answer": "C"
         },
         {
-          "question": "Area triangle base 8cm, height 5cm = ?",
+          "question": "Area triangle base 8cm, height 5cm = ? (in cm²)",
           "options": [
             "20",
             "30",
@@ -49459,7 +49459,7 @@
           "answer": "A"
         },
         {
-          "question": "Perimeter rectangle 17×18cm = ?",
+          "question": "Perimeter rectangle 17×18cm = ? (in cm)",
           "options": [
             "63",
             "35",
@@ -49469,7 +49469,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 17×16cm = ?",
+          "question": "Area rectangle 17×16cm = ? (in cm²)",
           "options": [
             "296",
             "66",
@@ -49479,7 +49479,7 @@
           "answer": "D"
         },
         {
-          "question": "Circumference circle r=5cm (π≈3.14) = ?",
+          "question": "Circumference circle r=5cm = ? (in terms of π, in cm)",
           "options": [
             "25π",
             "5π",
@@ -49489,7 +49489,7 @@
           "answer": "C"
         },
         {
-          "question": "Perimeter rectangle 11×12cm = ?",
+          "question": "Perimeter rectangle 11×12cm = ? (in cm)",
           "options": [
             "41",
             "132",
@@ -49499,27 +49499,27 @@
           "answer": "D"
         },
         {
-          "question": "Area circle r=6cm (π≈3.14) = ?",
+          "question": "Area circle r=6cm = ? (in terms of π, in cm²)",
           "options": [
             "12π",
-            "2π6",
+            "6π",
             "18.84",
             "36π"
           ],
           "answer": "D"
         },
         {
-          "question": "Area circle r=10cm (π≈3.14) = ?",
+          "question": "Area circle r=10cm = ? (in terms of π, in cm²)",
           "options": [
             "20π",
             "100π",
-            "2π10",
+            "10π",
             "31.4"
           ],
           "answer": "B"
         },
         {
-          "question": "Area triangle base 19cm, height 7cm = ?",
+          "question": "Area triangle base 19cm, height 7cm = ? (in cm²)",
           "options": [
             "133",
             "66.5",
@@ -49529,7 +49529,7 @@
           "answer": "B"
         },
         {
-          "question": "Area triangle base 11cm, height 7cm = ?",
+          "question": "Area triangle base 11cm, height 7cm = ? (in cm²)",
           "options": [
             "77",
             "18",
@@ -49539,7 +49539,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 20×16cm = ?",
+          "question": "Area rectangle 20×16cm = ? (in cm²)",
           "options": [
             "72",
             "359",
@@ -49549,7 +49549,7 @@
           "answer": "D"
         },
         {
-          "question": "Perimeter rectangle 6×12cm = ?",
+          "question": "Perimeter rectangle 6×12cm = ? (in cm)",
           "options": [
             "36",
             "72",
@@ -49559,7 +49559,7 @@
           "answer": "A"
         },
         {
-          "question": "Area rectangle 18×7cm = ?",
+          "question": "Area rectangle 18×7cm = ? (in cm²)",
           "options": [
             "50",
             "126",
@@ -49569,7 +49569,7 @@
           "answer": "B"
         },
         {
-          "question": "Perimeter rectangle 5×10cm = ?",
+          "question": "Perimeter rectangle 5×10cm = ? (in cm)",
           "options": [
             "15",
             "30",
@@ -49579,7 +49579,7 @@
           "answer": "B"
         },
         {
-          "question": "Perimeter rectangle 6×17cm = ?",
+          "question": "Perimeter rectangle 6×17cm = ? (in cm)",
           "options": [
             "102",
             "23",
@@ -49589,7 +49589,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 10×7cm = ?",
+          "question": "Area rectangle 10×7cm = ? (in cm²)",
           "options": [
             "70",
             "34",
@@ -49599,7 +49599,7 @@
           "answer": "A"
         },
         {
-          "question": "Perimeter rectangle 20×17cm = ?",
+          "question": "Perimeter rectangle 20×17cm = ? (in cm)",
           "options": [
             "74",
             "340",
@@ -49609,7 +49609,7 @@
           "answer": "A"
         },
         {
-          "question": "Circumference circle r=3cm (π≈3.14) = ?",
+          "question": "Circumference circle r=3cm = ? (in terms of π, in cm)",
           "options": [
             "9π",
             "28.26",
@@ -49619,7 +49619,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 10×11cm = ?",
+          "question": "Area rectangle 10×11cm = ? (in cm²)",
           "options": [
             "110",
             "42",
@@ -49639,7 +49639,7 @@
           "answer": "B"
         },
         {
-          "question": "Area rectangle 6×16cm = ?",
+          "question": "Area rectangle 6×16cm = ? (in cm²)",
           "options": [
             "96",
             "107",
@@ -49649,7 +49649,7 @@
           "answer": "A"
         },
         {
-          "question": "Perimeter rectangle 16×17cm = ?",
+          "question": "Perimeter rectangle 16×17cm = ? (in cm)",
           "options": [
             "56",
             "33",
@@ -49659,7 +49659,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 12×12cm = ?",
+          "question": "Area rectangle 12×12cm = ? (in cm²)",
           "options": [
             "48",
             "24",
@@ -49675,7 +49675,7 @@
       "topic": "Mensuration",
       "questions": [
         {
-          "question": "Area rectangle 8×15cm = ?",
+          "question": "Area rectangle 8×15cm = ? (in cm²)",
           "options": [
             "46",
             "140",
@@ -49685,7 +49685,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 9×18cm = ?",
+          "question": "Area rectangle 9×18cm = ? (in cm²)",
           "options": [
             "54",
             "162",
@@ -49695,7 +49695,7 @@
           "answer": "B"
         },
         {
-          "question": "Area rectangle 9×14cm = ?",
+          "question": "Area rectangle 9×14cm = ? (in cm²)",
           "options": [
             "165",
             "126",
@@ -49705,7 +49705,7 @@
           "answer": "B"
         },
         {
-          "question": "Circumference circle r=7cm (π≈3.14) = ?",
+          "question": "Circumference circle r=7cm = ? (in terms of π, in cm)",
           "options": [
             "14π",
             "153.86",
@@ -49715,7 +49715,7 @@
           "answer": "A"
         },
         {
-          "question": "Area rectangle 8×14cm = ?",
+          "question": "Area rectangle 8×14cm = ? (in cm²)",
           "options": [
             "122",
             "44",
@@ -49725,7 +49725,7 @@
           "answer": "C"
         },
         {
-          "question": "Area triangle base 8cm, height 13cm = ?",
+          "question": "Area triangle base 8cm, height 13cm = ? (in cm²)",
           "options": [
             "104",
             "66",
@@ -49735,7 +49735,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 7×17cm = ?",
+          "question": "Area rectangle 7×17cm = ? (in cm²)",
           "options": [
             "24",
             "48",
@@ -49745,7 +49745,7 @@
           "answer": "D"
         },
         {
-          "question": "Perimeter rectangle 13×16cm = ?",
+          "question": "Perimeter rectangle 13×16cm = ? (in cm)",
           "options": [
             "208",
             "29",
@@ -49755,17 +49755,17 @@
           "answer": "D"
         },
         {
-          "question": "Area circle r=9cm (π≈3.14) = ?",
+          "question": "Area circle r=9cm = ? (in terms of π, in cm²)",
           "options": [
             "28.26",
-            "2π9",
+            "9π",
             "81π",
             "18π"
           ],
           "answer": "C"
         },
         {
-          "question": "Perimeter rectangle 19×9cm = ?",
+          "question": "Perimeter rectangle 19×9cm = ? (in cm)",
           "options": [
             "171",
             "48",
@@ -49775,7 +49775,7 @@
           "answer": "D"
         },
         {
-          "question": "Perimeter rectangle 15×5cm = ?",
+          "question": "Perimeter rectangle 15×5cm = ? (in cm)",
           "options": [
             "20",
             "75",
@@ -49785,7 +49785,7 @@
           "answer": "D"
         },
         {
-          "question": "Area triangle base 18cm, height 9cm = ?",
+          "question": "Area triangle base 18cm, height 9cm = ? (in cm²)",
           "options": [
             "27",
             "162",
@@ -49795,7 +49795,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 17×17cm = ?",
+          "question": "Area rectangle 17×17cm = ? (in cm²)",
           "options": [
             "301",
             "34",
@@ -49805,7 +49805,7 @@
           "answer": "C"
         },
         {
-          "question": "Perimeter rectangle 8×7cm = ?",
+          "question": "Perimeter rectangle 8×7cm = ? (in cm)",
           "options": [
             "30",
             "24",
@@ -49815,7 +49815,7 @@
           "answer": "A"
         },
         {
-          "question": "Area triangle base 14cm, height 15cm = ?",
+          "question": "Area triangle base 14cm, height 15cm = ? (in cm²)",
           "options": [
             "29",
             "128",
@@ -49825,7 +49825,7 @@
           "answer": "D"
         },
         {
-          "question": "Area rectangle 19×18cm = ?",
+          "question": "Area rectangle 19×18cm = ? (in cm²)",
           "options": [
             "74",
             "342",
@@ -49835,7 +49835,7 @@
           "answer": "B"
         },
         {
-          "question": "Area triangle base 17cm, height 11cm = ?",
+          "question": "Area triangle base 17cm, height 11cm = ? (in cm²)",
           "options": [
             "187",
             "28",
@@ -49845,7 +49845,7 @@
           "answer": "D"
         },
         {
-          "question": "Area triangle base 19cm, height 16cm = ?",
+          "question": "Area triangle base 19cm, height 16cm = ? (in cm²)",
           "options": [
             "175",
             "152",
@@ -49855,7 +49855,7 @@
           "answer": "B"
         },
         {
-          "question": "Area rectangle 9×7cm = ?",
+          "question": "Area rectangle 9×7cm = ? (in cm²)",
           "options": [
             "105",
             "16",
@@ -49865,7 +49865,7 @@
           "answer": "D"
         },
         {
-          "question": "Area triangle base 20cm, height 15cm = ?",
+          "question": "Area triangle base 20cm, height 15cm = ? (in cm²)",
           "options": [
             "150",
             "300",
@@ -49875,7 +49875,7 @@
           "answer": "A"
         },
         {
-          "question": "Area rectangle 8×11cm = ?",
+          "question": "Area rectangle 8×11cm = ? (in cm²)",
           "options": [
             "38",
             "138",
@@ -49885,7 +49885,7 @@
           "answer": "D"
         },
         {
-          "question": "Area triangle base 19cm, height 10cm = ?",
+          "question": "Area triangle base 19cm, height 10cm = ? (in cm²)",
           "options": [
             "124",
             "95",
@@ -49895,7 +49895,7 @@
           "answer": "B"
         },
         {
-          "question": "Perimeter rectangle 11×19cm = ?",
+          "question": "Perimeter rectangle 11×19cm = ? (in cm)",
           "options": [
             "209",
             "60",
@@ -49905,7 +49905,7 @@
           "answer": "B"
         },
         {
-          "question": "Area triangle base 9cm, height 9cm = ?",
+          "question": "Area triangle base 9cm, height 9cm = ? (in cm²)",
           "options": [
             "81",
             "18",
@@ -49915,7 +49915,7 @@
           "answer": "C"
         },
         {
-          "question": "Area rectangle 9×5cm = ?",
+          "question": "Area rectangle 9×5cm = ? (in cm²)",
           "options": [
             "28",
             "45",
@@ -50113,10 +50113,10 @@
         {
           "question": "Volume cylinder r=7, h=15cm (π≈3.14) = ?",
           "options": [
-            "~2407cm³",
+            "~2408cm³",
             "~659cm³",
             "~329cm³",
-            "~2307cm³"
+            "~2308cm³"
           ],
           "answer": "D"
         },
@@ -50250,9 +50250,9 @@
           "question": "Volume cylinder r=5, h=7cm (π≈3.14) = ?",
           "options": [
             "~109cm³",
-            "~649cm³",
+            "~650cm³",
             "~219cm³",
-            "~549cm³"
+            "~550cm³"
           ],
           "answer": "D"
         },
@@ -50299,18 +50299,18 @@
         {
           "question": "Volume cylinder r=4, h=4cm (π≈3.14) = ?",
           "options": [
-            "~200cm³",
+            "~201cm³",
             "~50cm³",
             "~100cm³",
-            "~300cm³"
+            "~301cm³"
           ],
           "answer": "A"
         },
         {
           "question": "Volume cylinder r=7, h=3cm (π≈3.14) = ?",
           "options": [
-            "~561cm³",
-            "~461cm³",
+            "~562cm³",
+            "~462cm³",
             "~131cm³",
             "~65cm³"
           ],
@@ -50350,9 +50350,9 @@
           "question": "Volume cylinder r=8, h=9cm (π≈3.14) = ?",
           "options": [
             "~452cm³",
-            "~1908cm³",
+            "~1909cm³",
             "~226cm³",
-            "~1808cm³"
+            "~1809cm³"
           ],
           "answer": "D"
         },
@@ -50369,9 +50369,9 @@
         {
           "question": "Volume cylinder r=6, h=15cm (π≈3.14) = ?",
           "options": [
-            "~1695cm³",
+            "~1696cm³",
             "~282cm³",
-            "~1795cm³",
+            "~1796cm³",
             "~565cm³"
           ],
           "answer": "A"
@@ -50466,8 +50466,8 @@
           "question": "Volume cylinder r=8, h=8cm (π≈3.14) = ?",
           "options": [
             "~401cm³",
-            "~1607cm³",
-            "~1707cm³",
+            "~1608cm³",
+            "~1708cm³",
             "~200cm³"
           ],
           "answer": "B"
@@ -50505,8 +50505,8 @@
         {
           "question": "Volume cylinder r=8, h=7cm (π≈3.14) = ?",
           "options": [
-            "~1506cm³",
-            "~1406cm³",
+            "~1507cm³",
+            "~1407cm³",
             "~351cm³",
             "~175cm³"
           ],
@@ -50535,10 +50535,10 @@
         {
           "question": "Volume cylinder r=6, h=14cm (π≈3.14) = ?",
           "options": [
-            "~1582cm³",
+            "~1583cm³",
             "~527cm³",
             "~263cm³",
-            "~1682cm³"
+            "~1683cm³"
           ],
           "answer": "A"
         },
@@ -50565,10 +50565,10 @@
         {
           "question": "Volume cylinder r=3, h=14cm (π≈3.14) = ?",
           "options": [
-            "~495cm³",
+            "~496cm³",
             "~131cm³",
             "~263cm³",
-            "~395cm³"
+            "~396cm³"
           ],
           "answer": "D"
         },
@@ -50637,8 +50637,8 @@
           "options": [
             "~376cm³",
             "~188cm³",
-            "~853cm³",
-            "~753cm³"
+            "~854cm³",
+            "~754cm³"
           ],
           "answer": "D"
         },
@@ -52661,12 +52661,12 @@
           "answer": "B"
         },
         {
-          "question": "Triangle 96°, 100°, ? = 180°",
+          "question": "Triangle 56°, 100°, ? = 180°",
           "options": [
-            "0",
-            "98",
-            "-16",
-            "84"
+            "44",
+            "156",
+            "24",
+            "14"
           ],
           "answer": "C"
         },
@@ -52721,12 +52721,12 @@
           "answer": "A"
         },
         {
-          "question": "Triangle 100°, 85°, ? = 180°",
+          "question": "Triangle 60°, 85°, ? = 180°",
           "options": [
-            "20",
-            "80",
-            "92",
-            "-5"
+            "25",
+            "95",
+            "145",
+            "35"
           ],
           "answer": "D"
         },
@@ -52947,12 +52947,12 @@
           "answer": "A"
         },
         {
-          "question": "Triangle 97°, 93°, ? = 180°",
+          "question": "Triangle 47°, 93°, ? = 180°",
           "options": [
-            "19",
-            "83",
-            "95",
-            "-10"
+            "50",
+            "133",
+            "30",
+            "40"
           ],
           "answer": "D"
         },
@@ -53123,12 +53123,12 @@
           "answer": "A"
         },
         {
-          "question": "Triangle 95°, 99°, ? = 180°",
+          "question": "Triangle 45°, 99°, ? = 180°",
           "options": [
-            "4",
-            "97",
-            "85",
-            "-14"
+            "46",
+            "135",
+            "26",
+            "36"
           ],
           "answer": "D"
         },
@@ -53153,12 +53153,12 @@
           "answer": "D"
         },
         {
-          "question": "Triangle 90°, 98°, ? = 180°",
+          "question": "Triangle 90°, 48°, ? = 180°",
           "options": [
-            "13",
-            "94",
-            "-8",
-            "90"
+            "52",
+            "90",
+            "42",
+            "132"
           ],
           "answer": "C"
         },
@@ -53233,12 +53233,12 @@
           "answer": "D"
         },
         {
-          "question": "Triangle 93°, 93°, ? = 180°",
+          "question": "Triangle 43°, 93°, ? = 180°",
           "options": [
-            "93",
-            "24",
-            "-6",
-            "87"
+            "54",
+            "137",
+            "44",
+            "34"
           ],
           "answer": "C"
         },
@@ -57165,7 +57165,7 @@
           "options": [
             "Yes, by SS",
             "Always similar",
-            "Not necessarily (could be similar: sides 7,3)",
+            "Not necessarily (the angle between them is unknown)",
             "Always congruent"
           ],
           "answer": "C"
@@ -57213,7 +57213,7 @@
         {
           "question": "Sides 5,8 alone (2 sides) prove congruence?",
           "options": [
-            "Not necessarily (could be similar: sides 5,8)",
+            "Not necessarily (the angle between them is unknown)",
             "Yes, by SS",
             "Always similar",
             "Always congruent"
@@ -57231,7 +57231,7 @@
           "answer": "A"
         },
         {
-          "question": "Triangle sides 3,8,5 vs 3,8,5...",
+          "question": "Triangle sides 3,8,6 vs 3,8,6...",
           "options": [
             "Not related",
             "Different",
@@ -57283,7 +57283,7 @@
         {
           "question": "Sides 6,3 alone (2 sides) prove congruence?",
           "options": [
-            "Not necessarily (could be similar: sides 6,3)",
+            "Not necessarily (the angle between them is unknown)",
             "Always similar",
             "Always congruent",
             "Yes, by SS"
@@ -57326,7 +57326,7 @@
             "Yes, by SS",
             "Always congruent",
             "Always similar",
-            "Not necessarily (could be similar: sides 3,6)"
+            "Not necessarily (the angle between them is unknown)"
           ],
           "answer": "D"
         },
@@ -57462,7 +57462,7 @@
             "Always congruent",
             "Always similar",
             "Yes, by SS",
-            "Not necessarily (could be similar: sides 8,4)"
+            "Not necessarily (the angle between them is unknown)"
           ],
           "answer": "D"
         },
@@ -57511,7 +57511,7 @@
           "options": [
             "Always congruent",
             "Always similar",
-            "Not necessarily (could be similar: sides 4,6)",
+            "Not necessarily (the angle between them is unknown)",
             "Yes, by SS"
           ],
           "answer": "C"
@@ -57521,7 +57521,7 @@
           "options": [
             "Always congruent",
             "Always similar",
-            "Not necessarily (could be similar: sides 4,5)",
+            "Not necessarily (the angle between them is unknown)",
             "Yes, by SS"
           ],
           "answer": "C"
@@ -57540,7 +57540,7 @@
           "question": "Sides 5,3 alone (2 sides) prove congruence?",
           "options": [
             "Always similar",
-            "Not necessarily (could be similar: sides 5,3)",
+            "Not necessarily (the angle between them is unknown)",
             "Always congruent",
             "Yes, by SS"
           ],
@@ -57648,12 +57648,12 @@
             "Always congruent",
             "Always similar",
             "Yes, by SS",
-            "Not necessarily (could be similar: sides 3,5)"
+            "Not necessarily (the angle between them is unknown)"
           ],
           "answer": "D"
         },
         {
-          "question": "Triangle sides 3,4,8 vs 3,4,8...",
+          "question": "Triangle sides 3,5,7 vs 3,5,7...",
           "options": [
             "Not related",
             "Similar only",
@@ -57848,7 +57848,7 @@
             "Always similar",
             "Always congruent",
             "Yes, by SS",
-            "Not necessarily (could be similar: sides 4,7)"
+            "Not necessarily (the angle between them is unknown)"
           ],
           "answer": "D"
         },
@@ -57856,7 +57856,7 @@
           "question": "Sides 5,6 alone (2 sides) prove congruence?",
           "options": [
             "Yes, by SS",
-            "Not necessarily (could be similar: sides 5,6)",
+            "Not necessarily (the angle between them is unknown)",
             "Always congruent",
             "Always similar"
           ],
@@ -58687,12 +58687,12 @@
           "answer": "A"
         },
         {
-          "question": "Triangle & parallelogram, same base & height...",
+          "question": "A triangle and a parallelogram have the same base and the same height. Compare their areas.",
           "options": [
+            "Parallelogram's area is double the triangle's",
             "Same area",
-            "Cannot compare",
-            "Triangle double",
-            "Para double"
+            "Triangle's area is double the parallelogram's",
+            "Cannot compare"
           ],
           "answer": "A"
         },
@@ -60946,7 +60946,7 @@
             "~690cm²",
             "~226cm²",
             "~207cm²",
-            "~640cm²"
+            "~641cm²"
           ],
           "answer": "D"
         },
@@ -60954,7 +60954,7 @@
           "question": "SA cylinder r=7,h=3 (π≈3.14)=?",
           "options": [
             "~307cm²",
-            "~439cm²",
+            "~440cm²",
             "~65cm²",
             "~489cm²"
           ],
@@ -60966,7 +60966,7 @@
             "~329cm²",
             "~153cm²",
             "~533cm²",
-            "~483cm²"
+            "~484cm²"
           ],
           "answer": "D"
         },
@@ -60976,7 +60976,7 @@
             "~313cm²",
             "~150cm²",
             "~113cm²",
-            "~263cm²"
+            "~264cm²"
           ],
           "answer": "D"
         },
@@ -60984,7 +60984,7 @@
           "question": "SA cylinder r=5,h=4 (π≈3.14)=?",
           "options": [
             "~332cm²",
-            "~282cm²",
+            "~283cm²",
             "~157cm²",
             "~62cm²"
           ],
@@ -61003,7 +61003,7 @@
         {
           "question": "SA sphere r=8 (π≈3.14)=?",
           "options": [
-            "~803cm²",
+            "~804cm²",
             "~2143cm³",
             "~200cm²",
             "~853cm²"
@@ -61063,7 +61063,7 @@
         {
           "question": "SA cylinder r=2,h=8 (π≈3.14)=?",
           "options": [
-            "~125cm²",
+            "~126cm²",
             "~50cm²",
             "~175cm²",
             "~25cm²"
@@ -61125,7 +61125,7 @@
           "options": [
             "~12cm²",
             "~156cm²",
-            "~106cm²",
+            "~107cm²",
             "~94cm²"
           ],
           "answer": "C"
@@ -61163,7 +61163,7 @@
         {
           "question": "SA sphere r=4 (π≈3.14)=?",
           "options": [
-            "~200cm²",
+            "~201cm²",
             "~267cm³",
             "~50cm²",
             "~250cm²"
@@ -61242,7 +61242,7 @@
             "~423cm²",
             "~153cm²",
             "~219cm²",
-            "~373cm²"
+            "~374cm²"
           ],
           "answer": "D"
         },
@@ -61259,7 +61259,7 @@
         {
           "question": "Total SA cone r=4,l=15 (π≈3.14)=?",
           "options": [
-            "~238cm²",
+            "~239cm²",
             "~50cm²",
             "~288cm²",
             "~188cm²"
@@ -61341,7 +61341,7 @@
           "options": [
             "~100cm²",
             "~50cm²",
-            "~150cm²",
+            "~151cm²",
             "~200cm²"
           ],
           "answer": "C"
@@ -61380,7 +61380,7 @@
           "question": "Total SA cone r=4,l=6 (π≈3.14)=?",
           "options": [
             "~75cm²",
-            "~125cm²",
+            "~126cm²",
             "~175cm²",
             "~50cm²"
           ],
@@ -61463,12 +61463,12 @@
           "answer": "D"
         },
         {
-          "question": "Total SA cone r=5,l=6 (π≈3.14)=?",
+          "question": "Total SA cone r=5,l=9 (π≈3.14)=?",
           "options": [
-            "~94cm²",
-            "~78cm²",
-            "~222cm²",
-            "~172cm²"
+            "~141cm²",
+            "~79cm²",
+            "~270cm²",
+            "~220cm²"
           ],
           "answer": "D"
         },
@@ -61506,7 +61506,7 @@
           "question": "Total SA cone r=3,l=15 (π≈3.14)=?",
           "options": [
             "~28cm²",
-            "~169cm²",
+            "~170cm²",
             "~141cm²",
             "~219cm²"
           ],
@@ -61545,7 +61545,7 @@
         {
           "question": "SA cylinder r=5,h=14 (π≈3.14)=?",
           "options": [
-            "~596cm²",
+            "~597cm²",
             "~646cm²",
             "~157cm²",
             "~219cm²"
@@ -61568,7 +61568,7 @@
             "~163cm²",
             "~50cm²",
             "~263cm²",
-            "~213cm²"
+            "~214cm²"
           ],
           "answer": "D"
         },
@@ -61585,7 +61585,7 @@
         {
           "question": "Total SA cone r=8,l=15 (π≈3.14)=?",
           "options": [
-            "~577cm²",
+            "~578cm²",
             "~200cm²",
             "~627cm²",
             "~376cm²"
@@ -61635,7 +61635,7 @@
         {
           "question": "SA cylinder r=2,h=14 (π≈3.14)=?",
           "options": [
-            "~200cm²",
+            "~201cm²",
             "~250cm²",
             "~25cm²",
             "~87cm²"
@@ -61711,7 +61711,7 @@
         {
           "question": "Volume sphere r=8 (π≈3.14)=?",
           "options": [
-            "~2143cm³",
+            "~2144cm³",
             "~803cm³",
             "~1607cm³",
             "~2243cm³"
@@ -61902,7 +61902,7 @@
           "question": "Volume cylinder r=6,h=15 (π≈3.14)=?",
           "options": [
             "~1795cm³",
-            "~1695cm³",
+            "~1696cm³",
             "~282cm³",
             "~565cm³"
           ],
@@ -61922,7 +61922,7 @@
           "question": "Volume cylinder r=3,h=6 (π≈3.14)=?",
           "options": [
             "~113cm³",
-            "~169cm³",
+            "~170cm³",
             "~56cm³",
             "~269cm³"
           ],
@@ -61933,7 +61933,7 @@
           "options": [
             "~970cm³",
             "~326cm³",
-            "~870cm³",
+            "~871cm³",
             "~2612cm³"
           ],
           "answer": "C"
@@ -61952,7 +61952,7 @@
           "question": "Volume cylinder r=8,h=7 (π≈3.14)=?",
           "options": [
             "~351cm³",
-            "~1406cm³",
+            "~1407cm³",
             "~1506cm³",
             "~175cm³"
           ],
@@ -61970,7 +61970,7 @@
             "~31cm³",
             "~120cm³",
             "~62cm³",
-            "~20cm³"
+            "~21cm³"
           ],
           "answer": "D"
         },
@@ -61978,7 +61978,7 @@
           "question": "Volume cylinder r=5,h=13 (π≈3.14)=?",
           "options": [
             "~1120cm³",
-            "~1020cm³",
+            "~1021cm³",
             "~408cm³",
             "~204cm³"
           ],
@@ -62019,7 +62019,7 @@
           "options": [
             "~1538cm³",
             "~612cm³",
-            "~512cm³",
+            "~513cm³",
             "~219cm³"
           ],
           "answer": "C"
@@ -62088,7 +62088,7 @@
           "question": "Volume cylinder r=8,h=10 (π≈3.14)=?",
           "options": [
             "~251cm³",
-            "~2009cm³",
+            "~2010cm³",
             "~502cm³",
             "~2109cm³"
           ],
@@ -62108,7 +62108,7 @@
           "question": "Volume cylinder r=8,h=9 (π≈3.14)=?",
           "options": [
             "~1908cm³",
-            "~1808cm³",
+            "~1809cm³",
             "~226cm³",
             "~452cm³"
           ],
@@ -62118,7 +62118,7 @@
           "question": "Volume cone r=4,h=8 (π≈3.14)=?",
           "options": [
             "~401cm³",
-            "~133cm³",
+            "~134cm³",
             "~100cm³",
             "~233cm³"
           ],
@@ -62168,7 +62168,7 @@
           "question": "Volume cylinder r=8,h=8 (π≈3.14)=?",
           "options": [
             "~1707cm³",
-            "~1607cm³",
+            "~1608cm³",
             "~200cm³",
             "~401cm³"
           ],
@@ -62236,7 +62236,7 @@
             "~37cm³",
             "~250cm³",
             "~75cm³",
-            "~150cm³"
+            "~151cm³"
           ],
           "answer": "D"
         },
@@ -62254,7 +62254,7 @@
           "question": "Volume cylinder r=7,h=10 (π≈3.14)=?",
           "options": [
             "~1638cm³",
-            "~1538cm³",
+            "~1539cm³",
             "~219cm³",
             "~439cm³"
           ],
@@ -62284,7 +62284,7 @@
           "question": "Volume cone r=2,h=15 (π≈3.14)=?",
           "options": [
             "~162cm³",
-            "~62cm³",
+            "~63cm³",
             "~188cm³",
             "~94cm³"
           ],
@@ -62395,7 +62395,7 @@
           "options": [
             "~157cm³",
             "~361cm³",
-            "~261cm³",
+            "~262cm³",
             "~785cm³"
           ],
           "answer": "C"
@@ -62413,7 +62413,7 @@
         {
           "question": "Volume cylinder r=5,h=3 (π≈3.14)=?",
           "options": [
-            "~235cm³",
+            "~236cm³",
             "~47cm³",
             "~94cm³",
             "~335cm³"
@@ -62463,7 +62463,7 @@
         {
           "question": "Volume cylinder r=4,h=11 (π≈3.14)=?",
           "options": [
-            "~552cm³",
+            "~553cm³",
             "~652cm³",
             "~276cm³",
             "~138cm³"
@@ -63255,7 +63255,7 @@
           "answer": "B"
         },
         {
-          "question": "Event 11/69 trials, probability=?",
+          "question": "An event happens 11 times in 69 trials. Experimental probability = ?",
           "options": [
             "11/68",
             "69/11",
@@ -63265,7 +63265,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 47/197 trials, probability=?",
+          "question": "An event happens 47 times in 197 trials. Experimental probability = ?",
           "options": [
             "47/197",
             "48/197",
@@ -63295,7 +63295,7 @@
           "answer": "D"
         },
         {
-          "question": "Probability 2 favorable, 18 total=?",
+          "question": "2 of 18 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "16/18",
             "2/18",
@@ -63305,7 +63305,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 3 favorable, 18 total=?",
+          "question": "3 of 18 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "18/3",
             "15/18",
@@ -63315,7 +63315,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=5/8, P(B)=1/6=?",
+          "question": "A and B are independent events with P(A) = 5/8 and P(B) = 1/6. P(A and B) = ?",
           "options": [
             "5/6",
             "5/8+1/6",
@@ -63355,7 +63355,7 @@
           "answer": "B"
         },
         {
-          "question": "P(A and B), P(A)=5/7, P(B)=1/7=?",
+          "question": "A and B are independent events with P(A) = 5/7 and P(B) = 1/7. P(A and B) = ?",
           "options": [
             "5/7+1/7",
             "5/7",
@@ -63375,7 +63375,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 3 favorable, 19 total=?",
+          "question": "3 of 19 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "3/18",
             "16/19",
@@ -63385,7 +63385,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=4/9, P(B)=4/10=?",
+          "question": "A and B are independent events with P(A) = 4/9 and P(B) = 4/10. P(A and B) = ?",
           "options": [
             "8/19",
             "16/90",
@@ -63395,7 +63395,7 @@
           "answer": "B"
         },
         {
-          "question": "P(A and B), P(A)=1/6, P(B)=1/10=?",
+          "question": "A and B are independent events with P(A) = 1/6 and P(B) = 1/10. P(A and B) = ?",
           "options": [
             "2/16",
             "1/6",
@@ -63405,7 +63405,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 15/190 trials, probability=?",
+          "question": "An event happens 15 times in 190 trials. Experimental probability = ?",
           "options": [
             "190/15",
             "15/189",
@@ -63415,7 +63415,7 @@
           "answer": "D"
         },
         {
-          "question": "P(A and B), P(A)=5/7, P(B)=2/8=?",
+          "question": "A and B are independent events with P(A) = 5/7 and P(B) = 2/8. P(A and B) = ?",
           "options": [
             "10/56",
             "5/7+2/8",
@@ -63435,7 +63435,7 @@
           "answer": "D"
         },
         {
-          "question": "P(A and B), P(A)=2/7, P(B)=5/10=?",
+          "question": "A and B are independent events with P(A) = 2/7 and P(B) = 5/10. P(A and B) = ?",
           "options": [
             "2/7+5/10",
             "7/17",
@@ -63445,7 +63445,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 35/74 trials, probability=?",
+          "question": "An event happens 35 times in 74 trials. Experimental probability = ?",
           "options": [
             "74/35",
             "35/74",
@@ -63475,7 +63475,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 25/192 trials, probability=?",
+          "question": "An event happens 25 times in 192 trials. Experimental probability = ?",
           "options": [
             "25/191",
             "26/192",
@@ -63485,7 +63485,7 @@
           "answer": "C"
         },
         {
-          "question": "Event 29/111 trials, probability=?",
+          "question": "An event happens 29 times in 111 trials. Experimental probability = ?",
           "options": [
             "30/111",
             "29/111",
@@ -63501,7 +63501,7 @@
       "topic": "Probability",
       "questions": [
         {
-          "question": "P(A and B), P(A)=3/8, P(B)=1/7=?",
+          "question": "A and B are independent events with P(A) = 3/8 and P(B) = 1/7. P(A and B) = ?",
           "options": [
             "4/15",
             "3/8+1/7",
@@ -63511,7 +63511,7 @@
           "answer": "D"
         },
         {
-          "question": "Probability 1 favorable, 18 total=?",
+          "question": "1 of 18 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "18/1",
             "1/17",
@@ -63521,7 +63521,7 @@
           "answer": "C"
         },
         {
-          "question": "Probability 6 favorable, 13 total=?",
+          "question": "6 of 13 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "6/13",
             "6/12",
@@ -63531,7 +63531,7 @@
           "answer": "A"
         },
         {
-          "question": "P(A and B), P(A)=5/7, P(B)=4/9=?",
+          "question": "A and B are independent events with P(A) = 5/7 and P(B) = 4/9. P(A and B) = ?",
           "options": [
             "5/7",
             "9/16",
@@ -63541,7 +63541,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 14/72 trials, probability=?",
+          "question": "An event happens 14 times in 72 trials. Experimental probability = ?",
           "options": [
             "15/72",
             "14/72",
@@ -63561,7 +63561,7 @@
           "answer": "A"
         },
         {
-          "question": "Event 29/196 trials, probability=?",
+          "question": "An event happens 29 times in 196 trials. Experimental probability = ?",
           "options": [
             "196/29",
             "29/196",
@@ -63571,7 +63571,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 6 favorable, 17 total=?",
+          "question": "6 of 17 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "11/17",
             "6/16",
@@ -63581,7 +63581,7 @@
           "answer": "C"
         },
         {
-          "question": "Event 41/109 trials, probability=?",
+          "question": "An event happens 41 times in 109 trials. Experimental probability = ?",
           "options": [
             "109/41",
             "41/108",
@@ -63591,7 +63591,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 17/182 trials, probability=?",
+          "question": "An event happens 17 times in 182 trials. Experimental probability = ?",
           "options": [
             "18/182",
             "17/181",
@@ -63601,7 +63601,7 @@
           "answer": "C"
         },
         {
-          "question": "Event 38/199 trials, probability=?",
+          "question": "An event happens 38 times in 199 trials. Experimental probability = ?",
           "options": [
             "39/199",
             "38/199",
@@ -63611,7 +63611,7 @@
           "answer": "B"
         },
         {
-          "question": "Event 48/159 trials, probability=?",
+          "question": "An event happens 48 times in 159 trials. Experimental probability = ?",
           "options": [
             "48/158",
             "49/159",
@@ -63621,7 +63621,7 @@
           "answer": "D"
         },
         {
-          "question": "P(A and B), P(A)=2/10, P(B)=3/8=?",
+          "question": "A and B are independent events with P(A) = 2/10 and P(B) = 3/8. P(A and B) = ?",
           "options": [
             "6/80",
             "5/18",
@@ -63631,7 +63631,7 @@
           "answer": "A"
         },
         {
-          "question": "P(A and B), P(A)=1/7, P(B)=1/9=?",
+          "question": "A and B are independent events with P(A) = 1/7 and P(B) = 1/9. P(A and B) = ?",
           "options": [
             "1/63",
             "2/16",
@@ -63641,7 +63641,7 @@
           "answer": "A"
         },
         {
-          "question": "Event 19/188 trials, probability=?",
+          "question": "An event happens 19 times in 188 trials. Experimental probability = ?",
           "options": [
             "19/187",
             "188/19",
@@ -63651,7 +63651,7 @@
           "answer": "D"
         },
         {
-          "question": "P(A and B), P(A)=4/7, P(B)=2/7=?",
+          "question": "A and B are independent events with P(A) = 4/7 and P(B) = 2/7. P(A and B) = ?",
           "options": [
             "4/7+2/7",
             "8/49",
@@ -63661,7 +63661,7 @@
           "answer": "B"
         },
         {
-          "question": "Event 46/105 trials, probability=?",
+          "question": "An event happens 46 times in 105 trials. Experimental probability = ?",
           "options": [
             "105/46",
             "46/104",
@@ -63671,7 +63671,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=4/10, P(B)=5/8=?",
+          "question": "A and B are independent events with P(A) = 4/10 and P(B) = 5/8. P(A and B) = ?",
           "options": [
             "20/80",
             "5/8",
@@ -63681,7 +63681,7 @@
           "answer": "A"
         },
         {
-          "question": "Event 42/140 trials, probability=?",
+          "question": "An event happens 42 times in 140 trials. Experimental probability = ?",
           "options": [
             "42/139",
             "43/140",
@@ -63691,7 +63691,7 @@
           "answer": "D"
         },
         {
-          "question": "P(A and B), P(A)=5/8, P(B)=5/6=?",
+          "question": "A and B are independent events with P(A) = 5/8 and P(B) = 5/6. P(A and B) = ?",
           "options": [
             "5/8+5/6",
             "10/14",
@@ -63701,7 +63701,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=1/9, P(B)=4/8=?",
+          "question": "A and B are independent events with P(A) = 1/9 and P(B) = 4/8. P(A and B) = ?",
           "options": [
             "1/9+4/8",
             "4/72",
@@ -63711,7 +63711,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 3 favorable, 13 total=?",
+          "question": "3 of 13 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "13/3",
             "10/13",
@@ -63721,7 +63721,7 @@
           "answer": "D"
         },
         {
-          "question": "Probability 1 favorable, 11 total=?",
+          "question": "1 of 11 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "1/10",
             "1/11",
@@ -63731,7 +63731,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 1 favorable, 16 total=?",
+          "question": "1 of 16 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "1/16",
             "1/15",
@@ -63741,7 +63741,7 @@
           "answer": "A"
         },
         {
-          "question": "Event 30/155 trials, probability=?",
+          "question": "An event happens 30 times in 155 trials. Experimental probability = ?",
           "options": [
             "155/30",
             "31/155",
@@ -63757,7 +63757,7 @@
       "topic": "Probability",
       "questions": [
         {
-          "question": "Probability 8 favorable, 11 total=?",
+          "question": "8 of 11 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "8/11",
             "8/10",
@@ -63767,7 +63767,7 @@
           "answer": "A"
         },
         {
-          "question": "Probability 5 favorable, 11 total=?",
+          "question": "5 of 11 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "6/11",
             "5/11",
@@ -63777,7 +63777,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 8 favorable, 12 total=?",
+          "question": "8 of 12 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "8/11",
             "8/12",
@@ -63787,7 +63787,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 4 favorable, 17 total=?",
+          "question": "4 of 17 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "17/4",
             "13/17",
@@ -63797,7 +63797,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=4/8, P(B)=4/9=?",
+          "question": "A and B are independent events with P(A) = 4/8 and P(B) = 4/9. P(A and B) = ?",
           "options": [
             "16/72",
             "8/17",
@@ -63807,7 +63807,7 @@
           "answer": "A"
         },
         {
-          "question": "P(A and B), P(A)=4/6, P(B)=4/7=?",
+          "question": "A and B are independent events with P(A) = 4/6 and P(B) = 4/7. P(A and B) = ?",
           "options": [
             "8/13",
             "4/6+4/7",
@@ -63817,7 +63817,7 @@
           "answer": "D"
         },
         {
-          "question": "Probability 2 favorable, 17 total=?",
+          "question": "2 of 17 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "17/2",
             "2/16",
@@ -63827,7 +63827,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=3/6, P(B)=1/8=?",
+          "question": "A and B are independent events with P(A) = 3/6 and P(B) = 1/8. P(A and B) = ?",
           "options": [
             "3/6+1/8",
             "3/48",
@@ -63837,7 +63837,7 @@
           "answer": "B"
         },
         {
-          "question": "Probability 2 favorable, 15 total=?",
+          "question": "2 of 15 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "2/15",
             "13/15",
@@ -63847,7 +63847,7 @@
           "answer": "A"
         },
         {
-          "question": "Event 27/115 trials, probability=?",
+          "question": "An event happens 27 times in 115 trials. Experimental probability = ?",
           "options": [
             "115/27",
             "28/115",
@@ -63857,7 +63857,7 @@
           "answer": "C"
         },
         {
-          "question": "Probability 2 favorable, 14 total=?",
+          "question": "2 of 14 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "2/13",
             "14/2",
@@ -63867,7 +63867,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=1/10, P(B)=3/7=?",
+          "question": "A and B are independent events with P(A) = 1/10 and P(B) = 3/7. P(A and B) = ?",
           "options": [
             "4/17",
             "1/10+3/7",
@@ -63877,7 +63877,7 @@
           "answer": "C"
         },
         {
-          "question": "Probability 4 favorable, 13 total=?",
+          "question": "4 of 13 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "13/4",
             "4/13",
@@ -63887,7 +63887,7 @@
           "answer": "B"
         },
         {
-          "question": "Event 22/120 trials, probability=?",
+          "question": "An event happens 22 times in 120 trials. Experimental probability = ?",
           "options": [
             "23/120",
             "22/120",
@@ -63897,7 +63897,7 @@
           "answer": "B"
         },
         {
-          "question": "P(A and B), P(A)=5/8, P(B)=1/8=?",
+          "question": "A and B are independent events with P(A) = 5/8 and P(B) = 1/8. P(A and B) = ?",
           "options": [
             "5/8+1/8",
             "5/64",
@@ -63917,7 +63917,7 @@
           "answer": "B"
         },
         {
-          "question": "Event 28/127 trials, probability=?",
+          "question": "An event happens 28 times in 127 trials. Experimental probability = ?",
           "options": [
             "28/127",
             "29/127",
@@ -63927,7 +63927,7 @@
           "answer": "A"
         },
         {
-          "question": "Probability 4 favorable, 18 total=?",
+          "question": "4 of 18 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "4/17",
             "14/18",
@@ -63937,7 +63937,7 @@
           "answer": "D"
         },
         {
-          "question": "Probability 1 favorable, 20 total=?",
+          "question": "1 of 20 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "20/1",
             "1/19",
@@ -63957,7 +63957,7 @@
           "answer": "D"
         },
         {
-          "question": "Probability 5 favorable, 20 total=?",
+          "question": "5 of 20 equally likely outcomes are favourable. Probability = ?",
           "options": [
             "15/20",
             "5/19",
@@ -63967,7 +63967,7 @@
           "answer": "D"
         },
         {
-          "question": "Event 34/116 trials, probability=?",
+          "question": "An event happens 34 times in 116 trials. Experimental probability = ?",
           "options": [
             "34/115",
             "116/34",
@@ -63977,7 +63977,7 @@
           "answer": "C"
         },
         {
-          "question": "P(A and B), P(A)=2/10, P(B)=3/9=?",
+          "question": "A and B are independent events with P(A) = 2/10 and P(B) = 3/9. P(A and B) = ?",
           "options": [
             "3/9",
             "6/90",
@@ -63987,7 +63987,7 @@
           "answer": "B"
         },
         {
-          "question": "Event 20/75 trials, probability=?",
+          "question": "An event happens 20 times in 75 trials. Experimental probability = ?",
           "options": [
             "21/75",
             "75/20",
@@ -63997,7 +63997,7 @@
           "answer": "D"
         },
         {
-          "question": "P(A and B), P(A)=1/6, P(B)=3/7=?",
+          "question": "A and B are independent events with P(A) = 1/6 and P(B) = 3/7. P(A and B) = ?",
           "options": [
             "1/6+3/7",
             "3/42",
@@ -65601,7 +65601,7 @@
         {
           "question": "Cylinder r=8,h=7 vol (π≈3.14)=?",
           "options": [
-            "~1406cm³",
+            "~1407cm³",
             "~175cm³",
             "~1506cm³",
             "~351cm³"
@@ -65652,7 +65652,7 @@
           "question": "Cylinder r=8,h=8 vol (π≈3.14)=?",
           "options": [
             "~200cm³",
-            "~1607cm³",
+            "~1608cm³",
             "~401cm³",
             "~1707cm³"
           ],
@@ -65671,7 +65671,7 @@
         {
           "question": "Cylinder r=6,h=13 vol (π≈3.14)=?",
           "options": [
-            "~1469cm³",
+            "~1470cm³",
             "~489cm³",
             "~244cm³",
             "~1569cm³"
@@ -65684,7 +65684,7 @@
             "~109cm³",
             "~219cm³",
             "~649cm³",
-            "~549cm³"
+            "~550cm³"
           ],
           "answer": "D"
         },
@@ -65693,7 +65693,7 @@
           "options": [
             "~235cm³",
             "~1277cm³",
-            "~1177cm³",
+            "~1178cm³",
             "~471cm³"
           ],
           "answer": "C"
@@ -65713,7 +65713,7 @@
           "options": [
             "~100cm³",
             "~501cm³",
-            "~401cm³",
+            "~402cm³",
             "~200cm³"
           ],
           "answer": "C"
@@ -65722,7 +65722,7 @@
           "question": "Cylinder r=7,h=3 vol (π≈3.14)=?",
           "options": [
             "~561cm³",
-            "~461cm³",
+            "~462cm³",
             "~131cm³",
             "~65cm³"
           ],
@@ -65887,7 +65887,7 @@
         {
           "question": "Cylinder r=4,h=4 vol (π≈3.14)=?",
           "options": [
-            "~200cm³",
+            "~201cm³",
             "~50cm³",
             "~300cm³",
             "~100cm³"
@@ -65949,7 +65949,7 @@
           "options": [
             "~345cm³",
             "~172cm³",
-            "~863cm³",
+            "~864cm³",
             "~963cm³"
           ],
           "answer": "C"
@@ -65988,7 +65988,7 @@
           "question": "Cylinder r=8,h=10 vol (π≈3.14)=?",
           "options": [
             "~2109cm³",
-            "~2009cm³",
+            "~2010cm³",
             "~251cm³",
             "~502cm³"
           ],
@@ -65998,7 +65998,7 @@
           "question": "Cylinder r=4,h=15 vol (π≈3.14)=?",
           "options": [
             "~853cm³",
-            "~753cm³",
+            "~754cm³",
             "~188cm³",
             "~376cm³"
           ],
@@ -66027,7 +66027,7 @@
         {
           "question": "Cylinder r=8,h=11 vol (π≈3.14)=?",
           "options": [
-            "~2210cm³",
+            "~2211cm³",
             "~276cm³",
             "~552cm³",
             "~2310cm³"
@@ -66086,7 +66086,7 @@
             "~1908cm³",
             "~226cm³",
             "~452cm³",
-            "~1808cm³"
+            "~1809cm³"
           ],
           "answer": "D"
         },
@@ -66101,12 +66101,12 @@
           "answer": "A"
         },
         {
-          "question": "Triangle 97°,99°,?=180°",
+          "question": "Triangle 97°,39°,?=180°",
           "options": [
             "98",
             "10",
             "83",
-            "-16"
+            "44"
           ],
           "answer": "D"
         },
@@ -66126,7 +66126,7 @@
             "~806cm³",
             "~282cm³",
             "~141cm³",
-            "~706cm³"
+            "~707cm³"
           ],
           "answer": "D"
         },
@@ -66206,7 +66206,7 @@
             "~150cm³",
             "~301cm³",
             "~702cm³",
-            "~602cm³"
+            "~603cm³"
           ],
           "answer": "D"
         },
@@ -66226,7 +66226,7 @@
             "~219cm³",
             "~439cm³",
             "~1638cm³",
-            "~1538cm³"
+            "~1539cm³"
           ],
           "answer": "D"
         },
@@ -66285,7 +66285,7 @@
           "options": [
             "~157cm³",
             "~492cm³",
-            "~392cm³",
+            "~393cm³",
             "~78cm³"
           ],
           "answer": "C"
@@ -66339,7 +66339,7 @@
         {
           "question": "Cylinder r=3,h=6 vol (π≈3.14)=?",
           "options": [
-            "~169cm³",
+            "~170cm³",
             "~269cm³",
             "~113cm³",
             "~56cm³"
@@ -66477,10 +66477,10 @@
           "answer": "C"
         },
         {
-          "question": "Triangle 95°,94°,?=180°",
+          "question": "Triangle 95°,44°,?=180°",
           "options": [
             "8",
-            "-9",
+            "41",
             "85",
             "94"
           ],
@@ -66559,7 +66559,7 @@
         {
           "question": "Cylinder r=3,h=10 vol (π≈3.14)=?",
           "options": [
-            "~282cm³",
+            "~283cm³",
             "~94cm³",
             "~382cm³",
             "~188cm³"

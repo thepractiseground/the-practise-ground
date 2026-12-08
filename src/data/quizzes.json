@@ -711,7 +711,7 @@
           "options": [
             "mare",
             "ewe",
-            "bitch",
+            "hen",
             "cow"
           ],
           "answer": "D"
@@ -729,7 +729,7 @@
         {
           "question": "Feminine of \"fox\" is",
           "options": [
-            "bitch",
+            "doe",
             "cow",
             "vixen",
             "mare"
@@ -747,11 +747,11 @@
           "answer": "A"
         },
         {
-          "question": "Feminine of \"dog\" is",
+          "question": "Feminine of \"tiger\" is",
           "options": [
-            "bitch",
-            "cow",
-            "mare",
+            "tigress",
+            "lioness",
+            "doe",
             "ewe"
           ],
           "answer": "A"
@@ -953,7 +953,7 @@
           "answer": "C"
         },
         {
-          "question": "\"That is the house ___ I live.\"",
+          "question": "\"That is the house ___ I live in.\"",
           "options": [
             "Where",
             "Who",
@@ -2657,10 +2657,10 @@
         {
           "question": "Pick the correct order: 'a ___ car'",
           "options": [
-            "small red fast",
-            "fast small red",
-            "small fast red",
-            "red small fast"
+            "small lovely red",
+            "red lovely small",
+            "lovely small red",
+            "lovely red small"
           ],
           "answer": "C"
         },
@@ -6545,12 +6545,12 @@
           "answer": "C"
         },
         {
-          "question": "\"Color\" + \"ful\" =",
+          "question": "\"Colour\" + \"ful\" =",
           "options": [
-            "colorful",
-            "color",
-            "colored",
-            "coloring"
+            "colourful",
+            "colour",
+            "coloured",
+            "colouring"
           ],
           "answer": "A"
         },
@@ -6605,10 +6605,10 @@
           "answer": "C"
         },
         {
-          "question": "\"Swim\" + \"mer\" =",
+          "question": "\"Swim\" + \"er\" =",
           "options": [
             "swim",
-            "swimming",
+            "swimer",
             "swims",
             "swimmer"
           ],
@@ -6658,12 +6658,12 @@
     },
     {
       "week": 27,
-      "topic": "Punctuation – Period, Comma, Question, Exclamation",
+      "topic": "Punctuation – End Marks & Commas",
       "questions": [
         {
           "question": "Which ends a statement?",
           "options": [
-            "Period",
+            "Full stop",
             "Comma",
             "Question mark",
             "Exclamation mark"
@@ -6674,7 +6674,7 @@
           "question": "Which ends a question?",
           "options": [
             "Question mark",
-            "Period",
+            "Full stop",
             "Comma",
             "Colon"
           ],
@@ -6683,7 +6683,7 @@
         {
           "question": "Which separates items in a list?",
           "options": [
-            "Period",
+            "Full stop",
             "Colon",
             "Semicolon",
             "Comma"
@@ -6801,7 +6801,7 @@
           "answer": "B"
         },
         {
-          "question": "My favorite colors are red___ blue___ and green.",
+          "question": "My favourite colours are red___ blue___ and green.",
           "options": [
             ", ,",
             ". .",
@@ -10149,12 +10149,12 @@
           "answer": "D"
         },
         {
-          "question": "Which is important in a story’s beginning?",
+          "question": "Which is NOT usually part of a story's beginning?",
           "options": [
-            "Characters",
-            "Setting",
-            "Both",
-            "Title"
+            "Introducing the characters",
+            "Describing the setting",
+            "Solving the main problem",
+            "Setting the mood"
           ],
           "answer": "C"
         },
@@ -11781,7 +11781,7 @@
       "topic": "Fact vs. Opinion",
       "questions": [
         {
-          "question": "Chocolate is the best flavor.",
+          "question": "Chocolate is the best flavour.",
           "options": [
             "Opinion",
             "Fact",
@@ -11801,7 +11801,7 @@
           "answer": "B"
         },
         {
-          "question": "Math is difficult.",
+          "question": "Maths is difficult.",
           "options": [
             "Fact",
             "Opinion",
@@ -11841,7 +11841,7 @@
           "answer": "A"
         },
         {
-          "question": "Blue is the prettiest color.",
+          "question": "Blue is the prettiest colour.",
           "options": [
             "Fact",
             "Opinion",
@@ -13331,10 +13331,10 @@
         {
           "question": "The subject in \"The cat sleeps\" is:",
           "options": [
-            "cat",
+            "The cat",
             "The",
             "sleeps",
-            "The cat"
+            "cat sleeps"
           ],
           "answer": "A"
         },
@@ -13424,7 +13424,7 @@
             "My",
             "are",
             "here",
-            "friends"
+            "My friends"
           ],
           "answer": "D"
         },
@@ -13459,7 +13459,7 @@
           "answer": "B"
         },
         {
-          "question": "The sentence \"I like pizza and pasta\" is:",
+          "question": "The sentence \"I like pizza, and my sister likes pasta\" is:",
           "options": [
             "Compound",
             "Simple",
@@ -13551,7 +13551,7 @@
         {
           "question": "Which is a simple sentence?",
           "options": [
-            "She runs and jumps.",
+            "She runs, and he jumps.",
             "She runs.",
             "Because she runs",
             "If she runs"
@@ -13647,10 +13647,10 @@
         {
           "question": "Which is NOT a compound sentence?",
           "options": [
-            "She sings and dances.",
+            "She sings, and she dances.",
             "She sings but she is shy.",
             "She sings.",
-            "She sings or dances."
+            "She sings, or she dances."
           ],
           "answer": "C"
         },
@@ -13667,9 +13667,9 @@
         {
           "question": "Which is a simple sentence?",
           "options": [
-            "She likes apples and oranges.",
-            "She likes apples but not oranges.",
-            "She likes apples or oranges.",
+            "She likes apples, and he likes oranges.",
+            "She likes apples, but she hates oranges.",
+            "She can have apples, or she can have oranges.",
             "She likes apples."
           ],
           "answer": "D"
@@ -13678,7 +13678,7 @@
           "question": "Which is a compound sentence?",
           "options": [
             "He reads books.",
-            "He reads books and writes stories.",
+            "He reads books, and he writes stories.",
             "Reading books",
             "Because he reads"
           ],
@@ -13705,7 +13705,7 @@
           "answer": "A"
         },
         {
-          "question": "\"I will go ___ you stay.\"",
+          "question": "\"He finished his homework ___ went out to play.\"",
           "options": [
             "but",
             "or",
@@ -13725,7 +13725,7 @@
           "answer": "A"
         },
         {
-          "question": "\"He is tired ___ he finished his work.\"",
+          "question": "\"He washed the car, ___ his sister cleaned the windows.\"",
           "options": [
             "but",
             "or",
@@ -13745,7 +13745,7 @@
           "answer": "C"
         },
         {
-          "question": "\"She is happy ___ sad.\"",
+          "question": "\"She was tired, ___ she kept working.\"",
           "options": [
             "and",
             "but",
@@ -13759,7 +13759,7 @@
           "options": [
             "She danced.",
             "Dancing and singing.",
-            "She danced and sang.",
+            "She danced, and he sang.",
             "Because she danced."
           ],
           "answer": "C"
@@ -13777,9 +13777,9 @@
         {
           "question": "Which is a simple sentence?",
           "options": [
-            "He runs fast and wins.",
-            "He runs fast but loses.",
-            "He runs fast or slow.",
+            "He runs fast, and he wins.",
+            "He runs fast, but he loses.",
+            "He can run, or he can walk.",
             "He runs fast."
           ],
           "answer": "D"
@@ -13798,7 +13798,7 @@
           "question": "Which is a compound sentence?",
           "options": [
             "He eats.",
-            "He eats and sleeps.",
+            "He eats, and then he sleeps.",
             "Eating and sleeping.",
             "Because he eats."
           ],
@@ -14277,7 +14277,7 @@
           "answer": "D"
         },
         {
-          "question": "\"That is the house ___ I live.\"",
+          "question": "\"That is the house ___ I live in.\"",
           "options": [
             "Where",
             "Who",
@@ -14483,7 +14483,7 @@
           "answer": "B"
         },
         {
-          "question": "\"She does her homework.\" What is \"does\"?",
+          "question": "\"She does not like tea.\" What is \"does\"?",
           "options": [
             "Action verb",
             "Noun",
@@ -20060,7 +20060,7 @@
             "weakness",
             "tiredness",
             "laziness",
-            "strength"
+            "endurance"
           ],
           "answer": "D"
         },
@@ -20119,7 +20119,7 @@
           "options": [
             "dull",
             "old",
-            "colorful",
+            "colourful",
             "torn"
           ],
           "answer": "C"
@@ -23373,7 +23373,7 @@
           "answer": "C"
         },
         {
-          "question": "\"The thunder roared\" is:",
+          "question": "\"'Boom!' went the thunder\" is:",
           "options": [
             "Hyperbole",
             "Onomatopoeia",
@@ -23413,7 +23413,7 @@
           "answer": "C"
         },
         {
-          "question": "\"The wind whooshed\" is:",
+          "question": "\"The leaves rustled\" is:",
           "options": [
             "Hyperbole",
             "Onomatopoeia",
@@ -23433,7 +23433,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Baa baa black sheep\" is:",
+          "question": "\"Six slippery snails slid slowly\" is:",
           "options": [
             "Personification",
             "Alliteration",
@@ -23483,7 +23483,7 @@
           "answer": "A"
         },
         {
-          "question": "\"He’s as tall as a skyscraper\" is:",
+          "question": "\"He's taller than a skyscraper\" is:",
           "options": [
             "Onomatopoeia",
             "Alliteration",
@@ -23569,7 +23569,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Chocolate is the best flavor.\"",
+          "question": "\"Chocolate is the best flavour.\"",
           "options": [
             "Opinion",
             "Fact",
@@ -23589,7 +23589,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Math is difficult.\"",
+          "question": "\"Maths is difficult.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23599,7 +23599,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Water boils at 100°C.\"",
+          "question": "\"A triangle has three sides.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23649,7 +23649,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Blue is the prettiest color.\"",
+          "question": "\"Blue is the prettiest colour.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23669,7 +23669,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Soccer is the most exciting sport.\"",
+          "question": "\"Cricket is the most exciting sport.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23719,7 +23719,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Mount Everest is the highest mountain.\"",
+          "question": "\"The Ganga flows into the Bay of Bengal.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -23835,10 +23835,10 @@
           "answer": "C"
         },
         {
-          "question": "If a girl is wearing a raincoat, you can infer:",
+          "question": "If a girl is wearing a raincoat and her shoes are wet, you can infer:",
           "options": [
             "It is hot",
-            "It is raining",
+            "It has been raining",
             "It is snowing",
             "It is windy"
           ],
@@ -23885,7 +23885,7 @@
           "answer": "A"
         },
         {
-          "question": "If a child is crying, you can infer:",
+          "question": "If a child is crying after losing her toy, you can infer she is:",
           "options": [
             "Happy",
             "Sad",
@@ -23895,12 +23895,12 @@
           "answer": "B"
         },
         {
-          "question": "If the lights are off, you can infer:",
+          "question": "If all the lights in a house are off at midnight, you can infer:",
           "options": [
             "It is day",
             "It is raining",
             "It is hot",
-            "No one is home"
+            "The family is asleep"
           ],
           "answer": "D"
         },
@@ -23915,7 +23915,7 @@
           "answer": "D"
         },
         {
-          "question": "If a boy is running, you can infer:",
+          "question": "If a boy is running towards the school gate as the bell rings, you can infer he is:",
           "options": [
             "Sleeping",
             "Eating",
@@ -23975,7 +23975,7 @@
           "answer": "C"
         },
         {
-          "question": "If a woman is reading a book, you can infer:",
+          "question": "If a woman reads a book every evening, you can infer:",
           "options": [
             "She is tired",
             "She is hungry",
@@ -23985,7 +23985,7 @@
           "answer": "D"
         },
         {
-          "question": "If a boy is eating, you can infer:",
+          "question": "If a boy who skipped lunch is eating quickly, you can infer:",
           "options": [
             "He is tired",
             "He is happy",
@@ -24045,7 +24045,7 @@
           "answer": "B"
         },
         {
-          "question": "If a man is running, you can infer:",
+          "question": "If a man is running to catch a bus, you can infer he is:",
           "options": [
             "In a hurry",
             "Sleeping",
@@ -25135,12 +25135,12 @@
           "answer": "A"
         },
         {
-          "question": "Problem: The bell rang. Solution:",
+          "question": "Problem: The ink in his pen has run out. Solution:",
           "options": [
             "Sleep",
             "Eat",
             "Run",
-            "Go to class"
+            "Refill the pen"
           ],
           "answer": "D"
         },
@@ -27596,7 +27596,7 @@
             "cow",
             "mare",
             "ewe",
-            "bitch"
+            "hen"
           ],
           "answer": "A"
         },
@@ -27613,7 +27613,7 @@
         {
           "question": "Feminine of \"fox\" is",
           "options": [
-            "bitch",
+            "doe",
             "cow",
             "mare",
             "vixen"
@@ -27631,11 +27631,11 @@
           "answer": "C"
         },
         {
-          "question": "Feminine of \"dog\" is",
+          "question": "Feminine of \"tiger\" is",
           "options": [
-            "cow",
+            "doe",
             "mare",
-            "bitch",
+            "tigress",
             "ewe"
           ],
           "answer": "C"
@@ -28166,7 +28166,7 @@
     },
     {
       "week": 7,
-      "topic": "Adjectives – Types & Order",
+      "topic": "Adjectives – Use & Degrees of Comparison",
       "questions": [
         {
           "question": "Which word is an adjective?",
@@ -28525,7 +28525,7 @@
           "answer": "D"
         },
         {
-          "question": "\"They are playing.\" \"Playing\" is a:",
+          "question": "\"Hearing the noise, she woke up.\" \"Hearing\" is a:",
           "options": [
             "gerund",
             "infinitive",
@@ -30001,7 +30001,7 @@
           "answer": "C"
         },
         {
-          "question": "\"You can have tea ___ coffee.\"",
+          "question": "\"You can have either tea ___ coffee.\"",
           "options": [
             "and",
             "but",
@@ -30121,12 +30121,12 @@
           "answer": "A"
         },
         {
-          "question": "\"If you call, I ___ answer.\"",
+          "question": "\"___ it was late, we kept playing.\"",
           "options": [
-            "would",
-            "can",
-            "will",
-            "must"
+            "Because",
+            "Until",
+            "Although",
+            "Or"
           ],
           "answer": "C"
         },
@@ -31661,7 +31661,7 @@
           "options": [
             "happy",
             "glad",
-            "mad",
+            "furious",
             "joyful"
           ],
           "answer": "C"
@@ -31679,7 +31679,7 @@
         {
           "question": "Synonym of \"clean\":",
           "options": [
-            "neat",
+            "spotless",
             "dirty",
             "messy",
             "untidy"
@@ -31742,7 +31742,7 @@
             "enemy",
             "rival",
             "stranger",
-            "buddy"
+            "companion"
           ],
           "answer": "D"
         }
@@ -32405,12 +32405,12 @@
           "answer": "A"
         },
         {
-          "question": "\"Color\" + \"ful\" =",
+          "question": "\"Colour\" + \"ful\" =",
           "options": [
-            "color",
-            "colored",
-            "coloring",
-            "colorful"
+            "colour",
+            "coloured",
+            "colouring",
+            "colourful"
           ],
           "answer": "D"
         },
@@ -32465,10 +32465,10 @@
           "answer": "B"
         },
         {
-          "question": "\"Swim\" + \"mer\" =",
+          "question": "\"Swim\" + \"er\" =",
           "options": [
             "swim",
-            "swimming",
+            "swimer",
             "swimmer",
             "swims"
           ],
@@ -32523,7 +32523,7 @@
         {
           "question": "Which ends a statement?",
           "options": [
-            "Period",
+            "Full stop",
             "Comma",
             "Question mark",
             "Exclamation mark"
@@ -32533,7 +32533,7 @@
         {
           "question": "Which separates items in a list?",
           "options": [
-            "Period",
+            "Full stop",
             "Colon",
             "Comma",
             "Semicolon"
@@ -32691,7 +32691,7 @@
           "answer": "D"
         },
         {
-          "question": "\"Wait; I am coming.\" The semicolon:",
+          "question": "\"I was tired; I went to bed early.\" The semicolon:",
           "options": [
             "Shows possession",
             "List",
@@ -36973,7 +36973,7 @@
           "answer": "B"
         },
         {
-          "question": "\"The thunder roared\" is:",
+          "question": "\"'Boom!' went the thunder\" is:",
           "options": [
             "Onomatopoeia",
             "Hyperbole",
@@ -37033,7 +37033,7 @@
           "answer": "C"
         },
         {
-          "question": "\"Baa baa black sheep\" is:",
+          "question": "\"Six slippery snails slid slowly\" is:",
           "options": [
             "Personification",
             "Hyperbole",
@@ -37083,7 +37083,7 @@
           "answer": "A"
         },
         {
-          "question": "\"He’s as tall as a skyscraper\" is:",
+          "question": "\"He's taller than a skyscraper\" is:",
           "options": [
             "Hyperbole",
             "Onomatopoeia",
@@ -37139,7 +37139,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Chocolate is the best flavor.\"",
+          "question": "\"Chocolate is the best flavour.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -37159,7 +37159,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Math is difficult.\"",
+          "question": "\"Maths is difficult.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -37169,7 +37169,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Water boils at 100°C.\"",
+          "question": "\"Water boils at 100°C at sea level.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -37219,7 +37219,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Blue is the prettiest color.\"",
+          "question": "\"Blue is the prettiest colour.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -37239,7 +37239,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Soccer is the most exciting sport.\"",
+          "question": "\"Cricket is the most exciting sport.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -37289,7 +37289,7 @@
           "answer": "B"
         },
         {
-          "question": "\"Mount Everest is the highest mountain.\"",
+          "question": "\"The Ganga flows into the Bay of Bengal.\"",
           "options": [
             "Fact",
             "Opinion",
@@ -38529,7 +38529,7 @@
           "answer": "A"
         },
         {
-          "question": "\"Boys wear pants, girls wear skirts.\" This is:",
+          "question": "\"Owls hunt at night, eagles hunt by day.\" This is:",
           "options": [
             "Contrast",
             "Compare",
@@ -40875,10 +40875,10 @@
           "answer": "B"
         },
         {
-          "question": "\"This is ___ pencil.\"",
+          "question": "\"This pencil is ___.\"",
           "options": [
-            "my",
             "mine",
+            "my",
             "me",
             "I"
           ],
@@ -40925,7 +40925,7 @@
           "answer": "C"
         },
         {
-          "question": "\"___ is the capital of France?\"",
+          "question": "\"___ of these cities is the capital of France?\"",
           "options": [
             "What",
             "Who",
@@ -40935,7 +40935,7 @@
           "answer": "C"
         },
         {
-          "question": "\"___ is your favorite color?\"",
+          "question": "\"___ is your favourite colour?\"",
           "options": [
             "Who",
             "What",
@@ -42005,32 +42005,32 @@
           "answer": "B"
         },
         {
-          "question": "\"She ___ swim.\"",
+          "question": "\"She is a strong swimmer; she ___ swim across the river.\"",
           "options": [
-            "may",
+            "is",
             "must",
             "can",
-            "might"
+            "ought"
           ],
           "answer": "C"
         },
         {
-          "question": "\"___ I come in?\"",
+          "question": "Asking permission: \"___ I come in?\"",
           "options": [
-            "Can",
             "May",
+            "Will",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "A"
         },
         {
-          "question": "\"You ___ finish your homework.\"",
+          "question": "\"Your teacher says you ___ finish your homework before Monday.\"",
           "options": [
-            "can",
-            "may",
+            "would",
+            "ought",
             "must",
-            "might"
+            "need"
           ],
           "answer": "C"
         },
@@ -42045,62 +42045,62 @@
           "answer": "A"
         },
         {
-          "question": "\"He ___ be at home.\"",
+          "question": "\"His car is outside, so he ___ be at home.\"",
           "options": [
-            "must",
-            "can",
-            "may",
-            "might"
+            "has",
+            "is",
+            "ought",
+            "must"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I use your pen?\"",
+          "question": "Asking permission: \"___ I use your pen?\"",
           "options": [
-            "May",
+            "Will",
             "Must",
-            "Might",
+            "Need",
             "Can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"You ___ not talk in class.\"",
+          "question": "\"It is the rule: you ___ not talk during the exam.\"",
           "options": [
-            "can",
+            "would",
             "must",
-            "may",
-            "might"
+            "might",
+            "need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"She ___ come to the party.\"",
+          "question": "\"Take an umbrella; it ___ rain later.\"",
           "options": [
             "must",
-            "can",
-            "might",
+            "is",
+            "ought",
             "may"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I ask a question?\"",
+          "question": "Asking permission: \"___ I ask a question?\"",
           "options": [
-            "Can",
             "May",
+            "Will",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "A"
         },
         {
-          "question": "\"He ___ run fast.\"",
+          "question": "\"He is a good athlete; he ___ run very fast.\"",
           "options": [
-            "may",
-            "must",
+            "is",
+            "need",
             "can",
-            "might"
+            "ought"
           ],
           "answer": "C"
         },
@@ -42115,132 +42115,132 @@
           "answer": "A"
         },
         {
-          "question": "\"She ___ be sleeping.\"",
+          "question": "\"The lights are off; she ___ be sleeping, but I am not sure.\"",
           "options": [
             "might",
             "must",
             "can",
-            "may"
+            "will"
           ],
           "answer": "A"
         },
         {
-          "question": "\"___ I help you?\"",
+          "question": "Asking permission: \"___ I help you?\"",
           "options": [
-            "May",
+            "Will",
             "Must",
-            "Might",
+            "Need",
             "Can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"You ___ go now.\"",
+          "question": "\"Now that her leg has healed, she ___ walk without help again.\"",
           "options": [
-            "may",
-            "must",
-            "might",
+            "ought",
+            "needs",
+            "is",
             "can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"He ___ be the winner.\"",
+          "question": "\"The race is not over yet; he ___ be the winner.\"",
           "options": [
             "must",
             "might",
-            "can",
-            "may"
+            "need",
+            "ought"
           ],
           "answer": "B"
         },
         {
-          "question": "\"___ I borrow your book?\"",
+          "question": "Asking permission: \"___ I borrow your book?\"",
           "options": [
+            "Will",
             "May",
-            "Can",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"You ___ not enter.\"",
+          "question": "\"The sign says: You ___ not enter. Danger!\"",
           "options": [
-            "can",
+            "would",
             "must",
-            "may",
-            "might"
+            "might",
+            "need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"She ___ be at school.\"",
+          "question": "\"I am not certain, but she ___ be at school.\"",
           "options": [
             "must",
             "can",
-            "may",
+            "is",
             "might"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I sit here?\"",
+          "question": "Asking permission: \"___ I sit here?\"",
           "options": [
-            "May",
+            "Will",
             "Must",
             "Can",
-            "Might"
+            "Need"
           ],
           "answer": "C"
         },
         {
-          "question": "\"He ___ play the guitar.\"",
+          "question": "\"He has had lessons for years; he ___ play the guitar well.\"",
           "options": [
-            "may",
+            "is",
             "can",
-            "must",
-            "might"
+            "ought",
+            "need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"You ___ not be late.\"",
+          "question": "\"School starts at eight; you ___ not be late.\"",
           "options": [
-            "can",
-            "may",
+            "would",
+            "need",
             "must",
-            "might"
+            "ought"
           ],
           "answer": "C"
         },
         {
-          "question": "\"She ___ come tomorrow.\"",
+          "question": "\"She has not decided yet; she ___ come tomorrow.\"",
           "options": [
             "must",
             "may",
-            "can",
-            "might"
+            "is",
+            "ought"
           ],
           "answer": "B"
         },
         {
-          "question": "\"___ I open the window?\"",
+          "question": "Asking permission: \"___ I open the window?\"",
           "options": [
             "Can",
-            "May",
+            "Will",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "A"
         },
         {
-          "question": "\"He ___ be tired.\"",
+          "question": "\"He has worked all night, so he ___ be tired.\"",
           "options": [
+            "has",
+            "is",
             "must",
-            "can",
-            "might",
-            "may"
+            "ought"
           ],
           "answer": "C"
         }
@@ -43101,10 +43101,10 @@
         {
           "question": "If they ___, they would win.",
           "options": [
-            "practice",
-            "practicing",
-            "practiced",
-            "practices"
+            "practise",
+            "practising",
+            "practised",
+            "practises"
           ],
           "answer": "C"
         },
@@ -43251,10 +43251,10 @@
         {
           "question": "If you ___, you will improve.",
           "options": [
-            "practice",
-            "practices",
-            "practicing",
-            "practiced"
+            "practise",
+            "practises",
+            "practising",
+            "practised"
           ],
           "answer": "A"
         },
@@ -44063,7 +44063,7 @@
           "answer": "D"
         },
         {
-          "question": "\"She is tired ___ she finished her work.\"",
+          "question": "\"She finished her work ___ went to bed.\"",
           "options": [
             "but",
             "and",
@@ -44083,7 +44083,7 @@
           "answer": "D"
         },
         {
-          "question": "\"You can have tea ___ coffee.\"",
+          "question": "\"You can have either tea ___ coffee.\"",
           "options": [
             "or",
             "and",
@@ -44093,12 +44093,12 @@
           "answer": "A"
         },
         {
-          "question": "\"She is happy ___ sad.\"",
+          "question": "\"He is poor, ___ he is honest.\"",
           "options": [
-            "and",
             "or",
+            "nor",
             "but",
-            "so"
+            "if"
           ],
           "answer": "C"
         },
@@ -44203,12 +44203,12 @@
           "answer": "D"
         },
         {
-          "question": "\"If you call, I ___ answer.\"",
+          "question": "\"I will answer the phone ___ you call.\"",
           "options": [
-            "would",
-            "can",
-            "will",
-            "must"
+            "although",
+            "or",
+            "if",
+            "but"
           ],
           "answer": "C"
         },
@@ -44283,11 +44283,11 @@
           "answer": "C"
         },
         {
-          "question": "\"I will go ___ you stay.\"",
+          "question": "\"I will cook dinner ___ you set the table.\"",
           "options": [
-            "and",
+            "so",
             "while",
-            "but",
+            "unless",
             "or"
           ],
           "answer": "B"
@@ -44974,7 +44974,7 @@
           "question": "Synonym of \"angry\":",
           "options": [
             "happy",
-            "mad",
+            "furious",
             "glad",
             "joyful"
           ],
@@ -44996,7 +44996,7 @@
             "dirty",
             "messy",
             "untidy",
-            "neat"
+            "spotless"
           ],
           "answer": "D"
         },
@@ -45021,7 +45021,7 @@
           "answer": "B"
         },
         {
-          "question": "Antonym of \"light\":",
+          "question": "Antonym of \"light\" (as in \"a light bag\"):",
           "options": [
             "dark",
             "bright",
@@ -45056,7 +45056,7 @@
             "enemy",
             "rival",
             "stranger",
-            "buddy"
+            "companion"
           ],
           "answer": "D"
         }
@@ -45719,12 +45719,12 @@
           "answer": "A"
         },
         {
-          "question": "\"Color\" + \"ful\" =",
+          "question": "\"Colour\" + \"ful\" =",
           "options": [
-            "color",
-            "colored",
-            "colorful",
-            "coloring"
+            "colour",
+            "coloured",
+            "colourful",
+            "colouring"
           ],
           "answer": "C"
         },
@@ -45779,10 +45779,10 @@
           "answer": "A"
         },
         {
-          "question": "\"Swim\" + \"mer\" =",
+          "question": "\"Swim\" + \"er\" =",
           "options": [
             "swim",
-            "swimming",
+            "swimer",
             "swims",
             "swimmer"
           ],
@@ -45837,7 +45837,7 @@
         {
           "question": "Which ends a statement?",
           "options": [
-            "Period",
+            "Full stop",
             "Comma",
             "Question mark",
             "Exclamation mark"
@@ -45848,7 +45848,7 @@
           "question": "Which separates items in a list?",
           "options": [
             "Comma",
-            "Period",
+            "Full stop",
             "Colon",
             "Semicolon"
           ],
@@ -46005,7 +46005,7 @@
           "answer": "C"
         },
         {
-          "question": "\"Wait; I am coming.\" The semicolon:",
+          "question": "\"I was tired; I went to bed early.\" The semicolon:",
           "options": [
             "Shows possession",
             "Joins clauses",
@@ -47235,10 +47235,10 @@
           "answer": "A"
         },
         {
-          "question": "Spot the error: \"She don't plays football.\"",
+          "question": "Spot the error: \"She does not plays football.\"",
           "options": [
             "plays",
-            "don't",
+            "does",
             "football",
             "she"
           ],
@@ -51976,7 +51976,7 @@
     },
     {
       "week": 48,
-      "topic": "Vocabulary in Context",
+      "topic": "Synonyms & Antonyms (Revision)",
       "questions": [
         {
           "question": "Synonym of \"happy\":",
@@ -52142,7 +52142,7 @@
           "question": "Synonym of \"angry\":",
           "options": [
             "happy",
-            "mad",
+            "furious",
             "glad",
             "joyful"
           ],
@@ -52163,7 +52163,7 @@
           "options": [
             "dirty",
             "messy",
-            "neat",
+            "spotless",
             "untidy"
           ],
           "answer": "C"
@@ -52189,7 +52189,7 @@
           "answer": "C"
         },
         {
-          "question": "Antonym of \"light\":",
+          "question": "Antonym of \"light\" (as in \"a light bag\"):",
           "options": [
             "dark",
             "heavy",
@@ -52221,7 +52221,7 @@
         {
           "question": "Synonym of \"friend\":",
           "options": [
-            "buddy",
+            "companion",
             "enemy",
             "rival",
             "stranger"
@@ -52929,10 +52929,10 @@
         {
           "question": "Which adverb best fits: \"She sings ___.\"",
           "options": [
-            "Quick",
-            "Quickly",
-            "Quickest",
-            "Quickness"
+            "Sweet",
+            "Sweetly",
+            "Sweetest",
+            "Sweetness"
           ],
           "answer": "B"
         },
@@ -52969,10 +52969,10 @@
         {
           "question": "Which is a homophone for \"two\"?",
           "options": [
+            "Tow",
+            "Twin",
             "Too",
-            "To",
-            "Both",
-            "None"
+            "Ten"
           ],
           "answer": "C"
         },
@@ -53185,10 +53185,10 @@
         {
           "question": "Which adverb best fits: \"She sings ___.\"",
           "options": [
-            "Quickly",
-            "Quick",
-            "Quickest",
-            "Quickness"
+            "Sweetly",
+            "Sweet",
+            "Sweetest",
+            "Sweetness"
           ],
           "answer": "A"
         },
@@ -53783,42 +53783,42 @@
           "answer": "B"
         },
         {
-          "question": "\"She ___ swim.\"",
+          "question": "\"She is a strong swimmer; she ___ swim across the river.\"",
           "options": [
-            "may",
+            "is",
             "must",
-            "might",
+            "ought",
             "can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I come in?\"",
+          "question": "Asking permission: \"___ I come in?\"",
           "options": [
-            "Can",
             "May",
+            "Will",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "A"
         },
         {
-          "question": "\"You ___ finish your homework.\"",
+          "question": "\"Your teacher says you ___ finish your homework before Monday.\"",
           "options": [
             "must",
-            "can",
-            "may",
-            "might"
+            "would",
+            "ought",
+            "need"
           ],
           "answer": "A"
         },
         {
-          "question": "\"He ___ be at home.\"",
+          "question": "\"I am not sure, but he ___ be at home.\"",
           "options": [
             "might",
             "must",
             "can",
-            "may"
+            "will"
           ],
           "answer": "A"
         },
@@ -53833,42 +53833,42 @@
           "answer": "C"
         },
         {
-          "question": "\"You ___ not talk in class.\"",
+          "question": "\"It is the rule: you ___ not talk during the exam.\"",
           "options": [
-            "can",
+            "would",
             "must",
-            "may",
-            "might"
+            "might",
+            "need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"She ___ come to the party.\"",
+          "question": "\"Take an umbrella; it ___ rain later.\"",
           "options": [
             "must",
-            "can",
-            "might",
+            "is",
+            "ought",
             "may"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I ask a question?\"",
+          "question": "Asking permission: \"___ I ask a question?\"",
           "options": [
-            "May",
+            "Will",
             "Can",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"He ___ run fast.\"",
+          "question": "\"He is a good athlete; he ___ run very fast.\"",
           "options": [
-            "may",
-            "must",
+            "is",
+            "need",
             "can",
-            "might"
+            "ought"
           ],
           "answer": "C"
         },
@@ -53883,142 +53883,142 @@
           "answer": "B"
         },
         {
-          "question": "\"She ___ be sleeping.\"",
+          "question": "\"The lights are off; she ___ be sleeping, but I am not sure.\"",
           "options": [
             "might",
             "must",
             "can",
-            "may"
+            "will"
           ],
           "answer": "A"
         },
         {
-          "question": "\"___ I help you?\"",
+          "question": "Asking permission: \"___ I help you?\"",
           "options": [
+            "Will",
             "May",
-            "Can",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"You ___ go now.\"",
+          "question": "\"Now that her leg has healed, she ___ walk without help again.\"",
           "options": [
-            "may",
+            "ought",
             "can",
-            "must",
-            "might"
+            "needs",
+            "is"
           ],
           "answer": "B"
         },
         {
-          "question": "\"He ___ be the winner.\"",
+          "question": "\"The race is not over yet; he ___ be the winner.\"",
           "options": [
             "might",
             "must",
-            "can",
-            "may"
+            "need",
+            "ought"
           ],
           "answer": "A"
         },
         {
-          "question": "\"___ I borrow your book?\"",
+          "question": "Asking permission: \"___ I borrow your book?\"",
           "options": [
-            "May",
+            "Will",
             "Must",
-            "Might",
+            "Need",
             "Can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"You ___ not enter.\"",
+          "question": "\"The sign says: You ___ not enter. Danger!\"",
           "options": [
-            "can",
+            "would",
             "must",
-            "may",
-            "might"
+            "might",
+            "need"
           ],
           "answer": "B"
         },
         {
-          "question": "\"She ___ be at school.\"",
+          "question": "\"I am not sure where my keys are; they ___ be in the car.\"",
           "options": [
             "must",
-            "can",
+            "need",
             "might",
-            "may"
+            "is"
           ],
           "answer": "C"
         },
         {
-          "question": "\"___ I sit here?\"",
+          "question": "Asking permission: \"___ I sit here?\"",
           "options": [
-            "Can",
             "May",
+            "Will",
             "Must",
-            "Might"
+            "Need"
           ],
           "answer": "A"
         },
         {
-          "question": "\"He ___ play the guitar.\"",
+          "question": "\"He has had lessons for years; he ___ play the guitar well.\"",
           "options": [
-            "may",
-            "must",
-            "might",
+            "is",
+            "ought",
+            "need",
             "can"
           ],
           "answer": "D"
         },
         {
-          "question": "\"You ___ not be late.\"",
+          "question": "\"School starts at eight; you ___ not be late.\"",
           "options": [
-            "can",
-            "may",
-            "might",
+            "would",
+            "need",
+            "ought",
             "must"
           ],
           "answer": "D"
         },
         {
-          "question": "\"She ___ come tomorrow.\"",
+          "question": "\"She is still deciding; she ___ come tomorrow.\"",
           "options": [
             "must",
-            "can",
-            "might",
+            "is",
+            "ought",
             "may"
           ],
           "answer": "D"
         },
         {
-          "question": "\"___ I open the window?\"",
+          "question": "Asking permission: \"___ I open the window?\"",
           "options": [
-            "May",
+            "Will",
             "Must",
             "Can",
-            "Might"
+            "Need"
           ],
           "answer": "C"
         },
         {
-          "question": "\"He ___ be tired.\"",
+          "question": "\"He looks pale; he ___ be tired, but I am not sure.\"",
           "options": [
             "must",
             "can",
             "might",
-            "may"
+            "will"
           ],
           "answer": "C"
         },
         {
-          "question": "\"You ___ leave now.\"",
+          "question": "\"The test is over; you ___ leave now if you wish.\"",
           "options": [
             "must",
-            "can",
+            "need",
             "may",
-            "might"
+            "ought"
           ],
           "answer": "C"
         }
@@ -54879,10 +54879,10 @@
         {
           "question": "If they ___, they would win.",
           "options": [
-            "practice",
-            "practiced",
-            "practicing",
-            "practices"
+            "practise",
+            "practised",
+            "practising",
+            "practises"
           ],
           "answer": "B"
         },
@@ -55029,10 +55029,10 @@
         {
           "question": "If you ___, you will improve.",
           "options": [
-            "practices",
-            "practice",
-            "practicing",
-            "practiced"
+            "practises",
+            "practise",
+            "practising",
+            "practised"
           ],
           "answer": "B"
         },
@@ -55123,7 +55123,7 @@
           "answer": "C"
         },
         {
-          "question": "\"She likes apples and oranges.\" is a:",
+          "question": "\"She likes apples, and her brother likes oranges.\" is a:",
           "options": [
             "Compound",
             "Simple",
@@ -55153,7 +55153,7 @@
           "answer": "B"
         },
         {
-          "question": "\"He reads books and writes stories.\" is a:",
+          "question": "\"He reads books, and he writes stories.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -55183,7 +55183,7 @@
           "answer": "A"
         },
         {
-          "question": "\"She is singing and dancing.\" is a:",
+          "question": "\"She is singing, and her brother is dancing.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -55213,7 +55213,7 @@
           "answer": "B"
         },
         {
-          "question": "\"I eat breakfast and go to school.\" is a:",
+          "question": "\"I eat breakfast, and then I go to school.\" is a:",
           "options": [
             "Simple",
             "Compound",
@@ -55243,7 +55243,7 @@
           "answer": "D"
         },
         {
-          "question": "\"She dances and sings.\" is a:",
+          "question": "\"She dances, and her sister sings.\" is a:",
           "options": [
             "Compound",
             "Simple",
@@ -55273,7 +55273,7 @@
           "answer": "D"
         },
         {
-          "question": "\"He plays cricket and football.\" is a:",
+          "question": "\"He plays cricket, but his friend plays football.\" is a:",
           "options": [
             "Simple",
             "Complex",
@@ -56385,7 +56385,7 @@
         {
           "question": "Which is used for strong feeling?",
           "options": [
-            "Period",
+            "Full stop",
             "Comma",
             "Exclamation mark",
             "Colon"
@@ -56433,12 +56433,12 @@
           "answer": "B"
         },
         {
-          "question": "Which is used to indicate omission?",
+          "question": "Which is used to show that words have been left out of a quotation?",
           "options": [
             "Hyphen",
             "Colon",
             "Semicolon",
-            "Dash"
+            "Ellipsis"
           ],
           "answer": "D"
         },
@@ -56446,7 +56446,7 @@
           "question": "Which is used for interjections?",
           "options": [
             "Exclamation mark",
-            "Period",
+            "Full stop",
             "Comma",
             "Colon"
           ],
@@ -56463,9 +56463,9 @@
           "answer": "C"
         },
         {
-          "question": "Which is used for appositives?",
+          "question": "Which marks off an appositive, as in 'Ravi, my cousin, is here'?",
           "options": [
-            "Parenthesis",
+            "Commas",
             "Colon",
             "Semicolon",
             "Hyphen"
@@ -56563,9 +56563,9 @@
           "answer": "D"
         },
         {
-          "question": "Which is used for abbreviations?",
+          "question": "Which is used after some abbreviations, as in 'etc.'?",
           "options": [
-            "Period",
+            "Full stop",
             "Colon",
             "Semicolon",
             "Dash"
@@ -56576,7 +56576,7 @@
           "question": "Which is used for ending a statement?",
           "options": [
             "Colon",
-            "Period",
+            "Full stop",
             "Semicolon",
             "Dash"
           ],
@@ -56586,7 +56586,7 @@
     },
     {
       "week": 14,
-      "topic": "Error Correction (Editing/Omission)",
+      "topic": "Error Correction (Subject–Verb Agreement)",
       "questions": [
         {
           "question": "Spot the error: \"He go to school every day.\"",
@@ -56709,9 +56709,9 @@
           "answer": "A"
         },
         {
-          "question": "Spot the error: \"She don't plays football.\"",
+          "question": "Spot the error: \"She does not plays football.\"",
           "options": [
-            "don't",
+            "does",
             "plays",
             "football",
             "she"
@@ -57098,7 +57098,7 @@
     },
     {
       "week": 16,
-      "topic": "Determiners (Articles, Quantifiers, Demonstratives, etc.)",
+      "topic": "Determiners (Articles: a, an, the)",
       "questions": [
         {
           "question": "___ apple a day keeps the doctor away.",
@@ -57134,7 +57134,7 @@
           "question": "He has ___ umbrella.",
           "options": [
             "a",
-            "the",
+            "many",
             "an",
             "some"
           ],
@@ -57155,7 +57155,7 @@
           "options": [
             "An",
             "A",
-            "The",
+            "Many",
             "Some"
           ],
           "answer": "B"
@@ -57164,7 +57164,7 @@
           "question": "I saw ___ elephant at the zoo.",
           "options": [
             "a",
-            "the",
+            "many",
             "an",
             "some"
           ],
@@ -57184,7 +57184,7 @@
           "question": "He is ___ engineer.",
           "options": [
             "a",
-            "the",
+            "many",
             "an",
             "some"
           ],
@@ -57204,7 +57204,7 @@
           "question": "She bought ___ orange dress.",
           "options": [
             "a",
-            "the",
+            "many",
             "an",
             "some"
           ],
@@ -57244,7 +57244,7 @@
           "question": "___ university is nearby.",
           "options": [
             "An",
-            "The",
+            "Many",
             "Some",
             "A"
           ],
@@ -57255,7 +57255,7 @@
           "options": [
             "An",
             "A",
-            "The",
+            "Many",
             "Some"
           ],
           "answer": "A"
@@ -57274,7 +57274,7 @@
           "question": "___ owl is a bird.",
           "options": [
             "A",
-            "The",
+            "Many",
             "Some",
             "An"
           ],
@@ -57305,7 +57305,7 @@
           "options": [
             "A",
             "An",
-            "The",
+            "Many",
             "Some"
           ],
           "answer": "B"
@@ -57325,7 +57325,7 @@
           "options": [
             "A",
             "An",
-            "The",
+            "Many",
             "Some"
           ],
           "answer": "B"
@@ -57334,7 +57334,7 @@
           "question": "___ car is new.",
           "options": [
             "An",
-            "The",
+            "Many",
             "Some",
             "A"
           ],
@@ -57354,7 +57354,7 @@
     },
     {
       "week": 17,
-      "topic": "Adjectives (Kinds, Order, Comparison, Usage)",
+      "topic": "Adjectives (Kinds, Comparison, Usage)",
       "questions": [
         {
           "question": "Which word is an adjective?",
@@ -57597,12 +57597,12 @@
           "answer": "B"
         },
         {
-          "question": "\"This is the ___ answer.\"",
+          "question": "\"Of all the answers, this one is the ___.\"",
           "options": [
-            "most correct",
-            "correct",
-            "more correct",
-            "correctly"
+            "most accurate",
+            "accurate",
+            "more accurate",
+            "accurately"
           ],
           "answer": "A"
         }
@@ -57932,7 +57932,7 @@
           "question": "The ball is ___ the box.",
           "options": [
             "beside",
-            "under",
+            "of",
             "quickly",
             "blue"
           ],
@@ -57961,7 +57961,7 @@
         {
           "question": "He is ___ school.",
           "options": [
-            "in",
+            "into",
             "on",
             "at",
             "with"
@@ -57972,7 +57972,7 @@
           "question": "The keys are ___ the bag.",
           "options": [
             "in",
-            "under",
+            "of",
             "quickly",
             "blue"
           ],
@@ -57981,7 +57981,7 @@
         {
           "question": "She is sitting ___ the chair.",
           "options": [
-            "under",
+            "of",
             "quickly",
             "on",
             "blue"
@@ -58031,7 +58031,7 @@
         {
           "question": "The cat is hiding ___ the sofa.",
           "options": [
-            "on",
+            "of",
             "quickly",
             "blue",
             "under"
@@ -58051,7 +58051,7 @@
         {
           "question": "The dog is ___ the car.",
           "options": [
-            "on",
+            "of",
             "quickly",
             "under",
             "blue"
@@ -58059,7 +58059,7 @@
           "answer": "C"
         },
         {
-          "question": "She traveled ___ train.",
+          "question": "She travelled ___ train.",
           "options": [
             "under",
             "by",
@@ -58072,7 +58072,7 @@
           "question": "The book is ___ the shelf.",
           "options": [
             "on",
-            "under",
+            "of",
             "quickly",
             "blue"
           ],
@@ -58091,7 +58091,7 @@
         {
           "question": "She is ___ the window.",
           "options": [
-            "under",
+            "of",
             "quickly",
             "blue",
             "near"
@@ -58145,7 +58145,7 @@
           "answer": "A"
         },
         {
-          "question": "She is tired ___ she finished her work.",
+          "question": "She finished her work ___ went to bed.",
           "options": [
             "but",
             "and",
@@ -58165,7 +58165,7 @@
           "answer": "D"
         },
         {
-          "question": "You can have tea ___ coffee.",
+          "question": "You can have either tea ___ coffee.",
           "options": [
             "or",
             "and",
@@ -58175,12 +58175,12 @@
           "answer": "A"
         },
         {
-          "question": "She is happy ___ sad.",
+          "question": "He is poor, ___ he is honest.",
           "options": [
-            "and",
             "or",
+            "nor",
             "but",
-            "so"
+            "if"
           ],
           "answer": "C"
         },
@@ -58285,12 +58285,12 @@
           "answer": "A"
         },
         {
-          "question": "If you call, I ___ answer.",
+          "question": "I will answer the phone ___ you call.",
           "options": [
-            "will",
-            "would",
-            "can",
-            "must"
+            "if",
+            "although",
+            "or",
+            "but"
           ],
           "answer": "A"
         },
@@ -58365,11 +58365,11 @@
           "answer": "D"
         },
         {
-          "question": "I will go ___ you stay.",
+          "question": "I will cook dinner ___ you set the table.",
           "options": [
-            "and",
+            "so",
             "while",
-            "but",
+            "unless",
             "or"
           ],
           "answer": "B"
@@ -58571,7 +58571,7 @@
           "answer": "D"
         },
         {
-          "question": "Change to complex: \"He is so weak that he cannot walk.\"",
+          "question": "Change to simple: \"He is so weak that he cannot walk.\"",
           "options": [
             "He is weak.",
             "He cannot walk.",
@@ -58601,7 +58601,7 @@
           "answer": "B"
         },
         {
-          "question": "Change to complex: \"He is so clever that he cannot be cheated.\"",
+          "question": "Change to simple: \"He is so clever that he cannot be cheated.\"",
           "options": [
             "He is clever.",
             "He cannot be cheated.",
@@ -59269,9 +59269,9 @@
           "answer": "B"
         },
         {
-          "question": "Spot the error: \"She don't plays football.\"",
+          "question": "Spot the error: \"She does not plays football.\"",
           "options": [
-            "don't",
+            "does",
             "football",
             "she",
             "plays"
@@ -64266,7 +64266,7 @@
     },
     {
       "week": 44,
-      "topic": "Gap Filling (Cloze Test)",
+      "topic": "Gap Filling (Verb Forms)",
       "questions": [
         {
           "question": "She ___ to school every day.",
@@ -64299,7 +64299,7 @@
           "answer": "D"
         },
         {
-          "question": "I ___ a book.",
+          "question": "I ___ a book in my bag right now.",
           "options": [
             "have",
             "has",
@@ -64332,7 +64332,7 @@
           "question": "We ___ finished our work.",
           "options": [
             "has",
-            "had",
+            "is",
             "having",
             "have"
           ],
@@ -64352,7 +64352,7 @@
           "question": "You ___ done well.",
           "options": [
             "has",
-            "had",
+            "is",
             "have",
             "having"
           ],
@@ -64373,7 +64373,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "is having",
             "having"
           ],
           "answer": "A"
@@ -64382,7 +64382,7 @@
           "question": "They ___ a car.",
           "options": [
             "has",
-            "had",
+            "are having",
             "have",
             "having"
           ],
@@ -64423,7 +64423,7 @@
           "options": [
             "has",
             "have",
-            "had",
+            "is having",
             "having"
           ],
           "answer": "A"
@@ -64449,7 +64449,7 @@
           "answer": "B"
         },
         {
-          "question": "She ___ a letter.",
+          "question": "She ___ a letter yesterday.",
           "options": [
             "writes",
             "writing",
@@ -64459,7 +64459,7 @@
           "answer": "C"
         },
         {
-          "question": "He ___ his homework.",
+          "question": "He ___ his homework last night.",
           "options": [
             "do",
             "did",
@@ -64479,7 +64479,7 @@
           "answer": "B"
         },
         {
-          "question": "She ___ a song.",
+          "question": "She ___ a song at the party last night.",
           "options": [
             "sang",
             "sing",
@@ -64489,7 +64489,7 @@
           "answer": "A"
         },
         {
-          "question": "He ___ the answer.",
+          "question": "He ___ the answer, so he raised his hand.",
           "options": [
             "know",
             "knew",
@@ -64499,7 +64499,7 @@
           "answer": "B"
         },
         {
-          "question": "I ___ to the market.",
+          "question": "I ___ to the market yesterday.",
           "options": [
             "go",
             "went",
@@ -64963,10 +64963,10 @@
         {
           "question": "Which adverb best fits: \"She sings ___.\"",
           "options": [
-            "Quick",
-            "Quickest",
-            "Quickly",
-            "Quickness"
+            "Sweet",
+            "Sweetest",
+            "Sweetly",
+            "Sweetness"
           ],
           "answer": "C"
         },
@@ -65003,10 +65003,10 @@
         {
           "question": "Which is a homophone for \"two\"?",
           "options": [
+            "Tow",
+            "Twin",
             "Too",
-            "To",
-            "Both",
-            "None"
+            "Ten"
           ],
           "answer": "C"
         },
@@ -65546,7 +65546,7 @@
     },
     {
       "week": 49,
-      "topic": "Vocabulary in Context",
+      "topic": "Synonyms & Antonyms (Revision)",
       "questions": [
         {
           "question": "Synonym of \"happy\":",
@@ -65713,7 +65713,7 @@
           "options": [
             "Happy",
             "Glad",
-            "Mad",
+            "Furious",
             "Joyful"
           ],
           "answer": "C"
@@ -65732,7 +65732,7 @@
           "question": "Synonym of \"clean\":",
           "options": [
             "Dirty",
-            "Neat",
+            "Spotless",
             "Messy",
             "Untidy"
           ],
@@ -65759,7 +65759,7 @@
           "answer": "B"
         },
         {
-          "question": "Antonym of \"light\":",
+          "question": "Antonym of \"light\" (as in \"a light bag\"):",
           "options": [
             "Dark",
             "Bright",
@@ -65794,7 +65794,7 @@
             "Enemy",
             "Rival",
             "Stranger",
-            "Buddy"
+            "Companion"
           ],
           "answer": "D"
         }
@@ -66499,10 +66499,10 @@
         {
           "question": "Which adverb best fits: \"She sings ___.\"",
           "options": [
-            "Quickly",
-            "Quick",
-            "Quickest",
-            "Quickness"
+            "Sweetly",
+            "Sweet",
+            "Sweetest",
+            "Sweetness"
           ],
           "answer": "A"
         },
@@ -66575,12 +66575,12 @@
       "topic": "Tense Consistency & Sequence of Tenses",
       "questions": [
         {
-          "question": "If she ______ (by six), we will leave without her.",
+          "question": "If she ______ by six, we will leave without her.",
           "options": [
-            "arrives",
+            "doesn’t arrive",
             "didn’t arrive",
-            "arrived",
-            "has arrived"
+            "won’t arrive",
+            "wouldn’t arrive"
           ],
           "answer": "A"
         },
@@ -66599,7 +66599,7 @@
           "options": [
             "was waiting",
             "am waiting",
-            "waited",
+            "will wait",
             "had been waiting"
           ],
           "answer": "A"
@@ -66639,7 +66639,7 @@
           "options": [
             "has worked",
             "worked",
-            "had been working",
+            "will work",
             "is working"
           ],
           "answer": "B"
@@ -66649,7 +66649,7 @@
           "options": [
             "was raining",
             "rains",
-            "will rain",
+            "is going to rain",
             "has rained"
           ],
           "answer": "C"
@@ -66698,7 +66698,7 @@
           "question": "He behaves as though he ______ everything.",
           "options": [
             "knew",
-            "knows",
+            "known",
             "know",
             "has known"
           ],
@@ -66757,7 +66757,7 @@
         {
           "question": "While he ______ for the bus, it started to rain.",
           "options": [
-            "waited",
+            "waits",
             "had waited",
             "had been waiting",
             "was waiting"
@@ -66873,7 +66873,7 @@
         {
           "question": "She looks pale; she ______ be feeling well.",
           "options": [
-            "can’t",
+            "should",
             "must",
             "would",
             "may not"
@@ -66885,13 +66885,13 @@
           "options": [
             "could have",
             "will",
-            "may have",
+            "will have",
             "can have"
           ],
           "answer": "A"
         },
         {
-          "question": "Drivers ______ Wear seatbelts at all times. (rule/law)",
+          "question": "Drivers ______ wear seatbelts at all times. (rule/law)",
           "options": [
             "must",
             "might",
@@ -66903,10 +66903,10 @@
         {
           "question": "I’m sure that can’t be the answer; you ______ have miscalculated.",
           "options": [
+            "can’t",
             "must",
-            "mustn’t",
-            "should",
-            "need"
+            "needn’t",
+            "ought"
           ],
           "answer": "B"
         },
@@ -66934,7 +66934,7 @@
           "question": "He ______ speak four languages fluently.",
           "options": [
             "can",
-            "could",
+            "ought",
             "should",
             "must"
           ],
@@ -66994,9 +66994,9 @@
           "question": "We ______ finish the work tomorrow; the boss insisted.",
           "options": [
             "may",
-            "ought to",
+            "might",
             "can",
-            "had to"
+            "have to"
           ],
           "answer": "D"
         },
@@ -67852,7 +67852,7 @@
     },
     {
       "week": 6,
-      "topic": "Editing & Omission (Board-Style Line-by-Line)",
+      "topic": "Active & Passive Voice",
       "questions": [
         {
           "question": "Change to passive: \"They are going to inaugurate the stadium tomorrow.\"",
@@ -68025,12 +68025,12 @@
           "answer": "D"
         },
         {
-          "question": "Change to active: \"The problem can be solved by using this method.\"",
+          "question": "Change to active: \"The problem can be solved by this method.\"",
           "options": [
-            "Using this method can solve the problem.",
+            "This method solves the problem.",
             "This method can solve the problem.",
-            "We can solve the problem by using this method.",
-            "One can solve the problem by using this method."
+            "This method could solve the problem.",
+            "This method can be solving the problem."
           ],
           "answer": "B"
         },
@@ -68078,7 +68078,7 @@
           "question": "Change to passive: \"The teacher might give us a test tomorrow.\"",
           "options": [
             "A test might give us by the teacher tomorrow.",
-            "We might be given a test by the teacher tomorrow.",
+            "A test is given to us by the teacher tomorrow.",
             "A test might be given to us by the teacher tomorrow.",
             "A test might have been given to us by the teacher tomorrow."
           ],
@@ -68108,7 +68108,7 @@
     },
     {
       "week": 7,
-      "topic": "Gap-Filling / Cloze (Integrated Grammar)",
+      "topic": "Editing: Error Identification",
       "questions": [
         {
           "question": "The number of accidents have risen sharply this year.",
@@ -68251,22 +68251,22 @@
           "answer": "B"
         },
         {
-          "question": "The news were broadcasted at nine o'clock.",
+          "question": "The news were broadcast at nine o'clock.",
           "options": [
             "were",
             "news",
-            "broadcasted",
+            "broadcast",
             "o'clock"
           ],
           "answer": "A"
         },
         {
-          "question": "I am interested to learn more about this subject.",
+          "question": "He is senior than me in the office.",
           "options": [
-            "to",
-            "interested",
-            "learn",
-            "subject"
+            "than",
+            "senior",
+            "me",
+            "office"
           ],
           "answer": "A"
         },
@@ -68281,12 +68281,12 @@
           "answer": "D"
         },
         {
-          "question": "The committee have decided to postpone the meeting.",
+          "question": "Neither of the two answers are correct.",
           "options": [
-            "committee",
-            "decided",
-            "have",
-            "meeting"
+            "Neither",
+            "answers",
+            "are",
+            "correct"
           ],
           "answer": "C"
         },
@@ -69132,7 +69132,7 @@
     },
     {
       "week": 11,
-      "topic": "Determiners (Articles, Quantifiers, Demonstratives)",
+      "topic": "Dependent Prepositions (Fixed Collocations)",
       "questions": [
         {
           "question": "The report is riddled ______ factual errors.",
@@ -69238,7 +69238,7 @@
           "question": "The children are excited ______ the school trip.",
           "options": [
             "about",
-            "for",
+            "to",
             "with",
             "of"
           ],
@@ -69307,7 +69307,7 @@
         {
           "question": "The doctor is concerned ______ the patient's condition.",
           "options": [
-            "for",
+            "to",
             "with",
             "about",
             "of"
@@ -69360,7 +69360,7 @@
             "with",
             "of",
             "for",
-            "about"
+            "to"
           ],
           "answer": "B"
         },
@@ -69388,7 +69388,7 @@
     },
     {
       "week": 12,
-      "topic": "Reading Comprehension & Inference Skills",
+      "topic": "Notice, Email & Analytical Paragraph Formats",
       "questions": [
         {
           "question": "A notice must never include:",
@@ -69461,7 +69461,7 @@
           "answer": "A"
         },
         {
-          "question": "In a notice, the authority issuing it is mentioned:",
+          "question": "In a notice, the writer's name and designation appear:",
           "options": [
             "At the beginning",
             "In the middle",
@@ -69485,7 +69485,7 @@
           "options": [
             "Entertain readers",
             "Share personal experiences",
-            "Analyze data or trends",
+            "Analyse data or trends",
             "Give moral lessons"
           ],
           "answer": "C"
@@ -69506,16 +69506,16 @@
             "In small letters",
             "In italics",
             "Underlined or in capitals",
-            "In different colors"
+            "In different colours"
           ],
           "answer": "C"
         },
         {
-          "question": "An analytical paragraph must include:",
+          "question": "An analytical paragraph should be based on:",
           "options": [
             "Personal anecdotes",
             "Emotional appeals",
-            "Statistical data",
+            "The given data or facts",
             "Fictional examples"
           ],
           "answer": "C"
@@ -69581,12 +69581,12 @@
           "answer": "B"
         },
         {
-          "question": "Error in email: \"I am writing this mail to inform you that...\"",
+          "question": "Error in email: \"I am writting to inform you about the delay.\"",
           "options": [
-            "mail",
-            "writing",
-            "this",
-            "inform"
+            "writting",
+            "inform",
+            "about",
+            "delay"
           ],
           "answer": "A"
         },
@@ -69644,7 +69644,7 @@
     },
     {
       "week": 13,
-      "topic": "Vocabulary in Context & Word Formation",
+      "topic": "Determiners: Articles & Quantifiers",
       "questions": [
         {
           "question": "______ apple a day keeps the doctor away.",
@@ -69712,7 +69712,7 @@
             "A",
             "The",
             "An",
-            "Some"
+            "Few"
           ],
           "answer": "B"
         },
@@ -69737,7 +69737,7 @@
           "answer": "A"
         },
         {
-          "question": "There are ______ students in the classroom.",
+          "question": "There are ______ students in the classroom, so the lesson can begin.",
           "options": [
             "few",
             "little",
@@ -69747,22 +69747,22 @@
           "answer": "D"
         },
         {
-          "question": "I have ______ time to complete this work.",
+          "question": "I have very ______ time to complete this work, so I must hurry.",
           "options": [
             "few",
             "little",
             "a few",
-            "a little"
+            "many"
           ],
           "answer": "B"
         },
         {
-          "question": "______ people attended the meeting yesterday.",
+          "question": "So ______ people attended the meeting that the hall overflowed.",
           "options": [
-            "Many",
-            "Much",
-            "More",
-            "Most"
+            "many",
+            "much",
+            "more",
+            "most"
           ],
           "answer": "A"
         },
@@ -69781,13 +69781,13 @@
           "options": [
             "A",
             "An",
-            "Some",
+            "Many",
             "The"
           ],
           "answer": "D"
         },
         {
-          "question": "She has ______ patience with difficult children.",
+          "question": "She has ______ patience with difficult children and often loses her temper.",
           "options": [
             "few",
             "a few",
@@ -69809,7 +69809,7 @@
         {
           "question": "______ book on the table belongs to my friend.",
           "options": [
-            "That",
+            "Several",
             "These",
             "This",
             "Those"
@@ -69822,7 +69822,7 @@
             "These",
             "This",
             "That",
-            "Those"
+            "Each"
           ],
           "answer": "A"
         },
@@ -69831,13 +69831,13 @@
           "options": [
             "Many",
             "Much",
-            "More",
-            "Most"
+            "A little",
+            "Every"
           ],
           "answer": "A"
         },
         {
-          "question": "She needs ______ help with her assignment.",
+          "question": "She needs ______ help with her assignment; can you spare ten minutes?",
           "options": [
             "few",
             "a little",
@@ -69851,13 +69851,13 @@
           "options": [
             "All",
             "Every",
-            "Each",
+            "Many",
             "Both"
           ],
           "answer": "B"
         },
         {
-          "question": "I bought ______ apples from the market.",
+          "question": "I bought ______ apples from the market to make a pie.",
           "options": [
             "a few",
             "few",
@@ -69867,22 +69867,22 @@
           "answer": "A"
         },
         {
-          "question": "There is ______ milk left in the refrigerator.",
+          "question": "There is so ______ milk left that we cannot make tea.",
           "options": [
             "few",
             "little",
             "a few",
-            "a little"
+            "many"
           ],
           "answer": "B"
         },
         {
-          "question": "______ players in the team are injured.",
+          "question": "Very ______ players in the team are fit, so we may lose the match.",
           "options": [
-            "A few",
-            "Few",
-            "Little",
-            "A little"
+            "a few",
+            "few",
+            "little",
+            "a little"
           ],
           "answer": "B"
         },
@@ -69890,8 +69890,8 @@
           "question": "______ effort is required to achieve success.",
           "options": [
             "Many",
-            "More",
-            "Most",
+            "Few",
+            "A few",
             "Much"
           ],
           "answer": "D"
@@ -70668,7 +70668,7 @@
     },
     {
       "week": 17,
-      "topic": "Complex Sentence Structures & Embedded Clauses",
+      "topic": "Writing Skills: Paragraphs, Linkers & Tone",
       "questions": [
         {
           "question": "In email writing, the subject line should be:",
@@ -71692,7 +71692,7 @@
     },
     {
       "week": 21,
-      "topic": "Conditional Sentences & Hypothetical Situations",
+      "topic": "Phrasal Verbs & Idioms: Meanings",
       "questions": [
         {
           "question": "\"Break the ice\" means to:",
@@ -71797,7 +71797,7 @@
         {
           "question": "\"Look up\" means to:",
           "options": [
-            "Raise your head",
+            "Lower your voice",
             "Admire someone",
             "Ignore something",
             "Search for information"
@@ -71837,7 +71837,7 @@
         {
           "question": "\"Take off\" means to:",
           "options": [
-            "Leave the ground",
+            "Fall asleep",
             "Remove clothing",
             "Put on clothes",
             "Arrive somewhere"
@@ -71868,7 +71868,7 @@
           "question": "\"Let down\" means to:",
           "options": [
             "Disappoint someone",
-            "Lower something",
+            "Cheer someone up",
             "Release something",
             "Allow entry"
           ],
@@ -71878,7 +71878,7 @@
           "question": "\"Show up\" means to:",
           "options": [
             "Arrive or appear",
-            "Display something",
+            "Leave early",
             "Demonstrate skills",
             "Hide something"
           ],
@@ -71948,7 +71948,7 @@
     },
     {
       "week": 22,
-      "topic": "Punctuation & Capitalization Rules",
+      "topic": "Question Words & Question Tags",
       "questions": [
         {
           "question": "______ do you live?",
@@ -71971,7 +71971,7 @@
           "answer": "C"
         },
         {
-          "question": "______ did you arrive home yesterday?",
+          "question": "______ did you arrive home yesterday? (Reply: \"At ten at night.\")",
           "options": [
             "When",
             "What",
@@ -71981,7 +71981,7 @@
           "answer": "A"
         },
         {
-          "question": "______ is the principal of your school?",
+          "question": "______ is the principal of your school? (Reply: \"Mrs Rao.\")",
           "options": [
             "What",
             "Where",
@@ -71991,7 +71991,7 @@
           "answer": "C"
         },
         {
-          "question": "______ are you learning French?",
+          "question": "______ are you learning French? (Reply: \"Because I am moving to Paris.\")",
           "options": [
             "What",
             "Where",
@@ -72001,7 +72001,7 @@
           "answer": "C"
         },
         {
-          "question": "______ book is this?",
+          "question": "______ book is this? (Reply: \"It's Ravi's.\")",
           "options": [
             "Whose",
             "What",
@@ -72021,7 +72021,7 @@
           "answer": "A"
         },
         {
-          "question": "______ does this train go?",
+          "question": "______ does this train go? (Reply: \"To Chennai.\")",
           "options": [
             "What",
             "When",
@@ -72041,12 +72041,12 @@
           "answer": "B"
         },
         {
-          "question": "______ did the accident happen?",
+          "question": "______ did the accident happen? (Reply: \"A truck hit the car from behind.\")",
           "options": [
             "How",
             "What",
-            "Where",
-            "Why"
+            "Whom",
+            "Which"
           ],
           "answer": "A"
         },
@@ -72204,7 +72204,7 @@
     },
     {
       "week": 23,
-      "topic": "Error Identification & Correction",
+      "topic": "Conditional Sentences (Types 1, 2 & 3)",
       "questions": [
         {
           "question": "If it rains tomorrow, we ______ the picnic.",
@@ -72270,7 +72270,7 @@
           "question": "If the weather is good, we ______ to the beach.",
           "options": [
             "will go",
-            "go",
+            "had gone",
             "would go",
             "went"
           ],
@@ -72309,7 +72309,7 @@
         {
           "question": "______ you call me when you arrive?",
           "options": [
-            "Would",
+            "Have",
             "Will",
             "Did",
             "Do"
@@ -72329,7 +72329,7 @@
         {
           "question": "If it doesn't rain, the plants ______.",
           "options": [
-            "die",
+            "had died",
             "would die",
             "died",
             "will die"
@@ -72352,7 +72352,7 @@
             "Would",
             "Will",
             "Did",
-            "Do"
+            "Are"
           ],
           "answer": "A"
         },
@@ -72387,7 +72387,7 @@
           "answer": "B"
         },
         {
-          "question": "She ______ angry if you don't apologize.",
+          "question": "She ______ angry if you don't apologise.",
           "options": [
             "is",
             "would be",
@@ -72401,15 +72401,15 @@
           "options": [
             "are",
             "will be",
-            "would be",
-            "would have been"
+            "had been",
+            "would be"
           ],
           "answer": "D"
         },
         {
           "question": "______ it be possible to reschedule the meeting?",
           "options": [
-            "Will",
+            "Does",
             "Is",
             "Was",
             "Would"
@@ -72460,7 +72460,7 @@
     },
     {
       "week": 24,
-      "topic": "Advanced Reading Comprehension",
+      "topic": "Punctuation & Capitalisation",
       "questions": [
         {
           "question": "Which sentence is correctly punctuated?",
@@ -72483,7 +72483,7 @@
           "answer": "C"
         },
         {
-          "question": "Which is correctly capitalized?",
+          "question": "Which is correctly capitalised?",
           "options": [
             "I went to Delhi.",
             "i went to Delhi.",
@@ -72555,10 +72555,10 @@
         {
           "question": "Which is correctly punctuated?",
           "options": [
-            "Dr Smith is here",
-            "dr. Smith is here",
-            "Dr. smith is here",
-            "Dr. Smith is here"
+            "My sister who lives in Pune, is a doctor.",
+            "My sister, who lives in Pune is a doctor.",
+            "My sister who lives in Pune is a doctor,",
+            "My sister, who lives in Pune, is a doctor."
           ],
           "answer": "D"
         },
@@ -72593,7 +72593,7 @@
           "answer": "B"
         },
         {
-          "question": "Which is correctly capitalized?",
+          "question": "Which is correctly capitalised?",
           "options": [
             "The President of india",
             "The president of India",
@@ -72623,7 +72623,7 @@
           "answer": "A"
         },
         {
-          "question": "Periods are used to:",
+          "question": "Full stops are used to:",
           "options": [
             "End statements",
             "Start questions",
@@ -72673,7 +72673,7 @@
           "answer": "A"
         },
         {
-          "question": "Which is correctly capitalized?",
+          "question": "Which is correctly capitalised?",
           "options": [
             "mount everest",
             "Mount Everest",
@@ -72729,12 +72729,12 @@
           "answer": "C"
         },
         {
-          "question": "The group of students are going to the museum tomorrow.",
+          "question": "The leader of the rebels were arrested yesterday.",
           "options": [
-            "group",
-            "are",
-            "students",
-            "museum"
+            "leader",
+            "were",
+            "rebels",
+            "yesterday"
           ],
           "answer": "B"
         },
@@ -72759,10 +72759,10 @@
           "answer": "D"
         },
         {
-          "question": "The news were broadcasted on television at nine o'clock.",
+          "question": "The news were broadcast on television at nine o'clock.",
           "options": [
             "news",
-            "broadcasted",
+            "broadcast",
             "television",
             "were"
           ],
@@ -72829,12 +72829,12 @@
           "answer": "B"
         },
         {
-          "question": "The committee have decided to postpone the meeting indefinitely.",
+          "question": "The cost of these books have gone up sharply this year.",
           "options": [
-            "committee",
+            "cost",
             "have",
-            "decided",
-            "meeting"
+            "books",
+            "sharply"
           ],
           "answer": "B"
         },
@@ -72962,8 +72962,8 @@
           "question": "He doesn't know nothing about the new project.",
           "options": [
             "nothing",
-            "doesn't",
-            "know",
+            "He",
+            "about",
             "project"
           ],
           "answer": "A"
@@ -72972,7 +72972,7 @@
     },
     {
       "week": 26,
-      "topic": "Letter Writing & Email Formats (Formal & Informal)",
+      "topic": "Reading Comprehension: Expository Passage",
       "questions": [
         {
           "question": "What is the main theme of the passage?",
@@ -73220,7 +73220,7 @@
             "Government regulation",
             "Balanced approach",
             "Company policies",
-            "User behavior"
+            "User behaviour"
           ],
           "answer": "B"
         }
@@ -73228,7 +73228,7 @@
     },
     {
       "week": 27,
-      "topic": "Report Writing & Factual Writing",
+      "topic": "Integrated Grammar: Mixed Practice",
       "questions": [
         {
           "question": "Choose the correct form: \"Either the manager or his assistants ______ responsible.\"",
@@ -73236,16 +73236,16 @@
             "is",
             "are",
             "was",
-            "were"
+            "be"
           ],
           "answer": "B"
         },
         {
           "question": "Fill in the blank: \"I wish I ______ more time yesterday.\"",
           "options": [
-            "had",
+            "had had",
             "have",
-            "has",
+            "has had",
             "having"
           ],
           "answer": "A"
@@ -73304,8 +73304,8 @@
           "question": "Fill the blank: \"______ of the information was accurate.\"",
           "options": [
             "Few",
-            "Little",
-            "Much",
+            "Many",
+            "Several",
             "None"
           ],
           "answer": "D"
@@ -73434,7 +73434,7 @@
           "question": "Choose the correct discourse marker: \"The plan failed; ______, we learned from it.\"",
           "options": [
             "nevertheless",
-            "however",
+            "moreover",
             "therefore",
             "furthermore"
           ],
@@ -73451,17 +73451,17 @@
           "answer": "D"
         },
         {
-          "question": "Select the correct punctuation: \"Hello __ how are you today\"",
+          "question": "Which mark belongs in the blank? \"Hello__ how are you today?\"",
           "options": [
             ".",
-            "?",
             ",",
-            "!"
+            "?",
+            ";"
           ],
           "answer": "B"
         },
         {
-          "question": "Choose the correct transformation: \"Despite being tired, he worked.\"",
+          "question": "Change to a complex sentence: \"Despite being tired, he worked.\"",
           "options": [
             "He was tired but he worked.",
             "He was tired so he worked.",
@@ -73484,7 +73484,7 @@
     },
     {
       "week": 28,
-      "topic": "Notice Writing & Public Announcements",
+      "topic": "Letter & Email Writing Formats",
       "questions": [
         {
           "question": "A formal letter to the editor should begin with:",
@@ -73591,7 +73591,7 @@
           "options": [
             "Respected Sir",
             "Hi there!",
-            "Dear Friend",
+            "Dear Sir or Madam",
             "To Whom It May Concern"
           ],
           "answer": "B"
@@ -73721,8 +73721,8 @@
           "options": [
             "Be very lengthy",
             "Express genuine gratitude",
-            "Demand more favors",
-            "Criticize the giver"
+            "Demand more favours",
+            "Criticise the giver"
           ],
           "answer": "B"
         },
@@ -73996,7 +73996,7 @@
     },
     {
       "week": 30,
-      "topic": "Story Writing & Creative Composition",
+      "topic": "Notice Writing: Format & Content",
       "questions": [
         {
           "question": "A notice should be written in:",
@@ -74034,7 +74034,7 @@
             "Bold and prominent",
             "In small letters",
             "Always underlined",
-            "In different colors"
+            "In different colours"
           ],
           "answer": "A"
         },
@@ -74079,7 +74079,7 @@
           "answer": "B"
         },
         {
-          "question": "The authority issuing a notice appears:",
+          "question": "In a notice, the writer's name and designation appear:",
           "options": [
             "At the end",
             "Never",
@@ -74131,7 +74131,7 @@
         {
           "question": "The signature in a notice is:",
           "options": [
-            "Always required",
+            "Written in the heading",
             "Never needed",
             "Only for informal notices",
             "Required for official notices"
@@ -74252,7 +74252,7 @@
     },
     {
       "week": 31,
-      "topic": "Diary Entry & Personal Reflective Writing",
+      "topic": "Analytical Paragraph: Structure & Objectivity",
       "questions": [
         {
           "question": "An analytical paragraph should:",
@@ -74349,7 +74349,7 @@
           "options": [
             "Avoided entirely",
             "Made when relevant",
-            "Always in favor of one side",
+            "Always in favour of one side",
             "Based on personal preference"
           ],
           "answer": "B"
@@ -74427,7 +74427,7 @@
         {
           "question": "Multiple data sets should be:",
           "options": [
-            "Analyzed separately",
+            "Analysed separately",
             "Mixed randomly",
             "Ignored mostly",
             "Compared and contrasted"
@@ -74508,7 +74508,7 @@
     },
     {
       "week": 32,
-      "topic": "Formal Speech Writing",
+      "topic": "Story Writing: Elements of a Story",
       "questions": [
         {
           "question": "A good story must have:",
@@ -74764,7 +74764,7 @@
     },
     {
       "week": 33,
-      "topic": "Debate Writing & Argumentative Skills",
+      "topic": "Diary Entry Writing",
       "questions": [
         {
           "question": "A diary entry should be written in:",
@@ -75020,7 +75020,7 @@
     },
     {
       "week": 34,
-      "topic": "Reading Comprehension - Literary Texts",
+      "topic": "Speech Writing & Delivery",
       "questions": [
         {
           "question": "A formal speech should begin with:",
@@ -75166,9 +75166,9 @@
           "question": "Repetition in speeches:",
           "options": [
             "Should be avoided always",
-            "Can emphasize key points",
+            "Can emphasise key points",
             "Shows poor preparation",
-            "Is only for emphasis"
+            "Makes the speech shorter"
           ],
           "answer": "B"
         },
@@ -75208,7 +75208,7 @@
             "Read everything verbatim",
             "Maintain natural delivery",
             "Never look at notes",
-            "Memorize word-for-word"
+            "Memorise word-for-word"
           ],
           "answer": "B"
         },
@@ -75276,7 +75276,7 @@
     },
     {
       "week": 35,
-      "topic": "Integrated Writing Skills Assessment",
+      "topic": "Debate Writing & Argumentative Skills",
       "questions": [
         {
           "question": "A debate argument should be:",
@@ -75479,12 +75479,12 @@
           "answer": "C"
         },
         {
-          "question": "Evidence hierarchy places:",
+          "question": "The most convincing evidence in a debate usually comes from:",
           "options": [
-            "Expert evidence highest",
-            "Opinions at top",
-            "Personal experience first",
-            "Emotional appeals highest"
+            "Reliable expert sources",
+            "Personal opinions",
+            "Rumours",
+            "Emotional appeals"
           ],
           "answer": "A"
         },
@@ -76300,10 +76300,10 @@
     },
     {
       "week": 39,
-      "topic": "Vocabulary Building & Word Power",
+      "topic": "Poetic Forms & Literary Devices",
       "questions": [
         {
-          "question": "In poetry, meter refers to:",
+          "question": "In poetry, metre refers to:",
           "options": [
             "Subject matter",
             "Rhyme scheme",
@@ -76345,7 +76345,7 @@
         {
           "question": "Enjambment occurs when:",
           "options": [
-            "Lines end with periods",
+            "Lines end with full stops",
             "Stanzas are separate",
             "Rhymes are perfect",
             "Lines run into each other"
@@ -76556,7 +76556,7 @@
     },
     {
       "week": 40,
-      "topic": "Exam Preparation & Comprehensive Review",
+      "topic": "Reading Skills & Critical Reading",
       "questions": [
         {
           "question": "Context clues help readers:",
@@ -76669,7 +76669,7 @@
           "answer": "A"
         },
         {
-          "question": "Summarizing requires:",
+          "question": "Summarising requires:",
           "options": [
             "Copying exactly",
             "Adding personal opinions",
@@ -76812,7 +76812,7 @@
     },
     {
       "week": 41,
-      "topic": "Finite and Non-Finite Verbs",
+      "topic": "Vocabulary & Word Study Terms",
       "questions": [
         {
           "question": "Etymology studies:",
@@ -76875,7 +76875,7 @@
           "answer": "C"
         },
         {
-          "question": "Homonyms are words that:",
+          "question": "Homophones are words that:",
           "options": [
             "Mean the same",
             "Sound alike but differ in meaning",
@@ -77068,7 +77068,7 @@
     },
     {
       "week": 42,
-      "topic": "Punctuation Rules and Usage",
+      "topic": "Exam Preparation Strategies",
       "questions": [
         {
           "question": "Effective exam preparation requires:",
@@ -77076,7 +77076,7 @@
             "Systematic planning and practice",
             "Last-minute cramming",
             "Only textbook reading",
-            "Memorizing everything"
+            "Memorising everything"
           ],
           "answer": "A"
         },
@@ -77154,8 +77154,8 @@
           "question": "Revision should focus on:",
           "options": [
             "New material only",
-            "Memorizing answers",
-            "Understanding concepts and practicing",
+            "Memorising answers",
+            "Understanding concepts and practising",
             "Random topics"
           ],
           "answer": "C"
@@ -77223,7 +77223,7 @@
         {
           "question": "Answer sheets should be:",
           "options": [
-            "Neat and well-organized",
+            "Neat and well-organised",
             "Messy",
             "Very decorative",
             "Filled completely"
@@ -77324,7 +77324,7 @@
     },
     {
       "week": 43,
-      "topic": "Advanced Clause Analysis",
+      "topic": "Finite & Non-Finite Verbs",
       "questions": [
         {
           "question": "\"The singing bird caught my attention.\" Here 'singing' is:",
@@ -77580,7 +77580,7 @@
     },
     {
       "week": 44,
-      "topic": "Gap Filling - Integrated Grammar",
+      "topic": "Punctuation Revision incl. Ellipsis & Brackets",
       "questions": [
         {
           "question": "Which sentence is correctly punctuated?",
@@ -77603,7 +77603,7 @@
           "answer": "A"
         },
         {
-          "question": "Which is correctly capitalized?",
+          "question": "Which is correctly capitalised?",
           "options": [
             "i went to Delhi.",
             "I went to Delhi.",
@@ -77673,12 +77673,12 @@
           "answer": "B"
         },
         {
-          "question": "Which is correct?",
+          "question": "Which is correctly punctuated?",
           "options": [
-            "Dr. Smith is here",
-            "Dr Smith is here",
-            "dr. Smith is here",
-            "Dr. smith is here"
+            "The girls' hostel is near the gate.",
+            "The girls hostel' is near the gate.",
+            "The girl's' hostel is near the gate.",
+            "The girls's hostel is near the gate."
           ],
           "answer": "A"
         },
@@ -77743,7 +77743,7 @@
           "answer": "C"
         },
         {
-          "question": "Which needs capitalization?",
+          "question": "Which is correctly capitalised?",
           "options": [
             "mount everest",
             "Mount everest",
@@ -77773,7 +77773,7 @@
           "answer": "B"
         },
         {
-          "question": "Periods end:",
+          "question": "Full stops end:",
           "options": [
             "Questions",
             "Exclamations",
@@ -77836,7 +77836,7 @@
     },
     {
       "week": 45,
-      "topic": "Editing and Error Correction",
+      "topic": "Clause Analysis: Noun, Adjective & Adverb",
       "questions": [
         {
           "question": "\"What he said was true.\" - 'What he said' is:",
@@ -78063,8 +78063,8 @@
           "options": [
             "Place",
             "Manner",
-            "Time and reason",
-            "Condition only"
+            "Reason",
+            "Condition"
           ],
           "answer": "C"
         },
@@ -78348,7 +78348,7 @@
     },
     {
       "week": 47,
-      "topic": "Prepositions and Usage",
+      "topic": "Editing: Error Identification (Revision)",
       "questions": [
         {
           "question": "The number of students have increased this year.",
@@ -78411,7 +78411,7 @@
           "answer": "B"
         },
         {
-          "question": "The teacher with her students are going on trip.",
+          "question": "The teacher with her students are going on a trip.",
           "options": [
             "teacher",
             "are",
@@ -78461,7 +78461,7 @@
           "answer": "A"
         },
         {
-          "question": "I have bought some new furnitures for room.",
+          "question": "I have bought some new furnitures for my room.",
           "options": [
             "bought",
             "new",
@@ -78491,22 +78491,22 @@
           "answer": "D"
         },
         {
-          "question": "The news were broadcasted at nine o'clock sharp.",
+          "question": "The news were broadcast at nine o'clock sharp.",
           "options": [
             "were",
             "news",
-            "broadcasted",
+            "broadcast",
             "o'clock"
           ],
           "answer": "A"
         },
         {
-          "question": "I am interested to learn more about subject.",
+          "question": "He was absent in the class yesterday.",
           "options": [
-            "interested",
-            "learn",
-            "to",
-            "subject"
+            "He",
+            "was",
+            "in",
+            "yesterday"
           ],
           "answer": "C"
         },
@@ -78521,17 +78521,17 @@
           "answer": "B"
         },
         {
-          "question": "The committee have decided to postpone the meeting.",
+          "question": "The quality of these apples are poor.",
           "options": [
-            "have",
-            "committee",
-            "decided",
-            "meeting"
+            "are",
+            "quality",
+            "apples",
+            "poor"
           ],
           "answer": "A"
         },
         {
-          "question": "She is elder than her sister by years.",
+          "question": "She is elder than her sister by two years.",
           "options": [
             "than",
             "elder",
@@ -78604,7 +78604,7 @@
     },
     {
       "week": 48,
-      "topic": "Determiners - Advanced Usage",
+      "topic": "Transformation: Voice, Narration & Degrees",
       "questions": [
         {
           "question": "Change to passive: \"The teacher praised the student.\"",
@@ -78737,11 +78737,11 @@
           "answer": "D"
         },
         {
-          "question": "Change to positive: \"No other metal is as useful as iron.\"",
+          "question": "Change to superlative: \"No other metal is as useful as iron.\"",
           "options": [
-            "Iron is more useful than other metals.",
+            "Iron is more useful than any other metal.",
+            "Iron is the most useful of all metals.",
             "Iron is as useful as any other metal.",
-            "Iron is the most useful metal.",
             "Iron is very useful metal."
           ],
           "answer": "B"
@@ -78759,9 +78759,9 @@
         {
           "question": "Change to passive: \"Who broke the glass?\"",
           "options": [
-            "Who was the glass broken by?",
-            "The glass was broken by whom?",
-            "Whom was the glass broken by?",
+            "By whom the glass was broken?",
+            "By whom was the glass break?",
+            "Who broke by the glass?",
             "By whom was the glass broken?"
           ],
           "answer": "D"
@@ -78771,8 +78771,8 @@
           "options": [
             "By working hard, you will succeed.",
             "Work hard and you will succeed.",
-            "Working hard ensures success.",
-            "Hard work leads to success."
+            "If you work hard, success will come.",
+            "You work hard, so you will succeed."
           ],
           "answer": "A"
         },
@@ -78850,7 +78850,7 @@
           "question": "Change to assertive: \"What a wonderful performance it was!\"",
           "options": [
             "Was it a wonderful performance?",
-            "It was a very wonderful performance.",
+            "It was a truly wonderful performance.",
             "It was not a wonderful performance.",
             "How wonderful the performance was!"
           ],
@@ -78860,7 +78860,7 @@
     },
     {
       "week": 49,
-      "topic": "Modal Verbs - Advanced Applications",
+      "topic": "Prepositions of Time, Place & Fixed Phrases",
       "questions": [
         {
           "question": "She is good ______ mathematics and science.",
@@ -78933,7 +78933,7 @@
           "answer": "D"
         },
         {
-          "question": "The book is ______ the shelf in library.",
+          "question": "The book is ______ the shelf in the library.",
           "options": [
             "on",
             "in",
@@ -79003,7 +79003,7 @@
           "answer": "C"
         },
         {
-          "question": "He apologized ______ his rude behavior yesterday.",
+          "question": "He apologised ______ his rude behaviour yesterday.",
           "options": [
             "of",
             "about",
@@ -79018,7 +79018,7 @@
             "in",
             "on",
             "at",
-            "by"
+            "into"
           ],
           "answer": "B"
         },
@@ -79063,7 +79063,7 @@
           "answer": "D"
         },
         {
-          "question": "She is angry ______ her brother's behavior.",
+          "question": "She is angry ______ her brother for breaking her phone.",
           "options": [
             "for",
             "of",
@@ -79093,11 +79093,11 @@
           "answer": "A"
         },
         {
-          "question": "The letter was written ______ blue ink clearly.",
+          "question": "The letter was written ______ blue ink.",
           "options": [
             "on",
             "in",
-            "with",
+            "at",
             "by"
           ],
           "answer": "B"
@@ -79372,13 +79372,13 @@
     },
     {
       "week": 51,
-      "topic": "Reported Speech - Complex Transformations",
+      "topic": "Modals: Deduction, Advice & Requests",
       "questions": [
         {
-          "question": "You ______ have informed me about the meeting.",
+          "question": "You ______ have informed me about the meeting; now I have missed it.",
           "options": [
             "can",
-            "could",
+            "need",
             "would",
             "should"
           ],
@@ -79397,7 +79397,7 @@
         {
           "question": "______ you please help me with this problem?",
           "options": [
-            "Can",
+            "Must",
             "Could",
             "May",
             "Might"
@@ -79405,22 +79405,22 @@
           "answer": "B"
         },
         {
-          "question": "Students ______ not bring mobile phones to class.",
+          "question": "Students ______ not bring mobile phones to class. (school rule)",
           "options": [
-            "can",
+            "could",
             "must",
-            "may",
-            "should"
+            "might",
+            "would"
           ],
           "answer": "B"
         },
         {
-          "question": "She ______ be at home; I saw lights on.",
+          "question": "She ______ be at home; I can see the lights on.",
           "options": [
             "can",
             "must",
-            "may",
-            "should"
+            "need",
+            "would"
           ],
           "answer": "B"
         },
@@ -79428,19 +79428,19 @@
           "question": "You ______ work harder to improve your grades.",
           "options": [
             "ought to",
-            "can",
-            "may",
-            "must"
+            "would",
+            "did",
+            "need"
           ],
           "answer": "A"
         },
         {
           "question": "______ I use your computer for a moment?",
           "options": [
-            "Can",
+            "Will",
             "Must",
             "May",
-            "Should"
+            "Would"
           ],
           "answer": "C"
         },
@@ -79449,18 +79449,18 @@
           "options": [
             "should",
             "can",
-            "may",
-            "must"
+            "need",
+            "ought"
           ],
           "answer": "A"
         },
         {
-          "question": "You ______ not smoke in public places legally.",
+          "question": "By law, you ______ not smoke in public places. (prohibition)",
           "options": [
-            "can",
+            "would",
             "must",
-            "may",
-            "should"
+            "might",
+            "need"
           ],
           "answer": "B"
         },
@@ -79498,7 +79498,7 @@
           "question": "He ______ be lying; his story sounds unbelievable.",
           "options": [
             "can",
-            "may",
+            "need",
             "should",
             "must"
           ],
@@ -79508,18 +79508,18 @@
           "question": "You ______ take an umbrella; it looks cloudy.",
           "options": [
             "should",
-            "can",
-            "may",
-            "must"
+            "would",
+            "did",
+            "need"
           ],
           "answer": "A"
         },
         {
           "question": "______ I borrow your book for the weekend?",
           "options": [
-            "Can",
+            "Will",
             "Must",
-            "Should",
+            "Would",
             "May"
           ],
           "answer": "D"
@@ -79529,28 +79529,28 @@
           "options": [
             "can",
             "must",
-            "may",
-            "should"
+            "need",
+            "ought"
           ],
           "answer": "B"
         },
         {
-          "question": "You ______ not enter without proper authorization here.",
+          "question": "You ______ not enter without proper authorisation here.",
           "options": [
-            "can",
-            "may",
+            "would",
+            "might",
             "must",
-            "should"
+            "need"
           ],
           "answer": "C"
         },
         {
           "question": "He ______ run faster than anyone in school.",
           "options": [
-            "could",
-            "may",
+            "need",
+            "ought",
             "can",
-            "might"
+            "shall"
           ],
           "answer": "C"
         },
@@ -79565,17 +79565,17 @@
           "answer": "D"
         },
         {
-          "question": "Students ______ wear uniforms to school every day.",
+          "question": "Students ______ wear uniforms to school every day. (school rule)",
           "options": [
             "can",
             "must",
-            "may",
-            "should"
+            "might",
+            "would"
           ],
           "answer": "B"
         },
         {
-          "question": "She ______ be telling the truth; she seems honest.",
+          "question": "She ______ be telling the truth; three witnesses have confirmed her story.",
           "options": [
             "can",
             "may",
@@ -79588,19 +79588,19 @@
           "question": "You ______ consult a doctor for persistent headaches.",
           "options": [
             "should",
-            "can",
-            "may",
-            "must"
+            "would",
+            "did",
+            "need"
           ],
           "answer": "A"
         },
         {
-          "question": "______ I suggest an alternative solution to problem?",
+          "question": "______ I suggest an alternative solution to the problem?",
           "options": [
-            "Can",
+            "Need",
             "Must",
             "May",
-            "Should"
+            "Would"
           ],
           "answer": "C"
         },
@@ -79608,7 +79608,7 @@
           "question": "He ______ have been more careful while driving.",
           "options": [
             "can",
-            "could",
+            "need",
             "may",
             "should"
           ],
@@ -79618,9 +79618,9 @@
           "question": "You ______ pay the fine if caught speeding.",
           "options": [
             "must",
-            "can",
-            "may",
-            "should"
+            "would",
+            "did",
+            "might"
           ],
           "answer": "A"
         }
