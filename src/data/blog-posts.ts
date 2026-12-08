@@ -2320,8 +2320,8 @@ Weekly grammar quizzes are backed by science and proven to work. They're not bus
   },
   {
     slug: "score-high-english-board-exams",
-    title: "Tips to Score High in English Exams: Class 10 and Beyond",
-    metaDescription: "Complete guide to scoring well in English exams worldwide. Exam strategies, time management, and tips from successful students to help you get high marks.",
+    title: "How to Score Full Marks in English: Reading, Writing & Grammar Tips",
+    metaDescription: "How to score full marks in English exams, Class 10 and above: answer reading passages, write letters and notices, handle grammar and literature questions, and manage time.",
     keywords: ["english exam tips", "how to score in english", "board exam english preparation", "english exam strategies", "exam tips for students"],
     excerpt: "Scoring 90+ in English exams is possible with the right strategy. This guide reveals exam patterns, time management tips, and preparation strategies from successful students.",
     author: "The Practise Ground Team",
@@ -4553,8 +4553,8 @@ Start practicing today and build your confidence in using prepositions correctly
   },
   {
     slug: "articles-a-an-the-guide",
-    title: "How to Use Articles (A, An, The): Complete Guide",
-    metaDescription: "Master articles in English grammar (a, an, the). Learn when to use each article with clear rules, examples, and exceptions. Perfect for students worldwide.",
+    title: "Articles A, An, The: Rules, Examples and Common Mistakes",
+    metaDescription: "When to use a, an and the: clear rules with examples, when to use no article, the mistakes students make most, and a quick reference chart.",
     keywords: ["articles in english grammar", "when to use a an the", "definite indefinite articles", "article usage rules", "English articles explained"],
     excerpt: "Articles (a, an, the) confuse many students, but the rules are simple once you understand them. This guide explains when and why to use each article with practical examples.",
     author: "The Practise Ground Team",
@@ -13297,8 +13297,8 @@ Practice higher maths with our [Maths Grade 11 quizzes](/quiz/maths/11) and [Mat
   },
   {
     slug: "how-to-score-90-plus-class-12-board-exams",
-    title: "How to Score 90+ in Class 12 Board Exams: Subject-Wise Strategy",
-    metaDescription: "Learn proven strategies to score 90+ in CBSE Class 12 board exams with subject-wise tips for Physics, Chemistry, Biology, Maths, and English including time management advice.",
+    title: "How to Score 90% in Class 12 Board Exams: Subject-Wise Strategy",
+    metaDescription: "How to score 90 percent or more in CBSE Class 12 boards: the marking pattern, high-weightage chapters and a strategy for Physics, Chemistry, Biology, Maths and English.",
     keywords: ["class 12 board exams", "score 90 percent", "CBSE exam tips", "board exam strategy", "class 12 physics tips", "class 12 chemistry tips", "time management board exams", "CBSE marking scheme"],
     excerpt: "A subject-wise strategy guide for scoring 90+ in CBSE Class 12 board exams covering Physics, Chemistry, Biology, Maths, and English with time management tips and marking scheme insights.",
     author: "The Practise Ground Team",

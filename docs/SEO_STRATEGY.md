@@ -29,5 +29,10 @@ Free printable PDFs with QR + "print and pin on your classroom noticeboard" line
 - Active/passive: 12-tense chart, pronoun/modal/question/imperative/two-object rules, factual fixes, practice answers. Parts of speech: multi-role word table, 10-item practice with answers, CTA links.
 - **Title test:** Grade 9 English week pages "‹Topic› Quiz for Class 9 with Answers", Grade 8 control. Review ~1 Jan 2027 (BACKLOG).
 
+## GSC check 9 Dec 2026 (3 months, 7 Sep–6 Dec: 49.2k clicks, 2.56m impressions, CTR 1.9%, pos 4.8)
+- Biggest low-CTR pages are still SERP-answered head terms at position ~1 (trig "sin cos tan" 414k impr 0.1%; letter "formal and informal letter" 353k 0.6%; geometry 146k 0%; active/passive 47k; "types of reactions"). Titles won't move these.
+- Quiz hubs (e.g. /quiz/maths/6 4%, /quiz/science/6 9% at pos 3–5) are normal for position; searches say "class 6", titles say "Grade 6". Fold hubs into the ~1 Jan Class-title decision rather than changing them now.
+- Small title/intent gaps (low volume): class-12 "90 percent" post (0 clicks / ~800 impr), English "full marks" post, articles a/an/the.
+
 ## Measurement dates
 Letter pack GSC 28-day review 8 Dec; image search 15 Dec; Classroom share-click review ~9 Dec; physics numericals/distance/batch 2 about 4 weeks after ship.
