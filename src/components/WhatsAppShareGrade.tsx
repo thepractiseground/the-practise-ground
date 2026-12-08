@@ -18,7 +18,7 @@ export default function WhatsAppShareGrade({ grade, subject, totalQuestions, tot
   };
 
   return (
-    <div className="flex flex-wrap gap-3">
+    <div className="flex flex-wrap justify-center gap-3">
     <button
       onClick={handleShare}
       className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1fb855] text-white font-semibold px-5 py-2.5 rounded-xl transition-colors shadow-sm hover:shadow-md text-sm"

@@ -265,3 +265,7 @@ html .tpg-result > .text-6xl { display: none; }
 
 /* Answer explanation under the cheer line */
 html .tpg-explain { background: #fffbea; border: 2px solid #111; border-radius: 12px; padding: 10px 14px; }
+
+/* Hub page week cards */
+html .tpg-weeknum { background: var(--b-yellow); color: var(--b-ink); border: 2px solid var(--b-ink); font-family: var(--font-space), sans-serif; }
+html main .tpg-weekcard:hover { box-shadow: 0 6px 0 var(--b-ink); }

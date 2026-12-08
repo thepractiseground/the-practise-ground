@@ -1,5 +1,5 @@
 import Link from "next/link";
-import ProgressMark from "@/components/ProgressMark";
+import WeekCard from "@/components/WeekCard";
 import ContinueBanner from "@/components/ContinueBanner";
 import BoardReadiness from "@/components/BoardReadiness";
 import TeacherAssign from "@/components/TeacherAssign";
@@ -98,25 +98,7 @@ export default async function MathsGradePage({ params }: Props) {
               </Link>
             )}
             {weeks.map((w) => (
-              <Link
-                key={w.week}
-                href={`/quiz/maths/${grade}/${w.week}`}
-                className="group bg-white rounded-xl p-4 shadow-sm hover:shadow-md hover:scale-[1.01] transition-all border border-gray-100"
-              >
-                <div className="flex items-center gap-3 mb-2">
-                  <span className={`w-10 h-10 rounded-lg bg-gradient-to-br ${info.color} text-white text-sm font-bold flex items-center justify-center`}>
-                    {w.week}
-                  </span>
-                  <div>
-                    <span className="text-xs text-gray-400">Week {w.week}</span>
-                    <h3 className="text-sm font-semibold text-gray-800 leading-tight group-hover:text-emerald-600 transition-colors">
-                      {w.topic || "Maths Practice"}
-                    </h3>
-                  </div>
-                </div>
-                <p className="text-xs text-gray-500">{w.questions.length} questions</p>
-                <ProgressMark path={`/quiz/maths/${grade}/${w.week}`} />
-              </Link>
+              <WeekCard key={w.week} href={`/quiz/maths/${grade}/${w.week}`} week={w.week} topic={w.topic || "Maths Practice"} count={w.questions.length} />
             ))}
             <TeacherAssign weeks={weeks.map((w) => ({ week: w.week, topic: w.topic }))} basePath={`/quiz/maths/${grade}`} courseLabel={`Grade ${grade} Maths`} />
           </div>
