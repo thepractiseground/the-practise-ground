@@ -182,7 +182,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Foundations",
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Types of Sentences", quizPath: "/quiz/7/1" },
-          { subject: "Maths", quizWeek: 1, topic: "Integers: Multiply", quizPath: "/quiz/maths/7/1" },
+          { subject: "Maths", quizWeek: 31, topic: "Integers - Adding and Subtracting Integers", quizPath: "/quiz/maths/7/31" },
           { subject: "Science", quizWeek: 3, topic: "Acidic, Basic and Neutral Substances", quizPath: "/quiz/science/7/3" },
         ],
       },
@@ -191,7 +191,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Grammar & Fractions",
         subjects: [
           { subject: "English", quizWeek: 5, topic: "Pronouns – Types & Usage", quizPath: "/quiz/7/5" },
-          { subject: "Maths", quizWeek: 4, topic: "Fractions: Divide, Multiply & Decimals", quizPath: "/quiz/maths/7/4" },
+          { subject: "Maths", quizWeek: 24, topic: "Fractions - Multiplying Fractions", quizPath: "/quiz/maths/7/24" },
           { subject: "Science", quizWeek: 7, topic: "Electricity – Cells and Circuits", quizPath: "/quiz/science/7/7" },
         ],
       },
@@ -200,7 +200,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Tenses & Rationals",
         subjects: [
           { subject: "English", quizWeek: 9, topic: "Verb Tenses – Present, Past, Future", quizPath: "/quiz/7/9" },
-          { subject: "Maths", quizWeek: 7, topic: "Rational Numbers: Order", quizPath: "/quiz/maths/7/7" },
+          { subject: "Maths", quizWeek: 7, topic: "Decimals - Tenths, Hundredths and Place Value", quizPath: "/quiz/maths/7/7" },
           { subject: "Science", quizWeek: 11, topic: "Properties of Metals", quizPath: "/quiz/science/7/11" },
         ],
       },
@@ -209,7 +209,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Voice & Algebra",
         subjects: [
           { subject: "English", quizWeek: 17, topic: "Active & Passive Voice", quizPath: "/quiz/7/17" },
-          { subject: "Maths", quizWeek: 13, topic: "Algebra: Simplify", quizPath: "/quiz/maths/7/13" },
+          { subject: "Maths", quizWeek: 11, topic: "Letter-Numbers - Writing Algebraic Expressions", quizPath: "/quiz/maths/7/11" },
           { subject: "Science", quizWeek: 16, topic: "Chemical Changes", quizPath: "/quiz/science/7/16" },
         ],
       },
@@ -218,7 +218,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Speech & Equations",
         subjects: [
           { subject: "English", quizWeek: 18, topic: "Direct & Indirect Speech", quizPath: "/quiz/7/18" },
-          { subject: "Maths", quizWeek: 16, topic: "Equations: One-Step, Two-Step & Both Sides", quizPath: "/quiz/maths/7/16" },
+          { subject: "Maths", quizWeek: 45, topic: "Finding the Unknown - Simple Equations", quizPath: "/quiz/maths/7/45" },
           { subject: "Science", quizWeek: 21, topic: "Heat Transfer – Conduction", quizPath: "/quiz/science/7/21" },
         ],
       },
@@ -227,7 +227,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Clauses & Geometry",
         subjects: [
           { subject: "English", quizWeek: 15, topic: "Phrases & Clauses", quizPath: "/quiz/7/15" },
-          { subject: "Maths", quizWeek: 28, topic: "Triangles: Angles", quizPath: "/quiz/maths/7/28" },
+          { subject: "Maths", quizWeek: 22, topic: "Triangles - The Angle Sum Property", quizPath: "/quiz/maths/7/22" },
           { subject: "Science", quizWeek: 27, topic: "Speed", quizPath: "/quiz/science/7/27" },
         ],
       },
@@ -236,7 +236,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Vocabulary & Percent",
         subjects: [
           { subject: "English", quizWeek: 20, topic: "Vocabulary – Synonyms, Antonyms", quizPath: "/quiz/7/20" },
-          { subject: "Maths", quizWeek: 22, topic: "Percent: Profit, Discount & Interest", quizPath: "/quiz/maths/7/22" },
+          { subject: "Maths", quizWeek: 34, topic: "Common Ground - Common Factors and HCF", quizPath: "/quiz/maths/7/34" },
           { subject: "Science", quizWeek: 33, topic: "Photosynthesis", quizPath: "/quiz/science/7/33" },
         ],
       },
@@ -245,7 +245,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Comprehension & Data",
         subjects: [
           { subject: "English", quizWeek: 26, topic: "Reading Comprehension", quizPath: "/quiz/7/26" },
-          { subject: "Maths", quizWeek: 40, topic: "Data: Probability", quizPath: "/quiz/maths/7/40" },
+          { subject: "Maths", quizWeek: 40, topic: "Data - Mean (Average)", quizPath: "/quiz/maths/7/40" },
           { subject: "Science", quizWeek: 38, topic: "Reflection and Plane Mirrors", quizPath: "/quiz/science/7/38" },
         ],
       },

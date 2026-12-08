@@ -22,7 +22,7 @@ export const MATHS_GRADES = [5, 6, 7, 8, 9, 10, 11, 12] as const;
 export const MATHS_GRADE_INFO: Record<number, { color: string; bgColor: string; ageRange: string; topics: string }> = {
   5:  { color: "from-emerald-300 to-green-400", bgColor: "bg-emerald-400", ageRange: "8-10 years", topics: "Arithmetic, Fractions, Geometry Basics, Patterns" },
   6:  { color: "from-cyan-300 to-teal-400", bgColor: "bg-cyan-400", ageRange: "9-11 years", topics: "Decimals, Ratios, Basic Algebra, Mensuration" },
-  7:  { color: "from-sky-300 to-blue-400", bgColor: "bg-sky-400", ageRange: "10-12 years", topics: "Integers, Fractions & Decimals, Data Handling, Geometry" },
+  7:  { color: "from-sky-300 to-blue-400", bgColor: "bg-sky-400", ageRange: "10-12 years", topics: "Large Numbers, Decimals, Fractions, Integers, Algebra, Triangles, HCF & LCM" },
   8:  { color: "from-violet-300 to-purple-400", bgColor: "bg-violet-400", ageRange: "11-13 years", topics: "Squares & Cubes, Powers, Algebra, Proportion, Percentages, Pythagoras, Area" },
   9:  { color: "from-rose-300 to-red-400", bgColor: "bg-rose-400", ageRange: "13-15 years", topics: "Number Systems, Polynomials, Triangles, Circles, Heron's Formula, Statistics" },
   10: { color: "from-amber-300 to-orange-400", bgColor: "bg-amber-400", ageRange: "14-16 years", topics: "Real Numbers, Quadratic Equations, Statistics, Probability" },
