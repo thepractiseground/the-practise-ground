@@ -11,7 +11,7 @@ type InstallEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{
  * and, when enabled, one anonymous weekly reminder for this subject.
  */
 export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { lens: Lens; grade?: number; subject: string; subjectPath: string }) {
-  const [install, setInstall] = useState<"android" | "ios" | null>(null);
+  const [install, setInstall] = useState<"android" | "ios" | "mac" | null>(null);
   const [remind, setRemind] = useState<"offer" | "done" | null>(null);
   const topic = topicFor(subjectPath, grade, subject);
   const label = grade ? `Grade ${grade} ${subject.replace(/\s*\(.*\)$/, "")}` : subject;
@@ -19,13 +19,30 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
   useEffect(() => {
     const standalone = window.matchMedia?.("(display-mode: standalone)").matches || (navigator as unknown as { standalone?: boolean }).standalone;
     const quizzesDone = Object.keys(readProgress()).length;
+    let onPrompt: (() => void) | undefined;
     if (!standalone && quizzesDone >= 2) {
       const w = window as unknown as { __tpgInstall?: InstallEvent };
-      if (w.__tpgInstall) setInstall("android");
-      else if (/iPhone|iPad|iPod/.test(navigator.userAgent)) setInstall("ios");
-      if (w.__tpgInstall || /iPhone|iPad|iPod/.test(navigator.userAgent)) track("install_prompt_shown", { lens });
+      const ua = navigator.userAgent;
+      // iPadOS 13+ reports itself as a Mac; a touch screen gives it away.
+      const apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      const macSafari = !apple && /Macintosh/.test(ua) && /Safari/.test(ua) && !/Chrome|Chromium|Edg|Firefox|OPR/.test(ua);
+      const kind = w.__tpgInstall ? "android" : apple ? "ios" : macSafari ? "mac" : null;
+      if (kind) {
+        setInstall(kind);
+        track("install_prompt_shown", { lens, kind });
+      } else {
+        // Chrome can fire beforeinstallprompt after this component mounts.
+        onPrompt = () => setTimeout(() => {
+          if ((window as unknown as { __tpgInstall?: InstallEvent }).__tpgInstall) {
+            setInstall("android");
+            track("install_prompt_shown", { lens, kind: "android" });
+          }
+        }, 0);
+        window.addEventListener("beforeinstallprompt", onPrompt);
+      }
     }
     if (pushAvailable() && Notification.permission !== "denied" && !followedTopics().includes(topic)) setRemind("offer");
+    return () => { if (onPrompt) window.removeEventListener("beforeinstallprompt", onPrompt); };
   }, [lens, topic]);
 
   if (!install && !remind) return null;
@@ -79,7 +96,12 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
       )}
       {install === "ios" && (
         <p className="text-brand-navy text-sm">
-          <b>Keep The Practise Ground on your home screen:</b> tap the Share button in Safari, then <b>Add to Home Screen</b>. Your progress is kept safer there too.
+          <b>Keep The Practise Ground on your home screen:</b> tap the Share button (in Safari, or in the browser menu), then <b>Add to Home Screen</b>. The home-screen app keeps its own progress, separate from the browser.
+        </p>
+      )}
+      {install === "mac" && (
+        <p className="text-brand-navy text-sm">
+          <b>Keep The Practise Ground in your Dock:</b> in Safari, choose <b>File → Add to Dock</b>.
         </p>
       )}
     </div>
