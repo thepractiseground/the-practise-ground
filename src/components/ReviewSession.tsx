@@ -2,20 +2,27 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import QuizEngine from "@/components/QuizEngine";
-import { readQueue, toQuestions, type QueueSummary, type ReviewItem } from "@/lib/review";
+import { readQueue, toQuestions, dayNumber, type QueueSummary, type ReviewItem } from "@/lib/review";
 import { track } from "@/lib/progress";
 import type { Lens } from "@/lib/lens";
 
 const SESSION_SIZE = 10;
 
 function groupBySource(items: ReviewItem[]) {
-  const m = new Map<string, { label: string; path: string; n: number }>();
+  const today = dayNumber();
+  const m = new Map<string, { label: string; path: string; n: number; next: number; practised: number }>();
   for (const it of items) {
-    const g = m.get(it.path) ?? { label: it.label, path: it.path, n: 0 };
+    const g = m.get(it.path) ?? { label: it.label, path: it.path, n: 0, next: Infinity, practised: 0 };
     g.n++;
+    g.next = Math.min(g.next, it.due - today);
+    if (it.prac === today) g.practised++;
     m.set(it.path, g);
   }
   return [...m.values()];
+}
+
+function whenText(days: number) {
+  return days <= 0 ? "due now" : days === 1 ? "back tomorrow" : `back in ${days} days`;
 }
 
 export default function ReviewSession() {
@@ -82,6 +89,11 @@ export default function ReviewSession() {
         </div>
       </div>
 
+      <p className="text-sm text-gray-600 mb-5">
+        A question leaves the queue once you get it right on 4 separate review days: tomorrow, then after 3, 7 and 16 days.
+        Practising early helps, but it does not skip a step, because the gaps are what make it stick.
+      </p>
+
       {due > 0 ? (
         <button
           onClick={() => start(queue.due, false)}
@@ -119,8 +131,14 @@ export default function ReviewSession() {
                   onClick={() => track("review_source_click", { path: g.path })}
                   className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-gray-50"
                 >
-                  <span className="text-sm text-gray-800">{g.label}</span>
-                  <span className="text-xs font-semibold text-brand-navy whitespace-nowrap">{g.n} missed · Retake quiz →</span>
+                  <span className="text-sm text-gray-800">
+                    {g.label}
+                    <span className="block text-xs text-gray-500 mt-0.5">
+                      {g.n} {g.n === 1 ? "question" : "questions"} · {whenText(g.next)}
+                      {g.practised > 0 && <span className="text-green-700 font-semibold"> · ✓ {g.practised} practised today</span>}
+                    </span>
+                  </span>
+                  <span className="text-xs font-semibold text-brand-navy whitespace-nowrap">Retake quiz →</span>
                 </Link>
               </li>
             ))}

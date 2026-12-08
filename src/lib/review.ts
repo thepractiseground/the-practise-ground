@@ -27,6 +27,7 @@ export interface ReviewItem {
   box: number;
   due: number; // local day number
   added: number; // local day number
+  prac?: number; // day it was last answered correctly in early practice (schedule unchanged)
 }
 
 type Store = Record<string, ReviewItem>;
@@ -111,7 +112,12 @@ export function recordReviewAnswer(id: string, correct: boolean) {
   const s = read();
   if (!s[id]) return;
   const today = dayNumber();
-  if (correct && s[id].due > today) return;
+  if (correct && s[id].due > today) {
+    // Early practice: note it for the page, but keep the spaced schedule.
+    s[id] = { ...s[id], prac: today };
+    write(s);
+    return;
+  }
   if (correct) promote(s, id, today);
   else s[id] = { ...s[id], box: 0, due: today + INTERVALS[0] };
   write(s);

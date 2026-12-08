@@ -14,7 +14,7 @@ const SEEN_KEY = "tpg_whatsnew_seen";
 const ITEMS: { title: string; text: string; href?: string }[] = [
   { title: "Review queue", text: "Questions you miss come back after 1, 3, 7 and 16 days until they stick.", href: "/review" },
   { title: "Redo what you missed", text: "One tap after any quiz to try only the questions you got wrong." },
-  { title: "Class 11 and 12 Maths, rewritten", text: "Matched to the CBSE 2025–26 syllabus, with an explanation for every answer.", href: "/quiz/maths/12" },
+  { title: "Class 11 and 12 Maths, rewritten", text: "Matched to the CBSE/NCERT 2025–26 syllabus, with an explanation for every answer.", href: "/quiz/maths/12" },
   { title: "Class 10 board readiness", text: "See your Maths and Science readiness by unit marks, and which week gains you the most.", href: "/quiz/maths/10" },
 ];
 const COMING = "Coming next: challenge a friend to the same quiz.";

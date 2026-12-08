@@ -14,8 +14,7 @@ export default function ReviewPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
         <h1 className="text-3xl sm:text-4xl font-bold text-brand-navy mb-2">My review queue</h1>
         <p className="text-gray-600 mb-8">
-          Questions you missed come back after 1 day, then 3, 7 and 16 days. Get one right each time and it leaves the queue as mastered.
-          This is spaced practice, one of the best-proven ways to remember what you learn.
+          Questions you missed come back here after a gap. This is spaced practice, one of the best-proven ways to remember what you learn.
         </p>
         <ReviewSession />
       </div>
