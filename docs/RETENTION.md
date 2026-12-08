@@ -80,3 +80,7 @@ Ari to do:
 
 ## Answer key placement (Dec 2026)
 The server-rendered answer key (`QuizQuestionList`) sits **below** the quiz, labelled "Answer key: check your answers after you finish". It stays in the HTML for indexing (added 19 Nov 2026 for thin-content / "with answers" intent). Never show it to crawlers but hide it from users (cloaking). Judge it with `answer_key_open` vs `quiz_complete`: many opens with `finished_this_visit=false` and `done_before=false` = students reading answers instead of practising.
+
+## Challenge a friend (Dec 2026)
+Result screen card (`ChallengeCard`, `src/lib/challenge.ts`). The challenger's score, time and right/wrong per question travel in the link's `#challenge=1.<score>.<total>.<secs>.<bits>` fragment, so nothing reaches our server and there are no names. The friend sees a yellow "Beat them" bar with a live You vs Friend count, then a head-to-head result and a rematch button. Questions are not shuffled, so both play the same 25 in the same order.
+GA4 events: `challenge_create` / `challenge_rematch` {channel: whatsapp|native|copy}, `challenge_open`, `challenge_complete` {result: win|lose|draw}.

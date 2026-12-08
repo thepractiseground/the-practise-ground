@@ -8,16 +8,16 @@ import { readProgress, track } from "@/lib/progress";
  * least one quiz). Shown once per release, as a small non-blocking card, never
  * to first-time visitors from search. Bump VERSION when the list changes.
  */
-const VERSION = "2026-12-08";
+const VERSION = "2026-12-09";
 const SEEN_KEY = "tpg_whatsnew_seen";
 
 const ITEMS: { title: string; text: string; href?: string }[] = [
+  { title: "New: challenge a friend", text: "Finish any quiz and send it with your score. Your friend gets the same questions, and you both see who won." },
   { title: "Review queue", text: "Questions you miss come back after 1, 3, 7 and 16 days until they stick.", href: "/review" },
-  { title: "Redo what you missed", text: "One tap after any quiz to try only the questions you got wrong." },
   { title: "Class 11 and 12 Maths, rewritten", text: "Matched to the CBSE/NCERT 2025–26 syllabus, with an explanation for every answer.", href: "/quiz/maths/12" },
   { title: "Class 10 board readiness", text: "See your Maths and Science readiness by unit marks, and which week gains you the most.", href: "/quiz/maths/10" },
 ];
-const COMING = "Coming next: challenge a friend to the same quiz.";
+const COMING = "";
 
 export default function WhatsNew() {
   const [open, setOpen] = useState(false);
@@ -91,7 +91,7 @@ export default function WhatsNew() {
           </li>
         ))}
       </ul>
-      <p className="text-sm text-brand-orange font-semibold mb-4">{COMING}</p>
+      {COMING && <p className="text-sm text-brand-orange font-semibold mb-4">{COMING}</p>}
       <button onClick={close} className="w-full bg-brand-navy text-white py-2.5 rounded-xl font-semibold hover:opacity-90">
         Got it
       </button>

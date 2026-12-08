@@ -2,13 +2,14 @@
 import { useState, useCallback, useRef, useEffect } from "react";
 import type { Question } from "@/lib/quiz-data";
 import Link from "next/link";
-import ClassroomShare from "@/components/ClassroomShare";
 import { saveResult, track, markQuizFinished } from "@/lib/progress";
 import { confetti, cheer, badgeFor } from "@/lib/celebrate";
 import Mascot from "@/components/Mascot";
 import { lensFor, isPlayfulLens, type Lens } from "@/lib/lens";
 import { recordQuizAnswer, recordReviewAnswer, readQueue, dayNumber } from "@/lib/review";
 import ReminderPrompt from "@/components/ReminderPrompt";
+import ChallengeCard from "@/components/ChallengeCard";
+import { readChallenge, fmtTime, type Challenge } from "@/lib/challenge";
 
 interface Props {
   questions: Question[];
@@ -58,6 +59,16 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
   const [finished, setFinished] = useState(false);
   const [inARow, setInARow] = useState(0);
   const [saved, setSaved] = useState<{ best: number; previousBest: number | null; attempts: number; streak: number } | null>(null);
+  // A friend's result, when this quiz was opened from a "Challenge a friend" link (#challenge=…).
+  const [challenge, setChallenge] = useState<Challenge | null>(null);
+  useEffect(() => {
+    if (mode !== "quiz") return;
+    const c = readChallenge(window.location.hash, initialQuestions.length);
+    if (c) {
+      setChallenge(c);
+      track("challenge_open", { friend_pct: Math.round((c.score / c.total) * 100), lens });
+    }
+  }, [mode, initialQuestions.length, lens]);
 
   const q = questions[currentQ];
   const optionLabels = ["A", "B", "C", "D"];
@@ -114,6 +125,9 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
         });
         markLearnerWeek(lens);
         setQueueInfo({ added: missed, due: readQueue().due.length });
+        if (challenge) {
+          track("challenge_complete", { result: score > challenge.score ? "win" : score < challenge.score ? "lose" : "draw", score_pct: pct, lens });
+        }
       } else if (mode === "review") {
         const r = saveResult("/review", pct);
         setSaved({ best: r.entry.best, previousBest: null, attempts: r.entry.attempts, streak: r.streak });
@@ -125,7 +139,7 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
       setFinished(true);
       if (playful && pct >= 60) window.setTimeout(() => confetti(null, 60), 150);
     }
-  }, [currentQ, questions.length, score, subject, grade, week, round, mode, lens, playful]);
+  }, [currentQ, questions.length, score, subject, grade, week, round, mode, lens, playful, challenge]);
 
   const startRedo = useCallback(() => {
     const missedQs = round.questions.filter((qq, i) => answers[i] !== qq.answer);
@@ -310,58 +324,28 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
           )}
         </div>
 
+        {mode === "quiz" && challenge && (
+          <ChallengeCard
+            mine={{ score, total: questions.length, secs: elapsed, right: questions.map((qq, i) => answers[i] === qq.answer) }}
+            theirs={challenge}
+            quizPath={sharePath || (subjectPath ? `/quiz/${subjectPath}/${grade}/${week}` : `/quiz/${grade}/${week}`)}
+            shareLabel={quizLabel || `Grade ${grade} ${subject}: ${topic}`}
+            lens={lens}
+            playful={playful}
+          />
+        )}
+
         {mode === "quiz" && <ReminderPrompt lens={lens} grade={grade} subject={subject} subjectPath={subjectPath} />}
 
-        {/* Share Score Card */}
-        {mode === "quiz" && (
-        <div className="bg-gradient-to-r from-green-50 to-emerald-50 border border-green-200 rounded-2xl p-6 sm:p-8 mb-8 text-center">
-          <p className="text-green-800 font-bold text-lg sm:text-xl mb-1">
-            {percentage >= 60 ? "Proud of your score?" : "Challenge a friend!"}
-          </p>
-          <p className="text-green-700 text-sm mb-5">
-            {percentage >= 60
-              ? "Share it with friends and challenge them to beat it!"
-              : "Share this quiz and see who scores higher!"}
-          </p>
-          <div className="flex gap-3 justify-center flex-wrap">
-            <button
-              onClick={() => {
-                const emoji = percentage >= 80 ? "🏆" : percentage >= 60 ? "⭐" : "📚";
-                const shareLabel = quizLabel || `Grade ${grade} ${subject}: ${topic}`;
-                const text = `${emoji} I scored ${score}/${questions.length} (${percentage}%) on ${shareLabel}!\n\nCan you beat my score? Try it free:`;
-                const quizPath = sharePath || (subjectPath ? `/quiz/${subjectPath}/${grade}/${week}` : `/quiz/${grade}/${week}`);
-                const url = `https://wa.me/?text=${encodeURIComponent(text + "\nhttps://www.thepractiseground.in" + quizPath + "?utm_source=whatsapp&utm_medium=social&utm_campaign=quiz_result")}`;
-                window.open(url, "_blank");
-              }}
-              className="bg-green-500 text-white px-5 py-3 rounded-xl font-semibold hover:bg-green-600 transition-colors inline-flex items-center gap-2"
-            >
-              <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor">
-                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-                <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.216l-.252-.149-3.054.801.801-3.054-.149-.252A8 8 0 1112 20z"/>
-              </svg>
-              Share on WhatsApp
-            </button>
-            <button
-              onClick={() => {
-                const quizPath = sharePath || (subjectPath ? `/quiz/${subjectPath}/${grade}/${week}` : `/quiz/${grade}/${week}`);
-                navigator.clipboard.writeText(`https://www.thepractiseground.in${quizPath}`);
-                const btn = document.activeElement as HTMLButtonElement;
-                if (btn) { btn.textContent = "Copied!"; setTimeout(() => { btn.textContent = "Copy Quiz Link"; }, 2000); }
-              }}
-              className="bg-white text-gray-700 border border-gray-300 px-5 py-3 rounded-xl font-semibold hover:bg-gray-50 transition-colors"
-            >
-              Copy Quiz Link
-            </button>
-            <ClassroomShare
-              url={`https://www.thepractiseground.in${sharePath || (subjectPath ? `/quiz/${subjectPath}/${grade}/${week}` : `/quiz/${grade}/${week}`)}`}
-              title={quizLabel || `Grade ${grade} ${subject}: ${topic}`}
-              body={`Free quiz with ${questions.length} questions. Instant results, no sign-up.`}
-              location="quiz_result"
-              className="py-3"
-            />
-          </div>
-        </div>
-
+        {mode === "quiz" && !challenge && (
+          <ChallengeCard
+            mine={{ score, total: questions.length, secs: elapsed, right: questions.map((qq, i) => answers[i] === qq.answer) }}
+            theirs={challenge}
+            quizPath={sharePath || (subjectPath ? `/quiz/${subjectPath}/${grade}/${week}` : `/quiz/${grade}/${week}`)}
+            shareLabel={quizLabel || `Grade ${grade} ${subject}: ${topic}`}
+            lens={lens}
+            playful={playful}
+          />
         )}
 
         {/* Bridge CTA */}
@@ -390,6 +374,16 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
 
   return (
     <div className="max-w-2xl mx-auto">
+      {challenge && round.kind === "main" && (
+        <div className="tpg-challenge-bar flex flex-wrap items-center justify-between gap-2 rounded-xl px-4 py-3 mb-4 text-sm" role="status">
+          <span className="font-semibold">⚔️ Your friend scored {challenge.score}/{challenge.total} in {fmtTime(challenge.secs)}. Beat them!</span>
+          {(currentQ > 0 || showResult) && (
+            <span className="text-xs font-semibold">
+              You {score} · Friend {challenge.right.slice(0, currentQ + (showResult ? 1 : 0)).filter(Boolean).length}
+            </span>
+          )}
+        </div>
+      )}
       {/* Progress */}
       <div className="tpg-progress mb-6">
         <div className="flex justify-between items-center mb-2">

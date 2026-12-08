@@ -290,3 +290,10 @@ html .tpg-hl { color: var(--b-yellow); }
   .tpg-doodles-hub .d1 { left: 3%; top: 3%; }
   .tpg-doodles-hub .d4 { right: 4%; bottom: 6%; }
 }
+
+/* Challenge a friend */
+html .tpg-challenge-bar { background: var(--b-yellow); color: var(--b-ink); border: 2px solid var(--b-ink); box-shadow: 0 3px 0 var(--b-ink); }
+html .tpg-challenge.is-win { background: #f0fdf4; }
+html .tpg-wa-btn { background: #fff; color: #128c4b; border: 2px solid #128c4b; }
+html .tpg-wa-btn:hover { background: #effaf3; }
+html main .tpg-challenge a[href*="classroom.google.com"] { border: 0; box-shadow: none; background: transparent; }
