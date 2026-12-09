@@ -20,7 +20,7 @@ const data = mathsData as MathsGradeData;
 export const MATHS_GRADES = [5, 6, 7, 8, 9, 10, 11, 12] as const;
 
 export const MATHS_GRADE_INFO: Record<number, { color: string; bgColor: string; ageRange: string; topics: string }> = {
-  5:  { color: "from-emerald-300 to-green-400", bgColor: "bg-emerald-400", ageRange: "8-10 years", topics: "Arithmetic, Fractions, Geometry Basics, Patterns" },
+  5:  { color: "from-emerald-300 to-green-400", bgColor: "bg-emerald-400", ageRange: "8-10 years", topics: "5-Digit Numbers, Fractions, Angles, Multiplication, Division, Measurement, Area" },
   6:  { color: "from-cyan-300 to-teal-400", bgColor: "bg-cyan-400", ageRange: "9-11 years", topics: "Patterns, Angles, Number Play, Data, Primes, Area, Fractions, Integers" },
   7:  { color: "from-sky-300 to-blue-400", bgColor: "bg-sky-400", ageRange: "10-12 years", topics: "Large Numbers, Decimals, Fractions, Integers, Algebra, Triangles, HCF & LCM" },
   8:  { color: "from-violet-300 to-purple-400", bgColor: "bg-violet-400", ageRange: "11-13 years", topics: "Squares & Cubes, Powers, Algebra, Proportion, Percentages, Pythagoras, Area" },

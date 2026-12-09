@@ -28,7 +28,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Building Blocks",
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Sentences – Structure & Types", quizPath: "/quiz/5/1" },
-          { subject: "Maths", quizWeek: 1, topic: "Place Value (up to lakhs/millions)", quizPath: "/quiz/maths/5/1" },
+          { subject: "Maths", quizWeek: 1, topic: "Numbers: Place Value up to 99,999", quizPath: "/quiz/maths/5/1" },
           { subject: "Science", quizWeek: 1, topic: "Living and Non-Living Things", quizPath: "/quiz/science/5/1" },
         ],
       },
@@ -37,7 +37,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Words & Numbers",
         subjects: [
           { subject: "English", quizWeek: 2, topic: "Nouns – Types & Number", quizPath: "/quiz/5/2" },
-          { subject: "Maths", quizWeek: 5, topic: "Addition & Subtraction (up to 6 digits)", quizPath: "/quiz/maths/5/5" },
+          { subject: "Maths", quizWeek: 12, topic: "Adding 5-Digit Numbers", quizPath: "/quiz/maths/5/12" },
           { subject: "Science", quizWeek: 6, topic: "Food and Nutrition", quizPath: "/quiz/science/5/6" },
         ],
       },
@@ -46,7 +46,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Action & Operations",
         subjects: [
           { subject: "English", quizWeek: 5, topic: "Verbs – Action, Linking, Tense", quizPath: "/quiz/5/5" },
-          { subject: "Maths", quizWeek: 7, topic: "Multiplication (2-3 digit)", quizPath: "/quiz/maths/5/7" },
+          { subject: "Maths", quizWeek: 21, topic: "Multiplication: Grid & Partial Products", quizPath: "/quiz/maths/5/21" },
           { subject: "Science", quizWeek: 7, topic: "States of Matter", quizPath: "/quiz/science/5/7" },
         ],
       },
@@ -55,7 +55,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Descriptions & Fractions",
         subjects: [
           { subject: "English", quizWeek: 7, topic: "Adjectives – Types & Degrees", quizPath: "/quiz/5/7" },
-          { subject: "Maths", quizWeek: 15, topic: "Fractions (types, equivalence)", quizPath: "/quiz/maths/5/15" },
+          { subject: "Maths", quizWeek: 6, topic: "Fractions: Equivalent Fractions", quizPath: "/quiz/maths/5/6" },
           { subject: "Science", quizWeek: 11, topic: "Force, Work, and Energy", quizPath: "/quiz/science/5/11" },
         ],
       },
@@ -64,7 +64,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Tenses & Decimals",
         subjects: [
           { subject: "English", quizWeek: 6, topic: "Verb Tenses – Present, Past, Future", quizPath: "/quiz/5/6" },
-          { subject: "Maths", quizWeek: 19, topic: "Decimals (place value, comparison)", quizPath: "/quiz/maths/5/19" },
+          { subject: "Maths", quizWeek: 16, topic: "Length: Units & Conversions", quizPath: "/quiz/maths/5/16" },
           { subject: "Science", quizWeek: 13, topic: "Light – Sources, Shadows, Reflection", quizPath: "/quiz/science/5/13" },
         ],
       },
@@ -73,7 +73,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Connections & Geometry",
         subjects: [
           { subject: "English", quizWeek: 14, topic: "Conjunctions", quizPath: "/quiz/5/14" },
-          { subject: "Maths", quizWeek: 23, topic: "Geometry - Lines & Angles", quizPath: "/quiz/maths/5/23" },
+          { subject: "Maths", quizWeek: 10, topic: "Angles as Turns: Types of Angles", quizPath: "/quiz/maths/5/10" },
           { subject: "Science", quizWeek: 17, topic: "The Solar System", quizPath: "/quiz/science/5/17" },
         ],
       },
@@ -82,7 +82,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Vocabulary & Measurement",
         subjects: [
           { subject: "English", quizWeek: 23, topic: "Synonyms & Antonyms", quizPath: "/quiz/5/23" },
-          { subject: "Maths", quizWeek: 29, topic: "Perimeter", quizPath: "/quiz/maths/5/29" },
+          { subject: "Maths", quizWeek: 37, topic: "Perimeter of Rectangles & Squares", quizPath: "/quiz/maths/5/37" },
           { subject: "Science", quizWeek: 21, topic: "Habitats and Ecosystems", quizPath: "/quiz/science/5/21" },
         ],
       },
@@ -91,7 +91,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         theme: "Comprehension & Review",
         subjects: [
           { subject: "English", quizWeek: 37, topic: "Reading Comprehension", quizPath: "/quiz/5/37" },
-          { subject: "Maths", quizWeek: 31, topic: "Area (rectangles, squares)", quizPath: "/quiz/maths/5/31" },
+          { subject: "Maths", quizWeek: 38, topic: "Area of Rectangles", quizPath: "/quiz/maths/5/38" },
           { subject: "Science", quizWeek: 25, topic: "Circulatory System", quizPath: "/quiz/science/5/25" },
         ],
       },

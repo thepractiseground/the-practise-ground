@@ -7,7 +7,7 @@
 ## High priority
 1. **Quiz content gaps found in the Dec 2026 intro rewrite** (intros for all 461 templated weeks rewritten 9 Dec; 800+ flagged questions fixed; 77 labels made to match questions). Still open:
    - **Maths 9 weekly track rewritten (Dec 2026, 52 weeks, CBSE 2025-26 rationalised syllabus).** Follow-up: realign it to the new Ganita Manjari book (in use since Apr 2026: adds Probability, Sequences, Propositions, Algorithms, Data). Reuse the overlapping weeks.
-   - **Maths 8, 7 and 6 weekly tracks rewritten (Dec 2026, 52 weeks each) to the new Ganita Prakash 8, 7 and 6 books.** Maths 6: check w23 (HCF/LCM named) and w25 notch-shape wording. Maths 8/7: check w46 (circle area) and w11/w18/w21 extras against the book when convenient.
+   - **Maths 8, 7 and 6 weekly tracks rewritten (Dec 2026, 52 weeks each) to the new Ganita Prakash 8, 7 and 6 books.** **Maths 5 rewritten (9 Dec 2026) to NCERT Maths Mela 5** (numbers to 99,999, no decimals, angles as turns, no HCF/LCM/Roman numerals). Maths 6: check w23 (HCF/LCM named) and w25 notch-shape wording. Maths 8/7: check w46 (circle area) and w11/w18/w21 extras against the book when convenient.
    - Duplicate English sets: G10 w7/25/47 and w24/44. (English 9, 8, 7 and 6: all copied weeks rewritten Dec 2026; no G5–G8 copies remain.)
    - English 10 labels not yet checked: w15, w18, w20 (clashes with w22), w36–38.
 2. **Exam-season bundles** (Class 10 Maths, Class 12 sciences) before early December.
