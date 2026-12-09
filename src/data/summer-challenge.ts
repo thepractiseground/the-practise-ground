@@ -626,7 +626,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 5,
         theme: "Complex Topics",
         subjects: [
-          { subject: "English", quizWeek: 18, topic: "Notice Writing & Invitation Writing", quizPath: "/quiz/12/18" },
+          { subject: "English", quizWeek: 18, topic: "Notice Writing - Format & Content", quizPath: "/quiz/12/18" },
           { subject: "Maths", quizWeek: 22, topic: "Applications of Derivatives - Local Maxima and Minima (First Derivative Test)", quizPath: "/quiz/maths/12/22" },
           { subject: "Physics", quizWeek: 24, topic: "Ray Optics and Optical Instruments – Refraction and Total Internal Reflection", quizPath: "/quiz/physics/12/24" },
           { subject: "Chemistry", quizWeek: 18, topic: "Coordination Compounds – Werner's Theory and Key Terms", quizPath: "/quiz/chemistry/12/18" },
