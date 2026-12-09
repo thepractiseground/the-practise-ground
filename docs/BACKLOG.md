@@ -35,4 +35,4 @@ Class 6–8 posters; extend in-guide quizzes after data; WhatsApp Channel; short
 - [ ] **Ari:** TPG WhatsApp Channel (later).
 - [ ] 4-week check against docs/RETENTION.md targets (~4 weeks after merge), then 8-week check.
 
-- **Answer-position pattern (found 9 Dec 2026):** weeks written with the scratchpad apply.py pipeline (Maths 5–12 rewrites, English 6–11 rewrites) place the correct option by one fixed 25-letter sequence, rotated by 7 per week. Not visible inside one quiz, but a student comparing weeks could spot it. English 12 now uses a seeded per-week shuffle (balanced A–D). Re-shuffle the other files with the same rule (no content change needed).
+- **Answer-position pattern — fixed 9 Dec 2026:** 1,187 weeks (29,675 questions across Maths, Science, Physics, Chemistry, Biology, English and NCERT Class 9) placed the correct option by one fixed rotated sequence. Options were re-ordered with a seeded, balanced per-week shuffle (question text, options and explanations unchanged; "None of these" options kept last). Any future apply.py must use the seeded shuffle from scratchpad e12/apply.py, not the fixed SEQ.
