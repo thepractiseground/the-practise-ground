@@ -9,6 +9,7 @@ import { lensFor, isPlayfulLens, type Lens } from "@/lib/lens";
 import { recordQuizAnswer, recordReviewAnswer, readQueue, dayNumber } from "@/lib/review";
 import ReminderPrompt from "@/components/ReminderPrompt";
 import ChallengeCard from "@/components/ChallengeCard";
+import UnlockedStrip from "@/components/UnlockedStrip";
 import { readChallenge, fmtTime, type Challenge } from "@/lib/challenge";
 
 interface Props {
@@ -322,6 +323,7 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
               </Link>
             </p>
           )}
+          {mode === "quiz" && <UnlockedStrip lens={lens} grade={grade} subject={subject} subjectPath={subjectPath} />}
         </div>
 
         {mode === "quiz" && challenge && (

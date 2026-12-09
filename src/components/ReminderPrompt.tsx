@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import type { Lens } from "@/lib/lens";
 import { readProgress, track } from "@/lib/progress";
 import { pushAvailable, topicFor, followedTopics, followTopic } from "@/lib/push";
+import { BellIcon, UnlockedPill } from "@/components/UnlockedStrip";
 
 type InstallEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
 
@@ -47,18 +48,25 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
 
   if (!install && !remind) return null;
 
+  const remindHead =
+    lens === "junior" ? "Parents: turn on a weekly practice reminder" : lens === "language" ? `Keep your ${label} going` : "Turn on your weekly reminder";
   const remindText =
     lens === "junior"
-      ? `Parents: get one practice reminder a week for ${label}. No sign-up, and no name, email or phone number is collected.`
+      ? `One reminder a week for ${label}. No sign-up, and no name, email or phone number is collected.`
       : lens === "language"
-      ? `One reminder a week to keep your ${label} going. No sign-up, and nothing that identifies you is stored.`
-      : `Get one reminder a week to practise ${label} and go over the questions you missed. No sign-up, and nothing that identifies you is stored.`;
+      ? "One reminder a week, so you never lose your streak. No sign-up, and nothing that identifies you is stored."
+      : `One nudge a week to practise ${label} and redo the questions you missed. No sign-up, and nothing that identifies you is stored.`;
 
   return (
-    <div className="bg-white border border-gray-200 rounded-2xl p-6 mb-8 text-center shadow-sm">
+    <div id="tpg-remind" className={`${remind ? "tpg-unlocked-card tpg-remind-card" : "bg-white border border-gray-200 shadow-sm"} rounded-2xl p-6 sm:p-8 mb-8 text-center`}>
       {remind === "offer" && (
-        <div className={install ? "mb-5" : ""}>
-          <p className="text-brand-navy font-semibold mb-3">{remindText}</p>
+        <div className={install ? "mb-6" : ""}>
+          <UnlockedPill />
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-2 mb-2">
+            <span className="tpg-unlocked-icon inline-flex items-center justify-center w-10 h-10 rounded-full"><BellIcon className="w-5 h-5" /></span>
+            <p className="text-brand-navy font-bold text-xl sm:text-2xl">{remindHead}</p>
+          </div>
+          <p className="text-gray-700 text-sm sm:text-base mb-4 max-w-xl mx-auto">{remindText}</p>
           <button
             onClick={async () => {
               const hub = window.location.pathname.replace(/\/[^/]+\/?$/, "");
@@ -66,7 +74,7 @@ export default function ReminderPrompt({ lens, grade, subject, subjectPath }: { 
               track("reminder_follow", { lens, topic, ok });
               setRemind(ok ? "done" : null);
             }}
-            className="bg-brand-orange text-white px-6 py-3 rounded-xl font-semibold hover:opacity-85 transition-all"
+            className="bg-brand-orange text-white px-8 py-3 rounded-xl font-bold text-lg hover:opacity-85 transition-all"
           >
             Remind me weekly
           </button>

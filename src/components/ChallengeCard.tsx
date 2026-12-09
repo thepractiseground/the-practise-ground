@@ -2,6 +2,7 @@
 import { useState } from "react";
 import ClassroomShare from "@/components/ClassroomShare";
 import Mascot from "@/components/Mascot";
+import { UnlockedPill } from "@/components/UnlockedStrip";
 import { track } from "@/lib/progress";
 import { challengeUrl, fmtTime, type Challenge } from "@/lib/challenge";
 
@@ -61,7 +62,8 @@ export default function ChallengeCard({ mine, theirs, quizPath, shareLabel, lens
   };
 
   return (
-    <div className={`tpg-challenge bg-white rounded-2xl p-6 sm:p-8 mb-8 text-center ${verdict ? `is-${verdict}` : ""}`}>
+    <div id="tpg-challenge" className={`tpg-challenge ${theirs ? "bg-white" : "tpg-unlocked-card tpg-challenge-card"} rounded-2xl p-6 sm:p-8 mb-8 text-center ${verdict ? `is-${verdict}` : ""}`}>
+      {!theirs && <UnlockedPill />}
       {playful && <div className="flex justify-center mb-2"><Mascot mood={verdict === "lose" ? "think" : "cheer"} size={64} /></div>}
       <p className="text-brand-navy font-bold text-xl sm:text-2xl mb-1">{headline}</p>
       <p className="text-gray-600 text-sm mb-5">{sub}</p>

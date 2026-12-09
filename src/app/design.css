@@ -297,3 +297,17 @@ html .tpg-challenge.is-win { background: #f0fdf4; }
 html .tpg-wa-btn { background: #fff; color: #128c4b; border: 2px solid #128c4b; }
 html .tpg-wa-btn:hover { background: #effaf3; }
 html main .tpg-challenge a[href*="classroom.google.com"] { border: 0; box-shadow: none; background: transparent; }
+
+/* "Unlocked" retention cards on the quiz result (weekly reminder, challenge a friend) */
+html .tpg-unlocked-pill { background: var(--b-navy); color: #fff; }
+html .tpg-unlocked-strip { background: #fff7e8; border: 2px dashed var(--b-yellow); }
+html .tpg-unlocked-chip { background: #fff; color: var(--b-navy); border: 2px solid var(--b-ink); box-shadow: 0 3px 0 var(--b-ink); }
+html .tpg-unlocked-chip:hover { background: #fff1d6; }
+html .tpg-unlocked-card { border: 2px solid var(--b-ink); box-shadow: 0 6px 0 var(--b-ink); }
+html .tpg-remind-card { background: linear-gradient(180deg, #fff1d6 0%, #fffaf0 100%); }
+html .tpg-remind-card .tpg-unlocked-icon { background: var(--b-yellow); color: var(--b-ink); }
+html .tpg-challenge-card { background: linear-gradient(180deg, #e6f6ec 0%, #f7fcf9 100%); }
+@keyframes tpg-unlock-pop { 0% { transform: scale(.96); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  html .tpg-unlocked-strip, html .tpg-unlocked-card { animation: tpg-unlock-pop .45s ease-out both; }
+}

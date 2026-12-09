@@ -84,3 +84,5 @@ The server-rendered answer key (`QuizQuestionList`) sits **below** the quiz, lab
 ## Challenge a friend (Dec 2026)
 Result screen card (`ChallengeCard`, `src/lib/challenge.ts`). The challenger's score, time and right/wrong per question travel in the link's `#challenge=1.<score>.<total>.<secs>.<bits>` fragment, so nothing reaches our server and there are no names. The friend sees a yellow "Beat them" bar with a live You vs Friend count, then a head-to-head result and a rematch button. Questions are not shuffled, so both play the same 25 in the same order.
 GA4 events: `challenge_create` / `challenge_rematch` {channel: whatsapp|native|copy}, `challenge_open`, `challenge_complete` {result: win|lose|draw}.
+
+**"Unlocked" strip (9 Dec 2026):** the quiz result card ends with "You unlocked … by finishing this quiz", with chips that jump to the weekly-reminder and Challenge-a-friend cards (both styled as highlighted "Unlocked" cards). GA4: `unlocked_chip_click` {what: reminder|challenge, lens}. Compare `reminder_follow` and `challenge_create` rates before/after 9 Dec.
