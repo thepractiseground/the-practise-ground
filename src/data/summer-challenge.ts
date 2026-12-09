@@ -335,7 +335,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 1,
         theme: "Foundations",
         subjects: [
-          { subject: "English", quizWeek: 2, topic: "Tenses — Present, Past, Future", quizPath: "/quiz/9/2" },
+          { subject: "English", quizWeek: 3, topic: "Tenses and Sequence of Tenses", quizPath: "/quiz/9/3" },
           { subject: "Maths", quizWeek: 1, topic: "Coordinates - The Cartesian Plane, Axes and Quadrants", quizPath: "/quiz/maths/9/1" },
           { subject: "Science", quizWeek: 1, topic: "Exploration — Thinking Like a Scientist", quizPath: "/quiz/science/9/1" },
         ],
@@ -344,7 +344,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 2,
         theme: "Grammar & Polynomials",
         subjects: [
-          { subject: "English", quizWeek: 5, topic: "Reported Speech", quizPath: "/quiz/9/5" },
+          { subject: "English", quizWeek: 15, topic: "Reported Speech - Statements", quizPath: "/quiz/9/15" },
           { subject: "Maths", quizWeek: 6, topic: "The World of Numbers - Integers, Fractions and Rational Numbers", quizPath: "/quiz/maths/9/6" },
           { subject: "Science", quizWeek: 3, topic: "Cell — The Building Block of Life", quizPath: "/quiz/science/9/3" },
         ],
@@ -353,7 +353,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 3,
         theme: "Voice & Coordinates",
         subjects: [
-          { subject: "English", quizWeek: 10, topic: "Voice (Active and Passive)", quizPath: "/quiz/9/10" },
+          { subject: "English", quizWeek: 10, topic: "Subject-Verb Concord", quizPath: "/quiz/9/10" },
           { subject: "Maths", quizWeek: 10, topic: "Algebraic Identities - Squares of Sums and Differences", quizPath: "/quiz/maths/9/10" },
           { subject: "Science", quizWeek: 7, topic: "Tissues in Action", quizPath: "/quiz/science/9/7" },
         ],
@@ -362,7 +362,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 4,
         theme: "Clauses & Equations",
         subjects: [
-          { subject: "English", quizWeek: 9, topic: "Clauses (Noun, Adjective, Adverb)", quizPath: "/quiz/9/9" },
+          { subject: "English", quizWeek: 29, topic: "Clauses - Noun Clauses", quizPath: "/quiz/9/29" },
           { subject: "Maths", quizWeek: 14, topic: "Circles - Definitions, Symmetry and Chords", quizPath: "/quiz/maths/9/14" },
           { subject: "Science", quizWeek: 10, topic: "Describing Motion", quizPath: "/quiz/science/9/10" },
         ],
@@ -371,7 +371,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 5,
         theme: "Connectors & Triangles",
         subjects: [
-          { subject: "English", quizWeek: 12, topic: "Cohesive Devices", quizPath: "/quiz/9/12" },
+          { subject: "English", quizWeek: 9, topic: "Modals - Ability, Obligation, Permission, Possibility and Advice", quizPath: "/quiz/9/9" },
           { subject: "Maths", quizWeek: 22, topic: "Probability - Randomness and the Probability Scale", quizPath: "/quiz/maths/9/22" },
           { subject: "Science", quizWeek: 14, topic: "Exploring Mixtures", quizPath: "/quiz/science/9/14" },
         ],
@@ -380,7 +380,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 6,
         theme: "Transformation & Circles",
         subjects: [
-          { subject: "English", quizWeek: 21, topic: "Transformation of Sentences", quizPath: "/quiz/9/21" },
+          { subject: "English", quizWeek: 36, topic: "Sentence Transformation", quizPath: "/quiz/9/36" },
           { subject: "Maths", quizWeek: 33, topic: "Data - Weighted Averages and Mixtures", quizPath: "/quiz/maths/9/33" },
           { subject: "Science", quizWeek: 18, topic: "How Forces Affect Motion", quizPath: "/quiz/science/9/18" },
         ],
@@ -389,7 +389,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 7,
         theme: "Vocabulary & Statistics",
         subjects: [
-          { subject: "English", quizWeek: 49, topic: "Synonyms & Antonyms (Revision)", quizPath: "/quiz/9/49" },
+          { subject: "English", quizWeek: 12, topic: "Vocabulary - Synonyms, Antonyms and Words in Context", quizPath: "/quiz/9/12" },
           { subject: "Maths", quizWeek: 41, topic: "Linear Equations - Standard Form and Solutions", quizPath: "/quiz/maths/9/41" },
           { subject: "Science", quizWeek: 22, topic: "Work, Energy and Simple Machines", quizPath: "/quiz/science/9/22" },
         ],
@@ -398,7 +398,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 8,
         theme: "Comprehension & Probability",
         subjects: [
-          { subject: "English", quizWeek: 26, topic: "Reading Comprehension", quizPath: "/quiz/9/26" },
+          { subject: "English", quizWeek: 6, topic: "Reading - Discursive Passages", quizPath: "/quiz/9/6" },
           { subject: "Maths", quizWeek: 20, topic: "Area - Heron's Formula", quizPath: "/quiz/maths/9/20" },
           { subject: "Science", quizWeek: 26, topic: "Journey Inside the Atom", quizPath: "/quiz/science/9/26" },
         ],
