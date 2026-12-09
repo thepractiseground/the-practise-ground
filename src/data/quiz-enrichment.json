@@ -5609,471 +5609,471 @@
     },
     "9": {
       "1": {
-        "introduction": "This week practises sorting numbers into natural numbers, whole numbers, integers, rational numbers and irrational numbers. A rational number can be written as p/q with integers p and q and q ≠ 0, so −7 = −7/1 is rational, while √2 cannot be written this way and is irrational. You will also find rational numbers lying between two given numbers.",
+        "introduction": "This week you use two perpendicular number lines, the x-axis and the y-axis, to fix the position of any point in a plane. Each point is written as (x, y), with the x-coordinate first. The signs tell you the quadrant: for example, (−3, 5) has a negative x-coordinate and a positive y-coordinate, so it lies in Quadrant II.",
         "learningObjectives": [
-          "Classify numbers as natural, whole, integer, rational or irrational",
-          "Write integers and terminating decimals in the form p/q",
-          "Find rational numbers between two given rational numbers",
-          "Identify square roots that are irrational"
+          "Name the axes, origin and coordinates of a point",
+          "Identify the quadrant of a point from its signs",
+          "Recognise points that lie on the x-axis or y-axis",
+          "Describe positions on a plan using coordinates"
         ]
       },
       "2": {
-        "introduction": "This week looks at how the decimal form of a number tells you what kind of number it is. A rational number has a decimal expansion that either terminates, like 7/8 = 0.875, or repeats, like 1/7 = 0.142857142857…; an irrational number's expansion never ends and never repeats. You will also find rational and irrational numbers between two given numbers.",
+        "introduction": "This week you find how far apart two points are on the coordinate plane. Find the shift along the x-axis and the shift along the y-axis, then use the Baudhāyana–Pythagoras theorem: from (3, 4) to (7, 1) the shifts are 4 and 3, so the distance is √(4² + 3²) = 5 units. You will use this to test shapes, circles and straight lines.",
+        "learningObjectives": [
+          "Find distances between points on a line parallel to an axis",
+          "Use the distance formula for any two points",
+          "Use distances to classify triangles and check collinearity",
+          "Solve map and screen problems using distances"
+        ]
+      },
+      "3": {
+        "introduction": "This week you find the midpoint of a segment and work with shapes drawn on the coordinate plane. The midpoint is found by averaging the coordinates: the midpoint of (2, 6) and (8, 10) is ((2 + 8)/2, (6 + 10)/2) = (5, 8). You will also find missing vertices, areas and centres of figures from their coordinates.",
+        "learningObjectives": [
+          "Find the midpoint of a segment from its endpoints",
+          "Find a missing endpoint when the midpoint is known",
+          "Identify shapes formed by joining plotted points",
+          "Find lengths and areas of figures on the plane"
+        ]
+      },
+      "4": {
+        "introduction": "This week you meet polynomials in one variable, their degree and coefficients, and focus on linear polynomials such as 2n − 1. In a linear pattern the difference between consecutive terms stays the same: a club charging ₹200 plus ₹50 per match gives ₹250, ₹300, ₹350, …, which is 200 + 50m. You will also model linear growth and decay.",
+        "learningObjectives": [
+          "Find the degree, coefficients and constant term of a polynomial",
+          "Evaluate a polynomial for a given value of the variable",
+          "Write the rule for a linear pattern from its terms",
+          "Model linear growth and decay in everyday situations"
+        ]
+      },
+      "5": {
+        "introduction": "This week you work with linear relationships of the form y = ax + b and their straight-line graphs. Here a is the slope and b is the y-intercept: y = 3x − 2 has slope 3 and cuts the y-axis at (0, −2). You will find a and b from two known values, and compare lines that are steeper, less steep or parallel.",
+        "learningObjectives": [
+          "Read the slope and y-intercept of y = ax + b",
+          "Check whether a point lies on a given line",
+          "Find a linear relationship from two pairs of values",
+          "Compare lines using their slopes and y-intercepts"
+        ]
+      },
+      "6": {
+        "introduction": "This week you practise arithmetic with integers and rational numbers, using Brahmagupta's rules of fortunes and debts: a debt times a debt is a fortune, so (−3) × (−4) = 12. A rational number is any number p/q with integers p and q and q ≠ 0. You will add, subtract, multiply and divide rationals and place them on the number line.",
+        "learningObjectives": [
+          "Apply Brahmagupta's rules for operations with integers",
+          "Add, subtract, multiply and divide rational numbers",
+          "Represent rational numbers and distances on a number line",
+          "Find rational numbers between two given rationals"
+        ]
+      },
+      "7": {
+        "introduction": "This week you meet numbers that cannot be written as p/q, such as √2 and π. You follow the proof by contradiction that √2 is irrational: assume √2 = p/q in lowest terms, show that p and q must both be even, and reach a contradiction. You will also construct lengths like √2 and √5 on the number line.",
+        "learningObjectives": [
+          "Decide whether a square root is rational or irrational",
+          "Explain each step of the proof that √2 is irrational",
+          "Construct irrational lengths using right-angled triangles",
+          "Distinguish π from its rational approximations"
+        ]
+      },
+      "8": {
+        "introduction": "This week looks at how the decimal form of a number tells you what kind of number it is. A rational number p/q in lowest terms terminates when q has no prime factors other than 2 and 5, like 3/20 = 0.15, and otherwise repeats; an irrational number's expansion never ends and never repeats. Together they fill the real number line.",
         "learningObjectives": [
           "Find the decimal expansion of a rational number",
-          "Tell terminating and non-terminating recurring decimals apart",
+          "Predict terminating decimals from the denominator's prime factors",
           "Recognise irrational numbers from their decimal expansions",
           "Find rational and irrational numbers between two numbers"
         ]
       },
-      "3": {
-        "introduction": "This week turns repeating decimals back into fractions. Let x equal the decimal, multiply by 10, 100 or 1000 so the repeating block lines up, then subtract: if x = 0.777…, then 10x = 7.777…, so 9x = 7 and x = 7/9. Terminating decimals are simpler, because you write them over a power of 10 and reduce.",
-        "learningObjectives": [
-          "Convert terminating decimals into fractions in lowest terms",
-          "Convert pure recurring decimals into the form p/q",
-          "Convert mixed recurring decimals into the form p/q",
-          "Choose the right power of 10 to multiply by"
-        ]
-      },
-      "4": {
-        "introduction": "This week practises adding, subtracting, multiplying and dividing numbers that contain square roots. Only like surds combine when you add, so 2√3 + 5√3 = 7√3, while the rule √a × √b = √(ab) lets you simplify √12 = 2√3. You will also decide when sums and products of rational and irrational numbers are rational.",
-        "learningObjectives": [
-          "Simplify square roots using √(ab) = √a × √b",
-          "Add and subtract like surds",
-          "Expand products of surds using identities",
-          "Decide whether sums and products are rational or irrational"
-        ]
-      },
-      "5": {
-        "introduction": "This week has two skills. To rationalise a denominator, multiply the top and bottom by a suitable surd or by the conjugate, so 1/(√7 − 2) becomes (√7 + 2)/3. You will also use the laws of exponents for real numbers, such as aᵐ × aⁿ = aᵐ⁺ⁿ and a^(1/n) = ⁿ√a, so 8^(2/3) = (∛8)² = 4.",
-        "learningObjectives": [
-          "Rationalise denominators of the form √a and a ± √b",
-          "Apply the laws of exponents to rational powers",
-          "Evaluate numbers such as 9^(3/2) and 125^(−1/3)",
-          "Simplify expressions using several exponent laws together"
-        ]
-      },
-      "6": {
-        "introduction": "This week practises reading polynomials carefully. In a polynomial in x every power of x is a whole number, and the degree is the highest power, so 5x³ − x + 2 has degree 3 and is a cubic trinomial. You will name terms and coefficients, sort polynomials by degree and number of terms, and spot expressions that are not polynomials.",
-        "learningObjectives": [
-          "Identify the terms and coefficients of a polynomial",
-          "Find the degree of a polynomial",
-          "Classify polynomials by degree and by number of terms",
-          "Decide whether an expression is a polynomial"
-        ]
-      },
-      "7": {
-        "introduction": "This week practises substituting a number into a polynomial and finding its zeroes. If p(x) = x² − 3x + 2, then p(1) = 1 − 3 + 2 = 0, so 1 is a zero of p(x). A linear polynomial ax + b with a ≠ 0 has exactly one zero, x = −b/a, while other polynomials can have several zeroes or none.",
-        "learningObjectives": [
-          "Find the value of a polynomial at a given number",
-          "Check whether a number is a zero of a polynomial",
-          "Find the zero of a linear polynomial",
-          "Use given values or zeroes to find unknown coefficients"
-        ]
-      },
-      "8": {
-        "introduction": "This week uses the Factor Theorem: x − a is a factor of p(x) exactly when p(a) = 0. For example, p(x) = x³ − 1 gives p(1) = 0, so x − 1 is a factor. To test x + a, find p(−a), and to test 2x − 1, find p(1/2). You will also find unknown constants that make a given expression a factor.",
-        "learningObjectives": [
-          "State the Factor Theorem and its converse",
-          "Test whether x − a or x + a is a factor",
-          "Find unknown constants so that an expression is a factor",
-          "Test linear factors of the form ax − b"
-        ]
-      },
       "9": {
-        "introduction": "This week factorises quadratics ax² + bx + c by splitting the middle term. Find two numbers whose sum is b and whose product is ac, then group the terms: for 3x² + 11x + 6, ac = 18 and 9 + 2 = 11, so 3x² + 9x + 2x + 6 = (x + 3)(3x + 2). Expanding your answer is a quick check.",
+        "introduction": "This week turns repeating decimals back into fractions and explores the patterns inside them. Let x equal the decimal, multiply by a power of 10 so the repeating block lines up, then subtract: if x = 0.777…, then 10x = 7.777…, so 9x = 7 and x = 7/9. You will also explore the cyclic number 142857 that comes from 1/7.",
         "learningObjectives": [
-          "Find two numbers with a given sum and product",
-          "Factorise x² + bx + c by splitting the middle term",
-          "Factorise ax² + bx + c when a is not 1",
-          "Check factorisations by expanding the brackets"
+          "Convert pure recurring decimals into the form p/q",
+          "Convert general recurring decimals into the form p/q",
+          "Explain why 0.999… is exactly equal to 1",
+          "Use the cyclic pattern of 1/7 to predict digits"
         ]
       },
       "10": {
-        "introduction": "This week you factorise cubic polynomials by first finding one zero and then splitting the quadratic that is left. For example, p(x) = x³ − 6x² + 11x − 6 gives p(1) = 0, so x − 1 is a factor; dividing leaves x² − 5x + 6 = (x − 2)(x − 3). Try factors of the constant term first.",
+        "introduction": "This week practises the identities (a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b². An identity is true for every value of its variables, so it can expand brackets and square numbers quickly: 29² = (30 − 1)² = 900 − 60 + 1 = 841. Watch the middle term 2ab, which is the part most often forgotten.",
         "learningObjectives": [
-          "Find a zero of a cubic by testing factors",
-          "Divide a cubic by a known linear factor",
-          "Factorise the remaining quadratic by splitting the middle term",
-          "Find unknown coefficients and spot errors in factorisations"
+          "Expand squares of binomials using the two identities",
+          "Square numbers mentally by splitting them into easy parts",
+          "Tell an identity apart from an equation",
+          "Find a² + b² from a sum or difference and product"
         ]
       },
       "11": {
-        "introduction": "This week you use the square and product identities to expand, factorise and calculate quickly. For example, (x + y)² = x² + 2xy + y², so 103² = 100² + 2 × 100 × 3 + 3² = 10609. You will also meet (x + a)(x + b), x² − y² and the square of three terms.",
+        "introduction": "This week practises (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca and the cube identities, such as (a + b)³ = a³ + 3a²b + 3ab² + b³. They speed up arithmetic: 101³ = 1000000 + 30000 + 300 + 1 = 1030301. Also, if x + y + z = 0, then x³ + y³ + z³ = 3xyz.",
         "learningObjectives": [
-          "Expand squares and products using standard identities",
-          "Factorise expressions that match an identity",
-          "Evaluate products of numbers mentally using identities",
-          "Find values like a² + b² from given sums and products"
+          "Expand the square of a sum of three terms",
+          "Expand (a + b)³ and (a − b)³",
+          "Recognise expanded cubes and find the cube's edge",
+          "Find sums of cubes using x³ + y³ + z³ − 3xyz"
         ]
       },
       "12": {
-        "introduction": "This week you work with the cube identities and the special result for x³ + y³ + z³ − 3xyz. For example, (x + y)³ = x³ + y³ + 3xy(x + y), and if x + y + z = 0 then x³ + y³ + z³ = 3xyz, so (−12)³ + 7³ + 5³ = 3 × (−12) × 7 × 5 = −1260.",
+        "introduction": "This week reverses the identities to factorise. Look for a perfect square such as 36x² + 12x + 1 = (6x + 1)², a perfect cube, a difference of squares, or split the middle term: for x² + 11x + 30, find a + b = 11 and ab = 30, giving (x + 5)(x + 6). Take out any common factor first, and expand to check.",
         "learningObjectives": [
-          "Expand cubes of binomials using the cube identities",
-          "Factorise sums and differences of two cubes",
-          "Use x + y + z = 0 to evaluate cube sums",
-          "Factorise expressions of the form x³ + y³ + z³ − 3xyz"
+          "Factorise perfect squares, perfect cubes and differences of squares",
+          "Factorise x² + bx + c using a suitable number pair",
+          "Factorise px² + bx + c by splitting the middle term",
+          "Use factors to find sides of rectangles and squares"
         ]
       },
       "13": {
-        "introduction": "This week you learn how two perpendicular number lines, the x-axis and the y-axis, fix the position of any point in a plane. Each point is written as (x, y), abscissa first. The signs tell you the quadrant: for example, (−3, 5) has a negative x and a positive y, so it lies in Quadrant II.",
+        "introduction": "This week simplifies rational expressions by factorising the numerator and the denominator and cancelling common factors. For example, (x² − 9)/(x² + 5x + 6) = (x − 3)(x + 3)/((x + 2)(x + 3)) = (x − 3)/(x + 2), as long as the denominator is not zero. Only whole factors can be cancelled, never single terms.",
         "learningObjectives": [
-          "Name the axes, origin, abscissa and ordinate of a point",
-          "Identify the quadrant of a point from its signs",
-          "Recognise points that lie on the x-axis or y-axis",
-          "Describe positions in words using coordinates"
+          "Factorise numerators and denominators using identities",
+          "Cancel common factors that are not zero",
+          "Spot invalid cancellations and values where expressions are undefined",
+          "Use simplified expressions to solve measurement problems"
         ]
       },
       "14": {
-        "introduction": "This week you plot points on squared paper and read off the coordinates of points that are already marked. To plot (3, −2), start at the origin, move 3 units right along the x-axis and then 2 units down. You will also join plotted points to make shapes and count units to find lengths and areas.",
+        "introduction": "This week practises what a circle is: the locus of points at a fixed distance from a centre. You will meet its symmetries, circles through two or three points, and the circumcentre of a triangle. Equal chords subtend equal angles at the centre, and the converse holds too: if chords AB and CD are equal and ∠AOB = 64°, then ∠COD = 64°.",
         "learningObjectives": [
-          "Plot points from given coordinates on a grid",
-          "Read the coordinates of points described on a grid",
-          "Join plotted points and identify the figure formed",
-          "Find lengths and areas of figures on a grid"
+          "Describe a circle and a perpendicular bisector as loci",
+          "Identify the symmetries of a circle",
+          "Locate the circumcentre of a triangle",
+          "Use equal chords and equal centre angles"
         ]
       },
       "15": {
-        "introduction": "This week you recognise linear equations in two variables and rewrite them in the standard form ax + by + c = 0, where a and b are not both zero. For example, 2x + 3y = 9.35 becomes 2x + 3y − 9.35 = 0, so a = 2, b = 3 and c = −9.35. You will also turn word statements into equations.",
+        "introduction": "This week practises how a chord relates to the centre. The line from the centre to the midpoint of a chord is perpendicular to it, the perpendicular from the centre bisects it, equal chords are equidistant from the centre, and a longer chord is closer to the centre. With the Baudhāyana–Pythagoras theorem, a chord at distance d in a circle of radius r has length 2√(r² − d²).",
         "learningObjectives": [
-          "Recognise a linear equation in two variables",
-          "Rewrite equations in the form ax + by + c = 0",
-          "Identify the values of a, b and c",
-          "Form linear equations from everyday word statements"
+          "Use the perpendicular from the centre to bisect a chord",
+          "Find chord lengths, radii and distances with Baudhāyana–Pythagoras",
+          "Compare chords by their distances from the centre",
+          "Solve problems on parallel chords and concentric circles"
         ]
       },
       "16": {
-        "introduction": "This week you check whether a pair of values satisfies a linear equation and find new solutions of your own. A solution is an ordered pair (x, y) that makes both sides equal: for x + 2y = 4, the pair (2, 1) works because 2 + 2 × 1 = 4. Every such equation has infinitely many solutions.",
+        "introduction": "This week practises the angles an arc makes. The angle an arc subtends at the centre is double the angle it subtends at any point on the circle outside the arc, so all such angles are equal. A diameter subtends 90° at every other point of the circle. For example, if ∠AOB = 84°, a point C on the major arc gives ∠ACB = 42°.",
         "learningObjectives": [
-          "Check whether an ordered pair satisfies an equation",
-          "Find solutions by choosing a value for one variable",
-          "Find unknown constants from a given solution",
-          "Decide which solutions make sense in real situations"
+          "Distinguish minor and major arcs by their centre angles",
+          "Relate the angle at the centre to the angle on the circle",
+          "Use equal angles subtended by the same arc",
+          "Apply the right angle subtended by a diameter"
         ]
       },
       "17": {
-        "introduction": "This week you meet the starting points Euclid used to build geometry: definitions, axioms and postulates. Axioms are general truths used across mathematics, such as \"things equal to the same thing are equal to one another\", while postulates are specific to geometry, such as \"a circle can be drawn with any centre and any radius\".",
+        "introduction": "This week practises concyclic points, which lie on one circle, and cyclic quadrilaterals. If segment AB subtends equal angles at C and D on the same side of it, then A, B, C and D are concyclic. Opposite angles of a cyclic quadrilateral add up to 180°, and the converse holds: so if ∠B = 64°, then ∠D = 116°.",
         "learningObjectives": [
-          "Recall Euclid's definitions of point, line and surface",
-          "Distinguish between Euclid's axioms and his postulates",
-          "Match everyday situations to the correct Euclid axiom",
-          "Use basic facts about points and lines"
+          "Decide when four points are concyclic",
+          "Use the opposite angles of a cyclic quadrilateral",
+          "Test whether a quadrilateral is cyclic from its angles",
+          "Combine cyclic quadrilaterals with angles in the same arc"
         ]
       },
       "18": {
-        "introduction": "This week you use Euclid's axioms to justify simple results and explore his fifth postulate. For example, if points A, B, C, D lie in order on a line and AC = BD, subtracting BC from both gives AB = CD. The fifth postulate says that if interior angles on one side of a transversal add to less than 180°, the two lines meet on that side.",
+        "introduction": "This week you work with the distance around shapes, from rectangles to circles. For every circle the ratio of circumference to diameter is the same number, π, so C = 2πr. An arc that makes an angle θ° at the centre is θ/360 of the whole circle: with r = 7 cm and θ = 90°, the arc is 2 × 22/7 × 7 ÷ 4 = 11 cm.",
         "learningObjectives": [
-          "Justify results about segments using Euclid's axioms",
-          "Apply the fifth postulate to angles on a transversal",
-          "Use Playfair's axiom about parallel lines",
-          "Explain why mid-points and constructions work"
+          "Find perimeters of rectangles, squares and composite shapes",
+          "Explain why the circumference to diameter ratio is constant",
+          "Calculate circumference and arc length using 2πr × θ/360",
+          "Solve wheel, track and fencing problems involving circles"
         ]
       },
       "19": {
-        "introduction": "This week practises the angle pairs that appear wherever lines meet: complementary and supplementary angles, linear pairs and vertically opposite angles. The key rule is that when a ray stands on a line, the two adjacent angles add up to 180°, so if one is 65°, the other is 115°. You will use this to find unknown angles and solve for x.",
+        "introduction": "This week you find the space inside flat shapes. A rectangle has area length × width, a parallelogram has area base × height, and a triangle has half that: ½ × base × height. For example, a triangle with base 14 cm and height 9 cm has area ½ × 14 × 9 = 63 cm². You will also see why a median splits a triangle into two equal areas.",
         "learningObjectives": [
-          "Find complements, supplements and reflex angles of given angles",
-          "Use the Linear Pair Axiom and its converse",
-          "Apply the fact that vertically opposite angles are equal",
-          "Solve equations for unknown angles at a point"
+          "Calculate areas of rectangles, parallelograms and triangles",
+          "Use base and height correctly, not slant sides",
+          "Apply the median and same-base results to compare areas",
+          "Solve flooring, painting and field problems involving area"
         ]
       },
       "20": {
-        "introduction": "This week is about the eight angles formed when a transversal cuts two parallel lines. Corresponding angles are equal, alternate interior angles are equal, and interior angles on the same side add up to 180°, so if one interior angle is 115°, its partner on the same side is 65°. You will also use these facts in reverse to decide whether two lines are parallel.",
+        "introduction": "This week you find a triangle's area from its three sides alone. First work out the semi-perimeter s = (a + b + c)/2, then use Area = √[s(s − a)(s − b)(s − c)]. For sides 13, 14 and 15 cm, s = 21 cm and the area is √(21 × 8 × 7 × 6) = 84 cm². You also meet Brahmagupta's formula for cyclic 4-gons.",
         "learningObjectives": [
-          "Identify corresponding, alternate and co-interior angles",
-          "Find unknown angles when parallel lines meet a transversal",
-          "Use angle pairs to decide whether two lines are parallel",
-          "Solve equations formed from angle pairs on parallel lines"
+          "Calculate the semi-perimeter of a triangle from its sides",
+          "Apply Heron's formula to find a triangle's area",
+          "Use Brahmagupta's formula for a cyclic 4-gon",
+          "Spot common errors when substituting into Heron's formula"
         ]
       },
       "21": {
-        "introduction": "This week uses the result that lines parallel to the same line are parallel to each other, and applies it to angle problems with a bend between two parallel lines. A useful trick is to draw an extra line through the bend parallel to both: if AB ∥ CD and a path bends at E between them, ∠AEC can be split into two alternate angles and added.",
+        "introduction": "This week you find the area of a circle, A = πr², and of a sector, which is the fraction θ/360 of the whole disc. For example, with π = 22/7 a circle of radius 7 cm has area 154 cm², so a 60° sector of it has area 154 ÷ 6 ≈ 25.67 cm². A segment is a sector minus the triangle cut off by its chord.",
         "learningObjectives": [
-          "Use the theorem on lines parallel to the same line",
-          "Draw a helpful parallel line through a bend point",
-          "Find angles in zig-zag figures between parallel lines",
-          "Explain each step using a named angle property"
+          "Calculate the area of a circle from its radius or circumference",
+          "Find areas of sectors using πr² × θ/360",
+          "Find a segment's area by subtracting a triangle from a sector",
+          "Solve garden, clock and wiper problems involving circular regions"
         ]
       },
       "22": {
-        "introduction": "This week introduces congruent triangles and the SAS rule. Two triangles are congruent if two sides and the angle between them in one are equal to the matching parts of the other. The order of letters matters: if △ABC ≅ △PQR, then A matches P, B matches Q and C matches R, so BC = QR and ∠B = ∠Q.",
+        "introduction": "This week you meet random experiments, where you know every possible outcome but cannot say which one will happen. Probability measures how likely an event is on a scale from 0 (impossible) to 1 (certain). For example, a fair coin gives heads with probability 1/2, an even chance, while rolling a 7 on an ordinary die has probability 0.",
         "learningObjectives": [
-          "Write congruence statements with the correct correspondence of vertices",
-          "Identify the included angle between two given sides",
-          "Prove triangles congruent using the SAS rule",
-          "Use congruence to find equal sides and angles"
+          "Recognise random experiments and their possible outcomes",
+          "Place events on the probability scale from 0 to 1",
+          "Describe likelihood as impossible, less likely, even, more likely or certain",
+          "Calculate simple probabilities when outcomes are equally likely"
         ]
       },
       "23": {
-        "introduction": "This week practises two more congruence rules. ASA says two triangles are congruent if two angles and the side between them match. AAS follows from it: if two angles match, the third angles match too, so any pair of corresponding sides will do. For example, ∠B = ∠Q, BC = QR and ∠C = ∠R give △ABC ≅ △PQR.",
+        "introduction": "This week compares two ways of measuring probability. Experimental probability uses data: if a die lands on 6 in 12 of 60 rolls, the estimate is 12/60 = 1/5. Theoretical probability assumes equally likely outcomes: P(6) = 1/6. With more and more trials, the experimental value tends to get closer to the theoretical one.",
         "learningObjectives": [
-          "Prove triangles congruent using the ASA rule",
-          "Use the AAS rule with a corresponding side",
-          "Explain why AAS follows from ASA",
-          "Find unknown sides and angles after proving congruence"
+          "Calculate experimental probability as a relative frequency",
+          "Calculate theoretical probability for equally likely outcomes",
+          "Use sample data to estimate numbers in a population",
+          "Explain the Law of Large Numbers and the Gambler's Fallacy"
         ]
       },
       "24": {
-        "introduction": "This week practises the two key facts about isosceles triangles. Angles opposite equal sides are equal, and sides opposite equal angles are equal. So in △ABC with AB = AC and ∠B = 50°, ∠C is also 50° and ∠A = 80°. You will also use the bisector of the top angle, which meets the base at right angles and cuts it in half.",
+        "introduction": "This week you list sample spaces, pick out events and use tree diagrams for experiments with more than one step. When two fair coins are tossed, the tree shows S = {HH, HT, TH, TT}, so n(S) = 4. The event 'exactly one head' is {HT, TH}, which gives a probability of 2/4 = 1/2.",
         "learningObjectives": [
-          "Use equal sides to find equal base angles",
-          "Use equal angles to show two sides are equal",
-          "Solve angle and perimeter problems in isosceles triangles",
-          "Reason with the bisector of the vertex angle"
+          "Write the sample space of a random experiment",
+          "Describe an event as a subset of the sample space",
+          "Draw tree diagrams to list outcomes of multi-step experiments",
+          "Calculate probabilities of events from sample spaces and trees"
         ]
       },
       "25": {
-        "introduction": "This week covers the last two congruence rules. By SSS, two triangles are congruent if all three sides of one equal the three sides of the other. By RHS, two right triangles are congruent if their hypotenuses and one other pair of sides are equal. For example, right triangles with hypotenuse 13 cm and a side of 5 cm must be congruent.",
+        "introduction": "This week you describe sequences with rules. An explicit rule gives any term from its position: if tn = 4n + 3, then t5 = 4 × 5 + 3 = 23. A recursive rule gives each term from earlier ones, such as t1 = 4 and tn = tn−1 + 6. You will also test whether a number belongs to a sequence.",
         "learningObjectives": [
-          "Prove triangles congruent using the SSS rule",
-          "Prove right triangles congruent using the RHS rule",
-          "Match vertices correctly from equal sides",
-          "Apply SSS and RHS to kites, ladders and poles"
+          "Find terms of a sequence from an explicit rule",
+          "Generate terms from a recursive rule and its starting terms",
+          "Decide whether a given number is a term of a sequence",
+          "Write explicit and recursive rules for simple patterns"
         ]
       },
       "26": {
-        "introduction": "This week brings together SAS, ASA, AAS, SSS and RHS. The skill is to spot which rule the given facts fit, prove the triangles congruent, and then use CPCT (corresponding parts of congruent triangles) to get new equal sides or angles. For example, once △ABD ≅ △ACD, CPCT gives BD = CD and ∠ADB = ∠ADC.",
+        "introduction": "This week you work with arithmetic progressions (APs), where the same number d is added each time. The nth term is tn = a + (n − 1)d. For example, in 2, 5, 8, 11, … we have a = 2 and d = 3, so t10 = 2 + 9 × 3 = 29. You will also use APs for fares, salaries and savings.",
         "learningObjectives": [
-          "Choose the correct congruence rule from given facts",
-          "Use CPCT to deduce equal sides and angles",
-          "Spot errors in congruence proofs",
-          "Solve multi-step problems using two congruences"
+          "Identify an AP and find its common difference",
+          "Use tn = a + (n − 1)d to find any term",
+          "Find which term of an AP a number is",
+          "Write explicit and recursive rules for APs in real situations"
         ]
       },
       "27": {
-        "introduction": "This week practises the angle sum of a quadrilateral and the family of special quadrilaterals. A diagonal splits any quadrilateral into two triangles, so its four angles add up to 2 × 180° = 360°. If three angles are 80°, 95° and 105°, the fourth must be 360° − 280° = 80°.",
+        "introduction": "This week you add long runs of natural numbers. Writing 1 + 2 + … + n forwards and backwards gives n pairs that each add to n + 1, so the sum is Sn = n(n + 1)/2. For example, 1 + 2 + … + 50 = 50 × 51 ÷ 2 = 1275. You will find sums such as 11 + 12 + … + 30.",
         "learningObjectives": [
-          "Use the 360° angle sum to find missing angles",
-          "Solve angle problems given as ratios or algebraic expressions",
-          "Identify trapeziums, parallelograms, rhombuses, rectangles, squares and kites",
-          "Explain how the special quadrilaterals are related to each other"
+          "Use Sn = n(n + 1)/2 to add natural numbers",
+          "Explain the reverse-and-add method for the sum",
+          "Find sums of consecutive numbers using differences of sums",
+          "Link triangular numbers and odd-number sums to patterns"
         ]
       },
       "28": {
-        "introduction": "This week practises the properties every parallelogram has: a diagonal splits it into two congruent triangles, opposite sides are equal, opposite angles are equal, adjacent angles add to 180° and the diagonals bisect each other. For example, if ∠A = 70° in parallelogram ABCD, then ∠C = 70° and ∠B = ∠D = 110°.",
+        "introduction": "This week you study geometric progressions (GPs), where each term is the previous term multiplied by a fixed common ratio r. The nth term is tn = ar^(n−1). For example, in 7, 21, 63, … we have a = 7 and r = 3, so t5 = 7 × 3⁴ = 567. You will meet GPs in bouncing balls, growing bacteria and the Sierpiński triangle.",
+        "learningObjectives": [
+          "Identify a GP and find its common ratio",
+          "Use tn = ar^(n−1) to find any term",
+          "Write explicit and recursive rules for a GP",
+          "Model growth, decay and fractal patterns with GPs"
+        ]
+      },
+      "29": {
+        "introduction": "This week revises the first four chapters: points and distances on the plane, linear polynomials and their graphs, rational and irrational numbers, and algebraic identities. A typical step is using an identity to calculate: 105 × 95 = (100 + 5)(100 − 5) = 10000 − 25 = 9975. Mixed practice helps you choose the right tool.",
+        "learningObjectives": [
+          "Locate points and find distances and midpoints",
+          "Describe linear patterns with polynomials, slopes and intercepts",
+          "Convert recurring decimals and classify real numbers",
+          "Expand, factorise and simplify using algebraic identities"
+        ]
+      },
+      "30": {
+        "introduction": "This week revises circles, perimeter and area, probability and sequences together. You will use chord and angle facts, arc and sector formulas, Heron's formula, sample spaces and the rules for APs and GPs. For example, an arc of a circle of radius 21 cm with central angle 60° has length 2 × 22/7 × 21 × 60/360 = 22 cm.",
+        "learningObjectives": [
+          "Apply chord, angle and cyclic quadrilateral facts in circles",
+          "Find arc lengths, perimeters and areas of plane figures",
+          "Calculate probabilities using sample spaces and tree diagrams",
+          "Find terms and sums of sequences and progressions"
+        ]
+      },
+      "31": {
+        "introduction": "This week you practise reading statements of the form 'if X then Y', writing their converses 'if Y then X', and testing both. One counterexample is enough to show a statement is false: 'every multiple of 3 is a multiple of 6' fails for 9, which is a multiple of 3 but not of 6.",
+        "learningObjectives": [
+          "Decide whether a sentence is a proposition",
+          "Write the converse of an 'if X then Y' statement",
+          "Find a counterexample that shows a proposition is false",
+          "Judge whether a proposition and its converse are true"
+        ]
+      },
+      "32": {
+        "introduction": "This week you test converses from geometry and number theory. Some converses are true: if the sides of a triangle satisfy a² + b² = c², the triangle is right-angled, so 9, 40, 41 gives a right angle. Others fail: a number divisible by 4 and by 6 need not be divisible by 24, as 12 shows.",
+        "learningObjectives": [
+          "Use the converse of the Baudhāyana–Pythagoras theorem",
+          "Find counterexamples to converses about quadrilaterals and triangles",
+          "Test converses of divisibility and factor statements",
+          "Explain why a converse needs its own proof"
+        ]
+      },
+      "33": {
+        "introduction": "This week you combine averages and mixtures fairly by giving each part its proper weight. The weighted mean is (w₁x₁ + w₂x₂ + … + wₙxₙ) ÷ (w₁ + w₂ + … + wₙ). For example, 300 mL of 10% syrup mixed with 200 mL of 25% syrup gives (30 + 50) ÷ 500 = 16%, not the simple average 17.5%.",
+        "learningObjectives": [
+          "Find the combined average of groups of different sizes",
+          "Calculate the concentration of a mixture",
+          "Apply custom weights to marks and ratings",
+          "Explain when a simple average of averages works"
+        ]
+      },
+      "34": {
+        "introduction": "This week you read and build stacked bar charts, where parts are joined end to end so the full bar shows a total, and 100% stacked bar charts, where every bar has the same length and shows shares. For example, if lighting uses 360 of 1000 units, its segment fills 36% of a 100% bar.",
+        "learningObjectives": [
+          "Read totals and parts from a stacked bar chart",
+          "Convert amounts into percentages for a 100% stacked bar",
+          "Decide which inferences a 100% stacked bar supports",
+          "Choose a suitable chart for a given question"
+        ]
+      },
+      "35": {
+        "introduction": "This week you look at algorithms: step-by-step procedures that always lead to an answer. Column addition is one. Line up the digits from the right, add each column from right to left, and carry 1 when a column adds up to 10 or more. For 473 + 695, the tens give 7 + 9 = 16, so write 6 and carry 1.",
+        "learningObjectives": [
+          "Describe an algorithm as a precise sequence of steps",
+          "Execute the column addition algorithm and track the carry",
+          "Compare the effort of counting with column addition",
+          "Execute the algorithm that lists the divisors of n"
+        ]
+      },
+      "36": {
+        "introduction": "This week you find the gcd of two numbers in several ways, from listing common divisors to Euclid's algorithm. The key fact is gcd(m, n) = gcd(n, m − n), and the faster division form uses remainders: gcd(60, 16) → gcd(16, 12) → gcd(12, 4) → gcd(4, 0), so the gcd is 4.",
+        "learningObjectives": [
+          "Find the gcd by listing common divisors",
+          "Explain how each improvement reduces the work",
+          "Execute Euclid's subtraction algorithm and its stopping rule",
+          "Use the remainder (division) algorithm to find a gcd quickly"
+        ]
+      },
+      "37": {
+        "introduction": "This week practises what exactly counts as a quadrilateral: four points in a plane, no three collinear, with sides that meet only at the vertices. A quadrilateral is convex when every internal angle is less than 180°. Its angles always add up to 360°, so if three angles are 80°, 95° and 105°, the fourth is 80°.",
+        "learningObjectives": [
+          "Decide whether four points and segments form a quadrilateral",
+          "Name sides, angles and diagonals as adjacent or opposite",
+          "Tell convex, non-convex and self-intersecting 4-gons apart",
+          "Use the 360° angle sum to find missing angles"
+        ]
+      },
+      "38": {
+        "introduction": "This week practises the properties every parallelogram has: opposite sides are equal, opposite angles are equal, adjacent angles add up to 180° and the diagonals bisect each other. For example, if ∠A = 70° in parallelogram ABCD, then ∠C = 70° and ∠B = ∠D = 110°. You will also use the extra properties of rectangles, rhombuses and squares.",
         "learningObjectives": [
           "Use equal opposite sides and angles to find unknowns",
           "Apply the fact that adjacent angles are supplementary",
           "Use the bisecting diagonals to find lengths",
-          "Explain the properties using congruent triangles"
-        ]
-      },
-      "29": {
-        "introduction": "This week practises deciding when a quadrilateral must be a parallelogram. It is enough to show any one of these: both pairs of opposite sides equal, both pairs of opposite angles equal, diagonals bisecting each other, or one pair of opposite sides both equal and parallel. For example, if AB ∥ DC and AB = DC, then ABCD is a parallelogram.",
-        "learningObjectives": [
-          "State the conditions that make a quadrilateral a parallelogram",
-          "Choose the right condition to justify a conclusion",
-          "Find unknowns that make a quadrilateral a parallelogram",
-          "Recognise when extra conditions give a rectangle or rhombus"
-        ]
-      },
-      "30": {
-        "introduction": "This week practises the Mid-point Theorem: the segment joining the mid-points of two sides of a triangle is parallel to the third side and half as long. Its converse says a line through the mid-point of one side, parallel to another side, bisects the third side. So if BC = 12 cm, the segment joining the mid-points of AB and AC is 6 cm.",
-        "learningObjectives": [
-          "State the Mid-point Theorem and its converse",
-          "Find lengths and angles using the Mid-point Theorem",
-          "Identify the quadrilateral formed by joining mid-points",
-          "Apply the theorem to trapeziums, parallelograms and right triangles"
-        ]
-      },
-      "31": {
-        "introduction": "This week practises the language of circles (radius, diameter, chord, arc, segment, sector) and the link between chords and the angles they make at the centre. Equal chords of a circle subtend equal angles at the centre, and chords that subtend equal angles at the centre are equal. So if chord AB = chord CD and ∠AOB = 70°, then ∠COD = 70°.",
-        "learningObjectives": [
-          "Use the terms radius, chord, diameter, arc, segment and sector",
-          "Find angles at the centre using equal chords",
-          "Find chord lengths from equal angles at the centre",
-          "Solve angle problems in isosceles triangles formed by radii"
-        ]
-      },
-      "32": {
-        "introduction": "This week practises two linked results: the perpendicular from the centre of a circle to a chord bisects the chord, and the line from the centre to the mid-point of a chord is perpendicular to it. With Pythagoras, they give chords, radii and distances. For a radius of 5 cm and a chord of 8 cm, the distance from the centre is √(25 − 16) = 3 cm.",
-        "learningObjectives": [
-          "State the perpendicular bisector results for a chord",
-          "Find a chord, radius or distance using Pythagoras",
-          "Solve problems on parallel chords and concentric circles",
-          "Explain the results using RHS congruence"
-        ]
-      },
-      "33": {
-        "introduction": "This week practises the result that equal chords of a circle (or of congruent circles) are equidistant from the centre, and its converse: chords equidistant from the centre are equal. For example, if chords AB and CD of one circle are both 10 cm long and AB is 4 cm from the centre, then CD is also 4 cm from the centre.",
-        "learningObjectives": [
-          "State the equal chords and equal distances results",
-          "Find distances and chord lengths in one circle",
-          "Use congruent triangles to prove results about equal chords",
-          "Solve word problems on equal chords and distances"
-        ]
-      },
-      "34": {
-        "introduction": "This week practises how arcs and angles are linked. The angle an arc subtends at the centre is double the angle it subtends at any point on the remaining part of the circle, angles in the same segment are equal, and the angle in a semicircle is 90°. So if ∠AOB = 100°, any point C on the major arc gives ∠ACB = 50°.",
-        "learningObjectives": [
-          "Relate the angle at the centre to the angle at the circle",
-          "Use equal angles in the same segment",
-          "Apply the right angle in a semicircle",
-          "Decide when four points lie on a circle"
-        ]
-      },
-      "35": {
-        "introduction": "This week practises cyclic quadrilaterals, whose four vertices lie on one circle. Each pair of opposite angles adds up to 180°, and if a quadrilateral has a pair of opposite angles adding to 180°, it is cyclic. For example, in cyclic quadrilateral ABCD with ∠A = 70°, the opposite angle ∠C = 110°.",
-        "learningObjectives": [
-          "Use the opposite angles property of cyclic quadrilaterals",
-          "Test whether a quadrilateral is cyclic using its angles",
-          "Combine cyclic quadrilaterals with angles in the same segment",
-          "Identify which special quadrilaterals can be cyclic"
-        ]
-      },
-      "36": {
-        "introduction": "This week you find the area of a triangle when only its three sides are known. First work out the semi-perimeter s = (a + b + c)/2, then use Area = √[s(s − a)(s − b)(s − c)]. For sides 13 cm, 14 cm and 15 cm, s = 21 cm and the area is √(21 × 8 × 7 × 6) = 84 cm².",
-        "learningObjectives": [
-          "Calculate the semi-perimeter of a triangle from its sides",
-          "Apply Heron's formula to find a triangle's area",
-          "Find a missing side from the perimeter before using the formula",
-          "Spot common errors when substituting into Heron's formula"
-        ]
-      },
-      "37": {
-        "introduction": "This week applies Heron's formula to isosceles and equilateral triangles and to everyday shapes such as signboards, plots, tiles and umbrellas. For an equilateral triangle of side a, s = 3a/2 and the formula simplifies to (√3/4)a², so a side of 6 cm gives 9√3 cm². In an isosceles triangle the two equal sides make two brackets equal.",
-        "learningObjectives": [
-          "Apply Heron's formula to isosceles triangles with given sides",
-          "Derive and use the area formula for equilateral triangles",
-          "Solve word problems on signboards, plots and tiles",
-          "Find a missing side from perimeter or area information"
-        ]
-      },
-      "38": {
-        "introduction": "This week uses Heron's formula in longer problems. You may need to find a missing side, split a perimeter in a given ratio, work out a height, or turn an area into a cost. For example, sides in the ratio 3 : 4 : 5 with perimeter 72 m are 18 m, 24 m and 30 m, so s = 36 m and the area is √(36 × 18 × 12 × 6) = 216 m².",
-        "learningObjectives": [
-          "Find the sides from a ratio and perimeter",
-          "Work out a triangle's height from its Heron area",
-          "Convert triangle areas into costs, yields and counts",
-          "Spot errors and limits when using Heron's formula"
+          "Explain why each property holds using parallel lines"
         ]
       },
       "39": {
-        "introduction": "This week finds the curved and total surface areas of a right circular cone. The slant height is l = √(r² + h²), the curved surface area is πrl, and the total surface area of a solid cone adds the base to give πr(l + r). For r = 7 cm and l = 10 cm, the curved surface area is 22/7 × 7 × 10 = 220 cm².",
+        "introduction": "This week practises the converse statements that tell us a quadrilateral is a parallelogram. Any one of these is enough: both pairs of opposite sides equal, both pairs of opposite angles equal, diagonals that bisect each other, or one pair of opposite sides equal and parallel. For example, if AB ∥ DC and AB = DC, then ABCD is a parallelogram.",
         "learningObjectives": [
-          "Calculate slant height from radius and vertical height",
-          "Find the curved surface area of a cone",
-          "Find the total surface area of a solid cone",
-          "Solve problems on tents, caps and conical roofs"
+          "Write the converse of an 'if … then …' statement",
+          "State the tests that prove a quadrilateral is a parallelogram",
+          "Find unknowns that make a quadrilateral a parallelogram",
+          "Decide when extra conditions give a rectangle or rhombus"
         ]
       },
       "40": {
-        "introduction": "This week finds the surface areas of spheres and hemispheres. A sphere of radius r has surface area 4πr²; a hemisphere has curved surface area 2πr², and a solid hemisphere adds its flat circular face to give a total of 3πr². For example, a ball of radius 7 cm has surface area 4 × 22/7 × 49 = 616 cm².",
+        "introduction": "This week practises the Midpoint Theorem: the segment joining the midpoints of two sides of a triangle is parallel to the third side and half as long. So if BC = 12 cm, the segment joining the midpoints of AB and AC is 6 cm. You will also use its converse, the 2 : 1 split of medians at the centroid, and Varignon's parallelogram.",
         "learningObjectives": [
-          "Find the surface area of a sphere",
-          "Distinguish curved and total surface area of a hemisphere",
-          "Find the radius from a given surface area",
-          "Compare surface areas when the radius changes"
+          "State the Midpoint Theorem and its converse",
+          "Find lengths and angles using the Midpoint Theorem",
+          "Use the centroid's 2 : 1 division of each median",
+          "Identify the Varignon parallelogram of a quadrilateral"
         ]
       },
       "41": {
-        "introduction": "This week finds the volume of a right circular cone, which is one-third of the volume of a cylinder with the same base and height: V = (1/3)πr²h. If the slant height is given instead, first find h = √(l² − r²). For r = 7 cm and h = 9 cm, V = 1/3 × 22/7 × 49 × 9 = 462 cm³.",
+        "introduction": "This week practises writing linear equations in two variables in the standard form ax + by + c = 0, where a and b are not both zero, and checking ordered pairs as solutions. For example, 3x + 2y = 12 becomes 3x + 2y − 12 = 0, and (2, 3) is a solution because 3 × 2 + 2 × 3 = 12.",
         "learningObjectives": [
-          "Calculate the volume of a cone from radius and height",
-          "Find the height from the slant height before finding volume",
-          "Convert between cubic centimetres, cubic metres and litres",
-          "Find a missing radius or height from a given volume"
+          "Rewrite equations in the form ax + by + c = 0",
+          "Form linear equations from everyday situations",
+          "Check whether an ordered pair is a solution",
+          "Find unknown constants from a given solution"
         ]
       },
       "42": {
-        "introduction": "This week finds the volumes of spheres and hemispheres. A sphere of radius r has volume (4/3)πr³, and a hemisphere holds exactly half of this, (2/3)πr³. A ball of radius 3 cm has volume 4/3 × π × 27 = 36π cm³. Because the radius is cubed, doubling it makes the volume eight times as large.",
+        "introduction": "This week practises drawing the line of a linear equation and reading its slope. Slope = rise ÷ run = (y₂ − y₁)/(x₂ − x₁), and it is the same for any two points on the line. In the slope-intercept form y = mx + d, m is the slope and the line cuts the y-axis at (0, d); for y = −5x + 3, the slope is −5.",
         "learningObjectives": [
-          "Find the volume of a sphere from its radius",
-          "Find the volume and capacity of a hemisphere",
-          "Find the radius when the volume is known",
-          "Compare volumes when the radius or diameter changes"
+          "Find two points on a line using the axes",
+          "Calculate slope as rise over run",
+          "Read slope and y-intercept from y = mx + d",
+          "Interpret slope in real situations like ramps"
         ]
       },
       "43": {
-        "introduction": "This week mixes surface area and volume problems on cones, spheres and hemispheres. Decide first whether the question is about covering (paint, cloth, leather) or filling (capacity, melting, recasting). For example, a cone of radius 3 cm and height 12 cm has volume 36π cm³, the same as a sphere of radius 3 cm, so one can be recast into the other.",
+        "introduction": "This week practises solving a pair of linear equations by substitution: write one variable in terms of the other from one equation, then put it into the second equation. For x + y = 31 and x − y = 7, the first gives x = 31 − y, so 31 − 2y = 7, y = 12 and x = 19. Always check the answer in both equations.",
         "learningObjectives": [
-          "Decide whether a problem needs surface area or volume",
-          "Choose the correct formula for cones, spheres and hemispheres",
-          "Use equal volumes to solve melting and recasting problems",
-          "Convert between cm³, m³, litres and costs per unit"
+          "Form a pair of linear equations from a situation",
+          "Express one variable in terms of the other",
+          "Solve a pair of equations by substitution",
+          "Check a solution in both equations"
         ]
       },
       "44": {
-        "introduction": "This week practises reading grouped frequency tables, the kind used to draw histograms and frequency polygons. You will find class limits, class sizes and class marks, and make inclusive classes continuous. For example, the class mark of 20–30 is (20 + 30)/2 = 25, and with exclusive classes a value of 30 is counted in 30–40, not in 20–30.",
+        "introduction": "This week practises the elimination method: multiply the equations so that one variable has the same coefficient in both, then add or subtract to remove it. For 3x + 2y = 11 and 2x − 2y = 4, adding gives 5x = 15, so x = 3 and then y = 1. You will also see what it means when both variables disappear.",
         "learningObjectives": [
-          "Identify the lower and upper limits of a class",
-          "Find class sizes and class marks",
-          "Read counts and totals from grouped frequency tables",
-          "Convert inclusive class intervals into exclusive ones"
+          "Choose multipliers that make one pair of coefficients equal",
+          "Add or subtract equations to eliminate a variable",
+          "Solve word problems using the elimination method",
+          "Interpret results such as 0 = 0 or 0 = 5"
         ]
       },
       "45": {
-        "introduction": "This week practises reading and drawing bar graphs and histograms. Bar graphs have bars of equal width with equal gaps, while a histogram has touching rectangles for continuous classes. When class widths differ, adjust each height: for a class 20–40 with frequency 16 and smallest width 10, the height is 16/20 × 10 = 8.",
+        "introduction": "This week practises solving a pair of linear equations by drawing both lines. Intersecting lines give one solution, parallel lines give none and coincident lines give infinitely many. The ratios tell you which case it is: for x − 2y = 4 and 3x − 6y = 10, a₁/a₂ = b₁/b₂ = 1/3 but c₁/c₂ = 2/5, so the lines are parallel.",
         "learningObjectives": [
-          "Read values from bar graphs using the scale",
-          "Draw histograms for continuous grouped frequency tables",
-          "Adjust rectangle heights when class widths are unequal",
-          "Choose between a bar graph and a histogram"
+          "Read the solution of a pair from intersecting lines",
+          "Link intersecting, parallel and coincident lines to solutions",
+          "Use the ratios a₁/a₂, b₁/b₂ and c₁/c₂ to classify pairs",
+          "Find unknown constants for a required number of solutions"
         ]
       },
       "46": {
-        "introduction": "This week practises drawing and reading frequency polygons. Plot each class mark against its frequency, join the points with straight lines, and close the shape by adding an imaginary class with frequency 0 at each end. For classes 10–20 up to 50–60, the polygon starts at (5, 0) and ends at (65, 0).",
+        "introduction": "This week finds how much material covers a solid and how much space it fills. A cuboid has total surface area 2(lw + wh + hl) and volume lwh; a cylinder has curved surface area 2πrh and volume πr²h. For example, a cube of side 6 cm has volume 216 cm³ and surface area 6 × 36 = 216 cm².",
         "learningObjectives": [
-          "Plot points using class marks and frequencies",
-          "Close a polygon with zero-frequency imaginary classes",
-          "Read frequencies and totals from a frequency polygon",
-          "Compare two sets of data using frequency polygons"
+          "Find the surface area and volume of cuboids and cubes",
+          "Find curved and total surface areas of a cylinder",
+          "Calculate the volume of a cylinder and convert to litres",
+          "Compare solids using ratios of areas and volumes"
         ]
       },
       "47": {
-        "introduction": "This week revises real numbers and polynomials together. You will sort rational from irrational numbers, convert recurring decimals, rationalise denominators, use exponent laws, and factorise with identities and the Factor Theorem. For example, (x − 2) is a factor of x² + x − 6 because putting x = 2 gives 4 + 2 − 6 = 0.",
+        "introduction": "This week works with right circular cones and pyramids. A cone's slant height comes from l² = h² + r², its curved surface area is πrl, and its volume is (1/3)πr²h. A pyramid also has volume (1/3) × area of base × height. For example, a cone with r = 6 cm and h = 8 cm has l = 10 cm and CSA = 60π cm².",
         "learningObjectives": [
-          "Classify numbers and convert recurring decimals to p/q",
-          "Simplify surds, exponents and rationalise denominators",
-          "Find values, zeroes and degrees of polynomials",
-          "Factorise polynomials using identities and the Factor Theorem"
+          "Find the slant height of a cone from r and h",
+          "Calculate curved and total surface areas of a cone",
+          "Find volumes of cones and pyramids using one-third rule",
+          "Solve tent, cap and recasting problems with cones"
         ]
       },
       "48": {
-        "introduction": "This week revises the Cartesian plane, linear equations in two variables and Euclid's geometry. You will read and place points, write equations in the form ax + by + c = 0, check solutions, and apply Euclid's axioms and postulates. For example, (2, 3) is a solution of x + 2y = 8 because 2 + 2 × 3 = 8.",
+        "introduction": "This week works with balls, bowls and domes. A sphere of radius r has surface area 4πr² and volume (4/3)πr³; a solid hemisphere has total surface area 3πr² and volume (2/3)πr³. Always halve a diameter first. For example, a sphere of radius 7 cm has surface area 4 × 22/7 × 49 = 616 cm².",
         "learningObjectives": [
-          "Locate points and name their quadrants or axes",
-          "Rewrite linear equations as ax + by + c = 0",
-          "Check and find solutions of linear equations",
-          "Apply Euclid's axioms and postulates to simple situations"
+          "Find surface areas of spheres and hemispheres",
+          "Calculate volumes of spheres and hemispheres",
+          "Use ratios to compare spheres of different radii",
+          "Solve painting, filling and recasting problems with spheres"
         ]
       },
       "49": {
-        "introduction": "This week revises angle facts and triangle congruence. You will use linear pairs, vertically opposite angles, parallel lines with a transversal, the angle sum and exterior angle of a triangle, and the SAS, ASA, AAS, SSS and RHS rules. For example, if AB = AC in △ABC and ∠B = 50°, then ∠C = 50° and ∠A = 80°.",
+        "introduction": "This week mixes surface area and volume problems from daily life, including quick estimates. First decide whether the question is about covering (paint, cloth, leather) or filling (capacity, melting, recasting). For example, a cone of radius 3 cm and height 12 cm has volume 36π cm³, the same as a sphere of radius 3 cm, so one can be recast into the other.",
         "learningObjectives": [
-          "Find angles using linear pairs and vertically opposite angles",
-          "Use parallel lines and transversals to find unknown angles",
-          "Apply the angle sum and exterior angle properties",
-          "Choose the correct congruence rule and use CPCT"
+          "Decide whether a problem needs surface area or volume",
+          "Solve melting and recasting problems between different solids",
+          "Make sensible estimates using volumes and stated assumptions",
+          "Spot and correct formula mistakes in worked solutions"
         ]
       },
       "50": {
-        "introduction": "This week revises the properties of quadrilaterals and circles. You will use the angle sum of a quadrilateral, parallelogram properties, the mid-point theorem, chord facts and cyclic quadrilaterals. For example, a chord 24 cm long in a circle of radius 13 cm is √(13² − 12²) = 5 cm from the centre, because the perpendicular from the centre bisects the chord.",
+        "introduction": "This week revises three ideas: propositions and their converses, weighted averages and stacked bar charts, and step-by-step algorithms such as Euclid's method for the gcd. For example, a 500 mL bowl of lemonade with 10% jaggery mixed with 200 mL at 20% gives (50 + 40) ÷ 700 ≈ 12.9% jaggery, not the simple average 15%.",
         "learningObjectives": [
-          "Use angle and side properties of parallelograms",
-          "Apply the mid-point theorem to find lengths",
-          "Find chord lengths and distances from the centre",
-          "Use angle properties of circles and cyclic quadrilaterals"
+          "Write converses and find counterexamples to false propositions",
+          "Calculate weighted averages and mixture concentrations",
+          "Read stacked and 100% stacked bar charts",
+          "Carry out the addition and Euclid's gcd algorithms"
         ]
       },
       "51": {
-        "introduction": "This week revises Heron's formula and the surface areas and volumes of cones, spheres and hemispheres. Remember that s is half the perimeter: for sides 13, 14 and 15 cm, s = 21 and the area is √(21 × 8 × 7 × 6) = 84 cm². For cones, use the slant height l = √(r² + h²) for surface area.",
+        "introduction": "This week revises quadrilaterals, linear equations and solids together. You will use parallelogram facts and the mid-point theorem, solve pairs of equations, and find areas and volumes. For example, x + y = 10 and x − y = 4 add to give 2x = 14, so x = 7 and y = 3, and the point (7, 3) lies on both lines.",
         "learningObjectives": [
-          "Find areas of triangles using Heron's formula",
-          "Calculate surface areas of cones, spheres and hemispheres",
-          "Calculate volumes of cones, spheres and hemispheres",
-          "Solve word problems involving cost, capacity and scaling"
+          "Apply parallelogram properties and the mid-point theorem",
+          "Find slopes and solve pairs of linear equations",
+          "Decide whether a pair of equations has solutions",
+          "Find surface areas and volumes of common solids"
         ]
       },
       "52": {
-        "introduction": "This week brings the whole year together, with questions from every chapter in mixed order. Read each question carefully and decide which idea it needs before you start. For example, 0.666… + 0.333… = 2/3 + 1/3 = 1, so changing recurring decimals to fractions can make a sum much simpler.",
+        "introduction": "This week mixes questions from the whole year: coordinates, numbers, identities, circles, area, probability, sequences, propositions, data, algorithms, quadrilaterals, linear equations and solids. Read each question carefully and decide which idea it needs before calculating. For example, the 20th term of the AP 3, 7, 11, … is 3 + 19 × 4 = 79.",
         "learningObjectives": [
-          "Choose the right method for mixed questions",
-          "Solve number, algebra and coordinate problems accurately",
-          "Apply geometry facts about lines, triangles and circles",
-          "Use mensuration and statistics in real-life problems"
+          "Choose the right method for a mixed set of problems",
+          "Recall key formulas from geometry, algebra and mensuration",
+          "Apply probability, sequence and averaging ideas to contexts",
+          "Check answers by reasoning about signs, sizes and units"
         ]
       }
     },

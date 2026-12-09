@@ -24,7 +24,7 @@ export const MATHS_GRADE_INFO: Record<number, { color: string; bgColor: string; 
   6:  { color: "from-cyan-300 to-teal-400", bgColor: "bg-cyan-400", ageRange: "9-11 years", topics: "Patterns, Angles, Number Play, Data, Primes, Area, Fractions, Integers" },
   7:  { color: "from-sky-300 to-blue-400", bgColor: "bg-sky-400", ageRange: "10-12 years", topics: "Large Numbers, Decimals, Fractions, Integers, Algebra, Triangles, HCF & LCM" },
   8:  { color: "from-violet-300 to-purple-400", bgColor: "bg-violet-400", ageRange: "11-13 years", topics: "Squares & Cubes, Powers, Algebra, Proportion, Percentages, Pythagoras, Area" },
-  9:  { color: "from-rose-300 to-red-400", bgColor: "bg-rose-400", ageRange: "13-15 years", topics: "Number Systems, Polynomials, Triangles, Circles, Heron's Formula, Statistics" },
+  9:  { color: "from-rose-300 to-red-400", bgColor: "bg-rose-400", ageRange: "13-15 years", topics: "Coordinates, Real Numbers, Identities, Circles, Probability, Sequences, Linear Equations" },
   10: { color: "from-amber-300 to-orange-400", bgColor: "bg-amber-400", ageRange: "14-16 years", topics: "Real Numbers, Quadratic Equations, Statistics, Probability" },
   11: { color: "from-teal-300 to-cyan-400", bgColor: "bg-teal-400", ageRange: "15-17 years", topics: "Sets, Relations, Functions, Trigonometry, Complex Numbers, Linear Programming, Statistics, Probability, Applied Maths" },
   12: { color: "from-indigo-300 to-violet-400", bgColor: "bg-indigo-400", ageRange: "16-18 years", topics: "Relations & Functions, Matrices, Determinants, Calculus, Linear Programming, Probability, Applied Maths" },
