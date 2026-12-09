@@ -22,7 +22,7 @@ function groupBySource(items: ReviewItem[]) {
 }
 
 function whenText(days: number) {
-  return days <= 0 ? "due now" : days === 1 ? "back tomorrow" : `back in ${days} days`;
+  return days <= 0 ? "ready to practise now" : days === 1 ? "ready again tomorrow" : `ready again in ${days} days`;
 }
 
 export default function ReviewSession() {
@@ -122,7 +122,8 @@ export default function ReviewSession() {
 
       {sources.length > 0 && (
         <>
-          <h2 className="text-sm font-bold uppercase tracking-wide text-gray-500 mb-2">Where they came from</h2>
+          <h2 className="text-sm font-bold uppercase tracking-wide text-gray-500 mb-1">Quizzes with questions you missed</h2>
+          <p className="text-xs text-gray-500 mb-3">Each quiz below is where you got these questions wrong. You can retake the whole quiz to try again.</p>
           <ul className="divide-y divide-gray-100 border border-gray-100 rounded-xl">
             {sources.map((g) => (
               <li key={g.path}>
@@ -134,7 +135,7 @@ export default function ReviewSession() {
                   <span className="text-sm text-gray-800">
                     {g.label}
                     <span className="block text-xs text-gray-500 mt-0.5">
-                      {g.n} {g.n === 1 ? "question" : "questions"} · {whenText(g.next)}
+                      {g.n} missed {g.n === 1 ? "question" : "questions"} · {whenText(g.next)}
                       {g.practised > 0 && <span className="text-green-700 font-semibold"> · ✓ {g.practised} practised today</span>}
                     </span>
                   </span>
