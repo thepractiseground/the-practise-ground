@@ -566,7 +566,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 8,
         theme: "Revision & Integration",
         subjects: [
-          { subject: "English", quizWeek: 50, topic: "Albert Einstein at School - Patrick Pringle", quizPath: "/quiz/11/50" },
+          { subject: "English", quizWeek: 50, topic: "Hornbill Prose – Revision: Characters & Themes", quizPath: "/quiz/11/50" },
           { subject: "Maths", quizWeek: 52, topic: "Revision 3 - Conics, 3D Geometry, Limits, Derivatives, Statistics and Probability", quizPath: "/quiz/maths/11/52" },
           { subject: "Physics", quizWeek: 52, topic: "Revision – Final Mixed Quiz", quizPath: "/quiz/physics/11/52" },
           { subject: "Chemistry", quizWeek: 52, topic: "Revision – Final Mixed Quiz", quizPath: "/quiz/chemistry/11/52" },
