@@ -582,7 +582,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 1,
         theme: "Foundation Week",
         subjects: [
-          { subject: "English", quizWeek: 1, topic: "Tenses (Present, Past, Future - All Forms)", quizPath: "/quiz/12/1" },
+          { subject: "English", quizWeek: 1, topic: "Reading – Unseen Literary and Descriptive Passages", quizPath: "/quiz/12/1" },
           { subject: "Maths", quizWeek: 1, topic: "Relations - Types of Relations (empty, universal, reflexive, symmetric, transitive)", quizPath: "/quiz/maths/12/1" },
           { subject: "Physics", quizWeek: 1, topic: "Electric Charges and Fields – Electric Charge and Coulomb's Law", quizPath: "/quiz/physics/12/1" },
           { subject: "Chemistry", quizWeek: 1, topic: "Solutions – Types of Solutions and Expressing Concentration", quizPath: "/quiz/chemistry/12/1" },
@@ -593,7 +593,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 2,
         theme: "Core Concepts",
         subjects: [
-          { subject: "English", quizWeek: 5, topic: "Reported Speech / Indirect Speech", quizPath: "/quiz/12/5" },
+          { subject: "English", quizWeek: 5, topic: "Article and Report Writing – Practice with Cues", quizPath: "/quiz/12/5" },
           { subject: "Maths", quizWeek: 8, topic: "Matrices - Addition and Scalar Multiplication", quizPath: "/quiz/maths/12/8" },
           { subject: "Physics", quizWeek: 7, topic: "Current Electricity – Electric Current, Ohm's Law, Drift Velocity and Mobility", quizPath: "/quiz/physics/12/7" },
           { subject: "Chemistry", quizWeek: 6, topic: "Electrochemistry – The Nernst Equation, Gibbs Energy and Equilibrium Constant", quizPath: "/quiz/chemistry/12/6" },
@@ -604,7 +604,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 3,
         theme: "Advanced Understanding",
         subjects: [
-          { subject: "English", quizWeek: 9, topic: "Sentence Reordering & Transformation", quizPath: "/quiz/12/9" },
+          { subject: "English", quizWeek: 9, topic: "Flamingo Prose – Extract-Based Practice 2", quizPath: "/quiz/12/9" },
           { subject: "Maths", quizWeek: 15, topic: "Continuity and Differentiability - Continuity", quizPath: "/quiz/maths/12/15" },
           { subject: "Physics", quizWeek: 9, topic: "Current Electricity – Kirchhoff's Rules and the Wheatstone Bridge", quizPath: "/quiz/physics/12/9" },
           { subject: "Chemistry", quizWeek: 9, topic: "Chemical Kinetics – Rate of a Reaction and the Rate Law", quizPath: "/quiz/chemistry/12/9" },
