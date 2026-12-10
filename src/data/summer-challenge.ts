@@ -522,7 +522,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         week: 4,
         theme: "Forces & Structures",
         subjects: [
-          { subject: "English", quizWeek: 10, topic: "Error Correction & Editing (CBSE Board Pattern)", quizPath: "/quiz/11/10" },
+          { subject: "English", quizWeek: 10, topic: "Sentence Re-ordering", quizPath: "/quiz/11/10" },
           { subject: "Maths", quizWeek: 23, topic: "Combinations - ⁿCᵣ, Its Properties and Selection Problems", quizPath: "/quiz/maths/11/23" },
           { subject: "Physics", quizWeek: 10, topic: "Laws of Motion – Inertia, Newton's First and Second Laws, Momentum and Impulse", quizPath: "/quiz/physics/11/10" },
           { subject: "Chemistry", quizWeek: 14, topic: "Chemical Bonding – Lewis Structures, the Octet Rule and Ionic Bonding", quizPath: "/quiz/chemistry/11/14" },
