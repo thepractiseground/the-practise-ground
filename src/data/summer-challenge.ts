@@ -106,7 +106,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 1, topic: "Sentences & Sentence Structure", quizPath: "/quiz/6/1" },
           { subject: "Maths", quizWeek: 41, topic: "Integers: Negative Numbers & Number Line", quizPath: "/quiz/maths/6/41" },
-          { subject: "Science", quizWeek: 2, topic: "Components of Food", quizPath: "/quiz/science/6/2" },
+          { subject: "Science", quizWeek: 20, topic: "Mindful Eating — Food and Its Components", quizPath: "/quiz/science/6/20" },
         ],
       },
       {
@@ -115,7 +115,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 3, topic: "Nouns", quizPath: "/quiz/6/3" },
           { subject: "Maths", quizWeek: 1, topic: "Patterns: Number Sequences", quizPath: "/quiz/maths/6/1" },
-          { subject: "Science", quizWeek: 7, topic: "Getting to Know Plants", quizPath: "/quiz/science/6/7" },
+          { subject: "Science", quizWeek: 18, topic: "Diversity in the Living World — Grouping Plants", quizPath: "/quiz/science/6/18" },
         ],
       },
       {
@@ -142,7 +142,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 7, topic: "Subject-Verb Agreement", quizPath: "/quiz/6/7" },
           { subject: "Maths", quizWeek: 19, topic: "Prime Time: Factors & Multiples", quizPath: "/quiz/maths/6/19" },
-          { subject: "Science", quizWeek: 12, topic: "Electricity and Circuits", quizPath: "/quiz/science/6/12" },
+          { subject: "Science", quizWeek: 24, topic: "Exploring Magnets — Magnetic Materials and Poles", quizPath: "/quiz/science/6/24" },
         ],
       },
       {
