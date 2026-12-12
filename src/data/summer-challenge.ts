@@ -133,7 +133,7 @@ export const SUMMER_CHALLENGE: Record<number, GradeChallenge> = {
         subjects: [
           { subject: "English", quizWeek: 6, topic: "Verb Tenses – Present, Past, Future", quizPath: "/quiz/6/6" },
           { subject: "Maths", quizWeek: 11, topic: "Number Play: Place Value & Large Numbers", quizPath: "/quiz/maths/6/11" },
-          { subject: "Science", quizWeek: 11, topic: "Light, Shadows and Reflections", quizPath: "/quiz/science/6/11" },
+          { subject: "Science", quizWeek: 37, topic: "Methods of Separation — Handpicking, Threshing, Winnowing and Sieving", quizPath: "/quiz/science/6/37" },
         ],
       },
       {
