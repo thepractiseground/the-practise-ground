@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 const DESCRIPTION =
-  "The Practise Ground – free weekly practice quizzes for Classes 5–12 (English, Maths, Science, Physics, Chemistry, Biology), aligned with CBSE 2026-27. 39,000+ questions with explanations. No sign-up, no ads, no student data collected.";
+  "The Practise Ground – free weekly practice quizzes for Classes 5–12 (English, Maths, Science, Physics, Chemistry, Biology), aligned with CBSE 2026-27, plus Hindi and Kannada (third language) and French, German and Spanish (A1–C1). 39,000+ questions with explanations. No sign-up, no ads, no student data collected.";
 
 const SNIPPET = `<a href="${SITE}/quiz/cbse">The Practise Ground – free CBSE practice quizzes, Classes 5–12</a>`;
 
@@ -38,11 +38,20 @@ const QUICK_LINKS: { title: string; links: { label: string; href: string }[] }[]
     ],
   },
   {
+    title: "Languages",
+    links: [
+      { label: "Hindi and Kannada (CBSE third language)", href: "/third-language" },
+      { label: "French (A1–C1)", href: "/quiz/french" },
+      { label: "German (A1–C1)", href: "/quiz/german" },
+      { label: "Spanish (A1–C1)", href: "/quiz/spanish" },
+    ],
+  },
+  {
     title: "For teachers",
     links: [
       { label: "Board exam revision bundles", href: "/board-exam-revision" },
       { label: "Printable noticeboard posters", href: "/posters-printables" },
-      { label: "Hindi and Kannada grammar (third language)", href: "/third-language" },
+      { label: "Fun general-knowledge quizzes", href: "/fun" },
       { label: "All CBSE quizzes", href: "/quiz/cbse" },
     ],
   },
@@ -76,6 +85,8 @@ export default function ForSchoolsPage() {
             <li>An explanation after every answer, and an answer key on every quiz page.</li>
             <li>Content aligned with the CBSE 2026-27 syllabus and the new NCERT books.</li>
             <li>Harder JEE-level practice for Class 11–12 Maths, and board exam revision bundles.</li>
+            <li>Beyond the core subjects: Hindi and Kannada for the CBSE third language, and French, German and Spanish from beginner (A1) to advanced (C1).</li>
+            <li>For classrooms: printable noticeboard posters, colouring books and fun general-knowledge quizzes.</li>
           </ul>
         </div>
 
@@ -93,7 +104,7 @@ export default function ForSchoolsPage() {
 
         <div className="bg-white rounded-2xl border-2 border-gray-900 p-6 sm:p-8">
           <h2 className="text-2xl font-bold text-brand-navy mb-4">Useful starting points</h2>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 gap-6">
             {QUICK_LINKS.map((g) => (
               <div key={g.title}>
                 <h3 className="font-semibold text-brand-navy mb-2">{g.title}</h3>
