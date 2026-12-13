@@ -28,6 +28,7 @@ git commit -m "<message>" && git push -u origin <branch>
 4. After approval, Ari runs:
 `git checkout main && git pull --ff-only && git merge --ff-only <branch> && git push origin main`
 5. Production deploy takes 4+ minutes (lag, then switch). Verify on www with `fetch(url+'?cb='+Date.now(),{cache:'no-store'})`. `postmerge` shell helper exists on Ari's Mac to sync after merges.
+6. Once the change is live, ping IndexNow (Bing, Yandex, etc.) for the changed pages only: `node scripts/indexnow.mjs <path prefix> [...]`, e.g. `quiz/maths-higher` or `blog/some-slug`. Add `--dry` to list the URLs without sending. URLs come from the live sitemaps; the key file is `public/476ef707ac61c583e178fe2f20d453c4.txt` (public by design; do not delete).
 
 ## Type-check without a full build
 Copy `src` + configs to `/tmp/tc` (exclude node_modules/.git/.next/public, delete " 2" files, symlink node_modules) and run `node_modules/.bin/tsc --noEmit -p .`.
