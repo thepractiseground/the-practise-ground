@@ -5,6 +5,7 @@ import ProgressMark from "@/components/ProgressMark";
 import ClassroomShare from "@/components/ClassroomShare";
 import PrintPlanButton from "@/components/PrintPlanButton";
 import { BUNDLES, getBundle, weekLabel, totalQuestions, type RevisionBundle } from "@/data/board-revision";
+import { fitDescription } from "@/lib/meta";
 
 const SITE = "https://www.thepractiseground.in";
 
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = `${SITE}/board-exam-revision/${b.slug}`;
   return {
     title: b.metaTitle,
-    description: b.metaDescription,
+    description: fitDescription(b.metaDescription),
     keywords: b.keywords,
     alternates: { canonical: url },
     openGraph: { title: b.metaTitle, description: b.metaDescription, url, siteName: "The Practise Ground", locale: "en_IN", type: "website" },
@@ -64,7 +65,7 @@ export default async function BundlePage({ params }: Props) {
       "@type": "CollectionPage",
       name: b.metaTitle,
       url,
-      description: b.metaDescription,
+      description: fitDescription(b.metaDescription),
       isPartOf: { "@type": "WebSite", name: "The Practise Ground", url: SITE },
       educationalLevel: `Class ${b.grade}`,
     },

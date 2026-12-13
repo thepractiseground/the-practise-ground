@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { SPANISH_CEFR_LEVELS, SPANISH_LEVEL_INFO, getSpanishLevelWeeks } from "@/lib/cefr-spanish-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ level: string }>;
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const levelName = info.fullName.toLowerCase();
   return {
     title: `Free ${levelLabel} Spanish Test Online — ${totalQ}+ ${info.fullName} Grammar Questions`,
-    description: `Take the free ${levelLabel} (${info.fullName}) Spanish grammar test. ${weeks.length} topic quizzes, ${totalQ}+ questions with instant scoring. Great for ${levelName} learners preparing for DELE or self-study.`,
+    description: fitDescription(`Take the free ${levelLabel} (${info.fullName}) Spanish grammar test. ${weeks.length} topic quizzes, ${totalQ}+ questions with instant scoring. Great for ${levelName} learners preparing for DELE or self-study.`),
     keywords: [
       `free ${levelLabel} spanish test`,
       `${levelLabel} spanish grammar test online`,

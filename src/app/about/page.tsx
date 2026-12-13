@@ -1,14 +1,17 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "About Us: Free English, Maths & Science",
-  description:
-    "The Practise Ground is a free quiz platform for Grades 5-12 covering English, Maths, Science, Physics, Chemistry and Biology. 39,000+ questions built by 10+ educators with 20+ years of teaching experience.",
+  description: fitDescription(
+    "The Practise Ground is a free quiz platform for Grades 5-12 covering English, Maths, Science, Physics, Chemistry and Biology. 39,000+ questions built by 10+ educators with 20+ years of teaching experience."
+  ),
   openGraph: {
     title: "About The Practise Ground",
-    description:
-      "Free English, Maths & Science quizzes for Grades 5-12. No sign-up, no fees — just quality practice for every student.",
+    description: fitDescription(
+      "Free English, Maths & Science quizzes for Grades 5-12. No sign-up, no fees — just quality practice for every student."
+    ),
     url: "https://www.thepractiseground.in/about",
     siteName: "The Practise Ground",
     locale: "en_IN",

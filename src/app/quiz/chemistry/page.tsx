@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { CHEMISTRY_GRADES, CHEMISTRY_GRADE_INFO, getChemistryGradeWeeks } from "@/lib/chemistry-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Chemistry Quizzes, Class 11-12, Instant Results",
-  description:
-    "Free Chemistry quizzes for Grades 11-12. Practice atomic structure, organic chemistry, electrochemistry and more with weekly MCQs. No sign-up required!",
+  description: fitDescription(
+    "Free Chemistry quizzes for Grades 11-12. Practice atomic structure, organic chemistry, electrochemistry and more with weekly MCQs. No sign-up required!"
+  ),
   keywords: [
     "chemistry quiz",
     "free chemistry quiz",

@@ -13,6 +13,7 @@ import WhatsAppShareGrade from "@/components/WhatsAppShareGrade";
 import HeroImage from "@/components/HeroImage";
 
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ grade: string }>;
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `Grade ${grade} Science Quiz: ${totalQ}+ Free Questions`,
-    description: `Free Science practice quizzes for Grade ${grade} students. ${weeks.length} weekly quizzes with ${totalQ}+ questions covering ${SCIENCE_GRADE_INFO[grade]?.topics || "key science topics"}. Aligned with CBSE, ICSE, and international curricula.`,
+    description: fitDescription(`Free Science practice quizzes for Grade ${grade} students. ${weeks.length} weekly quizzes with ${totalQ}+ questions covering ${SCIENCE_GRADE_INFO[grade]?.topics || "key science topics"}. Aligned with CBSE, ICSE, and international curricula.`),
     keywords: [
       `grade ${grade} science quiz`, `class ${grade} science questions`,
       `science practice grade ${grade}`, `CBSE science class ${grade}`,

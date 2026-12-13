@@ -4,11 +4,13 @@ import { SCIENCE_GRADES, SCIENCE_GRADE_INFO, getScienceGradeWeeks } from "@/lib/
 import { getPostsForGrade } from "@/data/blog-posts";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Science Quizzes, Class 5-10, Instant Results",
-  description:
-    "Free Science quizzes covering Physics, Chemistry, and Biology for Grades 5-10. Aligned with CBSE, ICSE, Cambridge IGCSE, and IB curricula. 7,800+ questions available now!",
+  description: fitDescription(
+    "Free Science quizzes covering Physics, Chemistry, and Biology for Grades 5-10. Aligned with CBSE, ICSE, Cambridge IGCSE, and IB curricula. 7,800+ questions available now!"
+  ),
   keywords: [
     "science quiz",
     "physics quiz",
@@ -21,8 +23,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free Science Quizzes for Grades 5-10 | The Practise Ground",
-    description:
-      "Free Science quizzes covering Physics, Chemistry, and Biology for students worldwide. 1,300+ questions available now!",
+    description: fitDescription(
+      "Free Science quizzes covering Physics, Chemistry, and Biology for students worldwide. 1,300+ questions available now!"
+    ),
     url: "https://www.thepractiseground.in/quiz/science",
     siteName: "The Practise Ground",
     locale: "en_IN",

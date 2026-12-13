@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import ProgressTransfer from "@/components/ProgressTransfer";
 import ReviewSession from "@/components/ReviewSession";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "My Review Queue: Practise What You Missed",
-  description: "Questions you got wrong come back here after a gap, so they stick. Saved on this device only.",
+  description: fitDescription("Questions you got wrong come back here after a gap, so they stick. Saved on this device only."),
   robots: { index: false, follow: true },
   alternates: { canonical: "https://www.thepractiseground.in/review" },
 };

@@ -3,11 +3,13 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { getAllPosts, getAllCategories } from "@/data/blog-posts";
 import HeroImage from "@/components/HeroImage";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Learning Blog: English, Maths & Science Tips",
-  description:
-    "Free learning blog with English grammar, Maths tips, and Science guides (Physics, Chemistry, Biology) for students in Grades 5-12. Plus French, German & Spanish language learning.",
+  description: fitDescription(
+    "Free learning blog with English grammar, Maths tips, and Science guides (Physics, Chemistry, Biology) for students in Grades 5-12. Plus French, German & Spanish language learning."
+  ),
   keywords: [
     "english grammar tips",
     "maths study tips",
@@ -28,8 +30,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Learning Blog: English, Maths & Science Tips | The Practise Ground",
-    description:
-      "Free learning blog with English grammar, Maths strategies, Science guides, and exam tips for Grades 5-12. Plus French, German & Spanish.",
+    description: fitDescription(
+      "Free learning blog with English grammar, Maths strategies, Science guides, and exam tips for Grades 5-12. Plus French, German & Spanish."
+    ),
     url: "https://www.thepractiseground.in/blog",
     siteName: "The Practise Ground",
     locale: "en_IN",

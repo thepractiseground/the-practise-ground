@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { FRENCH_CEFR_LEVELS, FRENCH_LEVEL_INFO, getFrenchLevelWeeks } from "@/lib/cefr-french-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free French Grammar Test Online, A1 to C1",
-  description:
-    "Test your French grammar free — 1,950+ questions from Beginner (A1) to Advanced (C1). Instant scores, no sign-up. CEFR-aligned quizzes for DELF/DALF prep and self-study.",
+  description: fitDescription(
+    "Test your French grammar free — 1,950+ questions from Beginner (A1) to Advanced (C1). Instant scores, no sign-up. CEFR-aligned quizzes for DELF/DALF prep and self-study."
+  ),
   keywords: [
     "free french grammar test online",
     "french level test free",
@@ -25,8 +27,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free French Grammar Test — A1 to C1 Level | The Practise Ground",
-    description:
-      "1,950+ free French grammar questions from Beginner to Advanced. Instant scoring, no sign-up. CEFR-aligned.",
+    description: fitDescription(
+      "1,950+ free French grammar questions from Beginner to Advanced. Instant scoring, no sign-up. CEFR-aligned."
+    ),
     url: "https://www.thepractiseground.in/quiz/french",
     siteName: "The Practise Ground",
     locale: "en_IN",

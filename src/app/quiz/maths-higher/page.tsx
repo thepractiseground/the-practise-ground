@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { MATHS_HIGHER_GRADES, MATHS_HIGHER_GRADE_INFO, getMathsHigherGradeWeeks } from "@/lib/maths-higher-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Maths Quizzes, Class 11-12, Instant Results",
-  description:
-    "Free Maths Higher quizzes for Grades 11-12. Practice calculus, algebra, trigonometry, vectors and more with weekly MCQs. No sign-up required!",
+  description: fitDescription(
+    "Free Maths Higher quizzes for Grades 11-12. Practice calculus, algebra, trigonometry, vectors and more with weekly MCQs. No sign-up required!"
+  ),
   keywords: [
     "maths higher quiz",
     "free maths higher quiz",

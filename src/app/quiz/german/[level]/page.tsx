@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { GERMAN_CEFR_LEVELS, GERMAN_LEVEL_INFO, getGermanLevelWeeks } from "@/lib/cefr-german-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ level: string }>;
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const levelName = info.fullName.toLowerCase();
   return {
     title: `Free ${levelLabel} German Test Online — ${totalQ}+ ${info.fullName} Grammar Questions`,
-    description: `Take the free ${levelLabel} (${info.fullName}) German grammar test. ${weeks.length} topic quizzes, ${totalQ}+ questions with instant scoring. Great for ${levelName} learners preparing for Goethe-Zertifikat or self-study.`,
+    description: fitDescription(`Take the free ${levelLabel} (${info.fullName}) German grammar test. ${weeks.length} topic quizzes, ${totalQ}+ questions with instant scoring. Great for ${levelName} learners preparing for Goethe-Zertifikat or self-study.`),
     keywords: [
       `free ${levelLabel} german test`,
       `${levelLabel} german grammar test online`,

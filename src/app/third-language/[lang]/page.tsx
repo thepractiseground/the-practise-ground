@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { THIRD_LANGUAGES, LANG_INFO, getLangClasses, getClassWeeks, classSlug } from "@/lib/third-language-data";
 import HeroImage from "@/components/HeroImage";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ lang: string }>;
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!info) return { title: "Language Not Found" };
   return {
     title: `Free ${info.name} Grammar Quizzes (CBSE R3)`,
-    description: `${info.description} Free multiple-choice practice with instant scoring, no sign-up.`,
+    description: fitDescription(`${info.description} Free multiple-choice practice with instant scoring, no sign-up.`),
     keywords: [
       `${info.name.toLowerCase()} grammar quiz`,
       `${info.name.toLowerCase()} third language quiz cbse`,

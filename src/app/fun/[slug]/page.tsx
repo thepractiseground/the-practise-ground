@@ -5,6 +5,7 @@ import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `${quiz.title} — Fun Quiz`,
-    description: `${quiz.description} ${quiz.questions.length} free questions with instant scoring. No sign-up needed.`,
+    description: fitDescription(`${quiz.description} ${quiz.questions.length} free questions with instant scoring. No sign-up needed.`),
     keywords: [
       `${quiz.title.toLowerCase()} quiz`,
       `fun ${quiz.category.toLowerCase()} quiz`,
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical: `https://www.thepractiseground.in/fun/${slug}` },
     openGraph: {
       title: `${quiz.title} — Fun Quiz`,
-      description: quiz.description,
+      description: fitDescription(quiz.description),
       url: `https://www.thepractiseground.in/fun/${slug}`,
       siteName: "The Practise Ground",
       type: "website",
@@ -51,7 +52,7 @@ export default async function FunQuizPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "Quiz",
     name: quiz.title,
-    description: quiz.description,
+    description: fitDescription(quiz.description),
     educationalAlignment: { "@type": "AlignmentObject", alignmentType: "educationalSubject", targetName: quiz.category },
     isAccessibleForFree: true,
     url: `https://www.thepractiseground.in/fun/${slug}`,

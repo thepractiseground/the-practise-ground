@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Donate to Support Free Student Quizzes",
-  description:
-    "Support The Practise Ground — a free quiz platform with 39,000+ questions for Grades 5-12 students. Your donation helps us create quality English, Maths & Science content and keep everything free.",
+  description: fitDescription(
+    "Support The Practise Ground — a free quiz platform with 39,000+ questions for Grades 5-12 students. Your donation helps us create quality English, Maths & Science content and keep everything free."
+  ),
   keywords: [
     "donate to education",
     "support free learning",

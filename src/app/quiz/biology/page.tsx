@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { BIOLOGY_GRADES, BIOLOGY_GRADE_INFO, getBiologyGradeWeeks } from "@/lib/biology-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Biology Quizzes, Class 11-12, Instant Results",
-  description:
-    "Free Biology quizzes for Grades 11-12. Practice cell biology, genetics, ecology, human physiology and more with weekly MCQs. No sign-up required!",
+  description: fitDescription(
+    "Free Biology quizzes for Grades 11-12. Practice cell biology, genetics, ecology, human physiology and more with weekly MCQs. No sign-up required!"
+  ),
   keywords: [
     "biology quiz",
     "free biology quiz",

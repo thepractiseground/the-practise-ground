@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { MATHS_GRADES, MATHS_GRADE_INFO, getMathsGradeWeeks } from "@/lib/maths-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Maths Quizzes, Class 5-12, Instant Results",
-  description:
-    "Free Maths quizzes for Grades 5-12. Practice arithmetic, algebra, geometry, trigonometry, calculus and more with weekly MCQs. No sign-up required!",
+  description: fitDescription(
+    "Free Maths quizzes for Grades 5-12. Practice arithmetic, algebra, geometry, trigonometry, calculus and more with weekly MCQs. No sign-up required!"
+  ),
   keywords: [
     "maths quiz",
     "free maths quiz",

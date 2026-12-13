@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free 8-Week Study Plan for Grades 5-12",
-  description:
-    "Structured 8-week revision plan — English, Maths & Science quizzes for Grades 5-12, plus Physics, Chemistry & Biology for Grades 11-12. 5,600 practice questions. Use it in school holidays, before exams or any time. Free, no sign-up needed.",
+  description: fitDescription(
+    "Structured 8-week revision plan — English, Maths & Science quizzes for Grades 5-12, plus Physics, Chemistry & Biology for Grades 11-12. 5,600 practice questions. Use it in school holidays, before exams or any time. Free, no sign-up needed."
+  ),
   keywords: [
     "8 week study plan",
     "revision plan grade 5",
@@ -23,8 +25,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free 8-Week Study Challenge — Grades 5-12 | The Practise Ground",
-    description:
-      "8 weeks of structured quizzes for holidays, exam prep or any time of year. English, Maths, Science, Physics, Chemistry & Biology — 5,600 questions, completely free.",
+    description: fitDescription(
+      "8 weeks of structured quizzes for holidays, exam prep or any time of year. English, Maths, Science, Physics, Chemistry & Biology — 5,600 questions, completely free."
+    ),
     url: "https://www.thepractiseground.in/summer-challenge",
     type: "website",
   },

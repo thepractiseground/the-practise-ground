@@ -2,11 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free ICSE Quizzes, Class 5-10 Maths, Science, English",
-  description:
-    "Free ICSE-aligned quizzes for Class 5 to 10. 23,400+ questions covering English grammar, Maths, and Science. Weekly practice, instant scores, no sign-up. Perfect for ICSE/CISCE board exam preparation.",
+  description: fitDescription(
+    "Free ICSE-aligned quizzes for Class 5 to 10. 23,400+ questions covering English grammar, Maths, and Science. Weekly practice, instant scores, no sign-up. Perfect for ICSE/CISCE board exam preparation."
+  ),
   keywords: [
     "ICSE quiz practice",
     "ICSE class 8 English quiz",
@@ -24,8 +26,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free ICSE Quiz Practice — Class 5-10 | The Practise Ground",
-    description:
-      "23,400+ free ICSE-aligned quiz questions for Class 5-10 in English, Maths & Science. Instant scoring, no sign-up.",
+    description: fitDescription(
+      "23,400+ free ICSE-aligned quiz questions for Class 5-10 in English, Maths & Science. Instant scoring, no sign-up."
+    ),
     url: "https://www.thepractiseground.in/quiz/icse",
     siteName: "The Practise Ground",
     locale: "en_IN",

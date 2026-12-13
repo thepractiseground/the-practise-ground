@@ -2,13 +2,15 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import DistanceCalculator from "@/components/DistanceCalculator";
+import { fitDescription } from "@/lib/meta";
 
 const URL = "https://www.thepractiseground.in/distance-formula-calculator";
 
 export const metadata: Metadata = {
   title: "Distance Formula Calculator with Steps (2D & 3D) + Free PDF",
-  description:
-    "Free distance formula calculator with step-by-step working, a graph, midpoint and slope. Learn the formula, see worked examples from easy to hard, and download a free 3-level practice PDF with answers.",
+  description: fitDescription(
+    "Free distance formula calculator with step-by-step working, a graph, midpoint and slope. Learn the formula, see worked examples from easy to hard, and download a free 3-level practice PDF with answers."
+  ),
   keywords: [
     "distance formula", "distance formula calculator", "distance between two points", "distance formula examples",
     "distance formula 3D", "distance formula class 10", "distance and midpoint formula", "coordinate geometry",
@@ -16,7 +18,7 @@ export const metadata: Metadata = {
   alternates: { canonical: URL },
   openGraph: {
     title: "Distance Formula Calculator with Steps (2D & 3D) + Free PDF",
-    description: "Type in two points and see every step, the graph, the midpoint and the slope. Free practice PDF with answers.",
+    description: fitDescription("Type in two points and see every step, the graph, the midpoint and the slope. Free practice PDF with answers."),
     url: URL,
     siteName: "The Practise Ground",
     locale: "en_IN",
@@ -46,7 +48,7 @@ const jsonLd = [
     applicationCategory: "EducationalApplication",
     operatingSystem: "Any",
     offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-    description: "Free calculator that finds the distance between two points in 2D or 3D with step-by-step working.",
+    description: fitDescription("Free calculator that finds the distance between two points in 2D or 3D with step-by-step working."),
   },
   {
     "@context": "https://schema.org",

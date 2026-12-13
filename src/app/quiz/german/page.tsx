@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { GERMAN_CEFR_LEVELS, GERMAN_LEVEL_INFO, getGermanLevelWeeks } from "@/lib/cefr-german-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free German Grammar Test Online, A1 to C1",
-  description:
-    "Test your German grammar free — 1,950+ questions from Beginner (A1) to Advanced (C1). Instant scores, no sign-up. CEFR-aligned quizzes for Goethe-Zertifikat prep and self-study.",
+  description: fitDescription(
+    "Test your German grammar free — 1,950+ questions from Beginner (A1) to Advanced (C1). Instant scores, no sign-up. CEFR-aligned quizzes for Goethe-Zertifikat prep and self-study."
+  ),
   keywords: [
     "free german grammar test online",
     "german level test free",
@@ -25,8 +27,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free German Grammar Test — A1 to C1 Level | The Practise Ground",
-    description:
-      "1,950+ free German grammar questions from Beginner to Advanced. Instant scoring, no sign-up. CEFR-aligned.",
+    description: fitDescription(
+      "1,950+ free German grammar questions from Beginner to Advanced. Instant scoring, no sign-up. CEFR-aligned."
+    ),
     url: "https://www.thepractiseground.in/quiz/german",
     siteName: "The Practise Ground",
     locale: "en_IN",

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { BUNDLES, totalQuestions } from "@/data/board-revision";
+import { fitDescription } from "@/lib/meta";
 
 const URL = "https://www.thepractiseground.in/board-exam-revision";
 const TITLE = "CBSE Board Exam Revision: Class 10 Maths and Class 12 Science MCQs";
@@ -9,7 +10,7 @@ const DESC =
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: DESC,
+  description: fitDescription(DESC),
   keywords: [
     "cbse board exam revision", "class 10 board exam preparation", "class 12 board exam preparation",
     "chapter wise mcq class 10", "chapter wise mcq class 12", "board exam revision plan",

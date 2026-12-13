@@ -14,6 +14,7 @@ import {
 import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ lang: string; cls: string; week: string }>;
@@ -40,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const qCount = weekData.questions.length;
   return {
     title: `${topic} — Free Class ${cls} ${info.name} Grammar Quiz (${qCount} Questions)`,
-    description: `Practice ${topic} with this free Class ${cls} ${info.name} grammar quiz. ${qCount} multiple-choice questions with instant scoring. CBSE / NEP third-language aligned, no sign-up.`,
+    description: fitDescription(`Practice ${topic} with this free Class ${cls} ${info.name} grammar quiz. ${qCount} multiple-choice questions with instant scoring. CBSE / NEP third-language aligned, no sign-up.`),
     keywords: [
       `${topic.toLowerCase()} ${info.name.toLowerCase()} quiz`,
       `class ${cls} ${info.name.toLowerCase()} ${topic.toLowerCase()}`,

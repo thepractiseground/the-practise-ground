@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { CEFR_LEVELS, CEFR_LEVEL_INFO, getCefrLevelWeeks } from "@/lib/cefr-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ level: string }>;
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const levelName = info.fullName.toLowerCase(); // e.g. "elementary" or "intermediate"
   return {
     title: `Free ${levelLabel} English Test Online — ${totalQ}+ ${info.fullName} Grammar Questions`,
-    description: `Take the free ${levelLabel} (${info.fullName}) English grammar test. ${weeks.length} topic quizzes, ${totalQ}+ questions with instant scoring. Perfect for ${levelName} ESL learners preparing for Cambridge, IELTS, or self-study.`,
+    description: fitDescription(`Take the free ${levelLabel} (${info.fullName}) English grammar test. ${weeks.length} topic quizzes, ${totalQ}+ questions with instant scoring. Perfect for ${levelName} ESL learners preparing for Cambridge, IELTS, or self-study.`),
     keywords: [
       `free ${levelLabel} english test`,
       `${levelLabel} english grammar test online`,

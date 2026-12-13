@@ -3,13 +3,15 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import PhysicsFormulaTabs from "@/components/PhysicsFormulaTabs";
 import ClassroomShare from "@/components/ClassroomShare";
+import { fitDescription } from "@/lib/meta";
 
 const URL = "https://www.thepractiseground.in/physics-numericals";
 
 export const metadata: Metadata = {
   title: "Physics Numericals with Solutions + Free PDF (Class 9–12)",
-  description:
-    "Solve physics numericals step by step. Formulas by topic, 9 solved examples from easy to hard, and a free 7-page practice pack with answers and a classroom poster.",
+  description: fitDescription(
+    "Solve physics numericals step by step. Formulas by topic, 9 solved examples from easy to hard, and a free 7-page practice pack with answers and a classroom poster."
+  ),
   keywords: [
     "physics numericals", "physics numericals with solutions", "numericals in physics", "how to solve physics numericals",
     "physics numericals class 10", "physics numericals class 11", "physics numericals pdf", "physics formulas",
@@ -17,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: URL },
   openGraph: {
     title: "Physics Numericals with Solutions + Free PDF (Class 9–12)",
-    description: "Formulas by topic, solved examples from easy to hard, and a free practice pack with answers.",
+    description: fitDescription("Formulas by topic, solved examples from easy to hard, and a free practice pack with answers."),
     url: URL,
     siteName: "The Practise Ground",
     locale: "en_IN",
@@ -43,7 +45,7 @@ const jsonLd = [
     "@type": "WebPage",
     name: "Physics Numericals with Solutions",
     url: URL,
-    description: "Formulas by topic, solved physics numericals from easy to hard, and a free practice pack with answers.",
+    description: fitDescription("Formulas by topic, solved physics numericals from easy to hard, and a free practice pack with answers."),
     isPartOf: { "@type": "WebSite", name: "The Practise Ground", url: "https://www.thepractiseground.in" },
     educationalLevel: "Classes 9 to 12",
     about: "Physics numericals",

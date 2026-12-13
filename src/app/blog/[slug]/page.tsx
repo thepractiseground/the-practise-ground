@@ -9,6 +9,7 @@ import ImageActions from "@/components/ImageActions";
 import BlogQuizCTA, { getRelatedQuizLinks, resolveQuizLink } from "@/components/BlogQuizCTA";
 import GuideMiniQuiz from "@/components/GuideMiniQuiz";
 import { GUIDE_QUIZZES } from "@/data/guide-quizzes";
+import { fitDescription } from "@/lib/meta";
 
 
 interface PageProps {
@@ -31,17 +32,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!post) {
     return {
       title: "Blog Post Not Found",
-      description: "The blog post you're looking for doesn't exist.",
+      description: fitDescription("The blog post you're looking for doesn't exist."),
     };
   }
 
   return {
     title: post.title,
-    description: post.metaDescription,
+    description: fitDescription(post.metaDescription),
     keywords: post.keywords,
     openGraph: {
       title: post.title,
-      description: post.metaDescription,
+      description: fitDescription(post.metaDescription),
       url: `https://www.thepractiseground.in/blog/${post.slug}`,
       siteName: "The Practise Ground",
       locale: "en_IN",

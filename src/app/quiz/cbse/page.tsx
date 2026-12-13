@@ -2,11 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free CBSE Quizzes, Class 5-12 Maths, Science, English",
-  description:
-    "Free CBSE-aligned quizzes for Class 5 to 12. 36,000+ questions in English, Maths, Science, Physics, Chemistry and Biology. Weekly practice, instant scores, no sign-up.",
+  description: fitDescription(
+    "Free CBSE-aligned quizzes for Class 5 to 12. 36,000+ questions in English, Maths, Science, Physics, Chemistry and Biology. Weekly practice, instant scores, no sign-up."
+  ),
   keywords: [
     "CBSE quiz practice",
     "CBSE class 8 English quiz",
@@ -27,8 +29,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free CBSE Quiz Practice — Class 5-12 | The Practise Ground",
-    description:
-      "36,000+ free CBSE-aligned quiz questions for Class 5-12 in English, Maths, Science, Physics, Chemistry and Biology. Instant scoring, no sign-up.",
+    description: fitDescription(
+      "36,000+ free CBSE-aligned quiz questions for Class 5-12 in English, Maths, Science, Physics, Chemistry and Biology. Instant scoring, no sign-up."
+    ),
     url: "https://www.thepractiseground.in/quiz/cbse",
     siteName: "The Practise Ground",
     locale: "en_IN",

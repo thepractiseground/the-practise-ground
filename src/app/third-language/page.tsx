@@ -2,11 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { THIRD_LANGUAGES, LANG_INFO, getLangClasses, getClassWeeks } from "@/lib/third-language-data";
 import HeroImage from "@/components/HeroImage";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Hindi & Kannada Grammar Quizzes (CBSE R3)",
-  description:
-    "Free CBSE third-language (R3) grammar practice under the NEP three-language formula. Class 6 Hindi and Kannada quizzes with instant scoring — no sign-up.",
+  description: fitDescription(
+    "Free CBSE third-language (R3) grammar practice under the NEP three-language formula. Class 6 Hindi and Kannada quizzes with instant scoring — no sign-up."
+  ),
   keywords: [
     "cbse third language quiz",
     "nep three language formula practice",
@@ -20,8 +22,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.thepractiseground.in/third-language" },
   openGraph: {
     title: "Free Third-Language Grammar Quizzes — Hindi & Kannada (CBSE R3)",
-    description:
-      "CBSE / NEP third-language grammar practice. Class 6 Hindi and Kannada quizzes, instant scoring, no sign-up.",
+    description: fitDescription(
+      "CBSE / NEP third-language grammar practice. Class 6 Hindi and Kannada quizzes, instant scoring, no sign-up."
+    ),
     url: "https://www.thepractiseground.in/third-language",
     siteName: "The Practise Ground",
     images: [{ url: "/images/og/og-languages.png", width: 1200, height: 630 }],

@@ -2,13 +2,15 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import HeroImage from "@/components/HeroImage";
 import { NCERT_BOOKS, NCERT_SUBJECTS, getPublishedChapters } from "@/lib/ncert-class9";
+import { fitDescription } from "@/lib/meta";
 
 const BASE = "https://www.thepractiseground.in";
 
 export const metadata: Metadata = {
   title: "Class 9 NCERT New Textbooks: Chapter-wise MCQs with Answers",
-  description:
-    "Free chapter-wise MCQ practice for the new Class 9 NCERT textbooks (2026-27): Science Exploration, Ganita Manjari and Kaveri. Instant scoring and explained answers.",
+  description: fitDescription(
+    "Free chapter-wise MCQ practice for the new Class 9 NCERT textbooks (2026-27): Science Exploration, Ganita Manjari and Kaveri. Instant scoring and explained answers."
+  ),
   keywords: [
     "class 9 ncert mcq",
     "class 9 science exploration mcq",

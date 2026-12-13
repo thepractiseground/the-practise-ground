@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { CEFR_LEVELS, CEFR_LEVEL_INFO, getCefrLevelWeeks } from "@/lib/cefr-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free English Grammar Test Online, A2 and B1",
-  description:
-    "Test your English grammar level free — 1,300+ questions for Elementary (A2) and Intermediate (B1) learners. Instant scores, no sign-up. Aligned with CEFR international standards.",
+  description: fitDescription(
+    "Test your English grammar level free — 1,300+ questions for Elementary (A2) and Intermediate (B1) learners. Instant scores, no sign-up. Aligned with CEFR international standards."
+  ),
   keywords: [
     "free english grammar test online",
     "english level test free",
@@ -24,8 +26,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free English Grammar Test — A2 & B1 Level | The Practise Ground",
-    description:
-      "1,300+ free English grammar questions for Elementary and Intermediate learners. Instant scoring, no sign-up. CEFR-aligned.",
+    description: fitDescription(
+      "1,300+ free English grammar questions for Elementary and Intermediate learners. Instant scoring, no sign-up. CEFR-aligned."
+    ),
     url: "https://www.thepractiseground.in/quiz/english",
     siteName: "The Practise Ground",
     locale: "en_IN",

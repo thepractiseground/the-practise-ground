@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import { PHYSICS_GRADES, PHYSICS_GRADE_INFO, getPhysicsGradeWeeks } from "@/lib/physics-quiz-data";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Physics Quizzes, Class 11-12, Instant Results",
-  description:
-    "Free Physics quizzes for Grades 11-12. Practice mechanics, thermodynamics, electromagnetism, optics and more with weekly MCQs. No sign-up required!",
+  description: fitDescription(
+    "Free Physics quizzes for Grades 11-12. Practice mechanics, thermodynamics, electromagnetism, optics and more with weekly MCQs. No sign-up required!"
+  ),
   keywords: [
     "physics quiz",
     "free physics quiz",

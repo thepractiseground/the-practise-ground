@@ -3,15 +3,18 @@ import Image from "next/image";
 import ClassFilter from "@/components/ClassFilter";
 import ClassroomShare from "@/components/ClassroomShare";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Printable Classroom Posters, Classes 6–12 — Maths, Science, Biology, English",
-  description:
-    "Free printable posters for classroom noticeboards: Physics, Chemistry, Biology, Maths and English formula, diagram and grammar charts for Classes 6–12. Print on A4 or A3. No sign-up required.",
+  description: fitDescription(
+    "Free printable posters for classroom noticeboards: Physics, Chemistry, Biology, Maths and English formula, diagram and grammar charts for Classes 6–12. Print on A4 or A3. No sign-up required."
+  ),
   openGraph: {
     title: "Free Posters & Printables — The Practise Ground",
-    description:
-      "Download free educational posters for English grammar, Maths concepts, and Science topics. Print-ready PDFs for classrooms and home study.",
+    description: fitDescription(
+      "Download free educational posters for English grammar, Maths concepts, and Science topics. Print-ready PDFs for classrooms and home study."
+    ),
     url: "https://www.thepractiseground.in/posters-printables",
     siteName: "The Practise Ground",
     locale: "en_IN",
@@ -36,7 +39,7 @@ const posters: Poster[] = [
   // English
   {
     title: "Parts of Speech Practice Pack (Classes 5–10)",
-    description: "Seven pages: reference table, three levels of questions, worked examples, a full answer key and the parts of speech poster. Pairs with our parts of speech guide.",
+    description: fitDescription("Seven pages: reference table, three levels of questions, worked examples, a full answer key and the parts of speech poster. Pairs with our parts of speech guide."),
     file: "/posters/parts-of-speech-practice-pack.pdf",
     subject: "English",
     tags: ["Grammar", "Practice", "With answers"],
@@ -45,7 +48,7 @@ const posters: Poster[] = [
   },
   {
     title: "Parts of Speech (Classes 6–8)",
-    description: "Noun, pronoun, verb and adjective with examples, plus the other four word types and a quick spot-them sentence. Noticeboard-ready A4.",
+    description: fitDescription("Noun, pronoun, verb and adjective with examples, plus the other four word types and a quick spot-them sentence. Noticeboard-ready A4."),
     file: "/posters/english-parts-of-speech-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Parts of Speech", "Noticeboard"],
@@ -53,7 +56,7 @@ const posters: Poster[] = [
   },
   {
     title: "Tenses at a Glance (Classes 6–8)",
-    description: "Simple present, simple past, simple future and present perfect with one example sentence each. Noticeboard-ready A4.",
+    description: fitDescription("Simple present, simple past, simple future and present perfect with one example sentence each. Noticeboard-ready A4."),
     file: "/posters/english-tenses-chart-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Tenses", "Noticeboard"],
@@ -61,7 +64,7 @@ const posters: Poster[] = [
   },
   {
     title: "Direct & Indirect Speech (Classes 8–10)",
-    description: "Statements, questions and commands, tense back-shift and the pronoun and time-word changes, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Statements, questions and commands, tense back-shift and the pronoun and time-word changes, with a worked example. Noticeboard-ready A4."),
     file: "/posters/english-direct-indirect-speech-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Speech", "Noticeboard"],
@@ -69,7 +72,7 @@ const posters: Poster[] = [
   },
   {
     title: "Subject-Verb Agreement (Classes 8–10)",
-    description: "Four rules for matching the verb to the subject, with a fix-it box for common mistakes. Noticeboard-ready A4.",
+    description: fitDescription("Four rules for matching the verb to the subject, with a fix-it box for common mistakes. Noticeboard-ready A4."),
     file: "/posters/english-subject-verb-agreement-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Agreement", "Noticeboard"],
@@ -78,7 +81,7 @@ const posters: Poster[] = [
   {
     title: "Modal Verbs (Classes 8–9)",
     classes: [8, 9],
-    description: "Can, may, must, should and their cousins sorted by job: ability, permission, obligation and advice, with a fix-it box for common mistakes. Noticeboard-ready A4.",
+    description: fitDescription("Can, may, must, should and their cousins sorted by job: ability, permission, obligation and advice, with a fix-it box for common mistakes. Noticeboard-ready A4."),
     file: "/posters/english-modal-verbs-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Modals", "Noticeboard"],
@@ -86,7 +89,7 @@ const posters: Poster[] = [
   {
     title: "Clauses (Class 11)",
     classes: [11, 12],
-    description: "Independent, noun, adjective and adverb clauses with an example for each and a quick test to spot them. Noticeboard-ready A4.",
+    description: fitDescription("Independent, noun, adjective and adverb clauses with an example for each and a quick test to spot them. Noticeboard-ready A4."),
     file: "/posters/english-clauses-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Clauses", "Class 11"],
@@ -94,7 +97,7 @@ const posters: Poster[] = [
   {
     title: "Active & Passive Voice (Classes 8–10)",
     classes: [8, 9, 10],
-    description: "How to switch voice in four common tenses, with the three-step method and a worked example. Noticeboard-ready A4.",
+    description: fitDescription("How to switch voice in four common tenses, with the three-step method and a worked example. Noticeboard-ready A4."),
     file: "/posters/english-active-passive-voice-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Voice", "Noticeboard"],
@@ -102,7 +105,7 @@ const posters: Poster[] = [
   {
     title: "Letter Writing Pack (Classes 8–10)",
     classes: [8, 9, 10],
-    description: "Blank formal and informal letter templates, a scoring checklist, and six ready-to-use sample letters — complaint, request, letter to the editor, sick leave, invitation and congratulations. 10 print-ready pages with practice prompts.",
+    description: fitDescription("Blank formal and informal letter templates, a scoring checklist, and six ready-to-use sample letters — complaint, request, letter to the editor, sick leave, invitation and congratulations. 10 print-ready pages with practice prompts."),
     file: "/posters/letter-writing-format-pack.pdf",
     subject: "English",
     tags: ["Letter Writing", "Exam Prep", "Writing"],
@@ -110,7 +113,7 @@ const posters: Poster[] = [
   {
     title: "Grammar: Verbs",
     classes: [6, 7, 8],
-    description: "A visual guide to verbs — action words, helping verbs, and how they work in sentences. Great for introducing verb types to younger learners.",
+    description: fitDescription("A visual guide to verbs — action words, helping verbs, and how they work in sentences. Great for introducing verb types to younger learners."),
     file: "/posters/english-grammar-verbs-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Verbs", "Parts of Speech"],
@@ -118,7 +121,7 @@ const posters: Poster[] = [
   {
     title: "Types of Sentences",
     classes: [6, 7, 8],
-    description: "Learn the four types of sentences — declarative, interrogative, imperative, and exclamatory — with clear examples and visual cues.",
+    description: fitDescription("Learn the four types of sentences — declarative, interrogative, imperative, and exclamatory — with clear examples and visual cues."),
     file: "/posters/types-of-sentences-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Sentences", "Writing"],
@@ -126,7 +129,7 @@ const posters: Poster[] = [
   {
     title: "Conjunctions",
     classes: [6, 7, 8],
-    description: "Understand coordinating, subordinating, and correlative conjunctions with examples. A handy reference for building complex sentences.",
+    description: fitDescription("Understand coordinating, subordinating, and correlative conjunctions with examples. A handy reference for building complex sentences."),
     file: "/posters/conjunctions-grammar-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Conjunctions", "Writing"],
@@ -134,7 +137,7 @@ const posters: Poster[] = [
   {
     title: "Present Continuous Tense",
     classes: [6, 7],
-    description: "How to form and use the present continuous tense — structure, examples, and common usage patterns for everyday actions.",
+    description: fitDescription("How to form and use the present continuous tense — structure, examples, and common usage patterns for everyday actions."),
     file: "/posters/present-continuous-tense-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Tenses", "Verb Forms"],
@@ -142,7 +145,7 @@ const posters: Poster[] = [
   {
     title: "Adverbs",
     classes: [6, 7, 8],
-    description: "A colourful guide to adverbs — types, placement in sentences, and examples. Covers manner, time, place, frequency, and degree.",
+    description: fitDescription("A colourful guide to adverbs — types, placement in sentences, and examples. Covers manner, time, place, frequency, and degree."),
     file: "/posters/english-grammar-adverbs-poster.pdf",
     subject: "English",
     tags: ["Grammar", "Adverbs", "Parts of Speech"],
@@ -150,7 +153,7 @@ const posters: Poster[] = [
   {
     title: "Idioms — Colourful Edition",
     classes: [6, 7, 8, 9, 10],
-    description: "A vibrant poster featuring everyday English idioms with meanings and fun illustrations. Includes 'break the ice', 'piece of cake', 'spill the beans', and more.",
+    description: fitDescription("A vibrant poster featuring everyday English idioms with meanings and fun illustrations. Includes 'break the ice', 'piece of cake', 'spill the beans', and more."),
     file: "/posters/english-idioms-poster-colourful.pdf",
     subject: "English",
     tags: ["Idioms", "Vocabulary", "Speaking"],
@@ -158,7 +161,7 @@ const posters: Poster[] = [
   {
     title: "Idioms — Illustrated",
     classes: [6, 7, 8, 9, 10],
-    description: "Learn popular English idioms through playful illustrations that show both the literal and figurative meanings. Perfect for visual learners.",
+    description: fitDescription("Learn popular English idioms through playful illustrations that show both the literal and figurative meanings. Perfect for visual learners."),
     file: "/posters/english-idioms-poster-illustrated.pdf",
     subject: "English",
     tags: ["Idioms", "Vocabulary", "Speaking"],
@@ -166,7 +169,7 @@ const posters: Poster[] = [
   {
     title: "Idioms — Vintage Style",
     classes: [6, 7, 8, 9, 10],
-    description: "A classic blue-and-beige poster of essential English idioms with clear definitions. Elegant design ideal for classroom display or study corners.",
+    description: fitDescription("A classic blue-and-beige poster of essential English idioms with clear definitions. Elegant design ideal for classroom display or study corners."),
     file: "/posters/english-idioms-poster-vintage.pdf",
     subject: "English",
     tags: ["Idioms", "Vocabulary", "Speaking"],
@@ -174,7 +177,7 @@ const posters: Poster[] = [
   {
     title: "Elements of Science Fiction",
     classes: [8, 9, 10],
-    description: "The five key elements of sci-fi — unknown settings, advanced technology, time travel, space travel, and odd characters — with examples and explanations.",
+    description: fitDescription("The five key elements of sci-fi — unknown settings, advanced technology, time travel, space travel, and odd characters — with examples and explanations."),
     file: "/posters/elements-of-scifi-poster.pdf",
     subject: "English",
     tags: ["Literature", "Genre", "Creative Writing"],
@@ -182,7 +185,7 @@ const posters: Poster[] = [
   {
     title: "Creative Writing",
     classes: [8, 9, 10, 11, 12],
-    description: "A playful guide to creative writing — story starters, character-building tips, and prompts to spark imagination. Perfect for young writers finding their voice.",
+    description: fitDescription("A playful guide to creative writing — story starters, character-building tips, and prompts to spark imagination. Perfect for young writers finding their voice."),
     file: "/posters/creative-writing-poster.pdf",
     subject: "English",
     tags: ["Creative Writing", "Story Writing", "Prompts"],
@@ -190,7 +193,7 @@ const posters: Poster[] = [
   // Maths
   {
     title: "Rules for Integers (Class 7)",
-    description: "Sign rules for multiplying, dividing and subtracting integers with a worked example for each. Noticeboard-ready A4.",
+    description: fitDescription("Sign rules for multiplying, dividing and subtracting integers with a worked example for each. Noticeboard-ready A4."),
     file: "/posters/maths-integers-rules-poster.pdf",
     subject: "Maths",
     tags: ["Integers", "Rules", "Class 7"],
@@ -198,7 +201,7 @@ const posters: Poster[] = [
   },
   {
     title: "Area & Perimeter (Classes 6–8)",
-    description: "Area and perimeter of rectangles, squares, triangles and circles with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Area and perimeter of rectangles, squares, triangles and circles with a worked example. Noticeboard-ready A4."),
     file: "/posters/maths-area-perimeter-poster.pdf",
     subject: "Maths",
     tags: ["Mensuration", "Formulas", "Class 6-8"],
@@ -206,7 +209,7 @@ const posters: Poster[] = [
   },
   {
     title: "Trigonometric Identities (Classes 10–11)",
-    description: "The three Pythagorean identities and the sum formula with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("The three Pythagorean identities and the sum formula with a worked example. Noticeboard-ready A4."),
     file: "/posters/maths-trig-identities-poster.pdf",
     subject: "Maths",
     tags: ["Trigonometry", "Identities", "Class 10-11"],
@@ -214,7 +217,7 @@ const posters: Poster[] = [
   },
   {
     title: "Differentiation Rules (Classes 11–12)",
-    description: "Power, product, quotient and chain rules plus the standard derivatives, with worked examples. Noticeboard-ready A4.",
+    description: fitDescription("Power, product, quotient and chain rules plus the standard derivatives, with worked examples. Noticeboard-ready A4."),
     file: "/posters/maths-differentiation-rules-poster.pdf",
     subject: "Maths",
     tags: ["Calculus", "Formulas", "Class 11-12"],
@@ -222,7 +225,7 @@ const posters: Poster[] = [
   },
   {
     title: "Integration Formulas (Class 12)",
-    description: "The standard integrals, integration by parts and worked examples. Noticeboard-ready A4.",
+    description: fitDescription("The standard integrals, integration by parts and worked examples. Noticeboard-ready A4."),
     file: "/posters/maths-integration-formulas-poster.pdf",
     subject: "Maths",
     tags: ["Calculus", "Formulas", "Class 12"],
@@ -231,7 +234,7 @@ const posters: Poster[] = [
   {
     title: "Quadratic Equations (Classes 10–11)",
     classes: [10, 11],
-    description: "The standard form, quadratic formula, discriminant and sum and product of roots, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("The standard form, quadratic formula, discriminant and sum and product of roots, with a worked example. Noticeboard-ready A4."),
     file: "/posters/maths-quadratic-equations-poster.pdf",
     subject: "Maths",
     tags: ["Algebra", "Formulas", "Class 10-11"],
@@ -239,7 +242,7 @@ const posters: Poster[] = [
   {
     title: "Algebraic Identities (Classes 8–10)",
     classes: [8, 9, 10],
-    description: "Four key identities, each with a mental-maths example such as 103² and 51² − 49². Noticeboard-ready A4.",
+    description: fitDescription("Four key identities, each with a mental-maths example such as 103² and 51² − 49². Noticeboard-ready A4."),
     file: "/posters/maths-algebraic-identities-poster.pdf",
     subject: "Maths",
     tags: ["Algebra", "Identities", "Noticeboard"],
@@ -247,7 +250,7 @@ const posters: Poster[] = [
   {
     title: "Volume & Surface Area (Classes 9–10)",
     classes: [9, 10],
-    description: "Cylinder, cone, sphere and hemisphere formulas with surface areas and a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Cylinder, cone, sphere and hemisphere formulas with surface areas and a worked example. Noticeboard-ready A4."),
     file: "/posters/maths-mensuration-volume-poster.pdf",
     subject: "Maths",
     tags: ["Mensuration", "Formulas", "Class 9-10"],
@@ -255,7 +258,7 @@ const posters: Poster[] = [
   {
     title: "Geometry Quick-Reference Sheet (Classes 6–9)",
     classes: [6, 7, 8, 9],
-    description: "Angle types and pairs, parallel lines, triangle facts, Pythagoras and triples, quadrilaterals, polygons, circles, congruence and similarity, with worked examples and practice questions. 5 print-ready pages.",
+    description: fitDescription("Angle types and pairs, parallel lines, triangle facts, Pythagoras and triples, quadrilaterals, polygons, circles, congruence and similarity, with worked examples and practice questions. 5 print-ready pages."),
     file: "/posters/geometry-quick-reference-sheet.pdf",
     subject: "Maths",
     tags: ["Geometry", "Formulas", "Exam Prep"],
@@ -263,7 +266,7 @@ const posters: Poster[] = [
   {
     title: "Coordinate Geometry Formula Sheet (Classes 8–10)",
     classes: [8, 9, 10],
-    description: "Distance, midpoint, slope, equations of lines, parallel and perpendicular rules, section formula, centroid and triangle area, with worked examples and practice questions. 3 print-ready pages.",
+    description: fitDescription("Distance, midpoint, slope, equations of lines, parallel and perpendicular rules, section formula, centroid and triangle area, with worked examples and practice questions. 3 print-ready pages."),
     file: "/posters/coordinate-geometry-formula-sheet.pdf",
     subject: "Maths",
     tags: ["Coordinate Geometry", "Formulas", "Exam Prep"],
@@ -271,7 +274,7 @@ const posters: Poster[] = [
   {
     title: "Trigonometry Quick-Reference Sheet (Classes 9–10)",
     classes: [9, 10],
-    description: "Sin, cos and tan formulas with SOH-CAH-TOA, the standard-angle values table (0° to 90°), key identities, complementary angles and worked examples with practice questions. 3 print-ready pages.",
+    description: fitDescription("Sin, cos and tan formulas with SOH-CAH-TOA, the standard-angle values table (0° to 90°), key identities, complementary angles and worked examples with practice questions. 3 print-ready pages."),
     file: "/posters/trigonometry-quick-reference-sheet.pdf",
     subject: "Maths",
     tags: ["Trigonometry", "Formulas", "Exam Prep"],
@@ -279,7 +282,7 @@ const posters: Poster[] = [
   {
     title: "Split Strategy",
     classes: [6, 7],
-    description: "Break down addition and subtraction into easier steps using the split strategy. A foundational mental maths technique for younger students.",
+    description: fitDescription("Break down addition and subtraction into easier steps using the split strategy. A foundational mental maths technique for younger students."),
     file: "/posters/math-split-strategy-poster.pdf",
     subject: "Maths",
     tags: ["Mental Maths", "Addition", "Strategy"],
@@ -287,7 +290,7 @@ const posters: Poster[] = [
   {
     title: "Angles",
     classes: [6, 7, 8],
-    description: "Visual reference for acute, obtuse, right, straight, and reflex angles — with degree ranges and real-world examples.",
+    description: fitDescription("Visual reference for acute, obtuse, right, straight, and reflex angles — with degree ranges and real-world examples."),
     file: "/posters/angles-math-poster.pdf",
     subject: "Maths",
     tags: ["Geometry", "Angles", "Measurement"],
@@ -295,7 +298,7 @@ const posters: Poster[] = [
   {
     title: "Order of Operations",
     classes: [6, 7, 8],
-    description: "Master BODMAS/PEMDAS with this step-by-step guide. Covers brackets, orders, division, multiplication, addition, and subtraction.",
+    description: fitDescription("Master BODMAS/PEMDAS with this step-by-step guide. Covers brackets, orders, division, multiplication, addition, and subtraction."),
     file: "/posters/order-of-operations-poster.pdf",
     subject: "Maths",
     tags: ["Arithmetic", "BODMAS", "Problem Solving"],
@@ -303,7 +306,7 @@ const posters: Poster[] = [
   {
     title: "Maths Symbols",
     classes: [6, 7, 8, 9],
-    description: "A clean reference of essential mathematical symbols — from basic operations to equality, inequality, and set notation.",
+    description: fitDescription("A clean reference of essential mathematical symbols — from basic operations to equality, inequality, and set notation."),
     file: "/posters/maths-symbols-poster.pdf",
     subject: "Maths",
     tags: ["Symbols", "Reference", "Notation"],
@@ -311,7 +314,7 @@ const posters: Poster[] = [
   {
     title: "Regular Polygons",
     classes: [7, 8, 9],
-    description: "Identify and learn the properties of regular polygons — from equilateral triangles to decagons. Includes number of sides, angles, and names.",
+    description: fitDescription("Identify and learn the properties of regular polygons — from equilateral triangles to decagons. Includes number of sides, angles, and names."),
     file: "/posters/regular-polygons-poster.pdf",
     subject: "Maths",
     tags: ["Geometry", "Shapes", "Polygons"],
@@ -319,7 +322,7 @@ const posters: Poster[] = [
   {
     title: "Financial Maths — Common Terms",
     classes: [8, 9, 10],
-    description: "Key financial maths vocabulary — budget, debit, credit, income, principal, asset, and more. A clear reference for introducing money concepts.",
+    description: fitDescription("Key financial maths vocabulary — budget, debit, credit, income, principal, asset, and more. A clear reference for introducing money concepts."),
     file: "/posters/financial-math-poster.pdf",
     subject: "Maths",
     tags: ["Financial Literacy", "Vocabulary", "Money"],
@@ -327,7 +330,7 @@ const posters: Poster[] = [
   {
     title: "Operations Keywords",
     classes: [6, 7],
-    description: "Know which keywords signal addition, subtraction, multiplication, or division in word problems. Essential for cracking maths problem-solving questions.",
+    description: fitDescription("Know which keywords signal addition, subtraction, multiplication, or division in word problems. Essential for cracking maths problem-solving questions."),
     file: "/posters/operations-keywords-poster.pdf",
     subject: "Maths",
     tags: ["Arithmetic", "Word Problems", "Strategy"],
@@ -335,7 +338,7 @@ const posters: Poster[] = [
   {
     title: "Fraction Chart",
     classes: [6, 7],
-    description: "A visual fraction bar chart showing equivalent fractions from 1 whole down to tenths. Colour-coded bars make comparing and simplifying fractions easy.",
+    description: fitDescription("A visual fraction bar chart showing equivalent fractions from 1 whole down to tenths. Colour-coded bars make comparing and simplifying fractions easy."),
     file: "/posters/fractions-chart-poster.pdf",
     subject: "Maths",
     tags: ["Fractions", "Number Sense", "Reference"],
@@ -343,7 +346,7 @@ const posters: Poster[] = [
   {
     title: "Multiplication Table",
     classes: [6, 7],
-    description: "A complete 12×12 multiplication grid with colour-coded rows and columns. The go-to reference poster for learning and revising times tables.",
+    description: fitDescription("A complete 12×12 multiplication grid with colour-coded rows and columns. The go-to reference poster for learning and revising times tables."),
     file: "/posters/multiplication-table-poster.pdf",
     subject: "Maths",
     tags: ["Multiplication", "Times Tables", "Reference"],
@@ -351,7 +354,7 @@ const posters: Poster[] = [
   {
     title: "Percentage Wall",
     classes: [6, 7, 8],
-    description: "A colourful wall chart showing common percentages with their fraction and decimal equivalents. A quick-reference tool for converting between forms.",
+    description: fitDescription("A colourful wall chart showing common percentages with their fraction and decimal equivalents. A quick-reference tool for converting between forms."),
     file: "/posters/percentage-wall-maths-poster.pdf",
     subject: "Maths",
     tags: ["Percentages", "Fractions", "Decimals"],
@@ -359,14 +362,14 @@ const posters: Poster[] = [
   {
     title: "Decimal Wall",
     classes: [6, 7],
-    description: "Visual reference chart for understanding decimals — place values, conversions to fractions and percentages, and number line representations.",
+    description: fitDescription("Visual reference chart for understanding decimals — place values, conversions to fractions and percentages, and number line representations."),
     file: "/posters/decimal-wall-maths-poster.pdf",
     subject: "Maths",
     tags: ["Decimals", "Place Value", "Number Sense"],
   },
   {
     title: "Limits & Continuity (Classes 11–12)",
-    description: "Standard limits, L'Hôpital's rule and the continuity test with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("Standard limits, L'Hôpital's rule and the continuity test with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/maths-limits-continuity-poster.pdf",
     subject: "Maths",
     tags: ["Calculus","Formulas","Noticeboard poster"],
@@ -375,7 +378,7 @@ const posters: Poster[] = [
   },
   {
     title: "Matrices & Determinants (Class 12)",
-    description: "Determinant, inverse, transpose and multiplication rules with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("Determinant, inverse, transpose and multiplication rules with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/maths-matrices-determinants-poster.pdf",
     subject: "Maths",
     tags: ["Matrices","Formulas","Noticeboard poster"],
@@ -384,7 +387,7 @@ const posters: Poster[] = [
   },
   {
     title: "Vectors: Dot & Cross Product (Class 12)",
-    description: "Dot product, cross product, magnitude and the perpendicular and parallel tests. Scan the QR code for a free quiz.",
+    description: fitDescription("Dot product, cross product, magnitude and the perpendicular and parallel tests. Scan the QR code for a free quiz."),
     file: "/posters/maths-vectors-dot-cross-poster.pdf",
     subject: "Maths",
     tags: ["Vectors","Formulas","Noticeboard poster"],
@@ -393,7 +396,7 @@ const posters: Poster[] = [
   },
   {
     title: "Probability Rules (Classes 11–12)",
-    description: "Addition, multiplication, conditional probability and Bayes' theorem with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("Addition, multiplication, conditional probability and Bayes' theorem with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/maths-probability-rules-poster.pdf",
     subject: "Maths",
     tags: ["Probability","Formulas","Noticeboard poster"],
@@ -403,7 +406,7 @@ const posters: Poster[] = [
   // Science
   {
     title: "Motion, Density & Pressure (Classes 8–9)",
-    description: "Speed, density, pressure and work done in one sheet, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Speed, density, pressure and work done in one sheet, with a worked example. Noticeboard-ready A4."),
     file: "/posters/science-motion-density-pressure-poster.pdf",
     subject: "Science",
     tags: ["Physics", "Formulas", "Class 8-9"],
@@ -412,7 +415,7 @@ const posters: Poster[] = [
   {
     title: "Forms of Energy",
     classes: [6, 7, 8],
-    description: "Explore the different forms of energy — kinetic, potential, thermal, chemical, electrical, light, sound, and nuclear — with visual examples.",
+    description: fitDescription("Explore the different forms of energy — kinetic, potential, thermal, chemical, electrical, light, sound, and nuclear — with visual examples."),
     file: "/posters/forms-of-energy-poster.pdf",
     subject: "Science",
     tags: ["Physics", "Energy", "Forces"],
@@ -420,7 +423,7 @@ const posters: Poster[] = [
   {
     title: "DNA & Biology",
     classes: [9, 10, 11, 12],
-    description: "Understand the structure of DNA — the double helix, base pairs, nucleotides, and how genetic information is stored and replicated.",
+    description: fitDescription("Understand the structure of DNA — the double helix, base pairs, nucleotides, and how genetic information is stored and replicated."),
     file: "/posters/dna-biology-poster.pdf",
     subject: "Science",
     tags: ["Biology", "Genetics", "Cells"],
@@ -428,7 +431,7 @@ const posters: Poster[] = [
   {
     title: "Earth's Layers",
     classes: [6, 7, 8],
-    description: "A cross-section of our planet showing the crust, mantle, outer core, and inner core — with temperature, thickness, and composition details.",
+    description: fitDescription("A cross-section of our planet showing the crust, mantle, outer core, and inner core — with temperature, thickness, and composition details."),
     file: "/posters/earths-layers-poster.pdf",
     subject: "Science",
     tags: ["Geology", "Earth Science", "Structure"],
@@ -436,7 +439,7 @@ const posters: Poster[] = [
   {
     title: "Introduction to Genetics",
     classes: [9, 10],
-    description: "The basics of genetics — DNA, genes, chromosomes, alleles, and inheritance patterns. A clear starting point for understanding heredity.",
+    description: fitDescription("The basics of genetics — DNA, genes, chromosomes, alleles, and inheritance patterns. A clear starting point for understanding heredity."),
     file: "/posters/introduction-to-genetics-poster.pdf",
     subject: "Science",
     tags: ["Biology", "Genetics", "Heredity"],
@@ -444,7 +447,7 @@ const posters: Poster[] = [
   {
     title: "Photosynthesis",
     classes: [6, 7, 8],
-    description: "How plants convert sunlight into energy — the light and dark reactions, chloroplasts, and the role of carbon dioxide, water, and glucose.",
+    description: fitDescription("How plants convert sunlight into energy — the light and dark reactions, chloroplasts, and the role of carbon dioxide, water, and glucose."),
     file: "/posters/photosynthesis-science-poster.pdf",
     subject: "Science",
     tags: ["Biology", "Plants", "Energy"],
@@ -452,7 +455,7 @@ const posters: Poster[] = [
   {
     title: "Pathogens",
     classes: [8, 9, 10],
-    description: "An overview of the four main types of pathogens — bacteria, viruses, fungi, and parasites — with how they spread and how the body fights them.",
+    description: fitDescription("An overview of the four main types of pathogens — bacteria, viruses, fungi, and parasites — with how they spread and how the body fights them."),
     file: "/posters/pathogens-science-poster.pdf",
     subject: "Science",
     tags: ["Biology", "Health", "Disease"],
@@ -460,7 +463,7 @@ const posters: Poster[] = [
   {
     title: "Periodic Table of Elements",
     classes: [8, 9, 10, 11, 12],
-    description: "A colourful periodic table showing all 118 elements organised by group and period — with atomic numbers, symbols, and colour-coded categories.",
+    description: fitDescription("A colourful periodic table showing all 118 elements organised by group and period — with atomic numbers, symbols, and colour-coded categories."),
     file: "/posters/periodic-table-poster.pdf",
     subject: "Science",
     tags: ["Chemistry", "Elements", "Reference"],
@@ -468,7 +471,7 @@ const posters: Poster[] = [
   {
     title: "Food Web",
     classes: [6, 7, 8],
-    description: "Visualise how energy flows through an ecosystem — producers, primary consumers, secondary consumers, and decomposers connected in a web of life.",
+    description: fitDescription("Visualise how energy flows through an ecosystem — producers, primary consumers, secondary consumers, and decomposers connected in a web of life."),
     file: "/posters/food-web-science-poster.pdf",
     subject: "Science",
     tags: ["Biology", "Ecology", "Ecosystems"],
@@ -476,7 +479,7 @@ const posters: Poster[] = [
   {
     title: "Electricity: Types & Materials",
     classes: [8, 9, 10],
-    description: "An illustrated guide to types of electricity, conductors, insulators, and how electrical circuits work. Covers static and current electricity with everyday examples.",
+    description: fitDescription("An illustrated guide to types of electricity, conductors, insulators, and how electrical circuits work. Covers static and current electricity with everyday examples."),
     file: "/posters/electricity-types-materials-poster.pdf",
     subject: "Science",
     tags: ["Physics", "Electricity", "Circuits"],
@@ -484,7 +487,7 @@ const posters: Poster[] = [
 
   {
     title: "Distance Formula Practice Pack (Classes 8–12)",
-    description: "Six pages in three levels, from basics to challenge, with worked examples, a full answer key and a pin-up poster. Pairs with our free distance formula calculator.",
+    description: fitDescription("Six pages in three levels, from basics to challenge, with worked examples, a full answer key and a pin-up poster. Pairs with our free distance formula calculator."),
     file: "/posters/distance-formula-practice-pack.pdf",
     subject: "Maths",
     tags: ["Coordinate geometry", "Practice", "With answers"],
@@ -493,7 +496,7 @@ const posters: Poster[] = [
   },
   {
     title: "Distance Formula Poster (Classes 9–12)",
-    description: "One-page noticeboard poster: the distance formula in 2D, from the origin, on a line and in 3D, with a quick example. Scan the QR code for the free calculator.",
+    description: fitDescription("One-page noticeboard poster: the distance formula in 2D, from the origin, on a line and in 3D, with a quick example. Scan the QR code for the free calculator."),
     file: "/posters/distance-formula-poster.pdf",
     subject: "Maths",
     tags: ["Coordinate geometry", "Noticeboard poster", "QR code"],
@@ -502,7 +505,7 @@ const posters: Poster[] = [
   },
   {
     title: "Geometry Practice Pack (Classes 6–10)",
-    description: "Seven pages: reference sheet, 24 questions in three levels, worked examples, a full answer key and a pin-up poster. Pairs with our geometry guide.",
+    description: fitDescription("Seven pages: reference sheet, 24 questions in three levels, worked examples, a full answer key and a pin-up poster. Pairs with our geometry guide."),
     file: "/posters/geometry-practice-pack.pdf",
     subject: "Maths",
     tags: ["Geometry", "Practice", "With answers"],
@@ -511,7 +514,7 @@ const posters: Poster[] = [
   },
   {
     title: "Geometry at a Glance Poster (Classes 6–10)",
-    description: "One-page noticeboard poster: triangle angles, Pythagoras, quadrilateral angles, area formulas and angle rules. Scan the QR code for the free practice pack.",
+    description: fitDescription("One-page noticeboard poster: triangle angles, Pythagoras, quadrilateral angles, area formulas and angle rules. Scan the QR code for the free practice pack."),
     file: "/posters/geometry-at-a-glance-poster.pdf",
     subject: "Maths",
     tags: ["Geometry", "Noticeboard poster", "QR code"],
@@ -521,7 +524,7 @@ const posters: Poster[] = [
   // Physics (Classes 11–12)
   {
     title: "Physics Numericals Practice Pack (Classes 9–12)",
-    description: "Seven pages: formula sheet, 24 questions in three levels, worked examples, a full answer key and a pin-up poster. Pairs with our physics numericals page.",
+    description: fitDescription("Seven pages: formula sheet, 24 questions in three levels, worked examples, a full answer key and a pin-up poster. Pairs with our physics numericals page."),
     file: "/posters/physics-numericals-practice-pack.pdf",
     subject: "Physics",
     tags: ["Numericals", "Practice", "With answers"],
@@ -530,7 +533,7 @@ const posters: Poster[] = [
   },
   {
     title: "Solve Any Numerical: 5-Step Method (Classes 9–12)",
-    description: "One-page noticeboard poster: the 5-step method for physics numericals, SI unit conversions and key formulas. Scan the QR code for the free practice pack.",
+    description: fitDescription("One-page noticeboard poster: the 5-step method for physics numericals, SI unit conversions and key formulas. Scan the QR code for the free practice pack."),
     file: "/posters/physics-numericals-poster.pdf",
     subject: "Physics",
     tags: ["Numericals", "Noticeboard poster", "QR code"],
@@ -539,7 +542,7 @@ const posters: Poster[] = [
   },
   {
     title: "Work, Energy & Power (Class 11)",
-    description: "Work, kinetic energy, potential energy and power, with the work-energy theorem and a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Work, kinetic energy, potential energy and power, with the work-energy theorem and a worked example. Noticeboard-ready A4."),
     file: "/posters/physics-work-energy-power-poster.pdf",
     subject: "Physics",
     tags: ["Mechanics", "Formulas", "Class 11"],
@@ -547,7 +550,7 @@ const posters: Poster[] = [
   },
   {
     title: "Projectile Motion (Class 11)",
-    description: "Range, maximum height and time of flight for a projectile, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Range, maximum height and time of flight for a projectile, with a worked example. Noticeboard-ready A4."),
     file: "/posters/physics-projectile-motion-poster.pdf",
     subject: "Physics",
     tags: ["Kinematics", "Formulas", "Class 11"],
@@ -555,7 +558,7 @@ const posters: Poster[] = [
   },
   {
     title: "Ray Optics Formulas (Classes 10–12)",
-    description: "Mirror formula, lens formula, magnification and power with the sign convention and a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Mirror formula, lens formula, magnification and power with the sign convention and a worked example. Noticeboard-ready A4."),
     file: "/posters/physics-ray-optics-poster.pdf",
     subject: "Physics",
     tags: ["Optics", "Formulas", "Class 10-12"],
@@ -564,7 +567,7 @@ const posters: Poster[] = [
   {
     title: "Equations of Motion (Class 11)",
     classes: [11, 12],
-    description: "The four constant-acceleration equations, which to pick for each problem, and a worked example. Noticeboard-ready A4.",
+    description: fitDescription("The four constant-acceleration equations, which to pick for each problem, and a worked example. Noticeboard-ready A4."),
     file: "/posters/physics-equations-of-motion-poster.pdf",
     subject: "Physics",
     tags: ["Kinematics", "Formulas", "Class 11"],
@@ -572,7 +575,7 @@ const posters: Poster[] = [
   {
     title: "Newton's Laws & Force (Class 11)",
     classes: [11, 12],
-    description: "Newton's laws, F = ma, momentum, weight and friction in one sheet, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Newton's laws, F = ma, momentum, weight and friction in one sheet, with a worked example. Noticeboard-ready A4."),
     file: "/posters/physics-newtons-laws-force-poster.pdf",
     subject: "Physics",
     tags: ["Mechanics", "Formulas", "Class 11"],
@@ -580,14 +583,14 @@ const posters: Poster[] = [
   {
     title: "Ohm's Law & Circuits (Classes 10–12)",
     classes: [10, 11, 12],
-    description: "Ohm's law, electric power and series and parallel resistance with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Ohm's law, electric power and series and parallel resistance with a worked example. Noticeboard-ready A4."),
     file: "/posters/physics-ohms-law-electricity-poster.pdf",
     subject: "Physics",
     tags: ["Electricity", "Formulas", "Class 10-12"],
   },
   {
     title: "Electrostatics: Coulomb & Fields (Class 12)",
-    description: "Coulomb's law, electric field and potential of point charges with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("Coulomb's law, electric field and potential of point charges with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/physics-electrostatics-poster.pdf",
     subject: "Physics",
     tags: ["Electrostatics","Formulas","Noticeboard poster"],
@@ -596,7 +599,7 @@ const posters: Poster[] = [
   },
   {
     title: "Kirchhoff's Laws & Circuits (Class 12)",
-    description: "Junction and loop rules, series and parallel resistors, and power. Scan the QR code for a free quiz.",
+    description: fitDescription("Junction and loop rules, series and parallel resistors, and power. Scan the QR code for a free quiz."),
     file: "/posters/physics-kirchhoff-circuits-poster.pdf",
     subject: "Physics",
     tags: ["Circuits","Formulas","Noticeboard poster"],
@@ -605,7 +608,7 @@ const posters: Poster[] = [
   },
   {
     title: "Simple Harmonic Motion (Class 11)",
-    description: "SHM displacement and acceleration, spring and pendulum time periods with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("SHM displacement and acceleration, spring and pendulum time periods with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/physics-shm-poster.pdf",
     subject: "Physics",
     tags: ["Oscillations","Formulas","Noticeboard poster"],
@@ -614,7 +617,7 @@ const posters: Poster[] = [
   },
   {
     title: "Laws of Thermodynamics (Classes 11–12)",
-    description: "First law, work, the ideal gas equation and Carnot efficiency with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("First law, work, the ideal gas equation and Carnot efficiency with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/physics-thermodynamics-poster.pdf",
     subject: "Physics",
     tags: ["Thermodynamics","Formulas","Noticeboard poster"],
@@ -624,7 +627,7 @@ const posters: Poster[] = [
   // Chemistry (Classes 11–12)
   {
     title: "Organic Functional Groups (Classes 11–12)",
-    description: "Alcohol, aldehyde, ketone and carboxylic acid groups with suffixes and examples, plus amines, esters and halides. Noticeboard-ready A4.",
+    description: fitDescription("Alcohol, aldehyde, ketone and carboxylic acid groups with suffixes and examples, plus amines, esters and halides. Noticeboard-ready A4."),
     file: "/posters/chemistry-functional-groups-poster.pdf",
     subject: "Chemistry",
     tags: ["Organic", "Functional Groups", "Class 11-12"],
@@ -632,7 +635,7 @@ const posters: Poster[] = [
   },
   {
     title: "Types of Chemical Reactions (Classes 9–10)",
-    description: "Combination, decomposition, displacement and double displacement reactions with examples and a balancing example. Noticeboard-ready A4.",
+    description: fitDescription("Combination, decomposition, displacement and double displacement reactions with examples and a balancing example. Noticeboard-ready A4."),
     file: "/posters/chemistry-types-of-reactions-poster.pdf",
     subject: "Chemistry",
     tags: ["Reactions", "Equations", "Class 9-10"],
@@ -640,7 +643,7 @@ const posters: Poster[] = [
   },
   {
     title: "Acids, Bases & pH (Classes 10–11)",
-    description: "pH, pOH, neutralisation and the pH scale with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("pH, pOH, neutralisation and the pH scale with a worked example. Noticeboard-ready A4."),
     file: "/posters/chemistry-acids-bases-ph-poster.pdf",
     subject: "Chemistry",
     tags: ["Acids & Bases", "pH", "Class 10-11"],
@@ -649,7 +652,7 @@ const posters: Poster[] = [
   {
     title: "The Mole Concept (Class 11)",
     classes: [11, 12],
-    description: "Moles from mass, particles, gas volume at STP and molarity, with a method and a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Moles from mass, particles, gas volume at STP and molarity, with a method and a worked example. Noticeboard-ready A4."),
     file: "/posters/chemistry-mole-concept-poster.pdf",
     subject: "Chemistry",
     tags: ["Mole Concept", "Formulas", "Class 11"],
@@ -657,7 +660,7 @@ const posters: Poster[] = [
   {
     title: "Periodic Trends (Class 11)",
     classes: [11, 12],
-    description: "Atomic radius, ionisation enthalpy, electronegativity and metallic character across periods and down groups. Noticeboard-ready A4.",
+    description: fitDescription("Atomic radius, ionisation enthalpy, electronegativity and metallic character across periods and down groups. Noticeboard-ready A4."),
     file: "/posters/chemistry-periodic-trends-poster.pdf",
     subject: "Chemistry",
     tags: ["Periodic Table", "Trends", "Class 11"],
@@ -665,14 +668,14 @@ const posters: Poster[] = [
   {
     title: "Gas Laws (Class 11)",
     classes: [11, 12],
-    description: "Boyle's, Charles's and Gay-Lussac's laws and the ideal gas equation, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Boyle's, Charles's and Gay-Lussac's laws and the ideal gas equation, with a worked example. Noticeboard-ready A4."),
     file: "/posters/chemistry-gas-laws-poster.pdf",
     subject: "Chemistry",
     tags: ["Gas Laws", "Formulas", "Class 11"],
   },
   {
     title: "Electrochemistry Essentials (Class 12)",
-    description: "Cell potential, free energy, the Nernst equation and Faraday's law with a worked example. Scan the QR code for a free quiz.",
+    description: fitDescription("Cell potential, free energy, the Nernst equation and Faraday's law with a worked example. Scan the QR code for a free quiz."),
     file: "/posters/chemistry-electrochemistry-poster.pdf",
     subject: "Chemistry",
     tags: ["Electrochemistry","Formulas","Noticeboard poster"],
@@ -681,7 +684,7 @@ const posters: Poster[] = [
   },
   {
     title: "Chemical Kinetics (Class 12)",
-    description: "Rate law, zero and first order reactions and the Arrhenius equation. Scan the QR code for a free quiz.",
+    description: fitDescription("Rate law, zero and first order reactions and the Arrhenius equation. Scan the QR code for a free quiz."),
     file: "/posters/chemistry-chemical-kinetics-poster.pdf",
     subject: "Chemistry",
     tags: ["Kinetics","Formulas","Noticeboard poster"],
@@ -690,7 +693,7 @@ const posters: Poster[] = [
   },
   {
     title: "Chemical Equilibrium (Class 11)",
-    description: "Kc, Kp, the reaction quotient, Le Chatelier's principle and buffers. Scan the QR code for a free quiz.",
+    description: fitDescription("Kc, Kp, the reaction quotient, Le Chatelier's principle and buffers. Scan the QR code for a free quiz."),
     file: "/posters/chemistry-chemical-equilibrium-poster.pdf",
     subject: "Chemistry",
     tags: ["Equilibrium","Formulas","Noticeboard poster"],
@@ -699,7 +702,7 @@ const posters: Poster[] = [
   },
   {
     title: "Solutions & Colligative Properties (Class 12)",
-    description: "Molarity, molality, Raoult's law, boiling point elevation and osmotic pressure. Scan the QR code for a free quiz.",
+    description: fitDescription("Molarity, molality, Raoult's law, boiling point elevation and osmotic pressure. Scan the QR code for a free quiz."),
     file: "/posters/chemistry-solutions-colligative-poster.pdf",
     subject: "Chemistry",
     tags: ["Solutions","Formulas","Noticeboard poster"],
@@ -709,7 +712,7 @@ const posters: Poster[] = [
   // Biology (Classes 7–12)
   {
     title: "Cell Structure & Organelles (Classes 9–11)",
-    description: "Nucleus, mitochondria, chloroplast, cell wall and the other organelles, with a quick question. Noticeboard-ready A4.",
+    description: fitDescription("Nucleus, mitochondria, chloroplast, cell wall and the other organelles, with a quick question. Noticeboard-ready A4."),
     file: "/posters/biology-cell-structure-poster.pdf",
     subject: "Biology",
     tags: ["Cells", "Organelles", "Class 9-11"],
@@ -718,7 +721,7 @@ const posters: Poster[] = [
   },
   {
     title: "Photosynthesis (Classes 7–10)",
-    description: "The equation, raw materials, products and stomata, with the starch test. Noticeboard-ready A4.",
+    description: fitDescription("The equation, raw materials, products and stomata, with the starch test. Noticeboard-ready A4."),
     file: "/posters/biology-photosynthesis-poster.pdf",
     subject: "Biology",
     tags: ["Plants", "Equation", "Class 7-10"],
@@ -727,7 +730,7 @@ const posters: Poster[] = [
   },
   {
     title: "Respiration & ATP (Classes 10–12)",
-    description: "Aerobic and anaerobic respiration compared, with where each stage happens. Noticeboard-ready A4.",
+    description: fitDescription("Aerobic and anaerobic respiration compared, with where each stage happens. Noticeboard-ready A4."),
     file: "/posters/biology-cellular-respiration-poster.pdf",
     subject: "Biology",
     tags: ["Energy", "ATP", "Class 10-12"],
@@ -736,7 +739,7 @@ const posters: Poster[] = [
   },
   {
     title: "DNA & Protein Synthesis (Classes 11–12)",
-    description: "Replication, transcription, translation and the codon table basics, with a worked example. Noticeboard-ready A4.",
+    description: fitDescription("Replication, transcription, translation and the codon table basics, with a worked example. Noticeboard-ready A4."),
     file: "/posters/biology-dna-protein-synthesis-poster.pdf",
     subject: "Biology",
     tags: ["Genetics", "DNA", "Class 11-12"],
@@ -745,7 +748,7 @@ const posters: Poster[] = [
   },
   {
     title: "Mendel's Laws of Inheritance (Classes 10–12)",
-    description: "Dominance, segregation and independent assortment, with the 3:1 and 9:3:3:1 ratios. Noticeboard-ready A4.",
+    description: fitDescription("Dominance, segregation and independent assortment, with the 3:1 and 9:3:3:1 ratios. Noticeboard-ready A4."),
     file: "/posters/biology-mendel-genetics-poster.pdf",
     subject: "Biology",
     tags: ["Genetics", "Ratios", "Class 10-12"],
@@ -754,7 +757,7 @@ const posters: Poster[] = [
   },
   {
     title: "Human Digestive System (Classes 7–10)",
-    description: "Mouth to large intestine, with the enzymes and what each organ does. Noticeboard-ready A4.",
+    description: fitDescription("Mouth to large intestine, with the enzymes and what each organ does. Noticeboard-ready A4."),
     file: "/posters/biology-human-digestive-system-poster.pdf",
     subject: "Biology",
     tags: ["Human body", "Enzymes", "Class 7-10"],
@@ -763,7 +766,7 @@ const posters: Poster[] = [
   },
   {
     title: "Mitosis vs Meiosis (Classes 10–12)",
-    description: "Two ways a cell divides, compared, with the stages of mitosis and crossing over. Noticeboard-ready A4.",
+    description: fitDescription("Two ways a cell divides, compared, with the stages of mitosis and crossing over. Noticeboard-ready A4."),
     file: "/posters/biology-mitosis-meiosis-poster.pdf",
     subject: "Biology",
     tags: ["Cell division", "Comparison", "Class 10-12"],
@@ -772,7 +775,7 @@ const posters: Poster[] = [
   },
   {
     title: "Biomolecules (Classes 11–12)",
-    description: "Carbohydrates, proteins, lipids and nucleic acids, with the standard food tests. Noticeboard-ready A4.",
+    description: fitDescription("Carbohydrates, proteins, lipids and nucleic acids, with the standard food tests. Noticeboard-ready A4."),
     file: "/posters/biology-biomolecules-poster.pdf",
     subject: "Biology",
     tags: ["Biochemistry", "Food tests", "Class 11-12"],

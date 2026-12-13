@@ -7,6 +7,7 @@ import QuizQuestionList from "@/components/QuizQuestionList";
 import HeroImage from "@/components/HeroImage";
 import RelatedGuides from "@/components/RelatedGuides";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ level: string; week: string }>;
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const qCount = weekData.questions.length;
   return {
     title: `${topic} — Free ${info.label} French Grammar Quiz (${qCount} Questions)`,
-    description: `Practice ${topic.toLowerCase()} with this free ${info.label} (${info.fullName}) French quiz. ${qCount} multiple-choice questions, instant score. Ideal for ${info.fullName.toLowerCase()} learners and DELF prep.`,
+    description: fitDescription(`Practice ${topic.toLowerCase()} with this free ${info.label} (${info.fullName}) French quiz. ${qCount} multiple-choice questions, instant score. Ideal for ${info.fullName.toLowerCase()} learners and DELF prep.`),
     keywords: [
       `${topic.toLowerCase()} french quiz`,
       `${topic.toLowerCase()} french grammar practice`,

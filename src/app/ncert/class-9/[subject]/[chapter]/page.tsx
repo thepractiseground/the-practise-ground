@@ -5,6 +5,7 @@ import HeroImage from "@/components/HeroImage";
 import QuizEngine from "@/components/QuizEngine";
 import QuizQuestionList from "@/components/QuizQuestionList";
 import { NCERT_BOOKS, NCERT_SUBJECTS, isNcertSubject, getPublishedChapters, getChapter, chapterPath } from "@/lib/ncert-class9";
+import { fitDescription } from "@/lib/meta";
 
 const BASE = "https://www.thepractiseground.in";
 
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { book, n, content } = r;
   return {
     title: `Class 9 ${book.subjectName} Chapter ${n} MCQs: ${content.topic}`,
-    description: `25 MCQs with answers and explanations for Class 9 ${book.subjectName} (${book.bookTitle}, new NCERT 2026-27) Chapter ${n}, ${content.topic}. Free, instant scoring.`,
+    description: fitDescription(`25 MCQs with answers and explanations for Class 9 ${book.subjectName} (${book.bookTitle}, new NCERT 2026-27) Chapter ${n}, ${content.topic}. Free, instant scoring.`),
     keywords: [
       `class 9 ${book.subjectName.toLowerCase()} chapter ${n} mcq`,
       `${content.topic.toLowerCase()} mcq`,

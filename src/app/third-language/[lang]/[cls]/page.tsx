@@ -13,6 +13,7 @@ import {
   classSlug,
 } from "@/lib/third-language-data";
 import HeroImage from "@/components/HeroImage";
+import { fitDescription } from "@/lib/meta";
 
 interface Props {
   params: Promise<{ lang: string; cls: string }>;
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const totalQ = weeks.reduce((s, w) => s + w.questions.length, 0);
   return {
     title: `Free Class ${cls} ${info.name} Grammar Quiz — ${totalQ} Questions (CBSE Third Language)`,
-    description: `Class ${cls} ${info.name} grammar practice: ${weeks.length} weekly quizzes, ${totalQ} multiple-choice questions with instant scoring. CBSE / NEP third-language aligned, no sign-up.`,
+    description: fitDescription(`Class ${cls} ${info.name} grammar practice: ${weeks.length} weekly quizzes, ${totalQ} multiple-choice questions with instant scoring. CBSE / NEP third-language aligned, no sign-up.`),
     keywords: [
       `class ${cls} ${info.name.toLowerCase()} grammar quiz`,
       `class ${cls} ${info.name.toLowerCase()} vyakarana mcq`,

@@ -1,10 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "For Parents: Safe, Free Quiz Practice",
-  description:
-    "How The Practise Ground helps your child master English, Maths & Science. Free weekly quizzes for Grades 5-12, aligned with CBSE, ICSE & Cambridge curricula.",
+  description: fitDescription(
+    "How The Practise Ground helps your child master English, Maths & Science. Free weekly quizzes for Grades 5-12, aligned with CBSE, ICSE & Cambridge curricula."
+  ),
   alternates: { canonical: "https://www.thepractiseground.in/for-parents" },
 };
 

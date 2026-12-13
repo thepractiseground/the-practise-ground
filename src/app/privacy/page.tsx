@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Privacy Policy for Students & Parents",
-  description: "Read The Practise Ground's privacy policy. No sign-up required, no personal data collected. Safe, free English, Maths & Science quizzes for Grades 5-12. COPPA-aware platform designed for students aged 10-18.",
+  description: fitDescription("Read The Practise Ground's privacy policy. No sign-up required, no personal data collected. Safe, free English, Maths & Science quizzes for Grades 5-12. COPPA-aware platform designed for students aged 10-18."),
   keywords: [
     "privacy policy educational website",
     "safe quiz platform for kids",

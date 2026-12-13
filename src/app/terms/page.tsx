@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "Terms of Use for The Practise Ground. Free English, Maths, Science, Physics, Chemistry & Biology quizzes for Grades 5-12 students. No sign-up, no fees. Content aligned with CBSE, ICSE & Cambridge curricula.",
+  description: fitDescription("Terms of Use for The Practise Ground. Free English, Maths, Science, Physics, Chemistry & Biology quizzes for Grades 5-12 students. No sign-up, no fees. Content aligned with CBSE, ICSE & Cambridge curricula."),
   keywords: [
     "terms of use educational website",
     "free quiz platform terms",

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { funQuizzes } from "@/data/fun-quizzes";
 import HeroImage from "@/components/HeroImage";
 import RandomQuizButton from "@/components/RandomQuizButton";
+import { fitDescription } from "@/lib/meta";
 
 const faqs = [
   {
@@ -29,12 +30,14 @@ const faqs = [
 
 export const metadata: Metadata = {
   title: "Fun Quizzes: 15 Free Online Quizzes, No Sign-Up",
-  description:
-    "Play 15 free fun quizzes online: world capitals, space facts, inventions, flags, idioms and brain teasers. Instant results, no sign-up. Challenge your friends!",
+  description: fitDescription(
+    "Play 15 free fun quizzes online: world capitals, space facts, inventions, flags, idioms and brain teasers. Instant results, no sign-up. Challenge your friends!"
+  ),
   openGraph: {
     title: "Fun Quizzes — Test Your General Knowledge",
-    description:
-      "Free fun quizzes on geography, science, history, language and more. 15 questions, instant results, no sign-up.",
+    description: fitDescription(
+      "Free fun quizzes on geography, science, history, language and more. 15 questions, instant results, no sign-up."
+    ),
     url: "https://www.thepractiseground.in/fun",
     siteName: "The Practise Ground",
     type: "website",
@@ -56,7 +59,7 @@ export default function FunQuizzesPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Fun Quizzes",
-    description: "Free fun quizzes on general knowledge, science, geography, history and language.",
+    description: fitDescription("Free fun quizzes on general knowledge, science, geography, history and language."),
     numberOfItems: funQuizzes.length,
     itemListElement: funQuizzes.map((quiz, idx) => ({
       "@type": "ListItem",

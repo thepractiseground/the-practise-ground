@@ -2,11 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import HeroImage from "@/components/HeroImage";
 import FeatureIcon from "@/components/FeatureIcon";
+import { fitDescription } from "@/lib/meta";
 
 export const metadata: Metadata = {
   title: "Free Cambridge IGCSE Quizzes, Grades 5-10",
-  description:
-    "Free Cambridge IGCSE-aligned quizzes for Grades 5 to 10. 23,400+ questions covering English grammar, Maths, and Science. Weekly practice, instant scores, no sign-up. Perfect for Cambridge International exam preparation.",
+  description: fitDescription(
+    "Free Cambridge IGCSE-aligned quizzes for Grades 5 to 10. 23,400+ questions covering English grammar, Maths, and Science. Weekly practice, instant scores, no sign-up. Perfect for Cambridge International exam preparation."
+  ),
   keywords: [
     "Cambridge IGCSE quiz practice",
     "IGCSE English quiz",
@@ -24,8 +26,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Free Cambridge IGCSE Quiz Practice — Grades 5-10 | The Practise Ground",
-    description:
-      "23,400+ free Cambridge IGCSE-aligned quiz questions for Grades 5-10 in English, Maths & Science. Instant scoring, no sign-up.",
+    description: fitDescription(
+      "23,400+ free Cambridge IGCSE-aligned quiz questions for Grades 5-10 in English, Maths & Science. Instant scoring, no sign-up."
+    ),
     url: "https://www.thepractiseground.in/quiz/cambridge",
     siteName: "The Practise Ground",
     locale: "en_IN",
