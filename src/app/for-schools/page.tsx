@@ -59,7 +59,7 @@ const QUICK_LINKS: { title: string; links: { label: string; href: string }[] }[]
 
 const PROMISES = [
   { h: "No sign-up", p: "Students open a quiz and start. There are no accounts and no passwords to manage." },
-  { h: "No student data", p: "We never ask a child for a name, email or phone number. Progress is saved only on the student's own device." },
+  { h: "No student data", p: "We never ask a child for a name, email or phone number, and we never sell data to anyone. Progress is saved only on the student's own device." },
   { h: "No ads", p: "Students never see advertising, and no quiz is ever behind a paywall." },
   { h: "Checked content", p: "Every question has one correct answer and an explanation, written to the current CBSE and NCERT syllabus." },
 ];
