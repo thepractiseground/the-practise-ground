@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { fitDescription } from "@/lib/meta";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "About Us: Free English, Maths & Science",
@@ -74,19 +75,19 @@ export default function AboutPage() {
             <div className="relative bg-gradient-to-br from-orange-50 to-amber-50 rounded-3xl p-8 sm:p-10">
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { emoji: "📝", label: "English", bg: "bg-orange-100" },
-                  { emoji: "🔢", label: "Maths", bg: "bg-emerald-100" },
-                  { emoji: "🔬", label: "Science", bg: "bg-purple-100" },
-                  { emoji: "📊", label: "Grades 5-12", bg: "bg-blue-100" },
+                  { emoji: "📖", label: "English", bg: "bg-orange-100" },
+                  { emoji: "🔢", label: "Maths", bg: "bg-sky-100" },
+                  { emoji: "🧪", label: "Science", bg: "bg-green-100" },
+                  { emoji: "🎓", label: "Grades 5‑12", bg: "bg-violet-100" },
                   { emoji: "🌍", label: "Global", bg: "bg-teal-100" },
-                  { emoji: "🆓", label: "Free", bg: "bg-pink-100" },
+                  { emoji: "🆓", label: "Free", bg: "bg-lime-100" },
                 ].map((item) => (
                   <div
                     key={item.label}
                     className={`${item.bg} rounded-2xl p-4 text-center transform hover:scale-105 transition-transform`}
                   >
-                    <span className="text-2xl sm:text-3xl block mb-1">{item.emoji}</span>
-                    <span className="text-xs font-semibold text-gray-700">{item.label}</span>
+                    <FeatureIcon emoji={item.emoji} className="mx-auto mb-2" />
+                    <span className="block text-xs font-semibold text-gray-700 whitespace-nowrap">{item.label}</span>
                   </div>
                 ))}
               </div>
