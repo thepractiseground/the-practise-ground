@@ -4,294 +4,285 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TPG design refresh: mockup</title>
-<meta name="claude:search" content="A design mockup for a student practice-quiz website in a night-sky travel-guide style. A dark indigo starry hero holds tilted polaroid drawings and a dusk landscape of a school, above a cream page of frosted cards with drawn dusk scenes for English, Maths, Science, languages and board revision, each with coral class buttons.">
+<meta name="claude:search" content="A design mockup for a student practice-quiz website styled as a sports stadium at golden hour. The hero shows floodlights, stands, a scoreboard and a running track whose eight numbered lanes are Classes 5 to 12. Subjects appear as race-bib cards, board revision as a dark scoreboard band, and languages as a home-and-away fixtures list.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800;62..125,900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--teal:#00c9a7;--coral:#e94560;--coral-d:#c42e4a;--ink:#0f0f23;--muted:#5d5f73;--cream:#f7f2ea}
+:root{--ink:#14202e;--muted:#55606e;--chalk:#f7f3ec;--track:#c4553b;--track-d:#a8432c;--grass:#2f7a4c;--sky:#0f2540;--amber:#ffb547;--line:#e6ded1}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-body{font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#fdf0f2;-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3,.btn,.pill,nav{font-family:"DM Sans",system-ui,sans-serif}
+body{font:16px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--chalk);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,.num,.cond{font-family:Archivo,"Arial Narrow",system-ui,sans-serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
-@media(max-width:600px){.wrap{padding:0 18px}}
-
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+@media(max-width:600px){.wrap{padding:0 16px}}
 .note{background:#fff3cd;color:#5c4400;font-size:13px;text-align:center;padding:7px 16px}
 
-nav{background:#1a1b38;position:sticky;top:0;z-index:5;border-bottom:1px solid rgba(255,255,255,.06)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:21px;color:#fff;letter-spacing:-.01em;white-space:nowrap}
-.logo span{color:var(--teal)}
-.links{display:flex;align-items:center;gap:24px;font-size:15px;font-weight:500;color:#e8e8f4}
-.cta{background:var(--teal);color:#062a24;border-radius:999px;padding:11px 20px;font-weight:700;white-space:nowrap}
-@media(max-width:600px){.logo{font-size:18px}.cta{padding:9px 14px;font-size:14px}}
+/* nav */
+nav{background:var(--sky);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Archivo,system-ui,sans-serif;font-stretch:110%;white-space:nowrap}
+.logo i{font-style:normal;color:var(--amber)}
+.links{display:flex;gap:26px;align-items:center;font-weight:600;font-size:15px;color:#d6dfeb}
+.cta{background:var(--amber);color:#2a1a00;border-radius:10px;padding:10px 16px;font-weight:800;white-space:nowrap}
 @media(max-width:860px){.links a:not(.cta){display:none}}
 
-.hero{position:relative;color:#fff;overflow:hidden;
- background:radial-gradient(45% 60% at 92% 0%,rgba(0,201,167,.22),transparent 70%),radial-gradient(40% 55% at 0% 100%,rgba(233,69,96,.2),transparent 70%),radial-gradient(120% 90% at 70% 10%,#24275a 0%,#13142e 55%,#0b0b1d 100%)}
-.stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-top:56px;padding-bottom:20px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:36px}}
-.kicker{color:var(--teal);font-weight:700;font-size:15px;font-family:"DM Sans",system-ui,sans-serif;margin-bottom:12px}
-.hero h1{font-size:clamp(34px,4.6vw,50px);font-weight:700;line-height:1.08;letter-spacing:-.02em}
-.lead{font-size:18px;color:#d7d8ec;margin:18px 0 22px;max-width:32em}
-.pills{display:flex;flex-wrap:wrap;gap:10px}
-.pill{border:1.5px solid rgba(255,255,255,.28);border-radius:999px;padding:9px 17px;font-weight:700;font-size:15px;transition:background .2s}
-.pill:hover{background:rgba(255,255,255,.1)}
-.fine{font-size:14px;color:#a9abc9;margin-top:18px}
+/* hero: golden hour over the stadium */
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,#0f2540 0%,#1b3c62 34%,#5d5a78 58%,#e48a5c 80%,#f5bf78 100%)}
+.hero .copy{padding:52px 0 8px;max-width:660px}
+.hero h1{font-size:clamp(38px,6vw,68px);font-weight:900;font-stretch:112%;line-height:.98;letter-spacing:-.02em}
+.hero p{font-size:clamp(17px,1.6vw,19px);color:#dbe3ee;margin-top:18px;max-width:30em}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;font-weight:600;color:#bfcadb}
+.facts span{display:flex;align-items:center;gap:7px}
+.facts svg{width:16px;height:16px;stroke:var(--amber);fill:none;stroke-width:2.2}
+.scene{display:block;width:100%;height:clamp(200px,30vw,380px)}
 
-.photos{position:relative;height:330px}
-.photo{position:absolute;background:#fff;padding:9px 9px 26px;border-radius:6px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55);width:62%}
-.photo svg{display:block;width:100%;height:auto;border-radius:3px}
-.p1{left:0;top:30px;transform:rotate(-6deg)}
-.p2{right:0;top:0;transform:rotate(4deg)}
-.p3{left:18%;top:150px;transform:rotate(-1.5deg);z-index:2}
-@media(max-width:900px){.photos{height:280px}.photo{width:58%}}
+/* the start line: 8 lanes = 8 classes */
+.lanes{background:var(--track);position:relative;border-top:6px solid #fff}
+.lanes .wrap{padding:0}
+.lanes ol{list-style:none;display:grid;grid-template-columns:repeat(8,minmax(0,1fr))}
+.lanes li+li{border-left:3px solid rgba(255,255,255,.9)}
+.lanes a{display:flex;flex-direction:column;align-items:center;padding:14px 4px 18px;transition:background .2s}
+.lanes a:hover,.lanes a:focus-visible{background:var(--track-d);outline:none}
+.lanes .num{font-size:clamp(34px,5.6vw,64px);font-weight:900;font-stretch:80%;line-height:1;color:#fff}
+.lanes small{font-size:12px;font-weight:700;color:#ffe3d6;margin-top:4px}
+.lanehint{background:var(--track-d);color:#ffe3d6;text-align:center;font-size:14px;font-weight:600;padding:8px 12px}
 
-.land{position:relative;display:block;width:100%;height:clamp(150px,19vw,230px);margin-top:6px}
-.chip{position:absolute;right:20px;bottom:16px;background:rgba(15,15,35,.55);backdrop-filter:blur(4px);color:#fff;font:700 13px "DM Sans",system-ui,sans-serif;padding:6px 12px;border-radius:999px}
+/* sections */
+section{padding:64px 0}
+.pitch{background-color:var(--chalk);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400'%3E%3Cg fill='none' stroke='%2314202e' stroke-opacity='.05' stroke-width='2'%3E%3Cpath d='M300 0v400'/%3E%3Ccircle cx='300' cy='200' r='70'/%3E%3Crect x='0' y='120' width='70' height='160'/%3E%3Crect x='530' y='120' width='70' height='160'/%3E%3C/g%3E%3C/svg%3E");background-size:600px 400px}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:900;font-stretch:108%;line-height:1.02;letter-spacing:-.02em}
+.lede{color:var(--muted);font-size:17px;margin:12px 0 30px;max-width:36em}
 
-main{background-color:var(--cream);
- background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M20 330 C 110 230, 230 250, 330 120' stroke='%2300C9A7' stroke-opacity='.32' stroke-width='1.6' stroke-dasharray='2 7'/%3E%3Cpath d='M70 110 A24 24 0 0 1 118 110 Z M94 110 L94 92' stroke='%23E94560' stroke-opacity='.25' stroke-width='1.3'/%3E%3Crect x='300' y='296' width='50' height='38' rx='3' stroke='%230f0f23' stroke-opacity='.12' stroke-width='1.3'/%3E%3Cpath d='M325 296 v38 M306 306 h14 M306 314 h14 M330 306 h14 M330 314 h14' stroke='%230f0f23' stroke-opacity='.12' stroke-width='1.1'/%3E%3C/g%3E%3Cg fill='%23f2b134' fill-opacity='.35'%3E%3Ccircle cx='200' cy='40' r='2.2'/%3E%3Ccircle cx='380' cy='220' r='1.8'/%3E%3Ccircle cx='40' cy='200' r='1.6'/%3E%3C/g%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='560' viewBox='0 0 560 560'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M520 80 C 430 170, 400 300, 250 330' stroke='%23E94560' stroke-opacity='.22' stroke-width='1.5' stroke-dasharray='2 7'/%3E%3Cg stroke='%2300a68a' stroke-opacity='.18' stroke-width='1.3'%3E%3Cellipse cx='120' cy='440' rx='30' ry='11'/%3E%3Cellipse cx='120' cy='440' rx='30' ry='11' transform='rotate(60 120 440)'/%3E%3Cellipse cx='120' cy='440' rx='30' ry='11' transform='rotate(-60 120 440)'/%3E%3C/g%3E%3Cpath d='M430 470 q14 -18 28 0 t28 0 t28 0' stroke='%230f0f23' stroke-opacity='.1' stroke-width='1.3'/%3E%3C/g%3E%3C/svg%3E");
- background-size:420px 420px,560px 560px}
-.fit{background:linear-gradient(rgba(240,160,120,.26),transparent);padding:40px 0 10px}
-.sec{padding:40px 0 56px}
-.sec.a{background:radial-gradient(55% 50% at 96% 50%,rgba(240,150,110,.24),transparent),radial-gradient(35% 50% at 2% 50%,rgba(140,120,220,.1),transparent)}
-.sec.b{background:radial-gradient(55% 50% at 4% 50%,rgba(0,201,167,.18),transparent),radial-gradient(35% 50% at 98% 50%,rgba(233,69,96,.08),transparent)}
-h2{font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
+/* race-bib subject cards */
+.bibs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+@media(max-width:940px){.bibs{grid-template-columns:1fr}}
+.bib{position:relative;background:#fff;border-radius:16px;box-shadow:0 1px 0 #e3d9ca,0 22px 40px -26px rgba(20,32,46,.45);transform:rotate(var(--r,0deg));transition:transform .25s}
+.bib:hover{transform:rotate(0deg) translateY(-4px)}
+.hole{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--chalk);box-shadow:inset 0 1px 2px rgba(0,0,0,.25)}
+.hole.a{left:12px;top:12px}.hole.b{right:12px;top:12px}.hole.c{left:12px;bottom:12px}.hole.d{right:12px;bottom:12px}
+.pin{position:absolute;left:-10px;top:-14px;width:60px;transform:rotate(-24deg)}
+.band{margin:0 0 0;padding:22px 30px 14px;border-radius:16px 16px 0 0;color:#fff;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.band h3{font-size:26px;font-weight:800;font-stretch:110%;line-height:1}
+.band span{font-size:13px;font-weight:700;opacity:.85}
+.band svg{width:58px;height:58px;flex:none;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.95}
+.bib .mid{padding:8px 30px 0;display:flex;align-items:flex-end;gap:14px}
+.bib .big{font:900 104px/0.9 Archivo,"Arial Narrow",sans-serif;font-stretch:72%;letter-spacing:-.02em}
+.bib .mid p{font-size:14px;color:var(--muted);line-height:1.4;padding-bottom:12px}
+.bib .topics{padding:14px 30px 0;font-size:15px;color:#2b3846}
+.picker{padding:16px 30px 30px}
+.picker small{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.picker div{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}
+.picker a{font:800 17px Archivo,"Arial Narrow",sans-serif;font-stretch:80%;text-align:center;padding:9px 0;border-radius:8px;background:#f3eee6;color:var(--ink);transition:background .15s,color .15s}
+.picker a:hover{background:var(--c);color:#fff}
 
-.glass{border-radius:18px;border:1px solid rgba(255,255,255,.95);
- background:linear-gradient(160deg,rgba(255,255,255,.46),rgba(255,255,255,.12) 50%,rgba(255,255,255,.28));
- backdrop-filter:blur(3px) saturate(1.5);-webkit-backdrop-filter:blur(3px) saturate(1.5);
- box-shadow:inset 0 2px 1px rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.7),inset 0 -18px 34px rgba(255,255,255,.4),inset 12px 0 26px rgba(255,255,255,.18),0 14px 34px -18px rgba(60,30,60,.35)}
-.how{background:#fff;padding:22px 26px}
-.how h3{font-size:18px;margin-bottom:10px}
-.how ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 36px;padding-left:18px;color:#33354a}
-@media(max-width:760px){.how ul{grid-template-columns:1fr}}
+/* finals: scoreboard band */
+.finals{background:#0e1a28;color:#fff;position:relative;overflow:hidden}
+.finals::before{content:"";position:absolute;inset:-40% -10% auto auto;width:60%;height:120%;background:radial-gradient(closest-side,rgba(255,181,71,.18),transparent);pointer-events:none}
+.finals h2{color:#fff}.finals .lede{color:#a9b6c8}
+.boards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative}
+@media(max-width:900px){.boards{grid-template-columns:1fr}}
+.board{background:#05090f;border:1px solid #233246;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.led{font:800 clamp(40px,5vw,56px)/1 Archivo,"Arial Narrow",sans-serif;font-stretch:70%;color:var(--amber);text-shadow:0 0 18px rgba(255,181,71,.55);letter-spacing:.02em}
+.led small{font-size:.42em;color:#ffcf85;margin-left:6px}
+.board p{color:#b8c4d4;font-size:15px;flex:1}
+.go{align-self:flex-start;border:1.5px solid var(--amber);color:var(--amber);border-radius:10px;padding:9px 14px;font-weight:800;font-size:14px}
+.go:hover{background:var(--amber);color:#2a1a00}
 
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.grid{grid-template-columns:1fr}}
-.card{overflow:hidden;display:flex;flex-direction:column}
-.art{position:relative}
-.art svg{display:block;width:100%;height:auto}
-.art::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.22) 0 18%,transparent 18% 32%,rgba(255,255,255,.1) 32% 38%,transparent 38%);pointer-events:none}
-.card .body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:19px;font-weight:700;margin-bottom:4px}
-.card p{color:var(--muted);font-size:15px;margin-bottom:16px;flex:1}
-.btns{display:flex;flex-wrap:wrap;gap:9px}
-.btn{border:1.5px solid var(--coral);border-radius:999px;padding:7px 14px;font-weight:700;font-size:14.4px;color:var(--coral-d);background:rgba(255,255,255,.55)}
-.btn.on{background:var(--coral);color:#fff}
-.ico{flex:none;width:50px;height:50px;border-radius:14px;display:grid;place-items:center}
-.ico svg{width:26px;height:26px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+/* languages: fixtures list */
+.fixtures{background:#fff;border-radius:18px;box-shadow:0 22px 40px -28px rgba(20,32,46,.4);overflow:hidden}
+.fx-h{display:flex;align-items:center;gap:10px;padding:14px 24px;background:#f3eee6;font:800 15px Archivo,system-ui,sans-serif;font-stretch:110%}
+.fx-h b{background:var(--grass);color:#fff;border-radius:6px;padding:2px 9px;font-size:13px}
+.fx-h b.away{background:var(--track)}
+.fx{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 24px;border-top:1px solid var(--line);transition:background .15s}
+.fx:hover{background:#fbf8f3}
+.fx strong{font:800 24px Archivo,system-ui,sans-serif;font-stretch:105%}
+.fx .hi{font-size:22px;font-weight:700;color:var(--track)}
+.fx .lv{font-size:14px;color:var(--muted);font-weight:600}
+.fx .arrow{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:800}
+@media(max-width:640px){.fx{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.fx .hi{grid-column:1}.fx .lv{grid-column:1}.fx .arrow{grid-row:1/4;grid-column:2}}
 
-footer{background:#1a1b38;color:#a9abc9;text-align:center;padding:30px 20px;font-size:14px}
+/* fair play */
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:800px){.rules{grid-template-columns:1fr}}
+.rule{border-top:4px solid var(--ink);padding-top:16px}
+.rule svg{width:34px;height:34px;fill:none;stroke:var(--track);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.rule h3{font-size:22px;font-weight:800;font-stretch:108%;margin-bottom:6px}
+.rule p{color:var(--muted)}
+
+footer{background:var(--sky);color:#a9b6c8;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="note">Mockup only: nothing on the live site has changed.</div>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <defs>
-  <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2c63"/><stop offset=".55" stop-color="#6f5c95"/><stop offset="1" stop-color="#eaa489"/></linearGradient>
-  <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1d47"/><stop offset="1" stop-color="#4a3f7c"/></linearGradient>
-  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b6aa8"/><stop offset="1" stop-color="#2f2f63"/></linearGradient>
-  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe3c4" stop-opacity=".9"/><stop offset="1" stop-color="#ffe3c4" stop-opacity="0"/></radialGradient>
-
-  <symbol id="s-eng" viewBox="0 0 400 180">
-   <rect width="400" height="180" fill="url(#night)"/>
-   <g fill="#fff"><circle cx="40" cy="30" r="1.4"/><circle cx="120" cy="18" r="1.1"/><circle cx="210" cy="40" r="1.3"/><circle cx="260" cy="16" r="1"/><circle cx="90" cy="70" r="1"/></g>
-   <circle cx="330" cy="44" r="18" fill="#fbeec8"/><circle cx="338" cy="38" r="16" fill="#2a2a5e"/>
-   <rect x="20" y="40" width="120" height="96" rx="6" fill="#2e2c66" stroke="#5c5a9e" stroke-width="4"/>
-   <path d="M80 40v96M20 88h120" stroke="#5c5a9e" stroke-width="3"/>
-   <circle cx="250" cy="118" r="80" fill="url(#glow)" opacity=".55"/>
-   <rect y="136" width="400" height="44" fill="#2a2450"/><rect y="132" width="400" height="7" fill="#5a4a86"/>
-   <path d="M150 132c35-12 70-12 100 0v-38c-30-12-65-12-100 0z" fill="#fff8ea"/>
-   <path d="M350 132c-35-12-70-12-100 0v-38c30-12 65-12 100 0z" fill="#f6e6cd"/>
-   <g stroke="#cdb898" stroke-width="2.4" stroke-linecap="round"><path d="M165 104h66M165 114h66M165 124h50M268 104h66M268 114h66M268 124h52"/></g>
-   <path d="M196 132l-36-62" stroke="#3a335f" stroke-width="5" stroke-linecap="round"/>
-   <path d="M150 62l30-8 8 22z" fill="#e94560"/>
-   <rect x="360" y="98" width="34" height="34" rx="3" fill="#00c9a7"/><rect x="356" y="84" width="40" height="14" rx="3" fill="#e94560"/>
-  </symbol>
-
-  <symbol id="s-math" viewBox="0 0 400 180">
-   <rect width="400" height="180" fill="url(#dusk)"/>
-   <g fill="#fff" opacity=".8"><circle cx="30" cy="22" r="1.2"/><circle cx="300" cy="20" r="1.2"/><circle cx="370" cy="54" r="1"/><circle cx="180" cy="14" r="1"/></g>
-   <path d="M90 92L190 28 300 86z" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="3 6"/>
-   <path d="M110 92a20 20 0 0 0 -4-12" fill="none" stroke="#ffd7a8" stroke-width="2"/>
-   <g fill="#fff"><circle cx="90" cy="92" r="4"/><circle cx="190" cy="28" r="4.5"/><circle cx="300" cy="86" r="4"/></g>
-   <g font-family="DM Sans,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff"><text x="128" y="54">c</text><text x="250" y="52">a</text><text x="190" y="104">b</text></g>
-   <path d="M0 140Q90 112 190 134T400 128V180H0z" fill="#3d3570"/>
-   <path d="M0 158Q120 140 230 156T400 150V180H0z" fill="#2a2450"/>
-   <path d="M300 128a26 26 0 0 1 52 0z" fill="#e8e3f5"/><rect x="298" y="128" width="56" height="20" fill="#cfc6e8"/>
-   <path d="M322 112l26-16" stroke="#6f5c95" stroke-width="6" stroke-linecap="round"/>
-   <rect x="320" y="134" width="10" height="14" fill="#e94560"/>
-   <g fill="#241f45"><path d="M40 150l12-34 12 34z"/><path d="M62 152l10-26 10 26z"/></g>
-  </symbol>
-
-  <symbol id="s-sci" viewBox="0 0 400 180">
-   <rect width="400" height="180" fill="url(#night)"/>
-   <g fill="#fff"><circle cx="300" cy="24" r="1.3"/><circle cx="360" cy="60" r="1"/><circle cx="60" cy="20" r="1.2"/></g>
-   <circle cx="80" cy="52" r="22" fill="#fbeec8" opacity=".95"/>
-   <rect y="128" width="400" height="52" fill="#2a2450"/><rect y="124" width="400" height="8" fill="#5a4a86"/>
-   <path d="M150 60h22v26l26 36c3 5 0 10-6 10h-62c-6 0-9-5-6-10l26-36z" fill="#eef0ff" opacity=".95"/>
-   <path d="M136 110h52l10 14c3 5 0 8-6 8h-62c-6 0-9-3-6-8z" fill="#00c9a7"/>
-   <g fill="#eef0ff"><circle cx="156" cy="118" r="3.5"/><circle cx="168" cy="108" r="2.5"/><circle cx="162" cy="96" r="2"/></g>
-   <circle cx="250" cy="104" r="22" fill="#eef0ff" opacity=".95"/><rect x="243" y="60" width="14" height="26" fill="#eef0ff" opacity=".95"/>
-   <path d="M230 108a22 22 0 0 0 40 0z" fill="#e94560"/>
-   <rect x="300" y="88" width="70" height="8" rx="2" fill="#8a77c2"/>
-   <g fill="#eef0ff" opacity=".9"><rect x="308" y="66" width="10" height="44" rx="5"/><rect x="330" y="66" width="10" height="44" rx="5"/><rect x="352" y="66" width="10" height="44" rx="5"/></g>
-   <rect x="308" y="92" width="10" height="18" rx="5" fill="#f2b134"/><rect x="330" y="84" width="10" height="26" rx="5" fill="#00c9a7"/><rect x="352" y="96" width="10" height="14" rx="5" fill="#e94560"/>
-   <g transform="translate(330 30)" fill="none" stroke="#bfb3ee" stroke-width="1.6" opacity=".8"><ellipse rx="20" ry="7"/><ellipse rx="20" ry="7" transform="rotate(60)"/><ellipse rx="20" ry="7" transform="rotate(-60)"/></g>
-  </symbol>
-
-  <symbol id="s-senior" viewBox="0 0 400 180">
-   <rect width="400" height="180" fill="url(#dusk)"/>
-   <g fill="#fff" opacity=".8"><circle cx="40" cy="20" r="1.2"/><circle cx="340" cy="28" r="1.3"/><circle cx="110" cy="44" r="1"/></g>
-   <circle cx="90" cy="120" r="60" fill="url(#glow)" opacity=".6"/>
-   <path d="M0 146Q100 126 200 142T400 136V180H0z" fill="#3d3570"/>
-   <rect x="240" y="40" width="8" height="108" fill="#2a2450"/><path d="M240 60h-14M240 90h-14M240 120h-14" stroke="#2a2450" stroke-width="4"/>
-   <path d="M272 34c14 14 16 42 12 76h-24c-4-34-2-62 12-76z" fill="#f3f0fb"/>
-   <circle cx="272" cy="66" r="7" fill="#00c9a7" stroke="#2a2450" stroke-width="2"/>
-   <path d="M260 96l-12 18h12zM284 96l12 18h-12z" fill="#e94560"/>
-   <path d="M264 112c2 14 14 14 16 0z" fill="#f2b134"/>
-   <g fill="#fff" opacity=".85"><circle cx="252" cy="140" r="14"/><circle cx="276" cy="146" r="16"/><circle cx="300" cy="140" r="12"/><circle cx="232" cy="146" r="10"/></g>
-   <path d="M0 162Q120 150 220 160T400 156V180H0z" fill="#2a2450"/>
-  </symbol>
-
-  <symbol id="s-lang" viewBox="0 0 400 180">
-   <rect width="400" height="180" fill="url(#dusk)"/>
-   <circle cx="200" cy="128" r="70" fill="url(#glow)" opacity=".55"/>
-   <path d="M0 150h400v30H0z" fill="#2a2450"/>
-   <g fill="#3d3570">
-    <path d="M78 150l20-104 20 104h-10l-10-28-10 28z"/><rect x="84" y="110" width="28" height="5"/><rect x="96" y="36" width="4" height="12"/>
-    <rect x="170" y="108" width="80" height="10"/><rect x="176" y="118" width="8" height="32"/><rect x="194" y="118" width="8" height="32"/><rect x="218" y="118" width="8" height="32"/><rect x="236" y="118" width="8" height="32"/><path d="M176 108l34-14 34 14z"/>
-    <path d="M318 150l6-54h18l6 54z"/>
-   </g>
-   <g stroke="#3d3570" stroke-width="5" stroke-linecap="round"><path d="M333 96l-24-20M333 96l24-20M333 96l-24 22M333 96l24 22"/></g>
-   <g font-family="DM Sans,system-ui,sans-serif" font-weight="700" font-size="13">
-    <rect x="22" y="22" width="70" height="26" rx="13" fill="#fff"/><text x="34" y="40" fill="#c42e4a">Bonjour</text>
-    <rect x="166" y="40" width="58" height="26" rx="13" fill="#fff"/><text x="180" y="58" fill="#00a68a">Hallo</text>
-    <rect x="300" y="30" width="52" height="26" rx="13" fill="#fff"/><text x="312" y="48" fill="#6f5c95">Hola</text>
-   </g>
-  </symbol>
-
-  <symbol id="s-third" viewBox="0 0 400 180">
-   <rect width="400" height="180" fill="url(#dusk)"/>
-   <circle cx="300" cy="120" r="60" fill="url(#glow)" opacity=".55"/>
-   <path d="M0 140h400v40H0z" fill="url(#sea)"/>
-   <g fill="#3d3570">
-    <path d="M150 140v-20h100v20z"/><path d="M160 120l6-22h68l6 22z"/><path d="M170 98l6-20h48l6 20z"/><path d="M180 78l6-18h28l6 18z"/><path d="M190 60l4-14h12l4 14z"/>
-    <path d="M54 60c-16-2-28 6-32 14 12-6 22-6 32-4zM54 60c14-6 28-2 34 6-12-2-22 0-34 2zM54 60c-4-12-14-18-24-18 8 6 14 12 18 20z"/>
-   </g>
-   <path d="M60 140c4-30 2-56-6-80" stroke="#3d3570" stroke-width="5" fill="none"/>
-   <path d="M290 148h50l-8 8h-34z" fill="#2a2450"/><path d="M314 148v-22l14 18z" fill="#f3f0fb"/>
-   <path d="M120 44q80 26 160 0" stroke="#fff" stroke-opacity=".5" fill="none"/>
-   <g fill="#f2b134"><circle cx="140" cy="51" r="3.5"/><circle cx="170" cy="58" r="3.5"/><circle cx="200" cy="61" r="3.5"/><circle cx="230" cy="58" r="3.5"/><circle cx="260" cy="51" r="3.5"/></g>
-   <g font-family="system-ui,sans-serif" font-weight="700" font-size="14">
-    <rect x="20" y="18" width="80" height="28" rx="14" fill="#fff"/><text x="32" y="37" fill="#c42e4a">नमस्ते</text>
-    <rect x="296" y="18" width="88" height="28" rx="14" fill="#fff"/><text x="306" y="37" fill="#00a68a">ನಮಸ್ಕಾರ</text>
-   </g>
-  </symbol>
- </defs>
-</svg>
-
 <nav><div class="wrap">
  <a class="logo" href="#">
-  <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="16" fill="#f5b43c"/><circle cx="14.5" cy="21" r="2.6" fill="#0f0f23"/><circle cx="25.5" cy="21" r="2.6" fill="#0f0f23"/><path d="M15 27c3 2.4 7 2.4 10 0" stroke="#0f0f23" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M20 6c0-3 3-4 5-3" stroke="#00c9a7" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
-  The Practise <span>Ground</span></a>
- <div class="links"><a href="#">Quizzes</a><a href="#">Languages</a><a href="#">Board revision</a><a href="#">For schools</a><a class="cta" href="#">Start practising</a></div>
+  <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="16" fill="#f5b43c"/><circle cx="14.5" cy="21" r="2.6" fill="#14202e"/><circle cx="25.5" cy="21" r="2.6" fill="#14202e"/><path d="M15 27c3 2.4 7 2.4 10 0" stroke="#14202e" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M20 6c0-3 3-4 5-3" stroke="#2f7a4c" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+  The Practise <i>Ground</i></a>
+ <div class="links"><a href="#">Subjects</a><a href="#">Board revision</a><a href="#">Languages</a><a href="#">For schools</a><a class="cta" href="#">Pick your lane</a></div>
 </div></nav>
 
 <header class="hero">
- <svg class="stars" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-  <g fill="#fff"><circle cx="60" cy="80" r="1.3" opacity=".7"/><circle cx="240" cy="40" r="1" opacity=".6"/><circle cx="420" cy="120" r="1.4" opacity=".8"/><circle cx="530" cy="60" r="1" opacity=".5"/><circle cx="640" cy="200" r="1.2" opacity=".7"/><circle cx="700" cy="40" r="1.6" opacity=".9"/><circle cx="1100" cy="90" r="1.2" opacity=".6"/><circle cx="1150" cy="260" r="1.4" opacity=".8"/><circle cx="560" cy="330" r="1.2" opacity=".6"/><circle cx="120" cy="360" r="1" opacity=".5"/><circle cx="300" cy="300" r="1.5" opacity=".8"/><circle cx="980" cy="330" r="1.1" opacity=".6"/></g>
-  <g stroke="#fff" stroke-linecap="round" opacity=".75" transform="translate(1110 380)"><path d="M0-14v28M-14 0h28M-10-10l20 20M10-10l-20 20" stroke-width="1.2"/></g>
-  <path d="M40 330v90" stroke="#fff" stroke-opacity=".35" stroke-dasharray="2 6"/>
- </svg>
- <div class="wrap">
-  <div>
-   <div class="kicker">Classes 5–12</div>
-   <h1>Weekly practice for every subject, with every answer explained</h1>
-   <p class="lead">Pick your class, then a week: each quiz has 25 questions on one topic from the CBSE 2026-27 syllabus, with an explanation after every answer.</p>
-   <div class="pills"><a class="pill" href="#">Class 5</a><a class="pill" href="#">Class 6</a><a class="pill" href="#">Class 7</a><a class="pill" href="#">Class 8</a><a class="pill" href="#">Class 9</a><a class="pill" href="#">Class 10</a><a class="pill" href="#">Class 11</a><a class="pill" href="#">Class 12</a></div>
-   <p class="fine">No sign-up, no ads, and nothing about students is collected.</p>
-  </div>
-  <div class="photos" aria-hidden="true">
-   <div class="photo p1"><svg viewBox="0 0 400 180"><use href="#s-math"/></svg></div>
-   <div class="photo p2"><svg viewBox="0 0 400 180"><use href="#s-sci"/></svg></div>
-   <div class="photo p3"><svg viewBox="0 0 400 180"><use href="#s-lang"/></svg></div>
-  </div>
- </div>
-
- <svg class="land" viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of a school with a clock tower at dusk, students walking home, one flying a kite">
-  <defs><linearGradient id="hz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f5c95" stop-opacity="0"/><stop offset="1" stop-color="#eaa489" stop-opacity=".75"/></linearGradient></defs>
-  <rect y="40" width="1200" height="150" fill="url(#hz)"/>
-  <circle cx="420" cy="150" r="90" fill="url(#glow)" opacity=".7"/>
-  <circle cx="420" cy="150" r="18" fill="#fff4e2"/>
-  <path d="M0 170Q200 120 420 150T820 140T1200 150V230H0z" fill="#5a4f8c"/>
-  <g transform="translate(560 64)">
-   <rect x="0" y="40" width="240" height="70" fill="#e9e3f6"/>
-   <path d="M-10 42L120 8 250 42z" fill="#c9bfe6"/>
-   <rect x="100" y="-20" width="40" height="70" fill="#f3effb"/>
-   <path d="M96-20l24-22 24 22z" fill="#e94560"/>
-   <circle cx="120" cy="2" r="12" fill="#fff" stroke="#6f5c95" stroke-width="3"/><path d="M120 2v-7M120 2l5 3" stroke="#2a2450" stroke-width="2" stroke-linecap="round"/>
-   <path d="M120-42v-22" stroke="#2a2450" stroke-width="2"/><path d="M120-64l18 6-18 6z" fill="#00c9a7"/>
-   <g fill="#f2b134" opacity=".9"><rect x="16" y="56" width="22" height="18" rx="2"/><rect x="52" y="56" width="22" height="18" rx="2"/><rect x="166" y="56" width="22" height="18" rx="2"/><rect x="202" y="56" width="22" height="18" rx="2"/></g>
-   <rect x="106" y="70" width="28" height="40" rx="14" fill="#6f5c95"/>
-  </g>
-  <g fill="#2a2450"><path d="M60 196l18-56 18 56z"/><path d="M90 198l14-44 14 44z"/><path d="M1080 196l18-58 18 58z"/><path d="M1110 198l14-42 14 42z"/><path d="M500 186l12-40 12 40z"/><path d="M838 186l12-40 12 40z"/></g>
-  <path d="M0 200Q300 184 600 196T1200 192V230H0z" fill="#3d3570"/>
-  <rect y="210" width="1200" height="20" fill="#2a2450"/>
-  <g transform="translate(250 160)"><circle cx="0" cy="0" r="7" fill="#f2c9a0"/><rect x="-7" y="8" width="14" height="22" rx="4" fill="#00c9a7"/><rect x="-11" y="9" width="6" height="15" rx="2" fill="#e94560"/><path d="M-4 30v14M4 30v14" stroke="#2a2450" stroke-width="3"/>
-   <path d="M6 12l26-60" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><path d="M32-48l12-16 12 16-12 16z" fill="#f2b134"/><path d="M44-32q-6 10 2 18" stroke="#e94560" fill="none" stroke-width="2"/></g>
-  <g transform="translate(300 162)"><circle cx="0" cy="0" r="7" fill="#c98b62"/><rect x="-7" y="8" width="14" height="22" rx="4" fill="#f3f0fb"/><rect x="5" y="9" width="7" height="15" rx="2" fill="#6f5c95"/><path d="M-4 30v12M4 30v12" stroke="#2a2450" stroke-width="3"/></g>
-  <g transform="translate(930 176)" fill="none" stroke="#2a2450" stroke-width="3"><circle cx="0" cy="18" r="12"/><circle cx="40" cy="18" r="12"/><path d="M0 18l14-20h18l8 20M14-2l8 20h18"/><circle cx="20" cy="-20" r="7" fill="#f2c9a0" stroke="none"/><path d="M20-12l-4 16" stroke="#e94560" stroke-width="7" stroke-linecap="round"/></g>
-  <g transform="translate(1000 186)"><circle cx="0" cy="0" r="16" fill="#f5b43c"/><circle cx="-5" cy="-2" r="2.4" fill="#0f0f23"/><circle cx="5" cy="-2" r="2.4" fill="#0f0f23"/><path d="M-5 5c3 2.4 7 2.4 10 0" stroke="#0f0f23" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M0-16c0-5 4-7 8-5" stroke="#00c9a7" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M15-4l10-12" stroke="#f5b43c" stroke-width="5" stroke-linecap="round"/></g>
- </svg>
- <span class="chip">After school, Classes 5–12</span>
-</header>
-
-<main>
- <div class="fit"><div class="wrap">
-  <div class="how glass">
-   <h3>How it works</h3>
-   <ul><li>Pick your class and subject, then a week of the year.</li><li>Answer 25 questions on one topic. Your progress stays on your device.</li><li>Read the explanation for anything you got wrong, then try again.</li></ul>
+ <div class="wrap"><div class="copy">
+  <h1>Your training ground for Classes 5 to 12</h1>
+  <p>Pick your lane. Every week there's a 25-question session on one topic, and every answer comes with an explanation.</p>
+  <div class="facts">
+   <span><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>39,000+ questions</span>
+   <span><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>CBSE 2026-27 syllabus</span>
+   <span><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>No sign-up, no ads</span>
   </div>
  </div></div>
 
- <section class="sec a"><div class="wrap">
-  <h2>Core subjects</h2>
-  <div class="grid">
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-eng"/></svg></div><div class="body"><h3>English</h3><p>Grammar, vocabulary, reading and writing. 7,800+ questions.</p><div class="btns"><a class="btn on" href="#">Class 9 →</a><a class="btn" href="#">Class 10 →</a><a class="btn" href="#">All classes →</a></div></div></article>
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-math"/></svg></div><div class="body"><h3>Maths</h3><p>From number sense to algebra, geometry and statistics. 7,800+ questions.</p><div class="btns"><a class="btn on" href="#">Class 9 →</a><a class="btn" href="#">Class 10 →</a><a class="btn" href="#">All classes →</a></div></div></article>
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-sci"/></svg></div><div class="body"><h3>Science</h3><p>Physics, chemistry and biology for Classes 5–10. 7,800+ questions.</p><div class="btns"><a class="btn on" href="#">Class 9 →</a><a class="btn" href="#">Class 10 →</a><a class="btn" href="#">All classes →</a></div></div></article>
+ <!-- the stadium at golden hour -->
+ <svg class="scene" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of a stadium at sunset: floodlights, packed stands, a scoreboard showing week 14, a green field and a running track where Mochi and a student are running">
+  <defs>
+   <radialGradient id="fl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3d6" stop-opacity=".85"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></radialGradient>
+   <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1c9"/><stop offset=".35" stop-color="#ffd38a" stop-opacity=".8"/><stop offset="1" stop-color="#ffb870" stop-opacity="0"/></radialGradient>
+   <pattern id="crowd" width="26" height="12" patternUnits="userSpaceOnUse"><rect width="26" height="12" fill="#26344d"/><circle cx="4" cy="6" r="2.6" fill="#c4553b"/><circle cx="11" cy="5" r="2.6" fill="#e8d7b8"/><circle cx="18" cy="7" r="2.6" fill="#ffb547"/><circle cx="24" cy="5" r="2.4" fill="#5d7fa8"/></pattern>
+   <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6e45"/><stop offset="1" stop-color="#358a56"/></linearGradient>
+   <linearGradient id="trk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b44b33"/><stop offset="1" stop-color="#c4553b"/></linearGradient>
+  </defs>
+  <circle cx="860" cy="196" r="150" fill="url(#sun)"/>
+  <!-- floodlights -->
+  <g>
+   <circle cx="120" cy="40" r="110" fill="url(#fl)"/><circle cx="1080" cy="40" r="110" fill="url(#fl)"/>
+   <path d="M120 52v150M1080 52v150" stroke="#1a2638" stroke-width="7"/>
+   <g fill="#fff8e6"><rect x="86" y="22" width="68" height="34" rx="4"/><rect x="1046" y="22" width="68" height="34" rx="4"/></g>
+   <g fill="#ffd98a"><circle cx="98" cy="32" r="4"/><circle cx="112" cy="32" r="4"/><circle cx="126" cy="32" r="4"/><circle cx="140" cy="32" r="4"/><circle cx="98" cy="46" r="4"/><circle cx="112" cy="46" r="4"/><circle cx="126" cy="46" r="4"/><circle cx="140" cy="46" r="4"/>
+    <circle cx="1058" cy="32" r="4"/><circle cx="1072" cy="32" r="4"/><circle cx="1086" cy="32" r="4"/><circle cx="1100" cy="32" r="4"/><circle cx="1058" cy="46" r="4"/><circle cx="1072" cy="46" r="4"/><circle cx="1086" cy="46" r="4"/><circle cx="1100" cy="46" r="4"/></g>
+  </g>
+  <!-- stands -->
+  <path d="M0 150 L1200 150 L1200 240 L0 240 Z" fill="url(#crowd)"/>
+  <path d="M0 140 L1200 140 L1200 152 L0 152 Z" fill="#1a2638"/>
+  <path d="M0 232 L1200 232 L1200 246 L0 246 Z" fill="#e8ddc9"/>
+  <!-- scoreboard -->
+  <g transform="translate(470 36)">
+   <path d="M60 100v40M200 100v40" stroke="#1a2638" stroke-width="8"/>
+   <rect width="260" height="104" rx="8" fill="#0b121c" stroke="#33445c" stroke-width="3"/>
+   <g font-family="Archivo,Arial Narrow,sans-serif" font-weight="800" fill="#ffb547">
+    <text x="18" y="34" font-size="20">WEEK 14</text><text x="160" y="34" font-size="20">CLASS 9</text>
+    <text x="18" y="84" font-size="44">25</text><text x="78" y="84" font-size="16" fill="#ffcf85">QUESTIONS</text>
+    <text x="178" y="84" font-size="44">✓</text>
+   </g>
+   <rect x="18" y="44" width="224" height="2" fill="#33445c"/>
+  </g>
+  <!-- field -->
+  <rect y="246" width="1200" height="64" fill="url(#grass)"/>
+  <g fill="#ffffff" opacity=".06"><rect x="0" y="246" width="100" height="64"/><rect x="200" y="246" width="100" height="64"/><rect x="400" y="246" width="100" height="64"/><rect x="600" y="246" width="100" height="64"/><rect x="800" y="246" width="100" height="64"/><rect x="1000" y="246" width="100" height="64"/></g>
+  <g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"><path d="M600 248v62"/><ellipse cx="600" cy="279" rx="60" ry="18"/></g>
+  <!-- track -->
+  <rect y="306" width="1200" height="74" fill="url(#trk)"/>
+  <g stroke="#fff" stroke-opacity=".85" stroke-width="2"><path d="M0 306H1200M0 316H1200M0 326H1200M0 337H1200M0 348H1200M0 359H1200M0 369H1200"/></g>
+  <!-- student runner with a book -->
+  <g transform="translate(330 300)">
+   <path d="M-46 -6h-26M-40 4h-30M-44 14h-20" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+   <circle cx="0" cy="-40" r="9" fill="#9c6a48"/>
+   <path d="M-2-31l6 24" stroke="#2f7a4c" stroke-width="12" stroke-linecap="round"/>
+   <path d="M4-7l14 14 -4 16M4-7l-16 10 -8 12" stroke="#14202e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M0-26l18 4M0-26l-14 12" stroke="#9c6a48" stroke-width="4" stroke-linecap="round"/>
+   <path d="M16-30l14-4 2 12-14 4z" fill="#fff"/><path d="M16-30l14-4 2 12-14 4z" fill="none" stroke="#c4553b" stroke-width="2"/>
+  </g>
+  <!-- Mochi running -->
+  <g transform="translate(470 318)">
+   <path d="M-44 -8h-24M-40 4h-30" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+   <circle cx="0" cy="-14" r="20" fill="#f5b43c"/>
+   <circle cx="-6" cy="-17" r="2.8" fill="#14202e"/><circle cx="7" cy="-17" r="2.8" fill="#14202e"/>
+   <path d="M-6-8c4 3 9 3 12 0" stroke="#14202e" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+   <path d="M0-34c0-6 5-8 10-6" stroke="#2f7a4c" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <path d="M-6 4l-8 12M6 4l10 10" stroke="#14202e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+ </svg>
+
+ <!-- start line -->
+ <div class="lanes" role="navigation" aria-label="Choose your class">
+  <div class="wrap"><ol>
+   <li><a href="#"><span class="num">5</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">6</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">7</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">8</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">9</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">10</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">11</span><small>Class</small></a></li>
+   <li><a href="#"><span class="num">12</span><small>Class</small></a></li>
+  </ol></div>
+ </div>
+ <div class="lanehint">Eight lanes, eight classes. Tap yours to start this week's session.</div>
+</header>
+
+<main>
+ <section class="pitch"><div class="wrap">
+  <h2>Three core subjects, every week of the year</h2>
+  <p class="lede">Each subject has 52 weekly sessions per class. Pick a subject, then your lane.</p>
+  <div class="bibs">
+   <article class="bib" style="--r:-1.2deg;--c:#c4553b">
+    <span class="hole a"></span><span class="hole b"></span><span class="hole c"></span><span class="hole d"></span>
+    <svg class="pin" viewBox="0 0 60 20" aria-hidden="true"><path d="M6 10h44a6 6 0 0 0 0-8H12" fill="none" stroke="#8b96a5" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="10" r="4" fill="#8b96a5"/></svg>
+    <div class="band" style="background:#c4553b"><div><h3>English</h3><span>Grammar to writing</span></div>
+     <svg viewBox="0 0 48 48"><path d="M8 10c6-2 12-2 16 2v26c-4-4-10-4-16-2z"/><path d="M40 10c-6-2-12-2-16 2v26c4-4 10-4 16-2z"/><path d="M12 18h7M12 24h7M29 18h7M29 24h7"/></svg></div>
+    <div class="mid"><span class="big" style="color:#c4553b">52</span><p>weekly sessions<br>7,800+ questions</p></div>
+    <p class="topics">Tenses, articles, voice, vocabulary, reading, letters and essays.</p>
+    <div class="picker"><small>Your lane</small><div><a href="#">5</a><a href="#">6</a><a href="#">7</a><a href="#">8</a><a href="#">9</a><a href="#">10</a><a href="#">11</a><a href="#">12</a></div></div>
+   </article>
+
+   <article class="bib" style="--r:.8deg;--c:#2f7a4c">
+    <span class="hole a"></span><span class="hole b"></span><span class="hole c"></span><span class="hole d"></span>
+    <svg class="pin" viewBox="0 0 60 20" aria-hidden="true"><path d="M6 10h44a6 6 0 0 0 0-8H12" fill="none" stroke="#8b96a5" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="10" r="4" fill="#8b96a5"/></svg>
+    <div class="band" style="background:#2f7a4c"><div><h3>Maths</h3><span>Number sense to JEE</span></div>
+     <svg viewBox="0 0 48 48"><path d="M8 40L24 8l16 32z"/><path d="M24 8v32" stroke-dasharray="3 4"/><path d="M14 40a10 10 0 0 1 4-8"/></svg></div>
+    <div class="mid"><span class="big" style="color:#2f7a4c">52</span><p>weekly sessions<br>7,800+ questions</p></div>
+    <p class="topics">Fractions, algebra, geometry, trigonometry, statistics and probability.</p>
+    <div class="picker"><small>Your lane</small><div><a href="#">5</a><a href="#">6</a><a href="#">7</a><a href="#">8</a><a href="#">9</a><a href="#">10</a><a href="#">11</a><a href="#">12</a></div></div>
+   </article>
+
+   <article class="bib" style="--r:-.6deg;--c:#2a5d9c">
+    <span class="hole a"></span><span class="hole b"></span><span class="hole c"></span><span class="hole d"></span>
+    <svg class="pin" viewBox="0 0 60 20" aria-hidden="true"><path d="M6 10h44a6 6 0 0 0 0-8H12" fill="none" stroke="#8b96a5" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="10" r="4" fill="#8b96a5"/></svg>
+    <div class="band" style="background:#2a5d9c"><div><h3>Science</h3><span>Physics, Chemistry, Biology</span></div>
+     <svg viewBox="0 0 48 48"><path d="M19 6h10M21 6v12L10 38c-1.4 2.6.4 4 3 4h22c2.6 0 4.4-1.4 3-4L27 18V6"/><path d="M14 30h20"/><circle cx="21" cy="35" r="1.5"/><circle cx="28" cy="33" r="1.5"/></svg></div>
+    <div class="mid"><span class="big" style="color:#2a5d9c">52</span><p>weekly sessions<br>7,800+ questions</p></div>
+    <p class="topics">Motion, electricity, light, reactions, acids, cells and the human body.</p>
+    <div class="picker"><small>Your lane</small><div><a href="#">5</a><a href="#">6</a><a href="#">7</a><a href="#">8</a><a href="#">9</a><a href="#">10</a><a href="#">11</a><a href="#">12</a></div></div>
+   </article>
   </div>
  </div></section>
 
- <section class="sec b"><div class="wrap">
-  <h2>Classes 11–12 and board exams</h2>
-  <div class="grid">
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-senior"/></svg></div><div class="body"><h3>Physics, Chemistry, Biology</h3><p>Separate tracks for Classes 11 and 12, on the new NCERT books.</p><div class="btns"><a class="btn on" href="#">Physics →</a><a class="btn" href="#">Chemistry →</a><a class="btn" href="#">Biology →</a></div></div></article>
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-math"/></svg></div><div class="body"><h3>Maths and Maths Higher</h3><p>The CBSE syllabus, plus a harder JEE-level track for Classes 11–12.</p><div class="btns"><a class="btn on" href="#">Maths Higher →</a><a class="btn" href="#">Class 12 →</a></div></div></article>
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-eng"/></svg></div><div class="body"><h3>Board exam revision</h3><p>Ready-made revision sets for Class 10 and Class 12.</p><div class="btns"><a class="btn on" href="#">Class 10 →</a><a class="btn" href="#">Class 12 →</a></div></div></article>
+ <section class="finals"><div class="wrap">
+  <h2>Finals season</h2>
+  <p class="lede">Revision sets for the Class 10 and 12 board exams, and a harder track for JEE-level Maths.</p>
+  <div class="boards">
+   <div class="board"><div class="led">10<small>CLASS</small></div><p>Board revision sets across English, Maths and Science.</p><a class="go" href="#">Start revising</a></div>
+   <div class="board"><div class="led">12<small>CLASS</small></div><p>Board revision for Physics, Chemistry, Biology and Maths.</p><a class="go" href="#">Start revising</a></div>
+   <div class="board"><div class="led">JEE<small>LEVEL</small></div><p>Maths Higher: harder problems for Classes 11 and 12.</p><a class="go" href="#">Try Maths Higher</a></div>
   </div>
  </div></section>
 
- <section class="sec a"><div class="wrap">
-  <h2>Languages</h2>
-  <div class="grid">
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-third"/></svg></div><div class="body"><h3>Hindi and Kannada</h3><p>Grammar practice for the CBSE third language (R3).</p><div class="btns"><a class="btn on" href="#">Hindi →</a><a class="btn" href="#">Kannada →</a></div></div></article>
-   <article class="card glass"><div class="art"><svg viewBox="0 0 400 180" aria-hidden="true"><use href="#s-lang"/></svg></div><div class="body"><h3>French, German, Spanish</h3><p>From beginner (A1) to advanced (C1).</p><div class="btns"><a class="btn on" href="#">French →</a><a class="btn" href="#">German →</a><a class="btn" href="#">Spanish →</a></div></div></article>
-   <div class="card glass" style="padding:24px;justify-content:center">
-    <div class="ico" style="background:#fde7eb;margin-bottom:14px"><svg viewBox="0 0 24 24" stroke="#c42e4a"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-    <h3 style="font-size:19px;margin-bottom:6px">Safe for students</h3>
-    <p style="color:var(--muted);font-size:15px">No sign-up, no ads, and nothing about students is collected or sold. Progress is saved only on their own device.</p>
-   </div>
+ <section class="pitch"><div class="wrap">
+  <h2>Home and away languages</h2>
+  <p class="lede">Your CBSE third language at home, and three more from around the world.</p>
+  <div class="fixtures">
+   <div class="fx-h"><b>Home</b>CBSE third language (R3)</div>
+   <a class="fx" href="#"><strong>Hindi</strong><span class="hi" lang="hi">नमस्ते</span><span class="lv">Grammar practice</span><span class="arrow">→</span></a>
+   <a class="fx" href="#"><strong>Kannada</strong><span class="hi" lang="kn">ನಮಸ್ಕಾರ</span><span class="lv">Grammar practice</span><span class="arrow">→</span></a>
+   <div class="fx-h"><b class="away">Away</b>Beginner (A1) to advanced (C1)</div>
+   <a class="fx" href="#"><strong>French</strong><span class="hi" lang="fr">Bonjour</span><span class="lv">A1 to C1</span><span class="arrow">→</span></a>
+   <a class="fx" href="#"><strong>German</strong><span class="hi" lang="de">Hallo</span><span class="lv">A1 to C1</span><span class="arrow">→</span></a>
+   <a class="fx" href="#"><strong>Spanish</strong><span class="hi" lang="es">Hola</span><span class="lv">A1 to C1</span><span class="arrow">→</span></a>
+  </div>
+ </div></section>
+
+ <section><div class="wrap">
+  <h2>Fair play</h2>
+  <p class="lede">Three rules we keep for every student, parent and school.</p>
+  <div class="rules">
+   <div class="rule"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg><h3>No sign-up</h3><p>Students open a session and start. There are no accounts or passwords.</p></div>
+   <div class="rule"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>No student data</h3><p>We never ask for a name, email or phone number, and never sell data. Progress stays on the student's device.</p></div>
+   <div class="rule"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 5l18 14"/></svg><h3>No ads</h3><p>Students never see advertising, and every session is free.</p></div>
   </div>
  </div></section>
 </main>
 
-<footer>The Practise Ground · mockup, 13 Dec 2026</footer>
+<footer><div class="wrap"><span>The Practise Ground</span><span>Mockup, 13 Dec 2026</span></div></footer>
 </body>
 </html>
