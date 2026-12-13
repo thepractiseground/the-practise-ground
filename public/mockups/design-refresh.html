@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TPG design refresh: mockup</title>
+<meta name="claude:search" content="A design mockup for a student practice-quiz website. It shows a dark midnight hero with a drawn study-desk scene, illustrated subject cards for English, Maths and Science, and feature tiles with line icons. It also compares old emoji icons with the proposed line icons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night-1:#262a5e; --night-2:#15173a; --night-3:#0c0c22;
+    --teal:#2ec4a6; --coral:#ef6f6c; --gold:#f5b43c; --lilac:#9b8cf0;
+    --cream:#fbf6ee; --ink:#1d1f3a; --muted:#5f6380; --card:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;letter-spacing:-.025em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* note bar */
+  .note{background:#fff3cd;color:#5c4400;font-size:13px;text-align:center;padding:8px 16px}
+
+  /* nav */
+  nav{background:var(--night-3);border-bottom:1px solid rgba(255,255,255,.06)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:"DM Sans",system-ui,sans-serif;font-weight:700;font-size:20px;color:#fff;display:flex;align-items:center;gap:10px}
+  .logo b{color:var(--gold);font-weight:700}
+  .navlinks{display:flex;gap:26px;font-size:14px;color:#c9cbe6}
+  @media(max-width:760px){.navlinks{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(45% 60% at 92% 0%, rgba(46,196,166,.22), transparent 70%),
+      radial-gradient(40% 55% at 0% 100%, rgba(239,111,108,.20), transparent 70%),
+      radial-gradient(120% 90% at 70% 10%, var(--night-1) 0%, var(--night-2) 55%, var(--night-3) 100%);}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:0}
+  @media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:40px}}
+  .eyebrow{font-size:14px;font-weight:600;color:var(--teal);letter-spacing:.01em;margin-bottom:14px}
+  .hero h1{font-size:clamp(38px,5.4vw,62px);font-weight:500;line-height:1.04}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p.lead{font-size:18px;line-height:1.6;color:#c9cbe6;margin:18px 0 28px;max-width:30em}
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px;color:#fff;background:rgba(255,255,255,.03);transition:.2s}
+  .pill:hover{background:rgba(255,255,255,.1)}
+  .pill.on{background:var(--teal);border-color:var(--teal);color:#0c1f1b}
+  .trust{display:flex;gap:22px;flex-wrap:wrap;margin:28px 0 48px;font-size:14px;color:#a9acd0}
+  .trust span{display:flex;align-items:center;gap:8px}
+  .trust svg{width:18px;height:18px;stroke:var(--teal)}
+  .scene{align-self:end;width:100%;height:auto;display:block}
+
+  /* sections */
+  section.cream{position:relative;padding:72px 0;
+    background:
+      radial-gradient(55% 50% at 96% 30%, rgba(240,150,110,.16), transparent),
+      radial-gradient(35% 50% at 2% 70%, rgba(140,120,220,.10), transparent);}
+  .sec-eyebrow{color:var(--coral);font-weight:600;font-size:14px;margin-bottom:8px}
+  .sec-title{font-size:clamp(28px,3.4vw,40px);font-weight:500;margin-bottom:28px}
+
+  /* subject cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:900px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 1px 0 rgba(29,31,58,.04),0 12px 30px -14px rgba(29,31,58,.22);transition:transform .25s, box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(29,31,58,.04),0 22px 40px -18px rgba(29,31,58,.32)}
+  .card svg.art{display:block;width:100%;height:auto}
+  .card .body{padding:20px 22px 24px}
+  .tag{font-size:13px;font-weight:600;margin-bottom:6px}
+  .card h3{font-size:24px;font-weight:500;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px;line-height:1.55}
+  .card ul{list-style:none;margin:14px 0 18px;display:grid;gap:7px}
+  .card li{font-size:14.5px;color:#3c3f5c;display:flex;gap:9px;align-items:flex-start}
+  .card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;margin-top:8px;background:currentColor;opacity:.35}
+  .go{font-weight:600;font-size:15px;display:inline-flex;gap:6px;align-items:center}
+
+  /* feature tiles */
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:760px){.tiles{grid-template-columns:1fr 1fr}}
+  .tile{background:#fff;border-radius:18px;padding:22px;display:flex;gap:16px;align-items:center;box-shadow:0 8px 24px -16px rgba(29,31,58,.25)}
+  .ico{flex:none;width:52px;height:52px;border-radius:15px;display:grid;place-items:center}
+  .ico svg{width:26px;height:26px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .tile b{display:block;font-family:"DM Sans",system-ui,sans-serif;font-size:17px;font-weight:700}
+  .tile small{color:var(--muted);font-size:13.5px}
+  @media(max-width:760px){.tile{flex-direction:column;align-items:flex-start;gap:10px}}
+
+  /* before/after */
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+  @media(max-width:760px){.compare{grid-template-columns:1fr}}
+  .box{background:#fff;border-radius:18px;padding:20px;border:1px dashed #d9d3c7}
+  .box h4{font-family:"DM Sans",system-ui,sans-serif;font-size:15px;margin-bottom:12px;color:var(--muted)}
+  .old{display:flex;gap:12px;flex-wrap:wrap}
+  .old div{background:#fdebd8;border-radius:16px;padding:16px 20px;text-align:center;font-weight:600;color:#444;font-family:Inter,system-ui}
+  .old div span{display:block;font-size:30px;margin-bottom:4px}
+  footer{background:var(--night-3);color:#a9acd0;text-align:center;padding:30px 20px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="note">Mockup only, nothing on the live site has changed. Shows the new look for the home page hero, subject cards and feature tiles.</div>
+
+<nav><div class="wrap">
+  <a class="logo" href="#">
+    <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="16" fill="#f5b43c"/><circle cx="14.5" cy="21" r="2.6" fill="#1d1f3a"/><circle cx="25.5" cy="21" r="2.6" fill="#1d1f3a"/><path d="M15 27c3 2.4 7 2.4 10 0" stroke="#1d1f3a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M20 6c0-3 3-4 5-3" stroke="#2ec4a6" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+    The Practise <b>Ground</b></a>
+  <div class="navlinks"><a>Quizzes</a><a>Languages</a><a>Board revision</a><a>For schools</a><a>Blog</a></div>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Classes 5–12 · CBSE 2026-27 · 39,000+ questions</div>
+      <h1>Practice that feels like <em>progress.</em></h1>
+      <p class="lead">Weekly quizzes in English, Maths and Science, board exam revision, and five languages. Every answer explained. No sign-up, no ads.</p>
+      <div class="pills">
+        <a class="pill">Class 5</a><a class="pill">6</a><a class="pill">7</a><a class="pill">8</a><a class="pill on">9</a><a class="pill">10</a><a class="pill">11</a><a class="pill">12</a>
+      </div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>No student data</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>No ads</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>Free for every student</span>
+      </div>
+    </div>
+
+    <!-- Hero scene: a student's desk at night by a window -->
+    <svg class="scene" viewBox="0 0 560 400" role="img" aria-label="Drawing of a study desk by a window at night, with a lamp, books and a laptop showing a quiz">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f6e"/><stop offset="1" stop-color="#4b3f7e"/></linearGradient>
+        <radialGradient id="lamp" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#ffd98a" stop-opacity=".28"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2f5c"/><stop offset="1" stop-color="#2a2348"/></linearGradient>
+      </defs>
+      <!-- window -->
+      <rect x="150" y="20" width="300" height="210" rx="18" fill="url(#sky)"/>
+      <rect x="150" y="20" width="300" height="210" rx="18" fill="none" stroke="#5a5c9a" stroke-width="6"/>
+      <line x1="300" y1="20" x2="300" y2="230" stroke="#5a5c9a" stroke-width="5"/>
+      <circle cx="390" cy="70" r="22" fill="#fbe7b0"/><circle cx="400" cy="64" r="20" fill="#2c3172"/>
+      <g fill="#fff"><circle cx="190" cy="60" r="1.8"/><circle cx="240" cy="95" r="1.4"/><circle cx="215" cy="140" r="1.6"/><circle cx="350" cy="130" r="1.5"/><circle cx="420" cy="160" r="1.8"/><circle cx="270" cy="50" r="1.2"/></g>
+      <!-- skyline -->
+      <path d="M155 230v-40h22v-18h18v30h20v-50h26v78zM305 230v-34h18v-26h24v40h22v-30h20v24h22v26h28v40z" fill="#1d1f4a" opacity=".9"/>
+      <g fill="#f5b43c" opacity=".8"><rect x="221" y="192" width="5" height="6"/><rect x="232" y="205" width="5" height="6"/><rect x="335" y="182" width="5" height="6"/><rect x="392" y="200" width="5" height="6"/></g>
+      <!-- lamp glow -->
+      <ellipse cx="150" cy="250" rx="120" ry="70" fill="url(#lamp)"/>
+      <!-- desk -->
+      <rect x="0" y="292" width="560" height="108" fill="url(#desk)"/>
+      <rect x="0" y="286" width="560" height="10" rx="3" fill="#4a3d72"/>
+      <!-- lamp -->
+      <path d="M70 286h52" stroke="#1d1f3a" stroke-width="8" stroke-linecap="round"/>
+      <path d="M96 286l-14-80 40-40" stroke="#26285a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M108 150l40 18-20 30z" fill="#f5b43c"/>
+      <!-- books -->
+      <rect x="430" y="250" width="100" height="16" rx="3" fill="#2ec4a6"/>
+      <rect x="440" y="234" width="84" height="16" rx="3" fill="#ef6f6c"/>
+      <rect x="425" y="266" width="110" height="20" rx="3" fill="#9b8cf0"/>
+      <rect x="445" y="238" width="40" height="3" rx="1.5" fill="#fff" opacity=".6"/>
+      <!-- laptop -->
+      <path d="M190 286h200l14 8H176z" fill="#c9cbe6"/>
+      <rect x="208" y="170" width="164" height="112" rx="10" fill="#1b1d42" stroke="#c9cbe6" stroke-width="5"/>
+      <rect x="222" y="186" width="90" height="8" rx="4" fill="#5f6380"/>
+      <rect x="222" y="206" width="136" height="16" rx="6" fill="#2ec4a6"/>
+      <rect x="222" y="228" width="136" height="16" rx="6" fill="#33366a"/>
+      <rect x="222" y="250" width="136" height="16" rx="6" fill="#33366a"/>
+      <path d="M340 214l5 5 9-9" stroke="#0c1f1b" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <!-- mug -->
+      <rect x="140" y="252" width="30" height="34" rx="6" fill="#ef6f6c"/>
+      <path d="M170 260c10 0 10 16 0 16" stroke="#ef6f6c" stroke-width="5" fill="none"/>
+      <path d="M150 244c-4-8 4-10 0-18M160 244c-4-8 4-10 0-18" stroke="#c9cbe6" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"/>
+      <!-- Mochi peeking -->
+      <g transform="translate(470 196)">
+        <circle cx="0" cy="20" r="24" fill="#f5b43c"/>
+        <circle cx="-8" cy="18" r="3.4" fill="#1d1f3a"/><circle cx="8" cy="18" r="3.4" fill="#1d1f3a"/>
+        <path d="M-7 27c4 3 10 3 14 0" stroke="#1d1f3a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <path d="M0-4c0-6 6-8 10-5" stroke="#2ec4a6" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section class="cream">
+  <div class="wrap">
+    <div class="sec-eyebrow">Pick a subject</div>
+    <h2 class="sec-title">Where do you want to start?</h2>
+    <div class="cards">
+
+      <a class="card" href="#">
+        <svg class="art" viewBox="0 0 360 150" aria-hidden="true">
+          <rect width="360" height="150" fill="#2b2f6a"/>
+          <circle cx="300" cy="34" r="40" fill="#ef6f6c" opacity=".25"/>
+          <path d="M0 120h360v30H0z" fill="#22255a"/>
+          <path d="M110 118c30-10 60-10 70 0V56c-10-10-40-10-70 0z" fill="#fff6e8"/>
+          <path d="M250 118c-30-10-60-10-70 0V56c10-10 40-10 70 0z" fill="#fbe9d0"/>
+          <g stroke="#c9b89c" stroke-width="2.4" stroke-linecap="round"><path d="M124 72h42M124 84h42M124 96h30M194 72h42M194 84h42M194 96h34"/></g>
+          <path d="M262 40l-40 60" stroke="#f5b43c" stroke-width="5" stroke-linecap="round"/><path d="M222 100l-4 10 9-6z" fill="#1d1f3a"/>
+          <text x="40" y="60" font-family="DM Sans" font-size="34" font-weight="700" fill="#ef6f6c" opacity=".9">Aa</text>
+        </svg>
+        <div class="body">
+          <div class="tag" style="color:#e0605d">Grammar to writing</div>
+          <h3>English</h3>
+          <p>7,800+ questions, Classes 5–12</p>
+          <ul style="color:#e0605d"><li>Tenses, articles, prepositions, voice</li><li>Vocabulary and idioms</li><li>Reading, letters and essays</li></ul>
+          <span class="go" style="color:#e0605d">Start English →</span>
+        </div>
+      </a>
+
+      <a class="card" href="#">
+        <svg class="art" viewBox="0 0 360 150" aria-hidden="true">
+          <rect width="360" height="150" fill="#1f3a4a"/>
+          <circle cx="60" cy="30" r="44" fill="#2ec4a6" opacity=".22"/>
+          <rect x="60" y="28" width="240" height="100" rx="8" fill="#204b45" stroke="#8b6a45" stroke-width="7"/>
+          <g stroke="#e8f6f2" stroke-width="2.4" fill="none" stroke-linecap="round">
+            <path d="M88 110l40-62 40 62z"/><path d="M128 48v62" stroke-dasharray="4 5"/>
+            <circle cx="222" cy="78" r="28"/><path d="M222 78l20-18"/>
+          </g>
+          <text x="196" y="122" font-family="DM Sans" font-size="15" fill="#f5b43c">πr²</text>
+          <text x="82" y="44" font-family="DM Sans" font-size="13" fill="#e8f6f2" opacity=".8">a²+b²=c²</text>
+        </svg>
+        <div class="body">
+          <div class="tag" style="color:#1a9c84">Number sense to JEE</div>
+          <h3>Maths</h3>
+          <p>7,800+ questions, Classes 5–12</p>
+          <ul style="color:#1a9c84"><li>Arithmetic, fractions, number systems</li><li>Algebra, polynomials, progressions</li><li>Geometry, trigonometry, statistics</li></ul>
+          <span class="go" style="color:#1a9c84">Start Maths →</span>
+        </div>
+      </a>
+
+      <a class="card" href="#">
+        <svg class="art" viewBox="0 0 360 150" aria-hidden="true">
+          <rect width="360" height="150" fill="#2d2560"/>
+          <circle cx="310" cy="120" r="50" fill="#9b8cf0" opacity=".25"/>
+          <path d="M0 126h360v24H0z" fill="#241e50"/>
+          <path d="M120 40h26v28l24 46c3 6-1 12-8 12h-58c-7 0-11-6-8-12l24-46z" fill="#e9e4ff" opacity=".95"/>
+          <path d="M106 100h54l8 14c3 6-1 12-8 12h-58c-7 0-11-6-8-12z" fill="#2ec4a6"/>
+          <circle cx="124" cy="110" r="4" fill="#e9e4ff"/><circle cx="140" cy="104" r="3" fill="#e9e4ff"/>
+          <g transform="translate(240 74)" fill="none" stroke="#f5b43c" stroke-width="2.6">
+            <ellipse rx="44" ry="14"/><ellipse rx="44" ry="14" transform="rotate(60)"/><ellipse rx="44" ry="14" transform="rotate(-60)"/>
+          </g>
+          <circle cx="240" cy="74" r="6" fill="#ef6f6c"/>
+        </svg>
+        <div class="body">
+          <div class="tag" style="color:#7a68e0">Physics, Chemistry, Biology</div>
+          <h3>Science</h3>
+          <p>7,800+ questions, Classes 5–12</p>
+          <ul style="color:#7a68e0"><li>Motion, electricity, light</li><li>Periodic table, reactions, acids</li><li>Cells, photosynthesis, human body</li></ul>
+          <span class="go" style="color:#7a68e0">Explore Science →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="cream" style="padding-top:8px">
+  <div class="wrap">
+    <div class="sec-eyebrow">Why families and schools trust it</div>
+    <h2 class="sec-title">Built for every student</h2>
+    <div class="tiles">
+      <div class="tile"><div class="ico" style="background:#fdeae6"><svg viewBox="0 0 24 24" stroke="#e0605d"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15v-4M12 15V8M16 15v-6"/></svg></div><div><b>Classes 5–12</b><small>52 weekly quizzes per class</small></div></div>
+      <div class="tile"><div class="ico" style="background:#e1f6f0"><svg viewBox="0 0 24 24" stroke="#1a9c84"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><div><b>Five languages</b><small>Hindi, Kannada, French, German, Spanish</small></div></div>
+      <div class="tile"><div class="ico" style="background:#ecebff"><svg viewBox="0 0 24 24" stroke="#7a68e0"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div><b>Safe by design</b><small>No sign-up, no data, no ads</small></div></div>
+      <div class="tile"><div class="ico" style="background:#fff2da"><svg viewBox="0 0 24 24" stroke="#d1901b"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6M9 18h3"/></svg></div><div><b>Answers explained</b><small>Learn from every mistake</small></div></div>
+      <div class="tile"><div class="ico" style="background:#e5f0ff"><svg viewBox="0 0 24 24" stroke="#3d76d6"><path d="M4 6h16v10H4z"/><path d="M9 20h6M12 16v4"/></svg></div><div><b>Board revision</b><small>Class 10 and 12 sets</small></div></div>
+      <div class="tile"><div class="ico" style="background:#fde8f1"><svg viewBox="0 0 24 24" stroke="#d0508a"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><div><b>Free for students</b><small>Supported by families and teachers</small></div></div>
+    </div>
+
+    <div style="margin-top:56px">
+      <div class="sec-eyebrow">Before and after</div>
+      <div class="compare">
+        <div class="box"><h4>Now (emoji icons)</h4><div class="old"><div><span>📝</span>English</div><div><span>🔢</span>Maths</div><div><span>🔬</span>Science</div><div><span>🆓</span>Free</div></div></div>
+        <div class="box"><h4>Proposed (line icons in soft tiles)</h4>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div class="ico" style="background:#fdeae6"><svg viewBox="0 0 24 24" stroke="#e0605d"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg></div>
+            <div class="ico" style="background:#e1f6f0"><svg viewBox="0 0 24 24" stroke="#1a9c84"><path d="M5 19L12 5l7 14z"/><path d="M8.5 13h7"/></svg></div>
+            <div class="ico" style="background:#ecebff"><svg viewBox="0 0 24 24" stroke="#7a68e0"><path d="M10 3h4M11 3v6l-5 9c-.6 1.2.2 3 1.6 3h8.8c1.4 0 2.2-1.8 1.6-3l-5-9V3"/></svg></div>
+            <div class="ico" style="background:#fde8f1"><svg viewBox="0 0 24 24" stroke="#d0508a"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>The Practise Ground · mockup, 13 Dec 2026</footer>
+</body>
+</html>
