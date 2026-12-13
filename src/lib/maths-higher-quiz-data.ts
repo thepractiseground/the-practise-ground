@@ -4,6 +4,7 @@ export interface MathsHigherQuestion {
   question: string;
   options: string[];
   answer: string;
+  explanation?: string;
 }
 
 export interface MathsHigherWeek {

@@ -13174,1349 +13174,941 @@
   "maths-higher": {
     "11": {
       "1": {
-        "introduction": "In Grade 11 advanced mathematics, Sets develops techniques for Concepts, Notation, Types, and Power Set. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "This week the sets are described by conditions you must solve before you can count anything, and subsets are counted with 2ⁿ under extra rules. For example, you may need the number of subsets of {1, 2, …, 8} that contain at least one even number, or the integers lying in (−√10, √20].",
         "learningObjectives": [
-          "Get to grips with the key parts of Sets: Concepts, Notation, Types, Power Set and Universal Set",
-          "Practise exam-style questions on Sets",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Convert set-builder conditions into roster form before counting",
+          "Count subsets and proper subsets that satisfy given conditions",
+          "Write intersections of intervals with correct open and closed ends",
+          "Distinguish between membership and subset for sets containing sets"
         ]
       },
       "2": {
-        "introduction": "In Grade 11 advanced mathematics, Sets develops techniques for Venn Diagrams, Laws of Algebra of Sets, and Cardinality. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Counting problems here use three overlapping sets, ask for 'exactly one' or 'at least two', and hide the overlap you need. For example, from n(A ∩ B) = 12, n(B ∩ C) = 9, n(A ∩ C) = 7 and n(A ∩ B ∩ C) = 4 you must find how many lie in at least two sets. Draw the regions and fill the centre first.",
         "learningObjectives": [
-          "Review the essentials of Sets: Venn Diagrams, Laws of Algebra of Sets and Cardinality",
-          "Tackle multiple-choice questions on Sets",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Apply n(A ∪ B) = n(A) + n(B) − n(A ∩ B) in reverse",
+          "Use the three-set formula and fill Venn regions from the centre",
+          "Count elements in exactly one or at least two of the sets",
+          "Find the least possible overlap of two sets inside a universal set"
         ]
       },
       "3": {
-        "introduction": "In Grade 11 advanced mathematics, Relations develops techniques for Cartesian Product, Relations, and Types of Relations. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Here you simplify long set expressions with De Morgan's laws, the distributive laws and A − B = A ∩ B′, then use complements to count. For example, (A ∪ B) ∩ (A ∪ B′) collapses to A, and n(A′ ∩ B′) is found as n(U) − n(A ∪ B). Watch the open and closed ends when you take the complement of an interval.",
         "learningObjectives": [
-          "Explore the main topics in Relations: Cartesian Product, Relations and Types of Relations",
-          "Work through exam-style MCQs on Relations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas."
+          "Simplify set expressions using De Morgan's and distributive laws",
+          "Rewrite differences as intersections with complements",
+          "Count elements outside one or both sets using complements",
+          "Find complements of intervals with the correct endpoints"
         ]
       },
       "4": {
-        "introduction": "This Grade 11 mathematics chapter on Functions introduces Definition, Domain, Range, and Types (Injective, Surjective, Bijective). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Cartesian products now involve three sets, intersections of products and conditions on the pairs, and relations are counted as subsets of A × B. For example, if n(A) = 3 and n(B) = 2, how many relations from A to B contain one given pair? Fix that pair and count the choices for the other five.",
         "learningObjectives": [
-          "Understand the core ideas of Functions: Definition, Domain, Range and Types (Injective, Surjective, Bijective)",
-          "Practise exam-style questions on Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find n(A × B × C) after solving the conditions defining each set",
+          "Count pairs in intersections of Cartesian products",
+          "Count relations from A to B with given restrictions",
+          "Find the domain and range of relations given by equations"
         ]
       },
       "5": {
-        "introduction": "This Grade 11 mathematics chapter on Functions introduces Composition, Inverse Functions, and Real-Valued Functions. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Domains now combine square roots, denominators and logarithms in one rule, and ranges need you to solve y = f(x) for x or track a function over a restricted domain. For example, the range of 3/(2 − x²) splits into two pieces, (−∞, 0) and [3/2, ∞). Always check whether each endpoint is actually reached.",
         "learningObjectives": [
-          "Get to grips with the key parts of Functions: Composition, Inverse Functions and Real-Valued Functions",
-          "Tackle multiple-choice questions on Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find domains where roots, denominators and logs all apply",
+          "Find ranges of rational functions by solving for x",
+          "Find ranges of quadratics on a restricted domain",
+          "Spot domain changes caused by cancelling factors"
         ]
       },
       "6": {
-        "introduction": "In Grade 11 advanced mathematics, Trigonometric Functions develops techniques for Radian Measure, Arc Length, and Sector Area. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "These functions behave differently on each side of a break point, so you split the number line into pieces before solving or finding a range. For example, [x]² − 5[x] + 6 = 0 gives [x] = 2 or 3, so x fills the whole interval [2, 4), not just two numbers. Negative inputs to [x] cause the most errors.",
         "learningObjectives": [
-          "Review the essentials of Trigonometric Functions: Radian Measure, Arc Length and Sector Area",
-          "Work through exam-style MCQs on Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Evaluate expressions with [x], |x| and sgn x at negative inputs",
+          "Solve equations in [x] and |x| by splitting into cases",
+          "Find ranges of sums of modulus functions",
+          "Model fees and tolerances with greatest integer and modulus functions"
         ]
       },
       "7": {
-        "introduction": "In Grade 11 advanced mathematics, Trigonometric Functions develops techniques for All Six Functions, Signs, and Allied Angles. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Sums, differences, products and quotients of functions are defined only where both functions are defined, and a quotient also loses the zeros of the denominator. For example, f(x) = x² + x and g(x) = x² − 1 give f/g = x/(x − 1), yet its range misses both 1 and 1/2. Graphs described in words must be turned into rules first.",
         "learningObjectives": [
-          "Explore the main topics in Trigonometric Functions: All Six Functions, Signs and Allied Angles",
-          "Practise exam-style questions on Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Find the domain of f + g, f − g, fg and f/g",
+          "Recover f and g from given sums and differences",
+          "Find ranges of quotients after cancelling common factors",
+          "Turn a described graph into a rule and evaluate it"
         ]
       },
       "8": {
-        "introduction": "Trigonometric Identities is a central Grade 11 mathematics chapter covering Sum & Difference Formulae. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Arc and sector problems now take two or three steps: convert the angle, use l = rθ or area = ½r²θ, and only then answer the real question. For example, a sector with perimeter 20 cm and radius 5 cm has arc 10 cm, so θ = 2 radians and its area is 25 cm². Always keep θ in radians inside these formulas.",
         "learningObjectives": [
-          "Understand the core ideas of Trigonometric Identities: Sum and Difference Formulae",
-          "Tackle multiple-choice questions on Trigonometric Identities",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Convert between degrees, minutes and radians accurately",
+          "Use l = rθ and sector area ½r²θ in multi-step problems",
+          "Find angles between clock hands and distances moved by their tips",
+          "Compare angles given in degrees and radians"
         ]
       },
       "9": {
-        "introduction": "Trigonometric Identities is a central Grade 11 mathematics chapter covering Double Angle, Half Angle, and Product-to-Sum. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "This week you reduce large and negative angles, fix the quadrant, and then use allied-angle results and pairing tricks to evaluate long expressions. For example, sin²5° + sin²10° + … + sin²90° pairs each angle with its complement and equals 19/2. Most errors come from the wrong sign in the second, third or fourth quadrant.",
         "learningObjectives": [
-          "Get to grips with the key parts of Trigonometric Identities: Double Angle, Half Angle and Product-to-Sum",
-          "Work through exam-style MCQs on Trigonometric Identities",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Reduce large and negative angles to a standard quadrant",
+          "Find all six ratios from one ratio and a quadrant",
+          "Use complementary and supplementary pairs to evaluate sums and products",
+          "Locate points on the unit circle after rotations"
         ]
       },
       "10": {
-        "introduction": "Trigonometric Equations is a central Grade 11 mathematics chapter covering General Solutions. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Ranges now come from expressions built out of sin x and cos x, so you substitute t = sin x with −1 ≤ t ≤ 1 and study the result on that interval. For example, sin²x − sin x + 1 has range [3/4, 3], not [−1, 3]. You will also read periods, count crossings on a graph and track where each function rises or falls.",
         "learningObjectives": [
-          "Review the essentials of Trigonometric Equations: General Solutions",
-          "Practise exam-style questions on Trigonometric Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find ranges of expressions in sin x by substituting t ∈ [−1, 1]",
+          "Find periods of functions such as |cos x| and tan 3x",
+          "Count intersections of trigonometric graphs with horizontal lines",
+          "Use increasing and decreasing intervals of sin x and cos x"
         ]
       },
       "11": {
-        "introduction": "This Grade 11 mathematics chapter on Complex Numbers introduces Algebra, Argand Plane, and Polar Form. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Compound angle formulas now appear inside longer problems: finding both ratios in the right quadrants, spotting a hidden 45°, or rewriting a sin x + b cos x. For example, (1 + tan 13°)(1 + tan 32°) equals exactly 2 because 13° + 32° = 45°. Check signs carefully whenever an angle is obtuse or lies beyond 90°.",
         "learningObjectives": [
-          "Explore the main topics in Complex Numbers: Algebra, Argand Plane and Polar Form",
-          "Tackle multiple-choice questions on Complex Numbers",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Expand sin, cos and tan of sums and differences correctly",
+          "Find compound ratios when the given angles lie in different quadrants",
+          "Use tan(A + B) to evaluate products and identities involving 45°",
+          "Find the greatest value of a sin x + b cos x"
         ]
       },
       "12": {
-        "introduction": "This Grade 11 mathematics chapter on Complex Numbers introduces Square Roots and Quadratic Equations with Complex Roots. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Here sums of sines and cosines are turned into products, and products into sums, so that long expressions cancel or factorise. For example, sin 20° sin 40° sin 80° becomes √3/8 after two product-to-sum steps. The sign in cos C − cos D = −2 sin((C + D)/2) sin((C − D)/2) is the most common source of error.",
         "learningObjectives": [
-          "Understand the core ideas of Complex Numbers: Square Roots and Quadratic Equations with Complex Roots",
-          "Work through exam-style MCQs on Complex Numbers",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Convert sums of sines and cosines into products",
+          "Convert products into sums to evaluate exact values",
+          "Simplify quotients of sums by cancelling common factors",
+          "Use the factor formulas in triangle and signal settings"
         ]
       },
       "13": {
-        "introduction": "This Grade 11 mathematics chapter on Quadratic Equations introduces Nature of Roots and Symmetric Functions of Roots. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Double and triple angle formulas are now combined with quadrant work and with ranges. For example, if cos x = 1/3 and x lies in the fourth quadrant, then tan(x/2) = −1/√2, and the sign comes from where x/2 lies, not x. You will also see results such as 1/sin 10° − √3/cos 10° = 4.",
         "learningObjectives": [
-          "Get to grips with the key parts of Quadratic Equations: Nature of Roots and Symmetric Functions of Roots",
-          "Practise exam-style questions on Quadratic Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas."
+          "Use sin 2x, cos 2x and tan 2x in all their forms",
+          "Apply sin 3x, cos 3x and tan 3x to exact values",
+          "Find half-angle ratios with the sign fixed by the quadrant",
+          "Find greatest and least values using double angle forms"
         ]
       },
       "14": {
-        "introduction": "Linear Inequalities is a central Grade 11 mathematics chapter covering Algebraic Solutions and Graphical Representation. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "This week the powers of i get large and negative, and several operations are chained in one problem. A typical item asks for i + i² + i³ + … + i²⁰²⁶, which needs the cycle of four and a careful count of the leftover terms. You will also equate real and imaginary parts and spot the √a·√b trap with two negative numbers.",
         "learningObjectives": [
-          "Review the essentials of Linear Inequalities: Algebraic Solutions and Graphical Representation",
-          "Tackle multiple-choice questions on Linear Inequalities",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Reduce any integer power of i using the cycle of four",
+          "Multiply and divide complex numbers in the form a + ib",
+          "Equate real and imaginary parts to find unknown real numbers",
+          "Identify the error in √a·√b when both are negative"
         ]
       },
       "15": {
-        "introduction": "This Grade 11 mathematics chapter on Permutations introduces Fundamental Counting Principle, Factorial, and nPr. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Here the conjugate and modulus are used as tools rather than just computed. Expect to solve z + 2z̄ = 6 − 4i by writing z = x + iy, to use |z₁z₂| = |z₁||z₂| to avoid long multiplication, and to turn conditions such as |z − 2| = |z + 2i| into a line or circle on the Argand plane.",
         "learningObjectives": [
-          "Explore the main topics in Permutations: Fundamental Counting Principle, Factorial and nPr",
-          "Work through exam-style MCQs on Permutations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Use conjugates to divide and to find multiplicative inverses",
+          "Apply modulus rules for products and quotients without expanding",
+          "Solve equations involving z and z̄ by comparing parts",
+          "Interpret distance conditions as lines and circles in the Argand plane"
         ]
       },
       "16": {
-        "introduction": "This Grade 11 mathematics chapter on Permutations introduces Restricted Permutations and Circular Permutations. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "This week stays with linear inequalities in one variable but makes them harder: fractional coefficients, double inequalities with x in more than one part, and word problems whose answer must be a whole number. A typical item is 2x − 3 < 3x + 1 ≤ 2x + 7, which must be split into two separate inequalities. Watch for sign reversal, natural-number domains and filled versus hollow endpoints.",
         "learningObjectives": [
-          "Understand the core ideas of Permutations: Restricted Permutations and Circular Permutations",
-          "Practise exam-style questions on Permutations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Clear fractions with the LCM and solve one-variable inequalities",
+          "Split double inequalities and count their integer solutions",
+          "Model word problems with linear inequalities and round correctly",
+          "Show solutions on the number line and spot sign-reversal errors"
         ]
       },
       "17": {
-        "introduction": "This Grade 11 mathematics chapter on Combinations introduces nCr, Properties, and Applications. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Double inequalities must be handled in all three parts at once, and multiplying by a negative number flips both signs. A typical problem asks for the integers satisfying −5 < 2x − 3 ≤ 9, or turns a budget or a fare rule into a range of values. You will also combine ranges, such as finding all possible values of x − y.",
         "learningObjectives": [
-          "Get to grips with the key parts of Combinations: nCr, Properties and Applications",
-          "Tackle multiple-choice questions on Combinations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Solve double inequalities by working on all three parts",
+          "Find the range of a linear expression from a range of x",
+          "Translate fare, budget and score rules into double inequalities",
+          "Avoid sign-flip and bound-subtraction errors when combining ranges"
         ]
       },
       "18": {
-        "introduction": "This Grade 11 mathematics chapter on Permutations & Combinations introduces Mixed Problems and Division & Distribution. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Counting gets harder when one choice limits the next, as when zero cannot lead a number but can end it. A typical problem asks how many 4-digit even numbers have distinct digits, which needs two separate cases for the last digit. You will also use the complement, counting all cases and subtracting those with no repeated digit, and simplify factorial expressions.",
         "learningObjectives": [
-          "Review the essentials of Permutations & Combinations: Mixed Problems, Division and Distribution",
-          "Work through exam-style MCQs on Permutations & Combinations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Apply the multiplication principle when choices restrict each other",
+          "Split counts into cases when zero or parity matters",
+          "Count 'at least one repeat' by subtracting from the total",
+          "Simplify factorial expressions and solve equations involving ⁿPᵣ"
         ]
       },
       "19": {
-        "introduction": "This Grade 11 mathematics chapter on Binomial Theorem introduces Expansion, General Term, and Middle Term. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Arrangements now come with conditions: letters glued together, letters kept apart, fixed ends, fixed order and repeated letters all at once. A typical problem asks how many arrangements of ORANGE have no two vowels together, which needs the gap method rather than subtracting the all-together case. You will also find the dictionary rank of a word.",
         "learningObjectives": [
-          "Explore the main topics in Binomial Theorem: Expansion, General Term and Middle Term",
-          "Practise exam-style questions on Binomial Theorem",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Count arrangements of words with repeated letters using n!/(p!q!)",
+          "Use the block method for objects that must stay together",
+          "Use the gap method so that no two chosen objects are adjacent",
+          "Find the dictionary rank of a word with distinct letters"
         ]
       },
       "20": {
-        "introduction": "This Grade 11 mathematics chapter on Binomial Theorem introduces Applications, Coefficient Problems, and Greatest Term. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Selections now come with 'at least', 'exactly' and 'not both' conditions, and with points that are not in general position. A typical problem asks how many triangles 10 points make when 4 of them are collinear, so the collinear triples must be removed. You will also count rectangles on a chessboard and avoid the overcount in 'at least one woman' committees.",
         "learningObjectives": [
-          "Understand the core ideas of Binomial Theorem: Applications, Coefficient Problems and Greatest Term",
-          "Tackle multiple-choice questions on Binomial Theorem",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Split 'at least' selections into separate exact cases",
+          "Count triangles, lines and diagonals from given points",
+          "Use ⁿCᵣ properties to find n and r from given values",
+          "Spot overcounting and order errors in selection problems"
         ]
       },
       "21": {
-        "introduction": "In Grade 11 advanced mathematics, Arithmetic Progressions develops techniques for nth Term, Sum, and Properties. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Mixed problems ask you to select first and then arrange, and to decide at every stage whether order matters. A typical item asks for 5-letter words with 2 different vowels and 3 different consonants: choose with ⁵C₂ × ²¹C₃, then multiply by 5! to arrange. You will also handle repeated letters in a 4-letter selection and count complements such as 'at least one 5'.",
         "learningObjectives": [
-          "Get to grips with the key parts of Arithmetic Progressions: nth Term, Sum and Properties",
-          "Work through exam-style MCQs on Arithmetic Progressions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Combine a selection step with an arrangement step correctly",
+          "Decide whether order matters at each stage of a problem",
+          "Split selections from words with repeated letters into cases",
+          "Use complements for 'at least one' counting questions"
         ]
       },
       "22": {
-        "introduction": "This Grade 11 mathematics chapter on Geometric Progressions introduces nth Term, Sum, and Infinite GP. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "The expansions here carry signs, coefficients inside the brackets and surds, so each term needs care. A typical problem asks for (√2 + 1)⁶ + (√2 − 1)⁶, where the odd-position terms cancel and only four terms need adding. You will also count the terms of products such as (x + 2)⁵(x − 2)⁵ and build Pascal's triangle rows.",
         "learningObjectives": [
-          "Review the essentials of Geometric Progressions: nth Term, Sum and Infinite GP",
-          "Practise exam-style questions on Geometric Progressions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Expand (a + b)ⁿ with signs and coefficients for small n",
+          "Simplify (a + b)ⁿ ± (a − b)ⁿ by cancelling alternate terms",
+          "Count the terms of an expansion after simplifying the base",
+          "Build rows of Pascal's triangle and use them as coefficients"
         ]
       },
       "23": {
-        "introduction": "In Grade 11 advanced mathematics, Special Series develops techniques for Σn, Σn², Σn³, and Method of Differences. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Writing a number as 1 + a small part, or as a multiple of something plus or minus 1, turns hard arithmetic into a short expansion. A typical problem asks for the remainder when 5⁹⁹ is divided by 13, using 5² = 26 − 1. You will also prove divisibility facts, compare large powers and approximate values such as (0.98)⁴ to a stated accuracy.",
         "learningObjectives": [
-          "Explore the main topics in Special Series: Σn, Σn², Σn³ and Method of Differences",
-          "Tackle multiple-choice questions on Special Series",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Approximate powers of numbers near 1 to a required accuracy",
+          "Find remainders by writing the base as a multiple ± 1",
+          "Show divisibility of expressions such as 4ⁿ − 3n − 1",
+          "Compare large powers using the first few binomial terms"
         ]
       },
       "24": {
-        "introduction": "This Grade 11 mathematics chapter on Straight Lines introduces Slope, Intercept Form, Point-Slope, and Two-Point Form. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Inserting n arithmetic means between a and b creates n + 1 equal gaps, and most errors come from dividing by n instead. A typical problem gives the 5th of several means inserted between 7 and 71 and asks how many means there are. You will also use the symmetry of an AP, choose terms as a − d, a, a + d, and solve real-life spacing problems.",
         "learningObjectives": [
-          "Understand the core ideas of Straight Lines: Slope, Intercept Form, Point-Slope and Two-Point Form",
-          "Work through exam-style MCQs on Straight Lines",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Insert n arithmetic means using d = (b − a)/(n + 1)",
+          "Find the number of means from a given mean or sum",
+          "Use a − d, a, a + d to solve three-term AP problems",
+          "Apply equal spacing to steps, poles, savings and readings"
         ]
       },
       "25": {
-        "introduction": "This Grade 11 mathematics chapter on Straight Lines introduces Normal Form, Distance, Angle Between Lines, and Concurrent Lines. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "GP problems here hide the first term and ratio inside conditions on terms or sums, and negative ratios change the signs. A typical problem says S₆ = 9S₃ for a GP of positive terms and asks for r, which reduces to r³ + 1 = 9. You will also sum series such as 0.7 + 0.77 + 0.777 + … and apply GP growth and decay.",
         "learningObjectives": [
-          "Get to grips with the key parts of Straight Lines: Normal Form, Distance, Angle Between Lines and Concurrent Lines",
-          "Practise exam-style questions on Straight Lines",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find a and r from conditions on terms or sums",
+          "Sum GPs with negative or fractional common ratios",
+          "Rewrite series like 0.7 + 0.77 + … using GP sums",
+          "Model growth, decay and repeated doubling with a GP"
         ]
       },
       "26": {
-        "introduction": "In Grade 11 advanced mathematics, Conic Sections develops techniques for Circle: Equation, Centre-Radius, and General Form. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "An infinite GP has a sum only when |r| < 1, and many problems test that condition before the formula a/(1 − r) is used. A typical item gives the sum of a GP and the sum of the squares of its terms and asks for r. You will also convert mixed recurring decimals such as 0.1232323… into fractions and model long-run totals.",
         "learningObjectives": [
-          "Review the essentials of Conic Sections: Circle: Equation, Centre-Radius and General Form",
-          "Tackle multiple-choice questions on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Check |r| < 1 before using the sum a/(1 − r)",
+          "Find a and r from conditions on infinite sums",
+          "Convert pure and mixed recurring decimals into fractions",
+          "Model long-run totals such as rebounds and repeated spending"
         ]
       },
       "27": {
-        "introduction": "In Grade 11 advanced mathematics, Conic Sections develops techniques for Parabola (Standard Forms, Focus, Directrix, Latus Rectum). These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "This week combines APs and GPs in one problem and uses A ≥ G to find least and greatest values. A typical task: three numbers in AP become a GP after fixed amounts are added, and you must recover them. Watch the conditions closely, because A ≥ G needs positive numbers and a GP term can be negative.",
         "learningObjectives": [
-          "Explore the main topics in Conic Sections: Parabola (Standard Forms, Focus, Directrix, Latus Rectum)",
-          "Work through exam-style MCQs on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas."
+          "Use the relation A ≥ G to find least and greatest values",
+          "Recover numbers from their arithmetic and geometric means",
+          "Solve problems where an AP is converted into a GP",
+          "Spot sign and positivity errors when using geometric means"
         ]
       },
       "28": {
-        "introduction": "In Grade 11 advanced mathematics, Conic Sections develops techniques for Ellipse (Standard Forms, Eccentricity, Properties). These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "The harder problems this week work backwards from a slope or an angle to an unknown point, or use slopes to classify a triangle or quadrilateral. For example, given that a line makes 45° with a line of slope 3, you find both possible slopes. Take care with vertical lines and with the absolute value in the angle formula.",
         "learningObjectives": [
-          "Understand the core ideas of Conic Sections: Ellipse (Standard Forms, Eccentricity, Properties)",
-          "Practise exam-style questions on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find unknown coordinates from slope, angle or collinearity conditions",
+          "Use tan θ = |(m₁ − m₂)/(1 + m₁m₂)| for the acute angle",
+          "Classify triangles and quadrilaterals using slopes of sides",
+          "Handle vertical lines and repeated points without errors"
         ]
       },
       "29": {
-        "introduction": "In Grade 11 advanced mathematics, Conic Sections develops techniques for Hyperbola (Standard Forms, Asymptotes, Properties). These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "Here you must first work out the information a form needs, such as a slope, a point or both intercepts, before writing the equation. For example, a point may divide the part of a line between the axes in a given ratio, and the section formula gives the intercepts. Sign errors in intercepts and perpendicular slopes are the usual traps.",
         "learningObjectives": [
-          "Get to grips with the key parts of Conic Sections: Hyperbola (Standard Forms, Asymptotes, Properties)",
-          "Tackle multiple-choice questions on Conic Sections",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Choose the right form for the given data about a line",
+          "Find intercepts from ratio, midpoint and section conditions",
+          "Write equations of altitudes and perpendicular bisectors",
+          "Convert between forms without sign errors in slope or intercepts"
         ]
       },
       "30": {
-        "introduction": "In Grade 11 advanced mathematics, Introduction to 3D Geometry develops techniques for Coordinate Axes, Octants, and Distance Formula. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "This week uses the distance formula in reverse, to find lines or points at a given distance, and finds the foot of a perpendicular and the image of a point in a line. For example, you may need both lines parallel to 3x − 4y + 2 = 0 at distance 2. Missing the ± case and comparing lines with unequal coefficients cost the most marks.",
         "learningObjectives": [
-          "Review the essentials of Introduction to 3D Geometry: Coordinate Axes, Octants and Distance Formula",
-          "Work through exam-style MCQs on Introduction to 3D Geometry",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find the foot of a perpendicular and the image of a point",
+          "Find lines parallel to a given line at a set distance",
+          "Find points on a line at a given distance from another",
+          "Make coefficients equal before using the parallel-lines distance formula"
         ]
       },
       "31": {
-        "introduction": "3D Geometry is a central Grade 11 mathematics chapter covering Section Formula, Centroid, and Direction Cosines & Ratios. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "The circle questions this week give conditions, not the centre and radius directly: three points, a centre on a given line, or a circle touching both axes. For example, a circle touching both axes and passing through (2, 1) has two possible radii. Divide out the x² coefficient first and read the centre as (−g, −f).",
         "learningObjectives": [
-          "Explore the main topics in 3D Geometry: Section Formula, Centroid, Direction Cosines and Ratios",
-          "Practise exam-style questions on 3D Geometry",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find a circle through three points or with a centre on a line",
+          "Read centre and radius from the general equation without sign errors",
+          "Use the distance from the centre to find chord lengths",
+          "Decide whether a point lies inside, on or outside a circle"
         ]
       },
       "32": {
-        "introduction": "Limits is a central Grade 11 mathematics chapter covering Concept, Algebra of Limits, and Left & Right Hand Limits. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "This week's parabola problems link the focus, the directrix and points on the curve, using the fact that the focal distance equals the distance to the directrix. For example, a point on y² = 16x that is 13 units from the focus must have x + 4 = 13. Read the sign and the axis carefully before writing the focus.",
         "learningObjectives": [
-          "Understand the core ideas of Limits: Concept, Algebra of Limits, Left and Right Hand Limits",
-          "Tackle multiple-choice questions on Limits",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Use the focal distance x + a to locate points on a parabola",
+          "Find a from a point, the latus rectum or the focus-directrix gap",
+          "Solve arch, dish and reflector problems with standard parabolas",
+          "Avoid axis and sign errors in the focus and directrix"
         ]
       },
       "33": {
-        "introduction": "Limits is a central Grade 11 mathematics chapter covering Standard Results (lim sin x/x, lim (1+1/n)^n and L'Hôpital intro. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "The ellipse problems here give two facts, such as the eccentricity and the foci, and you rebuild a, b and c from c² = a² − b². For example, if the latus rectum is half the minor axis, then a = 2b and e = √3/2. Always check which denominator is larger before deciding the major axis.",
         "learningObjectives": [
-          "Get to grips with the key parts of Limits: Standard Results (lim sin x/x, lim (1+1/n)^n, L'Hôpital intro)",
-          "Work through exam-style MCQs on Limits",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Find an ellipse from its eccentricity, foci or a point",
+          "Use c² = a² − b² and e = c/a in both directions",
+          "Apply the constant focal sum 2a to triangle problems",
+          "Identify the major axis before finding the foci"
         ]
       },
       "34": {
-        "introduction": "Limits is a central Grade 11 mathematics chapter covering Limits at Infinity, Squeeze Theorem, and Continuity Intro. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "For a hyperbola c² = a² + b², and the focal distances differ by 2a, so the ellipse habits must be dropped. This week's problems combine the eccentricity, a point and the foci, and include position-finding settings with radio towers. For example, foci (±6, 0) and e = 3/2 give a = 4 and b² = 20.",
         "learningObjectives": [
-          "Review the essentials of Limits: Limits at Infinity, Squeeze Theorem and Continuity Intro",
-          "Practise exam-style questions on Limits",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Find a hyperbola from its foci, eccentricity or a point",
+          "Use c² = a² + b² and the latus rectum 2b²/a",
+          "Apply the constant difference 2a of focal distances",
+          "Tell the transverse axis from the sign pattern of the equation"
         ]
       },
       "35": {
-        "introduction": "In Grade 11 advanced mathematics, Derivatives develops techniques for First Principles and Derivative as Rate of Change. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "This week the distance formula in space is used to find unknown points, test collinearity and classify triangles. For example, you may find the point in the YZ-plane that is equidistant from three given points. Keep apart the distance from an axis, the distance from a plane and the distance from the origin, since these are easy to mix up.",
         "learningObjectives": [
-          "Explore the main topics in Derivatives: First Principles and Derivative as Rate of Change",
-          "Tackle multiple-choice questions on Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Locate points by octant, plane and axis conditions",
+          "Find points equidistant from given points using distances",
+          "Use distances to test collinearity and classify triangles",
+          "Distinguish distances from axes, planes and the origin"
         ]
       },
       "36": {
-        "introduction": "In Grade 11 advanced mathematics, Derivatives develops techniques for Differentiation Rules (Sum, Product, Quotient). Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "The limits this week need more than one factorisation, unknown constants, or a split into pieces that each match lim (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹. For example, if lim(x→1) (x² + ax + b)/(x − 1) = 5, the numerator must vanish at 1, which gives a and b. One-sided limits with |x| and [x] are tested too.",
         "learningObjectives": [
-          "Understand the core ideas of Derivatives: Differentiation Rules (Sum, Product, Quotient)",
-          "Work through exam-style MCQs on Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Evaluate 0/0 limits by repeated factorisation and cancelling",
+          "Apply lim (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹ to split expressions",
+          "Find constants that make a limit exist or take a value",
+          "Compare one-sided limits for modulus and greatest integer functions"
         ]
       },
       "37": {
-        "introduction": "In Grade 11 advanced mathematics, Derivatives develops techniques for Chain Rule, Implicit Differentiation, and Higher Derivatives. Speed and accuracy here translate directly into better JEE-level problem solving.",
+        "introduction": "Every limit this week comes down to sin θ/θ → 1 and tan θ/θ → 1, but first you must rewrite it using 1 − cos 2θ = 2 sin²θ, sum-to-product formulas or a shift of variable when x does not tend to 0. For example, (cos 2x − cos 6x)/x² becomes 2 sin 4x sin 2x/x², which tends to 16.",
         "learningObjectives": [
-          "Get to grips with the key parts of Derivatives: Chain Rule, Implicit Differentiation and Higher Derivatives",
-          "Practise exam-style questions on Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas."
+          "Rewrite expressions so that sin θ/θ and tan θ/θ appear",
+          "Use half-angle and sum-to-product identities inside limits",
+          "Shift the variable when x tends to a non-zero value",
+          "Avoid errors with degrees, signs and wrong factor ratios"
         ]
       },
       "38": {
-        "introduction": "Derivatives of Trigonometric Functions & Composite Functions is a central Grade 11 mathematics chapter covering core concepts. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "These limits reduce to (eʸ − 1)/y → 1 and log(1 + y)/y → 1, usually after pulling out a factor or changing the variable. For example, (e⁵ˣ − e²ˣ)/x splits into (e⁵ˣ − 1)/x − (e²ˣ − 1)/x, giving 5 − 2 = 3. Here log means the natural logarithm, so log 5 is not 5.",
         "learningObjectives": [
-          "Understand the key ideas of Derivatives of Trigonometric Functions & Composite Functions",
-          "Tackle multiple-choice questions on Derivatives of Trigonometric Functions & Composite Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Reduce limits to (eʸ − 1)/y and log(1 + y)/y forms",
+          "Split differences of exponentials into standard pieces",
+          "Shift the variable for limits as x tends to 1 or e",
+          "Combine exponential, logarithmic and trigonometric standard limits"
         ]
       },
       "39": {
-        "introduction": "In Grade 11 advanced mathematics, Statistics develops techniques for Measures of Dispersion (Range, Quartile Deviation, Mean Deviation). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "This week uses the definition f′(a) = lim(h→0) [f(a + h) − f(a)]/h for functions such as 1/x², √(x + 1) and products of linear factors. It then reads the derivative as a speed or a marginal cost. For example, the rate of change of a square's area with respect to its perimeter is not the same as with respect to its side.",
         "learningObjectives": [
-          "Explore the main topics in Statistics: Measures of Dispersion (Range, Quartile Deviation, Mean Deviation)",
-          "Work through exam-style MCQs on Statistics",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Find derivatives from first principles for rational and root functions",
+          "Recognise a given limit as the derivative at a point",
+          "Interpret the derivative as velocity, marginal cost and tangent slope",
+          "Spot errors in first-principles working and in the choice of variable"
         ]
       },
       "40": {
-        "introduction": "In Grade 11 advanced mathematics, Statistics develops techniques for Variance and Standard Deviation (Ungrouped & Grouped Data). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "This week the product and quotient rules are used inside longer problems, where the order of terms and the sign in the numerator decide the answer. A typical item gives f(2), f′(2), g(2) and g′(2) and asks for the derivative of f/g at x = 2, or asks for a rate of change of revenue or area in a real setting.",
         "learningObjectives": [
-          "Understand the core ideas of Statistics: Variance and Standard Deviation (Ungrouped & Grouped Data)",
-          "Practise exam-style questions on Statistics",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Apply the product rule to products of two or three factors",
+          "Apply the quotient rule with the numerator terms in the correct order",
+          "Use given values of f, f′, g and g′ to find derivatives",
+          "Interpret derivatives as rates of change in revenue, cost and area"
         ]
       },
       "41": {
-        "introduction": "In Grade 11 advanced mathematics, Statistics develops techniques for Shortcut Methods, Combined Standard Deviation, and Coefficient of Variation. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "The six trigonometric derivatives are now combined with the product and quotient rules, and the answers are evaluated at standard angles. A typical problem asks for the derivative of (sin x − cos x)/(sin x + cos x), which simplifies neatly only if the numerator is expanded carefully, or for the rate at which a shadow shortens as the sun rises.",
         "learningObjectives": [
-          "Get to grips with the key parts of Statistics: Shortcut Methods, Combined Standard Deviation and Coefficient of Variation",
-          "Tackle multiple-choice questions on Statistics",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Recall the derivatives of sin, cos, tan, cot, sec and cosec",
+          "Differentiate products and quotients of trigonometric and polynomial functions",
+          "Evaluate trigonometric derivatives at standard angles without sign errors",
+          "Model rates of change in heights, shadows and beams using trigonometric derivatives"
         ]
       },
       "42": {
-        "introduction": "Probability is a central Grade 11 mathematics chapter covering Random Experiments, Sample Space, Events, and Types of Events. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Mean deviation problems this week mix raw lists, discrete frequency tables and class intervals, and some ask you to work backwards to a missing value. For example, you may need the median class of a grouped table, then the median by formula, and only then the mean deviation about that median.",
         "learningObjectives": [
-          "Review the essentials of Probability: Random Experiments, Sample Space, Events and Types of Events",
-          "Work through exam-style MCQs on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas."
+          "Find the range and see how it reacts to new data",
+          "Compute mean deviation about the mean and the median for lists",
+          "Compute mean deviation for discrete and grouped frequency tables",
+          "Spot errors such as unsorted data and dividing by the wrong count"
         ]
       },
       "43": {
-        "introduction": "Probability is a central Grade 11 mathematics chapter covering Axiomatic Approach, Addition Theorem, P(A∪B), and P(A∩B). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Variance questions this week go beyond a single list: you will recover missing observations from a given mean and variance, remove or add values, and use the shortcut σ² = Σx²/n − x̄². For example, if five numbers have mean 6 and variance 8 and three of them are 2, 6 and 8, you can find the other two.",
         "learningObjectives": [
-          "Explore the main topics in Probability: Axiomatic Approach, Addition Theorem, P(A∪B) and P(A∩B)",
-          "Practise exam-style questions on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Compute variance and standard deviation directly and by the shortcut formula",
+          "Recover unknown observations from a given mean and variance",
+          "Predict how adding, removing or scaling data changes the variance",
+          "Avoid errors such as dividing by n − 1 or subtracting x̄"
         ]
       },
       "44": {
-        "introduction": "Probability is a central Grade 11 mathematics chapter covering Conditional Probability, Multiplication Theorem, and Independent Events. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Grouped tables need mid-values and often the step-deviation shortcut σ² = h²[Σfu²/N − (Σfu/N)²], and a slip with h or h² changes the answer by a factor of 10 or more. You will also correct a wrongly copied value, work out an unknown frequency from a given variance, and predict the effect of y = ax + b on the mean and SD.",
         "learningObjectives": [
-          "Understand the core ideas of Probability: Conditional Probability, Multiplication Theorem and Independent Events",
-          "Tackle multiple-choice questions on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Compute variance and SD of discrete and continuous frequency distributions",
+          "Use the step-deviation method with the correct factor of h²",
+          "Recalculate mean and variance after correcting or adding observations",
+          "Apply y = ax + b to find the new mean and standard deviation"
         ]
       },
       "45": {
-        "introduction": "In Grade 11 advanced mathematics, Mathematical Reasoning develops techniques for Statements, Negation, and Connectives (AND, OR, IF-THEN). These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "This week events are built with union, intersection, difference and complement, and you count their outcomes before any probability is found. A typical problem throws two dice, defines 'the sum is 8' and 'both numbers are even', and asks how many outcomes lie in both, or whether two events are mutually exclusive, exhaustive, both or neither.",
         "learningObjectives": [
-          "Get to grips with the key parts of Mathematical Reasoning: Statements, Negation and Connectives (AND, OR, IF-THEN)",
-          "Work through exam-style MCQs on Mathematical Reasoning",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Write sample spaces for coins, dice and multi-stage experiments",
+          "Count outcomes in unions, intersections, differences and complements of events",
+          "Decide whether events are mutually exclusive, exhaustive or both",
+          "Translate phrases like 'neither' and 'exactly one' into set notation"
         ]
       },
       "46": {
-        "introduction": "In Grade 11 advanced mathematics, Mathematical Reasoning develops techniques for Quantifiers, Implications, Converse, and Inverse. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "The axioms say every probability is at least 0, P(S) = 1, and probabilities of disjoint events add. This week you use them to find unknown probabilities on a biased die or spinner, to test whether an assignment is valid, and to avoid the trap of treating unequal outcomes as equally likely, such as listing 'two heads, one head, no head' for two coins.",
         "learningObjectives": [
-          "Review the essentials of Mathematical Reasoning: Quantifiers, Implications, Converse, Inverse and Contrapositive",
-          "Practise exam-style questions on Mathematical Reasoning",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "State the axioms of probability and use them to test assignments",
+          "Find unknown outcome probabilities when the outcomes are not equally likely",
+          "Compute probabilities of events by adding probabilities of their outcomes",
+          "Identify sample spaces whose outcomes are wrongly treated as equally likely"
         ]
       },
       "47": {
-        "introduction": "In Grade 11 advanced mathematics, Mathematical Reasoning develops techniques for Proofs: Direct, Contradiction, Contrapositive, and Counter-Example. These methods reappear throughout Grade 12 and in board + competitive exam papers.",
+        "introduction": "The addition rule P(A ∪ B) = P(A) + P(B) − P(A ∩ B) is combined with complements to find 'neither', 'exactly one' and 'A but not B'. For example, given P(A ∪ B), P(A′) and P(B), you can find P(A ∩ B) and then the chance that only B happens; forgetting the overlap, or subtracting it twice, is the usual error.",
         "learningObjectives": [
-          "Explore the main topics in Mathematical Reasoning: Proofs: Direct, Contradiction, Contrapositive and Counter-Example",
-          "Tackle multiple-choice questions on Mathematical Reasoning",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Apply the addition rule to find unions and intersections",
+          "Find probabilities of 'neither', 'exactly one' and 'A but not B'",
+          "Test whether given probabilities are consistent with the axioms",
+          "Solve counting-based 'or' problems with cards, dice and numbers"
         ]
       },
       "48": {
-        "introduction": "Revision is a central Grade 11 mathematics chapter covering Sets, Relations, and Functions & Trigonometry. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "Here probability meets counting: favourable and total outcomes are found with ⁿCᵣ, ⁿPᵣ and arrangements of repeated letters. A typical item asks for the chance that no two girls sit together when 5 boys and 3 girls take seats in a row at random, where both counts must treat the people as distinct.",
         "learningObjectives": [
-          "Understand the core ideas of Revision: Sets, Relations, Functions and Trigonometry",
-          "Work through exam-style MCQs on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material."
+          "Count outcomes for cards, dice and coins without double counting",
+          "Use combinations for random selections of people and objects",
+          "Use arrangements, including repeated letters, for seating and word problems",
+          "Avoid replacement and ordering errors in multi-draw problems"
         ]
       },
       "49": {
-        "introduction": "Revision is a central Grade 11 mathematics chapter covering Algebra (Complex Numbers, Permutations, Binomial, Sequences). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "This mixed paper moves between sets, real functions and trigonometry, so you must recognise which tool each item needs. One question may ask for the domain of √(4 − x)/(x − 1) + √(x + 2), the next for cos 20° cos 40° cos 80° using product-to-sum identities, and the next for families in a colony using a Venn diagram.",
         "learningObjectives": [
-          "Get to grips with the key parts of Revision: Algebra (Complex Numbers, Permutations, Binomial, Sequences)",
-          "Practise exam-style questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "When stuck, write down what is given, what is to find, and relevant formulas — structure often reveals the path."
+          "Solve counting problems on sets using union, intersection and complements",
+          "Find domains and ranges of real functions and their quotients",
+          "Evaluate greatest integer and modulus expressions without sign slips",
+          "Apply compound, multiple-angle and product-to-sum identities to exact values"
         ]
       },
       "50": {
-        "introduction": "Revision is a central Grade 11 mathematics chapter covering Coordinate Geometry (Lines & Conics). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "This paper mixes complex numbers, linear inequalities, permutations and combinations, the binomial theorem and sequences. Each item needs two or three steps from one chapter, such as simplifying ((1 + i)/(1 − i))²⁰²⁷ through powers of i, or counting arrangements of BALLOON in which the two O's are apart by subtracting the arrangements where they are together.",
         "learningObjectives": [
-          "Review the essentials of Revision: Coordinate Geometry (Lines & Conics)",
-          "Tackle multiple-choice questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy."
+          "Simplify powers, quotients, moduli and inverses of complex numbers",
+          "Solve linear and simple rational inequalities in one variable",
+          "Count arrangements and selections with restrictions and repeated letters",
+          "Apply binomial expansions, AP, GP and AM–GM results to problems"
         ]
       },
       "51": {
-        "introduction": "Revision is a central Grade 11 mathematics chapter covering Calculus (Limits & Derivatives). The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "This paper combines straight lines, conics, 3D coordinates, limits and derivatives. Most items need one formula used with care, such as rewriting 6x + 8y + 1 = 0 as 3x + 4y + 1/2 = 0 before finding the distance between parallel lines, or reducing (1 − cos 4x)/x² to a standard limit with 2 sin²2x.",
         "learningObjectives": [
-          "Explore the main topics in Revision: Calculus (Limits & Derivatives)",
-          "Work through exam-style MCQs on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Time yourself on at least one full exercise per week to build exam-level speed and accuracy.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Use slopes, angles and distance formulas for straight lines",
+          "Find foci, eccentricities and latus recta of standard conics",
+          "Compute distances and positions of points in three dimensions",
+          "Evaluate standard limits and derivatives using NCERT methods only"
         ]
       },
       "52": {
-        "introduction": "Revision is a central Grade 11 mathematics chapter covering Statistics and Probability & Mathematical Reasoning. The logical tools introduced here power later work in calculus, algebra, and vectors.",
+        "introduction": "The final paper covers the whole syllabus, with extra weight on statistics and probability. Expect to switch quickly between topics, for example from the variance left after one value is removed to the chance that the sum of two dice is a multiple of 3 or 4, then to a trigonometric limit or a complex quotient.",
         "learningObjectives": [
-          "Understand the core ideas of Revision: Statistics, Probability and Mathematical Reasoning",
-          "Practise exam-style questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Write out the full solution step by step — most lost marks at this level are from skipped steps, not wrong ideas.",
-          "Do the NCERT exercise questions first, then NCERT exemplar, before tackling any reference-book material.",
-          "Maintain a running log of mistakes and theorem conditions — review it before every test to avoid repeat errors."
+          "Compute variance, standard deviation and mean deviation in mixed settings",
+          "Apply the addition rule and counting to probability problems",
+          "Recall key results in algebra, trigonometry, coordinate geometry and calculus",
+          "Recognise common traps across all chapters before choosing an answer"
         ]
       }
     },
     "12": {
       "1": {
-        "introduction": "In Grade 12 advanced mathematics, Relations is a theorem-heavy chapter developing Types (reflexive, symmetric, transitive, equivalence). This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This week each relation must be tested property by property, and a single counterexample decides transitivity. Expect counting questions and closures, such as finding how many pairs must be added to {(1, 2), (2, 3), (3, 4)} so that it becomes symmetric and transitive. Watch for hidden cases like 0 or the empty set.",
         "learningObjectives": [
-          "Get to grips with the key parts of Relations: Types (reflexive, symmetric, transitive, equivalence)",
-          "Practise exam-style questions on Relations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Test a relation for each property using definitions and counterexamples",
+          "Count relations on small sets that have given properties",
+          "Find the smallest set of pairs to add for a property",
+          "Spot hidden failures caused by zero, the empty set or equal values"
         ]
       },
       "2": {
-        "introduction": "In Grade 12 advanced mathematics, Functions is a theorem-heavy chapter developing One-one, Onto, Bijective, and Inverse Functions. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "Here you must prove all three properties before naming the classes, and then count with them. A typical problem asks how many ordered pairs an equivalence relation on {1, 2, …, 20} has when a R b means a − b is divisible by 6. Class sizes, partitions and hidden symmetry carry most of the marks.",
         "learningObjectives": [
-          "Review the essentials of Functions: One-one, Onto, Bijective and Inverse Functions",
-          "Tackle multiple-choice questions on Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Verify that a relation is an equivalence relation, step by step",
+          "Describe equivalence classes and count how many there are",
+          "Count ordered pairs from the sizes of the classes",
+          "Count equivalence relations on small sets using partitions"
         ]
       },
       "3": {
-        "introduction": "In Grade 12 advanced mathematics, Composition of Functions & Binary Operations is a theorem-heavy chapter developing core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "This week the domain and codomain decide everything: the same rule can be one-one on one set and fail on another. You will also count onto and one-one maps between finite sets, for example the 150 onto functions from a 5-element set to a 3-element set. Always test with a concrete pair or a missing value.",
         "learningObjectives": [
-          "Understand the key ideas of Composition of Functions & Binary Operations",
-          "Work through exam-style MCQs on Composition of Functions & Binary Operations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Prove or disprove one-one using f(a) = f(b) or a counterexample",
+          "Decide onto by solving f(x) = y within the codomain",
+          "Count one-one and onto functions between finite sets",
+          "Choose domains and codomains that make a rule bijective"
         ]
       },
       "4": {
-        "introduction": "Inverse Trigonometric Functions is a core Grade 12 mathematics chapter carrying significant board weight, covering Properties & Graphs. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This week combines several inverse trigonometric functions in one expression, so the domain is the overlap of several conditions and the range follows from where each function increases or decreases. For example, sin⁻¹(2x − 3) + cos⁻¹(x − 1) needs both 2x − 3 and x − 1 in [−1, 1]. Open and closed endpoints matter.",
         "learningObjectives": [
-          "Understand the core ideas of Inverse Trigonometric Functions: Properties and Graphs",
-          "Practise exam-style questions on Inverse Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Find domains of expressions built from several inverse trigonometric functions",
+          "Find ranges using the principal value branches and monotonic behaviour",
+          "Explain why each branch is open or closed at its endpoints",
+          "Read off key features of the graphs of inverse trigonometric functions"
         ]
       },
       "5": {
-        "introduction": "Inverse Trigonometric Functions is a core Grade 12 mathematics chapter carrying significant board weight, covering Problems. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This week the angle inside sin⁻¹(sin x) or cos⁻¹(cos x) usually lies outside the principal branch, so you must move it back into the branch before reading off the value. For instance, cos⁻¹(cos 10) is 4π − 10, not 10. Negative arguments of cot⁻¹ and sec⁻¹ are a common source of slips.",
         "learningObjectives": [
-          "Get to grips with the key parts of Inverse Trigonometric Functions: Problems",
-          "Tackle multiple-choice questions on Inverse Trigonometric Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors."
+          "Find principal values of all six inverse functions, including negative arguments",
+          "Simplify sin⁻¹(sin x), cos⁻¹(cos x) and tan⁻¹(tan x) outside the branch",
+          "Evaluate trigonometric ratios of inverse trigonometric values using quadrants",
+          "Detect wrong-branch answers in worked solutions"
         ]
       },
       "6": {
-        "introduction": "In Grade 12 advanced mathematics, Matrices is a theorem-heavy chapter developing Types, Operations, and Transpose. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "This week equal matrices turn into systems of equations, sometimes with quadratic entries that give two cases. You will also solve simultaneous matrix equations, for example finding A from 2A + 3B = [[8, 4], [3, 7]] and 3A + 2B = [[7, 6], [2, 3]]. Order, type and every sign must be checked.",
         "learningObjectives": [
-          "Review the essentials of Matrices: Types, Operations and Transpose",
-          "Work through exam-style MCQs on Matrices",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set."
+          "Build matrices from entry formulas and classify their types",
+          "Solve for unknowns using equality of matrices, including two cases",
+          "Solve simultaneous matrix equations using addition and scalar multiples",
+          "Interpret entries of a matrix that stores real data"
         ]
       },
       "7": {
-        "introduction": "In Grade 12 advanced mathematics, Matrix Multiplication & Properties is a theorem-heavy chapter developing core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "This week multiplication breaks the habits of ordinary algebra: AB can differ from BA, AB = AC need not give B = C, and (A + B)² is not A² + 2AB + B². You will use patterns and matrix equations, for example A² = 4A − I to write A³ as 15A − 4I, and model shops, scores and tanks with products.",
         "learningObjectives": [
-          "Understand the key ideas of Matrix Multiplication & Properties",
-          "Practise exam-style questions on Matrix Multiplication & Properties",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set."
+          "Compute powers of a matrix by spotting a pattern or relation",
+          "Find unknown entries so that products commute or vanish",
+          "Use the polynomial a matrix satisfies to simplify higher powers",
+          "Model real totals such as bills and points with matrix products"
         ]
       },
       "8": {
-        "introduction": "This Grade 12 mathematics chapter on Elementary Row/Column Operations, Invertible Matrices is high-yield for CBSE + JEE, exploring core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week you reason with transposes rather than just compute them, for example proving that AB − BA is symmetric when A is symmetric and B is skew-symmetric. You will also count symmetric matrices, split matrices into symmetric and skew-symmetric parts, and spot the reversal in (AB)ᵀ = BᵀAᵀ.",
         "learningObjectives": [
-          "Understand the key ideas of Elementary Row/Column Operations, Invertible Matrices",
-          "Tackle multiple-choice questions on Elementary Row/Column Operations, Invertible Matrices",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Apply the rules for transposes of sums, scalar multiples and products",
+          "Decide whether expressions in A and B are symmetric or skew-symmetric",
+          "Split a square matrix into symmetric and skew-symmetric parts",
+          "Count symmetric and skew-symmetric matrices with restricted entries"
         ]
       },
       "9": {
-        "introduction": "Determinants is a core Grade 12 mathematics chapter carrying significant board weight, covering Expansion and Properties. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week determinants contain unknowns, so expanding them gives equations or ranges to find, such as the roots of det [[x, 2, 3], [1, x, 1], [3, 2, x]] = 0. You will also use the area formula with a variable vertex, where both signs of the determinant must be considered, and test collinearity.",
         "learningObjectives": [
-          "Get to grips with the key parts of Determinants: Expansion and Properties",
-          "Work through exam-style MCQs on Determinants",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors."
+          "Expand 3 × 3 determinants with variables along a suitable row or column",
+          "Solve equations and find ranges defined by determinants",
+          "Find areas of triangles and missing vertices, taking both signs",
+          "Use a zero determinant to test collinearity and find a line's equation"
         ]
       },
       "10": {
-        "introduction": "Cofactors, Adjoint, Inverse using Determinants is a core Grade 12 mathematics chapter carrying significant board weight, covering core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week you combine adj A, A⁻¹ and determinants in chains, such as finding |adj(adj A)| for a 3 × 3 matrix with |A| = 4. You will also find inverses from a matrix equation like A² − 4A + 5I = O and pick out single entries of adj A, where the transpose step is easy to forget.",
         "learningObjectives": [
-          "Understand the key ideas of Cofactors, Adjoint, Inverse using Determinants",
-          "Practise exam-style questions on Cofactors, Adjoint, Inverse using Determinants",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Find minors and cofactors with correct signs and form adj A",
+          "Compute inverses of 2 × 2 and 3 × 3 matrices using the adjoint",
+          "Use |adj A| = |A|ⁿ⁻¹ and (AB)⁻¹ = B⁻¹A⁻¹ in chains",
+          "Find inverses from a polynomial equation satisfied by A"
         ]
       },
       "11": {
-        "introduction": "This Grade 12 mathematics chapter on Applications is high-yield for CBSE + JEE, exploring Solving System of Linear Equations (Cramer's Rule). This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This week systems contain parameters, so you must find the values that give a unique solution, no solution or infinitely many. For example, x + y + z = 3, x + 2y + 3z = 6, x + 3y + az = b has infinitely many solutions only when a = 5 and b = 9. You will also solve real problems with X = A⁻¹B.",
         "learningObjectives": [
-          "Explore the main topics in Applications: Solving System of Linear Equations (Cramer's Rule)",
-          "Tackle multiple-choice questions on Applications",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Classify systems using |A| and (adj A)B",
+          "Find parameter values giving unique, no or infinitely many solutions",
+          "Solve three-variable systems using A⁻¹ or a given product AB = kI",
+          "Form and solve linear systems from shop, sport and school settings"
         ]
       },
       "12": {
-        "introduction": "In Grade 12 advanced mathematics, Continuity is a theorem-heavy chapter developing Definition and Algebra of Continuous Functions. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week each piece of a function needs a standard limit, such as sin x/x → 1 or (eˣ − 1)/x → 1, before the left limit, right limit and value can be matched. A typical task is to find a and b so that a three-piece function is continuous at two joins. Greatest integer functions and points outside the domain are common traps.",
         "learningObjectives": [
-          "Understand the core ideas of Continuity: Definition and Algebra of Continuous Functions",
-          "Work through exam-style MCQs on Continuity",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set."
+          "Find unknown constants that make piecewise functions continuous",
+          "Evaluate one-sided limits using standard trigonometric, exponential and log limits",
+          "Locate discontinuities of greatest integer and modulus expressions",
+          "Judge continuity only at points of the domain"
         ]
       },
       "13": {
-        "introduction": "In Grade 12 advanced mathematics, Differentiability & Derivatives of Composite Functions is a theorem-heavy chapter developing core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week you test differentiability with left and right derivatives and then use the chain rule on several layers at once. For example, f(x) = ax³ + b for x ≤ 2 and 12x − 7 for x > 2 is differentiable only when both the values and the slopes match at x = 2. Corners from modulus terms are a frequent trap.",
         "learningObjectives": [
-          "Understand the key ideas of Differentiability & Derivatives of Composite Functions",
-          "Practise exam-style questions on Differentiability & Derivatives of Composite Functions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Compare left and right derivatives to test differentiability at a point",
+          "Find constants that make a piecewise function differentiable",
+          "Differentiate composites of three or more functions with the chain rule",
+          "Count points where modulus expressions are not differentiable"
         ]
       },
       "14": {
-        "introduction": "This Grade 12 mathematics chapter on Chain Rule, Implicit Differentiation, Parametric Differentiation is high-yield for CBSE + JEE, exploring core concepts. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This week the chain rule meets inverse trigonometric functions and curves where y cannot be made the subject. You will find slopes at given points, for example dy/dx for x³ + y³ = 3xy at (3/2, 3/2), and spot where these derivatives fail to exist even though the function is defined.",
         "learningObjectives": [
-          "Understand the key ideas of Chain Rule, Implicit Differentiation, Parametric Differentiation",
-          "Tackle multiple-choice questions on Chain Rule, Implicit Differentiation, Parametric Differentiation",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Differentiate sin⁻¹, cos⁻¹ and tan⁻¹ of a function using the chain rule",
+          "Find dy/dx for implicit curves and evaluate it at given points",
+          "Identify points where an inverse trigonometric derivative does not exist",
+          "Spot sign, chain-rule and product-rule errors in worked solutions"
         ]
       },
       "15": {
-        "introduction": "Logarithmic Differentiation, Higher Order Derivatives is a core Grade 12 mathematics chapter carrying significant board weight, covering core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Here the variable sits in both the base and the power, or a product has many factors, so you take logs before differentiating. A typical problem asks for dy/dx of y = (log x)ˣ at x = e. You will also meet implicit curves built from powers and the classic slips with aˣ and log|x|.",
         "learningObjectives": [
-          "Understand the key ideas of Logarithmic Differentiation, Higher Order Derivatives",
-          "Work through exam-style MCQs on Logarithmic Differentiation, Higher Order Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors."
+          "Differentiate eˣ, aˣ and log x combined through the chain rule",
+          "Use logarithmic differentiation for variable powers and long products",
+          "Combine logarithmic and implicit differentiation for curves such as y = xʸ",
+          "Check the domain where a logarithmic derivative is valid"
         ]
       },
       "16": {
-        "introduction": "This Grade 12 mathematics chapter on Applications is high-yield for CBSE + JEE, exploring Rate of Change and Tangents & Normals. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "The hard part this week is the second derivative of a parametric curve: d²y/dx² is d/dt(dy/dx) divided by dx/dt, not a ratio of second derivatives. For example, with x = t² and y = t³ you must get 3/(4t). You will also show that functions satisfy equations such as (1 − x²)y″ − xy′ = 2.",
         "learningObjectives": [
-          "Understand the core ideas of Applications: Rate of Change, Tangents and Normals",
-          "Practise exam-style questions on Applications",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Find dy/dx for curves given in parametric form",
+          "Compute d²y/dx² for parametric curves using d/dt(dy/dx) ÷ dx/dt",
+          "Find second derivatives and verify second order relations",
+          "Interpret second derivatives as acceleration and rate of change of slope"
         ]
       },
       "17": {
-        "introduction": "This Grade 12 mathematics chapter on Increasing/Decreasing Functions, Maxima & Minima is high-yield for CBSE + JEE, exploring core concepts. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "Related-rates problems link two changing quantities through an equation, then differentiate with respect to time. The harder ones need a hidden relation first, such as similar triangles in a cone or a shadow. For example, water enters a conical tank with r = h/2 at 2π m³/min; how fast is the level rising when h = 4 m?",
         "learningObjectives": [
-          "Understand the key ideas of Increasing/Decreasing Functions, Maxima & Minima",
-          "Tackle multiple-choice questions on Increasing/Decreasing Functions, Maxima & Minima",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Set up an equation linking the changing quantities before differentiating",
+          "Differentiate with respect to time using the chain rule",
+          "Substitute values only after differentiating, with consistent units",
+          "Interpret the sign of a rate as increasing or decreasing"
         ]
       },
       "18": {
-        "introduction": "Applications of Derivatives is a core Grade 12 mathematics chapter carrying significant board weight, covering Optimization Problems. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This week asks for exact intervals of increase and decrease when f′ factorises into several pieces, contains a parameter or hides a domain restriction. Watch for points where f′ = 0 without a change of sign. A typical problem: find every value of a for which x³ + ax² + 12x + 5 is increasing on ℝ.",
         "learningObjectives": [
-          "Review the essentials of Applications of Derivatives: Optimization Problems",
-          "Work through exam-style MCQs on Applications of Derivatives",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Find intervals of increase and decrease from the sign of f′",
+          "Find parameter values that keep a function monotonic on ℝ",
+          "Respect domain restrictions when stating monotonic intervals",
+          "Interpret increasing and decreasing behaviour in real-life models"
         ]
       },
       "19": {
-        "introduction": "Integration is a core Grade 12 mathematics chapter carrying significant board weight, covering Standard Integrals and Basic Rules. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Here the critical points come from exponential, logarithmic and trigonometric functions or from unknown coefficients, and some of them turn out not to be extrema at all. You will also see a local maximum value that is smaller than a local minimum value. A typical problem: find a and b so that x³ + ax² + bx has turning points at x = −1 and x = 3.",
         "learningObjectives": [
-          "Explore the main topics in Integration: Standard Integrals and Basic Rules",
-          "Practise exam-style questions on Integration",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Locate critical points and classify them with the first derivative test",
+          "Apply the second derivative test and recognise when it fails",
+          "Find unknown coefficients from given points of local extremum",
+          "Interpret local maxima and minima in real-life models"
         ]
       },
       "20": {
-        "introduction": "This Grade 12 mathematics chapter on Integration by Substitution is high-yield for CBSE + JEE, exploring core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "On a closed interval the greatest and least values can sit at an endpoint, at a point where f′ = 0, or at a point where f′ does not exist, so every candidate must be checked. Critical points outside the interval must be thrown away. A typical problem: find the absolute minimum of x^(2/3)(5 − x) on [−1, 4].",
         "learningObjectives": [
-          "Understand the key ideas of Integration by Substitution",
-          "Tackle multiple-choice questions on Integration by Substitution",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "List every candidate point: endpoints, stationary and non-differentiable points",
+          "Discard critical points that lie outside the given interval",
+          "Compare function values to find absolute maximum and minimum",
+          "Apply closed-interval extrema to real-life models with restricted domains"
         ]
       },
       "21": {
-        "introduction": "This Grade 12 mathematics chapter on Integration using Partial Fractions is high-yield for CBSE + JEE, exploring core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "These problems give the constraint in words, so you must build the function of one variable yourself before differentiating. A typical example: a 28 m wire is cut to make a square and a circle, and you find the cut that makes their total area least. Always confirm the critical point is the maximum or minimum you want.",
         "learningObjectives": [
-          "Understand the key ideas of Integration using Partial Fractions",
-          "Work through exam-style MCQs on Integration using Partial Fractions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Write the quantity to optimise as a function of one variable",
+          "Use a constraint to eliminate the second variable before differentiating",
+          "Confirm a maximum or minimum with the first or second derivative test",
+          "Reject critical points that lie outside the practical domain"
         ]
       },
       "22": {
-        "introduction": "This Grade 12 mathematics chapter on Integration by Parts is high-yield for CBSE + JEE, exploring core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "Here the integrand is not a standard form until you rearrange it: divide, rationalise, split a fraction or use a trigonometric identity first. For example, ∫ (x⁴ + 1)/(x² + 1) dx needs x⁴ + 1 = (x² + 1)(x² − 1) + 2 before the standard results apply. Check each answer by differentiating it.",
         "learningObjectives": [
-          "Understand the key ideas of Integration by Parts",
-          "Practise exam-style questions on Integration by Parts",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Divide or split a rational integrand into standard pieces",
+          "Use trigonometric identities to turn products and squares into sums",
+          "Rationalise surd expressions before integrating term by term",
+          "Find a particular antiderivative from a given value"
         ]
       },
       "23": {
-        "introduction": "This Grade 12 mathematics chapter on Definite Integrals & Properties is high-yield for CBSE + JEE, exploring core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "The harder part of substitution is spotting which expression to call t and tracking every constant factor and sign that dt brings with it. For example, ∫ sin 2x/(1 + cos²x) dx needs t = 1 + cos²x, where dt = −sin 2x dx gives a minus sign. Always write the final answer back in x.",
         "learningObjectives": [
-          "Understand the key ideas of Definite Integrals & Properties",
-          "Tackle multiple-choice questions on Definite Integrals & Properties",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Choose a substitution whose derivative appears in the integrand",
+          "Track constant factors and signs when replacing dx by dt",
+          "Recognise f′(x)/f(x) and [f(x)]ⁿ f′(x) patterns",
+          "Use substitution to solve rate problems with initial values"
         ]
       },
       "24": {
-        "introduction": "Area Under Curves is a core Grade 12 mathematics chapter carrying significant board weight, covering core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "This week the quadratic is rarely in standard form: you complete the square, split a linear numerator into a multiple of the derivative plus a constant, or substitute first. For example, ∫ (2x + 5)/(x² + 4x + 8) dx needs 2x + 5 = (2x + 4) + 1 before the log and tan⁻¹ parts appear.",
         "learningObjectives": [
-          "Understand the key ideas of Area Under Curves",
-          "Work through exam-style MCQs on Area Under Curves",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Complete the square to reduce quadratics to standard forms",
+          "Split px + q as a multiple of the derivative plus a constant",
+          "Choose between tan⁻¹, sin⁻¹ and log forms from the signs",
+          "Integrate square roots of quadratics using the three root formulas"
         ]
       },
       "25": {
-        "introduction": "This Grade 12 mathematics chapter on Differential Equations is high-yield for CBSE + JEE, exploring Order, Degree, and Formation. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Partial fractions get harder when the fraction is improper, a factor repeats or a quadratic factor will not split, so you need a quotient first, a 1/(x − a)² term or a (Bx + C) numerator. For example, ∫ dx/((x + 1)(x² + 4)) produces a log, a log of x² + 4 and a tan⁻¹ term together.",
         "learningObjectives": [
-          "Get to grips with the key parts of Differential Equations: Order, Degree and Formation",
-          "Practise exam-style questions on Differential Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Divide out improper rational functions before splitting",
+          "Set up partial fractions for repeated and quadratic factors",
+          "Find constants quickly by substitution and comparing coefficients",
+          "Use substitution to turn trigonometric or exponential integrands rational"
         ]
       },
       "26": {
-        "introduction": "This Grade 12 mathematics chapter on Differential Equations is high-yield for CBSE + JEE, exploring Variable Separable & Homogeneous. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Integration by parts gets harder when you must apply it twice, solve for an integral that reappears, substitute first, or spot the eˣ[f(x) + f′(x)] pattern. For example, ∫ e²ˣ sin x dx returns to itself after two rounds of parts and gives e²ˣ(2 sin x − cos x)/5 + C.",
         "learningObjectives": [
-          "Review the essentials of Differential Equations: Variable Separable and Homogeneous",
-          "Tackle multiple-choice questions on Differential Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set."
+          "Choose the first function sensibly using the ILATE order",
+          "Apply integration by parts twice and track every sign",
+          "Solve for a cyclic integral that reappears after two steps",
+          "Recognise and use the eˣ[f(x) + f′(x)] pattern"
         ]
       },
       "27": {
-        "introduction": "This Grade 12 mathematics chapter on Linear First Order Differential Equations is high-yield for CBSE + JEE, exploring core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "These definite integrals need a method before the limits go in: a substitution with new limits, integration by parts twice, or completing the square. For example, ∫₀¹ x³/(1 + x⁸) dx becomes (1/4)∫₀¹ dt/(1 + t²) = π/16 once t = x⁴. You will also meet signed values, distance versus displacement, and integrands that are not continuous on the interval.",
         "learningObjectives": [
-          "Understand the key ideas of Linear First Order Differential Equations",
-          "Work through exam-style MCQs on Linear First Order Differential Equations",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Evaluate definite integrals using substitution with changed limits",
+          "Apply integration by parts and partial fractions between limits",
+          "Use the fundamental theorem to differentiate an integral with a variable limit",
+          "Spot sign, limit and continuity errors in worked evaluations"
         ]
       },
       "28": {
-        "introduction": "Vectors is a core Grade 12 mathematics chapter carrying significant board weight, covering Types, Addition, and Section Formula. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Here the properties do the work: replacing x by a + b − x, splitting at the zeros of a modulus, and using odd and even parts. For example, ∫₀^π x sin³x dx becomes (π/2)∫₀^π sin³x dx = 2π/3 after one use of the a + b − x property. Many items hide a sign change or a misused symmetry rule.",
         "learningObjectives": [
-          "Understand the core ideas of Vectors: Types, Addition and Section Formula",
-          "Practise exam-style questions on Vectors",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors."
+          "Apply the a + b − x property to awkward integrands",
+          "Split modulus integrals at the points where the expression changes sign",
+          "Use odd and even parts to simplify symmetric-limit integrals",
+          "Identify misapplied properties and sign errors in worked solutions"
         ]
       },
       "29": {
-        "introduction": "Scalar (Dot) Product & Properties is a core Grade 12 mathematics chapter carrying significant board weight, covering core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Area problems turn harder when the curve dips below the axis, when the strip must be horizontal, or when an unknown limit has to be found from a given area. For example, the area bounded by y = x² − 5x + 4, the x-axis, x = 0 and x = 4 is 19/3, while the signed integral gives −8/3.",
         "learningObjectives": [
-          "Understand the key ideas of Scalar (Dot) Product & Properties",
-          "Tackle multiple-choice questions on Scalar (Dot) Product & Properties",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Split area integrals where a curve crosses the axis",
+          "Choose vertical or horizontal strips for regions beside the y-axis",
+          "Find an unknown limit or dividing line from a given area",
+          "Use symmetry of parabolas to halve the work"
         ]
       },
       "30": {
-        "introduction": "Vector (Cross) Product & Applications is a core Grade 12 mathematics chapter carrying significant board weight, covering core concepts. Board paper almost always contains one 5-mark proof and two 3-mark application problems from this area.",
+        "introduction": "Whole circles and ellipses are quick with πr² and πab; the harder work is a part cut off by a vertical line, which needs ∫√(a² − x²) dx with an inverse sine at the limits. For example, the part of x²/16 + y²/4 = 1 with x ≥ 2 has area 8π/3 − 2√3. Watch for equations not yet in standard form.",
         "learningObjectives": [
-          "Understand the key ideas of Vector (Cross) Product & Applications",
-          "Work through exam-style MCQs on Vector (Cross) Product & Applications",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Rewrite circle and ellipse equations in standard form before integrating",
+          "Evaluate ∫√(a² − x²) dx between limits to find partial areas",
+          "Find areas of regions cut off by vertical lines",
+          "Use symmetry to reduce areas to one quadrant correctly"
         ]
       },
       "31": {
-        "introduction": "This Grade 12 mathematics chapter on Three Dimensional Geometry is high-yield for CBSE + JEE, exploring Direction Cosines/Ratios. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Order is usually easy to read, but degree needs care: it is the power of the highest-order derivative, not the largest power that appears, and some equations have no degree at all. For example, (d²y/dx²)² + (dy/dx)⁷ = x has order 2 and degree 2, not 7. You will also check proposed solutions by substitution and fix constants from initial conditions.",
         "learningObjectives": [
-          "Explore the main topics in Three Dimensional Geometry: Direction Cosines/Ratios",
-          "Practise exam-style questions on Three Dimensional Geometry",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Find the order and degree of equations polynomial in their derivatives",
+          "Recognise equations whose degree is not defined",
+          "Verify by substitution that a function satisfies a differential equation",
+          "Find particular solutions from general solutions and initial conditions"
         ]
       },
       "32": {
-        "introduction": "This Grade 12 mathematics chapter on Equations of Lines in 3D (Cartesian & Vector form) is high-yield for CBSE + JEE, exploring core concepts. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "Separating the variables is the easy step; the harder parts are integrating with partial fractions or a tan⁻¹ form, fixing the constant correctly, and handling growth and decay models. For example, dy/dx = (y² − 1)/x leads to (y − 1)/(y + 1) = Cx². Watch for constant solutions lost when dividing.",
         "learningObjectives": [
-          "Understand the key ideas of Equations of Lines in 3D (Cartesian & Vector form)",
-          "Tackle multiple-choice questions on Equations of Lines in 3D (Cartesian & Vector form)",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Separate variables and integrate using partial fractions or standard forms",
+          "Find particular solutions from initial conditions without misplacing the constant",
+          "Model growth, decay and cooling with separable equations",
+          "Spot equations that cannot be separated and lost constant solutions"
         ]
       },
       "33": {
-        "introduction": "In Grade 12 advanced mathematics, Equations of Planes, Coplanarity is a theorem-heavy chapter developing core concepts. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "The substitution y = vx (or x = vy) is routine; the harder parts are checking that the equation really is homogeneous, simplifying v + x dv/dx correctly, and integrating the result. For example, x² dy/dx = x² + xy + y² becomes x dv/dx = 1 + v², so tan⁻¹(y/x) = log|x| + C. Several items fix constants from a given point.",
         "learningObjectives": [
-          "Understand the key ideas of Equations of Planes, Coplanarity",
-          "Work through exam-style MCQs on Equations of Planes, Coplanarity",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set."
+          "Test whether a function or equation is homogeneous of degree zero",
+          "Reduce homogeneous equations with y = vx or x = vy",
+          "Integrate the separated equation and return to x and y",
+          "Find particular solutions and locate errors in substitution steps"
         ]
       },
       "34": {
-        "introduction": "This Grade 12 mathematics chapter on Distance of Point from Plane, Angle between Lines/Planes is high-yield for CBSE + JEE, exploring core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Linear equations need the standard form first: divide so that dy/dx has coefficient 1, read off P, and keep its sign in the integrating factor. Some equations are linear only in x, so treat x as the dependent variable. For example, y² dx + (x − 1/y) dy = 0 becomes dx/dy + x/y² = 1/y³, with integrating factor e^(−1/y).",
         "learningObjectives": [
-          "Understand the key ideas of Distance of Point from Plane, Angle between Lines/Planes",
-          "Practise exam-style questions on Distance of Point from Plane, Angle between Lines/Planes",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Write equations in standard linear form before finding P and Q",
+          "Compute integrating factors with correct signs and simplify them",
+          "Solve equations that are linear in x rather than y",
+          "Apply linear models to mixing, savings and motion problems"
         ]
       },
       "35": {
-        "introduction": "Linear Programming is a core Grade 12 mathematics chapter carrying significant board weight, covering Graphical Method and Corner Point Theorem. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "These problems combine several vector ideas at once: scaling to a given magnitude, choosing the sign of a direction cosine, and using the section formula backwards to find a ratio or a missing point. For example, a vector making 45° with the x-axis, 60° with the y-axis and an obtuse angle with the z-axis must make 2π/3 with the z-axis.",
         "learningObjectives": [
-          "Explore the main topics in Linear Programming: Graphical Method and Corner Point Theorem",
-          "Tackle multiple-choice questions on Linear Programming",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Find vectors of a given magnitude along a given direction",
+          "Compute direction cosines and use l² + m² + n² = 1",
+          "Apply the section formula internally, externally and in reverse",
+          "Test collinearity of points given by position vectors"
         ]
       },
       "36": {
-        "introduction": "Linear Programming is a core Grade 12 mathematics chapter carrying significant board weight, covering Applications & Optimization. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Most items here use the dot product indirectly: expanding |a⃗ − b⃗|² to find a length, solving for an unknown that makes vectors perpendicular, or telling the projection of a⃗ on b⃗ from that of b⃗ on a⃗. For example, if |a⃗| = 3, |b⃗| = 4 and |a⃗ + b⃗| = 5, then a⃗ · b⃗ = 0 and |a⃗ − b⃗| is also 5.",
         "learningObjectives": [
-          "Understand the core ideas of Linear Programming: Applications and Optimization",
-          "Work through exam-style MCQs on Linear Programming",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Expand dot products to find lengths and angles",
+          "Find unknowns that make vectors perpendicular or angles acute",
+          "Compute scalar and vector projections without mixing up the order",
+          "Apply the dot product to work, cost and distance problems"
         ]
       },
       "37": {
-        "introduction": "Probability is a core Grade 12 mathematics chapter carrying significant board weight, covering Conditional Probability. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "The cross product gives both a direction perpendicular to two vectors and an area, and harder items mix it with the dot product. For example, if |a⃗| = 3 and |b⃗| = 4, then |a⃗ × b⃗|² + (a⃗ · b⃗)² = 144 whatever the angle. Watch the order of factors, the half for triangles, and diagonals versus sides.",
         "learningObjectives": [
-          "Get to grips with the key parts of Probability: Conditional Probability",
-          "Practise exam-style questions on Probability",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors."
+          "Compute cross products and use their anticommutative property",
+          "Find areas of triangles and parallelograms from sides or diagonals",
+          "Construct vectors of given length perpendicular to two vectors",
+          "Combine cross and dot products to find angles and lengths"
         ]
       },
       "38": {
-        "introduction": "Multiplication Theorem, Independent Events is a core Grade 12 mathematics chapter carrying significant board weight, covering core concepts. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "Reading direction ratios from a line needs care when the equation is not in standard form: coefficients of x, y and z must be 1 and signs must be moved into the denominators. For example, (2x − 1)/3 = (y + 2)/2 = (4 − z)/5 has direction ratios 3, 4, −10. You will also find points on a line at a given distance and the foot of a perpendicular.",
         "learningObjectives": [
-          "Understand the key ideas of Multiplication Theorem, Independent Events",
-          "Tackle multiple-choice questions on Multiplication Theorem, Independent Events",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Read direction ratios from lines not in standard form",
+          "Convert between Cartesian and vector equations of a line",
+          "Find points on a line at given distances or coordinates",
+          "Find the foot of the perpendicular from a point to a line"
         ]
       },
       "39": {
-        "introduction": "In Grade 12 advanced mathematics, Bayes' Theorem & Applications is a theorem-heavy chapter developing core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "The angle formula is simple, but the direction ratios must be read correctly first, and the angle between lines is always taken as acute. For example, lines with direction ratios 1, 2, 2 and 2, −2, −1 give cos θ = |2 − 4 − 2|/(3 × 3) = 4/9. Several items find an unknown that makes lines parallel or perpendicular.",
         "learningObjectives": [
-          "Understand the key ideas of Bayes' Theorem & Applications",
-          "Work through exam-style MCQs on Bayes' Theorem & Applications",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Find the acute angle between two lines in either form",
+          "Use direction ratios to test lines for parallel or perpendicular",
+          "Solve for unknowns that make two lines perpendicular or parallel",
+          "Distinguish parallel lines from coincident lines"
         ]
       },
       "40": {
-        "introduction": "This Grade 12 mathematics chapter on Random Variables & Probability Distributions is high-yield for CBSE + JEE, exploring core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week goes beyond plugging into the shortest distance formula. You first decide whether two lines are parallel, intersecting or skew, then pick the right method, reading direction ratios carefully from awkward Cartesian forms. A typical problem asks for the value of k that makes two laser beams in a mall actually meet.",
         "learningObjectives": [
-          "Understand the key ideas of Random Variables & Probability Distributions",
-          "Practise exam-style questions on Random Variables & Probability Distributions",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Classify a pair of lines as parallel, intersecting or skew",
+          "Find the shortest distance between skew lines using b₁ × b₂",
+          "Find the distance between parallel lines using a cross product",
+          "Find unknown constants that make two lines intersect or reach a given distance"
         ]
       },
       "41": {
-        "introduction": "In Grade 12 advanced mathematics, Mean & Variance of Random Variables, Binomial Distribution is a theorem-heavy chapter developing core concepts. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Here you build the feasible region yourself from up to three constraints, then list only the genuine corner points, rejecting intersections that break another constraint. You also turn word statements into inequalities and decide whether a region is bounded. A typical problem asks which point a student wrongly listed as a corner of x + y ≤ 6, 2x + y ≤ 8.",
         "learningObjectives": [
-          "Understand the key ideas of Mean & Variance of Random Variables, Binomial Distribution",
-          "Tackle multiple-choice questions on Mean & Variance of Random Variables, Binomial Distribution",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Translate word statements into linear inequalities with x, y ≥ 0",
+          "Find every corner point of a region with three constraints",
+          "Reject boundary intersections that violate another constraint",
+          "Decide whether a feasible region is empty, bounded or unbounded"
         ]
       },
       "42": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Relations, Functions, and Inverse Trig. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week you go past evaluating Z at the corners: you test whether a corner value on an unbounded region really is the optimum, spot when the maximum occurs along a whole edge, and find the range of a coefficient that keeps the optimum at one corner. A typical problem is finding the cheapest fertiliser mix for a farm.",
         "learningObjectives": [
-          "Review the essentials of Revision: Relations, Functions and Inverse Trig",
-          "Work through exam-style MCQs on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Find optimal values with the corner point method under three constraints",
+          "Use the open half-plane test on unbounded feasible regions",
+          "Recognise when an optimum occurs at infinitely many points",
+          "Find conditions on coefficients for an optimum at a given corner"
         ]
       },
       "43": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Matrices & Determinants. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Conditional probability here means shrinking the sample space correctly and working with complements such as P(A′|B′). You will meet reversed conditions, word problems where the condition is hidden in the wording, and classic slips like dividing by the wrong event. A typical problem asks, given that a ticket number is even, for the chance it is a multiple of 6 or 10.",
         "learningObjectives": [
-          "Explore the main topics in Revision: Matrices and Determinants",
-          "Practise exam-style questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors."
+          "Compute P(A|B) by restricting the sample space to B",
+          "Use P(A ∩ B) = P(B)·P(A|B) to find missing probabilities",
+          "Find conditional probabilities of complements such as P(A′|B′)",
+          "Spot errors such as confusing P(A|B) with P(B|A)"
         ]
       },
       "44": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Differentiation & Calculus. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This week chains several draws or trials together and asks you to prove, not assume, independence. Expect draws without replacement, systems of pumps and valves, alternating turns and pairs of unknown probabilities found from two equations. A typical problem asks how many times a die must be thrown so that a six is more likely than not.",
         "learningObjectives": [
-          "Understand the core ideas of Revision: Differentiation and Calculus",
-          "Tackle multiple-choice questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Apply the multiplication theorem to draws without replacement",
+          "Test independence using P(A ∩ B) = P(A)·P(B)",
+          "Combine independent events to find 'at least one' and 'exactly one' probabilities",
+          "Distinguish independent events from mutually exclusive events"
         ]
       },
       "45": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Integral Applications & Differential Equations. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Total probability problems here have two stages, and the first stage is often hidden: a ball moved between bags, a coin chosen before it is tossed, or a student who either knows or guesses. You must build the right partition and weight each case. A typical problem moves two balls from one bag to another before a single draw.",
         "learningObjectives": [
-          "Get to grips with the key parts of Revision: Integral Applications and Differential Equations",
-          "Work through exam-style MCQs on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Choose a partition E₁, E₂, …, Eₙ that covers every first-stage case",
+          "Apply P(A) = Σ P(Eᵢ)·P(A|Eᵢ) in two-stage experiments",
+          "Handle transfers between bags that change the second bag's contents",
+          "Find an unknown quantity from a given total probability"
         ]
       },
       "46": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Vectors and Geometry & Advanced Topics. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "Bayes' theorem problems here reverse a two-stage experiment: you see the result and must find the chance of a hidden first stage. Expect unequal priors, transfers between bags, repeated draws and medical tests where a positive result is far less certain than it seems. A typical problem asks how likely a coin is two-headed after it shows two heads.",
         "learningObjectives": [
-          "Review the essentials of Revision: Vectors, Geometry and Advanced Topics",
-          "Practise exam-style questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps."
+          "Identify the partition, priors and likelihoods in a word problem",
+          "Apply Bayes' theorem to find posterior probabilities",
+          "Handle unequal priors, repeated draws and bag transfers",
+          "Avoid confusing P(Eᵢ|A) with P(A|Eᵢ) or ignoring priors"
         ]
       },
       "47": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Applications of Integrals & Differential Equations. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This mixed paper moves between relations, functions, matrices and determinants, so you must first recognise which tool a question needs. Items combine steps, such as using A² − 5A + 7I = O to find A⁻¹, or counting equivalence relations that contain a given pair. Expect error-spotting in cofactor signs and in claims about onto functions.",
         "learningObjectives": [
-          "Explore the main topics in Revision: Applications of Integrals and Differential Equations",
-          "Tackle multiple-choice questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Double-check every sign and limit of integration — most lost marks in calculus are arithmetic slips, not conceptual errors.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Test relations for reflexivity, symmetry and transitivity, and find equivalence classes",
+          "Decide whether functions are one-one or onto, and find their ranges",
+          "Use matrix equations to find powers and inverses",
+          "Apply determinants to areas, adjoints and systems of equations"
         ]
       },
       "48": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Vectors & 3D Geometry. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This mixed paper covers continuity, every differentiation technique and the applications of derivatives, often within a single item. You might fix two constants so a piecewise function is differentiable, then use logarithmic differentiation or a second derivative. A typical problem asks how fast water rises in a conical tank, or for the largest box cut from a 16 cm by 10 cm sheet.",
         "learningObjectives": [
-          "Understand the core ideas of Revision: Vectors and 3D Geometry",
-          "Work through exam-style MCQs on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Find constants that make piecewise functions continuous and differentiable",
+          "Differentiate implicit, parametric and power-of-function expressions",
+          "Solve related-rate problems and find intervals of increase",
+          "Find local and absolute extrema and solve optimisation problems"
         ]
       },
       "49": {
-        "introduction": "Revision is a core Grade 12 mathematics chapter carrying significant board weight, covering Linear Programming & Probability. For JEE, speed on these standard problem types is critical — build fluency through timed practice.",
+        "introduction": "This mixed paper links integration methods, definite-integral properties, areas under simple curves and differential equations. You must choose between substitution, partial fractions and parts, and watch for modulus signs and missing constants. A typical problem finds the area of an elliptical garden cut off by a straight path, or the time for a bacteria culture to grow eightfold.",
         "learningObjectives": [
-          "Get to grips with the key parts of Revision: Linear Programming and Probability",
-          "Practise exam-style questions on Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Memorise all standard theorems and their proofs word-for-word — CBSE awards proof marks for exact wording + correct steps.",
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam."
+          "Choose and apply substitution, partial fractions or integration by parts",
+          "Evaluate definite integrals using properties and modulus splitting",
+          "Find areas under parabolas, circles and ellipses",
+          "Solve separable, homogeneous and linear differential equations"
         ]
       },
       "50": {
-        "introduction": "Mixed questions from the whole syllabus: relations, inverse trigonometric functions, matrices and determinants, continuity and derivatives, integrals and area, vectors, 3D lines, linear programming and probability. For example, |2A| = 2³ × |A| = 40 for a 3×3 matrix with |A| = 5, and sin⁻¹(sin(5π/6)) = π/6, not 5π/6.",
+        "introduction": "This mixed paper switches between vector algebra, lines in space and linear programming, so each item starts with choosing the right tool. You will use dot and cross products for angles, projections and areas, read direction ratios from awkward forms, and optimise over corner points. A typical problem finds the area of a triangular solar panel from its corner coordinates.",
         "learningObjectives": [
-          "Find principal values like cos⁻¹(−½) = 2π/3",
-          "Use |kA| = kⁿ|A| for an n×n matrix",
-          "Evaluate standard indefinite and definite integrals",
-          "Test independence using P(A ∩ B) = P(A) × P(B)"
+          "Use dot products for projections, angles and perpendicularity",
+          "Use cross products for areas and perpendicular unit vectors",
+          "Find direction cosines, angles and perpendicularity conditions for lines",
+          "Solve linear programming problems by the corner point method"
         ]
       },
       "51": {
-        "introduction": "A second full-syllabus set with harder steps: integration by parts for ∫x·eˣ dx, logarithmic differentiation of y = xˣ, a linear differential equation, the inverse of a 2×2 matrix and the plane through three points. It also uses the fact that a skew-symmetric matrix of odd order has determinant 0.",
+        "introduction": "This paper covers the whole probability chapter, often in real settings: conditional probability, independence, total probability and Bayes' theorem. You must decide from the wording which tool fits, since several items hide a two-stage experiment. A typical problem asks how likely an email flagged by a spam filter is to be spam.",
         "learningObjectives": [
-          "Integrate by parts and by substitution, e.g. ∫1/(x log x) dx",
-          "Differentiate xˣ using logarithms",
-          "Solve a linear differential equation with an integrating factor",
-          "Find P(A ∪ B) and P(A ∩ B) with the addition rule"
+          "Recognise from the wording which probability rule a question needs",
+          "Combine conditional probability with the multiplication theorem",
+          "Use total probability and Bayes' theorem in real-life settings",
+          "Detect errors such as treating independent events as disjoint"
         ]
       },
       "52": {
-        "introduction": "In Grade 12 advanced mathematics, Grand Revision is a theorem-heavy chapter developing Full Syllabus. This chapter regularly carries 8-13 marks in CBSE Grade 12 — theorems + application problems are standard.",
+        "introduction": "This final paper samples the whole syllabus in board-exam style, from relations and principal values to integrals, lines in space, linear programming and Bayes' theorem. Each item needs you to identify the chapter quickly and then carry out two or three careful steps. A typical problem asks for the angle between two vectors when a + b + c = 0.",
         "learningObjectives": [
-          "Understand the core ideas of Grand Revision: Full Syllabus",
-          "Practise exam-style questions on Grand Revision",
-          "Build confidence with NCERT exercise and exemplar problems"
-        ],
-        "studyTips": [
-          "Maintain a personal formula-and-theorem sheet with conditions of applicability; revise it before each mock exam.",
-          "Solve every NCERT exercise and miscellaneous exercise problem; board papers regularly pick from the miscellaneous set.",
-          "Time yourself on previous 10 years of CBSE board papers; you'll see standard 5-mark problems repeat with minor tweaks."
+          "Identify the chapter and method a mixed question needs",
+          "Carry out multi-step algebra, calculus and vector calculations accurately",
+          "Interpret case-based settings across the syllabus",
+          "Spot errors with principal values, transposes, areas and order"
         ]
       }
     }

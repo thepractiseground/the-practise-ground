@@ -402,7 +402,7 @@ export default function QuizEngine({ questions: initialQuestions, grade, week, t
 
       {/* Question Card */}
       <div className="tpg-qcard bg-white rounded-2xl shadow-lg p-6 sm:p-8">
-        <h3 className="tpg-qtext text-lg sm:text-xl font-semibold text-gray-800 mb-6 leading-relaxed">{q.question}</h3>
+        <h3 className="tpg-qtext text-lg sm:text-xl font-semibold text-gray-800 mb-6 leading-relaxed whitespace-pre-line">{q.question}</h3>
 
         <div className="space-y-3">
           {q.options.map((opt, idx) => {
@@ -488,7 +488,7 @@ function ReviewList({ questions, answers }: { questions: Question[]; answers: (s
           const correctIndex = optionLabels.indexOf(question.answer);
           return (
             <div key={idx} className={`p-4 rounded-xl border-2 ${isCorrect ? "border-green-200 bg-green-50" : "border-red-200 bg-red-50"}`}>
-              <p className="font-medium text-gray-800 mb-2">
+              <p className="font-medium text-gray-800 mb-2 whitespace-pre-line">
                 <span className="text-gray-400 mr-2">Q{idx + 1}.</span>
                 {question.question}
               </p>
