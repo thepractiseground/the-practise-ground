@@ -80,7 +80,7 @@ export default function FunQuizzesPage() {
   };
 
   return (
-    <>
+    <div className="bg-theme-gradient min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
@@ -209,6 +209,6 @@ export default function FunQuizzesPage() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }

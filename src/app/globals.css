@@ -19,7 +19,8 @@
 
 /* Reusable theme-aware gradient backgrounds */
 .bg-theme-gradient {
-  background: linear-gradient(to bottom right, var(--color-hero-from), var(--color-hero-via), var(--color-hero-to));
+  background-image: url(/images/doodles.svg), linear-gradient(to bottom right, var(--color-hero-from), var(--color-hero-via), var(--color-hero-to));
+  background-size: 560px 560px, auto;
 }
 
 body {
