@@ -63,6 +63,7 @@ export default function Home() {
 
   return (
     <div
+      className="tpg-home"
       style={{
         backgroundImage:
           "url(/images/doodles.svg), linear-gradient(to bottom right, var(--color-hero-from), var(--color-hero-via), var(--color-hero-to))",
