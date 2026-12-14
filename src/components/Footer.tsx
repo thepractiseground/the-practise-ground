@@ -1,37 +1,85 @@
 import Link from "next/link";
 import FeatureIcon from "@/components/FeatureIcon";
 
-const grades = [5, 6, 7, 8, 9, 10, 11, 12];
-const scienceGrades = [5, 6, 7, 8, 9, 10];
-const seniorGrades = [11, 12];
-
-type QuizSection = {
+type QuizRow = {
   label: string;
   emoji: string;
   iconColor: string;
-  hoverColor: string;
-  grades: number[];
-  linkPrefix: string;
-  chipLabel?: (g: number) => string;
+  links: [string, string][];
 };
 
-const quizSections: QuizSection[] = [
-  { label: "English", emoji: "📖", iconColor: "text-orange-300", hoverColor: "hover:bg-brand-orange", grades, linkPrefix: "/quiz/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Maths", emoji: "🔢", iconColor: "text-emerald-300", hoverColor: "hover:bg-emerald-500", grades, linkPrefix: "/quiz/maths/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Maths Higher (JEE)", emoji: "📐", iconColor: "text-rose-300", hoverColor: "hover:bg-rose-500", grades: seniorGrades, linkPrefix: "/quiz/maths-higher/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Science", emoji: "⚛️", iconColor: "text-purple-300", hoverColor: "hover:bg-purple-500", grades: scienceGrades, linkPrefix: "/quiz/science/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Physics", emoji: "⚡", iconColor: "text-sky-300", hoverColor: "hover:bg-blue-500", grades: seniorGrades, linkPrefix: "/quiz/physics/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Chemistry", emoji: "🧪", iconColor: "text-teal-300", hoverColor: "hover:bg-teal-500", grades: seniorGrades, linkPrefix: "/quiz/chemistry/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Biology", emoji: "🧬", iconColor: "text-green-300", hoverColor: "hover:bg-green-500", grades: seniorGrades, linkPrefix: "/quiz/biology/", chipLabel: (g) => `Grade ${g}` },
+const g = (prefix: string, gs: number[]): [string, string][] => gs.map((n) => [String(n), `${prefix}${n}`]);
+
+const quizRows: QuizRow[] = [
+  { label: "English", emoji: "📖", iconColor: "text-orange-300", links: g("/quiz/", [5, 6, 7, 8, 9, 10, 11, 12]) },
+  { label: "Maths", emoji: "🔢", iconColor: "text-emerald-300", links: g("/quiz/maths/", [5, 6, 7, 8, 9, 10, 11, 12]) },
+  { label: "Science", emoji: "⚛️", iconColor: "text-purple-300", links: g("/quiz/science/", [5, 6, 7, 8, 9, 10]) },
+  { label: "Physics", emoji: "⚡", iconColor: "text-sky-300", links: g("/quiz/physics/", [11, 12]) },
+  { label: "Chemistry", emoji: "🧪", iconColor: "text-teal-300", links: g("/quiz/chemistry/", [11, 12]) },
+  { label: "Biology", emoji: "🧬", iconColor: "text-green-300", links: g("/quiz/biology/", [11, 12]) },
+  { label: "Maths Higher", emoji: "📐", iconColor: "text-rose-300", links: g("/quiz/maths-higher/", [11, 12]) },
+  {
+    label: "Languages",
+    emoji: "🌍",
+    iconColor: "text-sky-300",
+    links: [
+      ["French", "/quiz/french"],
+      ["German", "/quiz/german"],
+      ["Spanish", "/quiz/spanish"],
+    ],
+  },
+  {
+    label: "3rd language",
+    emoji: "📝",
+    iconColor: "text-orange-300",
+    links: [
+      ["Hindi", "/third-language/hindi/class-6"],
+      ["Kannada", "/third-language/kannada/class-6"],
+    ],
+  },
+  { label: "English level", emoji: "🔤", iconColor: "text-amber-300", links: [["A2", "/quiz/english/a2"], ["B1", "/quiz/english/b1"]] },
 ];
+
+const practiceLinks: [string, string][] = [
+  ["8-Week Challenge", "/summer-challenge"],
+  ["Fun Quizzes", "/fun"],
+  ["Posters & Printables", "/posters-printables"],
+  ["Colouring Books", "/colouring-books"],
+  ["Blog", "/blog"],
+];
+
+const aboutLinks: [string, string][] = [
+  ["For Parents", "/for-parents"],
+  ["For Schools", "/for-schools"],
+  ["About Us", "/about"],
+  ["Contact", "/contact"],
+  ["Donate", "/donate"],
+];
+
+function LinkColumn({ title, links }: { title: string; links: [string, string][] }) {
+  return (
+    <div>
+      <h3 className="text-white font-semibold mb-4">{title}</h3>
+      <ul className="space-y-2.5 text-sm">
+        {links.map(([label, href]) => (
+          <li key={href}>
+            <Link href={href} className="text-gray-400 hover:text-brand-orange transition-colors">
+              {label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 export default function Footer() {
   return (
     <footer className="tpg-footer text-gray-300" style={{ backgroundColor: "var(--color-footer-bg)" }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div className="grid grid-cols-2 md:grid-cols-12 gap-x-8 gap-y-10">
           {/* Brand */}
-          <div className="md:col-span-4">
+          <div className="col-span-2 md:col-span-3">
             <Link href="/" className="inline-block mb-4">
               <div className="border-2 border-gray-400 rounded-md px-2 py-1">
                 <span className="text-[10px] text-gray-400 block leading-tight">THE</span>
@@ -39,106 +87,44 @@ export default function Footer() {
                 <span className="text-[10px] text-gray-300 block leading-tight tracking-[0.25em]">GROUND</span>
               </div>
             </Link>
-            <p className="text-sm text-gray-400 mb-5">
-              Free quizzes for Grades 5-12 across English, Maths, Science, Physics, Chemistry, Biology &amp; more. 39,000+ questions, no sign-up, completely free.
+            <p className="text-sm text-gray-400 leading-relaxed mb-4">
+              Free weekly quizzes for Grades 5–12. 39,000+ questions, no sign-up, completely free.
             </p>
             <p className="text-sm text-gray-500">hello@thepractiseground.in</p>
           </div>
 
-          {/* Quizzes — accordion */}
-          <div className="md:col-span-4">
+          {/* Quizzes: one line per subject */}
+          <div className="col-span-2 md:col-span-5">
             <h3 className="text-white font-semibold mb-4">Quizzes</h3>
-            <div className="space-y-1">
-              {quizSections.map((section) => (
-                <details key={section.label} className="group rounded-lg bg-white/5">
-                  <summary className="flex items-center gap-2 px-3 py-2.5 cursor-pointer list-none select-none text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                    <FeatureIcon emoji={section.emoji} size="bare" className={section.iconColor} />
-                    <span className="flex-1">{section.label}</span>
-                    <span className="text-[10px] text-gray-500">{section.grades.length === 2 ? "Gr 11-12" : `Gr ${section.grades[0]}-${section.grades[section.grades.length - 1]}`}</span>
-                    <svg className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                    </svg>
-                  </summary>
-                  <div className="flex flex-wrap gap-1.5 px-3 pb-3 pt-1">
-                    {section.grades.map((g) => (
+            <ul className="space-y-2 text-sm">
+              {quizRows.map((row) => (
+                <li key={row.label} className="flex items-center gap-3">
+                  <span className="flex items-center gap-2 w-32 shrink-0 whitespace-nowrap text-gray-200">
+                    <FeatureIcon emoji={row.emoji} size="bare" className={row.iconColor} />
+                    {row.label}
+                  </span>
+                  <span className="flex flex-wrap gap-x-2.5 gap-y-1">
+                    {row.links.map(([label, href]) => (
                       <Link
-                        key={`${section.label}-${g}`}
-                        href={`${section.linkPrefix}${g}`}
-                        className={`bg-white/10 ${section.hoverColor} hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors`}
+                        key={href}
+                        href={href}
+                        aria-label={/^\d+$/.test(label) ? `${row.label} Grade ${label}` : undefined}
+                        className="text-gray-400 hover:text-brand-orange transition-colors"
                       >
-                        {section.chipLabel ? section.chipLabel(g) : `Grade ${g}`}
+                        {label}
                       </Link>
                     ))}
-                  </div>
-                </details>
+                  </span>
+                </li>
               ))}
-
-              {/* English by Level */}
-              <details className="group rounded-lg bg-white/5">
-                <summary className="flex items-center gap-2 px-3 py-2.5 cursor-pointer list-none select-none text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                  <FeatureIcon emoji="🔤" size="bare" className="text-amber-300" />
-                  <span className="flex-1">English by Level</span>
-                  <span className="text-[10px] text-gray-500">CEFR</span>
-                  <svg className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div className="flex flex-wrap gap-1.5 px-3 pb-3 pt-1">
-                  <Link href="/quiz/english/a2" className="bg-white/10 hover:bg-emerald-500 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    A2 Elementary
-                  </Link>
-                  <Link href="/quiz/english/b1" className="bg-white/10 hover:bg-blue-600 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    B1 Intermediate
-                  </Link>
-                </div>
-              </details>
-
-              {/* Languages */}
-              <details className="group rounded-lg bg-white/5">
-                <summary className="flex items-center gap-2 px-3 py-2.5 cursor-pointer list-none select-none text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                  <FeatureIcon emoji="🌍" size="bare" className="text-sky-300" />
-                  <span className="flex-1">Languages</span>
-                  <span className="text-[10px] text-gray-500">5 languages</span>
-                  <svg className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                </summary>
-                <div className="flex flex-wrap gap-1.5 px-3 pb-3 pt-1">
-                  <Link href="/quiz/spanish" className="bg-white/10 hover:bg-red-500 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    🇪🇸 Spanish
-                  </Link>
-                  <Link href="/quiz/french" className="bg-white/10 hover:bg-blue-500 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    🇫🇷 French
-                  </Link>
-                  <Link href="/quiz/german" className="bg-white/10 hover:bg-yellow-600 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    🇩🇪 German
-                  </Link>
-                  <Link href="/third-language/hindi/class-6" className="bg-white/10 hover:bg-orange-500 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    🇮🇳 Hindi (Cl. 6)
-                  </Link>
-                  <Link href="/third-language/kannada/class-6" className="bg-white/10 hover:bg-red-500 hover:text-white text-gray-400 text-xs px-2.5 py-1.5 rounded-md transition-colors">
-                    🇮🇳 Kannada (Cl. 6)
-                  </Link>
-                </div>
-              </details>
-            </div>
+            </ul>
           </div>
 
-          {/* Links + Actions */}
-          <div className="md:col-span-4">
-            <h3 className="text-white font-semibold mb-4">Explore</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 text-sm mb-6">
-              <Link href="/summer-challenge" className="hover:text-brand-orange transition-colors text-brand-orange font-semibold">8-Week Challenge</Link>
-              <Link href="/fun" className="hover:text-brand-orange transition-colors">Fun Quizzes</Link>
-              <Link href="/blog" className="hover:text-brand-orange transition-colors">Blog</Link>
-              <Link href="/for-parents" className="hover:text-brand-orange transition-colors">For Parents</Link>
-              <Link href="/for-schools" className="hover:text-brand-orange transition-colors">For Schools</Link>
-              <Link href="/colouring-books" className="hover:text-brand-orange transition-colors">Colouring Books</Link>
-              <Link href="/posters-printables" className="hover:text-brand-orange transition-colors">Posters &amp; Printables</Link>
-              <Link href="/about" className="hover:text-brand-orange transition-colors">About Us</Link>
-              <Link href="/contact" className="hover:text-brand-orange transition-colors">Contact</Link>
-              <Link href="/donate" className="hover:text-brand-orange transition-colors">Donate</Link>
-            </div>
+          <div className="md:col-span-2">
+            <LinkColumn title="Practice" links={practiceLinks} />
+          </div>
+          <div className="md:col-span-2">
+            <LinkColumn title="About" links={aboutLinks} />
           </div>
         </div>
 
