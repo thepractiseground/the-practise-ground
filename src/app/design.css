@@ -311,3 +311,17 @@ html .tpg-challenge-card { background: linear-gradient(180deg, #e6f6ec 0%, #f7fc
 @media (prefers-reduced-motion: no-preference) {
   html .tpg-unlocked-strip, html .tpg-unlocked-card { animation: tpg-unlock-pop .45s ease-out both; }
 }
+
+/* Homepage grade cards: glassy, translucent — the background doodles show through */
+html .tpg-home .tpg-card {
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.35), rgba(255,255,255,0) 50%),
+    color-mix(in srgb, var(--card) 22%, transparent);
+  border: 1.5px solid rgba(255,255,255,.85);
+  outline: 1.5px solid color-mix(in srgb, var(--card) 85%, #111);
+  outline-offset: -1px;
+  box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--card) 70%, #263A70), inset 0 1px 0 rgba(255,255,255,.9);
+}
+html .tpg-home .tpg-card:hover {
+  box-shadow: 0 16px 36px -12px color-mix(in srgb, var(--card) 75%, #263A70), inset 0 1px 0 rgba(255,255,255,.9);
+}
