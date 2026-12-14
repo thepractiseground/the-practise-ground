@@ -64,7 +64,9 @@ export default function Home() {
   return (
     <div
       style={{
-        background: "linear-gradient(to bottom right, var(--color-hero-from), var(--color-hero-via), var(--color-hero-to))",
+        backgroundImage:
+          "url(/images/doodles.svg), linear-gradient(to bottom right, var(--color-hero-from), var(--color-hero-via), var(--color-hero-to))",
+        backgroundSize: "560px 560px, auto",
       }}
     >
       {/* Hero — Grade Selector */}
