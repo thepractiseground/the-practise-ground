@@ -1,4 +1,5 @@
 import Link from "next/link";
+import FeatureIcon from "@/components/FeatureIcon";
 import type { Metadata } from "next";
 import { funQuizzes } from "@/data/fun-quizzes";
 import HeroImage from "@/components/HeroImage";
@@ -45,13 +46,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.thepractiseground.in/fun" },
 };
 
-const categoryColors: Record<string, { bg: string; text: string; border: string; badge: string }> = {
-  "General Knowledge": { bg: "bg-cyan-50", text: "text-cyan-700", border: "border-cyan-200", badge: "bg-cyan-100 text-cyan-700" },
-  "Science & Nature": { bg: "bg-violet-50", text: "text-violet-700", border: "border-violet-200", badge: "bg-violet-100 text-violet-700" },
-  "History & Culture": { bg: "bg-rose-50", text: "text-rose-700", border: "border-rose-200", badge: "bg-rose-100 text-rose-700" },
-  Geography: { bg: "bg-amber-50", text: "text-amber-700", border: "border-amber-200", badge: "bg-amber-100 text-amber-700" },
-  "Language & Words": { bg: "bg-lime-50", text: "text-lime-700", border: "border-lime-200", badge: "bg-lime-100 text-lime-700" },
-  "Fun Maths": { bg: "bg-emerald-50", text: "text-emerald-700", border: "border-emerald-200", badge: "bg-emerald-100 text-emerald-700" },
+const categoryColors: Record<string, { bg: string; text: string; border: string; badge: string; tint: string }> = {
+  "General Knowledge": { bg: "bg-cyan-50", text: "text-cyan-700", border: "border-cyan-200", badge: "bg-cyan-100 text-cyan-700", tint: "#8fd3ff" },
+  "Science & Nature": { bg: "bg-violet-50", text: "text-violet-700", border: "border-violet-200", badge: "bg-violet-100 text-violet-700", tint: "#c9b6ff" },
+  "History & Culture": { bg: "bg-rose-50", text: "text-rose-700", border: "border-rose-200", badge: "bg-rose-100 text-rose-700", tint: "#ff9f8f" },
+  Geography: { bg: "bg-amber-50", text: "text-amber-700", border: "border-amber-200", badge: "bg-amber-100 text-amber-700", tint: "#ffb36b" },
+  "Language & Words": { bg: "bg-lime-50", text: "text-lime-700", border: "border-lime-200", badge: "bg-lime-100 text-lime-700", tint: "#a8ec9c" },
+  "Fun Maths": { bg: "bg-emerald-50", text: "text-emerald-700", border: "border-emerald-200", badge: "bg-emerald-100 text-emerald-700", tint: "#7ee8d0" },
 };
 
 export default function FunQuizzesPage() {
@@ -121,22 +122,28 @@ export default function FunQuizzesPage() {
               <Link
                 key={quiz.slug}
                 href={`/fun/${quiz.slug}`}
-                className={`group rounded-2xl border-2 ${colors.border} ${colors.bg} p-6 hover:shadow-lg transition-all hover:-translate-y-1`}
+                className="tpg-funq group flex flex-col rounded-2xl p-6 transition-all hover:-translate-y-1"
+                style={{ ["--card" as string]: colors.tint }}
               >
-                <div className="text-4xl mb-3">{quiz.emoji}</div>
-                <span className={`inline-block text-xs font-semibold px-2.5 py-1 rounded-full mb-3 ${colors.badge}`}>
-                  {quiz.category}
-                </span>
-                <h2 className={`text-xl font-bold mb-2 ${colors.text} group-hover:underline`}>
+                <div className="flex items-start justify-between gap-3 mb-4">
+                  <FeatureIcon emoji={quiz.emoji} className="transition-transform group-hover:rotate-3 group-hover:scale-105" />
+                  <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${colors.badge}`}>
+                    {quiz.category}
+                  </span>
+                </div>
+                <h2 className="text-xl font-bold text-brand-navy mb-2">
                   {quiz.title}
                 </h2>
-                <p className="text-gray-600 text-sm mb-4 leading-relaxed">
+                <p className="text-gray-600 text-sm mb-5 leading-relaxed flex-1">
                   {quiz.description}
                 </p>
                 <div className="flex items-center justify-between">
-                  <span className="text-xs text-gray-500">{quiz.questions.length} questions</span>
-                  <span className={`text-sm font-semibold ${colors.text} group-hover:translate-x-1 transition-transform`}>
-                    Start Quiz →
+                  <span className="text-xs font-medium text-gray-500">{quiz.questions.length} questions</span>
+                  <span className="tpg-funq-btn inline-flex items-center gap-1.5 text-sm font-bold">
+                    Start Quiz
+                    <svg className="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
                   </span>
                 </div>
               </Link>
