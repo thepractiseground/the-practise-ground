@@ -22,67 +22,6 @@ const DROPDOWN_SUBJECTS: {
   { name: "Maths Higher (JEE)", icon: "📐", iconColor: "text-rose-500", prefix: "maths-higher", grades: [11, 12], hub: "/quiz/maths-higher" },
 ];
 
-function MobileSection({
-  title,
-  color,
-  children,
-  defaultOpen = false,
-  onNavigate,
-}: {
-  title: string;
-  color: string;
-  children: React.ReactNode;
-  defaultOpen?: boolean;
-  onNavigate: () => void;
-}) {
-  const [open, setOpen] = useState(defaultOpen);
-  return (
-    <div className="border-b border-gray-100 last:border-b-0">
-      <button
-        onClick={() => setOpen(!open)}
-        className={`flex items-center justify-between w-full px-5 py-3.5 text-left min-h-12`}
-      >
-        <span className={`text-sm font-semibold ${color}`}>{title}</span>
-        <svg
-          className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-        </svg>
-      </button>
-      {open && <div className="pb-2 px-5">{children}</div>}
-    </div>
-  );
-}
-
-function GradeChips({
-  grades,
-  prefix,
-  hoverColor,
-  onNavigate,
-}: {
-  grades: number[];
-  prefix: string;
-  hoverColor: string;
-  onNavigate: () => void;
-}) {
-  return (
-    <div className="flex flex-wrap gap-2 pb-2">
-      {grades.map((g) => (
-        <Link
-          key={`${prefix}-${g}`}
-          href={`/quiz/${prefix}${prefix ? "/" : ""}${g}`}
-          onClick={onNavigate}
-          className={`bg-gray-50 text-gray-700 text-sm px-4 py-2 rounded-lg ${hoverColor} hover:text-white transition-colors min-h-10 flex items-center`}
-        >
-          Grade {g}
-        </Link>
-      ))}
-    </div>
-  );
-}
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -205,81 +144,74 @@ export default function Header() {
       {/* Mobile Nav — full-screen scrollable overlay */}
       {menuOpen && (
         <div className="md:hidden fixed left-0 right-0 top-16 bottom-0 z-40 bg-white overflow-y-auto overscroll-contain" style={{ height: 'calc(100dvh - 4rem)' }}>
-          {/* Quiz sections with collapsible accordions */}
-          <MobileSection title="📝 English by Grade" color="text-brand-orange" defaultOpen onNavigate={closeMenu}>
-            <GradeChips grades={[5, 6, 7, 8, 9, 10, 11, 12]} prefix="" hoverColor="hover:bg-brand-orange" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="📊 English by Level (CEFR)" color="text-emerald-600" onNavigate={closeMenu}>
-            <div className="flex flex-wrap gap-2 pb-2">
-              <Link href="/quiz/english/a2" onClick={closeMenu} className="bg-gray-50 text-gray-700 text-sm px-4 py-2 rounded-lg hover:bg-emerald-500 hover:text-white transition-colors min-h-10 flex items-center">
-                A2 Elementary
-              </Link>
-              <Link href="/quiz/english/b1" onClick={closeMenu} className="bg-gray-50 text-gray-700 text-sm px-4 py-2 rounded-lg hover:bg-blue-500 hover:text-white transition-colors min-h-10 flex items-center">
-                B1 Intermediate
-              </Link>
+          <div className="px-5 pt-4 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider">Pick a subject and grade</div>
+          <div className="px-3">
+            {DROPDOWN_SUBJECTS.map((s) => (
+              <div key={s.name} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 px-2 py-2.5 border-b border-gray-100">
+                <span className="flex items-center gap-2 text-sm font-semibold text-gray-800">
+                  <FeatureIcon emoji={s.icon} size="bare" className={s.iconColor} />
+                  {s.hub ? (
+                    <Link href={s.hub} onClick={closeMenu}>{s.name}</Link>
+                  ) : (
+                    s.name
+                  )}
+                </span>
+                <span className="flex flex-wrap gap-1.5">
+                  {s.grades.map((g) => (
+                    <Link
+                      key={g}
+                      href={`/quiz/${s.prefix}${s.prefix ? "/" : ""}${g}`}
+                      onClick={closeMenu}
+                      aria-label={`${s.name} Grade ${g}`}
+                      className="w-9 h-10 inline-flex items-center justify-center rounded-lg bg-gray-100 text-sm font-semibold text-gray-700 active:bg-brand-orange active:text-white hover:bg-brand-orange hover:text-white transition-colors"
+                    >
+                      {g}
+                    </Link>
+                  ))}
+                </span>
+              </div>
+            ))}
+            <div className="px-2 py-3 border-b border-gray-100">
+              <span className="flex items-center gap-2 text-sm font-semibold text-gray-800 mb-2">
+                <FeatureIcon emoji="🌍" size="bare" className="text-sky-500" />
+                Languages
+              </span>
+              <span className="flex flex-wrap gap-1.5">
+                {[
+                  ["French", "/quiz/french"],
+                  ["German", "/quiz/german"],
+                  ["Spanish", "/quiz/spanish"],
+                  ["Hindi", "/third-language/hindi/class-6"],
+                  ["Kannada", "/third-language/kannada/class-6"],
+                ].map(([label, href]) => (
+                  <Link key={href} href={href} onClick={closeMenu} className="h-10 px-3 inline-flex items-center rounded-lg bg-gray-100 text-sm text-gray-700 hover:bg-brand-orange hover:text-white transition-colors">
+                    {label}
+                  </Link>
+                ))}
+              </span>
             </div>
-          </MobileSection>
-
-          <MobileSection title="🌍 Languages (CEFR)" color="text-blue-600" onNavigate={closeMenu}>
-            <div className="flex flex-col gap-1 pb-2">
-              <Link href="/quiz/spanish" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-red-50 hover:text-red-600 transition-colors min-h-11">
-                <span className="text-lg">🇪🇸</span> Spanish (A1–C1)
-              </Link>
-              <Link href="/quiz/french" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-blue-50 hover:text-blue-600 transition-colors min-h-11">
-                <span className="text-lg">🇫🇷</span> French (A1–C1)
-              </Link>
-              <Link href="/quiz/german" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-yellow-50 hover:text-yellow-700 transition-colors min-h-11">
-                <span className="text-lg">🇩🇪</span> German (A1–C1)
-              </Link>
+            <div className="px-2 py-3">
+              <span className="flex items-center gap-2 text-sm font-semibold text-gray-800 mb-2">
+                <FeatureIcon emoji="🔤" size="bare" className="text-amber-500" />
+                English by Level
+              </span>
+              <span className="flex flex-wrap gap-1.5">
+                <Link href="/quiz/english/a2" onClick={closeMenu} className="h-10 px-3 inline-flex items-center rounded-lg bg-gray-100 text-sm text-gray-700 hover:bg-brand-orange hover:text-white transition-colors">A2 Elementary</Link>
+                <Link href="/quiz/english/b1" onClick={closeMenu} className="h-10 px-3 inline-flex items-center rounded-lg bg-gray-100 text-sm text-gray-700 hover:bg-brand-orange hover:text-white transition-colors">B1 Intermediate</Link>
+              </span>
             </div>
-          </MobileSection>
-
-          <MobileSection title="🇮🇳 Third Language (CBSE R3)" color="text-orange-600" onNavigate={closeMenu}>
-            <div className="flex flex-col gap-1 pb-2">
-              <Link href="/third-language/hindi/class-6" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-orange-50 hover:text-orange-600 transition-colors min-h-11">
-                <span className="text-lg">🇮🇳</span> Hindi — Class 6
-              </Link>
-              <Link href="/third-language/kannada/class-6" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-red-50 hover:text-red-600 transition-colors min-h-11">
-                <span className="text-lg">🇮🇳</span> Kannada — Class 6
-              </Link>
-            </div>
-          </MobileSection>
-
-          <MobileSection title="🔢 Maths" color="text-emerald-600" onNavigate={closeMenu}>
-            <GradeChips grades={[5, 6, 7, 8, 9, 10, 11, 12]} prefix="maths" hoverColor="hover:bg-emerald-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="📐 Maths Higher (JEE)" color="text-rose-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="maths-higher" hoverColor="hover:bg-rose-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="🔬 Science" color="text-purple-600" onNavigate={closeMenu}>
-            <GradeChips grades={[5, 6, 7, 8, 9, 10]} prefix="science" hoverColor="hover:bg-purple-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="⚡ Physics" color="text-blue-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="physics" hoverColor="hover:bg-blue-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="🧪 Chemistry" color="text-teal-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="chemistry" hoverColor="hover:bg-teal-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="🧬 Biology" color="text-green-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="biology" hoverColor="hover:bg-green-500" onNavigate={closeMenu} />
-          </MobileSection>
+          </div>
 
           {/* Quick links */}
-          <div className="border-t border-gray-200 mt-1">
+          <div className="border-t border-gray-200 mt-2">
             <Link href="/summer-challenge" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-brand-orange hover:bg-orange-50 font-semibold text-sm min-h-12">
-              📅 8-Week Challenge
+              <FeatureIcon emoji="📅" size="bare" /> 8-Week Challenge
             </Link>
             <Link href="/fun" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-gray-700 hover:bg-gray-50 font-medium text-sm min-h-12">
-              🎮 Fun Quizzes
+              <FeatureIcon emoji="🧠" size="bare" className="text-gray-500" /> Fun Quizzes
             </Link>
             <Link href="/posters-printables" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-gray-700 hover:bg-gray-50 font-medium text-sm min-h-12">
-              🖼️ Printables
+              <FeatureIcon emoji="🖨️" size="bare" className="text-gray-500" /> Printables
             </Link>
           </div>
 
