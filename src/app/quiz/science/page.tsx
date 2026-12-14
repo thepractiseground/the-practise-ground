@@ -140,9 +140,9 @@ export default function ScienceLandingPage() {
           {scienceBranches.map((subject) => (
             <div
               key={subject.name}
-              className="bg-white rounded-2xl shadow-sm overflow-hidden"
+              className="tpg-glass bg-white rounded-2xl shadow-sm overflow-hidden"
             >
-              <div className={`bg-gradient-to-r ${subject.color} px-6 py-5 text-white`}>
+              <div className={`tpg-glass-head bg-gradient-to-r ${subject.color} px-6 py-5 text-white`}>
                 <FeatureIcon emoji={subject.icon} className="mb-2" />
                 <h3 className="text-xl font-bold">{subject.name}</h3>
               </div>
@@ -180,7 +180,7 @@ export default function ScienceLandingPage() {
             { icon: "🔬", title: "Exam-Focused", desc: "Includes numerical problems, diagrams-based questions, and board exam patterns" },
             { icon: "🆓", title: "100% Free", desc: "No sign-up, no payment — just open and start practising" },
           ].map((item) => (
-            <div key={item.title} className="bg-white rounded-xl p-6 shadow-sm text-center">
+            <div key={item.title} className="tpg-glass bg-white rounded-xl p-6 shadow-sm text-center">
               <FeatureIcon emoji={item.icon} className="mb-3" />
               <h3 className="font-bold text-brand-navy mb-2">{item.title}</h3>
               <p className="text-gray-600 text-sm">{item.desc}</p>
@@ -203,7 +203,7 @@ export default function ScienceLandingPage() {
               <Link
                 key={post.slug}
                 href={`/blog/${post.slug}`}
-                className="bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 group"
+                className="tpg-glass bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 group"
               >
                 <span className="text-xs font-semibold text-purple-600 uppercase tracking-wider">
                   {post.category}
