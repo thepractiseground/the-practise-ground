@@ -1,5 +1,6 @@
 import Link from "next/link";
 import FeatureIcon from "@/components/FeatureIcon";
+import Logo from "@/components/Logo";
 
 type QuizRow = {
   label: string;
@@ -80,12 +81,8 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-12 gap-x-8 gap-y-10">
           {/* Brand */}
           <div className="col-span-2 md:col-span-3">
-            <Link href="/" className="inline-block mb-4">
-              <div className="border-2 border-gray-400 rounded-md px-2 py-1">
-                <span className="text-[10px] text-gray-400 block leading-tight">THE</span>
-                <span className="text-sm font-bold text-brand-orange leading-tight">PRACTISE</span>
-                <span className="text-[10px] text-gray-300 block leading-tight tracking-[0.25em]">GROUND</span>
-              </div>
+            <Link href="/" className="inline-block mb-4" aria-label="The Practise Ground — home">
+              <Logo />
             </Link>
             <p className="text-sm text-gray-400 leading-relaxed mb-4">
               Free weekly quizzes for Grades 5–12. 39,000+ questions, no sign-up, completely free.
