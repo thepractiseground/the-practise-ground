@@ -59,7 +59,7 @@ export default async function FunQuizPage({ params }: Props) {
   };
 
   return (
-    <>
+    <div className="bg-theme-gradient min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
@@ -92,7 +92,7 @@ export default async function FunQuizPage({ params }: Props) {
       </div>
 
 
-      <div className="py-8 sm:py-12 px-4 sm:px-6" style={{ background: "linear-gradient(to bottom, #f9fafb, #ffffff)" }}>
+      <div className="py-8 sm:py-12 px-4 sm:px-6">
         <QuizEngine
           questions={quiz.questions}
           topic={quiz.title}
@@ -119,6 +119,6 @@ export default async function FunQuizPage({ params }: Props) {
           />
         </div>
       </div>
-    </>
+    </div>
   );
 }
