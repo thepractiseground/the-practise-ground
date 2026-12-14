@@ -38,6 +38,8 @@ const ICONS: Record<string, Icon> = {
   "🧪": { tile: GREEN, paths: <><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 001.3 2h12.4a1.5 1.5 0 001.3-2L14 9V3" /><path d="M7 15h10" /></> },
   "🔢": { tile: BLUE, paths: <><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M7 8h4M9 6v4M13 8h4M7.5 14.5l3 3M10.5 14.5l-3 3M13 15h4M13 17.5h4" /></> },
   "📐": { tile: ORANGE, paths: <><path d="M3 21V3l18 18z" /><path d="M7 17v-4l4 4z" /><path d="M3 8h2M3 12h2" /></> },
+  "⚛️": { tile: LILAC, paths: <><circle cx="12" cy="12" r="1.6" fill="currentColor" /><ellipse cx="12" cy="12" rx="9.5" ry="3.8" /><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" /></> },
+  "🔤": { tile: CORAL, paths: <><path d="M3 18l4.5-12L12 18M4.7 14h5.6" /><path d="M20 18v-5.5a2.5 2.5 0 00-4.6-1.3M20 15.5c-1.7-1-5-.8-5 1.2 0 1.6 2.2 1.9 3.5 1.2" /></> },
   "🧬": { tile: PINK, paths: <><path d="M7 3c0 5 10 4 10 9s-10 4-10 9" /><path d="M17 3c0 5-10 4-10 9s10 4 10 9" /><path d="M9 6h6M9 18h6" /></> },
 };
 

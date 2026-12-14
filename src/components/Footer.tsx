@@ -1,4 +1,5 @@
 import Link from "next/link";
+import FeatureIcon from "@/components/FeatureIcon";
 
 const grades = [5, 6, 7, 8, 9, 10, 11, 12];
 const scienceGrades = [5, 6, 7, 8, 9, 10];
@@ -7,6 +8,7 @@ const seniorGrades = [11, 12];
 type QuizSection = {
   label: string;
   emoji: string;
+  iconColor: string;
   hoverColor: string;
   grades: number[];
   linkPrefix: string;
@@ -14,13 +16,13 @@ type QuizSection = {
 };
 
 const quizSections: QuizSection[] = [
-  { label: "English", emoji: "\uD83D\uDCDD", hoverColor: "hover:bg-brand-orange", grades, linkPrefix: "/quiz/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Maths", emoji: "\uD83D\uDD22", hoverColor: "hover:bg-emerald-500", grades, linkPrefix: "/quiz/maths/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Maths Higher (JEE)", emoji: "\uD83D\uDCD0", hoverColor: "hover:bg-rose-500", grades: seniorGrades, linkPrefix: "/quiz/maths-higher/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Science", emoji: "\uD83D\uDD2C", hoverColor: "hover:bg-purple-500", grades: scienceGrades, linkPrefix: "/quiz/science/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Physics", emoji: "\u26A1", hoverColor: "hover:bg-blue-500", grades: seniorGrades, linkPrefix: "/quiz/physics/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Chemistry", emoji: "\uD83E\uDDEA", hoverColor: "hover:bg-teal-500", grades: seniorGrades, linkPrefix: "/quiz/chemistry/", chipLabel: (g) => `Grade ${g}` },
-  { label: "Biology", emoji: "\uD83E\uDDEC", hoverColor: "hover:bg-green-500", grades: seniorGrades, linkPrefix: "/quiz/biology/", chipLabel: (g) => `Grade ${g}` },
+  { label: "English", emoji: "📖", iconColor: "text-orange-300", hoverColor: "hover:bg-brand-orange", grades, linkPrefix: "/quiz/", chipLabel: (g) => `Grade ${g}` },
+  { label: "Maths", emoji: "🔢", iconColor: "text-emerald-300", hoverColor: "hover:bg-emerald-500", grades, linkPrefix: "/quiz/maths/", chipLabel: (g) => `Grade ${g}` },
+  { label: "Maths Higher (JEE)", emoji: "📐", iconColor: "text-rose-300", hoverColor: "hover:bg-rose-500", grades: seniorGrades, linkPrefix: "/quiz/maths-higher/", chipLabel: (g) => `Grade ${g}` },
+  { label: "Science", emoji: "⚛️", iconColor: "text-purple-300", hoverColor: "hover:bg-purple-500", grades: scienceGrades, linkPrefix: "/quiz/science/", chipLabel: (g) => `Grade ${g}` },
+  { label: "Physics", emoji: "⚡", iconColor: "text-sky-300", hoverColor: "hover:bg-blue-500", grades: seniorGrades, linkPrefix: "/quiz/physics/", chipLabel: (g) => `Grade ${g}` },
+  { label: "Chemistry", emoji: "🧪", iconColor: "text-teal-300", hoverColor: "hover:bg-teal-500", grades: seniorGrades, linkPrefix: "/quiz/chemistry/", chipLabel: (g) => `Grade ${g}` },
+  { label: "Biology", emoji: "🧬", iconColor: "text-green-300", hoverColor: "hover:bg-green-500", grades: seniorGrades, linkPrefix: "/quiz/biology/", chipLabel: (g) => `Grade ${g}` },
 ];
 
 export default function Footer() {
@@ -50,7 +52,7 @@ export default function Footer() {
               {quizSections.map((section) => (
                 <details key={section.label} className="group rounded-lg bg-white/5">
                   <summary className="flex items-center gap-2 px-3 py-2.5 cursor-pointer list-none select-none text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                    <span>{section.emoji}</span>
+                    <FeatureIcon emoji={section.emoji} size="bare" className={section.iconColor} />
                     <span className="flex-1">{section.label}</span>
                     <span className="text-[10px] text-gray-500">{section.grades.length === 2 ? "Gr 11-12" : `Gr ${section.grades[0]}-${section.grades[section.grades.length - 1]}`}</span>
                     <svg className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -74,7 +76,7 @@ export default function Footer() {
               {/* English by Level */}
               <details className="group rounded-lg bg-white/5">
                 <summary className="flex items-center gap-2 px-3 py-2.5 cursor-pointer list-none select-none text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                  <span>🅰️</span>
+                  <FeatureIcon emoji="🔤" size="bare" className="text-amber-300" />
                   <span className="flex-1">English by Level</span>
                   <span className="text-[10px] text-gray-500">CEFR</span>
                   <svg className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -94,7 +96,7 @@ export default function Footer() {
               {/* Languages */}
               <details className="group rounded-lg bg-white/5">
                 <summary className="flex items-center gap-2 px-3 py-2.5 cursor-pointer list-none select-none text-sm font-medium text-gray-300 hover:text-white transition-colors">
-                  <span>🌍</span>
+                  <FeatureIcon emoji="🌍" size="bare" className="text-sky-300" />
                   <span className="flex-1">Languages</span>
                   <span className="text-[10px] text-gray-500">5 languages</span>
                   <svg className="w-4 h-4 text-gray-500 group-open:rotate-180 transition-transform shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">

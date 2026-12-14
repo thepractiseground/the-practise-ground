@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { fitDescription } from "@/lib/meta";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "About Us: Free English, Maths & Science",
@@ -74,19 +75,19 @@ export default function AboutPage() {
             <div className="relative bg-gradient-to-br from-orange-50 to-amber-50 rounded-3xl p-8 sm:p-10">
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { emoji: "📝", label: "English", bg: "bg-orange-100" },
-                  { emoji: "🔢", label: "Maths", bg: "bg-emerald-100" },
-                  { emoji: "🔬", label: "Science", bg: "bg-purple-100" },
-                  { emoji: "📊", label: "Grades 5-12", bg: "bg-blue-100" },
+                  { emoji: "📖", label: "English", bg: "bg-orange-100" },
+                  { emoji: "🔢", label: "Maths", bg: "bg-sky-100" },
+                  { emoji: "🧪", label: "Science", bg: "bg-green-100" },
+                  { emoji: "🎓", label: "Grades 5‑12", bg: "bg-violet-100" },
                   { emoji: "🌍", label: "Global", bg: "bg-teal-100" },
-                  { emoji: "🆓", label: "Free", bg: "bg-pink-100" },
+                  { emoji: "🆓", label: "Free", bg: "bg-lime-100" },
                 ].map((item) => (
                   <div
                     key={item.label}
                     className={`${item.bg} rounded-2xl p-4 text-center transform hover:scale-105 transition-transform`}
                   >
-                    <span className="text-2xl sm:text-3xl block mb-1">{item.emoji}</span>
-                    <span className="text-xs font-semibold text-gray-700">{item.label}</span>
+                    <FeatureIcon emoji={item.emoji} className="mx-auto mb-2" />
+                    <span className="block text-xs font-semibold text-gray-700 whitespace-nowrap">{item.label}</span>
                   </div>
                 ))}
               </div>
@@ -121,9 +122,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-3 gap-8">
             {/* English */}
             <div className="group relative bg-gradient-to-br from-orange-50 to-amber-50 rounded-2xl p-6 border border-orange-100 hover:shadow-lg transition-shadow">
-              <div className="w-14 h-14 bg-brand-orange/10 rounded-2xl flex items-center justify-center mb-4">
-                <span className="text-3xl">📝</span>
-              </div>
+              <FeatureIcon emoji="📖" className="mb-4" />
               <h3 className="text-xl font-bold text-brand-navy mb-2">English</h3>
               <p className="text-sm text-gray-500 font-semibold mb-3">7,800+ questions</p>
               <ul className="text-gray-600 text-sm space-y-2">
@@ -150,61 +149,57 @@ export default function AboutPage() {
             </div>
 
             {/* Maths */}
-            <div className="group relative bg-gradient-to-br from-emerald-50 to-green-50 rounded-2xl p-6 border border-emerald-100 hover:shadow-lg transition-shadow">
-              <div className="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center mb-4">
-                <span className="text-3xl">🔢</span>
-              </div>
+            <div className="group relative bg-gradient-to-br from-sky-50 to-blue-50 rounded-2xl p-6 border border-sky-100 hover:shadow-lg transition-shadow">
+              <FeatureIcon emoji="🔢" className="mb-4" />
               <h3 className="text-xl font-bold text-brand-navy mb-2">Maths</h3>
               <p className="text-sm text-gray-500 font-semibold mb-3">7,800+ questions</p>
               <ul className="text-gray-600 text-sm space-y-2">
                 <li className="flex items-start gap-2">
-                  <span className="text-emerald-500 mt-0.5">&#10003;</span>
+                  <span className="text-sky-500 mt-0.5">&#10003;</span>
                   Arithmetic, fractions &amp; number systems
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-emerald-500 mt-0.5">&#10003;</span>
+                  <span className="text-sky-500 mt-0.5">&#10003;</span>
                   Algebra — equations, polynomials, AP
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-emerald-500 mt-0.5">&#10003;</span>
+                  <span className="text-sky-500 mt-0.5">&#10003;</span>
                   Geometry, trigonometry &amp; mensuration
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-emerald-500 mt-0.5">&#10003;</span>
+                  <span className="text-sky-500 mt-0.5">&#10003;</span>
                   Statistics, probability &amp; data handling
                 </li>
               </ul>
-              <Link href="/quiz/maths/8" className="inline-block mt-5 text-emerald-600 font-semibold text-sm hover:underline">
+              <Link href="/quiz/maths/8" className="inline-block mt-5 text-sky-600 font-semibold text-sm hover:underline">
                 Start Maths Quizzes &rarr;
               </Link>
             </div>
 
             {/* Science */}
-            <div className="group relative bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl p-6 border border-purple-100 hover:shadow-lg transition-shadow">
-              <div className="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-4">
-                <span className="text-3xl">🔬</span>
-              </div>
+            <div className="group relative bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 border border-green-100 hover:shadow-lg transition-shadow">
+              <FeatureIcon emoji="🧪" className="mb-4" />
               <h3 className="text-xl font-bold text-brand-navy mb-2">Science</h3>
               <p className="text-sm text-gray-500 font-semibold mb-3">7,800+ questions</p>
               <ul className="text-gray-600 text-sm space-y-2">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-500 mt-0.5">&#10003;</span>
+                  <span className="text-green-500 mt-0.5">&#10003;</span>
                   Physics — motion, electricity, light &amp; optics
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-500 mt-0.5">&#10003;</span>
+                  <span className="text-green-500 mt-0.5">&#10003;</span>
                   Chemistry — periodic table, reactions, acids
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-500 mt-0.5">&#10003;</span>
+                  <span className="text-green-500 mt-0.5">&#10003;</span>
                   Biology — cells, photosynthesis, human body
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-500 mt-0.5">&#10003;</span>
+                  <span className="text-green-500 mt-0.5">&#10003;</span>
                   Environmental science &amp; natural resources
                 </li>
               </ul>
-              <Link href="/quiz/science" className="inline-block mt-5 text-purple-600 font-semibold text-sm hover:underline">
+              <Link href="/quiz/science" className="inline-block mt-5 text-green-600 font-semibold text-sm hover:underline">
                 Explore Science &rarr;
               </Link>
             </div>
