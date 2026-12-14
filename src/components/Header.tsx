@@ -2,7 +2,25 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
 import ReviewBadge from "@/components/ReviewBadge";
+import FeatureIcon from "@/components/FeatureIcon";
 import { useState, useEffect } from "react";
+
+const DROPDOWN_SUBJECTS: {
+  name: string;
+  icon: string;
+  iconColor: string;
+  prefix: string;
+  grades: number[];
+  hub?: string;
+}[] = [
+  { name: "English", icon: "📖", iconColor: "text-orange-500", prefix: "", grades: [5, 6, 7, 8, 9, 10, 11, 12] },
+  { name: "Maths", icon: "🔢", iconColor: "text-emerald-500", prefix: "maths", grades: [5, 6, 7, 8, 9, 10, 11, 12], hub: "/quiz/maths" },
+  { name: "Science", icon: "⚛️", iconColor: "text-purple-500", prefix: "science", grades: [5, 6, 7, 8, 9, 10], hub: "/quiz/science" },
+  { name: "Physics", icon: "⚡", iconColor: "text-sky-500", prefix: "physics", grades: [11, 12], hub: "/quiz/physics" },
+  { name: "Chemistry", icon: "🧪", iconColor: "text-teal-500", prefix: "chemistry", grades: [11, 12], hub: "/quiz/chemistry" },
+  { name: "Biology", icon: "🧬", iconColor: "text-green-500", prefix: "biology", grades: [11, 12], hub: "/quiz/biology" },
+  { name: "Maths Higher (JEE)", icon: "📐", iconColor: "text-rose-500", prefix: "maths-higher", grades: [11, 12], hub: "/quiz/maths-higher" },
+];
 
 function MobileSection({
   title,
@@ -101,82 +119,56 @@ export default function Header() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
-              <div className="absolute top-full left-0 mt-1 bg-white rounded-lg shadow-lg border py-2 min-w-[220px] max-h-[80vh] overflow-y-auto opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">English by Grade</div>
-                {[5, 6, 7, 8, 9, 10, 11, 12].map((g) => (
-                  <Link key={`eng-${g}`} href={`/quiz/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-brand-orange/10 hover:text-brand-orange text-sm">
-                    Grade {g}
-                  </Link>
+              <div className="absolute top-full left-0 mt-1 bg-white rounded-xl shadow-lg border p-3 w-[540px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                <div className="px-2 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider">Pick a subject and grade</div>
+                {DROPDOWN_SUBJECTS.map((s) => (
+                  <div key={s.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
+                    <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
+                      <FeatureIcon emoji={s.icon} size="bare" className={s.iconColor} />
+                      {s.hub ? (
+                        <Link href={s.hub} className="hover:text-brand-orange">{s.name}</Link>
+                      ) : (
+                        s.name
+                      )}
+                    </span>
+                    <span className="flex flex-wrap gap-1">
+                      {s.grades.map((g) => (
+                        <Link
+                          key={g}
+                          href={`/quiz/${s.prefix}${s.prefix ? "/" : ""}${g}`}
+                          aria-label={`${s.name} Grade ${g}`}
+                          className="min-w-7 h-7 px-1.5 inline-flex items-center justify-center rounded-md bg-gray-100 text-xs font-semibold text-gray-700 hover:bg-brand-orange hover:text-white transition-colors"
+                        >
+                          {g}
+                        </Link>
+                      ))}
+                    </span>
+                  </div>
                 ))}
                 <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">English by Level</div>
-                <Link href="/quiz/english/a2" className="block px-4 py-1.5 text-gray-700 hover:bg-emerald-50 hover:text-emerald-600 text-sm">
-                  A2 Elementary
-                </Link>
-                <Link href="/quiz/english/b1" className="block px-4 py-1.5 text-gray-700 hover:bg-blue-50 hover:text-blue-600 text-sm">
-                  B1 Intermediate
-                </Link>
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Languages (CEFR)</div>
-                <Link href="/quiz/spanish" className="block px-4 py-1.5 text-gray-700 hover:bg-red-50 hover:text-red-600 text-sm">
-                  🇪🇸 Spanish
-                </Link>
-                <Link href="/quiz/french" className="block px-4 py-1.5 text-gray-700 hover:bg-blue-50 hover:text-blue-600 text-sm">
-                  🇫🇷 French
-                </Link>
-                <Link href="/quiz/german" className="block px-4 py-1.5 text-gray-700 hover:bg-yellow-50 hover:text-yellow-700 text-sm">
-                  🇩🇪 German
-                </Link>
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Third Language (CBSE R3)</div>
-                <Link href="/third-language/hindi/class-6" className="block px-4 py-1.5 text-gray-700 hover:bg-orange-50 hover:text-orange-600 text-sm">
-                  🇮🇳 Hindi — Class 6
-                </Link>
-                <Link href="/third-language/kannada/class-6" className="block px-4 py-1.5 text-gray-700 hover:bg-red-50 hover:text-red-600 text-sm">
-                  🇮🇳 Kannada — Class 6
-                </Link>
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Maths</div>
-                {[5, 6, 7, 8, 9, 10, 11, 12].map((g) => (
-                  <Link key={`maths-${g}`} href={`/quiz/maths/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-emerald-50 hover:text-emerald-600 text-sm">
-                    Grade {g}
-                  </Link>
-                ))}
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Maths Higher (JEE Prep)</div>
-                {[11, 12].map((g) => (
-                  <Link key={`mh-${g}`} href={`/quiz/maths-higher/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-rose-50 hover:text-rose-600 text-sm">
-                    Grade {g}
-                  </Link>
-                ))}
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Science</div>
-                {[5, 6, 7, 8, 9, 10].map((g) => (
-                  <Link key={`sci-${g}`} href={`/quiz/science/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-purple-50 hover:text-purple-600 text-sm">
-                    Grade {g}
-                  </Link>
-                ))}
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Physics</div>
-                {[11, 12].map((g) => (
-                  <Link key={`phy-${g}`} href={`/quiz/physics/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-blue-50 hover:text-blue-600 text-sm">
-                    Grade {g}
-                  </Link>
-                ))}
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Chemistry</div>
-                {[11, 12].map((g) => (
-                  <Link key={`chem-${g}`} href={`/quiz/chemistry/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-teal-50 hover:text-teal-600 text-sm">
-                    Grade {g}
-                  </Link>
-                ))}
-                <div className="border-t my-2" />
-                <div className="px-4 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">Biology</div>
-                {[11, 12].map((g) => (
-                  <Link key={`bio-${g}`} href={`/quiz/biology/${g}`} className="block px-4 py-1.5 text-gray-700 hover:bg-green-50 hover:text-green-600 text-sm">
-                    Grade {g}
-                  </Link>
-                ))}
+                <div className="flex items-center gap-3 px-2 py-1.5">
+                  <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
+                    <FeatureIcon emoji="🌍" size="bare" className="text-sky-500" />
+                    Languages
+                  </span>
+                  <span className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
+                    <Link href="/quiz/french" className="text-gray-700 hover:text-brand-orange">French</Link>
+                    <Link href="/quiz/german" className="text-gray-700 hover:text-brand-orange">German</Link>
+                    <Link href="/quiz/spanish" className="text-gray-700 hover:text-brand-orange">Spanish</Link>
+                    <Link href="/third-language/hindi/class-6" className="text-gray-700 hover:text-brand-orange">Hindi</Link>
+                    <Link href="/third-language/kannada/class-6" className="text-gray-700 hover:text-brand-orange">Kannada</Link>
+                  </span>
+                </div>
+                <div className="flex items-center gap-3 px-2 py-1.5">
+                  <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
+                    <FeatureIcon emoji="🔤" size="bare" className="text-amber-500" />
+                    English by Level
+                  </span>
+                  <span className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
+                    <Link href="/quiz/english/a2" className="text-gray-700 hover:text-brand-orange">A2 Elementary</Link>
+                    <Link href="/quiz/english/b1" className="text-gray-700 hover:text-brand-orange">B1 Intermediate</Link>
+                  </span>
+                </div>
               </div>
             </div>
             <Link href="/summer-challenge" className="text-brand-orange font-semibold hover:text-orange-600 transition-colors">
