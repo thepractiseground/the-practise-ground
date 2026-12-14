@@ -469,7 +469,7 @@ export default function Home() {
       </section>
 
       {/* Features Section */}
-      <section className="tpg-features bg-white py-16">
+      <section className="tpg-features py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-brand-navy text-center mb-12">Why Practise With Us?</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -490,7 +490,7 @@ export default function Home() {
       </section>
 
       {/* FAQ Section (for SEO/AEO) */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <h2 className="text-3xl font-bold text-brand-navy text-center mb-10">Frequently Asked Questions</h2>
           <div className="space-y-6">
@@ -516,7 +516,7 @@ export default function Home() {
                 a: "Yes! Our questions are designed to supplement school-level practice and are useful for students following CBSE, ICSE, and state board curricula.",
               },
             ].map((faq) => (
-              <details key={faq.q} className="tpg-faq group border rounded-xl p-4 hover:shadow-sm transition-shadow">
+              <details key={faq.q} className="tpg-faq group border rounded-xl p-4 bg-white/70 backdrop-blur-[2px] hover:shadow-sm transition-shadow">
                 <summary className="font-semibold text-brand-navy cursor-pointer list-none flex justify-between items-center">
                   {faq.q}
                   <svg className="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
