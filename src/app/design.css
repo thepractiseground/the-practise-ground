@@ -315,12 +315,10 @@ html .tpg-challenge-card { background: linear-gradient(180deg, #e6f6ec 0%, #f7fc
 /* Homepage grade cards: glassy, translucent — the background doodles show through */
 html .tpg-home .tpg-card {
   background:
-    linear-gradient(135deg, rgba(255,255,255,.55), rgba(255,255,255,.08) 60%),
-    color-mix(in srgb, var(--card) 55%, transparent);
-  -webkit-backdrop-filter: blur(2px) saturate(1.6);
-  backdrop-filter: blur(2px) saturate(1.6);
+    linear-gradient(135deg, rgba(255,255,255,.35), rgba(255,255,255,0) 50%),
+    color-mix(in srgb, var(--card) 22%, transparent);
   border: 1.5px solid rgba(255,255,255,.85);
-  outline: 1.5px solid color-mix(in srgb, var(--card) 80%, #111);
+  outline: 1.5px solid color-mix(in srgb, var(--card) 85%, #111);
   outline-offset: -1px;
   box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--card) 70%, #263A70), inset 0 1px 0 rgba(255,255,255,.9);
 }
