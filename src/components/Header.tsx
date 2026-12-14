@@ -22,67 +22,45 @@ const DROPDOWN_SUBJECTS: {
   { name: "Maths Higher (JEE)", icon: "📐", iconColor: "text-rose-500", prefix: "maths-higher", grades: [11, 12], hub: "/quiz/maths-higher" },
 ];
 
-function MobileSection({
-  title,
-  color,
-  children,
-  defaultOpen = false,
-  onNavigate,
-}: {
-  title: string;
-  color: string;
-  children: React.ReactNode;
-  defaultOpen?: boolean;
-  onNavigate: () => void;
-}) {
-  const [open, setOpen] = useState(defaultOpen);
-  return (
-    <div className="border-b border-gray-100 last:border-b-0">
-      <button
-        onClick={() => setOpen(!open)}
-        className={`flex items-center justify-between w-full px-5 py-3.5 text-left min-h-12`}
-      >
-        <span className={`text-sm font-semibold ${color}`}>{title}</span>
-        <svg
-          className={`w-4 h-4 text-gray-400 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-        </svg>
-      </button>
-      {open && <div className="pb-2 px-5">{children}</div>}
-    </div>
-  );
-}
 
-function GradeChips({
-  grades,
-  prefix,
-  hoverColor,
-  onNavigate,
-}: {
-  grades: number[];
-  prefix: string;
-  hoverColor: string;
-  onNavigate: () => void;
-}) {
-  return (
-    <div className="flex flex-wrap gap-2 pb-2">
-      {grades.map((g) => (
-        <Link
-          key={`${prefix}-${g}`}
-          href={`/quiz/${prefix}${prefix ? "/" : ""}${g}`}
-          onClick={onNavigate}
-          className={`bg-gray-50 text-gray-700 text-sm px-4 py-2 rounded-lg ${hoverColor} hover:text-white transition-colors min-h-10 flex items-center`}
-        >
-          Grade {g}
-        </Link>
-      ))}
-    </div>
-  );
-}
+const grades = (prefix: string, gs: number[]): [string, string][] =>
+  gs.map((g) => [String(g), `/quiz/${prefix}${prefix ? "/" : ""}${g}`]);
+
+const NAV_MENUS: {
+  label: string;
+  rows: { name: string; icon: string; iconColor: string; hub?: string; links: [string, string][] }[];
+}[] = [
+  {
+    label: "English",
+    rows: [
+      { name: "English", icon: "📖", iconColor: "text-orange-500", links: grades("", [5, 6, 7, 8, 9, 10, 11, 12]) },
+      { name: "English by Level", icon: "🔤", iconColor: "text-amber-500", hub: "/quiz/english", links: [["A2 Elementary", "/quiz/english/a2"], ["B1 Intermediate", "/quiz/english/b1"]] },
+    ],
+  },
+  {
+    label: "Maths",
+    rows: [
+      { name: "Maths", icon: "🔢", iconColor: "text-emerald-500", hub: "/quiz/maths", links: grades("maths", [5, 6, 7, 8, 9, 10, 11, 12]) },
+      { name: "Maths Higher (JEE)", icon: "📐", iconColor: "text-rose-500", hub: "/quiz/maths-higher", links: grades("maths-higher", [11, 12]) },
+    ],
+  },
+  {
+    label: "Science",
+    rows: [
+      { name: "Science", icon: "⚛️", iconColor: "text-purple-500", hub: "/quiz/science", links: grades("science", [5, 6, 7, 8, 9, 10]) },
+      { name: "Physics", icon: "⚡", iconColor: "text-sky-500", hub: "/quiz/physics", links: grades("physics", [11, 12]) },
+      { name: "Chemistry", icon: "🧪", iconColor: "text-teal-500", hub: "/quiz/chemistry", links: grades("chemistry", [11, 12]) },
+      { name: "Biology", icon: "🧬", iconColor: "text-green-500", hub: "/quiz/biology", links: grades("biology", [11, 12]) },
+    ],
+  },
+  {
+    label: "Languages",
+    rows: [
+      { name: "Foreign languages", icon: "🌍", iconColor: "text-sky-500", links: [["French", "/quiz/french"], ["German", "/quiz/german"], ["Spanish", "/quiz/spanish"]] },
+      { name: "Third language (CBSE)", icon: "🔤", iconColor: "text-amber-500", hub: "/third-language", links: [["Hindi", "/third-language/hindi/class-6"], ["Kannada", "/third-language/kannada/class-6"]] },
+    ],
+  },
+];
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -111,72 +89,50 @@ export default function Header() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="tpg-nav hidden md:flex items-center gap-8">
-            <div className="relative group">
-              <button className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1">
-                Quizzes
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              <div className="absolute top-full left-0 mt-1 bg-white rounded-xl shadow-lg border p-3 w-[540px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
-                <div className="px-2 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider">Pick a subject and grade</div>
-                {DROPDOWN_SUBJECTS.map((s) => (
-                  <div key={s.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
-                    <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
-                      <FeatureIcon emoji={s.icon} size="bare" className={s.iconColor} />
-                      {s.hub ? (
-                        <Link href={s.hub} className="hover:text-brand-orange">{s.name}</Link>
-                      ) : (
-                        s.name
-                      )}
-                    </span>
-                    <span className="flex flex-wrap gap-1">
-                      {s.grades.map((g) => (
-                        <Link
-                          key={g}
-                          href={`/quiz/${s.prefix}${s.prefix ? "/" : ""}${g}`}
-                          aria-label={`${s.name} Grade ${g}`}
-                          className="min-w-7 h-7 px-1.5 inline-flex items-center justify-center rounded-md bg-gray-100 text-xs font-semibold text-gray-700 hover:bg-brand-orange hover:text-white transition-colors"
-                        >
-                          {g}
-                        </Link>
-                      ))}
-                    </span>
-                  </div>
-                ))}
-                <div className="border-t my-2" />
-                <div className="flex items-center gap-3 px-2 py-1.5">
-                  <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
-                    <FeatureIcon emoji="🌍" size="bare" className="text-sky-500" />
-                    Languages
-                  </span>
-                  <span className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
-                    <Link href="/quiz/french" className="text-gray-700 hover:text-brand-orange">French</Link>
-                    <Link href="/quiz/german" className="text-gray-700 hover:text-brand-orange">German</Link>
-                    <Link href="/quiz/spanish" className="text-gray-700 hover:text-brand-orange">Spanish</Link>
-                    <Link href="/third-language/hindi/class-6" className="text-gray-700 hover:text-brand-orange">Hindi</Link>
-                    <Link href="/third-language/kannada/class-6" className="text-gray-700 hover:text-brand-orange">Kannada</Link>
-                  </span>
-                </div>
-                <div className="flex items-center gap-3 px-2 py-1.5">
-                  <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
-                    <FeatureIcon emoji="🔤" size="bare" className="text-amber-500" />
-                    English by Level
-                  </span>
-                  <span className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
-                    <Link href="/quiz/english/a2" className="text-gray-700 hover:text-brand-orange">A2 Elementary</Link>
-                    <Link href="/quiz/english/b1" className="text-gray-700 hover:text-brand-orange">B1 Intermediate</Link>
-                  </span>
+          <nav className="tpg-nav hidden md:flex items-center gap-6 lg:gap-8">
+            {NAV_MENUS.map((menu) => (
+              <div key={menu.label} className="relative group">
+                <button className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1">
+                  {menu.label}
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div className={`absolute top-full ${menu.label === "Languages" ? "right-0" : "left-0"} mt-1 bg-white rounded-xl shadow-lg border p-3 w-max min-w-[260px] opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all`}>
+                  {menu.rows.map((row) => (
+                    <div key={row.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
+                      <span className="flex items-center gap-2 w-40 shrink-0 text-sm font-semibold text-gray-800">
+                        <FeatureIcon emoji={row.icon} size="bare" className={row.iconColor} />
+                        {row.hub ? (
+                          <Link href={row.hub} className="hover:text-brand-orange">{row.name}</Link>
+                        ) : (
+                          row.name
+                        )}
+                      </span>
+                      <span className="flex flex-wrap gap-1">
+                        {row.links.map(([label, href]) => (
+                          <Link
+                            key={href}
+                            href={href}
+                            aria-label={/^\d+$/.test(label) ? `${row.name} Grade ${label}` : undefined}
+                            className={`${/^\d+$/.test(label) ? "min-w-7 px-1.5" : "px-2.5"} h-7 inline-flex items-center justify-center rounded-md bg-gray-100 text-xs font-semibold text-gray-700 hover:bg-brand-orange hover:text-white transition-colors whitespace-nowrap`}
+                          >
+                            {label}
+                          </Link>
+                        ))}
+                      </span>
+                    </div>
+                  ))}
+                  {menu.label !== "Languages" && (
+                    <div className="mt-2 pt-2 border-t flex items-center gap-4 px-2 text-xs">
+                      <span className="font-bold text-gray-400 uppercase tracking-wider">More practice</span>
+                      <Link href="/summer-challenge" className="font-semibold text-brand-orange hover:text-orange-600">8-Week Challenge</Link>
+                      <Link href="/fun" className="font-semibold text-gray-600 hover:text-brand-orange">Fun Quizzes</Link>
+                    </div>
+                  )}
                 </div>
               </div>
-            </div>
-            <Link href="/summer-challenge" className="text-brand-orange font-semibold hover:text-orange-600 transition-colors">
-              8-Week Challenge
-            </Link>
-            <Link href="/fun" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
-              Fun Quizzes
-            </Link>
+            ))}
             <Link href="/posters-printables" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
               Printables
             </Link>
@@ -205,81 +161,74 @@ export default function Header() {
       {/* Mobile Nav — full-screen scrollable overlay */}
       {menuOpen && (
         <div className="md:hidden fixed left-0 right-0 top-16 bottom-0 z-40 bg-white overflow-y-auto overscroll-contain" style={{ height: 'calc(100dvh - 4rem)' }}>
-          {/* Quiz sections with collapsible accordions */}
-          <MobileSection title="📝 English by Grade" color="text-brand-orange" defaultOpen onNavigate={closeMenu}>
-            <GradeChips grades={[5, 6, 7, 8, 9, 10, 11, 12]} prefix="" hoverColor="hover:bg-brand-orange" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="📊 English by Level (CEFR)" color="text-emerald-600" onNavigate={closeMenu}>
-            <div className="flex flex-wrap gap-2 pb-2">
-              <Link href="/quiz/english/a2" onClick={closeMenu} className="bg-gray-50 text-gray-700 text-sm px-4 py-2 rounded-lg hover:bg-emerald-500 hover:text-white transition-colors min-h-10 flex items-center">
-                A2 Elementary
-              </Link>
-              <Link href="/quiz/english/b1" onClick={closeMenu} className="bg-gray-50 text-gray-700 text-sm px-4 py-2 rounded-lg hover:bg-blue-500 hover:text-white transition-colors min-h-10 flex items-center">
-                B1 Intermediate
-              </Link>
+          <div className="px-5 pt-4 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider">Pick a subject and grade</div>
+          <div className="px-3">
+            {DROPDOWN_SUBJECTS.map((s) => (
+              <div key={s.name} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 px-2 py-2.5 border-b border-gray-100">
+                <span className="flex items-center gap-2 text-sm font-semibold text-gray-800">
+                  <FeatureIcon emoji={s.icon} size="bare" className={s.iconColor} />
+                  {s.hub ? (
+                    <Link href={s.hub} onClick={closeMenu}>{s.name}</Link>
+                  ) : (
+                    s.name
+                  )}
+                </span>
+                <span className="flex flex-wrap gap-1.5">
+                  {s.grades.map((g) => (
+                    <Link
+                      key={g}
+                      href={`/quiz/${s.prefix}${s.prefix ? "/" : ""}${g}`}
+                      onClick={closeMenu}
+                      aria-label={`${s.name} Grade ${g}`}
+                      className="w-9 h-10 inline-flex items-center justify-center rounded-lg bg-gray-100 text-sm font-semibold text-gray-700 active:bg-brand-orange active:text-white hover:bg-brand-orange hover:text-white transition-colors"
+                    >
+                      {g}
+                    </Link>
+                  ))}
+                </span>
+              </div>
+            ))}
+            <div className="px-2 py-3 border-b border-gray-100">
+              <span className="flex items-center gap-2 text-sm font-semibold text-gray-800 mb-2">
+                <FeatureIcon emoji="🌍" size="bare" className="text-sky-500" />
+                Languages
+              </span>
+              <span className="flex flex-wrap gap-1.5">
+                {[
+                  ["French", "/quiz/french"],
+                  ["German", "/quiz/german"],
+                  ["Spanish", "/quiz/spanish"],
+                  ["Hindi", "/third-language/hindi/class-6"],
+                  ["Kannada", "/third-language/kannada/class-6"],
+                ].map(([label, href]) => (
+                  <Link key={href} href={href} onClick={closeMenu} className="h-10 px-3 inline-flex items-center rounded-lg bg-gray-100 text-sm text-gray-700 hover:bg-brand-orange hover:text-white transition-colors">
+                    {label}
+                  </Link>
+                ))}
+              </span>
             </div>
-          </MobileSection>
-
-          <MobileSection title="🌍 Languages (CEFR)" color="text-blue-600" onNavigate={closeMenu}>
-            <div className="flex flex-col gap-1 pb-2">
-              <Link href="/quiz/spanish" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-red-50 hover:text-red-600 transition-colors min-h-11">
-                <span className="text-lg">🇪🇸</span> Spanish (A1–C1)
-              </Link>
-              <Link href="/quiz/french" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-blue-50 hover:text-blue-600 transition-colors min-h-11">
-                <span className="text-lg">🇫🇷</span> French (A1–C1)
-              </Link>
-              <Link href="/quiz/german" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-yellow-50 hover:text-yellow-700 transition-colors min-h-11">
-                <span className="text-lg">🇩🇪</span> German (A1–C1)
-              </Link>
+            <div className="px-2 py-3">
+              <span className="flex items-center gap-2 text-sm font-semibold text-gray-800 mb-2">
+                <FeatureIcon emoji="🔤" size="bare" className="text-amber-500" />
+                English by Level
+              </span>
+              <span className="flex flex-wrap gap-1.5">
+                <Link href="/quiz/english/a2" onClick={closeMenu} className="h-10 px-3 inline-flex items-center rounded-lg bg-gray-100 text-sm text-gray-700 hover:bg-brand-orange hover:text-white transition-colors">A2 Elementary</Link>
+                <Link href="/quiz/english/b1" onClick={closeMenu} className="h-10 px-3 inline-flex items-center rounded-lg bg-gray-100 text-sm text-gray-700 hover:bg-brand-orange hover:text-white transition-colors">B1 Intermediate</Link>
+              </span>
             </div>
-          </MobileSection>
-
-          <MobileSection title="🇮🇳 Third Language (CBSE R3)" color="text-orange-600" onNavigate={closeMenu}>
-            <div className="flex flex-col gap-1 pb-2">
-              <Link href="/third-language/hindi/class-6" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-orange-50 hover:text-orange-600 transition-colors min-h-11">
-                <span className="text-lg">🇮🇳</span> Hindi — Class 6
-              </Link>
-              <Link href="/third-language/kannada/class-6" onClick={closeMenu} className="flex items-center gap-3 text-gray-700 text-sm px-3 py-2.5 rounded-lg hover:bg-red-50 hover:text-red-600 transition-colors min-h-11">
-                <span className="text-lg">🇮🇳</span> Kannada — Class 6
-              </Link>
-            </div>
-          </MobileSection>
-
-          <MobileSection title="🔢 Maths" color="text-emerald-600" onNavigate={closeMenu}>
-            <GradeChips grades={[5, 6, 7, 8, 9, 10, 11, 12]} prefix="maths" hoverColor="hover:bg-emerald-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="📐 Maths Higher (JEE)" color="text-rose-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="maths-higher" hoverColor="hover:bg-rose-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="🔬 Science" color="text-purple-600" onNavigate={closeMenu}>
-            <GradeChips grades={[5, 6, 7, 8, 9, 10]} prefix="science" hoverColor="hover:bg-purple-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="⚡ Physics" color="text-blue-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="physics" hoverColor="hover:bg-blue-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="🧪 Chemistry" color="text-teal-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="chemistry" hoverColor="hover:bg-teal-500" onNavigate={closeMenu} />
-          </MobileSection>
-
-          <MobileSection title="🧬 Biology" color="text-green-600" onNavigate={closeMenu}>
-            <GradeChips grades={[11, 12]} prefix="biology" hoverColor="hover:bg-green-500" onNavigate={closeMenu} />
-          </MobileSection>
+          </div>
 
           {/* Quick links */}
-          <div className="border-t border-gray-200 mt-1">
+          <div className="border-t border-gray-200 mt-2">
             <Link href="/summer-challenge" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-brand-orange hover:bg-orange-50 font-semibold text-sm min-h-12">
-              📅 8-Week Challenge
+              <FeatureIcon emoji="📅" size="bare" /> 8-Week Challenge
             </Link>
             <Link href="/fun" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-gray-700 hover:bg-gray-50 font-medium text-sm min-h-12">
-              🎮 Fun Quizzes
+              <FeatureIcon emoji="🧠" size="bare" className="text-gray-500" /> Fun Quizzes
             </Link>
             <Link href="/posters-printables" onClick={closeMenu} className="flex items-center gap-3 px-5 py-3.5 text-gray-700 hover:bg-gray-50 font-medium text-sm min-h-12">
-              🖼️ Printables
+              <FeatureIcon emoji="🖨️" size="bare" className="text-gray-500" /> Printables
             </Link>
           </div>
 
