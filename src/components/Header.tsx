@@ -133,9 +133,6 @@ export default function Header() {
                 </div>
               </div>
             ))}
-            <Link href="/posters-printables" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
-              Printables
-            </Link>
             <ReviewBadge />
           </nav>
 
