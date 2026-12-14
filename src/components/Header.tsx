@@ -23,6 +23,45 @@ const DROPDOWN_SUBJECTS: {
 ];
 
 
+const grades = (prefix: string, gs: number[]): [string, string][] =>
+  gs.map((g) => [String(g), `/quiz/${prefix}${prefix ? "/" : ""}${g}`]);
+
+const NAV_MENUS: {
+  label: string;
+  rows: { name: string; icon: string; iconColor: string; hub?: string; links: [string, string][] }[];
+}[] = [
+  {
+    label: "English",
+    rows: [
+      { name: "English", icon: "📖", iconColor: "text-orange-500", links: grades("", [5, 6, 7, 8, 9, 10, 11, 12]) },
+      { name: "English by Level", icon: "🔤", iconColor: "text-amber-500", hub: "/quiz/english", links: [["A2 Elementary", "/quiz/english/a2"], ["B1 Intermediate", "/quiz/english/b1"]] },
+    ],
+  },
+  {
+    label: "Maths",
+    rows: [
+      { name: "Maths", icon: "🔢", iconColor: "text-emerald-500", hub: "/quiz/maths", links: grades("maths", [5, 6, 7, 8, 9, 10, 11, 12]) },
+      { name: "Maths Higher (JEE)", icon: "📐", iconColor: "text-rose-500", hub: "/quiz/maths-higher", links: grades("maths-higher", [11, 12]) },
+    ],
+  },
+  {
+    label: "Science",
+    rows: [
+      { name: "Science", icon: "⚛️", iconColor: "text-purple-500", hub: "/quiz/science", links: grades("science", [5, 6, 7, 8, 9, 10]) },
+      { name: "Physics", icon: "⚡", iconColor: "text-sky-500", hub: "/quiz/physics", links: grades("physics", [11, 12]) },
+      { name: "Chemistry", icon: "🧪", iconColor: "text-teal-500", hub: "/quiz/chemistry", links: grades("chemistry", [11, 12]) },
+      { name: "Biology", icon: "🧬", iconColor: "text-green-500", hub: "/quiz/biology", links: grades("biology", [11, 12]) },
+    ],
+  },
+  {
+    label: "Languages",
+    rows: [
+      { name: "Foreign languages", icon: "🌍", iconColor: "text-sky-500", links: [["French", "/quiz/french"], ["German", "/quiz/german"], ["Spanish", "/quiz/spanish"]] },
+      { name: "Third language (CBSE)", icon: "🔤", iconColor: "text-amber-500", hub: "/third-language", links: [["Hindi", "/third-language/hindi/class-6"], ["Kannada", "/third-language/kannada/class-6"]] },
+    ],
+  },
+];
+
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -50,72 +89,50 @@ export default function Header() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="tpg-nav hidden md:flex items-center gap-8">
-            <div className="relative group">
-              <button className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1">
-                Quizzes
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              <div className="absolute top-full left-0 mt-1 bg-white rounded-xl shadow-lg border p-3 w-[540px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
-                <div className="px-2 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider">Pick a subject and grade</div>
-                {DROPDOWN_SUBJECTS.map((s) => (
-                  <div key={s.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
-                    <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
-                      <FeatureIcon emoji={s.icon} size="bare" className={s.iconColor} />
-                      {s.hub ? (
-                        <Link href={s.hub} className="hover:text-brand-orange">{s.name}</Link>
-                      ) : (
-                        s.name
-                      )}
-                    </span>
-                    <span className="flex flex-wrap gap-1">
-                      {s.grades.map((g) => (
-                        <Link
-                          key={g}
-                          href={`/quiz/${s.prefix}${s.prefix ? "/" : ""}${g}`}
-                          aria-label={`${s.name} Grade ${g}`}
-                          className="min-w-7 h-7 px-1.5 inline-flex items-center justify-center rounded-md bg-gray-100 text-xs font-semibold text-gray-700 hover:bg-brand-orange hover:text-white transition-colors"
-                        >
-                          {g}
-                        </Link>
-                      ))}
-                    </span>
-                  </div>
-                ))}
-                <div className="border-t my-2" />
-                <div className="flex items-center gap-3 px-2 py-1.5">
-                  <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
-                    <FeatureIcon emoji="🌍" size="bare" className="text-sky-500" />
-                    Languages
-                  </span>
-                  <span className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
-                    <Link href="/quiz/french" className="text-gray-700 hover:text-brand-orange">French</Link>
-                    <Link href="/quiz/german" className="text-gray-700 hover:text-brand-orange">German</Link>
-                    <Link href="/quiz/spanish" className="text-gray-700 hover:text-brand-orange">Spanish</Link>
-                    <Link href="/third-language/hindi/class-6" className="text-gray-700 hover:text-brand-orange">Hindi</Link>
-                    <Link href="/third-language/kannada/class-6" className="text-gray-700 hover:text-brand-orange">Kannada</Link>
-                  </span>
-                </div>
-                <div className="flex items-center gap-3 px-2 py-1.5">
-                  <span className="flex items-center gap-2 w-44 shrink-0 text-sm font-semibold text-gray-800">
-                    <FeatureIcon emoji="🔤" size="bare" className="text-amber-500" />
-                    English by Level
-                  </span>
-                  <span className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
-                    <Link href="/quiz/english/a2" className="text-gray-700 hover:text-brand-orange">A2 Elementary</Link>
-                    <Link href="/quiz/english/b1" className="text-gray-700 hover:text-brand-orange">B1 Intermediate</Link>
-                  </span>
+          <nav className="tpg-nav hidden md:flex items-center gap-6 lg:gap-8">
+            {NAV_MENUS.map((menu) => (
+              <div key={menu.label} className="relative group">
+                <button className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1">
+                  {menu.label}
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div className={`absolute top-full ${menu.label === "Languages" ? "right-0" : "left-0"} mt-1 bg-white rounded-xl shadow-lg border p-3 w-max min-w-[260px] opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all`}>
+                  {menu.rows.map((row) => (
+                    <div key={row.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
+                      <span className="flex items-center gap-2 w-40 shrink-0 text-sm font-semibold text-gray-800">
+                        <FeatureIcon emoji={row.icon} size="bare" className={row.iconColor} />
+                        {row.hub ? (
+                          <Link href={row.hub} className="hover:text-brand-orange">{row.name}</Link>
+                        ) : (
+                          row.name
+                        )}
+                      </span>
+                      <span className="flex flex-wrap gap-1">
+                        {row.links.map(([label, href]) => (
+                          <Link
+                            key={href}
+                            href={href}
+                            aria-label={/^\d+$/.test(label) ? `${row.name} Grade ${label}` : undefined}
+                            className={`${/^\d+$/.test(label) ? "min-w-7 px-1.5" : "px-2.5"} h-7 inline-flex items-center justify-center rounded-md bg-gray-100 text-xs font-semibold text-gray-700 hover:bg-brand-orange hover:text-white transition-colors whitespace-nowrap`}
+                          >
+                            {label}
+                          </Link>
+                        ))}
+                      </span>
+                    </div>
+                  ))}
+                  {menu.label !== "Languages" && (
+                    <div className="mt-2 pt-2 border-t flex items-center gap-4 px-2 text-xs">
+                      <span className="font-bold text-gray-400 uppercase tracking-wider">More practice</span>
+                      <Link href="/summer-challenge" className="font-semibold text-brand-orange hover:text-orange-600">8-Week Challenge</Link>
+                      <Link href="/fun" className="font-semibold text-gray-600 hover:text-brand-orange">Fun Quizzes</Link>
+                    </div>
+                  )}
                 </div>
               </div>
-            </div>
-            <Link href="/summer-challenge" className="text-brand-orange font-semibold hover:text-orange-600 transition-colors">
-              8-Week Challenge
-            </Link>
-            <Link href="/fun" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
-              Fun Quizzes
-            </Link>
+            ))}
             <Link href="/posters-printables" className="text-gray-700 hover:text-brand-orange transition-colors font-medium">
               Printables
             </Link>
