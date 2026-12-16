@@ -46,6 +46,7 @@ const ICONS: Record<string, Icon> = {
   "💡": { tile: YELLOW, paths: <><path d="M9 18h6M10 21h4" /><path d="M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z" /></> },
   "🏳️": { tile: ORANGE, paths: <><path d="M5 21V4" /><path d="M5 4c4-2 7 2 11 0v9c-4 2-7-2-11 0" /></> },
   "🦁": { tile: ORANGE, paths: <><circle cx="12" cy="15" r="4" /><circle cx="6" cy="9" r="2" /><circle cx="10" cy="5.5" r="2" /><circle cx="14" cy="5.5" r="2" /><circle cx="18" cy="9" r="2" /></> },
+  "💛": { tile: "#ffffff", paths: <path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.8C20 15.4 12 20 12 20z" fill="#ff9ec4" /> },
   "🫀": { tile: PINK, paths: <path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.8C20 15.4 12 20 12 20z" /> },
   "🏛️": { tile: BLUE, paths: <><path d="M3 9l9-5 9 5z" /><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18M4 18h16" /></> },
   "🧩": { tile: MINT, paths: <path d="M4 8h4a2 2 0 114 0h4v4a2 2 0 110 4v4h-4a2 2 0 10-4 0H4v-4a2 2 0 100-4z" /> },

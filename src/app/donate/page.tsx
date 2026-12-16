@@ -23,7 +23,7 @@ export default function DonatePage() {
       {/* Hero */}
       <section className="bg-gradient-to-r from-amber-500 to-orange-500 py-12 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <div className="text-5xl mb-4">💛</div>
+          <div className="mb-6 flex justify-center"><FeatureIcon emoji="💛" className="scale-125" /></div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3">
             Support Free Education
           </h1>
