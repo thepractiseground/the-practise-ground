@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { fitDescription } from "@/lib/meta";
+import FeatureIcon from "@/components/FeatureIcon";
 
 export const metadata: Metadata = {
   title: "Donate to Support Free Student Quizzes",
@@ -69,7 +70,7 @@ export default function DonatePage() {
               { icon: "📱", title: "Reaching More Students", desc: "Helping students in underserved communities access quality practice." },
             ].map((item) => (
               <div key={item.title} className="bg-gray-50 rounded-xl p-5">
-                <div className="text-2xl mb-2">{item.icon}</div>
+                <div className="mb-4"><FeatureIcon emoji={item.icon} /></div>
                 <h3 className="font-semibold text-brand-navy mb-1">{item.title}</h3>
                 <p className="text-gray-600 text-sm">{item.desc}</p>
               </div>
