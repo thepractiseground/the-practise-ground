@@ -12,7 +12,6 @@ export const metadata: Metadata = {
     "donate to education",
     "support free learning",
     "donate to student quiz platform",
-    "free education charity",
     "support free quizzes for students",
   ],
   alternates: { canonical: "https://www.thepractiseground.in/donate" },
