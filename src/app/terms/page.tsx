@@ -87,6 +87,18 @@ export default function TermsPage() {
           </div>
 
           <div>
+            <h2 className="text-xl font-bold text-brand-navy mb-3">Voluntary Payments</h2>
+            <p>
+              Visitors may choose to make a voluntary payment to support the website. Such payments are
+              not a purchase and do not unlock any product, content or service. For refunds of mistaken
+              or duplicate payments, see our{" "}
+              <Link href="/refund-policy" className="text-brand-orange hover:underline">
+                Refund &amp; Cancellation Policy
+              </Link>.
+            </p>
+          </div>
+
+          <div>
             <h2 className="text-xl font-bold text-brand-navy mb-3">Limitation of Liability</h2>
             <p>
               The Practise Ground is provided on an &quot;as is&quot; and &quot;as available&quot; basis.
