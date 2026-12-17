@@ -167,7 +167,8 @@ export default function HiraganaChartPage() {
         {/* Related */}
         <section className="bg-white border border-gray-200 rounded-2xl p-5 sm:p-7">
           <h2 className="text-xl font-bold text-brand-navy mb-4">More language practice</h2>
-          <div className="grid sm:grid-cols-3 gap-3 text-sm">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+            <Link href="/japanese/katakana-chart" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Next: katakana chart with romaji</Link>
             <Link href="/quiz/french" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Free French quizzes (A1–C1)</Link>
             <Link href="/quiz/german" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Free German quizzes (A1–C1)</Link>
             <Link href="/quiz/spanish" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Free Spanish quizzes (A1–C1)</Link>

@@ -68,8 +68,8 @@ export default function KanaChart({ sections, script }: { sections: Section[]; s
               <thead>
                 <tr>
                   <th className="w-8" aria-label="Row" />
-                  {s.cols.map((c) => (
-                    <th key={c} className="text-xs font-bold uppercase text-gray-400 pb-1">{c}</th>
+                  {s.cols.map((c, i) => (
+                    <th key={i} className="text-xs font-bold uppercase text-gray-400 pb-1">{c}</th>
                   ))}
                 </tr>
               </thead>
