@@ -6,24 +6,25 @@ import { fitDescription } from "@/lib/meta";
 
 const BASE = "https://www.thepractiseground.in";
 const URL = `${BASE}/schools/${CITY.slug}`;
-const TITLE = `Schools in ${CITY.name}: List by Town with Admissions Links`;
+const TITLE = `Schools in ${CITY.name}: CBSE Schools by Town, with Address and Website`;
+const verifiedCount = CITY.schools.filter((s) => s.verified).length;
 const n = CITY.schools.length;
 const townsListed = CITY.towns.filter((t) => CITY.schools.some((s) => s.town === t));
 
 export const metadata: Metadata = {
   title: TITLE,
   description: fitDescription(
-    `Schools in ${CITY.name}, Tiptur, Sira, Gubbi, Kunigal and nearby towns, with address, email, website and admissions links, as confirmed by each school. Free for schools, no rankings.`
+    `All ${n} CBSE schools in ${CITY.district}: Tumakuru, Tiptur, Sira, Gubbi, Kunigal and nearby towns, with address, classes, website and admissions links. No rankings.`
   ),
   keywords: [
     `schools in ${CITY.name.toLowerCase()}`, "schools in tumkur", "cbse schools in tumkur", "schools in tiptur",
-    "schools in sira", "schools in gubbi", "tumkur school admissions", "best schools in tumkur",
+    "schools in sira", "schools in gubbi", "tumkur school admissions", "cbse schools in tumakuru district",
   ],
   alternates: { canonical: URL },
   robots: n >= MIN_SCHOOLS_TO_INDEX ? undefined : { index: false, follow: true },
   openGraph: {
     title: TITLE,
-    description: fitDescription(`Schools in ${CITY.district}, listed by town with admissions links. Free, no rankings.`),
+    description: fitDescription(`All ${n} CBSE schools in ${CITY.district}, listed by town. No rankings.`),
     url: URL,
     siteName: "The Practise Ground",
     locale: "en_IN",
@@ -31,14 +32,14 @@ export const metadata: Metadata = {
   },
 };
 
-const getListed = LISTING_FORM_URL || `mailto:hello@thepractiseground.in?subject=${encodeURIComponent(`List our school on the ${CITY.name} page`)}`;
+const checkUrl = LISTING_FORM_URL || `mailto:hello@thepractiseground.in?subject=${encodeURIComponent(`Our school on the ${CITY.name} page`)}`;
 
 const faqs: { q: string; a: string }[] = [
-  { q: "How are schools chosen for this list?", a: `Every school here asked to be listed and confirmed its own details through our form. We do not rank schools, and the list is in alphabetical order.` },
-  { q: "Is this every school in Tumakuru?", a: `No. It shows only schools that have confirmed their details with us, and we add more as they reply. For a full list of CBSE schools, use CBSE's official school directory at saras.cbse.gov.in.` },
-  { q: "Do schools pay to be listed?", a: "No. Listing is free, and there is no paid placement. Schools can ask us to update or remove their listing at any time." },
-  { q: "How do I check a school's board affiliation?", a: "Ask the school for its affiliation number and check it on the board's own website: CBSE's school directory (saras.cbse.gov.in) for CBSE schools, or CISCE (cisce.org) for ICSE and ISC schools." },
-  { q: "Who runs this page?", a: "The Practise Ground, a free study website for Classes 5–12 with quizzes and revision guides aligned to NCERT. Students at any school are welcome to use it." },
+  { q: "Where does this list come from?", a: `Every school starts from its official record in CBSE's school directory (saras.cbse.gov.in): name, address, classes and website, as filed by the school. Schools marked "Verified by the school" have checked their details with us and added their contact email and admissions link.` },
+  { q: "Is this every school in Tumakuru?", a: `It includes every CBSE-affiliated school in ${CITY.district} listed in CBSE's directory in December 2026. ICSE and state-board schools can ask to be added.` },
+  { q: "How are schools ordered?", a: "Alphabetically. We do not rank schools, and no school pays to be listed." },
+  { q: "How can a school correct or remove its listing?", a: "Use the \"Check your details\" link on your school's card, or write to hello@thepractiseground.in. We update or remove listings the same day." },
+  { q: "Who runs this page?", a: "The Practise Ground, a free study website for Classes 5–12 with quizzes and revision guides aligned to NCERT." },
 ];
 
 const jsonLd = [
@@ -57,8 +58,8 @@ const jsonLd = [
             item: {
               "@type": "School",
               name: s.name,
-              email: s.email,
-              url: s.website.startsWith("http") ? s.website : `https://${s.website}`,
+              ...(s.verified?.email ? { email: s.verified.email } : {}),
+              ...(s.website ? { url: s.website.startsWith("http") ? s.website : `https://${s.website}` } : {}),
               address: { "@type": "PostalAddress", streetAddress: s.address, addressLocality: s.town, addressRegion: "Karnataka", addressCountry: "IN" },
             },
           })),
@@ -104,7 +105,7 @@ export default function TumakuruSchoolsPage() {
             Schools in {CITY.name} <span className="text-brand-orange">by Town</span>
           </h1>
           <p className="text-lg text-blue-100 mt-4 max-w-3xl">
-            Schools across {CITY.district}, with each school&apos;s address, email, website and admissions page. Every school here confirmed its own details. No rankings, and no school pays to be listed.
+            All {n} CBSE schools across {CITY.district}, by town, with address, classes and website. Schools marked verified have checked their own details. No rankings, and no school pays to be listed.
           </p>
           <p className="mt-5 text-sm text-blue-200">
             Towns: {CITY.towns.join(" · ")}
@@ -118,59 +119,28 @@ export default function TumakuruSchoolsPage() {
           <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
             <div>
               <h2 id="schools-heading" className="text-2xl font-bold text-brand-navy">
-                {n > 0 ? `${n} school${n === 1 ? "" : "s"} listed` : "Schools are being added"}
+                {n} schools listed{verifiedCount > 0 ? `, ${verifiedCount} verified by the school` : ""}
               </h2>
               <p className="text-gray-600 text-sm mt-1">
-                {n > 0
-                  ? `In alphabetical order${townsListed.length > 1 ? `, across ${townsListed.length} towns` : ""}. Details as provided by each school.`
-                  : "We add each school as soon as it confirms its details. Check back soon."}
+                In alphabetical order{townsListed.length > 1 ? `, across ${townsListed.length} towns` : ""}. Source: {CITY.source}.
               </p>
             </div>
-            <a href={getListed} className="text-sm font-bold text-brand-orange hover:underline">
-              Is your school missing? Get listed free →
+            <a href={checkUrl} className="text-sm font-bold text-brand-orange hover:underline">
+              Your school? Check your details →
             </a>
           </div>
-          {n > 0 && <SchoolTownTabs towns={CITY.towns} schools={CITY.schools} />}
-        </section>
-
-        {/* Parent checklist */}
-        <section className="bg-white rounded-2xl p-5 sm:p-7">
-          <h2 className="text-2xl font-bold text-brand-navy mb-4">Before you apply: 4 checks</h2>
-          <ol className="space-y-3 text-gray-700">
-            <li><span className="font-bold text-brand-navy">1. Board affiliation.</span> Ask for the school&apos;s affiliation number and check it on the board&apos;s website: CBSE&apos;s school directory (saras.cbse.gov.in) or CISCE (cisce.org) for ICSE schools.</li>
-            <li><span className="font-bold text-brand-navy">2. Classes offered.</span> Check how far the school goes. In CBSE records, &ldquo;Secondary&rdquo; means up to Class 10 and &ldquo;Senior Secondary&rdquo; means up to Class 12.</li>
-            <li><span className="font-bold text-brand-navy">3. Fees in writing.</span> Ask for the full fee structure, including transport and books, before paying anything.</li>
-            <li><span className="font-bold text-brand-navy">4. Dates.</span> Admission dates differ from school to school. Use each school&apos;s own admissions page for the latest information.</li>
-          </ol>
-        </section>
-
-        {/* Free practice */}
-        <section className="bg-brand-navy rounded-2xl p-5 sm:p-7">
-          <h2 className="text-xl sm:text-2xl font-bold text-white">Free practice for students in {CITY.name}</h2>
-          <p className="text-blue-100 mt-1 mb-5">Weekly quizzes and revision guides for Classes 5–12, aligned to NCERT. Free, no sign-up, works on any phone.</p>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            {[
-              ["Maths quizzes", "/quiz/maths"],
-              ["Science quizzes", "/quiz/science"],
-              ["English quizzes", "/quiz/english"],
-              ["Board exam revision", "/board-exam-revision"],
-            ].map(([label, href]) => (
-              <Link key={href} href={href} className="bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl px-4 py-3 text-center transition-colors">
-                {label}
-              </Link>
-            ))}
-          </div>
+          <SchoolTownTabs towns={CITY.towns} schools={CITY.schools} checkUrl={checkUrl} />
         </section>
 
         {/* For schools */}
         <section className="bg-orange-50 border border-orange-200 rounded-2xl p-5 sm:p-7">
           <h2 className="text-2xl font-bold text-brand-navy mb-2">For schools in {CITY.district}</h2>
           <p className="text-gray-700 mb-4">
-            Listing is free and takes two minutes. To update or remove your listing, write to{" "}
+            Is your school listed? Check your details and add your contact email and admissions link. It&apos;s free and takes two minutes. To correct or remove a listing, write to{" "}
             <a href="mailto:hello@thepractiseground.in" className="text-brand-navy underline">hello@thepractiseground.in</a>.
           </p>
-          <a href={getListed} className="inline-flex bg-brand-orange hover:bg-orange-600 text-white font-bold px-6 py-3 rounded-xl shadow transition-colors">
-            List your school free
+          <a href={checkUrl} className="inline-flex bg-brand-orange hover:bg-orange-600 text-white font-bold px-6 py-3 rounded-xl shadow transition-colors">
+            Check your school&apos;s details
           </a>
           <div className="mt-6 grid sm:grid-cols-[240px_1fr] gap-4 items-start">
             {/* eslint-disable-next-line @next/next/no-img-element */}
