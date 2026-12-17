@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/data/blog-posts";
 import { funQuizzes } from "@/data/fun-quizzes";
+import { TUMAKURU, MIN_SCHOOLS_TO_INDEX } from "@/data/school-listings";
 
 // Root sitemap: static pages + blog posts
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,6 +18,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/terms`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/refund-policy`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${baseUrl}/japanese`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    // School listing pages join the sitemap only once enough schools have confirmed.
+    ...(TUMAKURU.schools.length >= MIN_SCHOOLS_TO_INDEX
+      ? [{ url: `${baseUrl}/schools/tumakuru`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.7 }]
+      : []),
     { url: `${baseUrl}/japanese/hiragana-chart`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/japanese/katakana-chart`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/japanese/hiragana-quiz`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
