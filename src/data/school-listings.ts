@@ -39,7 +39,7 @@ export type SchoolCity = {
 };
 
 // Google Form for schools to check their listing. Empty until the form exists.
-export const LISTING_FORM_URL = "";
+export const LISTING_FORM_URL = "https://forms.gle/VEinh9HHhXh5QxJ38";
 
 export const TUMAKURU: SchoolCity = {
   slug: "tumakuru",
