@@ -37,7 +37,7 @@ export default function GoogleAnalytics() {
 
   // Home-screen install: keep the browser's install offer so the result
   // screen can show it later (Android/Chrome). Register the service worker
-  // that shows the (opt-in) weekly reminder; it does not cache pages.
+  // (opt-in weekly reminder, icon badge, offline copies of review/quiz pages).
   useEffect(() => {
     const keep = (e: Event) => {
       e.preventDefault();
