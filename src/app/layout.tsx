@@ -5,6 +5,7 @@ import "./design.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import AppBadge from "@/components/AppBadge";
 import FloatingPromoBar from "@/components/FloatingPromoBar";
 import WhatsNew from "@/components/WhatsNew";
 import { fitDescription } from "@/lib/meta";
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="antialiased">
         <GoogleAnalytics />
+        <AppBadge />
         <Header />
         <main>{children}</main>
         <Footer />
