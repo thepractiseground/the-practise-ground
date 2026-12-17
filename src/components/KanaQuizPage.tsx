@@ -48,8 +48,9 @@ export default function KanaQuizPage({
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.thepractiseground.in" },
-        { "@type": "ListItem", position: 2, name: `${name} Chart`, item: `https://www.thepractiseground.in${chartHref}` },
-        { "@type": "ListItem", position: 3, name: `${name} Quiz`, item: url },
+        { "@type": "ListItem", position: 2, name: "Japanese", item: "https://www.thepractiseground.in/japanese" },
+        { "@type": "ListItem", position: 3, name: `${name} Chart`, item: `https://www.thepractiseground.in${chartHref}` },
+        { "@type": "ListItem", position: 4, name: `${name} Quiz`, item: url },
       ],
     },
   ];
@@ -62,8 +63,10 @@ export default function KanaQuizPage({
 
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4">
-          <nav className="flex items-center gap-2 text-sm text-gray-600" aria-label="Breadcrumb">
+          <nav className="flex flex-wrap items-center gap-2 text-sm text-gray-600" aria-label="Breadcrumb">
             <Link href="/" className="text-brand-orange hover:underline">Home</Link>
+            <span>→</span>
+            <Link href="/japanese" className="text-brand-orange hover:underline">Japanese</Link>
             <span>→</span>
             <Link href={chartHref} className="text-brand-orange hover:underline">{name} Chart</Link>
             <span>→</span>

@@ -65,7 +65,8 @@ const jsonLd = [
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.thepractiseground.in" },
-      { "@type": "ListItem", position: 2, name: "Hiragana Chart", item: URL },
+      { "@type": "ListItem", position: 2, name: "Japanese", item: "https://www.thepractiseground.in/japanese" },
+      { "@type": "ListItem", position: 3, name: "Hiragana Chart", item: URL },
     ],
   },
 ];
@@ -83,6 +84,8 @@ export default function HiraganaChartPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4">
           <nav className="flex items-center gap-2 text-sm text-gray-600" aria-label="Breadcrumb">
             <Link href="/" className="text-brand-orange hover:underline">Home</Link>
+            <span>→</span>
+            <Link href="/japanese" className="text-brand-orange hover:underline">Japanese</Link>
             <span>→</span>
             <span className="text-gray-800 font-medium">Hiragana Chart</span>
           </nav>
