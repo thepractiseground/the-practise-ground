@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useJapaneseVoice } from "@/lib/useJapaneseVoice";
 import type { KanaRow } from "@/data/hiragana";
 import { track } from "@/lib/progress";
 
@@ -8,36 +9,14 @@ type Section = { id: string; title: string; intro: string; rows: KanaRow[]; cols
 
 export default function KanaChart({ sections, script }: { sections: Section[]; script: "hiragana" | "katakana" }) {
   const [showRomaji, setShowRomaji] = useState(true);
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | null>(null);
   const [active, setActive] = useState<string | null>(null);
-
-  // Only offer audio when the device has a real Japanese voice.
-  useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const pick = () => {
-      const ja = window.speechSynthesis.getVoices().filter((x) => x.lang.toLowerCase().startsWith("ja"));
-      // Prefer a standard voice over the novelty ones some systems list first.
-      const v =
-        ja.find((x) => /kyoko|otoya|o-ren|google|microsoft|haruka|ayumi|nanami|keita/i.test(x.name)) ??
-        ja.find((x) => x.default) ??
-        ja[0];
-      setVoice(v ?? null);
-    };
-    pick();
-    window.speechSynthesis.addEventListener("voiceschanged", pick);
-    return () => window.speechSynthesis.removeEventListener("voiceschanged", pick);
-  }, []);
+  const { hasVoice, speak } = useJapaneseVoice();
 
   const say = (text: string) => {
     setActive(text);
     window.setTimeout(() => setActive((a) => (a === text ? null : a)), 600);
-    if (!voice) return;
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.voice = voice;
-    u.lang = voice.lang;
-    u.rate = 0.8;
-    window.speechSynthesis.speak(u);
+    if (!hasVoice) return;
+    speak(text);
     track("kana_play", { script, kana: text });
   };
 
@@ -55,7 +34,7 @@ export default function KanaChart({ sections, script }: { sections: Section[]; s
           {showRomaji ? "Hide romaji (test yourself)" : "Show romaji"}
         </button>
         <p className="text-sm text-gray-600">
-          {voice ? "Tap any character to hear it." : "Tip: hide the romaji and try to read each row aloud."}
+          {hasVoice ? "Tap any character to hear it." : "Tip: hide the romaji and try to read each row aloud."}
         </p>
       </div>
 

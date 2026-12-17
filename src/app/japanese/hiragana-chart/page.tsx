@@ -129,6 +129,16 @@ export default function HiraganaChartPage() {
           />
         </div>
 
+        <section className="bg-brand-navy rounded-2xl p-5 sm:p-7 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 className="text-xl sm:text-2xl font-bold text-white">Test yourself: hiragana quiz</h2>
+            <p className="text-blue-100 mt-1">Practise one row at a time or all mixed, with instant answers. Free, no sign-up.</p>
+          </div>
+          <Link href="/japanese/hiragana-quiz" className="bg-brand-orange hover:bg-orange-600 text-white font-bold px-6 py-3 rounded-xl shadow transition-colors">
+            Start the quiz →
+          </Link>
+        </section>
+
         {/* First words */}
         <section>
           <h2 className="text-2xl font-bold text-brand-navy mb-1">Your first 10 words to read</h2>

@@ -133,6 +133,16 @@ export default function KatakanaChartPage() {
           />
         </div>
 
+        <section className="bg-brand-navy rounded-2xl p-5 sm:p-7 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 className="text-xl sm:text-2xl font-bold text-white">Test yourself: katakana quiz</h2>
+            <p className="text-blue-100 mt-1">Practise one row at a time or all mixed, with instant answers. Free, no sign-up.</p>
+          </div>
+          <Link href="/japanese/katakana-quiz" className="bg-brand-orange hover:bg-orange-600 text-white font-bold px-6 py-3 rounded-xl shadow transition-colors">
+            Start the quiz →
+          </Link>
+        </section>
+
         {/* Long vowel */}
         <section className="bg-white border border-gray-200 rounded-2xl p-5 sm:p-7">
           <h2 className="text-2xl font-bold text-brand-navy mb-2">
