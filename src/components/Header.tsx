@@ -98,7 +98,7 @@ export default function Header() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                   </svg>
                 </button>
-                <div className={`absolute top-full ${menu.label === "Languages" ? "right-0" : "left-0"} mt-1 bg-white rounded-xl shadow-lg border p-3 w-max min-w-[260px] opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all`}>
+                <div className={`absolute top-full ${menu.label === "English" ? "left-0" : menu.label === "Languages" ? "right-0" : "left-1/2 -translate-x-1/2"} mt-1 bg-white rounded-xl shadow-lg border p-3 w-max min-w-[260px] opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all`}>
                   {menu.rows.map((row) => (
                     <div key={row.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
                       <span className="flex items-center gap-2 w-40 shrink-0 text-sm font-semibold text-gray-800">
