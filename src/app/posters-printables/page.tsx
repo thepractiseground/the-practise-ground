@@ -29,7 +29,7 @@ type Poster = {
   title: string;
   description: string;
   file: string;
-  subject: "English" | "Maths" | "Science" | "Physics" | "Chemistry" | "Biology";
+  subject: "English" | "Maths" | "Science" | "Physics" | "Chemistry" | "Biology" | "Japanese";
   tags: string[];
   classes: number[];
   isNew?: boolean;
@@ -782,6 +782,25 @@ const posters: Poster[] = [
     classes: [11, 12],
     isNew: true,
   },
+  // Japanese (not tied to a school class, so listed under every class)
+  {
+    title: "Hiragana Chart with Romaji",
+    description: fitDescription("All 46 basic hiragana in gojūon order with romaji, plus voiced sounds (が, ぱ) and combinations (きゃ). One A4 page, with a QR code to the free hiragana quiz."),
+    file: "/posters/hiragana-chart-poster.pdf",
+    subject: "Japanese",
+    tags: ["Hiragana", "Beginner", "Noticeboard"],
+    classes: [6, 7, 8, 9, 10, 11, 12],
+    isNew: true,
+  },
+  {
+    title: "Katakana Chart with Romaji",
+    description: fitDescription("All 46 basic katakana with romaji, voiced sounds, combinations and the extra sounds used for foreign words (ファ, ティ). One A4 page, with a QR code to the free katakana quiz."),
+    file: "/posters/katakana-chart-poster.pdf",
+    subject: "Japanese",
+    tags: ["Katakana", "Beginner", "Noticeboard"],
+    classes: [6, 7, 8, 9, 10, 11, 12],
+    isNew: true,
+  },
 ];
 
 const subjectConfig = {
@@ -833,6 +852,16 @@ const subjectConfig = {
     buttonBg: "bg-emerald-600 hover:bg-emerald-700",
     gradient: "from-emerald-500 to-teal-500",
   },
+  Japanese: {
+    emoji: "あ",
+    color: "text-red-600",
+    bgColor: "bg-red-50",
+    borderColor: "border-red-200",
+    tagBg: "bg-red-100 text-red-700",
+    buttonBg: "bg-red-600 hover:bg-red-700",
+    gradient: "from-red-500 to-rose-500",
+    subtitle: "Any age, beginners",
+  },
   Science: {
     emoji: "🔬",
     color: "text-purple-600",
@@ -845,7 +874,7 @@ const subjectConfig = {
 };
 
 export default function PostersPage() {
-  const subjects = ["English", "Maths", "Science", "Physics", "Chemistry", "Biology"] as const;
+  const subjects = ["English", "Maths", "Science", "Physics", "Chemistry", "Biology", "Japanese"] as const;
   const classCounts = [6, 7, 8, 9, 10, 11, 12].map((c) => ({ c, n: posters.filter((p) => p.classes.includes(c)).length }));
   const subjectCounts = subjects.map((sub) => ({ sub, n: posters.filter((p) => p.subject === sub).length }));
 
@@ -867,7 +896,7 @@ export default function PostersPage() {
               Free Posters for Your <span className="text-brand-orange">Classroom Noticeboard</span>
             </h1>
             <p className="text-lg text-blue-100 max-w-xl mx-auto lg:mx-0 mb-7">
-              {posters.length} print-ready posters for Classes 6 to 12. Maths, Science, Physics, Chemistry, Biology and English formulas, diagrams and grammar, on one A4 page. Download, print, pin up.
+              {posters.length} print-ready posters for Classes 6 to 12. Maths, Science, Physics, Chemistry, Biology and English formulas, diagrams and grammar, plus Japanese kana charts, each on one A4 page. Download, print, pin up.
             </p>
 
             <p className="text-sm font-semibold text-white/70 uppercase tracking-wide mb-3">Pick your subject</p>
