@@ -27,6 +27,7 @@ const quizRows: QuizRow[] = [
       ["French", "/quiz/french"],
       ["German", "/quiz/german"],
       ["Spanish", "/quiz/spanish"],
+      ["Japanese", "/japanese/hiragana-chart"],
     ],
   },
   {
