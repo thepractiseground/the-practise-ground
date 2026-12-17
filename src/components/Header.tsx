@@ -56,7 +56,7 @@ const NAV_MENUS: {
   {
     label: "Languages",
     rows: [
-      { name: "Foreign languages", icon: "🌍", iconColor: "text-sky-500", links: [["French", "/quiz/french"], ["German", "/quiz/german"], ["Spanish", "/quiz/spanish"], ["Japanese", "/japanese/hiragana-chart"]] },
+      { name: "Foreign languages", icon: "🌍", iconColor: "text-sky-500", links: [["French", "/quiz/french"], ["German", "/quiz/german"], ["Spanish", "/quiz/spanish"], ["Japanese", "/japanese"]] },
       { name: "Third language (CBSE)", icon: "🔤", iconColor: "text-amber-500", hub: "/third-language", links: [["Hindi", "/third-language/hindi/class-6"], ["Kannada", "/third-language/kannada/class-6"]] },
     ],
   },
@@ -195,7 +195,7 @@ export default function Header() {
                   ["French", "/quiz/french"],
                   ["German", "/quiz/german"],
                   ["Spanish", "/quiz/spanish"],
-                  ["Japanese", "/japanese/hiragana-chart"],
+                  ["Japanese", "/japanese"],
                   ["Hindi", "/third-language/hindi/class-6"],
                   ["Kannada", "/third-language/kannada/class-6"],
                 ].map(([label, href]) => (
