@@ -20812,7 +20812,7 @@
           "explanation": "Factors of 12: 1, 2, 3, 4, 6, 12; factors of 18: 1, 2, 3, 6, 9, 18; shared: 1, 2, 3, 6."
         },
         {
-          "question": "What is the highest common factor (HCF) of 24 and 36?",
+          "question": "What is the largest common factor of 24 and 36?",
           "options": [
             "6",
             "12",
@@ -20823,7 +20823,7 @@
           "explanation": "24 = 12 × 2 and 36 = 12 × 3, and no larger number divides both."
         },
         {
-          "question": "What is the lowest common multiple (LCM) of 4 and 6?",
+          "question": "What is the smallest common multiple of 4 and 6?",
           "options": [
             "24",
             "2",
@@ -20856,7 +20856,7 @@
           "explanation": "8 = 2 × 2 × 2 and 15 = 3 × 5 share only the factor 1."
         },
         {
-          "question": "What is the LCM of 8 and 12?",
+          "question": "What is the smallest common multiple of 8 and 12?",
           "options": [
             "24",
             "96",
@@ -20867,7 +20867,7 @@
           "explanation": "Multiples of 12: 12, 24, …; 24 is the first one that 8 also divides."
         },
         {
-          "question": "What is the HCF of 15 and 28?",
+          "question": "What is the largest common factor of 15 and 28?",
           "options": [
             "1",
             "3",
@@ -20875,7 +20875,7 @@
             "420"
           ],
           "answer": "A",
-          "explanation": "15 = 3 × 5 and 28 = 2 × 2 × 7 share no prime, so the HCF is 1."
+          "explanation": "15 = 3 × 5 and 28 = 2 × 2 × 7 share no prime, so their only common factor is 1."
         },
         {
           "question": "Two bells ring every 6 minutes and every 8 minutes. They ring together at 9:00 am. When do they next ring together?",
@@ -20886,7 +20886,7 @@
             "9:12 am"
           ],
           "answer": "C",
-          "explanation": "The LCM of 6 and 8 is 24, so they ring together after 24 minutes."
+          "explanation": "The smallest common multiple of 6 and 8 is 24, so they ring together after 24 minutes."
         },
         {
           "question": "Neha has 18 pencils and 24 erasers. She makes identical kits with no items left over. What is the largest number of kits she can make?",
@@ -20897,7 +20897,7 @@
             "72"
           ],
           "answer": "B",
-          "explanation": "The HCF of 18 and 24 is 6, giving 6 kits of 3 pencils and 4 erasers."
+          "explanation": "The largest common factor of 18 and 24 is 6, giving 6 kits of 3 pencils and 4 erasers."
         },
         {
           "question": "Biscuits come in packs of 6 and juice boxes in packs of 9. What is the smallest number of biscuits and of juice boxes you can buy so that you have the same number of each?",
@@ -20908,7 +20908,7 @@
             "18 of each"
           ],
           "answer": "D",
-          "explanation": "The LCM of 6 and 9 is 18: 3 packs of biscuits and 2 packs of juice give 18 of each."
+          "explanation": "The smallest common multiple of 6 and 9 is 18: 3 packs of biscuits and 2 packs of juice give 18 of each."
         },
         {
           "question": "A ribbon of 48 cm and another of 60 cm are cut into equal pieces as long as possible with nothing wasted. How long is each piece?",
@@ -20919,7 +20919,7 @@
             "12 cm"
           ],
           "answer": "D",
-          "explanation": "The HCF of 48 and 60 is 12, so each piece is 12 cm."
+          "explanation": "The largest common factor of 48 and 60 is 12, so each piece is 12 cm."
         },
         {
           "question": "Two runners go round a track. One takes 4 minutes per lap, the other 10 minutes. They start together. After how many minutes are they together at the start again?",
@@ -20930,10 +20930,10 @@
             "10 minutes"
           ],
           "answer": "C",
-          "explanation": "The LCM of 4 and 10 is 20."
+          "explanation": "The smallest common multiple of 4 and 10 is 20."
         },
         {
-          "question": "Ravi says, 'The LCM of two numbers is always their product.' Which example shows he is wrong?",
+          "question": "Ravi says, 'The smallest common multiple of two numbers is always their product.' Which example shows he is wrong?",
           "options": [
             "3 and 5",
             "2 and 7",
@@ -20941,18 +20941,18 @@
             "4 and 6"
           ],
           "answer": "D",
-          "explanation": "4 × 6 = 24 but the LCM of 4 and 6 is 12; the other pairs are co-prime, so their LCM is their product."
+          "explanation": "4 × 6 = 24, but 12 is already a common multiple of 4 and 6. The other pairs are co-prime, so their product is their smallest common multiple."
         },
         {
-          "question": "Which statement is always true for any two numbers?",
+          "question": "Which statement is true for any two numbers?",
           "options": [
-            "Their HCF divides their LCM",
-            "Their HCF is at least 2",
-            "Their LCM is less than both",
-            "Their HCF is a prime"
+            "1 is a common factor of them",
+            "They have at least two common factors",
+            "Their product is never a common multiple",
+            "Their smallest common multiple is their product"
           ],
           "answer": "A",
-          "explanation": "Each number is a multiple of the HCF, and the LCM is a multiple of each number, so the HCF divides the LCM."
+          "explanation": "1 divides every number. Co-primes such as 8 and 15 share only 1, and 4 × 6 = 24 is a common multiple of 4 and 6, but 12 is smaller."
         },
         {
           "question": "Why are any two different prime numbers always co-prime?",
@@ -20996,7 +20996,7 @@
             "90"
           ],
           "answer": "A",
-          "explanation": "The HCF of 30 and 45 is 15, giving 2 rows of mango and 3 rows of guava."
+          "explanation": "The largest common factor of 30 and 45 is 15, giving 2 rows of mango and 3 rows of guava."
         },
         {
           "question": "Two buses leave the depot together. One returns every 15 minutes, the other every 20 minutes. How long until they are both at the depot again?",
@@ -21007,7 +21007,7 @@
             "5 minutes"
           ],
           "answer": "A",
-          "explanation": "The LCM of 15 and 20 is 60."
+          "explanation": "The smallest common multiple of 15 and 20 is 60."
         },
         {
           "question": "Which number is NOT a common multiple of 4 and 6?",
@@ -21032,15 +21032,15 @@
           "explanation": "Common factors are 1, 2, 4 and 8."
         },
         {
-          "question": "Meena says the HCF of 20 and 30 is 5 because 5 divides both. What did she miss?",
+          "question": "Meena says the largest common factor of 20 and 30 is 5 because 5 divides both. What did she miss?",
           "options": [
             "5 does not divide 30 exactly at all",
             "10 also divides both and is larger",
-            "The HCF must always be a prime number",
-            "The HCF of these two is really 60"
+            "The answer must always be a prime number",
+            "The largest common factor is really 60"
           ],
           "answer": "B",
-          "explanation": "20 = 10 × 2 and 30 = 10 × 3, so the highest common factor is 10."
+          "explanation": "20 = 10 × 2 and 30 = 10 × 3, so the largest common factor is 10."
         },
         {
           "question": "In a cricket camp, 24 batters and 32 bowlers are put into equal groups with only one type in each group. What is the largest possible group size?",
@@ -21051,10 +21051,10 @@
             "96"
           ],
           "answer": "B",
-          "explanation": "The HCF of 24 and 32 is 8."
+          "explanation": "The largest common factor of 24 and 32 is 8."
         },
         {
-          "question": "If two numbers are co-prime, what is their HCF?",
+          "question": "If two numbers are co-prime, what is the largest factor they have in common?",
           "options": [
             "0",
             "1",
@@ -21073,7 +21073,7 @@
             "60 seconds"
           ],
           "answer": "C",
-          "explanation": "2, 3 and 5 are primes, so the LCM is 2 × 3 × 5 = 30."
+          "explanation": "2, 3 and 5 are primes, so the smallest common multiple is 2 × 3 × 5 = 30."
         }
       ]
     },
@@ -21583,15 +21583,15 @@
           "explanation": "Third side = 40 − 12 − 15 = 13 cm."
         },
         {
-          "question": "Which statement about joining two shapes along a full edge is true?",
+          "question": "Two shapes are joined so that a full side of one exactly matches a full side of the other. How does the perimeter of the new shape compare with the two perimeters added together?",
           "options": [
-            "The total perimeter goes up",
-            "The perimeter never changes at all",
-            "The total perimeter goes down",
-            "The perimeter always doubles"
+            "It is more",
+            "It is the same",
+            "It is less",
+            "It is exactly double"
           ],
           "answer": "C",
-          "explanation": "The shared edge is counted on neither shape's outside any more, so the perimeter falls."
+          "explanation": "The shared side is now inside the new shape, so it no longer counts in either perimeter."
         },
         {
           "question": "A rangoli border is made from a regular octagon with sides of 25 cm. How many centimetres of coloured tape go round it once?",
@@ -21627,7 +21627,7 @@
           "explanation": "A hexagon has 6 sides, so the perimeter is 6 × 5 = 30 cm."
         },
         {
-          "question": "A rectangle 10 cm by 6 cm has a 3 cm by 3 cm square cut out from the middle of one long side, making a notch. What is the new perimeter?",
+          "question": "A rectangle is 10 cm long and 6 cm wide. A 3 cm by 3 cm square is cut away from the middle of one 10 cm side, leaving a notch 3 cm deep. What is the perimeter of the shape that is left?",
           "options": [
             "32 cm",
             "38 cm",
@@ -21635,7 +21635,7 @@
             "26 cm"
           ],
           "answer": "B",
-          "explanation": "The original perimeter is 32 cm; the notch removes 3 cm of edge but adds 3 + 3 + 3 = 9 cm, so 32 − 3 + 9 = 38 cm."
+          "explanation": "The original perimeter is 2 × (10 + 6) = 32 cm. The 10 cm side loses 3 cm, but the notch adds three new 3 cm edges: 32 − 3 + 9 = 38 cm."
         }
       ]
     },
@@ -34007,7 +34007,7 @@
     },
     {
       "week": 18,
-      "topic": "Number Play - Odd, Even and Divisibility Puzzles",
+      "topic": "Number Play - Parity and Digit Puzzles",
       "questions": [
         {
           "question": "Is the sum of two odd numbers odd or even?",
@@ -34032,26 +34032,26 @@
           "explanation": "Any multiple of an even number is even."
         },
         {
-          "question": "Which number is divisible by 3?",
+          "question": "What is the parity of 25 + 38 + 47?",
           "options": [
-            "5,271",
-            "5,272",
-            "5,273",
-            "5,275"
+            "Even",
+            "Odd",
+            "Cannot tell",
+            "Neither"
           ],
           "answer": "A",
-          "explanation": "5 + 2 + 7 + 1 = 15, which is divisible by 3."
+          "explanation": "25 + 47 is odd + odd, which is even; adding the even number 38 keeps it even (the total is 110)."
         },
         {
-          "question": "Which number is divisible by 9?",
+          "question": "What is the parity of 17 × 23 × 9?",
           "options": [
-            "6,317",
-            "6,319",
-            "6,328",
-            "6,318"
+            "Even",
+            "Could be either",
+            "Zero",
+            "Odd"
           ],
           "answer": "D",
-          "explanation": "6 + 3 + 1 + 8 = 18, which is divisible by 9."
+          "explanation": "A product of odd numbers is always odd."
         },
         {
           "question": "Which number is divisible by 4?",
@@ -34076,15 +34076,15 @@
           "explanation": "Odd numbers pair up into even sums, and 7 odd numbers leave one unpaired, so the total is odd."
         },
         {
-          "question": "What digit should replace ★ so that 4★8 is divisible by 9?",
+          "question": "In K + K + K = 1K, each letter stands for one digit and 1K is a 2-digit number. What is K?",
           "options": [
+            "3",
             "5",
             "6",
-            "3",
             "9"
           ],
           "answer": "B",
-          "explanation": "4 + ★ + 8 must be a multiple of 9; 4 + 6 + 8 = 18."
+          "explanation": "3K = 10 + K, so 2K = 10 and K = 5. Check: 5 + 5 + 5 = 15."
         },
         {
           "question": "Which digits can replace ★ so that 52★ is divisible by both 2 and 5?",
@@ -34098,15 +34098,15 @@
           "explanation": "Divisible by 2 and 5 means divisible by 10, so the last digit must be 0."
         },
         {
-          "question": "Which number is divisible by 6?",
+          "question": "For any whole number n, what is the parity of 2n + 1?",
           "options": [
-            "4,151",
-            "4,154",
-            "4,152",
-            "4,156"
+            "Always odd",
+            "Always even",
+            "Odd only if n is odd",
+            "Even only if n is even"
           ],
-          "answer": "C",
-          "explanation": "4,152 is even and its digit sum 12 is divisible by 3, so it is divisible by 6."
+          "answer": "A",
+          "explanation": "2n is always even, and even + 1 is odd."
         },
         {
           "question": "Ravi has plenty of ₹1 and ₹5 coins. Can he pay exactly ₹20 using exactly 5 coins?",
@@ -34131,26 +34131,26 @@
           "explanation": "33 is odd, so one student would always be left without a partner."
         },
         {
-          "question": "Farmer Joseph has 237 eggs. Can he pack them all into trays of 3 with none left over?",
+          "question": "The numbers 1 to 9 add up to 45. Can they be split into two groups with equal sums?",
           "options": [
-            "No, 237 is odd",
-            "No, the last digit is 7",
-            "Yes, the digit sum is 12",
-            "Yes, because 237 is odd"
+            "Yes, 1 to 4 in one group",
+            "No, because 45 is odd",
+            "Yes, odds in one group",
+            "No, because 9 is odd"
           ],
-          "answer": "C",
-          "explanation": "2 + 3 + 7 = 12 is a multiple of 3, so 237 = 3 × 79."
+          "answer": "B",
+          "explanation": "Two equal sums would make an even total, but 45 is odd, so it cannot be done."
         },
         {
-          "question": "A school buys 1,026 chairs to place in equal rows of 9. Will any chairs be left over?",
+          "question": "How many 4-beat rhythms can be made from short (1-beat) and long (2-beat) syllables?",
           "options": [
-            "Yes, 1 is left over",
-            "Yes, 6 are left over",
-            "No, none are left over",
-            "Yes, 3 are left over"
+            "4",
+            "6",
+            "5",
+            "8"
           ],
           "answer": "C",
-          "explanation": "1 + 0 + 2 + 6 = 9, so 1,026 is divisible by 9 (1,026 = 9 × 114)."
+          "explanation": "They are SSSS, SSL, SLS, LSS and LL, which makes 5."
         },
         {
           "question": "Asha writes the numbers 1 to 10 and puts a + or − sign in front of each. Can the total be 0?",
@@ -34197,26 +34197,26 @@
           "explanation": "54 ÷ 4 = 13 remainder 2, so 2,754 is not divisible by 4."
         },
         {
-          "question": "Why does the digit-sum test for 9 work? Look at 432 = 4 × 100 + 3 × 10 + 2.",
+          "question": "Can you pay exactly ₹25 using only ₹2 and ₹4 coins?",
           "options": [
-            "432 is a square number",
-            "4, 3 and 2 are all small",
-            "100 = 99 + 1 and 10 = 9 + 1",
-            "100 and 10 are multiples of 9"
+            "Yes, with six ₹4 coins",
+            "Yes, with twelve ₹2 coins",
+            "Yes, with five ₹4 and three ₹2",
+            "No, any such total is even"
           ],
-          "answer": "C",
-          "explanation": "100 = 99 + 1 and 10 = 9 + 1, so 432 leaves the same remainder as 4 + 3 + 2 when divided by 9."
+          "answer": "D",
+          "explanation": "Every ₹2 or ₹4 coin is an even amount, and a sum of even numbers is always even, so ₹25 is impossible."
         },
         {
-          "question": "Which is the smallest 4-digit number divisible by 9?",
+          "question": "Which sum is odd?",
           "options": [
-            "1,000",
-            "1,008",
-            "1,009",
-            "1,017"
+            "13 + 27",
+            "22 + 36",
+            "15 + 35",
+            "14 + 29"
           ],
-          "answer": "B",
-          "explanation": "1 + 0 + 0 + 8 = 9; 1,000 to 1,007 have digit sums from 1 to 8."
+          "answer": "D",
+          "explanation": "even + odd is odd; the other sums are odd + odd or even + even, which are even."
         },
         {
           "question": "A number is divisible by 9. Which must also be true?",
@@ -34263,15 +34263,15 @@
           "explanation": "The last two digits ★4 must be a multiple of 4: 04, 24, 44, 64, 84 work, so the largest is 8."
         },
         {
-          "question": "Which number is divisible by 2, 3, 5 and 9?",
+          "question": "Arun says five odd numbers can add up to 30. Is he right?",
           "options": [
-            "1,175",
-            "1,140",
-            "1,170",
-            "1,180"
+            "Yes, if the numbers are large",
+            "No, the total must be odd",
+            "Yes, for example 6 × 5",
+            "No, it must be a multiple of 5"
           ],
-          "answer": "C",
-          "explanation": "It ends in 0 (so 2 and 5), and 1 + 1 + 7 + 0 = 9 (so 3 and 9)."
+          "answer": "B",
+          "explanation": "Four of the odd numbers make two even pairs; the fifth odd number makes the total odd, so it can never be 30."
         },
         {
           "question": "Ishaan picks any two even numbers and multiplies them. What is always true about the product?",
@@ -46742,29 +46742,29 @@
             "A rhombus"
           ],
           "answer": "B",
-          "explanation": "A quadrilateral with one pair of parallel sides is a trapezium."
+          "explanation": "With exactly one pair of parallel sides it is a trapezium; a parallelogram has two pairs."
         },
         {
-          "question": "What makes a quadrilateral concave?",
+          "question": "A quadrilateral has all four sides equal, but its angles are not right angles. What is it?",
           "options": [
-            "One interior angle is more than 180°",
-            "Two of its sides are parallel to each other",
-            "All of its angles are less than 90°",
-            "Its two diagonals are equal in length"
+            "A square",
+            "A rectangle",
+            "A rhombus",
+            "A shape with no parallel sides"
           ],
-          "answer": "A",
-          "explanation": "A concave quadrilateral has one reflex interior angle, so it 'caves in' at that corner."
+          "answer": "C",
+          "explanation": "Four equal sides make a rhombus; a square would also need right angles."
         },
         {
-          "question": "If you go around a convex quadrilateral, what do its four exterior angles (one at each corner) add up to?",
+          "question": "Two angles of a quadrilateral are right angles, and a third angle is 70°. What is the fourth angle?",
           "options": [
-            "360°",
-            "180°",
-            "720°",
-            "540°"
+            "70°",
+            "90°",
+            "20°",
+            "110°"
           ],
-          "answer": "A",
-          "explanation": "Each exterior angle is 180° minus the interior angle, so the total is 4 × 180° − 360° = 360°."
+          "answer": "D",
+          "explanation": "360° − 90° − 90° − 70° = 110°."
         },
         {
           "question": "In quadrilateral PQRS, ∠P = ∠Q = 80° and ∠R = 3∠S. Find ∠R.",
@@ -46844,26 +46844,26 @@
           "explanation": "A diagonal joins opposite corners, so the diagonals are AC and BD."
         },
         {
-          "question": "An interior angle of a quadrilateral is 115°. What is the exterior angle at that corner?",
+          "question": "Pooja measures the angles of a quadrilateral as 92°, 88°, 95° and 90°. What can you say?",
           "options": [
-            "115°",
-            "245°",
-            "65°",
-            "75°"
+            "It must be a rectangle",
+            "One measurement is wrong",
+            "It must be a parallelogram",
+            "It must be a kite"
           ],
-          "answer": "C",
-          "explanation": "Interior and exterior angles at a corner add to 180°, so 180° − 115° = 65°."
+          "answer": "B",
+          "explanation": "These add to 365°, but a quadrilateral's angles always add to 360°, so at least one reading is wrong."
         },
         {
-          "question": "Three exterior angles of a convex quadrilateral are 80°, 95° and 100°. What is the interior angle at the fourth corner?",
+          "question": "In quadrilateral PQRS, ∠P + ∠R = 180°. What is ∠Q + ∠S?",
           "options": [
-            "85°",
-            "100°",
-            "80°",
-            "95°"
+            "90°",
+            "270°",
+            "180°",
+            "360°"
           ],
-          "answer": "D",
-          "explanation": "The fourth exterior angle is 360° − 275° = 85°, so the interior angle is 180° − 85° = 95°."
+          "answer": "C",
+          "explanation": "All four angles add to 360°, so ∠Q + ∠S = 360° − 180° = 180°."
         },
         {
           "question": "What is the greatest number of obtuse angles a quadrilateral can have?",
@@ -46891,9 +46891,9 @@
           "question": "A quadrilateral has both pairs of opposite sides parallel. What is it called?",
           "options": [
             "A parallelogram",
-            "A trapezium",
             "A kite",
-            "A concave quadrilateral"
+            "A quadrilateral with no parallel sides",
+            "A shape with only one parallel pair"
           ],
           "answer": "A",
           "explanation": "A quadrilateral with two pairs of parallel sides is a parallelogram."
@@ -46910,18 +46910,18 @@
           "explanation": "∠A + ∠B = 360° − 150° = 210° and 3∠B = 210°, so ∠B = 70° and ∠A = 140°."
         },
         {
-          "question": "Which statement about a quadrilateral's angles is true?",
+          "question": "Can a quadrilateral have angles of 120°, 120°, 60° and 60°?",
           "options": [
-            "It can have at most one reflex angle",
-            "It can have two reflex angles",
-            "It must have at least one right angle",
-            "Its angles can add to 180°"
+            "Yes, they add to 360°",
+            "No, two angles are too big",
+            "No, all angles must differ",
+            "No, they add to 300°"
           ],
           "answer": "A",
-          "explanation": "Two reflex angles would already add to more than 360°, so at most one is possible."
+          "explanation": "120 + 120 + 60 + 60 = 360°, so such a quadrilateral exists (for example, a trapezium with equal slanting sides)."
         },
         {
-          "question": "In quadrilateral ABCD, diagonal AC is drawn. ∠ACB = 40° and ∠ACD = 60°. Find ∠BCD.",
+          "question": "In convex quadrilateral ABCD, diagonal AC is drawn. ∠ACB = 40° and ∠ACD = 60°. Find ∠BCD.",
           "options": [
             "20°",
             "100°",
@@ -49464,76 +49464,76 @@
     },
     {
       "week": 21,
-      "topic": "Algebra - Using Identities to Factorise and Simplify",
+      "topic": "Algebra - Identities for Mental Maths and Patterns",
       "questions": [
         {
-          "question": "Factorise x² − 49.",
+          "question": "Ishita knows that 34 × 26 = 884. If both numbers are increased by 1, by how much does the product increase?",
           "options": [
-            "(x − 7)²",
-            "(x + 7)²",
-            "(x + 7)(x − 7)",
-            "(x − 49)(x + 1)"
-          ],
-          "answer": "C",
-          "explanation": "x² − 49 = x² − 7², a difference of two squares."
-        },
-        {
-          "question": "Factorise x² + 10x + 25.",
-          "options": [
-            "(x + 5)(x − 5)",
-            "(x + 10)(x + 2.5)",
-            "(x + 5)²",
-            "(x + 25)²"
-          ],
-          "answer": "C",
-          "explanation": "x² + 2 × x × 5 + 5² = (x + 5)²."
-        },
-        {
-          "question": "Factorise 9y² − 12y + 4.",
-          "options": [
-            "(3y + 2)²",
-            "(3y + 2)(3y − 2)",
-            "(9y − 2)²",
-            "(3y − 2)²"
-          ],
-          "answer": "D",
-          "explanation": "(3y)² − 2 × 3y × 2 + 2² = (3y − 2)²."
-        },
-        {
-          "question": "Factorise 4a² − 25b².",
-          "options": [
-            "(2a + 5b)(2a − 5b)",
-            "(2a − 5b)²",
-            "(4a + 25b)(a − b)",
-            "(2a + 5b)²"
-          ],
-          "answer": "A",
-          "explanation": "4a² − 25b² = (2a)² − (5b)²."
-        },
-        {
-          "question": "Factorise 6x² + 9x by taking out the highest common factor.",
-          "options": [
-            "3(2x² + 3x)",
-            "3x(2x + 3)",
-            "x(6x + 9)",
-            "6x(x + 9)"
+            "60",
+            "61",
+            "2",
+            "62"
           ],
           "answer": "B",
-          "explanation": "The HCF of 6x² and 9x is 3x, leaving 2x + 3."
+          "explanation": "(a + 1)(b + 1) = ab + a + b + 1, so the increase is 34 + 26 + 1 = 61. Check: 35 × 27 = 945 = 884 + 61."
         },
         {
-          "question": "Factorise x² + 9x + 20.",
+          "question": "From a square of side a, two strips of a × b are cut away along two sides. They overlap in a b × b square, so that square is added back once. The square left has side (a − b). Which identity does this show?",
           "options": [
-            "(x + 2)(x + 10)",
-            "(x + 1)(x + 20)",
-            "(x + 4)(x + 5)",
-            "(x + 9)(x + 20)"
+            "(a + b)² = a² + 2ab + b²",
+            "(a + b)(a − b) = a² − b²",
+            "(a − b)² = a² − 2ab + b²",
+            "a(b + c) = ab + ac"
           ],
           "answer": "C",
-          "explanation": "We need two numbers with product 20 and sum 9: 4 and 5."
+          "explanation": "Remaining area = a² − ab − ab + b² = a² − 2ab + b², and it is a square of side (a − b), so (a − b)² = a² − 2ab + b²."
         },
         {
-          "question": "Find 87² − 13² by factorising.",
+          "question": "Sridharacharya's method uses a² = (a + b)(a − b) + b². With a = 96 and b = 4, what is 96²?",
+          "options": [
+            "9200",
+            "9216",
+            "9232",
+            "9184"
+          ],
+          "answer": "B",
+          "explanation": "96² = (96 + 4)(96 − 4) + 4² = 100 × 92 + 16 = 9200 + 16 = 9216."
+        },
+        {
+          "question": "Which of these writes 100 as a difference of two squares?",
+          "options": [
+            "50² − 2²",
+            "11² − 1²",
+            "26² − 24²",
+            "15² − 5²"
+          ],
+          "answer": "C",
+          "explanation": "26² − 24² = (26 + 24)(26 − 24) = 50 × 2 = 100. The others give 2496, 120 and 200."
+        },
+        {
+          "question": "In the product ab, a is decreased by 3 and b is decreased by 4. Which expression gives the new product?",
+          "options": [
+            "ab − 4a − 3b + 12",
+            "ab − 3a − 4b + 12",
+            "ab − 4a − 3b − 12",
+            "ab − 12"
+          ],
+          "answer": "A",
+          "explanation": "(a − 3)(b − 4) = ab − 4a − 3b + (−3)(−4) = ab − 4a − 3b + 12. Note a is multiplied by −4 and b by −3."
+        },
+        {
+          "question": "In a dot pattern, Step k has k² + 2k dots. How many dots are there in Step 15?",
+          "options": [
+            "225",
+            "240",
+            "255",
+            "257"
+          ],
+          "answer": "C",
+          "explanation": "15² + 2 × 15 = 225 + 30 = 255. Check with (k + 1)² − 1: 16² − 1 = 256 − 1 = 255."
+        },
+        {
+          "question": "Find 87² − 13² using an identity.",
           "options": [
             "5,600",
             "7,569",
@@ -49544,70 +49544,70 @@
           "explanation": "87² − 13² = (87 + 13)(87 − 13) = 100 × 74 = 7,400."
         },
         {
-          "question": "Simplify (x² − 9) ÷ (x − 3).",
+          "question": "Meena knows 40 × 25 = 1000. Using (a + 1)(b − 1) = ab + b − a − 1, what is 41 × 24?",
           "options": [
-            "x − 3",
-            "x + 6",
-            "x + 3",
-            "x² − 3"
-          ],
-          "answer": "C",
-          "explanation": "x² − 9 = (x + 3)(x − 3), and the (x − 3) cancels."
-        },
-        {
-          "question": "Factorise 2x² − 18 completely.",
-          "options": [
-            "2(x − 3)²",
-            "2(x + 3)(x − 3)",
-            "(2x + 3)(x − 6)",
-            "2(x² − 9)"
+            "1016",
+            "984",
+            "999",
+            "966"
           ],
           "answer": "B",
-          "explanation": "Take out 2 first: 2(x² − 9), then factorise x² − 9 = (x + 3)(x − 3)."
+          "explanation": "41 × 24 = 1000 + 25 − 40 − 1 = 984. Check: 41 × 24 = 820 + 164 = 984."
         },
         {
-          "question": "Sona writes x² + 9 = (x + 3)(x − 3). Why is this wrong?",
+          "question": "Taking a = 60 and b = 1, which expression gives 59 × 61 directly?",
           "options": [
-            "(x + 3)(x − 3) = x² − 9, not x² + 9",
-            "(x + 3)(x − 3) = x² + 6x + 9",
-            "It should be (x + 9)(x − 1)",
-            "It should be (x + 3)² instead"
-          ],
-          "answer": "A",
-          "explanation": "A difference of squares has a minus sign; x² + 9 cannot be factorised this way."
-        },
-        {
-          "question": "A rectangle has area (x² + 8x + 15) cm² and one side (x + 3) cm. What is the other side?",
-          "options": [
-            "(x + 12) cm",
-            "(x + 5) cm",
-            "(x + 8) cm",
-            "(x + 15) cm"
-          ],
-          "answer": "B",
-          "explanation": "x² + 8x + 15 = (x + 3)(x + 5), so the other side is x + 5."
-        },
-        {
-          "question": "Which of these is a perfect square?",
-          "options": [
-            "x² − 14x − 49",
-            "x² + 7x + 49",
-            "x² − 14x + 49",
-            "x² + 49"
-          ],
-          "answer": "C",
-          "explanation": "x² − 14x + 49 = (x − 7)², since 2 × 7 = 14 and 7² = 49."
-        },
-        {
-          "question": "Factorise a³ − ab² completely.",
-          "options": [
-            "a(a − b)²",
-            "(a² + b)(a − b)",
-            "a(a² − b²)",
-            "a(a + b)(a − b)"
+            "(a − b)²",
+            "(a + 1)(b + 1)",
+            "(a + b)²",
+            "(a + b)(a − b)"
           ],
           "answer": "D",
-          "explanation": "Take out a: a(a² − b²), then a² − b² = (a + b)(a − b)."
+          "explanation": "59 × 61 = (60 + 1)(60 − 1) = 60² − 1² = 3600 − 1 = 3599. (a − b)² gives 59², (a + b)² gives 61² and (a + 1)(b + 1) gives 61 × 2."
+        },
+        {
+          "question": "A rectangle with sides (a + m) and (b + n) is split into four smaller rectangles. What are the areas of the four parts?",
+          "options": [
+            "a + b, a + n, m + b, m + n",
+            "ab, an, mb, mn",
+            "a², b², m², n²",
+            "ab, am, bn, mn"
+          ],
+          "answer": "B",
+          "explanation": "Each part has one side from (a + m) and one from (b + n), giving ab, an, mb and mn. Their sum is (a + m)(b + n)."
+        },
+        {
+          "question": "Asha simplifies y + 2(y + 2) as (y + 2)² = y² + 4y + 4. What is the correct simplification?",
+          "options": [
+            "y² + 4y + 4",
+            "3y + 2",
+            "3y + 4",
+            "2y² + 4y"
+          ],
+          "answer": "C",
+          "explanation": "Only the bracket is multiplied by 2: y + 2y + 4 = 3y + 4. Asha wrongly treated (y + 2) as a factor of the whole expression."
+        },
+        {
+          "question": "Use (a + b)² with a = 10 and b = 0.5 to find 10.5².",
+          "options": [
+            "110.25",
+            "100.25",
+            "105.25",
+            "110.5"
+          ],
+          "answer": "A",
+          "explanation": "10.5² = 10² + 2 × 10 × 0.5 + 0.5² = 100 + 10 + 0.25 = 110.25."
+        },
+        {
+          "question": "Four identical rectangles, each 8 cm × 3 cm, are placed around a square hole to form a big square of side 11 cm. What is the area of the hole?",
+          "options": [
+            "96 cm²",
+            "25 cm²",
+            "121 cm²",
+            "64 cm²"
+          ],
+          "answer": "B",
+          "explanation": "Hole = 11² − 4 × (8 × 3) = 121 − 96 = 25 cm². This matches (8 − 3)² = 5² = 25, since (m + n)² − 4mn = (n − m)²."
         },
         {
           "question": "Simplify (a + b)² − 4ab.",
@@ -49632,7 +49632,7 @@
           "explanation": "x² + 2xy + y² = (x + y)² = 50² = 2,500."
         },
         {
-          "question": "Find 7.5² − 2.5² by factorising.",
+          "question": "Find 7.5² − 2.5² using an identity.",
           "options": [
             "25",
             "56.25",
@@ -49643,48 +49643,48 @@
           "explanation": "(7.5 + 2.5)(7.5 − 2.5) = 10 × 5 = 50."
         },
         {
-          "question": "Factorise p⁴ − 81 completely.",
+          "question": "Students describe the same dot pattern in different ways. Which expression is NOT equal to k² + 2k?",
           "options": [
-            "(p² + 9)(p + 3)(p − 3)",
-            "(p² − 9)²",
-            "(p + 3)²(p − 3)²",
-            "(p² + 9)(p² + 9)"
+            "(k + 1)² − 1",
+            "k(k + 2)",
+            "(k + 2)² − 2",
+            "k(k + 1) + k"
           ],
-          "answer": "A",
-          "explanation": "p⁴ − 81 = (p² + 9)(p² − 9) = (p² + 9)(p + 3)(p − 3)."
+          "answer": "C",
+          "explanation": "(k + 2)² − 2 = k² + 4k + 4 − 2 = k² + 4k + 2. The other three all expand to k² + 2k."
         },
         {
-          "question": "Factorise x² − 2x − 15.",
+          "question": "A rectangular vegetable plot is 30 m long and 20 m wide. Its length is increased by 3 m and its width is decreased by 2 m. How does its area change?",
           "options": [
-            "(x + 5)(x − 3)",
-            "(x − 5)(x + 3)",
-            "(x − 15)(x + 1)",
-            "(x − 5)(x − 3)"
+            "It increases by 6 m²",
+            "It decreases by 6 m²",
+            "It stays the same",
+            "It increases by 1 m²"
           ],
           "answer": "B",
-          "explanation": "We need two numbers with product −15 and sum −2: −5 and 3."
+          "explanation": "(30 + 3)(20 − 2) = 600 − 2 × 30 + 3 × 20 − 6 = 594 m², which is 6 m² less than 600 m². Check: 33 × 18 = 594."
         },
         {
-          "question": "A square plot has area (x² + 12x + 36) m². If x = 14, what is the perimeter of the plot?",
+          "question": "Using 2(a² + b²) = (a + b)² + (a − b)², write 2 × (7² + 4²) as a sum of two squares.",
           "options": [
-            "20 m",
-            "80 m",
-            "400 m",
-            "56 m"
+            "14² + 8²",
+            "10² + 4²",
+            "11² + 3²",
+            "11² + 4²"
           ],
-          "answer": "B",
-          "explanation": "x² + 12x + 36 = (x + 6)², so each side is 20 m and the perimeter is 4 × 20 = 80 m."
+          "answer": "C",
+          "explanation": "With a = 7 and b = 4: (7 + 4)² + (7 − 4)² = 11² + 3² = 121 + 9 = 130, and 2 × (49 + 16) = 130."
         },
         {
-          "question": "Simplify (5x² − 20) ÷ (x + 2).",
+          "question": "A quick trick says 65² = (6 × 7) hundreds + 25 = 4225. Which expansion explains why this works for every number ending in 5?",
           "options": [
-            "5x + 10",
-            "5x − 10",
-            "5x − 2",
-            "x − 2"
+            "(10n + 5)² = 100n² + 25",
+            "(10n + 5)² = 100n(n + 1) + 25",
+            "(n + 5)² = n² + 25",
+            "(10n + 5)² = 10n(n + 1) + 25"
           ],
           "answer": "B",
-          "explanation": "5x² − 20 = 5(x + 2)(x − 2), so dividing by (x + 2) leaves 5(x − 2) = 5x − 10."
+          "explanation": "(10n + 5)² = 100n² + 100n + 25 = 100n(n + 1) + 25. For 65, n = 6 gives 100 × 42 + 25 = 4225."
         },
         {
           "question": "For an odd number n, why is n² − 1 always the product of two consecutive even numbers?",
@@ -49709,37 +49709,37 @@
           "explanation": "(4x + 3y)(4x − 3y) = (4x)² − (3y)² = 16x² − 9y²."
         },
         {
-          "question": "Factorise ab + ac + 2b + 2c by grouping.",
+          "question": "Step n of a tile pattern is an (n + 2) × (n + 2) square of tiles with an n × n square removed from the middle. How many tiles are in Step n?",
           "options": [
-            "(a + b)(2 + c)",
-            "(a + c)(b + 2)",
-            "(a + 2)(b + c)",
-            "2a(b + c)"
+            "4n",
+            "4n + 2",
+            "4n + 4",
+            "2n + 4"
           ],
           "answer": "C",
-          "explanation": "a(b + c) + 2(b + c) = (a + 2)(b + c)."
+          "explanation": "(n + 2)² − n² = n² + 4n + 4 − n² = 4n + 4. Check Step 1: 3 × 3 − 1 = 8 = 4 + 4."
         },
         {
-          "question": "Divide (x² + 11x + 30) by (x + 5).",
+          "question": "If (a + b)² = 81 and (a − b)² = 25, what is a² + b²?",
           "options": [
-            "x + 5",
-            "x + 11",
-            "x + 6",
-            "x + 25"
+            "53",
+            "106",
+            "56",
+            "28"
           ],
-          "answer": "C",
-          "explanation": "x² + 11x + 30 = (x + 5)(x + 6), so the quotient is x + 6."
+          "answer": "A",
+          "explanation": "(a + b)² + (a − b)² = 2(a² + b²), so 2(a² + b²) = 81 + 25 = 106 and a² + b² = 53."
         },
         {
-          "question": "What is the complete factorisation of 2a² + 4ab + 2b²?",
+          "question": "Which of these simplifications is correct?",
           "options": [
-            "(2a + 2b)²",
-            "2(a + 2b)²",
-            "2(a² + b)²",
-            "2(a + b)²"
+            "(5m + 6n)² = 25m² + 36n²",
+            "2(x − 1) + 3(x + 4) = 5x + 3",
+            "−3p(−5p + 2q) = p − 2q",
+            "(−q + 2)² = q² − 4q + 4"
           ],
           "answer": "D",
-          "explanation": "Take out 2: 2(a² + 2ab + b²) = 2(a + b)²."
+          "explanation": "(−q + 2)² = q² + 2 × (−q) × 2 + 4 = q² − 4q + 4. The others should be 25m² + 60mn + 36n², 5x + 10 and 15p² − 6pq."
         }
       ]
     },
@@ -56489,95 +56489,95 @@
     },
     {
       "week": 46,
-      "topic": "Area - Circles, Paths and Borders",
+      "topic": "Area - Paths, Borders and Composite Shapes",
       "questions": [
         {
-          "question": "Which formula gives the circumference of a circle of radius r?",
+          "question": "A rectangular park is l m long and b m wide. A path w m wide runs all round it on the outside. Which expression gives the area of the path?",
           "options": [
-            "πr²",
-            "2πr",
-            "πr",
-            "2πr²"
+            "2w(l + b)",
+            "2w(l + b) + 4w²",
+            "w(l + b) + w²",
+            "(l + w)(b + w) − lb"
           ],
           "answer": "B",
-          "explanation": "Circumference = π × diameter = 2πr."
+          "explanation": "Path = (l + 2w)(b + 2w) − lb = lb + 2wl + 2wb + 4w² − lb = 2w(l + b) + 4w²."
         },
         {
-          "question": "Which formula gives the area of a circle of radius r?",
+          "question": "Kavya finds the area of a 2 m wide path all round the outside of a 15 m × 10 m garden as 2 × (15 + 10) × 2 = 100 m². What is wrong?",
           "options": [
-            "2πr",
-            "πd²",
-            "πr²",
-            "2πr²"
+            "She missed 4 corner squares; it is 116 m²",
+            "Nothing; 100 m² is the right answer",
+            "She missed the garden; it is 250 m²",
+            "She found half the path; it is 200 m²"
+          ],
+          "answer": "A",
+          "explanation": "Outer rectangle = 19 m × 14 m = 266 m², so path = 266 − 150 = 116 m². Her strips leave out the four 2 m × 2 m corners (16 m²)."
+        },
+        {
+          "question": "A path 1 m wide runs all round the outside of a square garden. The area of the path is 44 m². What is the side of the garden?",
+          "options": [
+            "11 m",
+            "22 m",
+            "12 m",
+            "10 m"
+          ],
+          "answer": "D",
+          "explanation": "Path = (s + 2)² − s² = 4s + 4 = 44, so 4s = 40 and s = 10 m. Check: 12² − 10² = 144 − 100 = 44."
+        },
+        {
+          "question": "A rectangular park stays fixed inside a larger rectangle ABCD, and ABCD is slid to a new position that still contains the park. What happens to the area of the path between them?",
+          "options": [
+            "It increases",
+            "It stays the same",
+            "It decreases",
+            "It cannot be found"
+          ],
+          "answer": "B",
+          "explanation": "Path area = area of ABCD − area of the park. Neither rectangle changes size, so the path area stays the same even if the path becomes uneven."
+        },
+        {
+          "question": "A 24 m × 12 m lawn sits inside a school ground. The strips around it are 2 m and 4 m wide on the left and right, and 3 m and 5 m wide at the top and bottom. What area of the ground is not lawn?",
+          "options": [
+            "288 m²",
+            "240 m²",
+            "600 m²",
+            "312 m²"
+          ],
+          "answer": "D",
+          "explanation": "Ground = (24 + 2 + 4) × (12 + 3 + 5) = 30 × 20 = 600 m². Lawn = 24 × 12 = 288 m², so 600 − 288 = 312 m²."
+        },
+        {
+          "question": "A path of equal width runs along the inside edges of a square ground of side 40 m. The area left inside the path is 1296 m². How wide is the path?",
+          "options": [
+            "2 m",
+            "4 m",
+            "1 m",
+            "3 m"
+          ],
+          "answer": "A",
+          "explanation": "1296 = 36², so the inner square has side 36 m. 40 − 2w = 36 gives w = 2 m (the path is on both sides)."
+        },
+        {
+          "question": "A path 1 m wide is laid all round the outside of a 6 m × 4 m stage using square tiles of side 25 cm. How many tiles are needed?",
+          "options": [
+            "96",
+            "192",
+            "384",
+            "240"
           ],
           "answer": "C",
-          "explanation": "The area of a circle is π times the square of its radius."
+          "explanation": "Path = 8 × 6 − 6 × 4 = 48 − 24 = 24 m². Each tile is 0.25 × 0.25 = 0.0625 m², so 24 ÷ 0.0625 = 384 tiles."
         },
         {
-          "question": "Find the circumference of a circle of radius 7 cm. (Take π = 22/7.)",
+          "question": "Lawn 20 m × 10 m. Path P is 2 m wide all round its outside. Path Q is two 2 m wide roads crossing the lawn, parallel to its sides. Which path has more area?",
           "options": [
-            "22 cm",
-            "154 cm",
-            "88 cm",
-            "44 cm"
-          ],
-          "answer": "D",
-          "explanation": "2 × 22/7 × 7 = 44 cm."
-        },
-        {
-          "question": "Find the area of a circle of radius 14 cm. (Take π = 22/7.)",
-          "options": [
-            "88 cm²",
-            "616 cm²",
-            "1232 cm²",
-            "2464 cm²"
+            "P, by 76 m²",
+            "P, by 80 m²",
+            "Q, by 80 m²",
+            "Both are equal"
           ],
           "answer": "B",
-          "explanation": "22/7 × 14 × 14 = 616 cm²."
-        },
-        {
-          "question": "Find the area of a circle of diameter 10 cm. (Take π = 3.14.)",
-          "options": [
-            "314 cm²",
-            "78.5 cm²",
-            "31.4 cm²",
-            "15.7 cm²"
-          ],
-          "answer": "B",
-          "explanation": "r = 5 cm, so area = 3.14 × 25 = 78.5 cm²."
-        },
-        {
-          "question": "A bicycle wheel has diameter 70 cm. How many complete turns does it make to travel 1.1 km? (Take π = 22/7.)",
-          "options": [
-            "500",
-            "250",
-            "1000",
-            "5000"
-          ],
-          "answer": "A",
-          "explanation": "One turn = 22/7 × 70 = 220 cm = 2.2 m, so 1100 ÷ 2.2 = 500 turns."
-        },
-        {
-          "question": "The circumference of a circle is 88 cm. Find its radius. (Take π = 22/7.)",
-          "options": [
-            "14 cm",
-            "28 cm",
-            "7 cm",
-            "44 cm"
-          ],
-          "answer": "A",
-          "explanation": "2 × 22/7 × r = 88 gives r = 88 × 7 ÷ 44 = 14 cm."
-        },
-        {
-          "question": "A circular plate has circumference 44 cm. Find its area. (Take π = 22/7.)",
-          "options": [
-            "616 cm²",
-            "308 cm²",
-            "77 cm²",
-            "154 cm²"
-          ],
-          "answer": "D",
-          "explanation": "2πr = 44 gives r = 7 cm, so area = 22/7 × 49 = 154 cm²."
+          "explanation": "P = 24 × 14 − 200 = 136 m². Q = 20 × 2 + 10 × 2 − 2 × 2 = 56 m². P is larger by 136 − 56 = 80 m²."
         },
         {
           "question": "A park is 40 m × 25 m. A path 2.5 m wide runs all round it on the outside. Find the area of the path.",
@@ -56624,125 +56624,125 @@
           "explanation": "Outer size 25 × 20 = 500 cm²; frame = 500 − 300 = 200 cm²."
         },
         {
-          "question": "A circular garden of radius 14 m has a path 7 m wide all round it. Find the area of the path. (Take π = 22/7.)",
+          "question": "A 14 m × 12 m plot has a 2 m wide path along its length and a 1.5 m wide path along its width, crossing in the middle. What area is left for planting?",
           "options": [
-            "154 m²",
-            "1386 m²",
-            "770 m²",
-            "616 m²"
+            "122 m²",
+            "128 m²",
+            "140 m²",
+            "125 m²"
+          ],
+          "answer": "D",
+          "explanation": "Paths = 14 × 2 + 12 × 1.5 − 2 × 1.5 = 28 + 18 − 3 = 43 m² (the overlap is counted once). Planting area = 168 − 43 = 125 m²."
+        },
+        {
+          "question": "A 12 cm × 5 cm rectangle is cut along a slanting line from one corner, and the triangle is moved to the other end to form a parallelogram. What is the parallelogram's area?",
+          "options": [
+            "60 cm², the same as before",
+            "More than 60 cm²",
+            "30 cm², half the rectangle",
+            "It depends on the slant"
+          ],
+          "answer": "A",
+          "explanation": "Cutting and moving a piece does not change the total area, so it is still 12 × 5 = 60 cm². This is why a parallelogram's area is base × height."
+        },
+        {
+          "question": "A parallelogram has sides 12 cm and 9 cm. The height on the 12 cm side is 6 cm. What is the height on the 9 cm side?",
+          "options": [
+            "4.5 cm",
+            "8 cm",
+            "6 cm",
+            "12 cm"
+          ],
+          "answer": "B",
+          "explanation": "Area = 12 × 6 = 72 cm². Using the 9 cm side as base, height = 72 ÷ 9 = 8 cm."
+        },
+        {
+          "question": "A parallelogram-shaped plot has base 40 m and height 15 m. A path along one diagonal splits it into two triangles. What is the area of each triangle?",
+          "options": [
+            "600 m²",
+            "150 m²",
+            "300 m²",
+            "400 m²"
           ],
           "answer": "C",
-          "explanation": "Outer radius 21 m: area = 22/7 × (21² − 14²) = 22/7 × 245 = 770 m²."
+          "explanation": "Parallelogram = 40 × 15 = 600 m². A diagonal splits it into two equal triangles of 600 ÷ 2 = 300 m² each."
         },
         {
-          "question": "A ring is formed between two circles with the same centre and radii 10 cm and 6 cm. Find the area of the ring. (Take π = 3.14.)",
+          "question": "Triangles ABC and DBC share the base BC = 10 cm. Points A and D lie on a line parallel to BC, 6 cm away from it. Which is true?",
           "options": [
-            "200.96 cm²",
-            "50.24 cm²",
-            "113.04 cm²",
-            "314 cm²"
-          ],
-          "answer": "A",
-          "explanation": "3.14 × (10² − 6²) = 3.14 × 64 = 200.96 cm²."
-        },
-        {
-          "question": "If the radius of a circle is doubled, what happens to its area?",
-          "options": [
-            "It doubles",
-            "It becomes 8 times",
-            "It stays the same",
-            "It becomes 4 times"
+            "ABC is larger as it is taller",
+            "DBC is larger as it slants more",
+            "They cannot be compared",
+            "Both have area 30 cm²"
           ],
           "answer": "D",
-          "explanation": "π(2r)² = 4πr², so the area is multiplied by 4."
+          "explanation": "Both triangles have base 10 cm and the same height 6 cm, so each has area ½ × 10 × 6 = 30 cm²."
         },
         {
-          "question": "The radius of a circle is tripled. Which statement is true?",
+          "question": "A triangle is drawn in a 10 cm × 6 cm rectangle, with one side along the 10 cm side and its third vertex on the opposite side. What is its area?",
           "options": [
-            "Circumference triples and area becomes 9 times",
-            "Both circumference and area triple",
-            "Circumference becomes 9 times and area triples",
-            "Both become 9 times"
+            "30 cm²",
+            "60 cm²",
+            "15 cm²",
+            "20 cm²"
           ],
           "answer": "A",
-          "explanation": "2π(3r) = 3 × 2πr, while π(3r)² = 9πr²."
+          "explanation": "Its base is 10 cm and its height is the 6 cm width, so area = ½ × 10 × 6 = 30 cm², half the rectangle."
         },
         {
-          "question": "Sana finds the area of a circle of diameter 14 cm as 22/7 × 14 × 14 = 616 cm². What is the correct area? (Take π = 22/7.)",
+          "question": "A triangular corner of a farm has a base of 24 m along the road and an area of 180 m². What is its height from the road?",
           "options": [
-            "616 cm²",
-            "308 cm²",
-            "44 cm²",
-            "154 cm²"
-          ],
-          "answer": "D",
-          "explanation": "She used the diameter instead of the radius; with r = 7 cm, area = 22/7 × 49 = 154 cm²."
-        },
-        {
-          "question": "Find the perimeter of a semicircle of radius 7 cm, including its straight edge. (Take π = 22/7.)",
-          "options": [
-            "36 cm",
-            "22 cm",
-            "29 cm",
-            "44 cm"
-          ],
-          "answer": "A",
-          "explanation": "Curved part = ½ × 44 = 22 cm, plus diameter 14 cm, gives 36 cm."
-        },
-        {
-          "question": "A square tile of side 14 cm has a quarter circle of radius 7 cm painted at each corner. Find the unpainted area. (Take π = 22/7.)",
-          "options": [
-            "154 cm²",
-            "157.5 cm²",
-            "56 cm²",
-            "42 cm²"
-          ],
-          "answer": "D",
-          "explanation": "Four quarter circles make one circle of area 22/7 × 49 = 154 cm²; 196 − 154 = 42 cm²."
-        },
-        {
-          "question": "A running track has two straight parts of 100 m and two semicircular ends of diameter 70 m. How long is one lap along the inner edge? (Take π = 22/7.)",
-          "options": [
-            "340 m",
-            "420 m",
-            "640 m",
-            "310 m"
+            "7.5 m",
+            "15 m",
+            "30 m",
+            "12 m"
           ],
           "answer": "B",
-          "explanation": "The two semicircles make one circle of circumference 22/7 × 70 = 220 m; 200 + 220 = 420 m."
+          "explanation": "½ × 24 × h = 180, so 12h = 180 and h = 15 m."
         },
         {
-          "question": "The minute hand of a tower clock is 21 cm long. How far does its tip travel in one hour? (Take π = 22/7.)",
+          "question": "A rhombus flower bed is made by joining the midpoints of the sides of a 12 m × 8 m garden. Grass is grown in the four corner triangles. What is the area of the grass?",
           "options": [
-            "66 cm",
-            "132 cm",
-            "1386 cm",
-            "264 cm"
-          ],
-          "answer": "B",
-          "explanation": "In one hour the tip goes once round: 2 × 22/7 × 21 = 132 cm."
-        },
-        {
-          "question": "Which statement about circles is true?",
-          "options": [
-            "Circumference ÷ radius is exactly 3",
-            "Circumference ÷ diameter is the same for every circle",
-            "Area ÷ radius is the same for every circle",
-            "Circumference ÷ diameter is larger for bigger circles"
-          ],
-          "answer": "B",
-          "explanation": "For every circle, C ÷ d equals π, which is a little more than 3."
-        },
-        {
-          "question": "A circle just touches all four sides of a square of side 20 cm. Find the area inside the square but outside the circle. (Take π = 3.14.)",
-          "options": [
-            "314 cm²",
-            "274.4 cm²",
-            "86 cm²",
-            "200 cm²"
+            "24 m²",
+            "96 m²",
+            "48 m²",
+            "72 m²"
           ],
           "answer": "C",
-          "explanation": "The radius is 10 cm, so circle = 314 cm²; 400 − 314 = 86 cm²."
+          "explanation": "The rhombus has diagonals 12 m and 8 m, so its area is ½ × 12 × 8 = 48 m². Grass = 96 − 48 = 48 m²."
+        },
+        {
+          "question": "A rhombus-shaped garden has diagonals 30 m and 16 m. In its middle is a rhombus pond with diagonals 15 m and 8 m. What area is left around the pond?",
+          "options": [
+            "120 m²",
+            "60 m²",
+            "200 m²",
+            "180 m²"
+          ],
+          "answer": "D",
+          "explanation": "Garden = ½ × 30 × 16 = 240 m². Pond = ½ × 15 × 8 = 60 m². Area left = 240 − 60 = 180 m²."
+        },
+        {
+          "question": "A hexagon rangoli is split along a 1.2 m diagonal into two identical trapeziums, each with parallel sides 1.2 m and 0.6 m and height 0.5 m. What is its area?",
+          "options": [
+            "0.45 m²",
+            "0.9 m²",
+            "1.8 m²",
+            "0.72 m²"
+          ],
+          "answer": "B",
+          "explanation": "Each trapezium = ½ × (1.2 + 0.6) × 0.5 = 0.45 m². Two of them make 0.9 m²."
+        },
+        {
+          "question": "Which shape has the largest area?",
+          "options": [
+            "Rhombus, diagonals 10 cm and 8 cm",
+            "Triangle, base 12 cm, height 6 cm",
+            "Parallelogram, base 6 cm, height 7 cm",
+            "Trapezium, parallel sides 4 cm and 7 cm, height 6 cm"
+          ],
+          "answer": "C",
+          "explanation": "Areas: rhombus ½ × 10 × 8 = 40, triangle ½ × 12 × 6 = 36, parallelogram 6 × 7 = 42, trapezium ½ × 11 × 6 = 33 (cm²). The parallelogram is largest."
         },
         {
           "question": "A room is 8 m × 6 m. A carpet is laid leaving a strip of floor 0.5 m wide uncovered all round. What area of floor is uncovered?",
@@ -56756,15 +56756,15 @@
           "explanation": "Carpet is 7 × 5 = 35 m², so uncovered floor = 48 − 35 = 13 m²."
         },
         {
-          "question": "A circular pond of radius 3.5 m is fenced with two rounds of wire. Wire costs ₹5 per metre. Find the cost. (Take π = 22/7.)",
+          "question": "A gate panel is a trapezium with parallel sides 1.5 m and 1.1 m and height 1 m. It has a 0.6 m × 0.4 m rectangular opening. What area must be painted?",
           "options": [
-            "₹110",
-            "₹220",
-            "₹385",
-            "₹440"
+            "1.06 m²",
+            "1.3 m²",
+            "1.54 m²",
+            "2.36 m²"
           ],
-          "answer": "B",
-          "explanation": "One round = 2 × 22/7 × 3.5 = 22 m; two rounds = 44 m, costing 44 × ₹5 = ₹220."
+          "answer": "A",
+          "explanation": "Trapezium = ½ × (1.5 + 1.1) × 1 = 1.3 m². Opening = 0.6 × 0.4 = 0.24 m². Painted area = 1.3 − 0.24 = 1.06 m²."
         }
       ]
     },
