@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import ProgressMark from "@/components/ProgressMark";
 import ClassroomShare from "@/components/ClassroomShare";
 import PrintPlanButton from "@/components/PrintPlanButton";
-import { BUNDLES, getBundle, weekLabel, totalQuestions, type RevisionBundle } from "@/data/board-revision";
+import { BUNDLES, getBundle, weekLabel, totalQuestions, thirtyDayPlan, CRASH_STUDY_DAYS, type RevisionBundle } from "@/data/board-revision";
 import { fitDescription } from "@/lib/meta";
 
 const SITE = "https://www.thepractiseground.in";
@@ -58,6 +58,15 @@ export default async function BundlePage({ params }: Props) {
   b.plan.forEach((p, i) =>
     p.chapters.forEach((n) => (chapterByName[n]?.revisions ?? []).forEach((r) => revisionWeekOf.set(r, i))),
   );
+
+  const days = thirtyDayPlan(b);
+  const weekLinks = (weeks: number[]) =>
+    weeks.map((w, j) => (
+      <span key={w}>
+        {j > 0 && ", "}
+        <Link href={`${b.base}/${w}`} className="text-brand-orange font-semibold hover:underline">{w}</Link>
+      </span>
+    ));
 
   const jsonLd = [
     {
@@ -115,6 +124,7 @@ export default async function BundlePage({ params }: Props) {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#plan" className="bg-brand-orange hover:bg-orange-600 text-white font-bold px-5 py-2.5 rounded-xl">6-week plan</a>
+            <a href="#plan-30" className="bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-2.5 rounded-xl">Only 30 days left?</a>
             <a href="#chapters" className="bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-2.5 rounded-xl">Chapter-wise quizzes</a>
             <a href="#papers" className="bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-2.5 rounded-xl">Practice papers</a>
             <ClassroomShare
@@ -165,6 +175,45 @@ export default async function BundlePage({ params }: Props) {
                   ☐ {b.finalWeeks.length > 1 ? "Practice papers" : "Final paper"}: {b.finalWeeks.join(" and ")} &nbsp; ☐ Retake any quiz where you scored under 70% &nbsp; ☐ Re-read your notes on the chapters you found hardest
                 </p>
               </li>
+            </ol>
+            <p className="text-xs text-gray-500 mt-5">
+              Quiz numbers are week numbers on {SITE.replace("https://", "")}{b.base}. Free practice from The Practise Ground.
+            </p>
+          </div>
+        </section>
+
+        {/* 30-day plan */}
+        <section id="plan-30" className="scroll-mt-20">
+          <div id="print-plan-30" className="bg-white border border-gray-200 rounded-2xl p-5 sm:p-7">
+            <div className="flex flex-wrap items-start justify-between gap-4 mb-4">
+              <div>
+                <h2 className="text-2xl sm:text-3xl font-bold text-brand-navy">Only 30 days left? A 30-day {b.title} plan</h2>
+                <p className="text-gray-700 mt-1">
+                  Every chapter quiz once, about two a day (around 40 minutes) for {CRASH_STUDY_DAYS} days, then {b.finalWeeks.length > 1 ? "two practice papers" : "a mixed paper"} and retakes. Read the explanation for every question you get wrong, and tick each day when you finish.
+                </p>
+              </div>
+              <div className="no-print">
+                <PrintPlanButton label="Print the 30-day plan" location={`board_revision_${b.slug}`} targetId="print-plan-30" />
+              </div>
+            </div>
+            <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
+              {days.map((d) => (
+                <li
+                  key={d.day}
+                  className={`border-l-4 pl-3 py-1 text-sm ${d.day > CRASH_STUDY_DAYS ? "border-brand-navy" : "border-brand-orange"}`}
+                  style={{ breakInside: "avoid" }}
+                >
+                  <span className="font-bold text-brand-navy">☐ Day {d.day}: </span>
+                  {d.items.map((it, k) => (
+                    <span key={k} className="text-gray-800">
+                      {k > 0 && "; "}
+                      {it.chapter ? <>{it.chapter}, quiz{it.weeks.length > 1 ? "zes" : ""} </> : it.revision ? <>Revision test{it.weeks.length > 1 ? "s" : ""} </> : <>{b.finalWeeks.length > 1 ? "Practice paper" : "Mixed paper"} </>}
+                      {weekLinks(it.weeks)}
+                    </span>
+                  ))}
+                  {d.note && <span className="text-gray-700">{d.items.length > 0 ? ". " : ""}{d.note}</span>}
+                </li>
+              ))}
             </ol>
             <p className="text-xs text-gray-500 mt-5">
               Quiz numbers are week numbers on {SITE.replace("https://", "")}{b.base}. Free practice from The Practise Ground.
