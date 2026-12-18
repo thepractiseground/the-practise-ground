@@ -4435,7 +4435,7 @@
         "introduction": "This week you find factors and multiples that two numbers share, and use them to solve sharing and timing problems. A common factor divides both numbers exactly, while a common multiple is in both times tables. For example, 12 and 18 share the factors 1, 2, 3 and 6, and their smallest common multiple is 36.",
         "learningObjectives": [
           "List common factors and common multiples of numbers",
-          "Find the highest common factor and lowest common multiple",
+          "Find the largest common factor and the smallest common multiple",
           "Identify co-prime pairs of numbers",
           "Solve sharing and timing problems using common multiples"
         ]
@@ -4857,12 +4857,12 @@
         ]
       },
       "18": {
-        "introduction": "This week you use odd and even rules and divisibility tests to solve number puzzles. An even number of odd numbers always adds up to an even total, and a number is divisible by 3 when its digit sum is divisible by 3. For example, 4,512 has digit sum 12, so it is divisible by 3.",
+        "introduction": "This week you use odd and even rules (parity) and simple digit puzzles to reason about numbers. The sum of two odd numbers is even, and a product is odd only when every number in it is odd. For example, 25 + 38 + 47 is even, while 17 × 23 × 9 is odd.",
         "learningObjectives": [
           "Predict whether sums and products are odd or even",
-          "Apply divisibility tests for 2, 3, 4, 5, 9 and 10",
-          "Find missing digits using divisibility rules",
-          "Reason about puzzles using parity and divisibility"
+          "Explain parity rules using 2n and 2n + 1",
+          "Solve letter-digit puzzles such as K + K + K = 1K",
+          "Use parity to show when a total is impossible"
         ]
       },
       "19": {
@@ -5354,12 +5354,12 @@
         ]
       },
       "21": {
-        "introduction": "This week you run the identities backwards to factorise expressions and then use the factors to simplify. Look for a common factor first, then for a perfect square or a difference of two squares. For example, 2x² − 18 = 2(x² − 9) = 2(x + 3)(x − 3).",
+        "introduction": "This week you use the identities (a + b)², (a − b)² and (a + b)(a − b) as shortcuts for mental maths and to explain number patterns. Pick the identity that fits the numbers. For example, 59 × 61 = (60 − 1)(60 + 1) = 3600 − 1 = 3599, and 96² = (100 − 4)² = 10000 − 800 + 16 = 9216.",
         "learningObjectives": [
-          "Factorise using common factors and the standard identities",
-          "Recognise perfect squares and differences of two squares",
-          "Simplify algebraic fractions by cancelling common factors",
-          "Use factorisation to evaluate expressions quickly"
+          "Choose the right identity to calculate products and squares mentally",
+          "Expand products like (a + m)(b + n) and explain them with area models",
+          "Use identities to describe and check number and dot patterns",
+          "Spot and correct common mistakes in expansions"
         ]
       },
       "22": {
@@ -5579,12 +5579,12 @@
         ]
       },
       "46": {
-        "introduction": "This week you work with the circumference and area of circles, and with paths and borders around shapes. A circle of radius r has circumference 2πr and area πr²; with π = 22/7, radius 7 cm gives area 154 cm². For a path, find the outer area and subtract the inner area.",
+        "introduction": "This week you find areas of paths, borders and shapes made from rectangles, triangles, parallelograms, rhombuses and trapeziums. For a path around a garden, subtract the inner area from the outer area. For example, a 1 m path around a 10 m by 6 m garden covers 12 × 8 − 10 × 6 = 96 − 60 = 36 m².",
         "learningObjectives": [
-          "Calculate circumference and area of circles from radius or diameter",
-          "Find a radius when the circumference is given",
-          "Find areas of paths and borders by subtracting areas",
-          "Solve real-life problems with wheels, tracks and rings"
+          "Find the area of paths and borders by subtracting areas",
+          "Find areas of cross-paths without counting the shared square twice",
+          "Split composite shapes into triangles, parallelograms and trapeziums",
+          "Work backwards from an area to find a missing length"
         ]
       },
       "47": {
