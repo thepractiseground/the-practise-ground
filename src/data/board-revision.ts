@@ -2,6 +2,7 @@ import { getMathsGradeWeeks } from "@/lib/maths-quiz-data";
 import { getPhysicsGradeWeeks } from "@/lib/physics-quiz-data";
 import { getChemistryGradeWeeks } from "@/lib/chemistry-quiz-data";
 import { getBiologyGradeWeeks } from "@/lib/biology-quiz-data";
+import { getScienceGradeWeeks } from "@/lib/science-quiz-data";
 
 /** One NCERT chapter: its practice weeks and (for Class 12 sciences) its revision week. */
 export interface RevisionChapter {
@@ -36,6 +37,7 @@ const WEEKS: Record<string, (g: number) => Week[]> = {
   physics: getPhysicsGradeWeeks,
   chemistry: getChemistryGradeWeeks,
   biology: getBiologyGradeWeeks,
+  science: getScienceGradeWeeks,
 };
 
 export const BUNDLES: RevisionBundle[] = [
@@ -90,6 +92,110 @@ export const BUNDLES: RevisionBundle[] = [
       { q: "How many questions are there?", a: "There are 52 quizzes of 25 questions each: 50 chapter quizzes plus a mixed revision quiz and a final practice paper. That is 1,300 questions, each with an explanation." },
       { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Maths paper. If you have less time, do the weeks in the plan faster, or begin with the chapters you find hardest." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device, so you can see which quizzes you have done." },
+    ],
+  },
+  {
+    slug: "class-10-science",
+    subject: "science",
+    grade: 10,
+    base: "/quiz/science/10",
+    title: "Class 10 Science",
+    metaTitle: "Class 10 Science Board Exam Revision: Chapter-wise MCQs + 6-Week Plan",
+    metaDescription:
+      "Free CBSE Class 10 Science revision: 1,300 MCQs with explanations for all 13 NCERT chapters, unit revision tests, a printable 6-week plan and a final mixed paper.",
+    keywords: [
+      "class 10 science revision", "class 10 science mcq", "cbse class 10 science chapter wise mcq",
+      "class 10 science board exam preparation", "class 10 science revision plan", "class 10 science practice questions",
+    ],
+    intro:
+      "All 13 chapters of the current NCERT Class 10 Science book, from chemical reactions to our environment, as short quizzes with an explanation for every answer. Revision tests cover each pair of chapters, and the last week is a mixed paper across the whole book.",
+    chapters: [
+      { name: "Chemical Reactions and Equations", weeks: [1, 2, 3] },
+      { name: "Acids, Bases and Salts", weeks: [4, 5, 6, 7], revisions: [45] },
+      { name: "Metals and Non-metals", weeks: [8, 9, 10, 11] },
+      { name: "Carbon and Its Compounds", weeks: [12, 13, 14, 15], revisions: [46] },
+      { name: "Life Processes", weeks: [16, 17, 18, 19, 20], revisions: [47] },
+      { name: "Control and Coordination", weeks: [21, 22, 23] },
+      { name: "How Do Organisms Reproduce?", weeks: [24, 25, 26], revisions: [48] },
+      { name: "Heredity", weeks: [27, 28, 29] },
+      { name: "Light", weeks: [30, 31, 32, 33] },
+      { name: "The Human Eye", weeks: [34, 35], revisions: [50] },
+      { name: "Electricity", weeks: [36, 37, 38, 39] },
+      { name: "Magnetic Effects of Electric Current", weeks: [40, 41, 42], revisions: [51] },
+      { name: "Our Environment", weeks: [43, 44], revisions: [49] },
+    ],
+    plan: [
+      { chapters: ["Chemical Reactions and Equations", "Acids, Bases and Salts", "Metals and Non-metals"] },
+      { chapters: ["Carbon and Its Compounds", "Life Processes"] },
+      { chapters: ["Control and Coordination", "How Do Organisms Reproduce?", "Heredity"] },
+      { chapters: ["Light", "The Human Eye", "Our Environment"] },
+      { chapters: ["Electricity", "Magnetic Effects of Electric Current"] },
+    ],
+    finalWeeks: [52],
+    tips: [
+      "Write balanced chemical equations with state symbols, and name the type of reaction when the question asks.",
+      "Practise the labelled diagrams the paper often asks for: the human digestive system, the nephron, the human eye, ray diagrams for mirrors and lenses, and a domestic circuit.",
+      "In numericals on mirrors, lenses and electricity, write the formula, use the sign convention, and give the answer with its unit.",
+      "Learn the pH values and uses of common substances, and the preparation and uses of baking soda, washing soda and plaster of Paris.",
+      "For heredity, set out crosses with a clear Punnett square and state the ratio you get.",
+    ],
+    faqs: [
+      { q: "Are these questions based on the latest CBSE Class 10 Science syllabus?", a: "Yes. They follow the rationalised NCERT Class 10 Science book used by CBSE, all 13 chapters. Chapters removed from the syllabus, such as Sources of Energy and Management of Natural Resources, are not included." },
+      { q: "How many questions are there?", a: "There are 52 quizzes of 25 questions each: 44 chapter quizzes, 7 revision tests and a final mixed paper. That is 1,300 questions, each with an explanation." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Science paper. If you have less time, take the revision tests first to find your weakest chapters." },
+      { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
+    ],
+  },
+  {
+    slug: "class-12-maths",
+    subject: "maths",
+    grade: 12,
+    base: "/quiz/maths/12",
+    title: "Class 12 Maths",
+    metaTitle: "Class 12 Maths Board Exam Revision: Chapter-wise MCQs + 6-Week Plan",
+    metaDescription:
+      "Free CBSE Class 12 Maths revision: 1,300 MCQs with explanations for all 13 NCERT chapters, a printable 6-week plan and two mixed revision papers. No sign-up.",
+    keywords: [
+      "class 12 maths revision", "class 12 maths mcq", "cbse class 12 maths chapter wise mcq",
+      "class 12 maths board exam preparation", "class 12 maths revision plan", "class 12 maths practice questions",
+    ],
+    intro:
+      "All 13 chapters of the NCERT Class 12 Maths books, from relations and functions to probability, as short quizzes with a worked explanation for every answer. The last two weeks are mixed revision papers.",
+    chapters: [
+      { name: "Relations and Functions", weeks: [1, 2, 3] },
+      { name: "Inverse Trigonometric Functions", weeks: [4, 5, 6] },
+      { name: "Matrices", weeks: [7, 8, 9, 10] },
+      { name: "Determinants", weeks: [11, 12, 13, 14] },
+      { name: "Continuity and Differentiability", weeks: [15, 16, 17, 18, 19] },
+      { name: "Application of Derivatives", weeks: [20, 21, 22, 23, 24] },
+      { name: "Integrals", weeks: [25, 26, 27, 28, 29, 30, 31] },
+      { name: "Application of Integrals", weeks: [32, 33] },
+      { name: "Differential Equations", weeks: [34, 35, 36, 37] },
+      { name: "Vector Algebra", weeks: [38, 39, 40, 41] },
+      { name: "Three Dimensional Geometry", weeks: [42, 43, 44] },
+      { name: "Linear Programming", weeks: [45, 46] },
+      { name: "Probability", weeks: [47, 48, 49, 50] },
+    ],
+    plan: [
+      { chapters: ["Relations and Functions", "Inverse Trigonometric Functions", "Matrices", "Determinants"] },
+      { chapters: ["Continuity and Differentiability", "Application of Derivatives"] },
+      { chapters: ["Integrals", "Application of Integrals"] },
+      { chapters: ["Differential Equations", "Vector Algebra", "Three Dimensional Geometry"] },
+      { chapters: ["Linear Programming", "Probability"] },
+    ],
+    finalWeeks: [51, 52],
+    tips: [
+      "Write every step. Board marking gives method marks, so a clear method can earn most of the marks even if the final answer slips.",
+      "Keep a one-page sheet of standard derivatives and integrals, and of the principal value ranges of the inverse trigonometric functions.",
+      "In definite integrals, check whether a property such as f(a + b − x) can make the working shorter before you start.",
+      "For linear programming, shade the feasible region carefully and check every corner point in the objective function.",
+      "In conditional probability and Bayes' theorem questions, name the events first and write down what is given before using a formula.",
+    ],
+    faqs: [
+      { q: "Are these questions based on the current CBSE Class 12 Maths syllabus?", a: "Yes. They follow the rationalised NCERT Class 12 Maths books (Parts 1 and 2) used by CBSE, all 13 chapters." },
+      { q: "How many questions are there?", a: "There are 52 quizzes of 25 questions each: 50 chapter quizzes and two mixed revision papers. That is 1,300 questions, each with an explanation." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Maths paper. If you have less time, take the mixed papers in weeks 51 and 52 first to find your weakest chapters." },
+      { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
     ],
   },
   {

@@ -36,6 +36,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/distance-formula-calculator`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/board-exam-revision`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/board-exam-revision/class-10-maths`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${baseUrl}/board-exam-revision/class-10-science`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${baseUrl}/board-exam-revision/class-12-maths`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/board-exam-revision/class-12-physics`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/board-exam-revision/class-12-chemistry`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/board-exam-revision/class-12-biology`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
