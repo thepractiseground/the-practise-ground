@@ -2,15 +2,19 @@
 import { track } from "@/lib/progress";
 
 /**
- * Prints only the element with id="print-plan". The body gets the class "printing-plan"
- * for the duration of the print dialog; globals.css hides everything else under that class.
+ * Prints only the element with id `targetId` (default "print-plan"). For the duration of the print
+ * dialog the body gets the class "printing-plan" and the target gets "print-target"; globals.css
+ * hides everything else under those classes.
  */
-export default function PrintPlanButton({ label, location }: { label: string; location: string }) {
+export default function PrintPlanButton({ label, location, targetId = "print-plan" }: { label: string; location: string; targetId?: string }) {
   const onClick = () => {
-    track("print_plan", { location });
+    track("print_plan", { location, plan: targetId });
+    const target = document.getElementById(targetId);
+    target?.classList.add("print-target");
     document.body.classList.add("printing-plan");
     const done = () => {
       document.body.classList.remove("printing-plan");
+      target?.classList.remove("print-target");
       window.removeEventListener("afterprint", done);
     };
     window.addEventListener("afterprint", done);

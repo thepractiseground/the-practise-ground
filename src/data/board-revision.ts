@@ -90,7 +90,7 @@ export const BUNDLES: RevisionBundle[] = [
     faqs: [
       { q: "Are these questions based on the latest CBSE Class 10 Maths syllabus?", a: "Yes. They follow the rationalised NCERT Class 10 Maths book used by CBSE. Deleted topics, such as Euclid's division lemma, constructions, the frustum and the ogive, are not included." },
       { q: "How many questions are there?", a: "There are 52 quizzes of 25 questions each: 50 chapter quizzes plus a mixed revision quiz and a final practice paper. That is 1,300 questions, each with an explanation." },
-      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Maths paper. If you have less time, do the weeks in the plan faster, or begin with the chapters you find hardest." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Maths paper. If you have about a month or less, use the 30-day plan on this page instead." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device, so you can see which quizzes you have done." },
     ],
   },
@@ -142,7 +142,7 @@ export const BUNDLES: RevisionBundle[] = [
     faqs: [
       { q: "Are these questions based on the latest CBSE Class 10 Science syllabus?", a: "Yes. They follow the rationalised NCERT Class 10 Science book used by CBSE, all 13 chapters. Chapters removed from the syllabus, such as Sources of Energy and Management of Natural Resources, are not included." },
       { q: "How many questions are there?", a: "There are 52 quizzes of 25 questions each: 44 chapter quizzes, 7 revision tests and a final mixed paper. That is 1,300 questions, each with an explanation." },
-      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Science paper. If you have less time, take the revision tests first to find your weakest chapters." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Science paper. If you have about a month or less, use the 30-day plan on this page instead." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
     ],
   },
@@ -194,7 +194,7 @@ export const BUNDLES: RevisionBundle[] = [
     faqs: [
       { q: "Are these questions based on the current CBSE Class 12 Maths syllabus?", a: "Yes. They follow the rationalised NCERT Class 12 Maths books (Parts 1 and 2) used by CBSE, all 13 chapters." },
       { q: "How many questions are there?", a: "There are 52 quizzes of 25 questions each: 50 chapter quizzes and two mixed revision papers. That is 1,300 questions, each with an explanation." },
-      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Maths paper. If you have less time, take the mixed papers in weeks 51 and 52 first to find your weakest chapters." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Maths paper. If you have about a month or less, use the 30-day plan on this page instead." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
     ],
   },
@@ -247,7 +247,7 @@ export const BUNDLES: RevisionBundle[] = [
     faqs: [
       { q: "Do these quizzes follow the current CBSE Class 12 Physics syllabus?", a: "Yes. They follow the rationalised NCERT Class 12 Physics books (Parts 1 and 2) used by CBSE, all 14 chapters." },
       { q: "What are the revision weeks?", a: "Weeks 40 to 50 are revision tests that mix questions across one or two chapters. Take them after the chapter quizzes to check what you remember." },
-      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Physics paper. If you have less time, take the revision tests first to find your weakest chapters." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Physics paper. If you have about a month or less, use the 30-day plan on this page instead." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
     ],
   },
@@ -296,7 +296,7 @@ export const BUNDLES: RevisionBundle[] = [
     faqs: [
       { q: "Do these quizzes follow the current CBSE Class 12 Chemistry syllabus?", a: "Yes. They follow the rationalised NCERT Class 12 Chemistry book used by CBSE, all 10 chapters." },
       { q: "Is there a quiz just on named reactions?", a: "Yes. Week 51 is a revision quiz on named reactions and chemical tests from the organic chapters." },
-      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Chemistry paper. If you have less time, take the revision tests first to find your weakest chapters." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Chemistry paper. If you have about a month or less, use the 30-day plan on this page instead." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
     ],
   },
@@ -348,7 +348,7 @@ export const BUNDLES: RevisionBundle[] = [
     faqs: [
       { q: "Do these quizzes follow the current CBSE Class 12 Biology syllabus?", a: "Yes. They follow the rationalised NCERT Class 12 Biology book used by CBSE, all 13 chapters." },
       { q: "What are the revision weeks?", a: "Weeks 46 to 51 are unit revision tests, and week 52 is a final mixed paper across the whole book." },
-      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Biology paper. If you have less time, take the revision tests first to find your weakest units." },
+      { q: "When should I start the 6-week plan?", a: "Start about six weeks before your Biology paper. If you have about a month or less, use the 30-day plan on this page instead." },
       { q: "Do I need to sign up?", a: "No. Everything is free and needs no account. Your scores are saved only on your own device." },
     ],
   },
@@ -378,4 +378,58 @@ export function weekExists(bundle: RevisionBundle, week: number): boolean {
 
 export function totalQuestions(bundle: RevisionBundle): number {
   return WEEKS[bundle.subject](bundle.grade).reduce((s, w) => s + w.questions.length, 0);
+}
+
+/** One day of the 30-day plan. `quizzes` are week numbers; `revision` marks unit revision tests. */
+export interface PlanDay {
+  day: number;
+  items: { chapter?: string; weeks: number[]; revision?: boolean }[];
+  note?: string;
+}
+
+/** Days 1–25 cover every chapter quiz once; days 26–30 are papers, retakes and a light last day. */
+export const CRASH_STUDY_DAYS = 25;
+
+/**
+ * 30-day plan for students who start late. Every chapter quiz is done once, in the order of the
+ * 6-week plan, about two a day. A revision test follows the last of its chapters, as in the 6-week plan.
+ */
+export function thirtyDayPlan(bundle: RevisionBundle): PlanDay[] {
+  const byName = Object.fromEntries(bundle.chapters.map((c) => [c.name, c]));
+  const order = bundle.plan.flatMap((p) => p.chapters).map((n) => byName[n]).filter(Boolean);
+  const lastChapterOf = new Map<number, number>();
+  order.forEach((c, i) => (c.revisions ?? []).forEach((r) => lastChapterOf.set(r, i)));
+
+  type Item = { chapter?: string; week: number; revision?: boolean };
+  const items: Item[] = [];
+  order.forEach((c, i) => {
+    c.weeks.forEach((w) => items.push({ chapter: c.name, week: w }));
+    [...lastChapterOf].filter(([, j]) => j === i).map(([r]) => r).sort((a, b) => a - b)
+      .forEach((r) => items.push({ week: r, revision: true }));
+  });
+
+  const days: PlanDay[] = [];
+  for (let d = 0; d < CRASH_STUDY_DAYS; d++) {
+    const slice = items.slice(Math.floor((d * items.length) / CRASH_STUDY_DAYS), Math.floor(((d + 1) * items.length) / CRASH_STUDY_DAYS));
+    const groups: PlanDay["items"] = [];
+    for (const it of slice) {
+      const last = groups[groups.length - 1];
+      if (last && last.chapter === it.chapter && !!last.revision === !!it.revision) last.weeks.push(it.week);
+      else groups.push({ chapter: it.chapter, weeks: [it.week], revision: it.revision });
+    }
+    days.push({ day: d + 1, items: groups });
+  }
+
+  const [p1, p2] = bundle.finalWeeks;
+  const hasRevisions = lastChapterOf.size > 0;
+  days.push({ day: 26, items: [{ weeks: [p1] }], note: "Do it in one sitting, without looking anything up." });
+  days.push({ day: 27, items: [], note: "Go back to the chapter behind each question you got wrong in the paper, and redo one quiz from each." });
+  days.push(
+    p2
+      ? { day: 28, items: [{ weeks: [p2] }], note: "Compare your score with day 26." }
+      : { day: 28, items: [], note: hasRevisions ? "Retake the two revision tests where you scored lowest." : "Retake the three chapter quizzes where you scored lowest." },
+  );
+  days.push({ day: 29, items: [], note: "Retake every quiz where you scored under 70%." });
+  days.push({ day: 30, items: [], note: "No new quizzes. Read through your notes and formulas, and sleep early." });
+  return days;
 }
