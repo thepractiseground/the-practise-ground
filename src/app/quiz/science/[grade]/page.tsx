@@ -106,6 +106,11 @@ export default async function ScienceGradePage({ params }: Props) {
               <BoardReadiness units={BOARD_UNITS[`science-${grade}`]} basePath={`/quiz/science/${grade}`} subjectLabel="Class 10 Science" />
             )}
             <ContinueBanner series="quizzes" weeks={weeks.map((w) => ({ path: `/quiz/science/${grade}/${w.week}`, label: w.topic ? `Week ${w.week}: ${w.topic}` : `Week ${w.week}` }))} />
+            {grade === 10 && (
+              <Link href="/board-exam-revision/class-10-science" className="col-span-full block bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl px-4 py-3 text-brand-navy font-semibold">
+                Board exams coming up? Use the chapter-wise Class 10 Science revision bundle and 6-week plan →
+              </Link>
+            )}
             {weeks.map((w) => (
               <WeekCard key={w.week} href={`/quiz/science/${grade}/${w.week}`} week={w.week} topic={w.topic || "Science Practice"} count={w.questions.length} />
             ))}

@@ -4,9 +4,9 @@ import { BUNDLES, totalQuestions } from "@/data/board-revision";
 import { fitDescription } from "@/lib/meta";
 
 const URL = "https://www.thepractiseground.in/board-exam-revision";
-const TITLE = "CBSE Board Exam Revision: Class 10 Maths and Class 12 Science MCQs";
+const TITLE = "CBSE Board Exam Revision: Class 10 and Class 12 Chapter-wise MCQs";
 const DESC =
-  "Free CBSE board exam revision bundles: chapter-wise MCQs with explanations and a printable 6-week plan for Class 10 Maths and Class 12 Physics, Chemistry and Biology.";
+  "Free CBSE board exam revision bundles: chapter-wise MCQs with explanations and a printable 6-week plan for Class 10 Maths and Science and Class 12 Maths, Physics, Chemistry and Biology.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -82,7 +82,7 @@ export default function BoardRevisionHub() {
           <h2 className="text-2xl font-bold text-brand-navy mb-3">More practice</h2>
           <div className="grid sm:grid-cols-3 gap-3">
             <Link href="/quiz/maths/10" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">All Class 10 Maths quizzes</Link>
-            <Link href="/quiz/science/10" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Class 10 Science quizzes</Link>
+            <Link href="/quiz/10" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Class 10 English quizzes</Link>
             <Link href="/physics-numericals" className="block bg-gray-50 hover:bg-orange-50 border border-gray-200 rounded-xl p-4 font-semibold text-brand-navy">Physics numericals with solutions</Link>
           </div>
         </section>

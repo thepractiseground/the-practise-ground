@@ -99,6 +99,11 @@ export default async function MathsGradePage({ params }: Props) {
                 Board exams coming up? Use the chapter-wise Class 10 Maths revision bundle and 6-week plan →
               </Link>
             )}
+            {grade === 12 && (
+              <Link href="/board-exam-revision/class-12-maths" className="col-span-full block bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl px-4 py-3 text-brand-navy font-semibold">
+                Board exams coming up? Use the chapter-wise Class 12 Maths revision bundle and 6-week plan →
+              </Link>
+            )}
             {weeks.map((w) => (
               <WeekCard key={w.week} href={`/quiz/maths/${grade}/${w.week}`} week={w.week} topic={w.topic || "Maths Practice"} count={w.questions.length} />
             ))}
