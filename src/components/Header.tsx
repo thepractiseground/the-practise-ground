@@ -3,7 +3,8 @@ import Link from "next/link";
 import Logo from "@/components/Logo";
 import ReviewBadge from "@/components/ReviewBadge";
 import FeatureIcon from "@/components/FeatureIcon";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 
 const DROPDOWN_SUBJECTS: {
   name: string;
@@ -79,6 +80,29 @@ export default function Header() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  // Desktop/tablet dropdowns: hover works with a mouse, but touch screens
+  // (iPad) have no hover and Safari does not focus a tapped button, so the
+  // menus also open and close on tap.
+  const [openNav, setOpenNav] = useState<string | null>(null);
+  const navRef = useRef<HTMLElement>(null);
+  const pathname = usePathname();
+  useEffect(() => setOpenNav(null), [pathname]);
+  useEffect(() => {
+    if (!openNav) return;
+    const onDown = (e: PointerEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) setOpenNav(null);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpenNav(null);
+    };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [openNav]);
+
   return (
     <header className="tpg-header bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -89,16 +113,22 @@ export default function Header() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="tpg-nav hidden md:flex items-center gap-6 lg:gap-8">
+          <nav ref={navRef} className="tpg-nav hidden md:flex items-center gap-6 lg:gap-8">
             {NAV_MENUS.map((menu) => (
               <div key={menu.label} className="relative group">
-                <button className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1">
+                <button
+                  type="button"
+                  aria-expanded={openNav === menu.label}
+                  aria-haspopup="true"
+                  onClick={() => setOpenNav(openNav === menu.label ? null : menu.label)}
+                  className="text-gray-700 hover:text-brand-orange transition-colors font-medium flex items-center gap-1"
+                >
                   {menu.label}
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                   </svg>
                 </button>
-                <div className={`absolute top-full ${menu.label === "English" ? "left-0" : menu.label === "Languages" ? "right-0" : "left-1/2 -translate-x-1/2"} mt-1 bg-white rounded-xl shadow-lg border p-3 w-max min-w-[260px] opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all`}>
+                <div className={`absolute top-full ${menu.label === "English" ? "left-0" : menu.label === "Languages" ? "right-0" : "left-1/2 -translate-x-1/2"} mt-1 bg-white rounded-xl shadow-lg border p-3 w-max min-w-[260px] ${openNav === menu.label ? "opacity-100 visible" : "opacity-0 invisible"} group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all`}>
                   {menu.rows.map((row) => (
                     <div key={row.name} className="flex items-center gap-3 px-2 py-1.5 rounded-lg hover:bg-gray-50">
                       <span className="flex items-center gap-2 w-40 shrink-0 text-sm font-semibold text-gray-800">
