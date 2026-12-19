@@ -35,6 +35,12 @@ export type SchoolCity = {
   source: string;
   /** Towns shown as tabs, in this order (only towns with listed schools appear). */
   towns: string[];
+  /** For an area of a big city (e.g. Whitefield in Bangalore): the city page it belongs to. */
+  parent?: { name: string; slug: string };
+  /** What the tabs are: "town" (default) or "neighbourhood". */
+  placeNoun?: "town" | "neighbourhood";
+  /** Answer to "Is this every school in …?" when it differs from the district wording. */
+  coverage?: string;
   schools: ListedSchool[];
 };
 

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/data/blog-posts";
 import { funQuizzes } from "@/data/fun-quizzes";
 import { TUMAKURU, SHIVAMOGGA, MIN_SCHOOLS_TO_INDEX } from "@/data/school-listings";
+import { BANGALORE_AREAS } from "@/data/school-listings-bangalore";
 
 // Root sitemap: static pages + blog posts
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -19,7 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/refund-policy`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
     { url: `${baseUrl}/japanese`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     // School listing pages join the sitemap only once they list enough schools.
-    ...[TUMAKURU, SHIVAMOGGA]
+    { url: `${baseUrl}/schools/bangalore`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    ...[TUMAKURU, SHIVAMOGGA, ...BANGALORE_AREAS]
       .filter((c) => c.schools.length >= MIN_SCHOOLS_TO_INDEX)
       .map((c) => ({ url: `${baseUrl}/schools/${c.slug}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.7 })),
     { url: `${baseUrl}/japanese/hiragana-chart`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
