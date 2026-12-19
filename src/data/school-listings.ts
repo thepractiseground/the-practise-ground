@@ -41,6 +41,10 @@ export type SchoolCity = {
   placeNoun?: "town" | "neighbourhood";
   /** Answer to "Is this every school in …?" when it differs from the district wording. */
   coverage?: string;
+  /** How the place is named in headings when "<name>, <parent>" reads badly (e.g. "Bengaluru Rural"). */
+  fullName?: string;
+  /** Page title, when the default wording doesn't name the towns people search for. */
+  title?: string;
   schools: ListedSchool[];
 };
 

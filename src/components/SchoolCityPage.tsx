@@ -7,11 +7,13 @@ import { fitDescription } from "@/lib/meta";
 
 const BASE = "https://www.thepractiseground.in";
 const pageUrl = (city: SchoolCity) => `${BASE}/schools/${city.slug}`;
-const pageTitle = (city: SchoolCity) =>
-  city.parent
-    ? `Schools in ${city.name}, ${city.parent.name}: CBSE Schools by Neighbourhood, with Address`
-    : `Schools in ${city.name}: CBSE Schools by Town, with Address and Website`;
 const placeOf = (city: SchoolCity) => city.placeNoun ?? "town";
+const fullNameOf = (city: SchoolCity) => city.fullName ?? (city.parent ? `${city.name}, ${city.parent.name}` : city.name);
+const pageTitle = (city: SchoolCity) =>
+  city.title ??
+  (city.parent
+    ? `Schools in ${fullNameOf(city)}: CBSE Schools by ${placeOf(city) === "town" ? "Town" : "Neighbourhood"}, with Address`
+    : `Schools in ${city.name}: CBSE Schools by Town, with Address and Website`);
 
 export function schoolCityMetadata(CITY: SchoolCity, keywords: string[]): Metadata {
   const n = CITY.schools.length;
@@ -21,7 +23,7 @@ export function schoolCityMetadata(CITY: SchoolCity, keywords: string[]): Metada
     title: TITLE,
     description: fitDescription(
       CITY.parent
-        ? `${n} CBSE schools in and around ${CITY.name}, ${CITY.parent.name}: ${CITY.towns.slice(0, 4).join(", ")}, with address, classes and website. No rankings.`
+        ? `${n} CBSE schools in and around ${fullNameOf(CITY)}: ${CITY.towns.slice(0, 4).join(", ")}, with address, classes and website. No rankings.`
         : `All ${n} CBSE schools in ${CITY.district}: ${CITY.towns.slice(0, 5).join(", ")} and nearby towns, with address, classes, website and admissions links. No rankings.`
     ),
     keywords: [`schools in ${CITY.name.toLowerCase()}`, ...keywords],
@@ -29,7 +31,7 @@ export function schoolCityMetadata(CITY: SchoolCity, keywords: string[]): Metada
     robots: n >= MIN_SCHOOLS_TO_INDEX ? undefined : { index: false, follow: true },
     openGraph: {
       title: TITLE,
-      description: fitDescription(CITY.parent ? `${n} CBSE schools in and around ${CITY.name}, ${CITY.parent.name}, by neighbourhood. No rankings.` : `All ${n} CBSE schools in ${CITY.district}, listed by town. No rankings.`),
+      description: fitDescription(CITY.parent ? `${n} CBSE schools in and around ${fullNameOf(CITY)}, by ${placeOf(CITY)}. No rankings.` : `All ${n} CBSE schools in ${CITY.district}, listed by town. No rankings.`),
       url: URL,
       siteName: "The Practise Ground",
       locale: "en_IN",
@@ -131,12 +133,12 @@ export default function SchoolCityPage({ city: CITY }: { city: SchoolCity }) {
       <header className="bg-brand-navy">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
           <h1 className="text-3xl sm:text-5xl font-bold text-white leading-tight">
-            Schools in {CITY.name}{CITY.parent ? `, ${CITY.parent.name}` : ""}{" "}
+            Schools in {fullNameOf(CITY)}{" "}
             <span className="text-brand-orange">by {place === "town" ? "Town" : "Neighbourhood"}</span>
           </h1>
           <p className="text-lg text-blue-100 mt-4 max-w-3xl">
             {CITY.parent
-              ? `${n} CBSE schools in and around ${CITY.name}, by neighbourhood, with address, classes and website.`
+              ? `${n} CBSE schools in and around ${CITY.fullName ?? CITY.name}, by ${place}, with address, classes and website.`
               : `All ${n} CBSE schools across ${CITY.district}, by town, with address, classes and website.`}{" "}
             Schools marked verified have checked their own details. No rankings, and no school pays to be listed.
           </p>
@@ -167,7 +169,7 @@ export default function SchoolCityPage({ city: CITY }: { city: SchoolCity }) {
 
         {/* For schools */}
         <section className="bg-orange-50 border border-orange-200 rounded-2xl p-5 sm:p-7">
-          <h2 className="text-2xl font-bold text-brand-navy mb-2">For schools in {CITY.parent ? `${CITY.name}, ${CITY.parent.name}` : CITY.district}</h2>
+          <h2 className="text-2xl font-bold text-brand-navy mb-2">For schools in {CITY.parent ? fullNameOf(CITY) : CITY.district}</h2>
           <p className="text-gray-700 mb-4">
             Is your school listed? Check your details and add your contact email and admissions link. It&apos;s free and takes two minutes. To correct or remove a listing, write to{" "}
             <a href="mailto:hello@thepractiseground.in" className="text-brand-navy underline">hello@thepractiseground.in</a>.
