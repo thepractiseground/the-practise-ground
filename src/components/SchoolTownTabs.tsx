@@ -21,9 +21,9 @@ function href(url: string) {
   return url.startsWith("http") ? url : `https://${url}`;
 }
 
-type Props = { towns: string[]; schools: ListedSchool[]; checkUrl: string };
+type Props = { towns: string[]; schools: ListedSchool[]; checkUrl: string; placeNoun?: string };
 
-export default function SchoolTownTabs({ towns, schools, checkUrl }: Props) {
+export default function SchoolTownTabs({ towns, schools, checkUrl, placeNoun = "town" }: Props) {
   const withCounts = towns
     .map((t) => ({ t, n: schools.filter((s) => s.town === t).length }))
     .filter((x) => x.n > 0);
@@ -35,7 +35,7 @@ export default function SchoolTownTabs({ towns, schools, checkUrl }: Props) {
   const tab = "px-4 py-2 rounded-xl text-sm font-bold transition-colors";
   return (
     <div>
-      <div role="tablist" aria-label="Filter schools by town" className="flex flex-wrap gap-2 mb-6">
+      <div role="tablist" aria-label={`Filter schools by ${placeNoun}`} className="flex flex-wrap gap-2 mb-6">
         <button
           type="button"
           role="tab"
@@ -43,7 +43,7 @@ export default function SchoolTownTabs({ towns, schools, checkUrl }: Props) {
           onClick={() => setTown(null)}
           className={`${tab} ${town === null ? "bg-brand-navy text-white" : "bg-white text-brand-navy hover:bg-orange-50"}`}
         >
-          All towns <span className="opacity-60 font-medium">{schools.length}</span>
+          All {placeNoun}s <span className="opacity-60 font-medium">{schools.length}</span>
         </button>
         {withCounts.map(({ t, n }) => (
           <button
